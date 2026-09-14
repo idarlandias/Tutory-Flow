@@ -1,0 +1,22 @@
+{# Uma linha da tela de materiais: dois links de um assunto. #}
+<form class="assunto-linha flex flex-wrap items-center gap-2 rounded-lg border border-slate-800 bg-slate-900/40 p-2"
+      hx-post="/assuntos/{{ a.id }}/links"
+      hx-target="closest .assunto-linha" hx-swap="outerHTML">
+
+  <span class="w-full truncate text-sm sm:w-64" title="{{ a.nome }}">
+    {{ a.nome }}
+    {% if salvo %}<span class="ml-1 text-xs text-emerald-400">salvo{% if metas %} · {{ metas }} metas{% endif %}</span>{% endif %}
+  </span>
+
+  <input type="url" name="material_url" value="{{ a.material_url }}"
+         placeholder="link da aula ou PDF"
+         class="min-w-0 flex-1 rounded bg-slate-800 px-2 py-1 text-xs text-slate-100 placeholder:text-slate-600">
+
+  <input type="url" name="questoes_url" value="{{ a.questoes_url }}"
+         placeholder="link das questoes"
+         class="min-w-0 flex-1 rounded bg-slate-800 px-2 py-1 text-xs text-slate-100 placeholder:text-slate-600">
+
+  <button class="shrink-0 rounded bg-sky-600 px-3 py-1 text-xs font-medium hover:bg-sky-500">
+    salvar
+  </button>
+</form>

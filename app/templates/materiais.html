@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block titulo %}Materiais · Tutory-Flow{% endblock %}
+{% block largura %}max-w-7xl{% endblock %}
+{% block largura_header %}max-w-7xl{% endblock %}
+
+{% block conteudo %}
+<h1 class="mb-1 text-xl font-semibold">Links dos materiais</h1>
+<p class="mb-4 max-w-3xl text-sm text-slate-400">
+  Cada assunto pode guardar o link da aula ou PDF e o link da lista de questoes.
+  O que voce colar aqui aparece como botao em <strong>toda meta daquele assunto</strong>,
+  inclusive nas revisoes futuras — a meta deixa de ser "estudar sinalizacao" e vira
+  "clicou, esta estudando".
+</p>
+
+<div class="mb-5 flex flex-wrap gap-3 text-sm">
+  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
+    <span class="text-slate-500">assuntos</span> <strong>{{ total }}</strong>
+  </span>
+  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
+    <span class="text-slate-500">com aula</span>
+    <strong class="{% if com_aula %}text-emerald-400{% endif %}">{{ com_aula }}</strong>
+  </span>
+  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
+    <span class="text-slate-500">com questoes</span>
+    <strong class="{% if com_questoes %}text-emerald-400{% endif %}">{{ com_questoes }}</strong>
+  </span>
+</div>
+
+{% for d in disciplinas %}
+<section class="mb-5">
+  <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold">
+    <span class="h-2.5 w-2.5 rounded-full" style="background: {{ d.cor }}"></span>
+    {{ d.nome }}
+    <span class="text-xs font-normal text-slate-500">peso {{ d.peso }} · {{ d.pontos }} pts</span>
+  </h2>
+
+  <div class="space-y-1.5">
+    {% for a in d.assuntos %}
+      {% with salvo=false, metas=0 %}
+        {% include "partials/assunto_links.html" %}
+      {% endwith %}
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% endblock %}

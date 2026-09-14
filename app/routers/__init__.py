@@ -1,3 +1,3 @@
-from app.routers import desempenho, metas, paginas, planos
+from app.routers import desempenho, materiais, metas, paginas, planos
 
-__all__ = ["desempenho", "metas", "paginas", "planos"]
+__all__ = ["desempenho", "materiais", "metas", "paginas", "planos"]
