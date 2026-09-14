@@ -299,8 +299,15 @@ o `TUTORY_DB_PATH`.
 4. Publique:
 
 ```bash
-powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudrun.ps1 -Projeto SEU_PROJETO
+powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudrun.ps1 -Projeto residencia-tech-gcp-508118
 ```
+
+O servico vai para um projeto que **ja tem faturamento**. Criar um projeto novo esbarra
+na cota padrao de 5 projetos faturaveis por conta de faturamento — um servico do Cloud
+Run e isolado dentro do projeto, entao conviver com o que ja roda la nao e problema.
+
+O script passa `--project` em todo comando de proposito: `gcloud config set project`
+mudaria o projeto padrao da maquina e afetaria seus outros trabalhos no GCP.
 
 O servico sobe com `min-instances=0`: dorme sem uso, nao gasta, e a primeira visita
 depois de um tempo parado leva ~3-5s para acordar. Na nuvem a URL e publica, entao

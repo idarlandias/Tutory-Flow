@@ -47,10 +47,10 @@ Write-Host "Regiao  : $Regiao" -ForegroundColor Cyan
 Write-Host "Servico : $Servico" -ForegroundColor Cyan
 Write-Host ""
 
-& gcloud config set project $Projeto | Out-Null
-
+# --project explicito de proposito: `gcloud config set project` mudaria o
+# projeto padrao da maquina e afetaria seus outros trabalhos no GCP.
 Write-Host "Habilitando APIs necessarias..." -ForegroundColor DarkGray
-& gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com
+& gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com --project $Projeto
 
 # --set-env-vars com '=' dentro da URL precisa de delimitador alternativo (^@^)
 $envArg = "^@^TUTORY_DATABASE_URL=$($vars['TUTORY_DATABASE_URL'])@TUTORY_SENHA=$($vars['TUTORY_SENHA'])@TUTORY_USUARIO=$(if ($vars['TUTORY_USUARIO']) { $vars['TUTORY_USUARIO'] } else { 'idarlan' })@TUTORY_TZ=America/Fortaleza"
@@ -58,6 +58,7 @@ $envArg = "^@^TUTORY_DATABASE_URL=$($vars['TUTORY_DATABASE_URL'])@TUTORY_SENHA=$
 Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -ForegroundColor Cyan
 & gcloud run deploy $Servico `
     --source . `
+    --project $Projeto `
     --region $Regiao `
     --platform managed `
     --allow-unauthenticated `
@@ -70,7 +71,7 @@ Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -
 
 if ($LASTEXITCODE -ne 0) { throw "deploy falhou" }
 
-$url = (& gcloud run services describe $Servico --region $Regiao --format "value(status.url)")
+$url = (& gcloud run services describe $Servico --project $Projeto --region $Regiao --format "value(status.url)")
 Write-Host ""
 Write-Host "No ar: $url" -ForegroundColor Green
 Write-Host "Entre com o usuario e a senha do .env.deploy." -ForegroundColor DarkGray
