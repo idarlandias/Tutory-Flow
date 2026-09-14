@@ -63,6 +63,40 @@ def _cobertura(db: Session, plano_id: int) -> dict[int, tuple[int, int]]:
     return {did: (int(feitos.get(did, 0)), int(total)) for did, total in totais.items()}
 
 
+# Abaixo disso a taxa de acerto e ruido: 3 questoes nao dizem nada sobre uma
+# disciplina de 20. A projecao so conta pontos quando ha amostra suficiente.
+MINIMO_QUESTOES = 20
+
+
+def projecao_disciplina(pontos: int, acertos: int, questoes: int) -> dict:
+    """Pontos que o desempenho atual sustenta, com honestidade sobre a amostra.
+
+    Com poucas questoes respondidas a taxa oscila demais para virar previsao —
+    acertar 1 de 1 em Legislacao de Transito nao vale 20 pontos. Ate atingir
+    MINIMO_QUESTOES a disciplina entra como "sem base", nao como zero nem como
+    a taxa cheia.
+
+    A margem e o erro padrao da proporcao (sqrt(p(1-p)/n)) em 2 desvios,
+    convertido em pontos: da a faixa provavel em vez de um numero seco.
+    """
+    if questoes <= 0:
+        return {"pontos": 0.0, "margem": 0.0, "confiavel": False, "taxa": None}
+
+    taxa = acertos / questoes
+    confiavel = questoes >= MINIMO_QUESTOES
+
+    erro_padrao = (taxa * (1 - taxa) / questoes) ** 0.5
+    margem = round(2 * erro_padrao * pontos, 1)
+
+    return {
+        "pontos": round(pontos * taxa, 1) if confiavel else 0.0,
+        "margem": margem if confiavel else 0.0,
+        "confiavel": confiavel,
+        "taxa": taxa,
+        "faltam": max(0, MINIMO_QUESTOES - questoes),
+    }
+
+
 def por_disciplina(db: Session, plano: Plano) -> list[dict]:
     taxas = _taxas_por_disciplina(db, plano.id)
     minutos = _minutos_por_disciplina(db, plano.id)
@@ -74,6 +108,7 @@ def por_disciplina(db: Session, plano: Plano) -> list[dict]:
         feitos, qtd_assuntos = cobertura.get(disc.id, (0, 0))
         taxa = acertos / total if total else None
         pct_cobertura = feitos / qtd_assuntos if qtd_assuntos else 0.0
+        proj = projecao_disciplina(disc.pontos, acertos, total)
         resultado.append(
             {
                 "id": disc.id,
@@ -88,8 +123,11 @@ def por_disciplina(db: Session, plano: Plano) -> list[dict]:
                 "assuntos_feitos": feitos,
                 "assuntos_total": qtd_assuntos,
                 "cobertura": pct_cobertura,
-                # pontos que o desempenho atual projeta nessa disciplina
-                "pontos_projetados": round(disc.pontos * taxa, 1) if taxa else 0.0,
+                # projecao so entra com amostra suficiente (ver MINIMO_QUESTOES)
+                "pontos_projetados": proj["pontos"],
+                "margem": proj["margem"],
+                "projecao_confiavel": proj["confiavel"],
+                "questoes_faltando": proj.get("faltam", MINIMO_QUESTOES),
             }
         )
     return resultado
@@ -287,6 +325,10 @@ def resumo(db: Session, plano: Plano) -> dict:
 
     discs = por_disciplina(db, plano)
     projecao = round(sum(d["pontos_projetados"] for d in discs), 1)
+    margem_total = round(sum(d["margem"] for d in discs), 1)
+    # disciplinas que ainda nao tem questoes suficientes para entrar na conta
+    sem_base = [d for d in discs if not d["projecao_confiavel"] and d["pontos"] > 0]
+    pontos_sem_base = sum(d["pontos"] for d in sem_base)
     prova = plano.edital.data_prova if plano.edital else None
 
     # cobertura geral ponderada pelos pontos: cobrir uma disciplina de 40
@@ -311,6 +353,10 @@ def resumo(db: Session, plano: Plano) -> dict:
         "atrasadas": atrasadas,
         "dias_para_prova": (prova - date.today()).days if prova else None,
         "projecao_pontos": projecao,
+        "projecao_margem": margem_total,
+        "disciplinas_sem_base": len(sem_base),
+        "pontos_sem_base": pontos_sem_base,
+        "minimo_questoes": MINIMO_QUESTOES,
         "nota_minima": plano.edital.nota_minima if plano.edital else 0,
         "total_pontos": plano.edital.total_pontos if plano.edital else 0,
     }

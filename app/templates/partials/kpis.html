@@ -56,8 +56,8 @@
   {% else %}
     {% with rotulo='Projecao',
           extra='hidden sm:block',
-            valor=resumo.projecao_pontos ~ ' pts',
-            apoio='minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos,
+            valor=(resumo.projecao_pontos ~ ' pts') if resumo.questoes else 'sem base',
+            apoio=('+/- ' ~ resumo.projecao_margem ~ ' pts · minimo ' ~ resumo.nota_minima) if resumo.questoes else ('registre ' ~ resumo.minimo_questoes ~ ' questoes por disciplina'),
             barra=(resumo.projecao_pontos / resumo.total_pontos * 100) if resumo.total_pontos else 0,
             cor=('text-emerald-400' if resumo.projecao_pontos >= resumo.nota_minima else ''),
             cor_barra='bg-emerald-500' %}

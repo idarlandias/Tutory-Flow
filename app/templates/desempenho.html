@@ -10,7 +10,9 @@
   {% for rotulo, valor, extra in [
       ('Horas estudadas', resumo.horas ~ 'h', resumo.concluidas ~ ' metas'),
       ('Taxa de acerto', resumo.taxa_geral | pct, resumo.acertos ~ '/' ~ resumo.questoes ~ ' questoes'),
-      ('Projecao na prova', resumo.projecao_pontos ~ ' pts', 'minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos),
+      ('Projecao na prova',
+       (resumo.projecao_pontos ~ ' pts') if resumo.questoes else 'sem base',
+       ('+/- ' ~ resumo.projecao_margem ~ ' pts · minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos) if resumo.questoes else ('precisa de ' ~ resumo.minimo_questoes ~ ' questoes por disciplina')),
       ('Pendencias', resumo.pendentes, resumo.atrasadas ~ ' atrasadas')] %}
   <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
     <p class="text-xs uppercase tracking-wide text-slate-500">{{ rotulo }}</p>
@@ -66,7 +68,19 @@
               <span class="text-xs text-slate-500">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
             </div>
           </td>
-          <td class="text-right text-slate-300">{{ d.pontos_projetados }}/{{ d.pontos }}</td>
+          <td class="text-right">
+            {% if d.projecao_confiavel %}
+            <span class="text-slate-300">{{ d.pontos_projetados }}</span><span class="text-slate-600">/{{ d.pontos }}</span>
+            <span class="block text-[10px] text-slate-500">+/- {{ d.margem }}</span>
+            {% elif d.questoes %}
+            <span class="text-slate-600" title="Faltam {{ d.questoes_faltando }} questoes para a projecao ter base">
+              sem base
+            </span>
+            <span class="block text-[10px] text-slate-600">faltam {{ d.questoes_faltando }} q</span>
+            {% else %}
+            <span class="text-slate-600">—</span>
+            {% endif %}
+          </td>
         </tr>
         {% endfor %}
       </tbody>
