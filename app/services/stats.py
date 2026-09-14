@@ -3,7 +3,9 @@ from __future__ import annotations
 
 from datetime import date, timedelta
 
-from sqlalchemy import func, select
+from sqlalchemy import Date, func, select
+from sqlalchemy.ext.compiler import compiles
+from sqlalchemy.sql.functions import FunctionElement
 from sqlalchemy.orm import Session
 
 from app.models import (
@@ -17,6 +19,43 @@ from app.models import (
     StatusMeta,
     TipoMeta,
 )
+
+
+def _como_data(valor) -> date | None:
+    """Aceita date (Postgres) ou string ISO (SQLite) e devolve sempre date."""
+    if valor is None or isinstance(valor, date):
+        return valor
+    return date.fromisoformat(str(valor))
+
+
+class _DiaDe(FunctionElement):
+    """Trunca um timestamp para data, compilando diferente em cada banco.
+
+    Nao da para usar um so: `func.date()` nao existe no Postgres, e
+    `CAST(x AS DATE)` nao serve no SQLite, que nao tem tipo DATE — a afinidade
+    cai em NUMERIC e `CAST('2026-09-14 20:00' AS DATE)` devolve **2026**, o
+    numero do ano. Cada dialeto recebe a forma que entende.
+    """
+
+    type = Date()
+    inherit_cache = True
+    name = "dia_de"
+
+
+@compiles(_DiaDe)
+def _dia_padrao(elemento, compilador, **kw):
+    alvo = compilador.process(list(elemento.clauses)[0], **kw)
+    return f"CAST({alvo} AS DATE)"
+
+
+@compiles(_DiaDe, "sqlite")
+def _dia_sqlite(elemento, compilador, **kw):
+    alvo = compilador.process(list(elemento.clauses)[0], **kw)
+    return f"date({alvo})"
+
+
+def _dia(coluna):
+    return _DiaDe(coluna)
 
 
 def _taxas_por_disciplina(db: Session, plano_id: int) -> dict[int, tuple[int, int]]:
@@ -183,7 +222,7 @@ def por_assunto(db: Session, plano: Plano, limite: int = 10) -> list[dict]:
         .join(Meta, Meta.assunto_id == Assunto.id)
         .join(Sessao, Sessao.meta_id == Meta.id)
         .where(Meta.plano_id == plano.id, Sessao.total_questoes > 0)
-        .group_by(Assunto.id)
+        .group_by(Assunto.id, Assunto.nome, Disciplina.nome)
         .having(func.sum(Sessao.total_questoes) > 0)
     ).all()
 
@@ -213,18 +252,21 @@ def por_tipo(db: Session, plano: Plano) -> dict[str, int]:
 
 def serie_diaria(db: Session, plano: Plano, dias: int = 30) -> list[dict]:
     inicio = date.today() - timedelta(days=dias - 1)
-    linhas = dict(
-        db.execute(
-            select(func.date(Sessao.registrada_em), func.sum(Sessao.minutos))
-            .join(Meta, Meta.id == Sessao.meta_id)
-            .where(Meta.plano_id == plano.id, func.date(Sessao.registrada_em) >= inicio)
-            .group_by(func.date(Sessao.registrada_em))
-        ).all()
-    )
+    bruto = db.execute(
+        select(_dia(Sessao.registrada_em), func.sum(Sessao.minutos))
+        .join(Meta, Meta.id == Sessao.meta_id)
+        .where(Meta.plano_id == plano.id, _dia(Sessao.registrada_em) >= inicio)
+        .group_by(_dia(Sessao.registrada_em))
+    ).all()
+
+    # a chave vem como date no Postgres e pode vir como string no SQLite:
+    # normaliza antes de indexar, senao a serie fica toda zerada
+    linhas = {_como_data(d): int(minutos) for d, minutos in bruto if d is not None}
+
     serie = []
     for i in range(dias):
         dia = inicio + timedelta(days=i)
-        serie.append({"dia": dia.isoformat(), "minutos": int(linhas.get(dia.isoformat(), 0))})
+        serie.append({"dia": dia.isoformat(), "minutos": linhas.get(dia, 0)})
     return serie
 
 
@@ -236,9 +278,9 @@ def sequencia(db: Session, plano: Plano, hoje: date | None = None) -> int:
     """
     hoje = hoje or date.today()
     dias = {
-        d if isinstance(d, date) else date.fromisoformat(str(d))
+        _como_data(d)
         for (d,) in db.execute(
-            select(func.distinct(func.date(Sessao.registrada_em)))
+            select(func.distinct(_dia(Sessao.registrada_em)))
             .join(Meta, Meta.id == Sessao.meta_id)
             .where(Meta.plano_id == plano.id)
         ).all()
@@ -260,7 +302,7 @@ def minutos_ultimos_dias(db: Session, plano: Plano, dias: int = 7) -> int:
     total = db.scalar(
         select(func.coalesce(func.sum(Sessao.minutos), 0))
         .join(Meta, Meta.id == Sessao.meta_id)
-        .where(Meta.plano_id == plano.id, func.date(Sessao.registrada_em) >= inicio)
+        .where(Meta.plano_id == plano.id, _dia(Sessao.registrada_em) >= inicio)
     )
     return int(total or 0)
 

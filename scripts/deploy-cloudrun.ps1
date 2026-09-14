@@ -1,0 +1,79 @@
+# Publica o Tutory-Flow no Google Cloud Run.
+#
+# Pre-requisitos (uma vez so):
+#   1. Um banco Postgres no Neon (neon.tech) — plano free, sem cartao.
+#      Copie a connection string, algo como:
+#      postgresql://usuario:senha@ep-xxx.sa-east-1.aws.neon.tech/neondb?sslmode=require
+#   2. Guarde ela em .env.deploy na raiz do projeto (arquivo ja ignorado no git):
+#        TUTORY_DATABASE_URL=postgresql://...
+#        TUTORY_SENHA=sua-senha-do-app
+#   3. Conta de faturamento ligada ao projeto GCP (nao cobra dentro do free tier).
+#
+# Depois:
+#   powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudrun.ps1 -Projeto meu-projeto
+#
+# A regiao padrao e southamerica-east1 (Sao Paulo): menor latencia daqui e o
+# free tier do Cloud Run vale em qualquer regiao.
+
+param(
+    [Parameter(Mandatory = $true)][string]$Projeto,
+    [string]$Regiao = "southamerica-east1",
+    [string]$Servico = "tutory-flow"
+)
+
+$ErrorActionPreference = "Stop"
+$raiz = Split-Path -Parent $PSScriptRoot
+Set-Location $raiz
+
+$envDeploy = Join-Path $raiz ".env.deploy"
+if (-not (Test-Path $envDeploy)) {
+    throw "Crie o .env.deploy com TUTORY_DATABASE_URL e TUTORY_SENHA (veja o cabecalho deste script)."
+}
+
+# le as variaveis sem imprimir os valores na tela
+$vars = @{}
+foreach ($linha in Get-Content $envDeploy) {
+    if ($linha -match '^\s*#' -or $linha -notmatch '=') { continue }
+    $nome, $valor = $linha -split '=', 2
+    $vars[$nome.Trim()] = $valor.Trim()
+}
+
+foreach ($obrigatoria in @("TUTORY_DATABASE_URL", "TUTORY_SENHA")) {
+    if (-not $vars[$obrigatoria]) { throw "$obrigatoria faltando em .env.deploy" }
+}
+
+Write-Host "Projeto : $Projeto" -ForegroundColor Cyan
+Write-Host "Regiao  : $Regiao" -ForegroundColor Cyan
+Write-Host "Servico : $Servico" -ForegroundColor Cyan
+Write-Host ""
+
+& gcloud config set project $Projeto | Out-Null
+
+Write-Host "Habilitando APIs necessarias..." -ForegroundColor DarkGray
+& gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com
+
+# --set-env-vars com '=' dentro da URL precisa de delimitador alternativo (^@^)
+$envArg = "^@^TUTORY_DATABASE_URL=$($vars['TUTORY_DATABASE_URL'])@TUTORY_SENHA=$($vars['TUTORY_SENHA'])@TUTORY_USUARIO=$(if ($vars['TUTORY_USUARIO']) { $vars['TUTORY_USUARIO'] } else { 'idarlan' })@TUTORY_TZ=America/Fortaleza"
+
+Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -ForegroundColor Cyan
+& gcloud run deploy $Servico `
+    --source . `
+    --region $Regiao `
+    --platform managed `
+    --allow-unauthenticated `
+    --port 8080 `
+    --memory 512Mi `
+    --cpu 1 `
+    --min-instances 0 `
+    --max-instances 2 `
+    --set-env-vars $envArg
+
+if ($LASTEXITCODE -ne 0) { throw "deploy falhou" }
+
+$url = (& gcloud run services describe $Servico --region $Regiao --format "value(status.url)")
+Write-Host ""
+Write-Host "No ar: $url" -ForegroundColor Green
+Write-Host "Entre com o usuario e a senha do .env.deploy." -ForegroundColor DarkGray
+Write-Host ""
+Write-Host "min-instances=0: o servico dorme sem uso e nao gasta." -ForegroundColor DarkGray
+Write-Host "A primeira visita depois de um tempo parado leva ~3-5s para acordar." -ForegroundColor DarkGray

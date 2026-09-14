@@ -44,7 +44,7 @@ importados automaticamente e voce cai na tela de criacao de plano.
 .venv/Scripts/python -m pytest -q
 ```
 
-75 testes cobrindo os tres motores (geracao do plano, ciclos de revisao,
+81 testes cobrindo os tres motores (geracao do plano, ciclos de revisao,
 replanejamento) e um smoke de ponta a ponta pela API.
 
 ## Como funciona
@@ -280,6 +280,44 @@ percentuais entre simulados consecutivos.
 A aba **Materiais** lista os assuntos do edital ativo e guarda, para cada um, o link da
 aula/PDF e o da lista de questoes. O que for salvo ali vira botao em **todas as metas
 daquele assunto**, inclusive nas revisoes futuras.
+
+## Publicar na nuvem (Cloud Run + Neon)
+
+O app roda nos dois mundos sem mudar codigo: SQLite em arquivo no uso local,
+Postgres gerenciado na nuvem. Quem decide e `TUTORY_DATABASE_URL` — preenchida, vence
+o `TUTORY_DB_PATH`.
+
+1. Crie um projeto Postgres no [Neon](https://neon.tech) (plano free, sem cartao) e
+   copie a connection string.
+2. Crie `.env.deploy` na raiz (fora do git) com `TUTORY_DATABASE_URL` e `TUTORY_SENHA`.
+3. Leve seus dados para la:
+
+```bash
+.venv/Scripts/python scripts/migrar_para_postgres.py
+```
+
+4. Publique:
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudrun.ps1 -Projeto SEU_PROJETO
+```
+
+O servico sobe com `min-instances=0`: dorme sem uso, nao gasta, e a primeira visita
+depois de um tempo parado leva ~3-5s para acordar. Na nuvem a URL e publica, entao
+`TUTORY_SENHA` deixa de ser opcional — e a unica barreira.
+
+### O que estava preso ao SQLite
+
+- `func.date()` nao existe no Postgres. Mas `CAST(x AS DATE)` tambem nao serve no
+  SQLite, que nao tem tipo DATE: a afinidade cai em NUMERIC e devolve **2026**, o
+  numero do ano. Por isso `stats._DiaDe` compila diferente em cada dialeto.
+- Postgres recusa coluna nao agregada fora do `GROUP BY` quando ela nao depende da
+  chave agrupada — `por_assunto` precisou incluir `Disciplina.nome`.
+- PRAGMA e `check_same_thread` so se aplicam ao SQLite; no Postgres entram
+  `pool_pre_ping` e `pool_recycle`, porque o Neon corta conexoes ociosas.
+
+`tests/test_postgres_compat.py` compila o SQL para os dois dialetos sem precisar de um
+servidor Postgres de pe.
 
 ## Subir junto com o Windows
 

@@ -10,3 +10,6 @@ pyyaml>=6.0.3
 apscheduler>=3.11
 pytest>=8.4
 httpx>=0.28
+
+# Postgres gerenciado (Cloud Run + Neon). Nao usado no modo SQLite local.
+psycopg[binary]>=3.2

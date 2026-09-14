@@ -32,8 +32,23 @@ class Settings(BaseSettings):
     def protegido(self) -> bool:
         return bool(self.senha) and not self.sem_senha
 
+    # Postgres gerenciado (Cloud Run + Neon). Quando preenchida, vence o
+    # db_path: e assim que a mesma imagem roda local em SQLite e na nuvem em
+    # Postgres sem mudar codigo.
+    database_url: str = ""
+
     @property
     def db_url(self) -> str:
+        if self.database_url:
+            url = self.database_url
+            # provedores entregam a URL como postgres:// ou postgresql://;
+            # o SQLAlchemy 2 precisa do driver explicito
+            if url.startswith("postgres://"):
+                url = url.replace("postgres://", "postgresql+psycopg://", 1)
+            elif url.startswith("postgresql://"):
+                url = url.replace("postgresql://", "postgresql+psycopg://", 1)
+            return url
+
         path = Path(self.db_path)
         if not path.is_absolute():
             path = BASE_DIR / path
