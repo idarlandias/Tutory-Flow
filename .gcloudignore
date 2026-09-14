@@ -1,0 +1,26 @@
+# O que NAO vai para o build do Cloud Run.
+# Sem este arquivo o gcloud deriva do .gitignore; explicito e mais previsivel.
+
+.git/
+.gitignore
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# segredos: as variaveis vao pelo --set-env-vars do deploy, nunca na imagem
+.env
+.env.local
+.env.deploy
+
+# banco local: na nuvem quem manda e o Postgres
+data/
+
+# nao servem dentro do container
+scripts/
+tests/
+docs/
+*.md
+.claude/
+docker-compose.yml
