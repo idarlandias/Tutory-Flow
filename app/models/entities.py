@@ -192,6 +192,82 @@ class Sessao(Base):
         return self.acertos / self.total_questoes
 
 
+class TipoRegistro(str, enum.Enum):
+    SIMULADO = "simulado"
+    AVULSO = "avulso"
+
+
+class Registro(Base):
+    """Desempenho que acontece FORA do plano.
+
+    Cobre dois casos com a mesma estrutura: o simulado completo (prova inteira
+    cronometrada, com resultado por disciplina) e a lista avulsa de questoes
+    resolvida no Radar sem estar amarrada a nenhuma meta. Sem isto, questoes
+    respondidas fora das metas simplesmente nao existiam para o painel.
+    """
+
+    __tablename__ = "registros"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(ForeignKey("planos.id", ondelete="CASCADE"))
+    tipo: Mapped[TipoRegistro] = mapped_column(
+        Enum(TipoRegistro), default=TipoRegistro.AVULSO
+    )
+    nome: Mapped[str] = mapped_column(String(160), default="")
+    data: Mapped[date] = mapped_column(Date, default=date.today, index=True)
+    minutos: Mapped[int] = mapped_column(Integer, default=0)
+    observacao: Mapped[str] = mapped_column(Text, default="")
+    criado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+    plano: Mapped[Plano] = relationship()
+    itens: Mapped[list[RegistroItem]] = relationship(
+        back_populates="registro", cascade="all, delete-orphan"
+    )
+
+    @property
+    def acertos(self) -> int:
+        return sum(i.acertos for i in self.itens)
+
+    @property
+    def questoes(self) -> int:
+        return sum(i.total_questoes for i in self.itens)
+
+    @property
+    def taxa(self) -> float | None:
+        return self.acertos / self.questoes if self.questoes else None
+
+    @property
+    def rotulo(self) -> str:
+        if self.nome:
+            return self.nome
+        if self.tipo == TipoRegistro.SIMULADO:
+            return f"Simulado de {self.data.strftime('%d/%m')}"
+        return f"Questoes de {self.data.strftime('%d/%m')}"
+
+
+class RegistroItem(Base):
+    """Resultado de uma disciplina dentro de um registro."""
+
+    __tablename__ = "registro_itens"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    registro_id: Mapped[int] = mapped_column(
+        ForeignKey("registros.id", ondelete="CASCADE")
+    )
+    disciplina_id: Mapped[int] = mapped_column(
+        ForeignKey("disciplinas.id", ondelete="CASCADE")
+    )
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    total_questoes: Mapped[int] = mapped_column(Integer, default=0)
+
+    registro: Mapped[Registro] = relationship(back_populates="itens")
+    disciplina: Mapped[Disciplina] = relationship()
+
+    @property
+    def taxa(self) -> float | None:
+        return self.acertos / self.total_questoes if self.total_questoes else None
+
+
 class LeiSecaTexto(Base):
     __tablename__ = "lei_seca_textos"
 

@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+{% block titulo %}Simulados · Tutory-Flow{% endblock %}
+{% block largura %}max-w-7xl{% endblock %}
+{% block largura_header %}max-w-7xl{% endblock %}
+
+{% block conteudo %}
+<h1 class="mb-1 text-xl font-semibold">Simulados e questoes</h1>
+<p class="mb-5 max-w-3xl text-sm text-slate-400">
+  Tudo que voce resolve fora das metas entra aqui — e conta no painel de desempenho
+  junto com o resto. Simulado completo mede o que mais se parece com a prova;
+  a lista avulsa serve para as questoes soltas do Radar.
+</p>
+
+<div class="grid gap-5 lg:grid-cols-3">
+
+  {# ---------- coluna dos formularios ---------- #}
+  <div class="space-y-4">
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4"
+             x-data="{ aberto: false }">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">
+        Lista avulsa
+      </h2>
+      <p class="mb-3 text-[11px] text-slate-500">
+        Resolveu questoes soltas de uma disciplina.
+      </p>
+
+      <form method="post" action="/registros/avulso" class="space-y-2">
+        <select name="disciplina_id" required
+                class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm">
+          {% for d in disciplinas %}
+          <option value="{{ d.id }}">{{ d.nome }}</option>
+          {% endfor %}
+        </select>
+
+        <div class="flex gap-2">
+          <label class="flex-1 text-xs text-slate-400">
+            Acertos
+            <input type="number" name="acertos" min="0" value="0" required
+                   class="mt-0.5 w-full rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
+          </label>
+          <label class="flex-1 text-xs text-slate-400">
+            Total
+            <input type="number" name="total_questoes" min="1" required
+                   class="mt-0.5 w-full rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
+          </label>
+          <label class="flex-1 text-xs text-slate-400">
+            Minutos
+            <input type="number" name="minutos" min="0" value="0"
+                   class="mt-0.5 w-full rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
+          </label>
+        </div>
+
+        <input type="date" name="data" value="{{ hoje }}"
+               class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm text-slate-100">
+
+        <button class="w-full rounded bg-sky-600 px-3 py-1.5 text-sm font-medium hover:bg-sky-500">
+          Registrar questoes
+        </button>
+      </form>
+    </section>
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">
+        Simulado completo
+      </h2>
+      <p class="mb-3 text-[11px] text-slate-500">
+        Preencha so as disciplinas que caíram — as vazias ficam de fora.
+      </p>
+
+      <form method="post" action="/registros/simulado" class="space-y-2">
+        <input type="text" name="nome" placeholder="Nome do simulado"
+               class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm text-slate-100 placeholder:text-slate-600">
+
+        <div class="flex gap-2">
+          <input type="date" name="data" value="{{ hoje }}"
+                 class="flex-1 rounded bg-slate-800 px-2 py-1.5 text-sm text-slate-100">
+          <label class="w-24 text-xs text-slate-400">
+            <input type="number" name="minutos" min="0" placeholder="min"
+                   class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm text-slate-100 placeholder:text-slate-600">
+          </label>
+        </div>
+
+        <div class="max-h-72 space-y-1 overflow-y-auto pr-1">
+          {% for d in disciplinas %}
+          <div class="flex items-center gap-2">
+            <span class="w-32 truncate text-xs" title="{{ d.nome }}">
+              <span class="mr-1 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
+              {{ d.nome }}
+            </span>
+            <input type="number" name="acertos_{{ d.id }}" min="0" placeholder="ac"
+                   class="w-14 rounded bg-slate-800 px-1.5 py-1 text-xs text-slate-100 placeholder:text-slate-600">
+            <span class="text-xs text-slate-600">/</span>
+            <input type="number" name="total_{{ d.id }}" min="0" placeholder="{{ d.questoes }}"
+                   class="w-14 rounded bg-slate-800 px-1.5 py-1 text-xs text-slate-100 placeholder:text-slate-600">
+          </div>
+          {% endfor %}
+        </div>
+
+        <button class="w-full rounded bg-emerald-600 px-3 py-1.5 text-sm font-medium hover:bg-emerald-500">
+          Registrar simulado
+        </button>
+      </form>
+    </section>
+  </div>
+
+  {# ---------- historico ---------- #}
+  <div class="lg:col-span-2">
+    {% if simulados %}
+    <section class="mb-4 rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
+        Evolucao nos simulados
+      </h2>
+      <div class="flex flex-wrap gap-3">
+        {% for s in simulados[:6] | reverse %}
+        <div class="min-w-[7rem] flex-1 rounded-lg border border-slate-800 p-2">
+          <p class="truncate text-[11px] text-slate-500" title="{{ s.rotulo }}">{{ s.rotulo }}</p>
+          <p class="text-lg font-semibold {% if s.taxa and s.taxa >= 0.6 %}text-emerald-400{% elif s.taxa %}text-amber-400{% endif %}">
+            {{ s.taxa | pct }}
+          </p>
+          <p class="text-[11px] text-slate-500">
+            {{ s.acertos }}/{{ s.questoes }}
+            {% if variacoes.get(s.id) is not none %}
+            <span class="{% if variacoes[s.id] >= 0 %}text-emerald-400{% else %}text-amber-400{% endif %}">
+              {{ '+' if variacoes[s.id] >= 0 else '' }}{{ variacoes[s.id] | round(1) }} pp
+            </span>
+            {% endif %}
+          </p>
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endif %}
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
+        Historico
+      </h2>
+
+      {% if registros %}
+      <div class="space-y-2">
+        {% for r in registros %}
+        <div class="rounded-lg border border-slate-800 p-3">
+          <div class="flex flex-wrap items-baseline gap-2">
+            <span class="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] uppercase tracking-wide text-slate-400">
+              {{ 'simulado' if r.tipo.value == 'simulado' else 'avulsa' }}
+            </span>
+            <span class="font-medium">{{ r.rotulo }}</span>
+            <span class="text-xs text-slate-500">{{ r.data.strftime('%d/%m/%Y') }}</span>
+            {% if r.minutos %}<span class="text-xs text-slate-500">· {{ r.minutos | hm }}</span>{% endif %}
+
+            <span class="ml-auto text-sm {% if r.taxa and r.taxa >= 0.6 %}text-emerald-400{% elif r.taxa %}text-amber-400{% endif %}">
+              {{ r.acertos }}/{{ r.questoes }} ({{ r.taxa | pct }})
+            </span>
+
+            <form method="post" action="/registros/{{ r.id }}/excluir"
+                  onsubmit="return confirm('Excluir este registro?')">
+              <button class="text-xs text-slate-600 hover:text-red-400">excluir</button>
+            </form>
+          </div>
+
+          {% if r.itens | length > 1 %}
+          <div class="mt-2 flex flex-wrap gap-x-4 gap-y-1 border-t border-slate-800 pt-2">
+            {% for i in r.itens %}
+            <span class="text-xs">
+              <span class="mr-1 inline-block h-1.5 w-1.5 rounded-full align-middle" style="background: {{ i.disciplina.cor }}"></span>
+              <span class="text-slate-400">{{ i.disciplina.nome }}</span>
+              <span class="{% if i.taxa and i.taxa < 0.6 %}text-amber-400{% else %}text-slate-300{% endif %}">
+                {{ i.acertos }}/{{ i.total_questoes }}
+              </span>
+            </span>
+            {% endfor %}
+          </div>
+          {% endif %}
+        </div>
+        {% endfor %}
+      </div>
+      {% else %}
+      <p class="rounded-lg border border-dashed border-slate-800 p-6 text-center text-sm text-slate-500">
+        Nenhum registro ainda. Comece pela lista avulsa ao lado.
+      </p>
+      {% endif %}
+    </section>
+  </div>
+</div>
+{% endblock %}

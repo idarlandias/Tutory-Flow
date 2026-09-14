@@ -6,12 +6,33 @@ from datetime import date, timedelta
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models import Assunto, Disciplina, Meta, Plano, Sessao, StatusMeta, TipoMeta
+from app.models import (
+    Assunto,
+    Disciplina,
+    Meta,
+    Plano,
+    Registro,
+    RegistroItem,
+    Sessao,
+    StatusMeta,
+    TipoMeta,
+)
 
 
 def _taxas_por_disciplina(db: Session, plano_id: int) -> dict[int, tuple[int, int]]:
-    """(acertos, total_questoes) por disciplina."""
-    linhas = db.execute(
+    """(acertos, total_questoes) por disciplina, de TODAS as fontes.
+
+    Soma o que veio das metas do plano com o que foi registrado fora delas
+    (simulados e listas avulsas). Contar so as metas deixava de fora justamente
+    o simulado, que e a medida mais parecida com a prova.
+    """
+    totais: dict[int, tuple[int, int]] = {}
+
+    def acumula(disciplina_id: int, acertos: int, questoes: int) -> None:
+        a, q = totais.get(disciplina_id, (0, 0))
+        totais[disciplina_id] = (a + acertos, q + questoes)
+
+    das_metas = db.execute(
         select(
             Disciplina.id,
             func.coalesce(func.sum(Sessao.acertos), 0),
@@ -23,7 +44,23 @@ def _taxas_por_disciplina(db: Session, plano_id: int) -> dict[int, tuple[int, in
         .where(Meta.plano_id == plano_id)
         .group_by(Disciplina.id)
     ).all()
-    return {row[0]: (int(row[1]), int(row[2])) for row in linhas}
+    for did, acertos, questoes in das_metas:
+        acumula(did, int(acertos), int(questoes))
+
+    dos_registros = db.execute(
+        select(
+            RegistroItem.disciplina_id,
+            func.coalesce(func.sum(RegistroItem.acertos), 0),
+            func.coalesce(func.sum(RegistroItem.total_questoes), 0),
+        )
+        .join(Registro, Registro.id == RegistroItem.registro_id)
+        .where(Registro.plano_id == plano_id)
+        .group_by(RegistroItem.disciplina_id)
+    ).all()
+    for did, acertos, questoes in dos_registros:
+        acumula(did, int(acertos), int(questoes))
+
+    return totais
 
 
 def _minutos_por_disciplina(db: Session, plano_id: int) -> dict[int, int]:
@@ -279,23 +316,18 @@ def resumo(db: Session, plano: Plano) -> dict:
             .where(Meta.plano_id == plano.id)
         )
         or 0
-    )
-    acertos = int(
+    ) + int(
         db.scalar(
-            select(func.coalesce(func.sum(Sessao.acertos), 0))
-            .join(Meta, Meta.id == Sessao.meta_id)
-            .where(Meta.plano_id == plano.id)
+            select(func.coalesce(func.sum(Registro.minutos), 0)).where(
+                Registro.plano_id == plano.id
+            )
         )
         or 0
     )
-    questoes = int(
-        db.scalar(
-            select(func.coalesce(func.sum(Sessao.total_questoes), 0))
-            .join(Meta, Meta.id == Sessao.meta_id)
-            .where(Meta.plano_id == plano.id)
-        )
-        or 0
-    )
+    # acertos e questoes vem das metas E dos registros avulsos/simulados
+    totais = _taxas_por_disciplina(db, plano.id)
+    acertos = sum(a for a, _ in totais.values())
+    questoes = sum(q for _, q in totais.values())
     concluidas = int(
         db.scalar(
             select(func.count(Meta.id)).where(

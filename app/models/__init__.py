@@ -5,9 +5,12 @@ from app.models.entities import (
     LeiSecaTexto,
     Meta,
     Plano,
+    Registro,
+    RegistroItem,
     Sessao,
     StatusMeta,
     TipoMeta,
+    TipoRegistro,
 )
 
 __all__ = [
@@ -17,7 +20,10 @@ __all__ = [
     "LeiSecaTexto",
     "Meta",
     "Plano",
+    "Registro",
+    "RegistroItem",
     "Sessao",
     "StatusMeta",
     "TipoMeta",
+    "TipoRegistro",
 ]
