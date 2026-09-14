@@ -1,0 +1,316 @@
+"""Painel de desempenho: taxas de acerto, cobertura do edital e evolucao."""
+from __future__ import annotations
+
+from datetime import date, timedelta
+
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from app.models import Assunto, Disciplina, Meta, Plano, Sessao, StatusMeta, TipoMeta
+
+
+def _taxas_por_disciplina(db: Session, plano_id: int) -> dict[int, tuple[int, int]]:
+    """(acertos, total_questoes) por disciplina."""
+    linhas = db.execute(
+        select(
+            Disciplina.id,
+            func.coalesce(func.sum(Sessao.acertos), 0),
+            func.coalesce(func.sum(Sessao.total_questoes), 0),
+        )
+        .join(Assunto, Assunto.disciplina_id == Disciplina.id)
+        .join(Meta, Meta.assunto_id == Assunto.id)
+        .join(Sessao, Sessao.meta_id == Meta.id)
+        .where(Meta.plano_id == plano_id)
+        .group_by(Disciplina.id)
+    ).all()
+    return {row[0]: (int(row[1]), int(row[2])) for row in linhas}
+
+
+def _minutos_por_disciplina(db: Session, plano_id: int) -> dict[int, int]:
+    linhas = db.execute(
+        select(Disciplina.id, func.coalesce(func.sum(Sessao.minutos), 0))
+        .join(Assunto, Assunto.disciplina_id == Disciplina.id)
+        .join(Meta, Meta.assunto_id == Assunto.id)
+        .join(Sessao, Sessao.meta_id == Meta.id)
+        .where(Meta.plano_id == plano_id)
+        .group_by(Disciplina.id)
+    ).all()
+    return {row[0]: int(row[1]) for row in linhas}
+
+
+def _cobertura(db: Session, plano_id: int) -> dict[int, tuple[int, int]]:
+    """(assuntos com teoria concluida, total de assuntos) por disciplina."""
+    totais = dict(
+        db.execute(
+            select(Disciplina.id, func.count(Assunto.id))
+            .join(Assunto, Assunto.disciplina_id == Disciplina.id)
+            .group_by(Disciplina.id)
+        ).all()
+    )
+    feitos = dict(
+        db.execute(
+            select(Disciplina.id, func.count(func.distinct(Assunto.id)))
+            .join(Assunto, Assunto.disciplina_id == Disciplina.id)
+            .join(Meta, Meta.assunto_id == Assunto.id)
+            .where(
+                Meta.plano_id == plano_id,
+                Meta.tipo == TipoMeta.TEORIA,
+                Meta.status == StatusMeta.CONCLUIDA,
+            )
+            .group_by(Disciplina.id)
+        ).all()
+    )
+    return {did: (int(feitos.get(did, 0)), int(total)) for did, total in totais.items()}
+
+
+def por_disciplina(db: Session, plano: Plano) -> list[dict]:
+    taxas = _taxas_por_disciplina(db, plano.id)
+    minutos = _minutos_por_disciplina(db, plano.id)
+    cobertura = _cobertura(db, plano.id)
+
+    resultado = []
+    for disc in plano.edital.disciplinas:
+        acertos, total = taxas.get(disc.id, (0, 0))
+        feitos, qtd_assuntos = cobertura.get(disc.id, (0, 0))
+        taxa = acertos / total if total else None
+        pct_cobertura = feitos / qtd_assuntos if qtd_assuntos else 0.0
+        resultado.append(
+            {
+                "id": disc.id,
+                "nome": disc.nome,
+                "peso": disc.peso,
+                "pontos": disc.pontos,
+                "cor": disc.cor,
+                "acertos": acertos,
+                "questoes": total,
+                "taxa": taxa,
+                "minutos": minutos.get(disc.id, 0),
+                "assuntos_feitos": feitos,
+                "assuntos_total": qtd_assuntos,
+                "cobertura": pct_cobertura,
+                # pontos que o desempenho atual projeta nessa disciplina
+                "pontos_projetados": round(disc.pontos * taxa, 1) if taxa else 0.0,
+            }
+        )
+    return resultado
+
+
+def por_assunto(db: Session, plano: Plano, limite: int = 10) -> list[dict]:
+    """Assuntos com pior taxa de acerto — a fila de socorro."""
+    linhas = db.execute(
+        select(
+            Assunto.nome,
+            Disciplina.nome,
+            func.sum(Sessao.acertos),
+            func.sum(Sessao.total_questoes),
+        )
+        .join(Disciplina, Disciplina.id == Assunto.disciplina_id)
+        .join(Meta, Meta.assunto_id == Assunto.id)
+        .join(Sessao, Sessao.meta_id == Meta.id)
+        .where(Meta.plano_id == plano.id, Sessao.total_questoes > 0)
+        .group_by(Assunto.id)
+        .having(func.sum(Sessao.total_questoes) > 0)
+    ).all()
+
+    dados = [
+        {
+            "assunto": nome,
+            "disciplina": disc,
+            "acertos": int(ac),
+            "questoes": int(tot),
+            "taxa": int(ac) / int(tot),
+        }
+        for nome, disc, ac, tot in linhas
+    ]
+    dados.sort(key=lambda d: d["taxa"])
+    return dados[:limite]
+
+
+def por_tipo(db: Session, plano: Plano) -> dict[str, int]:
+    linhas = db.execute(
+        select(Meta.tipo, func.coalesce(func.sum(Sessao.minutos), 0))
+        .join(Sessao, Sessao.meta_id == Meta.id)
+        .where(Meta.plano_id == plano.id)
+        .group_by(Meta.tipo)
+    ).all()
+    return {tipo.value: int(minutos) for tipo, minutos in linhas}
+
+
+def serie_diaria(db: Session, plano: Plano, dias: int = 30) -> list[dict]:
+    inicio = date.today() - timedelta(days=dias - 1)
+    linhas = dict(
+        db.execute(
+            select(func.date(Sessao.registrada_em), func.sum(Sessao.minutos))
+            .join(Meta, Meta.id == Sessao.meta_id)
+            .where(Meta.plano_id == plano.id, func.date(Sessao.registrada_em) >= inicio)
+            .group_by(func.date(Sessao.registrada_em))
+        ).all()
+    )
+    serie = []
+    for i in range(dias):
+        dia = inicio + timedelta(days=i)
+        serie.append({"dia": dia.isoformat(), "minutos": int(linhas.get(dia.isoformat(), 0))})
+    return serie
+
+
+def sequencia(db: Session, plano: Plano, hoje: date | None = None) -> int:
+    """Dias seguidos com pelo menos uma meta concluida.
+
+    Conta para tras a partir de hoje. Nao ter estudado ainda HOJE nao quebra a
+    sequencia — o dia ainda nao acabou —, mas ontem sem nada quebra.
+    """
+    hoje = hoje or date.today()
+    dias = {
+        d if isinstance(d, date) else date.fromisoformat(str(d))
+        for (d,) in db.execute(
+            select(func.distinct(func.date(Sessao.registrada_em)))
+            .join(Meta, Meta.id == Sessao.meta_id)
+            .where(Meta.plano_id == plano.id)
+        ).all()
+        if d
+    }
+    if not dias:
+        return 0
+
+    total = 0
+    cursor = hoje if hoje in dias else hoje - timedelta(days=1)
+    while cursor in dias:
+        total += 1
+        cursor -= timedelta(days=1)
+    return total
+
+
+def minutos_ultimos_dias(db: Session, plano: Plano, dias: int = 7) -> int:
+    inicio = date.today() - timedelta(days=dias - 1)
+    total = db.scalar(
+        select(func.coalesce(func.sum(Sessao.minutos), 0))
+        .join(Meta, Meta.id == Sessao.meta_id)
+        .where(Meta.plano_id == plano.id, func.date(Sessao.registrada_em) >= inicio)
+    )
+    return int(total or 0)
+
+
+def proximos_dias(db: Session, plano: Plano, quantos: int = 4) -> list[dict]:
+    """Carga dos proximos dias com meta agendada — o que vem pela frente."""
+    amanha = date.today() + timedelta(days=1)
+    linhas = db.execute(
+        select(Meta.data, func.count(Meta.id), func.coalesce(func.sum(Meta.minutos), 0))
+        .where(
+            Meta.plano_id == plano.id,
+            Meta.data >= amanha,
+            Meta.status == StatusMeta.PENDENTE,
+        )
+        .group_by(Meta.data)
+        .order_by(Meta.data)
+        .limit(quantos)
+    ).all()
+
+    return [
+        {
+            "dia": d if isinstance(d, date) else date.fromisoformat(str(d)),
+            "metas": int(qtd),
+            "minutos": int(mins),
+        }
+        for d, qtd, mins in linhas
+    ]
+
+
+def pontos_em_risco(db: Session, plano: Plano, quantos: int = 4) -> list[dict]:
+    """Disciplinas onde ha mais pontos ainda nao convertidos.
+
+    Prioriza pelo que a prova paga (pontos x quanto falta cobrir), nao pela
+    taxa de acerto: uma disciplina de 40 pontos zerada importa mais que uma
+    de 5 pontos com desempenho ruim.
+    """
+    dados = []
+    for disc in por_disciplina(db, plano):
+        risco = disc["pontos"] * (1 - disc["cobertura"])
+        if risco <= 0:
+            continue
+        dados.append({**disc, "risco": round(risco, 1)})
+
+    dados.sort(key=lambda d: d["risco"], reverse=True)
+    return dados[:quantos]
+
+
+def resumo(db: Session, plano: Plano) -> dict:
+    minutos_totais = int(
+        db.scalar(
+            select(func.coalesce(func.sum(Sessao.minutos), 0))
+            .join(Meta, Meta.id == Sessao.meta_id)
+            .where(Meta.plano_id == plano.id)
+        )
+        or 0
+    )
+    acertos = int(
+        db.scalar(
+            select(func.coalesce(func.sum(Sessao.acertos), 0))
+            .join(Meta, Meta.id == Sessao.meta_id)
+            .where(Meta.plano_id == plano.id)
+        )
+        or 0
+    )
+    questoes = int(
+        db.scalar(
+            select(func.coalesce(func.sum(Sessao.total_questoes), 0))
+            .join(Meta, Meta.id == Sessao.meta_id)
+            .where(Meta.plano_id == plano.id)
+        )
+        or 0
+    )
+    concluidas = int(
+        db.scalar(
+            select(func.count(Meta.id)).where(
+                Meta.plano_id == plano.id, Meta.status == StatusMeta.CONCLUIDA
+            )
+        )
+        or 0
+    )
+    pendentes = int(
+        db.scalar(
+            select(func.count(Meta.id)).where(
+                Meta.plano_id == plano.id, Meta.status == StatusMeta.PENDENTE
+            )
+        )
+        or 0
+    )
+    atrasadas = int(
+        db.scalar(
+            select(func.count(Meta.id)).where(
+                Meta.plano_id == plano.id,
+                Meta.status == StatusMeta.PENDENTE,
+                Meta.data < date.today(),
+            )
+        )
+        or 0
+    )
+
+    discs = por_disciplina(db, plano)
+    projecao = round(sum(d["pontos_projetados"] for d in discs), 1)
+    prova = plano.edital.data_prova if plano.edital else None
+
+    # cobertura geral ponderada pelos pontos: cobrir uma disciplina de 40
+    # pontos vale mais que cobrir uma de 5
+    pontos_totais = sum(d["pontos"] for d in discs)
+    cobertura_geral = (
+        sum(d["pontos"] * d["cobertura"] for d in discs) / pontos_totais
+        if pontos_totais
+        else 0.0
+    )
+
+    return {
+        "cobertura_geral": cobertura_geral,
+        "sequencia": sequencia(db, plano),
+        "minutos_semana": minutos_ultimos_dias(db, plano, 7),
+        "horas": round(minutos_totais / 60, 1),
+        "acertos": acertos,
+        "questoes": questoes,
+        "taxa_geral": acertos / questoes if questoes else None,
+        "concluidas": concluidas,
+        "pendentes": pendentes,
+        "atrasadas": atrasadas,
+        "dias_para_prova": (prova - date.today()).days if prova else None,
+        "projecao_pontos": projecao,
+        "nota_minima": plano.edital.nota_minima if plano.edital else 0,
+        "total_pontos": plano.edital.total_pontos if plano.edital else 0,
+    }

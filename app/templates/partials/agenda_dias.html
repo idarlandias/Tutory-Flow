@@ -1,0 +1,52 @@
+{# Os sete dias da semana. Fragmento proprio porque o arrastar-e-soltar
+   recarrega este bloco inteiro apos cada movimento — assim as cargas do dia,
+   o alerta de estouro e os contadores voltam certos sem reload da pagina. #}
+<div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7">
+  {% for dia in dias %}
+  {% set metas = por_dia[dia] %}
+  {% set carga = metas | sum(attribute='minutos') %}
+  {% set capacidade = plano.capacidade[dia.weekday()] %}
+  {% set feito = metas | selectattr('status.value', 'equalto', 'concluida') | list | length %}
+
+  <div class="flex min-h-[15rem] flex-col rounded-xl border p-3
+              {% if dia == hoje %}border-sky-600 bg-sky-950/20{% else %}border-slate-800 bg-slate-900/40{% endif %}">
+
+    <div class="mb-2 flex items-baseline justify-between gap-1">
+      <a href="/?dia={{ dia }}" class="text-sm font-medium hover:text-sky-400">
+        {{ DIAS_PT[dia.weekday()][:3] }}
+        <span class="text-slate-500">{{ dia.strftime('%d/%m') }}</span>
+      </a>
+      <span class="shrink-0 text-[11px] {% if carga > capacidade %}text-amber-400{% else %}text-slate-500{% endif %}"
+            title="{{ carga }} min agendados / {{ capacidade }} min disponiveis">
+        {{ carga | hm }}{% if carga > capacidade %} !{% endif %}
+      </span>
+    </div>
+
+    {# o container inteiro e area de soltura, inclusive quando o dia esta vazio #}
+    <div class="coluna-dia flex-1 space-y-1" data-dia="{{ dia }}">
+      {% for meta in metas %}
+      {% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
+      {% set travada = meta.status.value in ('concluida', 'pulada') %}
+      <div class="bloco-meta rounded px-2 py-1 text-xs
+                  {% if travada %}bloco-travado opacity-50{% else %}cursor-grab active:cursor-grabbing{% endif %}"
+           data-meta-id="{{ meta.id }}"
+           style="background: {{ cor }}22; border-left: 3px solid {{ cor }}"
+           title="{{ meta.rotulo }} — {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}{% if travada %} (concluida, nao se move){% endif %}">
+        <span class="flex items-baseline gap-1">
+          <span class="truncate {% if travada %}line-through{% endif %}">{{ meta.rotulo }}</span>
+          <span class="ml-auto shrink-0 text-slate-400">{{ meta.minutos }}'</span>
+        </span>
+      </div>
+      {% else %}
+      <p class="pt-1 text-xs text-slate-600">livre</p>
+      {% endfor %}
+    </div>
+
+    {% if metas %}
+    <p class="mt-2 border-t border-slate-800 pt-1.5 text-[11px] text-slate-500">
+      {{ feito }}/{{ metas | length }} concluidas
+    </p>
+    {% endif %}
+  </div>
+  {% endfor %}
+</div>

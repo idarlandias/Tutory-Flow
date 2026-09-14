@@ -1,0 +1,12 @@
+# Versoes minimas — o ambiente local roda Python 3.14, que exige wheels recentes.
+fastapi>=0.119
+uvicorn[standard]>=0.38
+sqlalchemy>=2.0.44
+pydantic>=2.12
+pydantic-settings>=2.13
+jinja2>=3.1.5
+python-multipart>=0.0.20
+pyyaml>=6.0.3
+apscheduler>=3.11
+pytest>=8.4
+httpx>=0.28

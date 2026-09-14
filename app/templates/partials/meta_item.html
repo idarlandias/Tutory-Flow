@@ -1,0 +1,113 @@
+{# Um bloco de estudo: cronometro, link do material e registro de acertos. #}
+{% set concluida = meta.status.value == 'concluida' %}
+{% set pulada = meta.status.value == 'pulada' %}
+{% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
+<div class="meta-item rounded-lg border border-slate-800 bg-slate-900/60 p-3 mb-2
+            {% if concluida %}opacity-60{% endif %}"
+     x-data="cronometro({{ meta.minutos }}, {{ meta.id }})">
+
+  <div class="flex items-start gap-3">
+    <span class="mt-1 h-3 w-3 shrink-0 rounded-full" style="background: {{ cor }}"></span>
+
+    <div class="flex-1 min-w-0">
+      <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400">
+        <span class="rounded bg-slate-800 px-1.5 py-0.5 uppercase tracking-wide">
+          {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}
+        </span>
+        {% if meta.assunto %}
+        <span class="truncate">{{ meta.assunto.disciplina.nome }}</span>
+        {% endif %}
+        <span>· {{ meta.minutos | hm }}</span>
+        {% if meta.atrasada %}
+        <span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-amber-400">atrasada {{ meta.data.strftime('%d/%m') }}</span>
+        {% endif %}
+      </div>
+
+      <p class="mt-1 font-medium {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
+
+      {% if meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url) %}
+      <div class="mt-1 flex gap-3 text-xs">
+        {% if meta.assunto.material_url %}
+        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.material_url }}" target="_blank" rel="noopener">Aula / PDF</a>
+        {% endif %}
+        {% if meta.assunto.questoes_url %}
+        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.questoes_url }}" target="_blank" rel="noopener">Questoes</a>
+        {% endif %}
+      </div>
+      {% endif %}
+
+      {% if concluida and meta.sessoes %}
+      {% set s = meta.sessoes[-1] %}
+      <p class="mt-1 text-xs text-emerald-400">
+        {{ s.minutos | hm }} registrados
+        {% if s.total_questoes %} · {{ s.acertos }}/{{ s.total_questoes }} ({{ s.taxa | pct }}){% endif %}
+        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisoes agendadas{% endif %}
+      </p>
+      {% endif %}
+    </div>
+
+    <div class="flex shrink-0 flex-col items-end gap-1">
+      {% if concluida or pulada %}
+        <button class="text-xs text-slate-400 hover:text-slate-200"
+                hx-post="/metas/{{ meta.id }}/reabrir"
+                hx-target="closest .meta-item" hx-swap="outerHTML">
+          reabrir
+        </button>
+      {% else %}
+        <span class="font-mono text-sm tabular-nums"
+              x-bind:class="restaurado ? 'text-amber-400' : ''"
+              x-text="formatado()"></span>
+        <div class="flex flex-wrap items-center justify-end gap-1">
+          <button class="rounded bg-slate-800 px-2 py-0.5 text-xs hover:bg-slate-700"
+                  x-on:click="alternar()"
+                  x-text="rodando ? 'pausar' : (segundos ? 'retomar' : 'iniciar')"></button>
+          <button class="rounded bg-slate-800 px-2 py-0.5 text-xs text-slate-400 hover:bg-slate-700"
+                  x-show="segundos > 0 && !rodando" x-cloak
+                  x-on:click="zerar()" title="zerar o cronometro">zerar</button>
+          <button class="rounded bg-sky-600 px-2 py-0.5 text-xs hover:bg-sky-500"
+                  x-on:click="abrirForm = !abrirForm">concluir</button>
+        </div>
+        <span class="text-[10px] text-amber-400" x-show="restaurado" x-cloak>
+          tempo retomado
+        </span>
+      {% endif %}
+    </div>
+  </div>
+
+  {% if not concluida and not pulada %}
+  <form class="mt-3 flex flex-wrap items-end gap-2 border-t border-slate-800 pt-3"
+        x-show="abrirForm" x-cloak
+        hx-post="/metas/{{ meta.id }}/concluir"
+        hx-target="closest .meta-item" hx-swap="outerHTML">
+
+    <label class="text-xs text-slate-400">
+      Minutos
+      <input type="number" name="minutos" min="0" class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100"
+             x-model="minutosGastos">
+    </label>
+
+    {% if meta.tipo.value in ('exercicio', 'revisao') %}
+    <label class="text-xs text-slate-400">
+      Acertos
+      <input type="number" name="acertos" min="0" value="0"
+             class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
+    </label>
+    <label class="text-xs text-slate-400">
+      Total
+      <input type="number" name="total_questoes" min="0" value="0"
+             class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
+    </label>
+    {% else %}
+    <input type="hidden" name="acertos" value="0">
+    <input type="hidden" name="total_questoes" value="0">
+    {% endif %}
+
+    <button class="rounded bg-emerald-600 px-3 py-1.5 text-sm font-medium hover:bg-emerald-500">
+      Registrar
+    </button>
+    <button type="button" class="text-xs text-slate-500 hover:text-slate-300"
+            hx-post="/metas/{{ meta.id }}/pular"
+            hx-target="closest .meta-item" hx-swap="outerHTML">pular</button>
+  </form>
+  {% endif %}
+</div>

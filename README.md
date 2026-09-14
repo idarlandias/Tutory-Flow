@@ -1,0 +1,306 @@
+# Tutory-Flow
+
+Organizador pessoal de estudos para concursos: gera um plano a partir do edital e do
+tempo que voce realmente tem, entrega metas diarias com cronometro, registra acertos,
+agenda ciclos de revisao e reorganiza a semana com um clique quando voce atrasa.
+
+Uso pessoal, single-user, roda local. Sem login, sem assinatura, sem nuvem.
+
+## Stack
+
+| Camada | Tecnologia |
+|---|---|
+| Back-end | FastAPI + SQLAlchemy 2 |
+| Banco | SQLite (`data/tutory.db`) |
+| Front | Jinja2 + HTMX + Alpine.js + Tailwind (CDN) — sem build step |
+| Graficos | Chart.js |
+| Agendador | APScheduler (lembrete diario de lei seca) |
+| Deploy | Docker Compose, porta 8600 |
+
+## Rodando
+
+### Local (venv)
+
+```bash
+python -m venv .venv && .venv/Scripts/pip install -r requirements.txt
+```
+
+```bash
+cp .env.example .env && .venv/Scripts/python -m uvicorn app.main:app --reload --port 8600
+```
+
+### Docker
+
+```bash
+cp .env.example .env && docker compose up -d
+```
+
+Abra <http://localhost:8600>. Na primeira execucao os editais em `seeds/*.yaml` sao
+importados automaticamente e voce cai na tela de criacao de plano.
+
+## Testes
+
+```bash
+.venv/Scripts/python -m pytest -q
+```
+
+54 testes cobrindo os tres motores (geracao do plano, ciclos de revisao,
+replanejamento) e um smoke de ponta a ponta pela API.
+
+## Como funciona
+
+### 1. Geracao do plano (`app/services/planner.py`)
+
+Cada assunto vira blocos de teoria de ate 60 min + um bloco de exercicio de 45 min.
+As disciplinas sao intercaladas pela regra do menor custo acumulado (`consumo / peso`):
+uma disciplina peso 2 aparece com o dobro da frequencia de uma peso 1, sem virar um
+bloco macico da mesma materia. Os blocos entao sao encaixados dia a dia respeitando os
+minutos disponiveis em cada dia da semana, ate a data da prova.
+
+Se o edital nao tiver data de prova futura, o plano usa um horizonte de 180 dias e a
+tela Hoje avisa que a data precisa ser atualizada no YAML.
+
+### 2. Ciclos de revisao (`app/services/revisao.py`)
+
+Ao concluir uma meta de teoria ou exercicio, tres revisoes sao agendadas. O intervalo
+se adapta ao que voce registrou:
+
+| Taxa de acerto | Intervalos |
+|---|---|
+| < 60% | D+1, D+4, D+12 |
+| 60–85% ou sem questoes | D+1, D+7, D+30 |
+| >= 85% | D+2, D+10, D+40 |
+
+A revisao procura o primeiro dia com folga numa janela de 7 dias; se nao houver, cai
+no dia alvo mesmo assim e a agenda marca o dia em amarelo (acima da capacidade).
+
+### 3. Replanejamento (`app/services/scheduler.py`)
+
+O botao **Replanejar** pega todas as metas pendentes (atrasadas e futuras), preserva a
+ordem pedagogica e redistribui a partir de hoje respeitando a capacidade diaria. Metas
+ja concluidas nunca sao movidas. Se sobrar coisa que nao cabe ate a prova, o aviso diz
+quantas — sinal de reduzir escopo ou aumentar as horas.
+
+### 4. Cronometro persistente (`app/static/app.js`)
+
+O tempo decorrido vai para o `localStorage` a cada segundo, entao fechar a aba (ou o
+Android matar a pagina em segundo plano) nao perde a contagem. Ao reabrir, o cronometro
+volta **pausado** no tempo em que parou, marcado como "tempo retomado" — contar as horas
+em que a aba esteve fechada daria numeros absurdos. Contagens com mais de 24h sao
+descartadas, e concluir ou pular a meta limpa a chave.
+
+### 5. Painel da tela Hoje (`app/services/stats.py`)
+
+A faixa de KPIs traz seis numeros: minutos de hoje, sequencia de dias seguidos
+estudando, carga da semana contra a meta configurada, taxa de acerto, cobertura do
+edital ponderada por pontos e a projecao (ou a contagem regressiva, quando ha data de
+prova). A coluna lateral mostra a carga dos proximos dias e **Pontos a conquistar** —
+disciplinas ordenadas por `pontos x (1 - cobertura)`, ou seja, onde a prova mais paga e
+voce ainda nao estudou. Uma disciplina de 40 pontos zerada aparece antes de uma de 5
+pontos com desempenho ruim.
+
+A faixa se recarrega sozinha a cada meta concluida: a resposta do `POST /metas/{id}/...`
+traz o cabecalho `HX-Trigger: metaConcluida` e o bloco escuta esse evento. O gatilho fica
+no servidor de proposito — um `hx-on` no formulario e destruido pelo swap antes de rodar.
+
+### 6. Agenda da semana
+
+Os sete dias aparecem lado a lado (uma coluna por dia em telas largas, empilhados no
+celular), com a carga de cada dia em amarelo quando passa da capacidade configurada.
+Abaixo, duas leituras da semana: **distribuicao por disciplina** — que mostra na pratica
+o rodizio por peso funcionando — e **tipo de estudo**, a divisao entre teoria, exercicio,
+revisao e lei seca.
+
+**Arrastar e soltar:** blocos podem ser movidos entre dias e reordenados dentro do dia.
+No celular, segure 200ms antes de arrastar (sem isso, rolar a tela viraria arrasto). Cada
+solta grava via `POST /metas/{id}/mover` e o servidor devolve a semana inteira redesenhada,
+entao cargas, alerta de estouro e contadores voltam certos sem recarregar a pagina.
+
+Metas ja concluidas ou puladas nao se movem — o historico fica onde aconteceu. Mover nao
+valida capacidade de proposito: se voce arrastou para la, e porque quis; o dia que estourar
+fica em ambar, e o **Replanejar** continua disponivel para arrumar tudo de uma vez.
+
+### 7. Desempenho (`app/services/stats.py`)
+
+Taxa de acerto por disciplina e por assunto, cobertura do edital (assuntos com teoria
+concluida), minutos por tipo de estudo, serie diaria dos ultimos 30 dias e projecao de
+pontos na prova (`pontos da disciplina x taxa de acerto`) comparada com a nota minima.
+
+## Editais disponiveis
+
+| Arquivo | Edital | Data da prova |
+|---|---|---|
+| `seeds/pprn-2026.yaml` | PPRN — Policial Penal RN (Instituto Avalia) | 13/09/2026 (realizada) |
+| `seeds/consulpam-2026-transito.yaml` | Consulpam — Agente de Transito (Morada Nova / Alto Santo) | a definir |
+| `seeds/consulpam-2026-guarda.yaml` | Consulpam — Guarda Municipal (Morada Nova / Alto Santo) | a definir |
+
+Os pesos e quantitativos do PPRN vem do edital 002/2026. **Os dois arquivos da
+Consulpam sao estimativa** montada a partir do perfil de provas municipais do Ceara e
+dos topicos de alta incidencia do vault — confira o edital quando sair e ajuste
+`peso`, `questoes` e `pontos`.
+
+`data_prova` em branco e valido: o plano usa horizonte de 180 dias e a tela Hoje avisa
+que a data precisa ser preenchida. Assim da pra comecar a estudar antes do edital sair.
+
+## Cadastrando outro concurso
+
+Crie um YAML em `seeds/` no mesmo formato de `seeds/pprn-2026.yaml`:
+
+```yaml
+edital:
+  nome: "Nome do concurso"
+  banca: "Banca"
+  data_prova: "2027-03-15"   # pode ficar em branco se o edital ainda nao saiu
+  total_questoes: 100
+  total_pontos: 145
+  nota_minima: 73
+
+disciplinas:
+  - nome: "Disciplina"
+    peso: 2          # frequencia no rodizio
+    questoes: 20
+    pontos: 40
+    assuntos:
+      - nome: "Assunto"
+        horas: 3                      # horas de teoria
+        material_url: "https://..."   # opcional: aula ou PDF
+        questoes_url: "https://..."   # opcional: lista de questoes
+
+lei_seca:
+  minutos: 15
+  textos: ["Lei X", "Lei Y"]
+```
+
+Reinicie o app: editais novos sao importados, os ja existentes nao sao sobrescritos
+(use `importar_edital(..., sobrescrever=True)` para forcar).
+
+## Gerenciando planos
+
+A aba **Planos** lista tudo que voce ja criou. So um fica ativo por vez; criar um novo
+arquiva o anterior com o historico intacto. Da para **ativar** um arquivado (retoma de
+onde parou) ou **excluir** — excluir leva as metas junto e nao da para desfazer, por isso
+o plano ativo nunca pode ser excluido direto: ative outro antes.
+
+Logo apos criar, a tela Hoje confirma com um aviso verde dizendo quantas metas foram
+geradas e em que periodo. Sem esse aviso a tela ficava identica a de antes e parecia que
+a criacao tinha falhado.
+
+## Estrutura
+
+```
+app/
+  main.py          # FastAPI, lifespan, seed automatico, agendador
+  config.py        # settings via .env
+  database.py      # engine + sessao SQLite
+  models/          # Edital, Disciplina, Assunto, Plano, Meta, Sessao
+  schemas/         # pydantic (API JSON)
+  routers/         # paginas, planos, metas, desempenho
+  services/        # planner, scheduler, revisao, stats, seed
+  templates/       # Jinja2 + HTMX
+  static/          # cronometro (Alpine) e css
+seeds/             # editais em YAML
+tests/             # pytest
+data/              # tutory.db (gitignored)
+```
+
+## Acesso de fora do PC (celular, outro computador)
+
+O app nao vai pro Firebase: o plano Spark (gratuito, sem cartao) so hospeda arquivos
+estaticos + Firestore — Cloud Functions e App Hosting exigem o plano Blaze. E SQLite
+nao sobrevive em serverless, onde o disco e efemero.
+
+A rota gratuita e **manter o app no PC e abrir um tunel**.
+
+### Passo 1 (obrigatorio): ligar a senha
+
+Sem isso, qualquer pessoa com o link le e escreve seus dados. No `.env`:
+
+```
+TUTORY_USUARIO=idarlan
+TUTORY_SENHA=uma-senha-longa-aqui
+```
+
+Com `TUTORY_SENHA` preenchido, todo request pede HTTP Basic. Vazio, o app roda aberto
+(uso local em localhost). Apenas `/health` e `/static/` ficam livres.
+
+### Passo 2a: tunel rapido (sem conta, sem dominio)
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts/tunel-rapido.ps1
+```
+
+Sobe o app (se preciso) e publica numa URL `*.trycloudflare.com`. O script se recusa a
+abrir o tunel se a senha estiver vazia. A URL e temporaria: muda a cada execucao e cai
+quando voce fecha a janela. Bom para usar no celular durante o dia.
+
+### Passo 2b: tunel nomeado + Cloudflare Access (precisa de dominio)
+
+Se voce tiver um dominio no Cloudflare, da pra ter URL fixa e login Google em vez de
+senha — o Cloudflare Access e gratuito ate 50 usuarios e voce libera so o seu e-mail:
+
+```bash
+cloudflared tunnel login && cloudflared tunnel create tutory-flow
+```
+
+Depois aponte o hostname para `http://localhost:8600`, crie uma policy de Access
+permitindo apenas `idarlandias@gmail.com` e instale o tunel como servico do Windows
+(`cloudflared service install`) para subir junto com o PC.
+
+Limitacao dos dois casos: o PC precisa estar ligado. Para URL 24/7 seria Cloud Run +
+Postgres gerenciado — ai entra cartao no GCP e migracao do SQLite.
+
+## Instalar no celular
+
+O app tem manifest e icones proprios, entao da para salvar na tela inicial e abrir sem
+barra de navegador. Pelo tunel (HTTPS), no Chrome do Android: menu > **Instalar app**
+ou **Adicionar a tela inicial**. No iPhone: Safari > Compartilhar > **Adicionar a Tela
+de Inicio**.
+
+Os icones sao gerados por `scripts/gerar_icones.py` (precisa do Pillow, que nao e
+dependencia do app). Mude o desenho la e rode o script para regerar os PNGs.
+
+O `sw.js` e um service worker de proposito minimo: passa tudo direto para a rede, sem
+cache. Cachear telas aqui mostraria metas desatualizadas, e sem o PC ligado nao existe
+app para servir de qualquer jeito.
+
+## Atalho na area de trabalho
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts/criar-atalho.ps1
+```
+
+Cria **Tutory-Flow.lnk** na area de trabalho com o icone do app. O atalho chama
+`scripts/abrir-tutory.ps1`, que sobe uma instancia local na porta **8601** (se ainda nao
+estiver rodando) e abre o Chrome ou Edge em modo `--app`: janela limpa, sem barra de
+endereco, com icone proprio na barra de tarefas.
+
+**Essa instancia local nao pede senha, e isso e proposital.** Ela escuta apenas em
+127.0.0.1 — nada de fora da maquina alcanca a porta 8601. A senha existe para proteger o
+tunel publico, que aponta para a 8600 e continua exigindo autenticacao. Assim o atalho
+entra direto sem precisar guardar senha nenhuma em arquivo.
+
+As duas instancias compartilham o mesmo `data/tutory.db`. Por isso o SQLite roda em modo
+**WAL** com `busy_timeout`: sem isso, gravar pelo celular e pelo desktop ao mesmo tempo
+daria "database is locked".
+
+O sinalizador que desliga a autenticacao e `TUTORY_SEM_SENHA=1`, variavel propria porque
+no Windows definir `TUTORY_SENHA=""` apaga a variavel em vez de deixa-la vazia — e o app
+voltava a ler a senha do `.env`. **Nunca ligue esse sinalizador numa instancia exposta.**
+
+## API JSON
+
+`GET /api/desempenho` devolve resumo, disciplinas, serie diaria e tempo por tipo —
+pronto para o bot do Telegram (J.A.R.V.I.S.) consumir sem abrir a interface.
+
+## Proximas etapas (fora do MVP)
+
+- Agenda com drag-and-drop para reordenar a semana
+- Cadernos digitais por disciplina com export PDF/Markdown
+- Import do historico do `pprn-study-tracker`
+- Notificacao da lei seca via Telegram (hoje so registra no log)
+
+## Escopo e referencias
+
+As funcionalidades foram derivadas da descricao publica da plataforma DSO + Tutory
+(metas diarias, ciclos de revisao, replanejamento, painel de desempenho) e reimplementadas
+do zero. Nenhum codigo, texto, marca ou ativo de terceiros foi copiado.

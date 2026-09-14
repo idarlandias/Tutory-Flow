@@ -1,0 +1,132 @@
+# Edital PPRN 2026 - Instituto Avalia
+# Pesos e quantitativos conforme o edital 002/2026.
+# A lista de ASSUNTOS e um recorte de trabalho (ajuste livre): cada assunto vira
+# um bloco de teoria + um bloco de exercicio no plano gerado.
+edital:
+  nome: "PPRN 2026 - Policial Penal RN"
+  banca: "Instituto Avalia"
+  data_prova: "2026-09-13"
+  total_questoes: 100
+  total_pontos: 145
+  nota_minima: 73
+
+disciplinas:
+  - nome: "Legislacao Especifica"
+    peso: 2
+    questoes: 20
+    pontos: 40
+    assuntos:
+      - { nome: "Lei Organica da Policia Penal do RN", horas: 4 }
+      - { nome: "Estatuto dos Servidores Publicos do RN", horas: 4 }
+      - { nome: "Regime disciplinar e sindicancia", horas: 3 }
+      - { nome: "Seguranca publica na Constituicao do RN", horas: 2 }
+      - { nome: "Sistema penitenciario do RN - estrutura", horas: 3 }
+      - { nome: "Uso diferenciado da forca e armamento", horas: 3 }
+
+  - nome: "Execucao Penal (LEP)"
+    peso: 2
+    questoes: 15
+    pontos: 30
+    assuntos:
+      - { nome: "LEP - disposicoes gerais e objetivos", horas: 2 }
+      - { nome: "Direitos e deveres do preso", horas: 3 }
+      - { nome: "Disciplina, faltas e sancoes", horas: 3 }
+      - { nome: "Orgaos da execucao penal", horas: 2 }
+      - { nome: "Estabelecimentos penais", horas: 2 }
+      - { nome: "Progressao e regressao de regime", horas: 3 }
+      - { nome: "Remicao, livramento condicional e indulto", horas: 3 }
+      - { nome: "Incidentes de execucao", horas: 2 }
+
+  - nome: "Direito Penal e Processo Penal"
+    peso: 2
+    questoes: 10
+    pontos: 20
+    assuntos:
+      - { nome: "Aplicacao da lei penal", horas: 2 }
+      - { nome: "Teoria do crime - fato tipico e ilicitude", horas: 3 }
+      - { nome: "Culpabilidade e concurso de pessoas", horas: 3 }
+      - { nome: "Penas e medidas de seguranca", horas: 3 }
+      - { nome: "Crimes contra a administracao publica", horas: 3 }
+      - { nome: "Crimes contra a pessoa", horas: 2 }
+      - { nome: "Inquerito policial e acao penal", horas: 3 }
+      - { nome: "Prisao, medidas cautelares e liberdade provisoria", horas: 3 }
+      - { nome: "Provas no processo penal", horas: 2 }
+
+  - nome: "Lingua Portuguesa"
+    peso: 1
+    questoes: 15
+    pontos: 15
+    assuntos:
+      - { nome: "Interpretacao e compreensao de texto", horas: 4 }
+      - { nome: "Ortografia e acentuacao", horas: 2 }
+      - { nome: "Morfologia - classes de palavras", horas: 3 }
+      - { nome: "Sintaxe - termos da oracao", horas: 3 }
+      - { nome: "Concordancia verbal e nominal", horas: 3 }
+      - { nome: "Regencia e crase", horas: 3 }
+      - { nome: "Pontuacao", horas: 2 }
+      - { nome: "Coesao, coerencia e semantica", horas: 2 }
+
+  - nome: "Direito Constitucional"
+    peso: 1
+    questoes: 10
+    pontos: 10
+    assuntos:
+      - { nome: "Principios fundamentais", horas: 2 }
+      - { nome: "Direitos e garantias fundamentais", horas: 4 }
+      - { nome: "Organizacao do Estado", horas: 2 }
+      - { nome: "Administracao publica na CF/88", horas: 3 }
+      - { nome: "Seguranca publica - art. 144", horas: 2 }
+
+  - nome: "Direito Administrativo"
+    peso: 1
+    questoes: 10
+    pontos: 10
+    assuntos:
+      - { nome: "Principios da administracao publica", horas: 2 }
+      - { nome: "Atos administrativos", horas: 3 }
+      - { nome: "Poderes da administracao", horas: 2 }
+      - { nome: "Agentes publicos e responsabilidade", horas: 3 }
+      - { nome: "Improbidade administrativa", horas: 2 }
+      - { nome: "Organizacao administrativa", horas: 2 }
+
+  - nome: "Direitos Humanos"
+    peso: 1
+    questoes: 10
+    pontos: 10
+    assuntos:
+      - { nome: "Declaracao Universal dos Direitos Humanos", horas: 2 }
+      - { nome: "Tratados internacionais e sistema interamericano", horas: 2 }
+      - { nome: "Regras de Mandela e tratamento de presos", horas: 3 }
+      - { nome: "Tortura e tratamento desumano", horas: 2 }
+      - { nome: "Direitos humanos e atuacao policial", horas: 2 }
+
+  - nome: "Etica no Servico Publico"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Etica, moral e funcao publica", horas: 2 }
+      - { nome: "Codigo de etica do servidor", horas: 2 }
+      - { nome: "Deveres, vedacoes e comissao de etica", horas: 2 }
+
+  - nome: "Historia e Geoeconomia do RN"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Colonizacao e formacao do RN", horas: 2 }
+      - { nome: "Economia potiguar - ciclos e atualidade", horas: 2 }
+      - { nome: "Geografia fisica e regioes do RN", horas: 2 }
+      - { nome: "Politica e sociedade potiguar contemporanea", horas: 2 }
+
+lei_seca:
+  # Rotacao diaria de leitura da letra da lei (bloco curto, fora da carga principal)
+  minutos: 15
+  textos:
+    - "LEP - Lei 7.210/84"
+    - "CF/88 - Titulo II (Direitos e Garantias)"
+    - "CF/88 - Art. 144 (Seguranca Publica)"
+    - "Codigo Penal - Parte Geral"
+    - "CPP - Prisoes e medidas cautelares"
+    - "Lei Organica da Policia Penal do RN"
+    - "Lei 9.455/97 - Tortura"

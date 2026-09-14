@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# o banco e os arquivos auxiliares do WAL nunca vao para o repositorio
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+data/backups/
+.env
+.pytest_cache/
+scratchpad/
+*.log

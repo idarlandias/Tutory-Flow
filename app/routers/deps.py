@@ -1,0 +1,73 @@
+"""Dependencias e helpers compartilhados pelos routers."""
+from __future__ import annotations
+
+from datetime import date, timedelta
+
+from fastapi.templating import Jinja2Templates
+from sqlalchemy import select
+from sqlalchemy.orm import Session
+
+from app.config import BASE_DIR
+from app.models import Meta, Plano, StatusMeta
+
+templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
+
+DIAS_PT = ["Segunda", "Terca", "Quarta", "Quinta", "Sexta", "Sabado", "Domingo"]
+ROTULO_TIPO = {
+    "teoria": "Teoria",
+    "exercicio": "Exercicio",
+    "revisao": "Revisao",
+    "lei_seca": "Lei seca",
+}
+
+
+def _fmt_hm(minutos: int | None) -> str:
+    minutos = int(minutos or 0)
+    horas, resto = divmod(minutos, 60)
+    return f"{horas}h{resto:02d}" if horas else f"{resto}min"
+
+
+def _pct(valor: float | None) -> str:
+    return "—" if valor is None else f"{valor * 100:.0f}%"
+
+
+templates.env.filters["hm"] = _fmt_hm
+templates.env.filters["pct"] = _pct
+templates.env.globals["DIAS_PT"] = DIAS_PT
+templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
+
+
+def plano_ativo(db: Session) -> Plano | None:
+    return db.scalar(
+        select(Plano).where(Plano.ativo.is_(True)).order_by(Plano.criado_em.desc())
+    )
+
+
+def metas_do_dia(db: Session, plano: Plano, dia: date) -> list[Meta]:
+    return list(
+        db.scalars(
+            select(Meta)
+            .where(Meta.plano_id == plano.id, Meta.data == dia)
+            .order_by(Meta.ordem, Meta.id)
+        )
+    )
+
+
+def metas_atrasadas(db: Session, plano: Plano, hoje: date | None = None) -> list[Meta]:
+    hoje = hoje or date.today()
+    return list(
+        db.scalars(
+            select(Meta)
+            .where(
+                Meta.plano_id == plano.id,
+                Meta.status == StatusMeta.PENDENTE,
+                Meta.data < hoje,
+            )
+            .order_by(Meta.data, Meta.ordem)
+        )
+    )
+
+
+def semana_de(dia: date) -> list[date]:
+    inicio = dia - timedelta(days=dia.weekday())
+    return [inicio + timedelta(days=i) for i in range(7)]

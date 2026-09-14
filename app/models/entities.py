@@ -1,0 +1,204 @@
+"""Modelo de dominio do Tutory-Flow.
+
+Hierarquia: Edital > Disciplina > Assunto.
+Um Plano materializa o edital em Metas datadas; cada conclusao de meta gera
+uma Sessao (tempo real + acertos).
+"""
+from __future__ import annotations
+
+import enum
+from datetime import date, datetime
+
+from sqlalchemy import (
+    Boolean,
+    Date,
+    DateTime,
+    Enum,
+    Float,
+    ForeignKey,
+    Integer,
+    String,
+    Text,
+    UniqueConstraint,
+)
+from sqlalchemy.orm import Mapped, mapped_column, relationship
+
+from app.database import Base
+
+
+class TipoMeta(str, enum.Enum):
+    TEORIA = "teoria"
+    EXERCICIO = "exercicio"
+    REVISAO = "revisao"
+    LEI_SECA = "lei_seca"
+
+
+class StatusMeta(str, enum.Enum):
+    PENDENTE = "pendente"
+    CONCLUIDA = "concluida"
+    PULADA = "pulada"
+
+
+class Edital(Base):
+    __tablename__ = "editais"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    nome: Mapped[str] = mapped_column(String(160), unique=True)
+    banca: Mapped[str] = mapped_column(String(80), default="")
+    data_prova: Mapped[date | None] = mapped_column(Date, nullable=True)
+    total_questoes: Mapped[int] = mapped_column(Integer, default=0)
+    total_pontos: Mapped[int] = mapped_column(Integer, default=0)
+    nota_minima: Mapped[int] = mapped_column(Integer, default=0)
+
+    disciplinas: Mapped[list[Disciplina]] = relationship(
+        back_populates="edital", cascade="all, delete-orphan", order_by="Disciplina.ordem"
+    )
+    leis_secas: Mapped[list[LeiSecaTexto]] = relationship(
+        back_populates="edital", cascade="all, delete-orphan", order_by="LeiSecaTexto.ordem"
+    )
+
+
+class Disciplina(Base):
+    __tablename__ = "disciplinas"
+    __table_args__ = (UniqueConstraint("edital_id", "nome"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(ForeignKey("editais.id", ondelete="CASCADE"))
+    nome: Mapped[str] = mapped_column(String(120))
+    peso: Mapped[int] = mapped_column(Integer, default=1)
+    questoes: Mapped[int] = mapped_column(Integer, default=0)
+    pontos: Mapped[int] = mapped_column(Integer, default=0)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+    cor: Mapped[str] = mapped_column(String(16), default="#3b82f6")
+
+    edital: Mapped[Edital] = relationship(back_populates="disciplinas")
+    assuntos: Mapped[list[Assunto]] = relationship(
+        back_populates="disciplina", cascade="all, delete-orphan", order_by="Assunto.ordem"
+    )
+
+
+class Assunto(Base):
+    __tablename__ = "assuntos"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    disciplina_id: Mapped[int] = mapped_column(ForeignKey("disciplinas.id", ondelete="CASCADE"))
+    nome: Mapped[str] = mapped_column(String(200))
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+    horas_teoria: Mapped[float] = mapped_column(Float, default=2.0)
+    material_url: Mapped[str] = mapped_column(String(500), default="")
+    questoes_url: Mapped[str] = mapped_column(String(500), default="")
+
+    disciplina: Mapped[Disciplina] = relationship(back_populates="assuntos")
+    metas: Mapped[list[Meta]] = relationship(back_populates="assunto", cascade="all, delete-orphan")
+
+
+class Plano(Base):
+    __tablename__ = "planos"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(ForeignKey("editais.id", ondelete="CASCADE"))
+    nome: Mapped[str] = mapped_column(String(160))
+    data_inicio: Mapped[date] = mapped_column(Date, default=date.today)
+    ativo: Mapped[bool] = mapped_column(Boolean, default=True)
+    # minutos disponiveis por dia da semana, indice 0=segunda .. 6=domingo
+    minutos_seg: Mapped[int] = mapped_column(Integer, default=120)
+    minutos_ter: Mapped[int] = mapped_column(Integer, default=120)
+    minutos_qua: Mapped[int] = mapped_column(Integer, default=120)
+    minutos_qui: Mapped[int] = mapped_column(Integer, default=120)
+    minutos_sex: Mapped[int] = mapped_column(Integer, default=120)
+    minutos_sab: Mapped[int] = mapped_column(Integer, default=180)
+    minutos_dom: Mapped[int] = mapped_column(Integer, default=0)
+    incluir_lei_seca: Mapped[bool] = mapped_column(Boolean, default=True)
+    criado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+    edital: Mapped[Edital] = relationship()
+    metas: Mapped[list[Meta]] = relationship(
+        back_populates="plano", cascade="all, delete-orphan", order_by="Meta.data, Meta.ordem"
+    )
+
+    @property
+    def capacidade(self) -> list[int]:
+        """Minutos disponiveis indexados por weekday() (0=segunda)."""
+        return [
+            self.minutos_seg,
+            self.minutos_ter,
+            self.minutos_qua,
+            self.minutos_qui,
+            self.minutos_sex,
+            self.minutos_sab,
+            self.minutos_dom,
+        ]
+
+
+class Meta(Base):
+    __tablename__ = "metas"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(ForeignKey("planos.id", ondelete="CASCADE"))
+    assunto_id: Mapped[int | None] = mapped_column(
+        ForeignKey("assuntos.id", ondelete="CASCADE"), nullable=True
+    )
+    titulo: Mapped[str] = mapped_column(String(240), default="")
+    tipo: Mapped[TipoMeta] = mapped_column(Enum(TipoMeta), default=TipoMeta.TEORIA)
+    status: Mapped[StatusMeta] = mapped_column(Enum(StatusMeta), default=StatusMeta.PENDENTE)
+    data: Mapped[date] = mapped_column(Date, index=True)
+    minutos: Mapped[int] = mapped_column(Integer, default=60)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+    # rastreio do ciclo de revisao: meta de teoria que originou esta revisao
+    origem_id: Mapped[int | None] = mapped_column(
+        ForeignKey("metas.id", ondelete="CASCADE"), nullable=True
+    )
+    ciclo: Mapped[int] = mapped_column(Integer, default=0)  # 1=D+1, 2=D+7, 3=D+30
+    concluida_em: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+
+    plano: Mapped[Plano] = relationship(back_populates="metas")
+    assunto: Mapped[Assunto | None] = relationship(back_populates="metas")
+    sessoes: Mapped[list[Sessao]] = relationship(
+        back_populates="meta", cascade="all, delete-orphan"
+    )
+
+    @property
+    def atrasada(self) -> bool:
+        return self.status == StatusMeta.PENDENTE and self.data < date.today()
+
+    @property
+    def rotulo(self) -> str:
+        if self.titulo:
+            return self.titulo
+        if self.assunto:
+            return self.assunto.nome
+        return self.tipo.value
+
+
+class Sessao(Base):
+    """Registro de execucao de uma meta: tempo real cronometrado + acertos."""
+
+    __tablename__ = "sessoes"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    meta_id: Mapped[int] = mapped_column(ForeignKey("metas.id", ondelete="CASCADE"))
+    registrada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+    minutos: Mapped[int] = mapped_column(Integer, default=0)
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    total_questoes: Mapped[int] = mapped_column(Integer, default=0)
+    nota: Mapped[str] = mapped_column(Text, default="")
+
+    meta: Mapped[Meta] = relationship(back_populates="sessoes")
+
+    @property
+    def taxa(self) -> float | None:
+        if not self.total_questoes:
+            return None
+        return self.acertos / self.total_questoes
+
+
+class LeiSecaTexto(Base):
+    __tablename__ = "lei_seca_textos"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(ForeignKey("editais.id", ondelete="CASCADE"))
+    texto: Mapped[str] = mapped_column(String(200))
+    minutos: Mapped[int] = mapped_column(Integer, default=15)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+
+    edital: Mapped[Edital] = relationship(back_populates="leis_secas")

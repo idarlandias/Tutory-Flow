@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% block titulo %}Desempenho · Tutory-Flow{% endblock %}
+{% block largura %}max-w-7xl{% endblock %}
+{% block largura_header %}max-w-7xl{% endblock %}
+
+{% block conteudo %}
+<h1 class="mb-4 text-xl font-semibold">Desempenho</h1>
+
+<div class="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+  {% for rotulo, valor, extra in [
+      ('Horas estudadas', resumo.horas ~ 'h', resumo.concluidas ~ ' metas'),
+      ('Taxa de acerto', resumo.taxa_geral | pct, resumo.acertos ~ '/' ~ resumo.questoes ~ ' questoes'),
+      ('Projecao na prova', resumo.projecao_pontos ~ ' pts', 'minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos),
+      ('Pendencias', resumo.pendentes, resumo.atrasadas ~ ' atrasadas')] %}
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
+    <p class="text-xs uppercase tracking-wide text-slate-500">{{ rotulo }}</p>
+    <p class="mt-1 text-2xl font-semibold">{{ valor }}</p>
+    <p class="text-xs text-slate-500">{{ extra }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<div class="mb-6 grid gap-4 lg:grid-cols-2">
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Minutos por dia (30d)</h2>
+    <div class="h-48"><canvas id="graficoSerie"></canvas></div>
+  </div>
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Tempo por tipo</h2>
+    <div class="h-48"><canvas id="graficoTipos"></canvas></div>
+  </div>
+</div>
+
+<div class="grid gap-4 lg:grid-cols-3">
+<section class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-4 lg:col-span-2">
+  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Por disciplina</h2>
+  <div class="overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead class="text-xs uppercase text-slate-500">
+        <tr class="text-left">
+          <th class="py-1">Disciplina</th>
+          <th class="py-1 text-center">Peso</th>
+          <th class="py-1 text-center">Acertos</th>
+          <th class="py-1 text-center">Taxa</th>
+          <th class="py-1">Cobertura do edital</th>
+          <th class="py-1 text-right">Pts proj.</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for d in disciplinas %}
+        <tr class="border-t border-slate-800">
+          <td class="py-2">
+            <span class="mr-2 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
+            {{ d.nome }}
+          </td>
+          <td class="text-center text-slate-400">{{ d.peso }}</td>
+          <td class="text-center text-slate-400">{{ d.acertos }}/{{ d.questoes }}</td>
+          <td class="text-center {% if d.taxa and d.taxa < 0.6 %}text-amber-400{% elif d.taxa %}text-emerald-400{% endif %}">
+            {{ d.taxa | pct }}
+          </td>
+          <td class="py-2">
+            <div class="flex items-center gap-2">
+              <div class="h-1.5 w-28 overflow-hidden rounded-full bg-slate-800">
+                <div class="h-full rounded-full" style="width: {{ (d.cobertura * 100) | round }}%; background: {{ d.cor }}"></div>
+              </div>
+              <span class="text-xs text-slate-500">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
+            </div>
+          </td>
+          <td class="text-right text-slate-300">{{ d.pontos_projetados }}/{{ d.pontos }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Assuntos mais fracos</h2>
+  <ul class="space-y-1 text-sm">
+    {% for a in piores %}
+    <li class="flex gap-2">
+      <span class="text-amber-400 w-12 shrink-0">{{ a.taxa | pct }}</span>
+      <span class="truncate">{{ a.assunto }}</span>
+      <span class="ml-auto shrink-0 text-xs text-slate-500">{{ a.disciplina }} · {{ a.acertos }}/{{ a.questoes }}</span>
+    </li>
+    {% else %}
+    <li class="text-slate-500">Nenhuma questao registrada ainda.</li>
+    {% endfor %}
+  </ul>
+</section>
+</div>
+
+<script>
+  const grid = { color: '#1e293b' };
+  const tick = { color: '#94a3b8', font: { size: 10 } };
+
+  fetch('/api/desempenho').then(r => r.json()).then(dados => {
+    new Chart(document.getElementById('graficoSerie'), {
+      type: 'bar',
+      data: {
+        labels: dados.serie.map(p => p.dia.slice(5)),
+        datasets: [{ data: dados.serie.map(p => p.minutos), backgroundColor: '#0ea5e9' }],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: false } },
+        scales: { x: { grid, ticks: tick }, y: { grid, ticks: tick } },
+      },
+    });
+
+    const tipos = dados.tipos || {};
+    new Chart(document.getElementById('graficoTipos'), {
+      type: 'doughnut',
+      data: {
+        labels: Object.keys(tipos),
+        datasets: [{
+          data: Object.values(tipos),
+          backgroundColor: ['#3b82f6', '#22c55e', '#f59e0b', '#a855f7'],
+        }],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { position: 'right', labels: { color: '#94a3b8', font: { size: 11 } } } },
+      },
+    });
+  });
+</script>
+{% endblock %}

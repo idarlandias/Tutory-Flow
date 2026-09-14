@@ -1,0 +1,68 @@
+{# Faixa de KPIs. Usada no carregamento e recarregada por HTMX
+   a cada meta concluida (endpoint /fragmentos/resumo-dia). #}
+<div class="grid grid-cols-3 gap-2 sm:gap-3 sm:grid-cols-3 lg:grid-cols-6">
+  {% with rotulo='Hoje',
+          valor=minutos_feito|hm,
+          apoio='de ' ~ (minutos_total|hm) ~ ' planejados',
+          barra=progresso,
+          cor_barra='bg-emerald-500' %}
+    {% include "partials/kpi.html" %}
+  {% endwith %}
+
+  {% with rotulo='Sequencia',
+          valor=resumo.sequencia ~ (' dia' if resumo.sequencia == 1 else ' dias'),
+          apoio='seguidos estudando',
+          barra=none,
+          cor=('text-emerald-400' if resumo.sequencia >= 3 else '') %}
+    {% include "partials/kpi.html" %}
+  {% endwith %}
+
+  {% with rotulo='Semana',
+          valor=resumo.minutos_semana|hm,
+          apoio='meta ' ~ (meta_semanal|hm),
+          barra=(resumo.minutos_semana / meta_semanal * 100) if meta_semanal else 0,
+          cor_barra='bg-sky-500' %}
+    {% include "partials/kpi.html" %}
+  {% endwith %}
+
+  {% with rotulo='Taxa de acerto',
+          extra='hidden sm:block',
+          valor=resumo.taxa_geral|pct,
+          apoio=resumo.acertos ~ '/' ~ resumo.questoes ~ ' questoes',
+          barra=(resumo.taxa_geral * 100) if resumo.taxa_geral else none,
+          cor=('text-amber-400' if resumo.taxa_geral and resumo.taxa_geral < 0.6 else ('text-emerald-400' if resumo.taxa_geral else '')),
+          cor_barra='bg-amber-500' %}
+    {% include "partials/kpi.html" %}
+  {% endwith %}
+
+  {% with rotulo='Cobertura',
+          extra='hidden sm:block',
+          valor=resumo.cobertura_geral|pct,
+          apoio='do edital, por pontos',
+          barra=resumo.cobertura_geral * 100,
+          cor_barra='bg-violet-500' %}
+    {% include "partials/kpi.html" %}
+  {% endwith %}
+
+  {% if dias_para_prova is not none and dias_para_prova >= 0 %}
+    {% with rotulo='Prova',
+          extra='hidden sm:block',
+            valor=dias_para_prova ~ ' dias',
+            apoio=plano.edital.data_prova.strftime('%d/%m/%Y'),
+            barra=none,
+            cor=('text-amber-400' if dias_para_prova <= 30 else '') %}
+      {% include "partials/kpi.html" %}
+    {% endwith %}
+  {% else %}
+    {% with rotulo='Projecao',
+          extra='hidden sm:block',
+            valor=resumo.projecao_pontos ~ ' pts',
+            apoio='minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos,
+            barra=(resumo.projecao_pontos / resumo.total_pontos * 100) if resumo.total_pontos else 0,
+            cor=('text-emerald-400' if resumo.projecao_pontos >= resumo.nota_minima else ''),
+            cor_barra='bg-emerald-500' %}
+      {% include "partials/kpi.html" %}
+    {% endwith %}
+  {% endif %}
+</div>
+

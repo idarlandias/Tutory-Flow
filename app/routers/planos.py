@@ -1,0 +1,130 @@
+"""Criacao de plano e replanejamento automatico."""
+from __future__ import annotations
+
+from datetime import date
+
+from fastapi import APIRouter, Depends, Form, HTTPException, Request
+from fastapi.responses import HTMLResponse, RedirectResponse
+from sqlalchemy import select, update
+from sqlalchemy.orm import Session
+
+from app.database import get_db
+from app.models import Edital, Plano
+from app.routers.deps import plano_ativo, templates
+from app.services.planner import gerar_plano
+from app.services.scheduler import replanejar
+
+router = APIRouter(prefix="/planos", tags=["planos"])
+
+
+@router.post("")
+def criar(
+    edital_id: int = Form(...),
+    nome: str = Form(""),
+    data_inicio: str = Form(...),
+    minutos_seg: int = Form(120),
+    minutos_ter: int = Form(120),
+    minutos_qua: int = Form(120),
+    minutos_qui: int = Form(120),
+    minutos_sex: int = Form(120),
+    minutos_sab: int = Form(180),
+    minutos_dom: int = Form(0),
+    incluir_lei_seca: bool = Form(False),
+    db: Session = Depends(get_db),
+):
+    edital = db.get(Edital, edital_id)
+    if not edital:
+        raise HTTPException(404, "Edital nao encontrado")
+
+    # so um plano ativo por vez: o anterior fica arquivado com o historico intacto
+    db.execute(update(Plano).values(ativo=False))
+
+    plano = Plano(
+        edital_id=edital.id,
+        edital=edital,
+        nome=nome or edital.nome,
+        data_inicio=date.fromisoformat(data_inicio),
+        ativo=True,
+        minutos_seg=minutos_seg,
+        minutos_ter=minutos_ter,
+        minutos_qua=minutos_qua,
+        minutos_qui=minutos_qui,
+        minutos_sex=minutos_sex,
+        minutos_sab=minutos_sab,
+        minutos_dom=minutos_dom,
+        incluir_lei_seca=incluir_lei_seca,
+    )
+    db.add(plano)
+    db.flush()
+
+    metas, sobra = gerar_plano(plano)
+    for meta in metas:
+        meta.plano_id = plano.id
+        db.add(meta)
+    db.commit()
+
+    # o redirect leva o resultado para a tela Hoje confirmar o que foi gerado
+    destino = f"/?plano_criado={plano.id}"
+    if sobra:
+        destino += f"&sobra={len(sobra)}"
+    return RedirectResponse(destino, status_code=303)
+
+
+@router.post("/{plano_id}/replanejar", response_class=HTMLResponse)
+def replanejar_plano(plano_id: int, request: Request, db: Session = Depends(get_db)):
+    plano = db.get(Plano, plano_id)
+    if not plano:
+        raise HTTPException(404, "Plano nao encontrado")
+
+    resultado = replanejar(db, plano)
+    db.commit()
+
+    return templates.TemplateResponse(
+        request,
+        "partials/aviso_replanejamento.html",
+        {"r": resultado},
+    )
+
+
+@router.post("/{plano_id}/ativar")
+def ativar(plano_id: int, db: Session = Depends(get_db)):
+    """Retoma um plano arquivado sem perder o historico do atual."""
+    plano = db.get(Plano, plano_id)
+    if not plano:
+        raise HTTPException(404, "Plano nao encontrado")
+    db.execute(update(Plano).values(ativo=False))
+    plano.ativo = True
+    db.commit()
+    return RedirectResponse("/", status_code=303)
+
+
+@router.post("/{plano_id}/excluir")
+def excluir(plano_id: int, db: Session = Depends(get_db)):
+    """Apaga um plano arquivado e todo o historico dele (cascade nas metas).
+
+    O plano ativo nunca e apagado por aqui — ative outro antes.
+    """
+    plano = db.get(Plano, plano_id)
+    if not plano:
+        raise HTTPException(404, "Plano nao encontrado")
+    if plano.ativo:
+        raise HTTPException(400, "Ative outro plano antes de excluir o atual")
+
+    db.delete(plano)
+    db.commit()
+    return RedirectResponse("/plano/novo", status_code=303)
+
+
+@router.get("/lista")
+def listar(db: Session = Depends(get_db)):
+    planos = db.scalars(select(Plano).order_by(Plano.criado_em.desc()))
+    ativo = plano_ativo(db)
+    return [
+        {
+            "id": p.id,
+            "nome": p.nome,
+            "data_inicio": p.data_inicio.isoformat(),
+            "ativo": bool(ativo and ativo.id == p.id),
+        }
+        for p in planos
+    ]

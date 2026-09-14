@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block titulo %}Tutory-Flow{% endblock %}</title>
+
+  <link rel="icon" href="/static/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/static/icone-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <!-- use-credentials: o app fica atras de HTTP Basic quando exposto pelo tunel -->
+  <link rel="manifest" href="/static/manifest.webmanifest" crossorigin="use-credentials">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tutory-Flow">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { darkMode: 'class' };
+  </script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.6/Sortable.min.js"></script>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+  <header class="border-b border-slate-800 bg-slate-900/60 sticky top-0 z-20 backdrop-blur">
+    <div class="{% block largura_header %}max-w-5xl{% endblock %} mx-auto px-4 py-3 flex items-center gap-6">
+      <a href="/" class="font-bold tracking-tight text-lg">
+        Tutory<span class="text-sky-400">-Flow</span>
+      </a>
+      <nav class="flex gap-4 text-sm text-slate-400">
+        <a href="/" class="hover:text-sky-400">Hoje</a>
+        <a href="/agenda" class="hover:text-sky-400">Agenda</a>
+        <a href="/desempenho" class="hover:text-sky-400">Desempenho</a>
+        <a href="/plano/novo" class="hover:text-sky-400">Planos</a>
+      </nav>
+      {% if plano is defined and plano %}
+      <span class="ml-auto text-xs text-slate-500 hidden sm:block">{{ plano.nome }}</span>
+      {% endif %}
+    </div>
+  </header>
+
+  <main class="{% block largura %}max-w-5xl{% endblock %} mx-auto px-4 py-6">
+    {% block conteudo %}{% endblock %}
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

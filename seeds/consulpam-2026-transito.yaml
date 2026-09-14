@@ -1,0 +1,124 @@
+# Consulpam 2026 - Agente de Transito (Morada Nova / Alto Santo - CE)
+# Cargo prioritario declarado no PROGRESSO.md do vault.
+#
+# ATENCAO: pesos e quantitativos abaixo sao ESTIMATIVA baseada no perfil de provas
+# municipais do Ceara e nos topicos de alta incidencia levantados pelo prof-tra
+# (SecondBrain/Concursos/Consulpam2026/Transito/TOPICOS_INCIDENCIA.md).
+# Nao sao o grid oficial — confira o edital quando sair e ajuste peso/questoes/pontos.
+edital:
+  nome: "Consulpam 2026 - Agente de Transito"
+  banca: "Consulpam"
+  data_prova:   # sem data definida: o plano usa horizonte de 180 dias
+  total_questoes: 60
+  total_pontos: 60
+  nota_minima: 30
+
+disciplinas:
+  - nome: "Legislacao de Transito (CTB + CONTRAN)"
+    peso: 3
+    questoes: 20
+    pontos: 20
+    assuntos:
+      - { nome: "Sinalizacao de transito - ordem de prevalencia (art. 87-106)", horas: 4 }
+      - { nome: "Habilitacao e CNH - categorias, prazos e pontuacao (art. 140-160)", horas: 4 }
+      - { nome: "Infracoes e penalidades - leve a gravissima (art. 161-255)", horas: 5 }
+      - { nome: "Suspensao, cassacao e proibicao de obter CNH", horas: 3 }
+      - { nome: "Crimes de transito (art. 291-312)", horas: 4 }
+      - { nome: "Alcool e direcao - art. 165, 165-A, 306 e Res. 432/2013", horas: 3 }
+      - { nome: "Circulacao, ultrapassagem e velocidades maximas (art. 26-68)", horas: 3 }
+      - { nome: "Sistema Nacional de Transito - competencias dos orgaos", horas: 3 }
+      - { nome: "Veiculos, equipamentos obrigatorios e licenciamento", horas: 2 }
+      - { nome: "Pedestres, ciclistas e conducao de animais", horas: 2 }
+      - { nome: "Medidas administrativas e processo de autuacao", horas: 3 }
+
+  - nome: "Lingua Portuguesa"
+    peso: 2
+    questoes: 10
+    pontos: 10
+    assuntos:
+      - { nome: "Interpretacao e compreensao de texto", horas: 4 }
+      - { nome: "Ortografia, acentuacao e uso da crase", horas: 3 }
+      - { nome: "Morfologia - classes de palavras", horas: 3 }
+      - { nome: "Sintaxe - termos da oracao e periodo composto", horas: 3 }
+      - { nome: "Concordancia verbal e nominal", horas: 3 }
+      - { nome: "Regencia verbal e nominal", horas: 2 }
+      - { nome: "Pontuacao", horas: 2 }
+      - { nome: "Coesao, coerencia e semantica", horas: 2 }
+
+  - nome: "Raciocinio Logico e Matematica"
+    peso: 2
+    questoes: 8
+    pontos: 8
+    assuntos:
+      - { nome: "Logica proposicional - conectivos e tabelas-verdade", horas: 4 }
+      - { nome: "Equivalencias e negacoes de proposicoes", horas: 3 }
+      - { nome: "Sequencias logicas e raciocinio sequencial", horas: 2 }
+      - { nome: "Porcentagem, razao e proporcao", horas: 3 }
+      - { nome: "Regra de tres simples e composta", horas: 2 }
+      - { nome: "Juros simples e compostos", horas: 2 }
+      - { nome: "Analise combinatoria e probabilidade basica", horas: 3 }
+      - { nome: "Interpretacao de graficos e tabelas", horas: 2 }
+
+  - nome: "Direito Constitucional"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Principios fundamentais (art. 1-4)", horas: 2 }
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 4 }
+      - { nome: "Direitos sociais e nacionalidade", horas: 2 }
+      - { nome: "Organizacao do Estado - municipios", horas: 2 }
+      - { nome: "Seguranca publica (art. 144)", horas: 2 }
+
+  - nome: "Direito Administrativo e Etica"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Principios da administracao publica (LIMPE)", horas: 2 }
+      - { nome: "Atos administrativos - requisitos e atributos", horas: 3 }
+      - { nome: "Poderes administrativos - com foco no poder de policia", horas: 3 }
+      - { nome: "Agentes publicos - deveres e responsabilidades", horas: 2 }
+      - { nome: "Etica no servico publico e codigo de conduta", horas: 2 }
+      - { nome: "Improbidade administrativa - Lei 8.429/92", horas: 2 }
+
+  - nome: "Informatica Basica"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Windows - arquivos, pastas e atalhos", horas: 2 }
+      - { nome: "Word e Writer - formatacao e recursos", horas: 2 }
+      - { nome: "Excel e Calc - formulas e funcoes basicas", horas: 3 }
+      - { nome: "Internet, navegadores e correio eletronico", horas: 2 }
+      - { nome: "Seguranca da informacao - virus, backup e senhas", horas: 2 }
+      - { nome: "Redes, hardware e periféricos", horas: 2 }
+
+  - nome: "Atualidades, Geografia e Historia"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Atualidades - Brasil e mundo (ultimos 12 meses)", horas: 3 }
+      - { nome: "Geografia do Ceara - relevo, clima e regioes", horas: 2 }
+      - { nome: "Historia do Ceara - formacao e marcos", horas: 2 }
+      - { nome: "Morada Nova e Alto Santo - historia, economia e simbolos", horas: 3 }
+
+  - nome: "Legislacao Municipal"
+    peso: 1
+    questoes: 2
+    pontos: 2
+    assuntos:
+      - { nome: "Lei Organica do Municipio", horas: 3 }
+      - { nome: "Estatuto dos servidores municipais", horas: 3 }
+
+lei_seca:
+  minutos: 15
+  textos:
+    - "CTB - Infracoes e penalidades (art. 161-255)"
+    - "CTB - Crimes de transito (art. 291-312)"
+    - "CTB - Sinalizacao (art. 87-106)"
+    - "Res. CONTRAN 432/2013 - alcool"
+    - "CF/88 - Art. 5 (direitos e garantias)"
+    - "CF/88 - Art. 144 (seguranca publica)"
+    - "Lei 8.429/92 - improbidade"

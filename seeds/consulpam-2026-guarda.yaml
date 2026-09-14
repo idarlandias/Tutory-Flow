@@ -1,0 +1,127 @@
+# Consulpam 2026 - Guarda Municipal (Morada Nova / Alto Santo - CE)
+#
+# ATENCAO: pesos e quantitativos sao ESTIMATIVA baseada no perfil de provas
+# municipais do Ceara. Nao sao o grid oficial — confira o edital quando sair
+# e ajuste peso/questoes/pontos. O diferencial do cargo e a Lei 13.022/2014.
+edital:
+  nome: "Consulpam 2026 - Guarda Municipal"
+  banca: "Consulpam"
+  data_prova:   # sem data definida: o plano usa horizonte de 180 dias
+  total_questoes: 60
+  total_pontos: 60
+  nota_minima: 30
+
+disciplinas:
+  - nome: "Estatuto da Guarda Municipal e Seguranca Publica"
+    peso: 3
+    questoes: 15
+    pontos: 15
+    assuntos:
+      - { nome: "Lei 13.022/2014 - principios e competencias gerais", horas: 4 }
+      - { nome: "Competencias especificas das guardas municipais", horas: 3 }
+      - { nome: "Uso da forca e armamento pela guarda municipal", horas: 3 }
+      - { nome: "Requisitos de investidura, formacao e controle interno", horas: 3 }
+      - { nome: "Corregedoria e ouvidoria - controle externo", horas: 2 }
+      - { nome: "Sistema Unico de Seguranca Publica (Lei 13.675/2018)", horas: 3 }
+      - { nome: "Poder de policia administrativa municipal", horas: 3 }
+
+  - nome: "Direito Constitucional"
+    peso: 2
+    questoes: 8
+    pontos: 8
+    assuntos:
+      - { nome: "Principios fundamentais (art. 1-4)", horas: 2 }
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 4 }
+      - { nome: "Direitos sociais e nacionalidade", horas: 2 }
+      - { nome: "Organizacao do Estado - competencias do municipio", horas: 3 }
+      - { nome: "Administracao publica na CF/88 (art. 37-41)", horas: 3 }
+      - { nome: "Seguranca publica (art. 144) - guardas municipais", horas: 3 }
+
+  - nome: "Direito Administrativo e Etica"
+    peso: 2
+    questoes: 7
+    pontos: 7
+    assuntos:
+      - { nome: "Principios da administracao publica (LIMPE)", horas: 2 }
+      - { nome: "Atos administrativos - requisitos e atributos", horas: 3 }
+      - { nome: "Poderes administrativos e poder de policia", horas: 3 }
+      - { nome: "Agentes publicos - deveres, vedacoes e responsabilidade", horas: 3 }
+      - { nome: "Etica no servico publico e comissao de etica", horas: 2 }
+      - { nome: "Improbidade administrativa - Lei 8.429/92", horas: 3 }
+
+  - nome: "Nocoes de Direito Penal e Processual Penal"
+    peso: 2
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Aplicacao da lei penal e teoria do crime", horas: 3 }
+      - { nome: "Excludentes de ilicitude - legitima defesa e estrito cumprimento", horas: 3 }
+      - { nome: "Crimes contra a administracao publica", horas: 3 }
+      - { nome: "Crimes contra a pessoa e o patrimonio", horas: 3 }
+      - { nome: "Prisao em flagrante e conducao coercitiva", horas: 3 }
+      - { nome: "Abuso de autoridade - Lei 13.869/2019", horas: 3 }
+
+  - nome: "Lingua Portuguesa"
+    peso: 2
+    questoes: 10
+    pontos: 10
+    assuntos:
+      - { nome: "Interpretacao e compreensao de texto", horas: 4 }
+      - { nome: "Ortografia, acentuacao e uso da crase", horas: 3 }
+      - { nome: "Morfologia - classes de palavras", horas: 3 }
+      - { nome: "Sintaxe - termos da oracao e periodo composto", horas: 3 }
+      - { nome: "Concordancia verbal e nominal", horas: 3 }
+      - { nome: "Regencia verbal e nominal", horas: 2 }
+      - { nome: "Pontuacao", horas: 2 }
+      - { nome: "Coesao, coerencia e semantica", horas: 2 }
+
+  - nome: "Raciocinio Logico e Matematica"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Logica proposicional - conectivos e tabelas-verdade", horas: 4 }
+      - { nome: "Equivalencias e negacoes de proposicoes", horas: 3 }
+      - { nome: "Sequencias logicas", horas: 2 }
+      - { nome: "Porcentagem, razao e proporcao", horas: 3 }
+      - { nome: "Regra de tres e juros", horas: 3 }
+      - { nome: "Interpretacao de graficos e tabelas", horas: 2 }
+
+  - nome: "Informatica Basica"
+    peso: 1
+    questoes: 5
+    pontos: 5
+    assuntos:
+      - { nome: "Windows - arquivos, pastas e atalhos", horas: 2 }
+      - { nome: "Word e Writer - formatacao e recursos", horas: 2 }
+      - { nome: "Excel e Calc - formulas e funcoes basicas", horas: 3 }
+      - { nome: "Internet, navegadores e correio eletronico", horas: 2 }
+      - { nome: "Seguranca da informacao - virus, backup e senhas", horas: 2 }
+
+  - nome: "Atualidades, Geografia e Historia"
+    peso: 1
+    questoes: 3
+    pontos: 3
+    assuntos:
+      - { nome: "Atualidades - Brasil e mundo (ultimos 12 meses)", horas: 3 }
+      - { nome: "Geografia e historia do Ceara", horas: 3 }
+      - { nome: "Morada Nova e Alto Santo - historia, economia e simbolos", horas: 3 }
+
+  - nome: "Legislacao Municipal"
+    peso: 1
+    questoes: 2
+    pontos: 2
+    assuntos:
+      - { nome: "Lei Organica do Municipio", horas: 3 }
+      - { nome: "Estatuto dos servidores municipais", horas: 3 }
+
+lei_seca:
+  minutos: 15
+  textos:
+    - "Lei 13.022/2014 - Estatuto das Guardas Municipais"
+    - "CF/88 - Art. 5 (direitos e garantias)"
+    - "CF/88 - Art. 144 (seguranca publica)"
+    - "CF/88 - Art. 37 (administracao publica)"
+    - "Lei 8.429/92 - improbidade"
+    - "Lei 13.869/2019 - abuso de autoridade"
+    - "Codigo Penal - Parte Geral"

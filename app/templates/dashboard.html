@@ -1,0 +1,184 @@
+{% extends "base.html" %}
+{% block titulo %}Hoje · Tutory-Flow{% endblock %}
+{% block largura %}max-w-7xl{% endblock %}
+{% block largura_header %}max-w-7xl{% endblock %}
+
+{% block conteudo %}
+
+<div class="mb-4 flex flex-wrap items-center gap-3">
+  <div>
+    <h1 class="text-xl font-semibold">
+      {{ DIAS_PT[dia.weekday()] }}, {{ dia.strftime('%d/%m') }}
+      {% if dia == hoje %}<span class="ml-1 text-sm text-sky-400">hoje</span>{% endif %}
+    </h1>
+    <p class="text-sm text-slate-400">{{ plano.edital.nome }}</p>
+  </div>
+
+  <div class="ml-auto flex items-center gap-2 text-sm">
+    <a class="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700" href="/?dia={{ ontem }}">&larr;</a>
+    {% if dia != hoje %}
+    <a class="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700" href="/">hoje</a>
+    {% endif %}
+    <a class="rounded bg-slate-800 px-2 py-1 hover:bg-slate-700" href="/?dia={{ amanha }}">&rarr;</a>
+    <button class="rounded bg-amber-600 px-3 py-1 font-medium hover:bg-amber-500"
+            hx-post="/planos/{{ plano.id }}/replanejar"
+            hx-target="#aviso" hx-swap="innerHTML">
+      Replanejar
+    </button>
+  </div>
+</div>
+
+<div id="resumo-dia" class="mb-5"
+     hx-get="/fragmentos/resumo-dia?dia={{ dia }}"
+     hx-trigger="metaConcluida from:body"
+     hx-swap="innerHTML">
+  {% include "partials/kpis.html" %}
+</div>
+
+{% if criado %}
+<div class="mb-4 rounded-lg border border-emerald-700 bg-emerald-900/20 p-3 text-sm text-emerald-300">
+  <strong>Plano criado: {{ plano.nome }}.</strong>
+  {{ criado.metas }} metas geradas
+  {% if criado.inicio and criado.fim %}
+  de {{ criado.inicio.strftime('%d/%m/%Y') }} a {{ criado.fim.strftime('%d/%m/%Y') }}
+  {% endif %}.
+  {% if criado.sobra %}
+  <span class="text-amber-400">
+    {{ criado.sobra }} blocos nao couberam no prazo — reduza o escopo ou aumente as horas.
+  </span>
+  {% endif %}
+  <a href="/agenda" class="ml-1 underline">ver a semana</a>
+</div>
+{% endif %}
+
+{% if plano.edital.data_prova is none %}
+<div class="mb-4 rounded-lg border border-slate-700 bg-slate-900/60 p-3 text-sm text-slate-300">
+  Este edital ainda nao tem data de prova — o plano foi montado num horizonte de 180 dias.
+  Quando o edital sair, preencha <code>data_prova</code> no YAML em <code>seeds/</code>
+  e gere o plano de novo.
+</div>
+{% elif dias_para_prova is not none and dias_para_prova < 0 %}
+<div class="mb-4 rounded-lg border border-amber-700 bg-amber-900/20 p-3 text-sm text-amber-300">
+  A data de prova deste edital ({{ plano.edital.data_prova.strftime('%d/%m/%Y') }}) ja passou —
+  o plano foi montado num horizonte de 180 dias.
+</div>
+{% endif %}
+
+<div id="aviso" class="mb-4"></div>
+
+{# ---------- duas colunas: metas + painel lateral ---------- #}
+<div class="grid gap-5 lg:grid-cols-3">
+
+  <div class="min-w-0 lg:col-span-2">
+    {% if atrasadas %}
+    <section class="mb-6">
+      <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-amber-400">
+        Atrasadas
+        <span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-xs">{{ atrasadas | length }}</span>
+      </h2>
+      {% for meta in atrasadas[:5] %}
+        {% include "partials/meta_item.html" %}
+      {% endfor %}
+      {% if atrasadas | length > 5 %}
+      <p class="text-xs text-slate-500">
+        + {{ atrasadas | length - 5 }} outras — use <strong>Replanejar</strong> para redistribuir tudo.
+      </p>
+      {% endif %}
+    </section>
+    {% endif %}
+
+    <section>
+      <div class="mb-2 flex items-baseline justify-between">
+        <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Metas do dia</h2>
+        <span class="text-xs text-slate-500">
+          {{ metas | selectattr('status.value', 'equalto', 'concluida') | list | length }}/{{ metas | length }} concluidas
+        </span>
+      </div>
+
+      {% if metas %}
+        {% for meta in metas %}
+          {% include "partials/meta_item.html" %}
+        {% endfor %}
+      {% else %}
+        <p class="rounded-lg border border-dashed border-slate-800 p-6 text-center text-sm text-slate-500">
+          Nenhuma meta para este dia.
+        </p>
+      {% endif %}
+    </section>
+  </div>
+
+  <aside class="min-w-0 space-y-4">
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Proximos dias</h2>
+      {% if proximos %}
+      <ul class="space-y-2 text-sm">
+        {% for p in proximos %}
+        <li class="flex items-baseline gap-2">
+          <a href="/?dia={{ p.dia }}" class="hover:text-sky-400">
+            {{ DIAS_PT[p.dia.weekday()][:3] }} {{ p.dia.strftime('%d/%m') }}
+          </a>
+          <span class="text-xs text-slate-500">{{ p.metas }} metas</span>
+          <span class="ml-auto text-xs text-slate-400">{{ p.minutos | hm }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+      <a href="/agenda" class="mt-3 inline-block text-xs text-sky-400 hover:underline">ver a semana toda</a>
+      {% else %}
+      <p class="text-sm text-slate-500">Nada agendado pela frente.</p>
+      {% endif %}
+    </section>
+
+    {% if risco %}
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Pontos a conquistar</h2>
+      <p class="mb-3 text-[11px] text-slate-500">
+        Onde a prova mais paga e voce ainda nao cobriu.
+      </p>
+      <ul class="space-y-2.5">
+        {% for d in risco %}
+        <li>
+          <div class="flex items-baseline gap-2 text-sm">
+            <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
+            <span class="truncate">{{ d.nome }}</span>
+            <span class="ml-auto shrink-0 text-xs text-slate-400">{{ d.risco }} pts</span>
+          </div>
+          <div class="mt-1 flex items-center gap-2 pl-4">
+            <div class="h-1 w-full overflow-hidden rounded-full bg-slate-800">
+              <div class="h-full rounded-full" style="width: {{ (d.cobertura * 100) | round }}%; background: {{ d.cor }}"></div>
+            </div>
+            <span class="shrink-0 text-[10px] text-slate-500">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+      <a href="/desempenho" class="mt-3 inline-block text-xs text-sky-400 hover:underline">painel completo</a>
+    </section>
+    {% endif %}
+
+    <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+      <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Plano</h2>
+      <dl class="space-y-1.5 text-sm">
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-500">Nome</dt>
+          <dd class="truncate">{{ plano.nome }}</dd>
+        </div>
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-500">Concluidas</dt>
+          <dd>{{ resumo.concluidas }}</dd>
+        </div>
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-500">Pendentes</dt>
+          <dd>{{ resumo.pendentes }}</dd>
+        </div>
+        <div class="flex justify-between gap-2">
+          <dt class="text-slate-500">Horas totais</dt>
+          <dd>{{ resumo.horas }}h</dd>
+        </div>
+      </dl>
+      <a href="/plano/novo" class="mt-3 inline-block text-xs text-sky-400 hover:underline">trocar de plano</a>
+    </section>
+
+  </aside>
+</div>
+{% endblock %}

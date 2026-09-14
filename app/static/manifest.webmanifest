@@ -1,0 +1,37 @@
+{
+  "name": "Tutory-Flow — Organizador de Estudos",
+  "short_name": "Tutory-Flow",
+  "description": "Plano de estudos, metas diarias com cronometro e ciclos de revisao.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#020617",
+  "theme_color": "#0b1220",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/static/icone-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/static/icone-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    { "name": "Hoje", "url": "/" },
+    { "name": "Agenda", "url": "/agenda" },
+    { "name": "Desempenho", "url": "/desempenho" }
+  ]
+}

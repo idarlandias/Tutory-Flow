@@ -1,0 +1,12 @@
+services:
+  tutory-flow:
+    build: .
+    container_name: tutory_flow
+    ports:
+      - "8600:8600"
+    volumes:
+      - ./data:/app/data
+      - ./seeds:/app/seeds
+    env_file:
+      - .env
+    restart: unless-stopped
