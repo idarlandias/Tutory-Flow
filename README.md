@@ -44,7 +44,7 @@ importados automaticamente e voce cai na tela de criacao de plano.
 .venv/Scripts/python -m pytest -q
 ```
 
-54 testes cobrindo os tres motores (geracao do plano, ciclos de revisao,
+75 testes cobrindo os tres motores (geracao do plano, ciclos de revisao,
 replanejamento) e um smoke de ponta a ponta pela API.
 
 ## Como funciona
@@ -262,6 +262,35 @@ dependencia do app). Mude o desenho la e rode o script para regerar os PNGs.
 O `sw.js` e um service worker de proposito minimo: passa tudo direto para a rede, sem
 cache. Cachear telas aqui mostraria metas desatualizadas, e sem o PC ligado nao existe
 app para servir de qualquer jeito.
+
+## Simulados e questoes avulsas
+
+A aba **Simulados** registra o desempenho que acontece fora do plano:
+
+- **Lista avulsa** — resolveu questoes soltas de uma disciplina no Radar, lanca ali.
+- **Simulado completo** — um par acertos/total por disciplina. Disciplina em branco fica
+  de fora, entao simulado parcial nao vira zero em materia que nao caiu.
+
+Tudo isso entra no painel junto com o que veio das metas: taxa por disciplina, total de
+acertos e horas estudadas somam as duas fontes. O historico mostra a variacao em pontos
+percentuais entre simulados consecutivos.
+
+## Links dos materiais
+
+A aba **Materiais** lista os assuntos do edital ativo e guarda, para cada um, o link da
+aula/PDF e o da lista de questoes. O que for salvo ali vira botao em **todas as metas
+daquele assunto**, inclusive nas revisoes futuras.
+
+## Subir junto com o Windows
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts/instalar-servicos.ps1
+```
+
+Registra duas tarefas no logon: a instancia autenticada na 8600 (onde o tunel bate) e a
+local sem senha na 8601 (a do atalho). O tunel rapido nao entra: como ele gera uma URL
+nova a cada execucao, subir sozinho so criaria um endereco que voce nao conhece — para
+tunel fixo, use um tunel nomeado com dominio proprio e `cloudflared service install`.
 
 ## Atalho na area de trabalho
 
