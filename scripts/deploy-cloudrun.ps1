@@ -52,8 +52,23 @@ Write-Host ""
 Write-Host "Habilitando APIs necessarias..." -ForegroundColor DarkGray
 & gcloud services enable run.googleapis.com cloudbuild.googleapis.com artifactregistry.googleapis.com --project $Projeto
 
-# --set-env-vars com '=' dentro da URL precisa de delimitador alternativo (^@^)
-$envArg = "^@^TUTORY_DATABASE_URL=$($vars['TUTORY_DATABASE_URL'])@TUTORY_SENHA=$($vars['TUTORY_SENHA'])@TUTORY_USUARIO=$(if ($vars['TUTORY_USUARIO']) { $vars['TUTORY_USUARIO'] } else { 'idarlan' })@TUTORY_TZ=America/Fortaleza"
+# --env-vars-file em vez de --set-env-vars: a connection string do Postgres
+# contem "@" (separando senha e host) e ":" e "/", que quebram qualquer
+# delimitador de linha de comando. Ja custou um deploy: usando "@" como
+# delimitador, o gcloud partiu a URL na senha e o SQLAlchemy tentou ler o
+# resto como numero de porta — com a senha aparecendo no log de erro.
+$envFile = Join-Path $env:TEMP "tutory-env-$(Get-Random).yaml"
+$usuario = if ($vars['TUTORY_USUARIO']) { $vars['TUTORY_USUARIO'] } else { 'idarlan' }
+
+# aspas simples no YAML: o valor vai literal, e '' escapa aspas internas
+function Yaml-Escape([string]$v) { "'" + $v.Replace("'", "''") + "'" }
+
+@(
+    "TUTORY_DATABASE_URL: $(Yaml-Escape $vars['TUTORY_DATABASE_URL'])",
+    "TUTORY_SENHA: $(Yaml-Escape $vars['TUTORY_SENHA'])",
+    "TUTORY_USUARIO: $(Yaml-Escape $usuario)",
+    "TUTORY_TZ: 'America/Fortaleza'"
+) | Set-Content -Path $envFile -Encoding utf8
 
 Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -ForegroundColor Cyan
 & gcloud run deploy $Servico `
@@ -67,9 +82,11 @@ Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -
     --cpu 1 `
     --min-instances 0 `
     --max-instances 2 `
-    --set-env-vars $envArg
+    --env-vars-file $envFile
 
-if ($LASTEXITCODE -ne 0) { throw "deploy falhou" }
+$codigo = $LASTEXITCODE
+Remove-Item $envFile -Force -ErrorAction SilentlyContinue   # o arquivo tem segredo
+if ($codigo -ne 0) { throw "deploy falhou" }
 
 $url = (& gcloud run services describe $Servico --project $Projeto --region $Regiao --format "value(status.url)")
 Write-Host ""
