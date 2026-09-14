@@ -53,10 +53,32 @@ MODELOS = [
 ]
 
 
+def _do_env_deploy() -> str:
+    """Le TUTORY_DATABASE_URL do .env.deploy, se existir.
+
+    O mesmo arquivo usado pelo deploy — evita ter que exportar a variavel na
+    mao so para rodar a migracao.
+    """
+    arquivo = RAIZ / ".env.deploy"
+    if not arquivo.exists():
+        return ""
+
+    for linha in arquivo.read_text(encoding="utf-8").splitlines():
+        linha = linha.strip()
+        if linha.startswith("TUTORY_DATABASE_URL="):
+            return linha.split("=", 1)[1].strip()
+    return ""
+
+
 def _url_destino() -> str:
-    url = os.environ.get("TUTORY_DATABASE_URL", "").strip()
+    # variavel de ambiente vence, para dar como sobrescrever pontualmente
+    url = os.environ.get("TUTORY_DATABASE_URL", "").strip() or _do_env_deploy()
     if not url:
-        sys.exit("Defina TUTORY_DATABASE_URL com a string de conexao do Postgres.")
+        sys.exit(
+            "Nao encontrei a conexao do Postgres.\n"
+            "Crie o arquivo .env.deploy na raiz do projeto com a linha:\n"
+            "  TUTORY_DATABASE_URL=postgresql://usuario:senha@host/banco?sslmode=require"
+        )
     if url.startswith("postgres://"):
         url = url.replace("postgres://", "postgresql+psycopg://", 1)
     elif url.startswith("postgresql://"):
