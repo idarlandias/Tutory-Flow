@@ -11,7 +11,10 @@ locais apontando para o mesmo banco — uma verdade so, tres portas de entrada:
 |---|---|---|
 | Nuvem (celular, PC desligado) | `tutory-flow-…run.app` | sim |
 | Atalho da area de trabalho | `127.0.0.1:8601` | nao (so loopback) |
-| Tunel Cloudflare | `127.0.0.1:8600` | sim |
+
+O tunel Cloudflare e a instancia 8600 foram aposentados: o acesso de fora virou o
+Cloud Run, que nao depende do PC ligado.
+
 
 ## Stack
 

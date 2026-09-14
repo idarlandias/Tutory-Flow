@@ -2,17 +2,16 @@
 #
 #     powershell -ExecutionPolicy Bypass -File scripts/instalar-servicos.ps1
 #
-# Registra duas tarefas no Agendador, ambas no logon do usuario:
-#   - "Tutory-Flow servidor"  porta 8600 COM senha (e onde o tunel bate)
-#   - "Tutory-Flow local"     porta 8601 SEM senha, presa em 127.0.0.1
+# Registra a instancia local no logon do usuario:
+#   - "Tutory-Flow local"  porta 8601 SEM senha, presa em 127.0.0.1
 #
-# O tunel em si NAO entra aqui: o tunel rapido gera uma URL nova a cada
-# execucao, entao subir sozinho so criaria um endereco que voce nao conhece.
-# Para tunel fixo, use um tunel nomeado do Cloudflare com dominio proprio e
-# depois `cloudflared service install` (veja o README).
+# E a instancia que o atalho da area de trabalho abre. Ela le o MESMO banco
+# Neon que o Cloud Run, entao o que voce registra aqui aparece no celular.
+#
+# A instancia da 8600 (com senha, para o tunel) foi removida: o acesso de fora
+# passou a ser o Cloud Run, que nao depende do PC ligado.
 #
 # Para remover:
-#   Unregister-ScheduledTask -TaskName "Tutory-Flow servidor" -Confirm:$false
 #   Unregister-ScheduledTask -TaskName "Tutory-Flow local" -Confirm:$false
 
 $ErrorActionPreference = "Stop"
@@ -54,13 +53,10 @@ function Registrar-Instancia {
     Write-Host "  $Nome  (porta $Porta$(if ($SemSenha) { ', sem senha, so local' } else { ', com senha' }))" -ForegroundColor Green
 }
 
-Write-Host "Registrando tarefas de inicializacao:" -ForegroundColor Cyan
-Registrar-Instancia -Nome "Tutory-Flow servidor" -Porta 8600 -SemSenha $false `
-    -Descricao "Instancia autenticada do Tutory-Flow, usada pelo tunel"
+Write-Host "Registrando tarefa de inicializacao:" -ForegroundColor Cyan
 Registrar-Instancia -Nome "Tutory-Flow local" -Porta 8601 -SemSenha $true `
     -Descricao "Instancia local do Tutory-Flow, usada pelo atalho da area de trabalho"
 
 Write-Host ""
-Write-Host "Sobem sozinhas no proximo logon. Para iniciar agora:" -ForegroundColor DarkGray
-Write-Host "  Start-ScheduledTask -TaskName 'Tutory-Flow servidor'" -ForegroundColor DarkGray
+Write-Host "Sobe sozinha no proximo logon. Para iniciar agora:" -ForegroundColor DarkGray
 Write-Host "  Start-ScheduledTask -TaskName 'Tutory-Flow local'" -ForegroundColor DarkGray
