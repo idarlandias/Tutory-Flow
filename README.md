@@ -9,12 +9,12 @@ locais apontando para o mesmo banco — uma verdade so, tres portas de entrada:
 
 | Entrada | Endereco | Senha |
 |---|---|---|
-| Nuvem (celular, PC desligado) | `tutory-flow-…run.app` | sim |
-| Atalho da area de trabalho | `127.0.0.1:8601` | nao (so loopback) |
+| Link (celular, qualquer lugar) | `tutory-flow-…run.app` | sim |
+| Atalho da area de trabalho | abre o mesmo link em janela de app | sim |
 
-O tunel Cloudflare e a instancia 8600 foram aposentados: o acesso de fora virou o
-Cloud Run, que nao depende do PC ligado.
-
+O PC nao roda mais servidor nenhum: sobrou so a tarefa de backup das 22h. O atalho
+virou um lancador do link da nuvem. A instancia local e o tunel Cloudflare foram
+aposentados — os dois liam o mesmo banco e custavam um processo ligado o tempo todo.
 
 ## Stack
 
@@ -336,7 +336,16 @@ depois de um tempo parado leva ~3-5s para acordar. Na nuvem a URL e publica, ent
 `tests/test_postgres_compat.py` compila o SQL para os dois dialetos sem precisar de um
 servidor Postgres de pe.
 
-## Subir junto com o Windows
+## Voltar a rodar local (plano de fuga)
+
+Se o Neon sair do ar ou a conta acabar:
+
+1. restaure um backup do OneDrive para `data/tutory.db`
+2. comente `TUTORY_DATABASE_URL` no `.env`
+3. rode `scripts/instalar-servicos.ps1` e troque a `$url` do `abrir-tutory.ps1` por
+   `http://127.0.0.1:8601/`
+
+## Subir junto com o Windows (opcional, so no modo local)
 
 ```bash
 powershell -ExecutionPolicy Bypass -File scripts/instalar-servicos.ps1
@@ -353,15 +362,9 @@ tunel fixo, use um tunel nomeado com dominio proprio e `cloudflared service inst
 powershell -ExecutionPolicy Bypass -File scripts/criar-atalho.ps1
 ```
 
-Cria **Tutory-Flow.lnk** na area de trabalho com o icone do app. O atalho chama
-`scripts/abrir-tutory.ps1`, que sobe uma instancia local na porta **8601** (se ainda nao
-estiver rodando) e abre o Chrome ou Edge em modo `--app`: janela limpa, sem barra de
-endereco, com icone proprio na barra de tarefas.
-
-**Essa instancia local nao pede senha, e isso e proposital.** Ela escuta apenas em
-127.0.0.1 — nada de fora da maquina alcanca a porta 8601. A senha existe para proteger o
-tunel publico, que aponta para a 8600 e continua exigindo autenticacao. Assim o atalho
-entra direto sem precisar guardar senha nenhuma em arquivo.
+Cria **Tutory-Flow.lnk** com o icone do app. Ele chama `scripts/abrir-tutory.ps1`, que
+abre o Chrome ou Edge em modo `--app` no endereco da nuvem: janela limpa, sem barra de
+endereco, com icone proprio na barra de tarefas. Nenhum servidor sobe no PC.
 
 As duas instancias compartilham o mesmo `data/tutory.db`. Por isso o SQLite roda em modo
 **WAL** com `busy_timeout`: sem isso, gravar pelo celular e pelo desktop ao mesmo tempo

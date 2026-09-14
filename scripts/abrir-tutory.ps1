@@ -1,52 +1,23 @@
-# Abre o Tutory-Flow como aplicativo, sem pedir senha.
+# Abre o Tutory-Flow como aplicativo, apontando para a nuvem.
 #
-# Sobe (se preciso) uma instancia LOCAL na porta 8601, presa em 127.0.0.1 e sem
-# senha, e abre o navegador em modo app — janela limpa, sem barra de endereco.
+# Nao sobe servidor nenhum no PC: o app vive no Cloud Run e os dados no
+# Postgres do Neon. O atalho da area de trabalho chama este script.
 #
-# Por que sem senha: a senha existe para proteger o tunel publico, que aponta
-# para a porta 8600. A 8601 so aceita conexao da propria maquina, entao nao ha
-# o que proteger — e assim nenhuma senha fica guardada em arquivo.
+# Antes este script subia uma instancia local na porta 8601. Ela ficou
+# redundante quando o app foi para a nuvem — as duas liam o MESMO banco, e a
+# local ainda custava um processo Python ligado o tempo todo.
 #
-# Chamado pelo atalho da area de trabalho (veja scripts/criar-atalho.ps1).
+# Se um dia precisar rodar local de novo (Neon fora do ar, conta encerrada):
+#   1. restaure um backup do OneDrive para data/tutory.db
+#   2. comente TUTORY_DATABASE_URL no .env
+#   3. rode scripts/instalar-servicos.ps1 e troque $url abaixo por
+#      http://127.0.0.1:8601/
 
 $ErrorActionPreference = "Stop"
-$raiz = Split-Path -Parent $PSScriptRoot
-Set-Location $raiz
 
-$porta = 8601
-$url = "http://127.0.0.1:$porta/"
-$python = Join-Path $raiz ".venv\Scripts\python.exe"
+$url = "https://tutory-flow-180261925282.southamerica-east1.run.app/"
 
-if (-not (Test-Path $python)) {
-    [System.Windows.Forms.MessageBox]::Show(
-        "Ambiente virtual nao encontrado em .venv. Rode: python -m venv .venv e instale o requirements.txt",
-        "Tutory-Flow") | Out-Null
-    exit 1
-}
-
-# --- sobe o servidor local se ainda nao estiver de pe ----------------------
-$emPe = Test-NetConnection -ComputerName 127.0.0.1 -Port $porta `
-    -InformationLevel Quiet -WarningAction SilentlyContinue
-
-if (-not $emPe) {
-    # No Windows, $env:X = "" APAGA a variavel em vez de deixa-la vazia — por
-    # isso a instancia local usa um sinalizador proprio em vez de zerar a senha.
-    $env:TUTORY_SEM_SENHA = "1"
-    Start-Process -FilePath $python `
-        -ArgumentList "-m", "uvicorn", "app.main:app", "--host", "127.0.0.1", "--port", "$porta" `
-        -WorkingDirectory $raiz -WindowStyle Hidden
-
-    # espera o servidor responder antes de abrir a janela
-    for ($i = 0; $i -lt 30; $i++) {
-        Start-Sleep -Milliseconds 400
-        try {
-            $r = Invoke-WebRequest -Uri "$url`health" -UseBasicParsing -TimeoutSec 2
-            if ($r.StatusCode -eq 200) { break }
-        } catch { }
-    }
-}
-
-# --- abre em modo aplicativo ----------------------------------------------
+# --app abre sem barra de endereco e com icone proprio na barra de tarefas
 $navegadores = @(
     "$env:ProgramFiles\Google\Chrome\Application\chrome.exe",
     "${env:ProgramFiles(x86)}\Google\Chrome\Application\chrome.exe",
@@ -57,7 +28,6 @@ $navegadores = @(
 $navegador = $navegadores | Where-Object { Test-Path $_ } | Select-Object -First 1
 
 if ($navegador) {
-    # --app abre sem barra de endereco e com icone proprio na barra de tarefas
     Start-Process -FilePath $navegador -ArgumentList "--app=$url"
 } else {
     Start-Process $url   # navegador padrao, janela comum
