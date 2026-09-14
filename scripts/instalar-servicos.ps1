@@ -29,15 +29,18 @@ function Registrar-Instancia {
         [string]$Descricao
     )
 
-    # O uvicorn e chamado por um cmd wrapper para conseguir definir a variavel
-    # de ambiente por tarefa — Register-ScheduledTask nao tem campo para isso.
-    $env_prefixo = if ($SemSenha) { "set TUTORY_SEM_SENHA=1&& " } else { "" }
-    $comando = "$env_prefixo`"$python`" -m uvicorn app.main:app --host 127.0.0.1 --port $Porta"
+    # O lancador VBS inicia o uvicorn com janela oculta. Ver comentarios no
+    # proprio subir-oculto.vbs: pythonw quebra o logging e o principal S4U do
+    # agendador, que seria o caminho limpo, exige elevacao.
+    $vbs = Join-Path $raiz "scripts\subir-oculto.vbs"
+    $argumentos = "`"$vbs`" $Porta"
+    if ($SemSenha) { $argumentos += " --env-file .env.local" }
 
-    $acao = New-ScheduledTaskAction -Execute "$env:SystemRoot\System32\cmd.exe" `
-        -Argument "/c $comando" -WorkingDirectory $raiz
+    $acao = New-ScheduledTaskAction -Execute "$env:SystemRoot\System32\wscript.exe" `
+        -Argument $argumentos -WorkingDirectory $raiz
 
     $gatilho = New-ScheduledTaskTrigger -AtLogOn -User $env:USERNAME
+
 
     # sem limite de tempo: e um servidor, roda o dia inteiro
     $config = New-ScheduledTaskSettingsSet `

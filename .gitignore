@@ -9,6 +9,7 @@ data/*.db-shm
 data/*.db-journal
 data/backups/
 .env
+.env.local
 .pytest_cache/
 scratchpad/
 *.log
