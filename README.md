@@ -4,14 +4,21 @@ Organizador pessoal de estudos para concursos: gera um plano a partir do edital 
 tempo que voce realmente tem, entrega metas diarias com cronometro, registra acertos,
 agenda ciclos de revisao e reorganiza a semana com um clique quando voce atrasa.
 
-Uso pessoal, single-user, roda local. Sem login, sem assinatura, sem nuvem.
+Uso pessoal, single-user. **No ar em Cloud Run + Neon Postgres**, com as instancias
+locais apontando para o mesmo banco — uma verdade so, tres portas de entrada:
+
+| Entrada | Endereco | Senha |
+|---|---|---|
+| Nuvem (celular, PC desligado) | `tutory-flow-…run.app` | sim |
+| Atalho da area de trabalho | `127.0.0.1:8601` | nao (so loopback) |
+| Tunel Cloudflare | `127.0.0.1:8600` | sim |
 
 ## Stack
 
 | Camada | Tecnologia |
 |---|---|
 | Back-end | FastAPI + SQLAlchemy 2 |
-| Banco | SQLite (`data/tutory.db`) |
+| Banco | Postgres (Neon) na nuvem · SQLite em arquivo no modo local |
 | Front | Jinja2 + HTMX + Alpine.js + Tailwind (CDN) — sem build step |
 | Graficos | Chart.js |
 | Agendador | APScheduler (lembrete diario de lei seca) |

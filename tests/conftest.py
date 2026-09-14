@@ -12,13 +12,25 @@ os.environ["TUTORY_DB_PATH"] = str(Path(tempfile.gettempdir()) / "tutory_test.db
 # maquina local tenha o tunel configurado. A auth tem suite propria em
 # tests/test_security.py.
 os.environ["TUTORY_SENHA"] = ""
+# E o banco: varios testes chamam drop_all(). Com TUTORY_DATABASE_URL apontando
+# para o Neon no .env — que e o caso desde que o app foi para a nuvem —, eles
+# apagariam o banco de PRODUCAO. Zerar aqui faz o db_path voltar a valer.
+os.environ["TUTORY_DATABASE_URL"] = ""
 
 import pytest  # noqa: E402
 from sqlalchemy import create_engine  # noqa: E402
 from sqlalchemy.orm import sessionmaker  # noqa: E402
 
-from app.database import Base  # noqa: E402
+from app.database import Base, engine as engine_do_app  # noqa: E402
 from app.models import Assunto, Disciplina, Edital, LeiSecaTexto, Plano  # noqa: E402
+
+# Cinto e suspensorio: se por qualquer motivo o engine do app nao for SQLite,
+# a suite para aqui em vez de destruir dados reais.
+if engine_do_app.dialect.name != "sqlite":
+    raise RuntimeError(
+        "Os testes so rodam em SQLite — o engine do app aponta para "
+        f"'{engine_do_app.dialect.name}'. Abortando antes de apagar dados reais."
+    )
 
 
 @pytest.fixture()
