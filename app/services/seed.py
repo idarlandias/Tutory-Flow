@@ -8,7 +8,7 @@ import yaml
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.models import Assunto, Disciplina, Edital, LeiSecaTexto
+from app.models import Assunto, Disciplina, Edital, EventoCronograma, LeiSecaTexto
 
 # paleta usada pra colorir a agenda por disciplina
 CORES = [
@@ -79,6 +79,20 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
                     tendencia=assunto.get("tendencia", ""),
                 )
             )
+
+    for k, evento in enumerate(dados.get("cronograma") or []):
+        db.add(
+            EventoCronograma(
+                edital=edital,
+                item=evento.get("item", k + 1),
+                titulo=evento["titulo"],
+                descricao=evento.get("descricao", ""),
+                inicio=_data(evento["inicio"]),
+                fim=_data(evento.get("fim")),
+                acao=bool(evento.get("acao", False)),
+                ordem=k,
+            )
+        )
 
     lei_seca = dados.get("lei_seca") or {}
     minutos = lei_seca.get("minutos", 15)

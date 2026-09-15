@@ -185,3 +185,59 @@ lei_seca:
     - "CF/88 - Art. 37 a 41 (administracao publica)"
     - "CF/88 - Art. 144 (seguranca publica)"
     - "Codigo Penal - Crimes contra a Administracao Publica"
+
+# ---------------------------------------------------------------------------
+# CRONOGRAMA OFICIAL — Anexo "Cronograma de Atividades" do edital 003/2026.
+# Copiado item a item do PDF; o campo `item` e o numero de la, pra conferir.
+#
+# `acao: true` marca o que EXIGE algo de voce (inscrever, enviar documento,
+# recorrer, comparecer). O resto e divulgacao pra acompanhar. Perder um evento
+# de acao elimina; perder uma divulgacao so atrasa a noticia.
+#
+# O proprio edital avisa: "As datas deste Cronograma de Atividades sao
+# provaveis, tendo em vista que poderao sofrer alteracoes". Confira no site da
+# Consulpam antes de contar com qualquer uma.
+# ---------------------------------------------------------------------------
+cronograma:
+  - { item: 1,  titulo: "Publicacao do edital", inicio: "2026-09-04" }
+  - { item: 2,  titulo: "Impugnacao ao edital", inicio: "2026-09-04", fim: "2026-09-05", acao: true,
+      descricao: "Dirigida ao Instituto Consulpam por editais@institutoconsulpam.com.br" }
+  - { item: 3,  titulo: "Isencao da taxa de inscricao", inicio: "2026-09-08", fim: "2026-09-09", acao: true,
+      descricao: "Somente pela internet, com a documentacao comprobatoria escaneada em PDF" }
+  - { item: 4,  titulo: "Retificacao do edital, se houver", inicio: "2026-09-11" }
+  - { item: 5,  titulo: "INSCRICAO NO CONCURSO", inicio: "2026-09-04", fim: "2026-09-21", acao: true,
+      descricao: "Somente pela internet, no site www.consulpam.com.br. Sem isto, nada do resto importa." }
+  - { item: 6,  titulo: "Envio de documentos da Investigacao Social", inicio: "2026-09-04", fim: "2026-09-25", acao: true,
+      descricao: "Periodo para enviar os documentos da Investigacao Social no site do concurso" }
+  - { item: 7,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2026-09-14" }
+  - { item: 8,  titulo: "Recurso do resultado de isencao", inicio: "2026-09-15", fim: "2026-09-16", acao: true,
+      descricao: "Somente online, no site do concurso" }
+  - { item: 9,  titulo: "Resultado definitivo dos pedidos de isencao", inicio: "2026-09-18",
+      descricao: "Quem teve o pedido indeferido ainda pode se inscrever como pagante" }
+  - { item: 10, titulo: "Resultado preliminar das inscricoes", inicio: "2026-09-25",
+      descricao: "Inclui PcD, cotas para pessoas negras e pedidos de condicoes especiais" }
+  - { item: 11, titulo: "Recurso do resultado das inscricoes", inicio: "2026-09-28", fim: "2026-09-29", acao: true,
+      descricao: "Somente online, na area do candidato" }
+  - { item: 12, titulo: "Recurso das condicoes especiais", inicio: "2026-09-28", fim: "2026-09-29", acao: true,
+      descricao: "Somente online, no site do concurso" }
+  - { item: 13, titulo: "Resultado definitivo das inscricoes", inicio: "2026-10-06" }
+  - { item: 14, titulo: "Cartao de Identificacao do Candidato", inicio: "2026-11-19", acao: true,
+      descricao: "Traz o local e o horario da sua prova. Baixe e confira o local com antecedencia." }
+  - { item: 15, titulo: "PROVA OBJETIVA", inicio: "2026-11-29", acao: true,
+      descricao: "Portoes abrem 14:00 e FECHAM 14:40. Prova das 15:00 as 18:00. Chegue antes das 14:40." }
+  - { item: 16, titulo: "Gabaritos preliminares", inicio: "2026-11-30" }
+  - { item: 17, titulo: "Recurso dos gabaritos preliminares", inicio: "2026-12-01", fim: "2026-12-02", acao: true }
+  - { item: 18, titulo: "Gabaritos oficiais e resultado dos recursos", inicio: "2026-12-07" }
+  - { item: 19, titulo: "Resultado preliminar da prova objetiva", inicio: "2026-12-08" }
+  - { item: 20, titulo: "Recurso do resultado da prova", inicio: "2026-12-09", fim: "2026-12-10", acao: true }
+  - { item: 21, titulo: "Resultado pos-recurso da prova objetiva", inicio: "2026-12-11" }
+  - { item: 22, titulo: "Convocacao para a Heteroidentificacao", inicio: "2026-12-11" }
+  - { item: 23, titulo: "Avaliacao de Heteroidentificacao", inicio: "2026-12-12", acao: true,
+      descricao: "Horario e local saem na convocacao. Pode ser online, por videoconferencia." }
+  - { item: 24, titulo: "Resultado preliminar da Investigacao Social", inicio: "2026-12-14" }
+  - { item: 25, titulo: "Resultado preliminar da Heteroidentificacao", inicio: "2026-12-14" }
+  - { item: 26, titulo: "Recurso da Investigacao Social", inicio: "2026-12-15", fim: "2026-12-16", acao: true }
+  - { item: 27, titulo: "Recurso da Heteroidentificacao", inicio: "2026-12-15", fim: "2026-12-16", acao: true }
+  - { item: 28, titulo: "Resultado definitivo da Investigacao Social", inicio: "2026-12-18" }
+  - { item: 29, titulo: "Resultado definitivo da Heteroidentificacao", inicio: "2026-12-18" }
+  - { item: 30, titulo: "RESULTADO FINAL DO CONCURSO", inicio: "2026-12-18" }

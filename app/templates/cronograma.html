@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% block titulo %}Cronograma{% endblock %}
+
+{% block conteudo %}
+{#
+  Cores por NIVEL, nao por data: um prazo que fecha em 6 dias fica vermelho
+  mesmo sendo menos importante que a prova, e um evento de divulgacao nunca
+  alarma, por mais perto que esteja. Quem decide o nivel e services/cronograma.
+#}
+{% set borda = {'critico': 'border-rose-500', 'atencao': 'border-amber-500',
+                'aguardando': 'border-slate-700', 'encerrado': 'border-slate-800'} %}
+{% set texto = {'critico': 'text-rose-300', 'atencao': 'text-amber-300',
+                'aguardando': 'text-slate-300', 'encerrado': 'text-slate-500'} %}
+{% set chip  = {'critico': 'bg-rose-500/15 text-rose-300 ring-rose-500/30',
+                'atencao': 'bg-amber-500/15 text-amber-300 ring-amber-500/30',
+                'aguardando': 'bg-slate-700/30 text-slate-400 ring-slate-600/30',
+                'encerrado': 'bg-slate-800/50 text-slate-600 ring-slate-700/30'} %}
+{% set ponto = {'critico': 'bg-rose-500', 'atencao': 'bg-amber-500',
+                'aguardando': 'bg-slate-600', 'encerrado': 'bg-slate-700'} %}
+
+<div class="mb-5">
+  <h1 class="text-xl font-bold tracking-tight">Cronograma do concurso</h1>
+  <p class="mt-1 text-sm text-slate-400">
+    {{ edital.nome }} · {{ agenda.acoes_restantes }} prazo{{ 's' if agenda.acoes_restantes != 1 }} ainda
+    depende{{ 'm' if agenda.acoes_restantes != 1 }} de voce.
+  </p>
+</div>
+
+{# ---------- o que fazer agora ---------- #}
+{% if agenda.urgentes %}
+<section class="mb-6">
+  <h2 class="mb-2 text-sm font-semibold uppercase tracking-wide text-rose-400">Prazo aberto agora</h2>
+  {# auto-fit e nao numero fixo de colunas: a quantidade de prazos abertos muda
+     ao longo do concurso, e coluna fixa deixaria uma ficha sozinha na linha #}
+  <div class="grid gap-3 grid-cols-[repeat(auto-fit,minmax(260px,1fr))]">
+    {% for l in agenda.urgentes %}
+    <div class="rounded-lg border-l-4 {{ borda[l.nivel] }} bg-slate-900/70 p-4">
+      <div class="flex items-baseline justify-between gap-3">
+        <h3 class="min-w-0 font-semibold {{ texto[l.nivel] }}">{{ l.evento.titulo }}</h3>
+        <span class="shrink-0 text-2xl font-bold tabular-nums {{ texto[l.nivel] }}">
+          {{ l.dias }}<span class="text-sm font-normal">d</span>
+        </span>
+      </div>
+      <p class="mt-1 text-xs uppercase tracking-wide text-slate-500">{{ l.frase }}</p>
+      {% if l.evento.descricao %}
+      <p class="mt-2 text-sm text-slate-400">{{ l.evento.descricao }}</p>
+      {% endif %}
+      <p class="mt-2 font-mono text-xs text-slate-500">{{ l.evento.rotulo_data }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{# ---------- dois marcos fixos ---------- #}
+<div class="mb-6 grid gap-3 sm:grid-cols-2">
+  {% if agenda.proxima_acao %}
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
+    <p class="text-xs uppercase tracking-wide text-slate-500">Proxima coisa a fazer</p>
+    <p class="mt-1 font-semibold {{ texto[agenda.proxima_acao.nivel] }}">{{ agenda.proxima_acao.evento.titulo }}</p>
+    <p class="text-sm text-slate-400">{{ agenda.proxima_acao.frase }} · {{ agenda.proxima_acao.evento.rotulo_data }}</p>
+  </div>
+  {% endif %}
+  {% if agenda.prova %}
+  <div class="rounded-lg border border-sky-800 bg-sky-950/30 p-3">
+    <p class="text-xs uppercase tracking-wide text-sky-500">Dia da prova</p>
+    <p class="mt-1 font-semibold text-sky-200">
+      {{ agenda.prova.evento.inicio.strftime('%d/%m/%Y') }}
+      <span class="font-normal text-sky-400">· {{ agenda.prova.frase }}</span>
+    </p>
+    <p class="text-sm text-slate-400">Portoes fecham 14:40 · prova 15:00 as 18:00</p>
+  </div>
+  {% endif %}
+</div>
+
+{# ---------- linha do tempo ---------- #}
+<section class="mb-6">
+  <div class="mb-2 flex flex-wrap items-baseline justify-between gap-2">
+    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Linha do tempo</h2>
+    <div class="flex flex-wrap gap-3 text-xs text-slate-500">
+      <span class="inline-flex items-center gap-1"><i class="h-2 w-2 rounded-full bg-rose-500"></i> prazo apertado</span>
+      <span class="inline-flex items-center gap-1"><i class="h-2 w-2 rounded-full bg-amber-500"></i> se aproximando</span>
+      <span class="inline-flex items-center gap-1"><i class="h-2 w-2 rounded-full bg-slate-600"></i> so acompanhar</span>
+    </div>
+  </div>
+
+  <ol class="relative border-l border-slate-800 pl-5">
+    {% for l in agenda.linhas %}
+    {% if l.situacao != 'encerrado' %}
+    <li class="relative mb-3">
+      <span class="absolute -left-[26px] top-2 h-2.5 w-2.5 rounded-full ring-4 ring-slate-950 {{ ponto[l.nivel] }}"></span>
+      <div class="rounded-lg border border-slate-800 bg-slate-900/50 p-3
+                  {% if l.nivel in ('critico', 'atencao') %}border-l-4 {{ borda[l.nivel] }}{% endif %}">
+        <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+          <h3 class="min-w-0 font-medium {{ texto[l.nivel] }}">
+            {{ l.evento.titulo }}
+            {% if l.evento.acao %}
+            <span class="ml-1 rounded px-1.5 py-0.5 align-middle text-[10px] uppercase tracking-wide ring-1 {{ chip[l.nivel] }}">acao sua</span>
+            {% endif %}
+          </h3>
+          <span class="shrink-0 font-mono text-xs text-slate-500">{{ l.evento.rotulo_data }}</span>
+        </div>
+        <p class="mt-0.5 text-xs {% if l.nivel == 'critico' %}font-semibold text-rose-400{% else %}text-slate-500{% endif %}">
+          {{ l.frase }}
+        </p>
+        {% if l.evento.descricao %}
+        <p class="mt-1 text-sm text-slate-400">{{ l.evento.descricao }}</p>
+        {% endif %}
+      </div>
+    </li>
+    {% endif %}
+    {% endfor %}
+  </ol>
+</section>
+
+{# ---------- ja passou ---------- #}
+{% if agenda.encerrados %}
+<section class="mb-6">
+  <details class="rounded-lg border border-slate-800 bg-slate-900/40">
+    <summary class="cursor-pointer select-none px-3 py-2 text-sm text-slate-400">
+      Ja passou ({{ agenda.encerrados | length }})
+    </summary>
+    <ul class="border-t border-slate-800 px-3 py-2">
+      {% for l in agenda.encerrados %}
+      <li class="flex flex-wrap items-baseline justify-between gap-2 py-1 text-sm text-slate-500">
+        <span class="min-w-0">{{ l.evento.titulo }}</span>
+        <span class="shrink-0 font-mono text-xs">{{ l.evento.rotulo_data }}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </details>
+</section>
+{% endif %}
+
+<p class="text-xs text-slate-500">
+  Copiado item a item do Cronograma de Atividades do edital 003/2026.
+  O proprio edital avisa que <strong class="text-slate-400">estas datas sao provaveis</strong> e podem mudar —
+  confira no site da Consulpam antes de contar com qualquer uma.
+</p>
+{% endblock %}

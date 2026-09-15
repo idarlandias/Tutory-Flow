@@ -15,7 +15,16 @@ from fastapi.staticfiles import StaticFiles
 
 from app.config import BASE_DIR, settings
 from app.database import SessionLocal, init_db
-from app.routers import apostas, desempenho, materiais, metas, paginas, planos, registros
+from app.routers import (
+    apostas,
+    cronograma,
+    desempenho,
+    materiais,
+    metas,
+    paginas,
+    planos,
+    registros,
+)
 from app.security import BasicAuthMiddleware
 from app.services.seed import importar_pasta
 
@@ -109,3 +118,4 @@ app.include_router(desempenho.router)
 app.include_router(materiais.router)
 app.include_router(registros.router)
 app.include_router(apostas.router)
+app.include_router(cronograma.router)

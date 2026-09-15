@@ -56,6 +56,11 @@ class Edital(Base):
     leis_secas: Mapped[list[LeiSecaTexto]] = relationship(
         back_populates="edital", cascade="all, delete-orphan", order_by="LeiSecaTexto.ordem"
     )
+    cronograma: Mapped[list[EventoCronograma]] = relationship(
+        back_populates="edital",
+        cascade="all, delete-orphan",
+        order_by="EventoCronograma.inicio, EventoCronograma.item",
+    )
 
 
 class Disciplina(Base):
@@ -299,6 +304,65 @@ class RegistroItem(Base):
     @property
     def taxa(self) -> float | None:
         return self.acertos / self.total_questoes if self.total_questoes else None
+
+
+class EventoCronograma(Base):
+    """Uma linha do cronograma oficial do concurso.
+
+    Existe para nao ter que abrir o PDF do edital toda vez que bater a duvida
+    de "quando e que...". O campo que carrega o peso e `acao`: separa o que
+    EXIGE algo do candidato (inscrever, enviar documento, recorrer, comparecer)
+    do que e so divulgacao pra acompanhar. Perder um evento de acao elimina;
+    perder uma divulgacao so atrasa a noticia.
+    """
+
+    __tablename__ = "cronograma"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(ForeignKey("editais.id", ondelete="CASCADE"))
+    # numero do item no cronograma oficial, pra conferir contra o PDF
+    item: Mapped[int] = mapped_column(Integer, default=0)
+    titulo: Mapped[str] = mapped_column(String(120))
+    descricao: Mapped[str] = mapped_column(Text, default="")
+    inicio: Mapped[date] = mapped_column(Date, index=True)
+    # preenchido so quando o evento e uma janela de varios dias
+    fim: Mapped[date | None] = mapped_column(Date, nullable=True)
+    acao: Mapped[bool] = mapped_column(Boolean, default=False)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+
+    edital: Mapped[Edital] = relationship(back_populates="cronograma")
+
+    @property
+    def termina(self) -> date:
+        return self.fim or self.inicio
+
+    @property
+    def janela(self) -> bool:
+        return bool(self.fim and self.fim != self.inicio)
+
+    def dias(self, hoje: date | None = None) -> int:
+        """Dias ate abrir. Negativo depois de aberto."""
+        return (self.inicio - (hoje or date.today())).days
+
+    def dias_para_fechar(self, hoje: date | None = None) -> int:
+        return (self.termina - (hoje or date.today())).days
+
+    def situacao(self, hoje: date | None = None) -> str:
+        """encerrado | aberto | futuro."""
+        hoje = hoje or date.today()
+        if self.termina < hoje:
+            return "encerrado"
+        if self.inicio <= hoje <= self.termina:
+            return "aberto"
+        return "futuro"
+
+    @property
+    def rotulo_data(self) -> str:
+        if self.janela:
+            return (
+                f"{self.inicio.strftime('%d/%m')} a {self.fim.strftime('%d/%m/%Y')}"
+            )
+        return self.inicio.strftime("%d/%m/%Y")
 
 
 class LeiSecaTexto(Base):
