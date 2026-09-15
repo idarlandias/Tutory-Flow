@@ -127,8 +127,8 @@ def test_checklist_carrega_do_seed(cliente):
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
         por_item = {e.item: e for e in ed.cronograma}
-        # Investigacao Social: 3 certidoes + FIC + declaracao + envio
-        assert len(por_item[6].checklist) == 6
+        # Investigacao Social: 3 certidoes + cobrar FIC + FIC + declaracao + envio
+        assert len(por_item[6].checklist) == 7
         titulos = [i.titulo for i in por_item[6].checklist]
         assert any("FIC" in t for t in titulos)
         assert sum(1 for t in titulos if "Certidao negativa" in t) == 3
@@ -201,3 +201,47 @@ def test_reimportar_o_edital_nao_apaga_o_que_ja_foi_marcado(cliente):
         # e o que NAO estava marcado continua desmarcado
         outro = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
         assert outro.feito is False
+
+
+def test_progresso_sobrevive_a_insercao_de_item_no_meio(cliente, tmp_path):
+    """A chave do restore e o titulo, nao a posicao. Inserir uma providencia
+    nova antes das outras nao pode deslocar o que ja estava marcado — esse erro
+    seria silencioso e mandaria o progresso para o item errado."""
+    from pathlib import Path
+
+    import yaml
+
+    from app.config import BASE_DIR
+    from app.services.seed import importar_edital
+
+    original = Path(BASE_DIR) / "seeds" / "consulpam-2026-jaguaribe-amt.yaml"
+
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        evento = next(e for e in ed.cronograma if e.item == 6)
+        alvo = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
+        alvo.feito = True
+        alvo.feito_em = datetime(2026, 9, 15, 9, 0)
+        db.commit()
+
+    # mesma seed, com uma providencia extra ANTES das existentes
+    dados = yaml.safe_load(original.read_text(encoding="utf-8"))
+    ev = next(e for e in dados["cronograma"] if e["item"] == 6)
+    ev["checklist"].insert(0, {"titulo": "Providencia inventada no topo"})
+    remendada = tmp_path / "seed.yaml"
+    remendada.write_text(yaml.safe_dump(dados, allow_unicode=True), encoding="utf-8")
+
+    with SessionLocal() as db:
+        importar_edital(db, remendada, sobrescrever=True)
+
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        evento = next(e for e in ed.cronograma if e.item == 6)
+        eleitoral = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
+        assert eleitoral.feito is True, "o progresso escorregou de item"
+        nova = next(i for i in evento.checklist if "inventada" in i.titulo)
+        assert nova.feito is False, "a providencia nova herdou uma marcacao alheia"
+
+    # devolve o seed de verdade ao banco
+    with SessionLocal() as db:
+        importar_edital(db, original, sobrescrever=True)

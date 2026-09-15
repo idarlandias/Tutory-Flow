@@ -51,14 +51,18 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
     # O checklist e a unica coisa aqui que guarda PROGRESSO do usuario, e nao
     # dado derivado do edital. Apagar o edital cascateia ate ele e levaria
     # junto a lembranca de que a certidao ja foi pedida. Entao o que esta
-    # marcado e salvo pela chave estavel (item do cronograma + ordem do item)
-    # e reaplicado depois de recriar.
-    marcados: dict[tuple[int, int], datetime | None] = {}
+    # marcado e salvo antes e reaplicado depois de recriar.
+    #
+    # A chave e (item do cronograma, TITULO) e nao a ordem: inserir uma
+    # providencia nova no meio da lista empurra a ordem de todas as seguintes,
+    # e o progresso iria parar no item errado — silenciosamente, que e o pior
+    # jeito de errar aqui.
+    marcados: dict[tuple[int, str], datetime | None] = {}
     if existente:
         for evento in existente.cronograma:
             for item in evento.checklist:
                 if item.feito:
-                    marcados[(evento.item, item.ordem)] = item.feito_em
+                    marcados[(evento.item, item.titulo)] = item.feito_em
         db.delete(existente)
         db.flush()
 
@@ -112,7 +116,8 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
         )
         db.add(registro)
         for j, item in enumerate(evento.get("checklist") or []):
-            estava_feito = (numero, j) in marcados
+            chave = (numero, item["titulo"])
+            estava_feito = chave in marcados
             db.add(
                 ItemChecklist(
                     evento=registro,
@@ -121,7 +126,7 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
                     condicional=item.get("condicional", ""),
                     ordem=j,
                     feito=estava_feito,
-                    feito_em=marcados.get((numero, j)),
+                    feito_em=marcados.get(chave),
                 )
             )
 
