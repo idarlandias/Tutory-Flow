@@ -1,0 +1,189 @@
+{% extends "base.html" %}
+{% from "partials/selo_incidencia.html" import selo_incidencia %}
+{% block titulo %}Cobertura{% endblock %}
+
+{% block conteudo %}
+{% set cor_sit = {'completo': 'bg-emerald-500', 'teoria': 'bg-sky-500',
+                  'andamento': 'bg-amber-500', 'zerado': 'bg-slate-700'} %}
+
+<div class="mb-5">
+  <h1 class="text-xl font-bold tracking-tight">Cobertura do edital</h1>
+  <p class="mt-1 text-sm text-slate-400">
+    Quanto do conteúdo programático já foi estudado e o que falta.
+    Os <strong class="text-slate-300">{{ p.assuntos }} assuntos</strong> do Anexo III estão no plano —
+    nenhum ficou de fora.
+  </p>
+</div>
+
+{# ---------- os dois numeros que importam ---------- #}
+<div class="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4 sm:col-span-2">
+    <p class="text-xs uppercase tracking-wide text-slate-500">Do edital, por tempo de teoria</p>
+    <p class="mt-1 text-4xl font-bold tabular-nums">{{ (p.fracao * 100) | round(1) }}<span class="text-lg font-normal text-slate-400">%</span></p>
+    <div class="mt-2 h-2 overflow-hidden rounded bg-slate-800">
+      <div class="h-full rounded bg-sky-500" style="width: {{ (p.fracao * 100) | round(1) }}%"></div>
+    </div>
+    <p class="mt-2 text-xs text-slate-500">
+      {{ p.feitos | hm }} de {{ p.minutos | hm }} · faltam <strong class="text-slate-400">{{ p.restantes | hm }}</strong>
+    </p>
+  </div>
+
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4 sm:col-span-2">
+    <p class="text-xs uppercase tracking-wide text-slate-500">Dos pontos da prova</p>
+    <p class="mt-1 text-4xl font-bold tabular-nums text-emerald-400">
+      {{ p.pontos_cobertos | round(1) }}<span class="text-lg font-normal text-slate-400">/{{ p.total_pontos | round(0) | int }}</span>
+    </p>
+    <div class="mt-2 h-2 overflow-hidden rounded bg-slate-800">
+      <div class="h-full rounded bg-emerald-500" style="width: {{ (p.fracao_pontos * 100) | round(1) }}%"></div>
+    </div>
+    <p class="mt-2 text-xs text-slate-500">
+      {{ (p.fracao_pontos * 100) | round(1) }}% dos pontos do edital já passaram pelos seus olhos.
+      A nota mínima é {{ edital.nota_minima }}.
+    </p>
+  </div>
+</div>
+
+{# ---------- ritmo ---------- #}
+<div class="mb-6 rounded-lg border p-3 text-sm
+  {% if not p.ritmo.confiavel %}border-slate-800 bg-slate-900/60
+  {% elif p.ritmo.no_ritmo %}border-emerald-800 bg-emerald-950/30
+  {% else %}border-amber-700 bg-amber-950/25{% endif %}">
+  {% if not p.ritmo.confiavel %}
+    <p class="text-slate-400">
+      <strong class="text-slate-300">Ritmo ainda não calculado</strong> — {{ p.ritmo.motivo }}.
+      Nos primeiros dias, um dia bom ou ruim distorce a projeção inteira, e uma data de término
+      calculada em cima disso seria chute com cara de previsão.
+      {% if p.ritmo.dias_ate_prova is not none %}
+      Faltam {{ p.ritmo.dias_ate_prova }} dias para a prova.
+      {% endif %}
+    </p>
+  {% else %}
+    <p class="{% if p.ritmo.no_ritmo %}text-emerald-300{% else %}text-amber-300{% endif %}">
+      <strong>
+        {% if p.ritmo.no_ritmo %}No ritmo.{% else %}Atrás do ritmo.{% endif %}
+      </strong>
+      Você tem estudado <strong>{{ p.ritmo.minutos_por_dia | round(0) | int }} min por dia</strong>
+      em média nos {{ p.ritmo.dias_corridos }} dias de plano.
+      Nesse passo, o conteúdo termina em <strong>{{ p.ritmo.termino.strftime('%d/%m') }}</strong> —
+      {% if p.ritmo.folga >= 0 %}
+        {{ p.ritmo.folga }} dias antes da prova.
+      {% else %}
+        {{ -p.ritmo.folga }} dias <strong>depois</strong> da prova.
+      {% endif %}
+    </p>
+    {% if not p.ritmo.no_ritmo %}
+    <p class="mt-1 text-xs text-slate-400">
+      Para chegar a tempo você precisaria de
+      {{ (p.restantes / p.ritmo.dias_ate_prova) | round(0) | int }} min por dia daqui em diante.
+      Ou use <strong>Replanejar</strong> na tela Hoje para redistribuir o que sobrou.
+    </p>
+    {% endif %}
+  {% endif %}
+</div>
+
+{# ---------- por disciplina ---------- #}
+<section class="mb-8">
+  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Por disciplina</h2>
+  <p class="mb-3 text-xs text-slate-500">Da menos estudada para a mais estudada.</p>
+
+  <div class="space-y-3">
+    {% for d in p.disciplinas %}
+    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+        <h3 class="flex min-w-0 items-center gap-2 font-medium">
+          <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ d.disciplina.cor }}"></span>
+          <span class="truncate">{{ d.disciplina.nome }}</span>
+        </h3>
+        <span class="shrink-0 text-sm tabular-nums">
+          <strong>{{ (d.fracao * 100) | round(0) | int }}%</strong>
+          <span class="text-xs text-slate-500">· {{ d.concluidos }}/{{ d.assuntos }} assuntos</span>
+        </span>
+      </div>
+
+      <div class="mt-2 h-2 overflow-hidden rounded bg-slate-800">
+        <div class="h-full rounded" style="width: {{ (d.fracao * 100) | round(1) }}%; background: {{ d.disciplina.cor }}"></div>
+      </div>
+
+      <p class="mt-1 flex flex-wrap gap-x-3 text-xs text-slate-500">
+        <span>{{ d.feitos | hm }} de {{ d.minutos | hm }}</span>
+        <span>· {{ d.pontos_cobertos | round(1) }} de {{ d.disciplina.pontos }} pontos</span>
+        {% if d.completos %}<span>· {{ d.completos }} com exercício feito</span>{% endif %}
+      </p>
+
+      {# faixa de blocos: um quadradinho por assunto, na ordem do que falta #}
+      <div class="mt-2 flex flex-wrap gap-1">
+        {% for i in d.itens %}
+        <span class="h-2 w-5 rounded-sm {{ cor_sit[i.situacao] }}"
+              title="{{ i.assunto.nome }} — {{ (i.fracao * 100) | round(0) | int }}% da teoria{% if i.exercicio_feito %}, exercício feito{% endif %}"></span>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="mt-3 flex flex-wrap gap-4 text-xs text-slate-500">
+    <span class="inline-flex items-center gap-1.5"><i class="h-2 w-5 rounded-sm bg-emerald-500"></i> teoria e exercício</span>
+    <span class="inline-flex items-center gap-1.5"><i class="h-2 w-5 rounded-sm bg-sky-500"></i> teoria feita</span>
+    <span class="inline-flex items-center gap-1.5"><i class="h-2 w-5 rounded-sm bg-amber-500"></i> começado</span>
+    <span class="inline-flex items-center gap-1.5"><i class="h-2 w-5 rounded-sm bg-slate-700"></i> não começado</span>
+  </div>
+</section>
+
+{# ---------- o que falta ---------- #}
+<section>
+  <div class="mb-2 flex flex-wrap items-baseline justify-between gap-2">
+    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">O que falta</h2>
+    <span class="text-xs text-slate-500">{{ p.faltando | length }} assuntos · do que mais vale ponto para o que menos vale</span>
+  </div>
+
+  {% if p.faltando %}
+  <div class="overflow-x-auto rounded-lg border border-slate-800">
+    <table class="w-full min-w-[620px] text-sm">
+      <thead class="bg-slate-900/80 text-xs uppercase tracking-wide text-slate-500">
+        <tr>
+          <th class="px-3 py-2 text-left font-medium">assunto</th>
+          <th class="px-3 py-2 text-right font-medium">vale</th>
+          <th class="px-3 py-2 text-right font-medium">falta</th>
+          <th class="px-3 py-2 text-right font-medium">feito</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for i in p.faltando %}
+        <tr class="border-t border-slate-800/80 {% if loop.index0 % 2 %}bg-slate-900/30{% endif %}">
+          <td class="px-3 py-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ i.assunto.disciplina.cor }}"></span>
+              <span>{{ i.assunto.nome }}</span>
+              {{ selo_incidencia(i.assunto) }}
+            </div>
+            <p class="mt-0.5 pl-[18px] text-xs text-slate-500">{{ i.assunto.disciplina.nome }}</p>
+          </td>
+          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
+            {% if i.assunto.pontos_previstos %}
+            <span class="text-slate-300">{{ i.assunto.pontos_previstos | round(1) }}</span><span class="text-xs text-slate-600"> pts</span>
+            {% else %}<span class="text-slate-600">—</span>{% endif %}
+          </td>
+          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
+            {{ (i.minutos_total - i.minutos_feitos) | hm }}
+          </td>
+          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums text-slate-500">
+            {% if i.minutos_feitos %}{{ (i.fracao * 100) | round(0) | int }}%{% else %}—{% endif %}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  {% else %}
+  <p class="rounded-lg border border-emerald-800 bg-emerald-950/30 p-3 text-sm text-emerald-300">
+    Teoria do edital inteiro concluída. O que resta agora é exercício e revisão.
+  </p>
+  {% endif %}
+
+  <p class="mt-3 max-w-[70ch] text-xs text-slate-500">
+    Um assunto só sai desta lista quando <strong>todos</strong> os blocos de teoria dele estão
+    concluídos. Assunto de 7h quebrado em 7 blocos, com 1 feito, continua aqui —
+    aparece como 14% e não como pronto.
+  </p>
+</section>
+{% endblock %}

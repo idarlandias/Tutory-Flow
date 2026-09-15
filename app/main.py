@@ -17,6 +17,7 @@ from app.config import BASE_DIR, settings
 from app.database import SessionLocal, init_db
 from app.routers import (
     apostas,
+    cobertura,
     cronograma,
     desempenho,
     materiais,
@@ -119,3 +120,4 @@ app.include_router(materiais.router)
 app.include_router(registros.router)
 app.include_router(apostas.router)
 app.include_router(cronograma.router)
+app.include_router(cobertura.router)
