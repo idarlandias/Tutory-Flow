@@ -5,11 +5,14 @@
 # Registra a instancia local no logon do usuario:
 #   - "Tutory-Flow local"  porta 8601 SEM senha, presa em 127.0.0.1
 #
-# E a instancia que o atalho da area de trabalho abre. Ela le o MESMO banco
-# Neon que o Cloud Run, entao o que voce registra aqui aparece no celular.
+# ATENCAO: no uso normal voce NAO precisa disto. O acesso e o Cloud Run, e o
+# atalho da area de trabalho abre o link da nuvem direto — o PC nao roda
+# servidor nenhum.
 #
-# A instancia da 8600 (com senha, para o tunel) foi removida: o acesso de fora
-# passou a ser o Cloud Run, que nao depende do PC ligado.
+# Este script existe para o plano de fuga: se o Neon sair do ar ou a conta
+# acabar, restaure um backup do OneDrive para data/tutory.db, comente
+# TUTORY_DATABASE_URL no .env, rode este script e aponte a $url do
+# abrir-tutory.ps1 para http://127.0.0.1:8601/.
 #
 # Para remover:
 #   Unregister-ScheduledTask -TaskName "Tutory-Flow local" -Confirm:$false
