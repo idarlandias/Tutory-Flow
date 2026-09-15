@@ -154,35 +154,73 @@ que a data precisa ser preenchida. Assim da pra comecar a estudar antes do edita
 
 ## Cadastrando outro concurso
 
-Crie um YAML em `seeds/` no mesmo formato de `seeds/pprn-2026.yaml`:
+Todo o trabalho repetivel virou comando em `scripts/concurso.py`. O que **nao** e
+automatico — e nao da para prometer que seja — e escrever o YAML: ler um edital
+exige julgamento, e um seed gerado por extracao automatica parece certo e esta
+errado, que e o pior resultado possivel aqui. Depois que o YAML existe, o resto
+e um comando.
 
-```yaml
-edital:
-  nome: "Nome do concurso"
-  banca: "Banca"
-  data_prova: "2027-03-15"   # pode ficar em branco se o edital ainda nao saiu
-  total_questoes: 100
-  total_pontos: 145
-  nota_minima: 73
+### 1. Copie o modelo
 
-disciplinas:
-  - nome: "Disciplina"
-    peso: 2          # frequencia no rodizio
-    questoes: 20
-    pontos: 40
-    assuntos:
-      - nome: "Assunto"
-        horas: 3                      # horas de teoria
-        material_url: "https://..."   # opcional: aula ou PDF
-        questoes_url: "https://..."   # opcional: lista de questoes
-
-lei_seca:
-  minutos: 15
-  textos: ["Lei X", "Lei Y"]
+```bash
+cp seeds/_MODELO.yaml seeds/banca-2027-cargo-cidade.yaml
 ```
 
-Reinicie o app: editais novos sao importados, os ja existentes nao sao sobrescritos
-(use `importar_edital(..., sobrescrever=True)` para forcar).
+`_MODELO.yaml` esta comentado item a item e e ignorado no boot — arquivos
+comecados com `_` nao viram edital.
+
+### 2. Preencha lendo o edital
+
+A regra que vale mais que todas: **separe o que voce leu do que voce supos**, e
+escreva a suposicao em comentario ao lado do numero. As disciplinas tem que
+somar exatamente `total_questoes` e `total_pontos`.
+
+O bloco `cronograma` copia o anexo de atividades item a item. O campo `acao`
+separa o que exige algo de voce do que e so divulgacao — e ele que decide quais
+prazos ficam vermelhos. O `checklist` de cada evento vira providencias
+marcaveis na aba Cronograma.
+
+Os campos `incidencia`, `provas` e `tendencia` so existem se voce tiver contado
+provas anteriores (veja `analise/README.md`). Sem contagem, deixe de fora: selo
+vazio e honesto, selo chutado nao.
+
+### 3. Importe, gere o plano e confira
+
+```bash
+python scripts/concurso.py importar seeds/banca-2027-cargo-cidade.yaml
+python scripts/concurso.py plano --edital "Cidade" --nome "Reta final" \
+    --inicio 2027-01-10 --limite 2027-03-10 --semana 180,180,180,180,180,240,120
+python scripts/concurso.py conferir
+```
+
+`--semana` sao os minutos de cada dia, de segunda a domingo. Se algum bloco nao
+couber na janela, o comando diz quantos e quais — nao entrega plano pela metade
+em silencio. `--limite` reserva os ultimos dias antes da prova para revisao;
+sem ele o plano vai ate a data da prova.
+
+`conferir` checa o que ja deu errado de verdade aqui: totais que nao fecham,
+incidencias que nao somam 100%, itens do cronograma fora de sequencia e assunto
+do edital sem meta no plano.
+
+### Comandos
+
+| comando | o que faz |
+|---|---|
+| `listar` | editais, planos, quantas metas e quantas ja mexidas |
+| `importar <arquivo>` | le o YAML para o banco, preservando o checklist marcado |
+| `plano` | gera o plano de estudo e avisa o que nao coube |
+| `conferir` | valida os seeds e a cobertura do plano |
+
+### Duas protecoes que valem saber
+
+**`importar` nao apaga o que voce marcou.** Reimportar recria o edital inteiro,
+mas o progresso do checklist e salvo e reaplicado, chaveado pelo titulo do item.
+Mudar o titulo de uma providencia ja marcada perde aquela marcacao — e o unico
+jeito de perder progresso por ali.
+
+**`plano` se recusa a apagar historico.** Se o plano atual tiver metas
+concluidas ou puladas, o comando para e explica, em vez de refazer por cima.
+Use `--forcar` so quando for mesmo essa a intencao.
 
 ## Gerenciando planos
 

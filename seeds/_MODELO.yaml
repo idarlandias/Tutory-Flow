@@ -1,0 +1,96 @@
+# MODELO de seed — copie este arquivo para cadastrar um concurso novo.
+#
+# O arquivo comeca com "_" de proposito: `importar_pasta` varre seeds/*.yaml no
+# boot do app, e um modelo com dados falsos nao pode virar edital de verdade.
+# Renomeie ao copiar, por exemplo: seeds/banca-2027-cargo-cidade.yaml
+#
+# DEPOIS DE PREENCHER:
+#   python scripts/concurso.py importar seeds/seu-arquivo.yaml
+#   python scripts/concurso.py plano --edital "trecho do nome" --nome "..." \
+#       --inicio AAAA-MM-DD --limite AAAA-MM-DD --semana 180,180,180,180,180,240,120
+#   python scripts/concurso.py conferir
+#
+# REGRA QUE VALE MAIS QUE TODAS: separe o que voce LEU no edital do que voce
+# SUPOS. Escreva a suposicao em comentario, ao lado do numero. Um seed que
+# mistura os dois parece certo e manda o estudo para o lugar errado — foi o
+# que aconteceu na primeira versao do edital de Jaguaribe.
+
+edital:
+  nome: "Banca AAAA - Cargo - Cidade/UF"   # tem que ser unico
+  banca: "Nome do instituto"
+  data_prova: "AAAA-MM-DD"                 # deixe vazio se ainda nao saiu;
+                                           # sem data o plano usa 180 dias
+  total_questoes: 40
+  total_pontos: 100
+  nota_minima: 50
+
+# As disciplinas tem que somar EXATAMENTE total_questoes e total_pontos —
+# `conferir` reclama se nao somarem.
+#
+# peso  = com que frequencia a disciplina aparece no rodizio do plano.
+#         Peso 3 aparece 3x mais que peso 1. Use o peso do edital, nao o seu
+#         gosto pela materia.
+# horas = quanto tempo de TEORIA o assunto leva. O planner quebra em blocos de
+#         ate 1h e acrescenta um bloco de exercicio por assunto.
+#
+# Os tres campos abaixo so existem se voce tiver contado provas anteriores
+# (veja analise/README.md). Sem contagem, deixe de fora — selo vazio e honesto,
+# selo chutado nao.
+# incidencia = fatia do assunto DENTRO da disciplina, em %. Os assuntos de uma
+#              mesma disciplina somam 100.
+# provas     = "4/4", "9/13" — em quantas provas da amostra apareceu. Com
+#              amostra pequena isso vale mais que o percentual.
+# tendencia  = "alta" ou "baixa", so quando a serie contraria a media.
+disciplinas:
+  - nome: "Disciplina de maior peso"
+    peso: 3
+    questoes: 20
+    pontos: 50.0
+    assuntos:
+      - { nome: "Assunto A", horas: 3, incidencia: 60, provas: "4/4" }
+      - { nome: "Assunto B", horas: 2, incidencia: 40, provas: "2/4", tendencia: "alta" }
+
+  - nome: "Disciplina de menor peso"
+    peso: 1
+    questoes: 20
+    pontos: 50.0
+    assuntos:
+      - { nome: "Assunto C", horas: 2 }
+
+# Blocos curtos de leitura de lei, encaixados no plano se incluir_lei_seca.
+lei_seca:
+  minutos: 15
+  textos:
+    - "Lei X - artigos mais cobrados"
+
+# ---------------------------------------------------------------------------
+# CRONOGRAMA — copie item a item do anexo do edital. O campo `item` guarda o
+# numero oficial, para conferir contra o PDF depois.
+#
+# `acao: true` e o campo que carrega o peso: separa o que EXIGE algo de voce
+# (inscrever, enviar documento, recorrer, comparecer) do que e so divulgacao.
+# So o que tem acao fica vermelho quando o prazo aperta; divulgacao nunca
+# alarma, porque nao ha prazo a perder.
+#
+# `checklist` transforma um prazo em providencias marcaveis. O que o usuario
+# marcar sobrevive a reimportacao — o restore usa o TITULO como chave, entao
+# mudar um titulo ja marcado perde aquela marcacao.
+# `condicional` e o texto que diz quando o item se aplica; item que nao se
+# aplica a voce nao deve pesar como pendencia.
+# ---------------------------------------------------------------------------
+cronograma:
+  - { item: 1, titulo: "Publicacao do edital", inicio: "AAAA-MM-DD" }
+
+  - item: 2
+    titulo: "INSCRICAO"
+    inicio: "AAAA-MM-DD"
+    fim: "AAAA-MM-DD"          # so quando o evento e uma janela de varios dias
+    acao: true
+    descricao: "Onde e como se inscrever."
+    checklist:
+      - titulo: "Preencher a inscricao"
+        detalhe: "Endereco do site e o cargo exato a marcar"
+      - titulo: "Pagar a taxa"
+        condicional: "nao se aplica com isencao deferida"
+
+  - { item: 3, titulo: "Divulgacao de resultado", inicio: "AAAA-MM-DD" }

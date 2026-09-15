@@ -125,23 +125,23 @@ disciplinas:
       # proprio texto ("No trecho '...', o termo destacado..."). A banca nao
       # pergunta regra em abstrato. Por isso interpretacao dobra e "termos da
       # oracao" (funcao sintatica do termo destacado) sobe. Total segue 33h.
-      - { nome: "Compreensao e interpretacao de textos", horas: 6, incidencia: 35, provas: "13/13" }
+      - { nome: "Compreensao e interpretacao de textos", horas: 6, incidencia: 34, provas: "13/13" }
       - { nome: "Tipos e generos textuais", horas: 1, incidencia: 3, provas: "4/13" }
       - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5, incidencia: 3, provas: "4/13" }
       - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1, incidencia: 0, provas: "2/13" }
       - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5, incidencia: 3, provas: "4/13" }
       - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5, incidencia: 2, provas: "2/13" }
-      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, incidencia: 22, provas: "10/13" }
+      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, incidencia: 21, provas: "10/13" }
       - { nome: "Emprego de tempos e modos dos verbos", horas: 1, incidencia: 3, provas: "3/13" }
       # Producao textual esta no Anexo III mas nao ha redacao na prova e nao
       # apareceu em nenhuma das 13 provas. Fica o minimo, nao zero.
       - { nome: "Producao textual", horas: 0.5, incidencia: 0, provas: "0/13" }
-      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4, incidencia: 19, provas: "10/13", tendencia: "alta" }
+      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4, incidencia: 18, provas: "10/13", tendencia: "alta" }
       - { nome: "Concordancia nominal e verbal", horas: 2.5, incidencia: 2, provas: "2/13" }
       - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5, incidencia: 2, provas: "2/13" }
       - { nome: "Pontuacao", horas: 1.5, incidencia: 3, provas: "3/13" }
       - { nome: "Colocacao pronominal", horas: 1, incidencia: 0, provas: "0/13" }
-      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5, incidencia: 6, provas: "6/13" }
+      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5, incidencia: 5, provas: "6/13" }
       - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5, incidencia: 1, provas: "2/13" }
       - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1, incidencia: 0, provas: "0/13" }
 
@@ -275,10 +275,24 @@ cronograma:
           Atestando que voce nao responde a Processo Administrativo Disciplinar
           e nao foi demitido do servico publico.
         condicional: "so se voce ja exerceu cargo publico"
+      - titulo: "22/09: decidir se envia mesmo sem a FIC"
+        detalhe: >-
+          Gatilho de seguranca, tres dias antes do prazo. Se ate 22/09 a
+          retificacao com a FIC nao tiver saido, NAO espere o dia 25: envie as
+          certidoes com um texto dizendo que a FIC nao foi disponibilizada,
+          citando o item 16.7-c, e anexe o print do chat de 15/09. Isso vira
+          entrega de boa-fe com impedimento documentado, que e posicao bem
+          diferente de entrega incompleta. Reenvie o conjunto completo quando
+          a FIC sair. Dia 25 e sexta e ultimo dia — sem margem para erro.
       - titulo: "Converter tudo para PDF e enviar por e-mail"
         detalhe: >-
-          investigacaosocial@consulpam.com.br. O que exigir autenticacao em
-          cartorio vai como copia autenticada (item 16.4).
+          investigacaosocial@consulpam.com.br (item 16.2). ATENCAO: o anexo do
+          cronograma diz "no site do Concurso" e o corpo do edital diz e-mail —
+          os dois se contradizem. Vale o 16.2, que e o capitulo que regula a
+          etapa; mas se houver area de upload na Area do Candidato, envie pelos
+          dois. As certidoes digitais NAO precisam de cartorio: ja tem fe
+          publica e codigo de autenticacao. Nao imprima e escaneie, isso
+          destroi a verificabilidade.
   - { item: 7,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2026-09-14" }
   - { item: 8,  titulo: "Recurso do resultado de isencao", inicio: "2026-09-15", fim: "2026-09-16", acao: true,
       descricao: "Somente online, no site do concurso" }

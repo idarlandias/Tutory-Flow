@@ -141,4 +141,15 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
 
 
 def importar_pasta(db: Session, pasta: Path) -> list[Edital]:
-    return [importar_edital(db, arquivo) for arquivo in sorted(pasta.glob("*.yaml"))]
+    """Importa todo seed da pasta, menos os que comecam com "_".
+
+    O prefixo "_" marca arquivo que NAO e edital de verdade — hoje so o
+    _MODELO.yaml, que existe para ser copiado. Sem esta regra, o modelo viraria
+    um concurso fantasma no banco no primeiro boot, com disciplinas chamadas
+    "Disciplina de maior peso" e data de prova "AAAA-MM-DD".
+    """
+    return [
+        importar_edital(db, arquivo)
+        for arquivo in sorted(pasta.glob("*.yaml"))
+        if not arquivo.name.startswith("_")
+    ]

@@ -127,8 +127,10 @@ def test_checklist_carrega_do_seed(cliente):
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
         por_item = {e.item: e for e in ed.cronograma}
-        # Investigacao Social: 3 certidoes + cobrar FIC + FIC + declaracao + envio
-        assert len(por_item[6].checklist) == 7
+        # 3 certidoes + cobrar FIC + FIC + declaracao + gatilho 22/09 + envio
+        assert len(por_item[6].checklist) == 8
+        gatilho = next(i for i in por_item[6].checklist if i.titulo.startswith("22/09"))
+        assert "boa-fe" in gatilho.detalhe
         titulos = [i.titulo for i in por_item[6].checklist]
         assert any("FIC" in t for t in titulos)
         assert sum(1 for t in titulos if "Certidao negativa" in t) == 3
