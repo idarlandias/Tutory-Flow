@@ -1,0 +1,153 @@
+# Consulpam 2026 - Agente Municipal de Transito - JAGUARIBE/CE
+# Edital 003/2026, de 04/09/2026. Prova objetiva em 29/11/2026 (tarde).
+#
+# ESTRUTURA OFICIAL (subitem 13.3.1 do edital):
+#   Conhecimentos Gerais ......... 20 questoes = 50,00 pontos
+#     - Lingua Portuguesa .............. 10 questoes
+#     - Nocoes de Informatica  ]
+#     - Matematica e Rac. Logico ] ..... 10 questoes no conjunto
+#     - Nocoes de Dir. Adm. e Const. ]
+#   Conhecimentos Especificos .... 20 questoes = 50,00 pontos
+#   TOTAL: 40 questoes, peso 2,50 cada, 100,00 pontos
+#
+# Aprovacao (13.4): minimo 50% da pontuacao (50 pontos) E pelo menos um acerto
+# em cada uma das duas areas.
+#
+# O QUE E OFICIAL AQUI: data da prova, total de questoes, pontuacao, nota
+# minima, e a lista de assuntos (copiada do Anexo de conteudo programatico).
+#
+# O QUE E ESTIMATIVA MINHA: como as 10 questoes compartilhadas dos
+# Conhecimentos Gerais se dividem entre Informatica, Matematica/RL e
+# Direito Adm./Const., e como as 20 de Conhecimentos Especificos se dividem
+# entre transito, direito e penal. O edital nao detalha. Ajuste `questoes` e
+# `pontos` se quiser outra aposta — a soma precisa fechar 40 e 100,00.
+edital:
+  nome: "Consulpam 2026 - Agente de Transito - Jaguaribe/CE"
+  banca: "Instituto Consulpam"
+  data_prova: "2026-11-29"
+  total_questoes: 40
+  total_pontos: 100
+  nota_minima: 50
+
+disciplinas:
+  # ---------------- CONHECIMENTOS ESPECIFICOS (20 questoes, 50 pts) ---------
+  - nome: "Legislacao de Transito (CTB + CONTRAN + MBST)"
+    peso: 3
+    questoes: 12
+    pontos: 30.0
+    assuntos:
+      - { nome: "Sistema Nacional de Transito: composicao e competencias", horas: 2 }
+      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 3 }
+      - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5 }
+      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2 }
+      - { nome: "MBST I - Sinalizacao vertical de regulamentacao", horas: 2 }
+      - { nome: "MBST IV - Sinalizacao horizontal", horas: 1.5 }
+      - { nome: "MBST V - Sinalizacao semaforica", horas: 1.5 }
+      - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1.5 }
+      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios", horas: 2 }
+      - { nome: "Registro, licenciamento e conducao de veiculos", horas: 1.5 }
+      - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3 }
+      - { nome: "Infracoes de transito: classificacao e penalidades (art. 161-255)", horas: 4 }
+      - { nome: "Medidas administrativas e processo de autuacao (art. 256-271)", horas: 2.5 }
+      - { nome: "Crimes de transito (art. 291-312)", horas: 3 }
+      - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2 }
+      - { nome: "Resolucoes CONTRAN sobre transporte escolar e de cargas", horas: 2 }
+
+  - nome: "Direito Administrativo"
+    peso: 2
+    questoes: 5
+    pontos: 12.5
+    assuntos:
+      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2 }
+      - { nome: "Direito Administrativo: conceito, fontes e principios", horas: 1.5 }
+      - { nome: "Poderes administrativos (com foco no poder de policia)", horas: 2 }
+      - { nome: "Ato administrativo: conceito, requisitos, atributos e especies", horas: 2.5 }
+      - { nome: "Invalidacao, anulacao, revogacao e prescricao", horas: 1.5 }
+      - { nome: "Licitacoes e contratos administrativos", horas: 2 }
+      - { nome: "Servicos publicos e orgaos publicos", horas: 1.5 }
+      - { nome: "Servidores publicos: cargo, emprego e funcao publica", horas: 2 }
+      - { nome: "Improbidade administrativa", horas: 1.5 }
+      - { nome: "Processo administrativo", horas: 1.5 }
+
+  - nome: "Direito Constitucional"
+    peso: 2
+    questoes: 4
+    pontos: 10.0
+    assuntos:
+      - { nome: "Principios fundamentais (art. 1 ao 4)", horas: 1.5 }
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3 }
+      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2 }
+      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2 }
+      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5 }
+      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5 }
+      - { nome: "Seguranca Publica: art. 144 e EC 104/2019", horas: 2 }
+
+  - nome: "Direito Penal"
+    peso: 1
+    questoes: 2
+    pontos: 5.0
+    assuntos:
+      - { nome: "Crimes contra a pessoa (art. 121 ao 154)", horas: 2.5 }
+      - { nome: "Crimes contra o patrimonio (art. 155 ao 183)", horas: 2.5 }
+      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5 }
+
+  # ---------------- CONHECIMENTOS GERAIS (20 questoes, 50 pts) --------------
+  - nome: "Lingua Portuguesa"
+    peso: 3
+    questoes: 10
+    pontos: 25.0
+    assuntos:
+      - { nome: "Compreensao e interpretacao de textos", horas: 3 }
+      - { nome: "Tipos e generos textuais", horas: 1.5 }
+      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 2 }
+      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1.5 }
+      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5 }
+      - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5 }
+      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5 }
+      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 3 }
+      - { nome: "Concordancia nominal e verbal", horas: 2.5 }
+      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5 }
+      - { nome: "Pontuacao", horas: 1.5 }
+      - { nome: "Colocacao pronominal", horas: 1.5 }
+      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5 }
+      - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5 }
+      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1.5 }
+
+  - nome: "Matematica e Raciocinio Logico"
+    peso: 1
+    questoes: 4
+    pontos: 10.0
+    assuntos:
+      - { nome: "Raciocinio logico e nocoes de logica", horas: 2.5 }
+      - { nome: "Conjuntos numericos e operacoes fundamentais", horas: 1.5 }
+      - { nome: "Resolucao de problemas", horas: 2 }
+      - { nome: "Regra de tres simples e porcentagem", horas: 2 }
+      - { nome: "Sistema monetario brasileiro e sistema de medidas", horas: 1.5 }
+      - { nome: "Geometria basica", horas: 1.5 }
+      - { nome: "Fundamentos de estatistica", horas: 1.5 }
+
+  - nome: "Nocoes de Informatica"
+    peso: 1
+    questoes: 3
+    pontos: 7.5
+    assuntos:
+      - { nome: "Sistemas operacionais: Windows 11 e Ubuntu Linux", horas: 2 }
+      - { nome: "Arquivos, pastas, backup e recuperacao contra desastres", horas: 1.5 }
+      - { nome: "Aplicativos de escritorio: Microsoft Office e Google Workspace", horas: 2.5 }
+      - { nome: "Redes de computadores, Internet e Intranet", horas: 2 }
+      - { nome: "Navegadores, correio eletronico e mensageria", horas: 1.5 }
+      - { nome: "Computacao em nuvem: IaaS, PaaS e SaaS", horas: 1.5 }
+      - { nome: "Seguranca da informacao: malware, antivirus e firewall", horas: 2 }
+
+lei_seca:
+  minutos: 15
+  textos:
+    - "CTB - Infracoes e penalidades (art. 161-255)"
+    - "CTB - Normas gerais de circulacao (art. 26-67)"
+    - "CTB - Crimes de transito (art. 291-312)"
+    - "CTB - Habilitacao (art. 140-160)"
+    - "Res. CONTRAN 432/2013 - alcool"
+    - "CF/88 - Art. 5 (direitos e garantias)"
+    - "CF/88 - Art. 37 a 41 (administracao publica)"
+    - "CF/88 - Art. 144 (seguranca publica)"
+    - "Codigo Penal - Crimes contra a Administracao Publica"

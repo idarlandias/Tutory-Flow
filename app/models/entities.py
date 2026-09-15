@@ -67,7 +67,10 @@ class Disciplina(Base):
     nome: Mapped[str] = mapped_column(String(120))
     peso: Mapped[int] = mapped_column(Integer, default=1)
     questoes: Mapped[int] = mapped_column(Integer, default=0)
-    pontos: Mapped[int] = mapped_column(Integer, default=0)
+    # Float e nao Integer: quando a banca usa peso fracionado por questao
+    # (Jaguaribe/AMT: 2,50 cada), disciplina com numero impar de questoes vale
+    # 7,5 ou 12,5 pontos. Arredondar distorceria a projecao de nota.
+    pontos: Mapped[float] = mapped_column(Float, default=0.0)
     ordem: Mapped[int] = mapped_column(Integer, default=0)
     cor: Mapped[str] = mapped_column(String(16), default="#3b82f6")
 
