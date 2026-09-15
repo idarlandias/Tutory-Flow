@@ -21,6 +21,14 @@
 # Direito Adm./Const., e como as 20 de Conhecimentos Especificos se dividem
 # entre transito, direito e penal. O edital nao detalha. Ajuste `questoes` e
 # `pontos` se quiser outra aposta — a soma precisa fechar 40 e 100,00.
+#
+# RESOLUCOES DO CONTRAN: o edital lista 25 resolucoes por NUMERO, sem dizer do
+# que cada uma trata. Elas estao aqui agrupadas pelo numero exato do edital,
+# sem rotulo tematico — so a 432/2013 (alcool) tem tema declarado, porque e
+# conhecida. Nao inventar assunto para numero de resolucao: se o rotulo
+# estiver errado, o estudo vai para o lugar errado.
+# A Res. 973/2022 e a que traz os volumes do MBST (I, IV, V e VIII), por isso
+# os MBST aparecem como assuntos proprios e nao dentro do grupo de resolucoes.
 edital:
   nome: "Consulpam 2026 - Agente de Transito - Jaguaribe/CE"
   banca: "Instituto Consulpam"
@@ -36,22 +44,30 @@ disciplinas:
     questoes: 12
     pontos: 30.0
     assuntos:
-      - { nome: "Sistema Nacional de Transito: composicao e competencias", horas: 2 }
+      - { nome: "Sistema Nacional de Transito: composicao e competencias (art. 5-25)", horas: 2 }
       - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 3 }
+      - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 1 }
       - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5 }
+      - { nome: "Do cidadao e da educacao para o transito (art. 72-79)", horas: 1.5 }
       - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2 }
+      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 2 }
       - { nome: "MBST I - Sinalizacao vertical de regulamentacao", horas: 2 }
       - { nome: "MBST IV - Sinalizacao horizontal", horas: 1.5 }
       - { nome: "MBST V - Sinalizacao semaforica", horas: 1.5 }
       - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1.5 }
-      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios", horas: 2 }
-      - { nome: "Registro, licenciamento e conducao de veiculos", horas: 1.5 }
+      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 2 }
+      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1.5 }
       - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3 }
-      - { nome: "Infracoes de transito: classificacao e penalidades (art. 161-255)", horas: 4 }
-      - { nome: "Medidas administrativas e processo de autuacao (art. 256-271)", horas: 2.5 }
+      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4 }
+      - { nome: "Penalidades (art. 256-268)", horas: 2 }
+      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2.5 }
       - { nome: "Crimes de transito (art. 291-312)", horas: 3 }
       - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2 }
-      - { nome: "Resolucoes CONTRAN sobre transporte escolar e de cargas", horas: 2 }
+      - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 2 }
+      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 2 }
+      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 2 }
+      - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 2 }
+      - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 2 }
 
   - nome: "Direito Administrativo"
     peso: 2
@@ -65,7 +81,7 @@ disciplinas:
       - { nome: "Invalidacao, anulacao, revogacao e prescricao", horas: 1.5 }
       - { nome: "Licitacoes e contratos administrativos", horas: 2 }
       - { nome: "Servicos publicos e orgaos publicos", horas: 1.5 }
-      - { nome: "Servidores publicos: cargo, emprego e funcao publica", horas: 2 }
+      - { nome: "Servidores publicos: regimes, cargo, emprego e funcao publica", horas: 2 }
       - { nome: "Improbidade administrativa", horas: 1.5 }
       - { nome: "Processo administrativo", horas: 1.5 }
 
@@ -104,6 +120,8 @@ disciplinas:
       - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5 }
       - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5 }
       - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5 }
+      - { nome: "Emprego de tempos e modos dos verbos", horas: 1.5 }
+      - { nome: "Producao textual", horas: 1.5 }
       - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 3 }
       - { nome: "Concordancia nominal e verbal", horas: 2.5 }
       - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5 }
@@ -132,8 +150,10 @@ disciplinas:
     pontos: 7.5
     assuntos:
       - { nome: "Sistemas operacionais: Windows 11 e Ubuntu Linux", horas: 2 }
+      - { nome: "Arquitetura de computadores e fundamentos de hardware", horas: 1.5 }
       - { nome: "Arquivos, pastas, backup e recuperacao contra desastres", horas: 1.5 }
       - { nome: "Aplicativos de escritorio: Microsoft Office e Google Workspace", horas: 2.5 }
+      - { nome: "Nocoes de banco de dados", horas: 1 }
       - { nome: "Redes de computadores, Internet e Intranet", horas: 2 }
       - { nome: "Navegadores, correio eletronico e mensageria", horas: 1.5 }
       - { nome: "Computacao em nuvem: IaaS, PaaS e SaaS", horas: 1.5 }
