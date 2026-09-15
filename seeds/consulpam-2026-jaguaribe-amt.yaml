@@ -44,30 +44,37 @@ disciplinas:
     questoes: 12
     pontos: 30.0
     assuntos:
-      - { nome: "Sistema Nacional de Transito: composicao e competencias (art. 5-25)", horas: 2 }
-      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 3 }
-      - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 1 }
+      # Horas redistribuidas pela contagem MANUAL das 50 questoes de CTB das 4
+      # provas de Agente de Transito (analise/CONTAGEM_MANUAL.md). O total da
+      # disciplina nao muda — 49,5h —, so a divisao.
+      - { nome: "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)", horas: 5 }
+      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 7 }
+      - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 0.5 }
       - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5 }
       - { nome: "Do cidadao e da educacao para o transito (art. 72-79)", horas: 1.5 }
-      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2 }
-      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 2 }
+      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2.5 }
+      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 1 }
       - { nome: "MBST I - Sinalizacao vertical de regulamentacao", horas: 2 }
       - { nome: "MBST IV - Sinalizacao horizontal", horas: 1.5 }
       - { nome: "MBST V - Sinalizacao semaforica", horas: 1.5 }
-      - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1.5 }
-      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 2 }
-      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1.5 }
+      - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1 }
+      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 1.5 }
+      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1 }
       - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3 }
-      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4 }
+      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4.5 }
       - { nome: "Penalidades (art. 256-268)", horas: 2 }
-      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2.5 }
-      - { nome: "Crimes de transito (art. 291-312)", horas: 3 }
+      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2 }
+      - { nome: "Crimes de transito (art. 291-312)", horas: 2 }
+      # As resolucoes cairam de 12h para 8,5h. Elas sao 28% das questoes na
+      # media de 4 provas, MAS as citacoes por numero se concentram em 2022 e
+      # 2024 Guaraciaba: nas duas provas de AMT mais recentes sao ZERO. 8,5h e
+      # a aposta intermediaria entre os dois regimes.
       - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2 }
-      - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 2 }
-      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 2 }
-      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 2 }
-      - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 2 }
-      - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 2 }
+      - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 1 }
+      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 1 }
+      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 1.5 }
+      - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 1.5 }
+      - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 1.5 }
 
   - nome: "Direito Administrativo"
     peso: 2
@@ -113,23 +120,30 @@ disciplinas:
     questoes: 10
     pontos: 25.0
     assuntos:
-      - { nome: "Compreensao e interpretacao de textos", horas: 3 }
-      - { nome: "Tipos e generos textuais", horas: 1.5 }
-      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 2 }
-      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1.5 }
+      # Nas 3 provas de 2025-26 o desenho e sempre o mesmo: 10 questoes de
+      # Portugues, ~5 de interpretacao e ~5 de gramatica ANCORADA num trecho do
+      # proprio texto ("No trecho '...', o termo destacado..."). A banca nao
+      # pergunta regra em abstrato. Por isso interpretacao dobra e "termos da
+      # oracao" (funcao sintatica do termo destacado) sobe. Total segue 33h.
+      - { nome: "Compreensao e interpretacao de textos", horas: 6 }
+      - { nome: "Tipos e generos textuais", horas: 1 }
+      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5 }
+      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1 }
       - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5 }
       - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5 }
       - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5 }
-      - { nome: "Emprego de tempos e modos dos verbos", horas: 1.5 }
-      - { nome: "Producao textual", horas: 1.5 }
-      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 3 }
+      - { nome: "Emprego de tempos e modos dos verbos", horas: 1 }
+      # Producao textual esta no Anexo III mas nao ha redacao na prova e nao
+      # apareceu em nenhuma das 13 provas. Fica o minimo, nao zero.
+      - { nome: "Producao textual", horas: 0.5 }
+      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4 }
       - { nome: "Concordancia nominal e verbal", horas: 2.5 }
       - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5 }
       - { nome: "Pontuacao", horas: 1.5 }
-      - { nome: "Colocacao pronominal", horas: 1.5 }
+      - { nome: "Colocacao pronominal", horas: 1 }
       - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5 }
       - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5 }
-      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1.5 }
+      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1 }
 
   - nome: "Matematica e Raciocinio Logico"
     peso: 1
