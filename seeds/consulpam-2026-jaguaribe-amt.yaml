@@ -47,72 +47,72 @@ disciplinas:
       # Horas redistribuidas pela contagem MANUAL das 50 questoes de CTB das 4
       # provas de Agente de Transito (analise/CONTAGEM_MANUAL.md). O total da
       # disciplina nao muda — 49,5h —, so a divisao.
-      - { nome: "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)", horas: 5 }
-      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 7 }
-      - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 0.5 }
-      - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5 }
-      - { nome: "Do cidadao e da educacao para o transito (art. 72-79)", horas: 1.5 }
-      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2.5 }
-      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 1 }
-      - { nome: "MBST I - Sinalizacao vertical de regulamentacao", horas: 2 }
-      - { nome: "MBST IV - Sinalizacao horizontal", horas: 1.5 }
-      - { nome: "MBST V - Sinalizacao semaforica", horas: 1.5 }
-      - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1 }
-      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 1.5 }
-      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1 }
-      - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3 }
-      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4.5 }
-      - { nome: "Penalidades (art. 256-268)", horas: 2 }
-      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2 }
-      - { nome: "Crimes de transito (art. 291-312)", horas: 2 }
+      - { nome: "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)", horas: 5, incidencia: 14, provas: "3/4" }
+      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 7, incidencia: 20, provas: "4/4" }
+      - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 0.5, incidencia: 0, provas: "0/4" }
+      - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5, incidencia: 2, provas: "1/4" }
+      - { nome: "Do cidadao e da educacao para o transito (art. 72-79)", horas: 1.5, incidencia: 2, provas: "1/4" }
+      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2.5, incidencia: 6, provas: "2/4", tendencia: "alta" }
+      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 1, incidencia: 0, provas: "0/4" }
+      - { nome: "MBST I - Sinalizacao vertical de regulamentacao", horas: 2, incidencia: 2, provas: "1/4", tendencia: "alta" }
+      - { nome: "MBST IV - Sinalizacao horizontal", horas: 1.5, incidencia: 1, provas: "1/4", tendencia: "alta" }
+      - { nome: "MBST V - Sinalizacao semaforica", horas: 1.5, incidencia: 1, provas: "1/4", tendencia: "alta" }
+      - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1, incidencia: 0, provas: "0/4" }
+      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 1.5, incidencia: 2, provas: "1/4" }
+      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1, incidencia: 0, provas: "0/4" }
+      - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3, incidencia: 4, provas: "2/4" }
+      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4.5, incidencia: 12, provas: "2/4" }
+      - { nome: "Penalidades (art. 256-268)", horas: 2, incidencia: 2, provas: "1/4" }
+      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2, incidencia: 2, provas: "1/4" }
+      - { nome: "Crimes de transito (art. 291-312)", horas: 2, incidencia: 2, provas: "1/4" }
       # As resolucoes cairam de 12h para 8,5h. Elas sao 28% das questoes na
       # media de 4 provas, MAS as citacoes por numero se concentram em 2022 e
       # 2024 Guaraciaba: nas duas provas de AMT mais recentes sao ZERO. 8,5h e
       # a aposta intermediaria entre os dois regimes.
-      - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2 }
-      - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 1 }
-      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 1 }
-      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 1.5 }
-      - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 1.5 }
-      - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 1.5 }
+      - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2, incidencia: 2, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 1, incidencia: 2, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 1, incidencia: 4, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 1.5, incidencia: 6, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 1.5, incidencia: 4, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 1.5, incidencia: 10, provas: "1/4", tendencia: "baixa" }
 
   - nome: "Direito Administrativo"
     peso: 2
     questoes: 5
     pontos: 12.5
     assuntos:
-      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2 }
-      - { nome: "Direito Administrativo: conceito, fontes e principios", horas: 1.5 }
-      - { nome: "Poderes administrativos (com foco no poder de policia)", horas: 2 }
-      - { nome: "Ato administrativo: conceito, requisitos, atributos e especies", horas: 2.5 }
-      - { nome: "Invalidacao, anulacao, revogacao e prescricao", horas: 1.5 }
-      - { nome: "Licitacoes e contratos administrativos", horas: 2 }
-      - { nome: "Servicos publicos e orgaos publicos", horas: 1.5 }
-      - { nome: "Servidores publicos: regimes, cargo, emprego e funcao publica", horas: 2 }
-      - { nome: "Improbidade administrativa", horas: 1.5 }
-      - { nome: "Processo administrativo", horas: 1.5 }
+      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2, incidencia: 3, provas: "2/13" }
+      - { nome: "Direito Administrativo: conceito, fontes e principios", horas: 1.5, incidencia: 3, provas: "2/13" }
+      - { nome: "Poderes administrativos (com foco no poder de policia)", horas: 2, incidencia: 11, provas: "4/13" }
+      - { nome: "Ato administrativo: conceito, requisitos, atributos e especies", horas: 2.5, incidencia: 15, provas: "5/13" }
+      - { nome: "Invalidacao, anulacao, revogacao e prescricao", horas: 1.5, incidencia: 4, provas: "2/13" }
+      - { nome: "Licitacoes e contratos administrativos", horas: 2, incidencia: 30, provas: "8/13" }
+      - { nome: "Servicos publicos e orgaos publicos", horas: 1.5, incidencia: 4, provas: "3/13" }
+      - { nome: "Servidores publicos: regimes, cargo, emprego e funcao publica", horas: 2, incidencia: 24, provas: "9/13" }
+      - { nome: "Improbidade administrativa", horas: 1.5, incidencia: 5, provas: "3/13" }
+      - { nome: "Processo administrativo", horas: 1.5, incidencia: 1, provas: "1/13" }
 
   - nome: "Direito Constitucional"
     peso: 2
     questoes: 4
     pontos: 10.0
     assuntos:
-      - { nome: "Principios fundamentais (art. 1 ao 4)", horas: 1.5 }
-      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3 }
-      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2 }
-      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2 }
-      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5 }
-      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5 }
-      - { nome: "Seguranca Publica: art. 144 e EC 104/2019", horas: 2 }
+      - { nome: "Principios fundamentais (art. 1 ao 4)", horas: 1.5, incidencia: 21, provas: "5/13" }
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3, incidencia: 27, provas: "6/13" }
+      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2, incidencia: 5, provas: "3/13" }
+      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2, incidencia: 12, provas: "5/13" }
+      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5, incidencia: 15, provas: "4/13" }
+      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5, incidencia: 9, provas: "3/13" }
+      - { nome: "Seguranca Publica: art. 144 e EC 104/2019", horas: 2, incidencia: 11, provas: "5/13" }
 
   - nome: "Direito Penal"
     peso: 1
     questoes: 2
     pontos: 5.0
     assuntos:
-      - { nome: "Crimes contra a pessoa (art. 121 ao 154)", horas: 2.5 }
-      - { nome: "Crimes contra o patrimonio (art. 155 ao 183)", horas: 2.5 }
-      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5 }
+      - { nome: "Crimes contra a pessoa (art. 121 ao 154)", horas: 2.5, incidencia: 18, provas: "3/4" }
+      - { nome: "Crimes contra o patrimonio (art. 155 ao 183)", horas: 2.5, incidencia: 22, provas: "1/4" }
+      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5, incidencia: 60, provas: "4/4", tendencia: "alta" }
 
   # ---------------- CONHECIMENTOS GERAIS (20 questoes, 50 pts) --------------
   - nome: "Lingua Portuguesa"
@@ -125,53 +125,53 @@ disciplinas:
       # proprio texto ("No trecho '...', o termo destacado..."). A banca nao
       # pergunta regra em abstrato. Por isso interpretacao dobra e "termos da
       # oracao" (funcao sintatica do termo destacado) sobe. Total segue 33h.
-      - { nome: "Compreensao e interpretacao de textos", horas: 6 }
-      - { nome: "Tipos e generos textuais", horas: 1 }
-      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5 }
-      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1 }
-      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5 }
-      - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5 }
-      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5 }
-      - { nome: "Emprego de tempos e modos dos verbos", horas: 1 }
+      - { nome: "Compreensao e interpretacao de textos", horas: 6, incidencia: 35, provas: "13/13" }
+      - { nome: "Tipos e generos textuais", horas: 1, incidencia: 3, provas: "4/13" }
+      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5, incidencia: 3, provas: "4/13" }
+      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1, incidencia: 0, provas: "2/13" }
+      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5, incidencia: 3, provas: "4/13" }
+      - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5, incidencia: 2, provas: "2/13" }
+      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, incidencia: 22, provas: "10/13" }
+      - { nome: "Emprego de tempos e modos dos verbos", horas: 1, incidencia: 3, provas: "3/13" }
       # Producao textual esta no Anexo III mas nao ha redacao na prova e nao
       # apareceu em nenhuma das 13 provas. Fica o minimo, nao zero.
-      - { nome: "Producao textual", horas: 0.5 }
-      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4 }
-      - { nome: "Concordancia nominal e verbal", horas: 2.5 }
-      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5 }
-      - { nome: "Pontuacao", horas: 1.5 }
-      - { nome: "Colocacao pronominal", horas: 1 }
-      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5 }
-      - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5 }
-      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1 }
+      - { nome: "Producao textual", horas: 0.5, incidencia: 0, provas: "0/13" }
+      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4, incidencia: 19, provas: "10/13", tendencia: "alta" }
+      - { nome: "Concordancia nominal e verbal", horas: 2.5, incidencia: 2, provas: "2/13" }
+      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5, incidencia: 2, provas: "2/13" }
+      - { nome: "Pontuacao", horas: 1.5, incidencia: 3, provas: "3/13" }
+      - { nome: "Colocacao pronominal", horas: 1, incidencia: 0, provas: "0/13" }
+      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5, incidencia: 6, provas: "6/13" }
+      - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5, incidencia: 1, provas: "2/13" }
+      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1, incidencia: 0, provas: "0/13" }
 
   - nome: "Matematica e Raciocinio Logico"
     peso: 1
     questoes: 4
     pontos: 10.0
     assuntos:
-      - { nome: "Raciocinio logico e nocoes de logica", horas: 2.5 }
-      - { nome: "Conjuntos numericos e operacoes fundamentais", horas: 1.5 }
-      - { nome: "Resolucao de problemas", horas: 2 }
-      - { nome: "Regra de tres simples e porcentagem", horas: 2 }
-      - { nome: "Sistema monetario brasileiro e sistema de medidas", horas: 1.5 }
-      - { nome: "Geometria basica", horas: 1.5 }
-      - { nome: "Fundamentos de estatistica", horas: 1.5 }
+      - { nome: "Raciocinio logico e nocoes de logica", horas: 2.5, incidencia: 12, provas: "4/13" }
+      - { nome: "Conjuntos numericos e operacoes fundamentais", horas: 1.5, incidencia: 10, provas: "4/13" }
+      - { nome: "Resolucao de problemas", horas: 2, incidencia: 25, provas: "9/13" }
+      - { nome: "Regra de tres simples e porcentagem", horas: 2, incidencia: 34, provas: "9/13" }
+      - { nome: "Sistema monetario brasileiro e sistema de medidas", horas: 1.5, incidencia: 6, provas: "3/13" }
+      - { nome: "Geometria basica", horas: 1.5, incidencia: 3, provas: "1/13" }
+      - { nome: "Fundamentos de estatistica", horas: 1.5, incidencia: 10, provas: "6/13" }
 
   - nome: "Nocoes de Informatica"
     peso: 1
     questoes: 3
     pontos: 7.5
     assuntos:
-      - { nome: "Sistemas operacionais: Windows 11 e Ubuntu Linux", horas: 2 }
-      - { nome: "Arquitetura de computadores e fundamentos de hardware", horas: 1.5 }
-      - { nome: "Arquivos, pastas, backup e recuperacao contra desastres", horas: 1.5 }
-      - { nome: "Aplicativos de escritorio: Microsoft Office e Google Workspace", horas: 2.5 }
-      - { nome: "Nocoes de banco de dados", horas: 1 }
-      - { nome: "Redes de computadores, Internet e Intranet", horas: 2 }
-      - { nome: "Navegadores, correio eletronico e mensageria", horas: 1.5 }
-      - { nome: "Computacao em nuvem: IaaS, PaaS e SaaS", horas: 1.5 }
-      - { nome: "Seguranca da informacao: malware, antivirus e firewall", horas: 2 }
+      - { nome: "Sistemas operacionais: Windows 11 e Ubuntu Linux", horas: 2, incidencia: 18, provas: "5/13" }
+      - { nome: "Arquitetura de computadores e fundamentos de hardware", horas: 1.5, incidencia: 8, provas: "2/13" }
+      - { nome: "Arquivos, pastas, backup e recuperacao contra desastres", horas: 1.5, incidencia: 15, provas: "4/13" }
+      - { nome: "Aplicativos de escritorio: Microsoft Office e Google Workspace", horas: 2.5, incidencia: 16, provas: "6/13" }
+      - { nome: "Nocoes de banco de dados", horas: 1, incidencia: 0, provas: "0/13" }
+      - { nome: "Redes de computadores, Internet e Intranet", horas: 2, incidencia: 8, provas: "5/13" }
+      - { nome: "Navegadores, correio eletronico e mensageria", horas: 1.5, incidencia: 8, provas: "5/13" }
+      - { nome: "Computacao em nuvem: IaaS, PaaS e SaaS", horas: 1.5, incidencia: 7, provas: "4/13" }
+      - { nome: "Seguranca da informacao: malware, antivirus e firewall", horas: 2, incidencia: 20, provas: "5/13" }
 
 lei_seca:
   minutos: 15

@@ -1,0 +1,40 @@
+{#
+  Selo de incidencia de um assunto, para colar em qualquer lista.
+
+  Mostra a fatia medida do assunto dentro da disciplina e em quantas provas da
+  amostra ele apareceu. A frequencia vem PRIMEIRO na leitura visual porque com
+  4 provas de transito ela informa mais que o percentual.
+
+  Assunto sem medicao nao ganha selo nenhum — selo "0%" leria como "nao cai", e
+  o que a amostra diz e "nao apareceu nestas provas".
+#}
+{% macro selo_incidencia(assunto, detalhado=false) -%}
+{%- if assunto and assunto.provas -%}
+  {%- set inc = assunto.incidencia -%}
+  {%- if inc >= 15 -%}
+    {%- set cor = 'bg-rose-500/15 text-rose-300 ring-rose-500/30' -%}
+  {%- elif inc >= 8 -%}
+    {%- set cor = 'bg-amber-500/15 text-amber-300 ring-amber-500/30' -%}
+  {%- elif inc > 0 -%}
+    {%- set cor = 'bg-slate-700/40 text-slate-300 ring-slate-600/40' -%}
+  {%- else -%}
+    {%- set cor = 'bg-slate-800/60 text-slate-500 ring-slate-700/40' -%}
+  {%- endif -%}
+  <span class="inline-flex items-center gap-1 rounded px-1.5 py-0.5 ring-1 {{ cor }}"
+        title="Incidencia medida nas provas anteriores da Consulpam: {{ inc | round(0) | int }}% da disciplina, presente em {{ assunto.provas }} provas da amostra{% if assunto.tendencia %} — tendencia de {{ assunto.tendencia }}{% endif %}">
+    {%- if inc > 0 -%}
+      <b class="font-semibold">{{ inc | round(0) | int }}%</b>
+      <span class="opacity-70">·</span>
+    {%- endif -%}
+    <span class="{% if inc == 0 %}opacity-80{% endif %}">{{ assunto.provas }}</span>
+    {%- if assunto.tendencia == 'alta' -%}
+      <span class="text-emerald-400" aria-label="em alta">&#9650;</span>
+    {%- elif assunto.tendencia == 'baixa' -%}
+      <span class="text-sky-400" aria-label="em queda">&#9660;</span>
+    {%- endif -%}
+  </span>
+  {%- if detalhado and assunto.questoes_previstas -%}
+  <span class="text-slate-500">~{{ assunto.questoes_previstas | round(1) }} q</span>
+  {%- endif -%}
+{%- endif -%}
+{%- endmacro %}

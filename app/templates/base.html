@@ -26,14 +26,17 @@
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen">
   <header class="border-b border-slate-800 bg-slate-900/60 sticky top-0 z-20 backdrop-blur">
-    <div class="{% block largura_header %}max-w-5xl{% endblock %} mx-auto px-4 py-3 flex items-center gap-6">
+    <div class="{% block largura_header %}max-w-5xl{% endblock %} mx-auto px-4 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
       <a href="/" class="font-bold tracking-tight text-lg">
         Tutory<span class="text-sky-400">-Flow</span>
       </a>
-      <nav class="flex gap-4 text-sm text-slate-400">
+      {# flex-wrap e min-w-0: com 7 itens a barra passava de 460px e vazava a
+         largura do celular. Ela quebra em duas linhas em vez de empurrar a pagina. #}
+      <nav class="flex min-w-0 flex-wrap gap-x-4 gap-y-1 text-sm text-slate-400">
         <a href="/" class="hover:text-sky-400">Hoje</a>
         <a href="/agenda" class="hover:text-sky-400">Agenda</a>
         <a href="/desempenho" class="hover:text-sky-400">Desempenho</a>
+        <a href="/apostas" class="hover:text-sky-400">Apostas</a>
         <a href="/simulados" class="hover:text-sky-400">Simulados</a>
         <a href="/materiais" class="hover:text-sky-400">Materiais</a>
         <a href="/plano/novo" class="hover:text-sky-400">Planos</a>

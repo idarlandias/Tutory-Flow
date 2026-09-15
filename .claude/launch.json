@@ -6,6 +6,15 @@
       "runtimeExecutable": ".venv/Scripts/python.exe",
       "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--port", "8600"],
       "port": 8600
+    },
+    {
+      "name": "tutory-dev",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "-c",
+        "import os; os.environ['TUTORY_SEM_SENHA']='1'; import uvicorn; uvicorn.run('app.main:app', host='127.0.0.1', port=8610)"
+      ],
+      "port": 8610
     }
   ]
 }

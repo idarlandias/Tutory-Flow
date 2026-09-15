@@ -91,8 +91,38 @@ class Assunto(Base):
     material_url: Mapped[str] = mapped_column(String(500), default="")
     questoes_url: Mapped[str] = mapped_column(String(500), default="")
 
+    # Incidencia medida nas provas anteriores da banca (analise/).
+    # `incidencia` e a fatia do assunto DENTRO da sua disciplina, em %. Zero
+    # quer dizer "nao apareceu na amostra", que nao e o mesmo que "nao cai":
+    # a amostra de transito tem 4 provas, e isso nao basta pra descartar nada.
+    incidencia: Mapped[float] = mapped_column(Float, default=0.0)
+    # "4/4", "9/13" — em quantas provas da amostra o assunto apareceu. Vale
+    # mais que o percentual quando a amostra e pequena.
+    provas: Mapped[str] = mapped_column(String(12), default="")
+    # "alta" ou "baixa" quando a serie temporal contraria a media; vazio quando
+    # nao ha sinal. So preenchido onde a tendencia foi observada prova a prova.
+    tendencia: Mapped[str] = mapped_column(String(10), default="")
+
     disciplina: Mapped[Disciplina] = relationship(back_populates="assuntos")
     metas: Mapped[list[Meta]] = relationship(back_populates="assunto", cascade="all, delete-orphan")
+
+    @property
+    def questoes_previstas(self) -> float:
+        """Quantas questoes este assunto tende a valer na prova de Jaguaribe.
+
+        Regra a fatia do assunto pelo numero de questoes que o edital da a
+        disciplina. E uma projecao, nao uma promessa.
+        """
+        if not self.incidencia or not self.disciplina:
+            return 0.0
+        return self.disciplina.questoes * self.incidencia / 100
+
+    @property
+    def pontos_previstos(self) -> float:
+        if not self.disciplina or not self.disciplina.questoes:
+            return 0.0
+        por_questao = self.disciplina.pontos / self.disciplina.questoes
+        return self.questoes_previstas * por_questao
 
 
 class Plano(Base):

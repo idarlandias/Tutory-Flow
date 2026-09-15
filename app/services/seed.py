@@ -74,6 +74,9 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
                     horas_teoria=float(assunto.get("horas", 2)),
                     material_url=assunto.get("material_url", ""),
                     questoes_url=assunto.get("questoes_url", ""),
+                    incidencia=float(assunto.get("incidencia", 0)),
+                    provas=str(assunto.get("provas", "")),
+                    tendencia=assunto.get("tendencia", ""),
                 )
             )
 

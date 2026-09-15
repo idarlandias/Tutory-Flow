@@ -1,4 +1,7 @@
 {# Um bloco de estudo: cronometro, link do material e registro de acertos. #}
+{# import aqui e nao no dashboard: este partial tambem e renderizado sozinho
+   pelo router de metas, em resposta a HTMX. #}
+{% from "partials/selo_incidencia.html" import selo_incidencia %}
 {% set concluida = meta.status.value == 'concluida' %}
 {% set pulada = meta.status.value == 'pulada' %}
 {% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
@@ -21,6 +24,7 @@
         {% if meta.atrasada %}
         <span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-amber-400">atrasada {{ meta.data.strftime('%d/%m') }}</span>
         {% endif %}
+        {{ selo_incidencia(meta.assunto) }}
       </div>
 
       <p class="mt-1 font-medium {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
