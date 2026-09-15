@@ -1,0 +1,11 @@
+{# Resposta do POST que marca uma providencia.
+
+   Traz duas coisas: a linha trocada no lugar e, fora de banda, o contador de
+   pendencias e o "x/y" do cartao daquele prazo. Assim um clique atualiza os
+   tres pontos da tela sem recarregar e sem depender de listener nenhum. #}
+{% include "partials/checklist_item.html" %}
+{% with oob = true %}{% include "partials/checklist_resumo.html" %}{% endwith %}
+<span id="contador-{{ item.evento.id }}" hx-swap-oob="true"
+      class="rounded bg-slate-800 px-1.5 py-0.5 ring-1 {{ chip_evento }}">
+  {{ item.evento.concluidos }}/{{ item.evento.checklist | length }}
+</span>

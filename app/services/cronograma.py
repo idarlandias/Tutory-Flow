@@ -101,6 +101,13 @@ def agenda(edital: Edital, hoje: date | None = None) -> dict:
         (x for x in linhas if "PROVA OBJETIVA" in x.evento.titulo.upper()), None
     )
 
+    # so entra no checklist da tela o que ainda pode ser feito: providencia de
+    # evento encerrado nao ajuda mais e so ocuparia espaco
+    com_checklist = [
+        x for x in linhas if x.evento.checklist and x.situacao != "encerrado"
+    ]
+    pendencias = sum(x.evento.pendentes for x in com_checklist)
+
     return {
         "hoje": hoje,
         "linhas": linhas,
@@ -113,4 +120,7 @@ def agenda(edital: Edital, hoje: date | None = None) -> dict:
         "acoes_restantes": sum(
             1 for x in linhas if x.evento.acao and x.situacao != "encerrado"
         ),
+        "com_checklist": com_checklist,
+        "pendencias": pendencias,
+        "providencias": sum(len(x.evento.checklist) for x in com_checklist),
     }

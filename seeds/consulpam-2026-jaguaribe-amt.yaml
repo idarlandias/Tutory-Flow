@@ -205,10 +205,50 @@ cronograma:
   - { item: 3,  titulo: "Isencao da taxa de inscricao", inicio: "2026-09-08", fim: "2026-09-09", acao: true,
       descricao: "Somente pela internet, com a documentacao comprobatoria escaneada em PDF" }
   - { item: 4,  titulo: "Retificacao do edital, se houver", inicio: "2026-09-11" }
-  - { item: 5,  titulo: "INSCRICAO NO CONCURSO", inicio: "2026-09-04", fim: "2026-09-21", acao: true,
-      descricao: "Somente pela internet, no site www.consulpam.com.br. Sem isto, nada do resto importa." }
-  - { item: 6,  titulo: "Envio de documentos da Investigacao Social", inicio: "2026-09-04", fim: "2026-09-25", acao: true,
-      descricao: "Periodo para enviar os documentos da Investigacao Social no site do concurso" }
+  - item: 5
+    titulo: "INSCRICAO NO CONCURSO"
+    inicio: "2026-09-04"
+    fim: "2026-09-21"
+    acao: true
+    descricao: "Somente pela internet, no site www.consulpam.com.br. Sem isto, nada do resto importa."
+    checklist:
+      - titulo: "Preencher a inscricao no site da Consulpam"
+        detalhe: "www.consulpam.com.br — conferir o cargo: Agente Municipal de Transito"
+      - titulo: "Pagar a taxa de inscricao"
+        detalhe: "A inscricao so se confirma com o pagamento compensado"
+        condicional: "nao se aplica se voce teve a isencao deferida"
+      - titulo: "Guardar o comprovante de pagamento"
+        detalhe: "E o que prova a inscricao se o resultado preliminar sair errado"
+  - item: 6
+    titulo: "Envio de documentos da Investigacao Social"
+    inicio: "2026-09-04"
+    fim: "2026-09-25"
+    acao: true
+    descricao: >-
+      Capitulo 16 do edital. Enviar TUDO em PDF para investigacaosocial@consulpam.com.br.
+      Etapa eliminatoria: o item 16.8 elimina quem nao entregar.
+    checklist:
+      - titulo: "Certidao negativa da Justica Estadual"
+        detalhe: >-
+          De cada UF onde voce morou nos ultimos 5 anos, emitida pelo cartorio
+          distribuidor criminal da comarca. Morando so no Ceara, e uma so.
+      - titulo: "Certidao negativa da Justica Federal"
+        detalhe: "Mesma regra: cada UF de residencia nos ultimos 5 anos"
+      - titulo: "Certidao negativa da Justica Eleitoral"
+        detalhe: "Mesma regra: cada UF de residencia nos ultimos 5 anos"
+      - titulo: "Ficha de Informacoes Confidenciais (FIC)"
+        detalhe: >-
+          Baixar o modelo na pagina do concurso — ele NAO esta no edital.
+          Preencher, assinar e rubricar EM TODAS AS PAGINAS.
+      - titulo: "Declaracao de orgao publico sobre PAD e demissao"
+        detalhe: >-
+          Atestando que voce nao responde a Processo Administrativo Disciplinar
+          e nao foi demitido do servico publico.
+        condicional: "so se voce ja exerceu cargo publico"
+      - titulo: "Converter tudo para PDF e enviar por e-mail"
+        detalhe: >-
+          investigacaosocial@consulpam.com.br. O que exigir autenticacao em
+          cartorio vai como copia autenticada (item 16.4).
   - { item: 7,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2026-09-14" }
   - { item: 8,  titulo: "Recurso do resultado de isencao", inicio: "2026-09-15", fim: "2026-09-16", acao: true,
       descricao: "Somente online, no site do concurso" }
@@ -221,10 +261,32 @@ cronograma:
   - { item: 12, titulo: "Recurso das condicoes especiais", inicio: "2026-09-28", fim: "2026-09-29", acao: true,
       descricao: "Somente online, no site do concurso" }
   - { item: 13, titulo: "Resultado definitivo das inscricoes", inicio: "2026-10-06" }
-  - { item: 14, titulo: "Cartao de Identificacao do Candidato", inicio: "2026-11-19", acao: true,
-      descricao: "Traz o local e o horario da sua prova. Baixe e confira o local com antecedencia." }
-  - { item: 15, titulo: "PROVA OBJETIVA", inicio: "2026-11-29", acao: true,
-      descricao: "Portoes abrem 14:00 e FECHAM 14:40. Prova das 15:00 as 18:00. Chegue antes das 14:40." }
+  - item: 14
+    titulo: "Cartao de Identificacao do Candidato"
+    inicio: "2026-11-19"
+    acao: true
+    descricao: "Traz o local e o horario da sua prova. Baixe e confira o local com antecedencia."
+    checklist:
+      - titulo: "Baixar o Cartao de Identificacao"
+        detalhe: "Sai no site do concurso; traz local, sala e horario"
+      - titulo: "Conferir o endereco do local de prova"
+        detalhe: "Ver o trajeto ANTES do dia. A prova e em Jaguaribe."
+  - item: 15
+    titulo: "PROVA OBJETIVA"
+    inicio: "2026-11-29"
+    acao: true
+    descricao: "Portoes abrem 14:00 e FECHAM 14:40. Prova das 15:00 as 18:00. Chegue antes das 14:40."
+    checklist:
+      - titulo: "Documento de identidade original com foto"
+        detalhe: >-
+          Obrigatorio (item 15.3). NAO valem: CPF, titulo eleitoral, certidao de
+          nascimento, carteira de estudante, copia ainda que autenticada, protocolo.
+      - titulo: "Caneta esferografica de tinta azul ou preta"
+        detalhe: "Nao assinar o cartao-resposta DESCLASSIFICA (instrucao 2 do caderno)"
+      - titulo: "Chegar antes das 14:40"
+        detalhe: >-
+          Os portoes FECHAM 14:40 e nao abrem mais, em hipotese alguma.
+          A prova comeca 15:00 e termina 18:00.
   - { item: 16, titulo: "Gabaritos preliminares", inicio: "2026-11-30" }
   - { item: 17, titulo: "Recurso dos gabaritos preliminares", inicio: "2026-12-01", fim: "2026-12-02", acao: true }
   - { item: 18, titulo: "Gabaritos oficiais e resultado dos recursos", inicio: "2026-12-07" }

@@ -8,7 +8,14 @@ import yaml
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.models import Assunto, Disciplina, Edital, EventoCronograma, LeiSecaTexto
+from app.models import (
+    Assunto,
+    Disciplina,
+    Edital,
+    EventoCronograma,
+    ItemChecklist,
+    LeiSecaTexto,
+)
 
 # paleta usada pra colorir a agenda por disciplina
 CORES = [
@@ -40,7 +47,18 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
     existente = db.scalar(select(Edital).where(Edital.nome == cabecalho["nome"]))
     if existente and not sobrescrever:
         return existente
+
+    # O checklist e a unica coisa aqui que guarda PROGRESSO do usuario, e nao
+    # dado derivado do edital. Apagar o edital cascateia ate ele e levaria
+    # junto a lembranca de que a certidao ja foi pedida. Entao o que esta
+    # marcado e salvo pela chave estavel (item do cronograma + ordem do item)
+    # e reaplicado depois de recriar.
+    marcados: dict[tuple[int, int], datetime | None] = {}
     if existente:
+        for evento in existente.cronograma:
+            for item in evento.checklist:
+                if item.feito:
+                    marcados[(evento.item, item.ordem)] = item.feito_em
         db.delete(existente)
         db.flush()
 
@@ -81,18 +99,31 @@ def importar_edital(db: Session, caminho: Path, sobrescrever: bool = False) -> E
             )
 
     for k, evento in enumerate(dados.get("cronograma") or []):
-        db.add(
-            EventoCronograma(
-                edital=edital,
-                item=evento.get("item", k + 1),
-                titulo=evento["titulo"],
-                descricao=evento.get("descricao", ""),
-                inicio=_data(evento["inicio"]),
-                fim=_data(evento.get("fim")),
-                acao=bool(evento.get("acao", False)),
-                ordem=k,
-            )
+        numero = evento.get("item", k + 1)
+        registro = EventoCronograma(
+            edital=edital,
+            item=numero,
+            titulo=evento["titulo"],
+            descricao=evento.get("descricao", ""),
+            inicio=_data(evento["inicio"]),
+            fim=_data(evento.get("fim")),
+            acao=bool(evento.get("acao", False)),
+            ordem=k,
         )
+        db.add(registro)
+        for j, item in enumerate(evento.get("checklist") or []):
+            estava_feito = (numero, j) in marcados
+            db.add(
+                ItemChecklist(
+                    evento=registro,
+                    titulo=item["titulo"],
+                    detalhe=item.get("detalhe", ""),
+                    condicional=item.get("condicional", ""),
+                    ordem=j,
+                    feito=estava_feito,
+                    feito_em=marcados.get((numero, j)),
+                )
+            )
 
     lei_seca = dados.get("lei_seca") or {}
     minutos = lei_seca.get("minutos", 15)

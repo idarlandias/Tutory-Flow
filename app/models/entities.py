@@ -331,6 +331,19 @@ class EventoCronograma(Base):
     ordem: Mapped[int] = mapped_column(Integer, default=0)
 
     edital: Mapped[Edital] = relationship(back_populates="cronograma")
+    checklist: Mapped[list[ItemChecklist]] = relationship(
+        back_populates="evento",
+        cascade="all, delete-orphan",
+        order_by="ItemChecklist.ordem",
+    )
+
+    @property
+    def pendentes(self) -> int:
+        return sum(1 for i in self.checklist if not i.feito)
+
+    @property
+    def concluidos(self) -> int:
+        return sum(1 for i in self.checklist if i.feito)
 
     @property
     def termina(self) -> date:
@@ -363,6 +376,34 @@ class EventoCronograma(Base):
                 f"{self.inicio.strftime('%d/%m')} a {self.fim.strftime('%d/%m/%Y')}"
             )
         return self.inicio.strftime("%d/%m/%Y")
+
+
+class ItemChecklist(Base):
+    """Uma providencia concreta amarrada a um evento do cronograma.
+
+    Diferente do resto do app, o que se guarda aqui e PROGRESSO DO USUARIO —
+    nao dado derivado do edital. Por isso `importar_edital` salva o que esta
+    marcado antes de reimportar e reaplica depois: apagar o edital cascateia
+    ate aqui e levaria junto a lembranca de que a certidao ja foi pedida.
+    """
+
+    __tablename__ = "checklist"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    evento_id: Mapped[int] = mapped_column(
+        ForeignKey("cronograma.id", ondelete="CASCADE")
+    )
+    titulo: Mapped[str] = mapped_column(String(160))
+    detalhe: Mapped[str] = mapped_column(Text, default="")
+    # texto que diz QUANDO o item se aplica; vazio = vale para todo mundo.
+    # Existe porque marcar como feito algo que nao se aplica a voce e diferente
+    # de ter feito — e um item que nao se aplica nao deveria pesar como pendencia.
+    condicional: Mapped[str] = mapped_column(String(200), default="")
+    feito: Mapped[bool] = mapped_column(Boolean, default=False)
+    feito_em: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+
+    evento: Mapped[EventoCronograma] = relationship(back_populates="checklist")
 
 
 class LeiSecaTexto(Base):

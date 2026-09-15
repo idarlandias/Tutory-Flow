@@ -1,0 +1,22 @@
+{#
+  Contador de pendencias.
+
+  Atualiza por swap out-of-band: a resposta do POST que marca uma providencia
+  traz este trecho junto, com hx-swap-oob, e o HTMX o encaixa pelo id.
+
+  A tentativa anterior era o contador ESCUTAR um evento e se recarregar. Nao
+  funciona aqui: o swap e outerHTML, entao o elemento que escuta e substituido
+  pela propria resposta e o listener morre no primeiro swap — o contador
+  congelava uma marcacao atras. Com OOB nao ha listener para perder.
+#}
+<span id="resumo-checklist" class="text-xs text-slate-400"{% if oob %} hx-swap-oob="true"{% endif %}>
+  {%- if agenda.providencias -%}
+    {%- if agenda.pendencias -%}
+      <strong class="text-slate-200">{{ agenda.pendencias }}</strong>
+      de {{ agenda.providencias }} providencia{{ 's' if agenda.providencias != 1 }} ainda por fazer
+    {%- else -%}
+      <strong class="text-emerald-400">Tudo providenciado</strong>
+      &mdash; {{ agenda.providencias }} de {{ agenda.providencias }}
+    {%- endif -%}
+  {%- endif -%}
+</span>

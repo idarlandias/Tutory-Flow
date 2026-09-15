@@ -5,14 +5,14 @@ a cor e pior que nao ter a tela: um prazo pintado de cinza e um prazo perdido.
 """
 from __future__ import annotations
 
-from datetime import date
+from datetime import date, datetime
 
 import pytest
 from fastapi.testclient import TestClient
 
 from app.database import Base, SessionLocal, engine
 from app.main import app
-from app.models import Edital, EventoCronograma
+from app.models import Edital, EventoCronograma, ItemChecklist
 from app.services import cronograma as motor
 
 HOJE = date(2026, 9, 15)
@@ -120,3 +120,84 @@ def test_pagina_cronograma_responde(cliente):
     assert "Cronograma do concurso" in r.text
     # o aviso de que as datas podem mudar nao pode sumir
     assert "provaveis" in r.text or "prováveis" in r.text
+
+
+# --------------------------------------------------------------- checklist
+def test_checklist_carrega_do_seed(cliente):
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        por_item = {e.item: e for e in ed.cronograma}
+        # Investigacao Social: 3 certidoes + FIC + declaracao + envio
+        assert len(por_item[6].checklist) == 6
+        titulos = [i.titulo for i in por_item[6].checklist]
+        assert any("FIC" in t for t in titulos)
+        assert sum(1 for t in titulos if "Certidao negativa" in t) == 3
+        # a declaracao de PAD so vale pra quem ja teve cargo publico
+        decl = next(i for i in por_item[6].checklist if "PAD" in i.titulo)
+        assert decl.condicional
+        # o dia da prova tambem tem providencias
+        assert len(por_item[15].checklist) == 3
+
+
+def test_marcar_e_desmarcar_uma_providencia(cliente):
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        item = next(
+            i for e in ed.cronograma for i in e.checklist if "FIC" in i.titulo
+        )
+        item_id = item.id
+        assert item.feito is False
+
+    r = cliente.post(f"/cronograma/item/{item_id}")
+    assert r.status_code == 200
+    # a resposta traz o contador fora de banda, para atualizar sem listener
+    assert 'id="resumo-checklist"' in r.text
+    assert 'hx-swap-oob="true"' in r.text
+    with SessionLocal() as db:
+        recarregado = db.get(ItemChecklist, item_id)
+        assert recarregado.feito is True
+        assert recarregado.feito_em is not None
+
+    cliente.post(f"/cronograma/item/{item_id}")
+    with SessionLocal() as db:
+        recarregado = db.get(ItemChecklist, item_id)
+        assert recarregado.feito is False
+        # desmarcar limpa a data, senao sobraria "feito em" numa coisa nao feita
+        assert recarregado.feito_em is None
+
+
+def test_providencia_inexistente_devolve_404(cliente):
+    assert cliente.post("/cronograma/item/999999").status_code == 404
+
+
+def test_reimportar_o_edital_nao_apaga_o_que_ja_foi_marcado(cliente):
+    """O checklist e a unica coisa do seed que guarda progresso do usuario.
+    Reimportar apaga o edital em cascata — o progresso tem que voltar."""
+    from pathlib import Path
+
+    from app.config import BASE_DIR
+    from app.services.seed import importar_edital
+
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        alvo = next(
+            i for e in ed.cronograma if e.item == 6
+            for i in e.checklist if "Justica Federal" in i.titulo
+        )
+        alvo.feito = True
+        alvo.feito_em = datetime(2026, 9, 15, 10, 0)
+        db.commit()
+
+    caminho = Path(BASE_DIR) / "seeds" / "consulpam-2026-jaguaribe-amt.yaml"
+    with SessionLocal() as db:
+        importar_edital(db, caminho, sobrescrever=True)
+
+    with SessionLocal() as db:
+        ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
+        evento = next(e for e in ed.cronograma if e.item == 6)
+        depois = next(i for i in evento.checklist if "Justica Federal" in i.titulo)
+        assert depois.feito is True, "o progresso do checklist foi perdido"
+        assert depois.feito_em == datetime(2026, 9, 15, 10, 0)
+        # e o que NAO estava marcado continua desmarcado
+        outro = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
+        assert outro.feito is False

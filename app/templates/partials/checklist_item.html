@@ -1,0 +1,45 @@
+{#
+  Uma providencia do checklist. Vem sozinha do servidor quando e marcada, por
+  isso e um <li> completo com o hx-post: o HTMX troca este elemento por ele
+  mesmo, ja atualizado.
+#}
+<li id="prov-{{ item.id }}"
+    class="flex items-start gap-3 border-t border-slate-800/70 py-2 pl-0.5 first:border-t-0">
+  <button type="button"
+          hx-post="/cronograma/item/{{ item.id }}"
+          hx-target="#prov-{{ item.id }}"
+          hx-swap="outerHTML"
+          aria-pressed="{{ 'true' if item.feito else 'false' }}"
+          aria-label="{{ 'Desmarcar' if item.feito else 'Marcar' }}: {{ item.titulo }}"
+          {# O padding do botao e a area de toque (20px do quadrado + 2x10 de
+             padding = 40px), e o -m-2.5 desconta isso do layout pra nao abrir
+             buraco na linha. No celular um alvo de 20px erra o dedo. #}
+          class="group -m-2.5 shrink-0 rounded p-2.5 focus:outline-none">
+    <span class="flex h-5 w-5 items-center justify-center rounded border transition
+                 group-focus-visible:ring-2 group-focus-visible:ring-sky-500
+                 {% if item.feito %}border-emerald-500 bg-emerald-500/20 text-emerald-400
+                 {% else %}border-slate-600 group-hover:border-slate-400{% endif %}">
+      {% if item.feito %}<span aria-hidden="true">&#10003;</span>{% endif %}
+    </span>
+  </button>
+
+  <div class="min-w-0 flex-1">
+    <p class="text-sm {% if item.feito %}text-slate-500 line-through{% else %}text-slate-200{% endif %}">
+      {{ item.titulo }}
+      {% if item.condicional %}
+      <span class="ml-1 rounded bg-slate-800 px-1.5 py-0.5 align-middle text-[10px] uppercase tracking-wide text-slate-400"
+            title="Se isto nao se aplica a voce, deixe desmarcado — nao e pendencia">
+        {{ item.condicional }}
+      </span>
+      {% endif %}
+    </p>
+    {% if item.detalhe %}
+    <p class="mt-0.5 text-xs {% if item.feito %}text-slate-600{% else %}text-slate-400{% endif %}">
+      {{ item.detalhe }}
+    </p>
+    {% endif %}
+    {% if item.feito and item.feito_em %}
+    <p class="mt-0.5 text-[11px] text-emerald-600">feito em {{ item.feito_em.strftime('%d/%m') }}</p>
+    {% endif %}
+  </div>
+</li>
