@@ -20,6 +20,7 @@ Depois que o YAML existe, tudo o resto e um comando.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 from datetime import date
 from pathlib import Path
@@ -27,6 +28,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ))
 
+import yaml  # noqa: E402
 from sqlalchemy import func, select  # noqa: E402
 
 from app.database import SessionLocal, init_db  # noqa: E402
@@ -40,7 +42,12 @@ from app.models import (  # noqa: E402
     StatusMeta,
 )
 from app.services import planner  # noqa: E402
-from app.services.seed import importar_edital  # noqa: E402
+from app.services.seed import (  # noqa: E402
+    ProgressoEmRisco,
+    importar_edital,
+    restaurar_progresso,
+    snapshot_progresso,
+)
 
 SEMANA = ["seg", "ter", "qua", "qui", "sex", "sab", "dom"]
 
@@ -88,17 +95,55 @@ def cmd_listar(args) -> int:
 
 
 # -------------------------------------------------------------- importar
+def _guardar_snapshot(snapshot: list[dict], nome_edital: str) -> Path:
+    """Grava o progresso em disco antes de qualquer delete.
+
+    Fica fora do banco de proposito: o ponto e sobreviver a um banco que
+    acabou de perder o plano.
+    """
+    pasta = RAIZ / "data" / "backups"
+    pasta.mkdir(parents=True, exist_ok=True)
+    apelido = "".join(c if c.isalnum() else "-" for c in nome_edital).strip("-")[:60]
+    destino = pasta / f"progresso_{apelido}_{date.today():%Y%m%d}.json"
+    destino.write_text(
+        json.dumps(snapshot, indent=1, ensure_ascii=False, default=str),
+        encoding="utf-8",
+    )
+    return destino
+
+
 def cmd_importar(args) -> int:
     caminho = Path(args.arquivo)
     if not caminho.exists():
         raise SystemExit(f"Arquivo nao encontrado: {caminho}")
 
     with SessionLocal() as db:
-        antes = db.scalar(select(Edital).where(Edital.nome.ilike("%")))  # noqa: F841
         marcados_antes = db.scalar(
             select(func.count(ItemChecklist.id)).where(ItemChecklist.feito.is_(True))
         )
-        edital = importar_edital(db, caminho, sobrescrever=True)
+
+        # Antes de qualquer coisa destrutiva: fotografar o estudo feito. Se o
+        # import recusar, o arquivo nao atrapalha; se for forcado, e o unico
+        # jeito de trazer o progresso de volta depois.
+        nome = yaml.safe_load(caminho.read_text(encoding="utf-8"))["edital"]["nome"]
+        atual = db.scalar(select(Edital).where(Edital.nome == nome))
+        backup = None
+        if atual:
+            snapshot = snapshot_progresso(db, atual)
+            if snapshot:
+                backup = _guardar_snapshot(snapshot, nome)
+                print(f"progresso salvo em {backup.relative_to(RAIZ)}")
+
+        try:
+            edital = importar_edital(
+                db, caminho, sobrescrever=True, forcar=args.forcar
+            )
+        except ProgressoEmRisco as erro:
+            print(f"RECUSADO: {erro}", file=sys.stderr)
+            if backup:
+                print(f"O progresso ja esta salvo em {backup.relative_to(RAIZ)}.",
+                      file=sys.stderr)
+            return 1
         marcados_depois = db.scalar(
             select(func.count(ItemChecklist.id)).where(ItemChecklist.feito.is_(True))
         )
@@ -111,6 +156,43 @@ def cmd_importar(args) -> int:
         print(f"  providencias marcadas preservadas: {marcados_depois} (eram {marcados_antes})")
         if marcados_depois < marcados_antes:
             print("  AVISO: alguma providencia marcada nao voltou — confira os titulos no YAML")
+        if backup:
+            print(f"  o plano foi apagado junto; depois de gerar o novo, rode:")
+            print(f"    concurso.py restaurar --arquivo {backup.relative_to(RAIZ)}")
+    return 0
+
+
+# ------------------------------------------------------------- restaurar
+def cmd_restaurar(args) -> int:
+    caminho = Path(args.arquivo)
+    if not caminho.exists():
+        raise SystemExit(f"Arquivo nao encontrado: {caminho}")
+    snapshot = json.loads(caminho.read_text(encoding="utf-8"))
+
+    with SessionLocal() as db:
+        plano = db.scalar(select(Plano).where(Plano.ativo.is_(True)))
+        if plano is None:
+            raise SystemExit("Nenhum plano ativo. Gere o plano antes de restaurar.")
+
+        voltaram = restaurar_progresso(db, plano, snapshot)
+        print(f"restaurado no plano [{plano.id}] {plano.nome!r}")
+        print(f"  {voltaram} blocos remarcados como concluidos")
+        sem_par = [
+            i["assunto"]
+            for i in snapshot
+            if not db.scalar(
+                select(func.count(Assunto.id))
+                .join(Disciplina, Disciplina.id == Assunto.disciplina_id)
+                .where(
+                    Assunto.nome == i["assunto"],
+                    Disciplina.edital_id == plano.edital_id,
+                )
+            )
+        ]
+        if sem_par:
+            print(f"  {len(sem_par)} assuntos do backup nao existem mais no edital:")
+            for nome in sorted(set(sem_par)):
+                print(f"    - {nome}")
     return 0
 
 
@@ -247,7 +329,17 @@ def main(argv=None) -> int:
 
     pi = sub.add_parser("importar", help="le um YAML de seeds/ para o banco")
     pi.add_argument("arquivo")
+    pi.add_argument(
+        "--forcar",
+        action="store_true",
+        help="reimporta mesmo havendo estudo feito (apaga o plano; o progresso "
+        "e salvo em data/backups/ e volta com 'restaurar')",
+    )
     pi.set_defaults(func=cmd_importar)
+
+    pr = sub.add_parser("restaurar", help="devolve o progresso salvo ao plano ativo")
+    pr.add_argument("--arquivo", required=True, help="JSON gerado por 'importar'")
+    pr.set_defaults(func=cmd_restaurar)
 
     pp = sub.add_parser("plano", help="gera o plano de estudo de um edital")
     pp.add_argument("--edital", required=True, help="trecho do nome do edital")
