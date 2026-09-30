@@ -101,17 +101,26 @@ def cliente():
         yield c
 
 
-def test_seed_carrega_os_30_itens_do_edital(cliente):
+def test_seed_carrega_os_41_itens_do_edital(cliente):
+    """Cronograma do Edital 002/2026 (o antigo 003/2026, renumerado em 28/09).
+
+    A data da prova e a que mais dói errar: ela move o plano inteiro e o
+    contador de todas as telas. Saiu de 29/11/2026 para 13/03/2027.
+    """
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
-        assert len(ed.cronograma) == 30
+        assert len(ed.cronograma) == 41
         itens = sorted(e.item for e in ed.cronograma)
-        assert itens == list(range(1, 31))
+        assert itens == list(range(1, 42))
         # a prova e a inscricao tem que estar marcadas como acao do candidato
         prova = next(e for e in ed.cronograma if "PROVA OBJETIVA" in e.titulo)
-        assert prova.acao and prova.inicio == date(2026, 11, 29)
-        insc = next(e for e in ed.cronograma if "INSCRICAO" in e.titulo.upper())
-        assert insc.acao and insc.fim == date(2026, 9, 21)
+        assert prova.acao and prova.inicio == date(2027, 3, 13)
+        assert ed.data_prova == date(2027, 3, 13), "o cabecalho tem que bater com o cronograma"
+        insc = next(e for e in ed.cronograma if e.titulo.startswith("INSCRICAO NO CONCURSO"))
+        assert insc.acao and insc.fim == date(2026, 10, 14)
+        # etapas que nasceram no edital novo
+        taf = next(e for e in ed.cronograma if "APTIDAO FISICA" in e.titulo)
+        assert taf.acao and taf.inicio == date(2027, 5, 30)
 
 
 def test_pagina_cronograma_responde(cliente):
@@ -127,18 +136,22 @@ def test_checklist_carrega_do_seed(cliente):
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
         por_item = {e.item: e for e in ed.cronograma}
-        # 3 certidoes + cobrar FIC + FIC + declaracao + gatilho 22/09 + envio
-        assert len(por_item[6].checklist) == 8
-        gatilho = next(i for i in por_item[6].checklist if i.titulo.startswith("22/09"))
-        assert "boa-fe" in gatilho.detalhe
-        titulos = [i.titulo for i in por_item[6].checklist]
+        # a Investigacao Social virou o item 21 e mudou de lugar na linha do
+        # tempo: era antes da prova, agora e depois, e so para quem e convocado
+        assert len(por_item[21].checklist) == 7
+        titulos = [i.titulo for i in por_item[21].checklist]
         assert any("FIC" in t for t in titulos)
-        assert sum(1 for t in titulos if "Certidao negativa" in t) == 3
-        # a declaracao de PAD so vale pra quem ja teve cargo publico
-        decl = next(i for i in por_item[6].checklist if "PAD" in i.titulo)
+        assert sum(1 for t in titulos if t.startswith("Reemitir")) == 3
+        # a declaracao de PAD so vale pra quem ja teve cargo publico, e a
+        # certidao de outra UF so pra quem morou fora do Ceara
+        decl = next(i for i in por_item[21].checklist if "PAD" in i.titulo)
         assert decl.condicional
+        outra_uf = next(i for i in por_item[21].checklist if "outra UF" in i.titulo)
+        assert outra_uf.condicional
         # o dia da prova tambem tem providencias
-        assert len(por_item[15].checklist) == 3
+        assert len(por_item[13].checklist) == 3
+        # e a inscricao migrada precisa ser conferida, nao presumida
+        assert len(por_item[4].checklist) == 2
 
 
 def test_marcar_e_desmarcar_uma_providencia(cliente):
@@ -183,7 +196,7 @@ def test_reimportar_o_edital_nao_apaga_o_que_ja_foi_marcado(cliente):
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
         alvo = next(
-            i for e in ed.cronograma if e.item == 6
+            i for e in ed.cronograma if e.item == 21
             for i in e.checklist if "Justica Federal" in i.titulo
         )
         alvo.feito = True
@@ -196,7 +209,7 @@ def test_reimportar_o_edital_nao_apaga_o_que_ja_foi_marcado(cliente):
 
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
-        evento = next(e for e in ed.cronograma if e.item == 6)
+        evento = next(e for e in ed.cronograma if e.item == 21)
         depois = next(i for i in evento.checklist if "Justica Federal" in i.titulo)
         assert depois.feito is True, "o progresso do checklist foi perdido"
         assert depois.feito_em == datetime(2026, 9, 15, 10, 0)
@@ -220,7 +233,7 @@ def test_progresso_sobrevive_a_insercao_de_item_no_meio(cliente, tmp_path):
 
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
-        evento = next(e for e in ed.cronograma if e.item == 6)
+        evento = next(e for e in ed.cronograma if e.item == 21)
         alvo = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
         alvo.feito = True
         alvo.feito_em = datetime(2026, 9, 15, 9, 0)
@@ -228,7 +241,7 @@ def test_progresso_sobrevive_a_insercao_de_item_no_meio(cliente, tmp_path):
 
     # mesma seed, com uma providencia extra ANTES das existentes
     dados = yaml.safe_load(original.read_text(encoding="utf-8"))
-    ev = next(e for e in dados["cronograma"] if e["item"] == 6)
+    ev = next(e for e in dados["cronograma"] if e["item"] == 21)
     ev["checklist"].insert(0, {"titulo": "Providencia inventada no topo"})
     remendada = tmp_path / "seed.yaml"
     remendada.write_text(yaml.safe_dump(dados, allow_unicode=True), encoding="utf-8")
@@ -238,7 +251,7 @@ def test_progresso_sobrevive_a_insercao_de_item_no_meio(cliente, tmp_path):
 
     with SessionLocal() as db:
         ed = db.query(Edital).filter(Edital.nome.like("%Jaguaribe%")).first()
-        evento = next(e for e in ed.cronograma if e.item == 6)
+        evento = next(e for e in ed.cronograma if e.item == 21)
         eleitoral = next(i for i in evento.checklist if "Justica Eleitoral" in i.titulo)
         assert eleitoral.feito is True, "o progresso escorregou de item"
         nova = next(i for i in evento.checklist if "inventada" in i.titulo)

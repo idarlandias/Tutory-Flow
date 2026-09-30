@@ -1,5 +1,14 @@
 # Consulpam 2026 - Agente Municipal de Transito - JAGUARIBE/CE
-# Edital 003/2026, de 04/09/2026. Prova objetiva em 29/11/2026 (tarde).
+#
+# ATENCAO - O CONCURSO FOI REORGANIZADO EM 28/09/2026.
+# O Comunicado de 29/09/2026 unificou e renumerou os editais do certame.
+# O antigo Edital 003/2026 (AMT) seguiu independente e passou a ser o
+# EDITAL 002/2026, DE 28/09/2026. Nao e edital novo nem concurso novo: e o
+# mesmo certame renumerado, e as inscricoes ja pagas migram sozinhas.
+#
+# Edital 002/2026, de 28/09/2026. Prova objetiva em 13/03/2027 (MANHA).
+# A prova saiu de 29/11/2026 para 13/03/2027 e mudou de turno: era 15h-18h,
+# agora e 9h-12h, com os portoes fechando as 08:40.
 #
 # ESTRUTURA OFICIAL (subitem 13.3.1 do edital):
 #   Conhecimentos Gerais ......... 20 questoes = 50,00 pontos
@@ -32,7 +41,7 @@
 edital:
   nome: "Consulpam 2026 - Agente de Transito - Jaguaribe/CE"
   banca: "Instituto Consulpam"
-  data_prova: "2026-11-29"
+  data_prova: "2027-03-13"
   total_questoes: 40
   total_pontos: 100
   nota_minima: 50
@@ -69,12 +78,22 @@ disciplinas:
       # media de 4 provas, MAS as citacoes por numero se concentram em 2022 e
       # 2024 Guaraciaba: nas duas provas de AMT mais recentes sao ZERO. 8,5h e
       # a aposta intermediaria entre os dois regimes.
-      - { nome: "Res. CONTRAN 432/2013 - alcool e etilometro", horas: 2, incidencia: 2, provas: "1/4", tendencia: "baixa" }
+      # MUDOU NO EDITAL 002/2026: a lista de resolucoes foi trocada.
+      # SAIRAM: 432/2013 (alcool e etilometro), 573/2015, 623/2016 e 789/2020.
+      # ENTRARAM: 1020/2025, 1025/2026 e 1031/2026.
+      # A 432 era a unica com tema declarado e valia 2h; essas 2h foram para o
+      # grupo das novas. Nao estudar mais a 432 por causa deste edital — a lei
+      # seca em si continua no CTB (art. 165 e 306), que segue cobrado.
       - { nome: "Res. CONTRAN 24, 26 e 36/1998 e 110/2000", horas: 1, incidencia: 2, provas: "1/4", tendencia: "baixa" }
-      - { nome: "Res. CONTRAN 508/2014, 573/2015, 623/2016 e 738/2018", horas: 1, incidencia: 4, provas: "1/4", tendencia: "baixa" }
-      - { nome: "Res. CONTRAN 789, 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 1.5, incidencia: 6, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 508/2014 e 738/2018", horas: 1, incidencia: 4, provas: "1/4", tendencia: "baixa" }
+      - { nome: "Res. CONTRAN 798 e 810/2020 (810 exceto art. 14) e 819/2021", horas: 1.5, incidencia: 6, provas: "1/4", tendencia: "baixa" }
       - { nome: "Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022", horas: 1.5, incidencia: 4, provas: "1/4", tendencia: "baixa" }
       - { nome: "Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022", horas: 1.5, incidencia: 10, provas: "1/4", tendencia: "baixa" }
+      # Resolucoes novas, entraram so agora no conteudo programatico. A
+      # incidencia e 2 por heranca da 432, NAO por medicao: elas nao existiam
+      # nas provas contadas, entao "0/4" aqui quer dizer "nao media", e nao
+      # "nao cai". Banca costuma cobrar resolucao recem-incluida no edital.
+      - { nome: "Res. CONTRAN 1020/2025, 1025/2026 e 1031/2026 (novas no edital)", horas: 2, incidencia: 2, provas: "0/4" }
 
   - nome: "Direito Administrativo"
     peso: 2
@@ -198,164 +217,188 @@ lei_seca:
 # provaveis, tendo em vista que poderao sofrer alteracoes". Confira no site da
 # Consulpam antes de contar com qualquer uma.
 # ---------------------------------------------------------------------------
+
+# Cronograma do EDITAL 002/2026, de 28/09/2026 (o que era o 003/2026).
+# Copiado do "CRONOGRAMA DE ATIVIDADES" publicado em 29/09/2026.
+# O rodape do proprio cronograma avisa que as datas sao PROVAVEIS e podem
+# mudar. Tudo que e acao do candidato tem `acao: true` — e so isso que a tela
+# pinta de vermelho quando a data chega perto.
 cronograma:
-  - { item: 1,  titulo: "Publicacao do edital", inicio: "2026-09-04" }
-  - { item: 2,  titulo: "Impugnacao ao edital", inicio: "2026-09-04", fim: "2026-09-05", acao: true,
+  - { item: 1,  titulo: "Publicacao do Edital 002/2026 (renumerado)", inicio: "2026-09-28",
+      descricao: "Publicado no Diario Oficial do Municipio. Era o Edital 003/2026, de 04/09/2026." }
+  - { item: 2,  titulo: "Impugnacao ao edital", inicio: "2026-09-29", fim: "2026-09-30", acao: true,
       descricao: "Dirigida ao Instituto Consulpam por editais@institutoconsulpam.com.br" }
-  - { item: 3,  titulo: "Isencao da taxa de inscricao", inicio: "2026-09-08", fim: "2026-09-09", acao: true,
-      descricao: "Somente pela internet, com a documentacao comprobatoria escaneada em PDF" }
-  - { item: 4,  titulo: "Retificacao do edital, se houver", inicio: "2026-09-11" }
-  - item: 5
-    titulo: "INSCRICAO NO CONCURSO"
-    inicio: "2026-09-04"
-    fim: "2026-09-21"
-    acao: true
-    descricao: "Somente pela internet, no site www.consulpam.com.br. Sem isto, nada do resto importa."
-    checklist:
-      - titulo: "Preencher a inscricao no site da Consulpam"
-        detalhe: "www.consulpam.com.br — conferir o cargo: Agente Municipal de Transito"
-      - titulo: "Pagar a taxa de inscricao"
-        detalhe: "A inscricao so se confirma com o pagamento compensado"
-        condicional: "nao se aplica se voce teve a isencao deferida"
-      - titulo: "Guardar o comprovante de pagamento"
-        detalhe: "E o que prova a inscricao se o resultado preliminar sair errado"
-  - item: 6
-    titulo: "Envio de documentos da Investigacao Social"
-    inicio: "2026-09-04"
-    fim: "2026-09-25"
+  - { item: 3,  titulo: "Isencao da taxa de inscricao", inicio: "2026-09-29", fim: "2026-09-30", acao: true,
+      descricao: "Novo periodo. Somente pela internet, com a documentacao comprobatoria escaneada em PDF." }
+  - item: 4
+    titulo: "INSCRICAO NO CONCURSO (novo periodo)"
+    inicio: "2026-09-29"
+    fim: "2026-10-14"
     acao: true
     descricao: >-
-      Capitulo 16 do edital. Enviar TUDO em PDF para investigacaosocial@consulpam.com.br.
-      Etapa eliminatoria: o item 16.8 elimina quem nao entregar.
+      Novo periodo de inscricao aberto pela reorganizacao. O Comunicado de
+      29/09 (itens 5, 6 e 15) garante que inscricao e pagamento ja feitos
+      MIGRAM SOZINHOS, sem nova inscricao nem novo pagamento. O boleto pode
+      ser pago ate o primeiro dia util seguinte ao fim do periodo.
     checklist:
-      - titulo: "Certidao negativa da Justica Estadual"
+      - titulo: "Confirmar que a inscricao antiga migrou"
         detalhe: >-
-          Online pelo SIRECE: tjce.jus.br/certidoes > "Acesso ao SIRECE" >
-          Pessoa Fisica. Escolher Natureza = CRIMINAL. Tem reCAPTCHA no fim.
-          Regida pela Resolucao 40/2025. Sai automatica na hora se nao houver
-          impedimento; caindo em conferencia manual (homonimia, ou voce constar
-          como parte em processo), o prazo e de ate 72h uteis — motivo de
-          sobra para pedir hoje e nao dia 24.
-          Duvida: WhatsApp da Central de Certidoes (85) 8199-9861 ou
-          Telejustica (85) 3108-2000 opcao 4.
-          FEITA em 15/09, negativa, validade 30 dias (vence 15/10).
-          PENDENCIA EM ABERTO: o edital pede a certidao "do cartorio
-          distribuidor criminal da comarca". Perguntado a banca em 15/09, a
-          resposta foi "tem que esta conforme o edital informa" — nao
-          interpretou. Dois fatos a favor da que voce ja tem:
-          (1) o SIRECE NAO oferece opcao por comarca — com Natureza Criminal os
-          tipos sao Judicial, TRE, porte de arma, naturalizacao e instrucao
-          processual; a Judicial e estadual por definicao;
-          (2) ela certifica o 1o e 2o grau do estado INTEIRO, o que inclui a
-          comarca de Limoeiro do Norte — uma certidao de comarca nao poderia
-          mostrar nada que esta nao mostre.
-          Ainda assim: ligar para o forum de Limoeiro do Norte ou para a
-          Central de Atendimento Judicial (WhatsApp (85) 8199-9861,
-          Telejustica (85) 3108-2000 opcao 4) e perguntar se existe certidao do
-          distribuidor da comarca. Se existir e for rapida, tire e envie as
-          duas — a duvida deixa de importar.
-      - titulo: "Certidao negativa da Justica Federal"
+          Voce ja se inscreveu no periodo antigo (04 a 21/09). Pelo Comunicado
+          nao e preciso fazer nada — mas "nao e preciso" e promessa, e promessa
+          se confere. Entre na Area do Candidato e veja se a inscricao aparece
+          sob o Edital 002/2026 com o cargo Agente Municipal de Transito.
+          Se nao aparecer ate 09/10, ligue: (85) 3224-9369 ou (85) 99857-0197.
+      - titulo: "Guardar o comprovante de pagamento antigo"
         detalhe: >-
-          O Ceara e da 5a Regiao: trf5.jus.br > Servicos Publicos > Certidao
-          Negativa, gratuito. Tambem sai por jfce.jus.br. Negativa fica pronta
-          na hora; se der positiva, o prazo e de 48h — mais um motivo para
-          pedir cedo. Uma por UF de residencia nos ultimos 5 anos.
-      - titulo: "Certidao negativa da Justica Eleitoral"
-        detalhe: >-
-          E a "certidao de crimes eleitorais", em tse.jus.br > Servicos
-          Eleitorais > Certidoes, ou pelo app e-Titulo. Gratuita e impressa na
-          hora. Os dados do formulario precisam bater EXATAMENTE com o seu
-          cadastro eleitoral, senao o sistema recusa.
-      - titulo: "Cobrar da banca o modelo da FIC"
-        detalhe: >-
-          Em 15/09 a pagina do concurso so tinha edital, cronograma e o
-          resultado de isencao — a FIC nao foi publicada. Pedir por
-          contato@consulpam.com.br (item 1.9), ou (85) 3224-9369 /
-          (85) 99857-0197 WhatsApp, dias uteis das 9h-12h e 13h-17h.
-          FEITO em 15/09 pelo chat do site. Resposta do Instituto Consulpam:
-          "aguardar as informacoes no site, serao retificadas". Guarde o print
-          — e a prova de que voce cobrou dentro do prazo.
-      - titulo: "Ficha de Informacoes Confidenciais (FIC)"
-        detalhe: >-
-          A banca confirmou em 15/09 que sai por RETIFICACAO do edital.
-          Acompanhar consulpam.com.br — pelo item 20.1 e o unico canal oficial.
-          Atencao: retificacao pode mexer tambem no prazo de 25/09, para mais
-          ou para menos. Quando o modelo sair: preencher, assinar e rubricar
-          EM TODAS AS PAGINAS.
-      - titulo: "Declaracao de orgao publico sobre PAD e demissao"
-        detalhe: >-
-          Atestando que voce nao responde a Processo Administrativo Disciplinar
-          e nao foi demitido do servico publico.
-        condicional: "so se voce ja exerceu cargo publico"
-      - titulo: "22/09: decidir se envia mesmo sem a FIC"
-        detalhe: >-
-          Gatilho de seguranca, tres dias antes do prazo. Se ate 22/09 a
-          retificacao com a FIC nao tiver saido, NAO espere o dia 25: envie as
-          certidoes com um texto dizendo que a FIC nao foi disponibilizada,
-          citando o item 16.7-c, e anexe o print do chat de 15/09. Isso vira
-          entrega de boa-fe com impedimento documentado, que e posicao bem
-          diferente de entrega incompleta. Reenvie o conjunto completo quando
-          a FIC sair. Dia 25 e sexta e ultimo dia — sem margem para erro.
-      - titulo: "Converter tudo para PDF e enviar por e-mail"
-        detalhe: >-
-          investigacaosocial@consulpam.com.br (item 16.2). ATENCAO: o anexo do
-          cronograma diz "no site do Concurso" e o corpo do edital diz e-mail —
-          os dois se contradizem. Vale o 16.2, que e o capitulo que regula a
-          etapa; mas se houver area de upload na Area do Candidato, envie pelos
-          dois. As certidoes digitais NAO precisam de cartorio: ja tem fe
-          publica e codigo de autenticacao. Nao imprima e escaneie, isso
-          destroi a verificabilidade.
-  - { item: 7,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2026-09-14" }
-  - { item: 8,  titulo: "Recurso do resultado de isencao", inicio: "2026-09-15", fim: "2026-09-16", acao: true,
-      descricao: "Somente online, no site do concurso" }
-  - { item: 9,  titulo: "Resultado definitivo dos pedidos de isencao", inicio: "2026-09-18",
-      descricao: "Quem teve o pedido indeferido ainda pode se inscrever como pagante" }
-  - { item: 10, titulo: "Resultado preliminar das inscricoes", inicio: "2026-09-25",
-      descricao: "Inclui PcD, cotas para pessoas negras e pedidos de condicoes especiais" }
-  - { item: 11, titulo: "Recurso do resultado das inscricoes", inicio: "2026-09-28", fim: "2026-09-29", acao: true,
-      descricao: "Somente online, na area do candidato" }
-  - { item: 12, titulo: "Recurso das condicoes especiais", inicio: "2026-09-28", fim: "2026-09-29", acao: true,
-      descricao: "Somente online, no site do concurso" }
-  - { item: 13, titulo: "Resultado definitivo das inscricoes", inicio: "2026-10-06" }
-  - item: 14
+          Item 7 do Comunicado: pagamento nao identificado ou inconsistencia
+          cadastral se resolve "mediante apresentacao da documentacao
+          comprobatoria". O comprovante e essa documentacao. Sem ele voce
+          depende da boa vontade do sistema deles.
+  - { item: 5,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2026-10-07" }
+  - { item: 6,  titulo: "Recurso contra o resultado da isencao", inicio: "2026-10-08", fim: "2026-10-09", acao: true }
+  - { item: 7,  titulo: "Resultado definitivo dos pedidos de isencao", inicio: "2026-10-13",
+      descricao: "Quem teve o pedido indeferido pode se inscrever como pagante." }
+  - { item: 8,  titulo: "Resultado preliminar das inscricoes, PcD, cotas e condicoes especiais", inicio: "2026-10-21" }
+  - { item: 9,  titulo: "Recurso contra o resultado preliminar das inscricoes", inicio: "2026-10-22", fim: "2026-10-23", acao: true }
+  - { item: 10, titulo: "Recurso sobre pedidos de condicoes especiais", inicio: "2026-10-22", fim: "2026-10-23", acao: true }
+  - { item: 11, titulo: "Resultado definitivo das inscricoes", inicio: "2026-10-30",
+      descricao: "A partir daqui a inscricao esta consolidada. Confira que voce consta." }
+  - item: 12
     titulo: "Cartao de Identificacao do Candidato"
-    inicio: "2026-11-19"
+    inicio: "2027-03-11"
     acao: true
-    descricao: "Traz o local e o horario da sua prova. Baixe e confira o local com antecedencia."
+    descricao: "Sai no site do concurso; traz local, sala e horario."
     checklist:
       - titulo: "Baixar o Cartao de Identificacao"
-        detalhe: "Sai no site do concurso; traz local, sala e horario"
+        detalhe: "Sai dois dias antes da prova. Salve no celular E imprima."
       - titulo: "Conferir o endereco do local de prova"
-        detalhe: "Ver o trajeto ANTES do dia. A prova e em Jaguaribe."
-  - item: 15
+        detalhe: "Ver o trajeto ANTES do dia. A prova e em Jaguaribe, nao em Limoeiro."
+  - item: 13
     titulo: "PROVA OBJETIVA"
-    inicio: "2026-11-29"
+    inicio: "2027-03-13"
     acao: true
-    descricao: "Portoes abrem 14:00 e FECHAM 14:40. Prova das 15:00 as 18:00. Chegue antes das 14:40."
+    descricao: >-
+      MANHA. Portoes abrem 08:00 e FECHAM 08:40. Prova das 09:00 as 12:00,
+      3h de duracao, 40 questoes. Mudou de turno: no edital antigo era a
+      tarde, das 15h as 18h. Nao confie na memoria do horario velho.
     checklist:
       - titulo: "Documento de identidade original com foto"
         detalhe: >-
-          Obrigatorio (item 15.3). NAO valem: CPF, titulo eleitoral, certidao de
-          nascimento, carteira de estudante, copia ainda que autenticada, protocolo.
+          NAO valem: CPF, titulo eleitoral, certidao de nascimento, carteira
+          de estudante, copia ainda que autenticada, protocolo.
       - titulo: "Caneta esferografica de tinta azul ou preta"
-        detalhe: "Nao assinar o cartao-resposta DESCLASSIFICA (instrucao 2 do caderno)"
-      - titulo: "Chegar antes das 14:40"
+        detalhe: "Nao assinar o cartao-resposta DESCLASSIFICA."
+      - titulo: "Chegar antes das 08:40"
         detalhe: >-
-          Os portoes FECHAM 14:40 e nao abrem mais, em hipotese alguma.
-          A prova comeca 15:00 e termina 18:00.
-  - { item: 16, titulo: "Gabaritos preliminares", inicio: "2026-11-30" }
-  - { item: 17, titulo: "Recurso dos gabaritos preliminares", inicio: "2026-12-01", fim: "2026-12-02", acao: true }
-  - { item: 18, titulo: "Gabaritos oficiais e resultado dos recursos", inicio: "2026-12-07" }
-  - { item: 19, titulo: "Resultado preliminar da prova objetiva", inicio: "2026-12-08" }
-  - { item: 20, titulo: "Recurso do resultado da prova", inicio: "2026-12-09", fim: "2026-12-10", acao: true }
-  - { item: 21, titulo: "Resultado pos-recurso da prova objetiva", inicio: "2026-12-11" }
-  - { item: 22, titulo: "Convocacao para a Heteroidentificacao", inicio: "2026-12-11" }
-  - { item: 23, titulo: "Avaliacao de Heteroidentificacao", inicio: "2026-12-12", acao: true,
-      descricao: "Horario e local saem na convocacao. Pode ser online, por videoconferencia." }
-  - { item: 24, titulo: "Resultado preliminar da Investigacao Social", inicio: "2026-12-14" }
-  - { item: 25, titulo: "Resultado preliminar da Heteroidentificacao", inicio: "2026-12-14" }
-  - { item: 26, titulo: "Recurso da Investigacao Social", inicio: "2026-12-15", fim: "2026-12-16", acao: true }
-  - { item: 27, titulo: "Recurso da Heteroidentificacao", inicio: "2026-12-15", fim: "2026-12-16", acao: true }
-  - { item: 28, titulo: "Resultado definitivo da Investigacao Social", inicio: "2026-12-18" }
-  - { item: 29, titulo: "Resultado definitivo da Heteroidentificacao", inicio: "2026-12-18" }
-  - { item: 30, titulo: "RESULTADO FINAL DO CONCURSO", inicio: "2026-12-18" }
+          Os portoes FECHAM 08:40 e nao abrem mais, em hipotese alguma.
+          Prova de manha, em outra cidade: saia de Limoeiro cedo.
+  - { item: 14, titulo: "Gabaritos preliminares", inicio: "2027-03-15" }
+  - { item: 15, titulo: "Recurso contra os gabaritos preliminares", inicio: "2027-03-16", fim: "2027-03-17", acao: true }
+  - { item: 16, titulo: "Gabaritos oficiais e resultado dos recursos", inicio: "2027-03-29" }
+  - { item: 17, titulo: "Resultado preliminar das provas objetivas", inicio: "2027-04-07" }
+  - { item: 18, titulo: "Recurso contra o resultado preliminar", inicio: "2027-04-08", fim: "2027-04-09", acao: true }
+  - { item: 19, titulo: "Resultado pos-recurso das provas objetivas", inicio: "2027-04-16" }
+  - item: 20
+    titulo: "Convocacao para a Investigacao Social"
+    inicio: "2027-04-19"
+    descricao: >-
+      E AQUI que sai a Ficha de Informacoes Confidenciais (FIC), junto do
+      Edital de Convocacao (Comunicado de 29/09, item 13). Era o documento
+      que faltava em setembro — ele nunca existiu antes desta etapa.
+  - item: 21
+    titulo: "Envio de documentos da Investigacao Social"
+    inicio: "2027-04-20"
+    fim: "2027-05-09"
+    acao: true
+    descricao: >-
+      MUDOU DE LUGAR: no edital antigo era antes da prova, em setembro/2026.
+      Agora e DEPOIS do resultado, e so para quem for CONVOCADO. O item 12 do
+      Comunicado e explicito: quem ja enviou documentacao antes TEM QUE
+      ENVIAR DE NOVO. O envio passou a ser pelo site do concurso, nao por
+      e-mail. Etapa eliminatoria.
+    checklist:
+      - titulo: "Reemitir a certidao da Justica Estadual"
+        detalhe: >-
+          A que voce tirou em 15/09/2026 (codigo 780678354) valia 30 dias e
+          venceu em 15/10/2026. Vai precisar de outra na epoca.
+          Pelo SIRECE: tjce.jus.br/certidoes > Acesso ao SIRECE > Pessoa
+          Fisica > Natureza CRIMINAL. Gratis, sai na hora.
+      - titulo: "Reemitir a certidao da Justica Federal"
+        detalhe: >-
+          TRF da 5a Regiao, em certidoes.trf5.jus.br. Gratis, sai na hora.
+          A de 15/09/2026 era a n. 1316705/2026.
+      - titulo: "Reemitir a certidao da Justica Eleitoral"
+        detalhe: >-
+          Certidao de crimes eleitorais, pelo Autoatendimento Eleitoral
+          (tse.jus.br) ou pelo app e-Titulo. Gratuita.
+      - titulo: "Certidoes de outra UF, se morou fora do Ceara"
+        detalhe: >-
+          O edital pede certidoes de todas as UFs onde o candidato residiu nos
+          ultimos 5 anos. Seus telefones sao DDD 84 (Rio Grande do Norte): se
+          morou la nesse periodo, faltam as tres certidoes de la tambem.
+        condicional: "so se residiu em outra UF nos ultimos 5 anos"
+      - titulo: "Preencher a FIC que sair na convocacao"
+        detalhe: >-
+          Sai junto do Edital de Convocacao, em 19/04/2027. Preencher,
+          assinar e rubricar EM TODAS AS PAGINAS.
+      - titulo: "Declaracao de orgao publico sobre PAD e demissao"
+        detalhe: >-
+          Atestando nao responder a Processo Administrativo Disciplinar e nao
+          ter sido demitido do servico publico.
+        condicional: "so para quem exerce ou exerceu cargo publico"
+      - titulo: "Enviar tudo pelo site do concurso"
+        detalhe: >-
+          Mudou o canal: o cronograma novo diz "no site do Concurso Publico",
+          e nao mais o e-mail investigacaosocial@consulpam.com.br. Confira o
+          Edital de Convocacao, que e quem manda nesta etapa.
+  - { item: 22, titulo: "Resultado preliminar da Investigacao Social", inicio: "2027-05-14" }
+  - { item: 23, titulo: "Recurso contra o resultado da Investigacao Social", inicio: "2027-05-17", fim: "2027-05-18", acao: true }
+  - { item: 24, titulo: "Resultado definitivo da Investigacao Social", inicio: "2027-05-21" }
+  - { item: 25, titulo: "Convocacao para o Teste de Aptidao Fisica", inicio: "2027-05-24",
+      descricao: "Traz local, data, horario e criterios, por Edital Regulamentar proprio." }
+  - item: 26
+    titulo: "TESTE DE APTIDAO FISICA (TAF)"
+    inicio: "2027-05-30"
+    acao: true
+    descricao: >-
+      ETAPA NOVA — nao existia no edital antigo. Eliminatoria, com uma unica
+      tentativa por exercicio. Masculino: 30 abdominais remador em 1 minuto,
+      corrida de 1.800 m em 12 minutos e agilidade em ate 12s30.
+      Nao comparecer elimina.
+    checklist:
+      - titulo: "Comecar a treinar desde ja"
+        detalhe: >-
+          Corrida de 1.800 m em 12 min e ritmo de 6:40/km sustentado — isso
+          nao se improvisa na semana. Sao 8 meses ate la: tempo de sobra se
+          comecar agora, e problema serio se deixar para abril.
+      - titulo: "Atestado medico de aptidao para esforco fisico"
+        detalhe: >-
+          Emitido no MAXIMO 30 dias corridos antes do teste. Nao aceitam
+          atestado digital — tem que ser fisico, porque e retido pela
+          coordenacao. Sem atestado, eliminado.
+      - titulo: "Tenis e roupa de pratica desportiva"
+        detalhe: "Item 17.5: nao e permitido fazer o TAF sem tenis."
+  - { item: 27, titulo: "Resultado preliminar do TAF", inicio: "2027-06-02" }
+  - { item: 28, titulo: "Recurso contra o resultado do TAF", inicio: "2027-06-03", fim: "2027-06-04", acao: true }
+  - { item: 29, titulo: "Resultado definitivo do TAF", inicio: "2027-06-11" }
+  - { item: 30, titulo: "Convocacao para a Avaliacao de Heteroidentificacao", inicio: "2027-06-15" }
+  - { item: 31, titulo: "Avaliacao de Heteroidentificacao", inicio: "2027-06-19",
+      descricao: "So para quem concorre as vagas reservadas a pessoas negras. Pode ser por videoconferencia." }
+  - { item: 32, titulo: "Resultado preliminar da Heteroidentificacao", inicio: "2027-06-23" }
+  - { item: 33, titulo: "Recurso contra a Heteroidentificacao", inicio: "2027-06-24", fim: "2027-06-25", acao: true }
+  - { item: 34, titulo: "Resultado definitivo da Heteroidentificacao", inicio: "2027-07-02" }
+  - { item: 35, titulo: "Edital de convocacao para o Curso de Formacao", inicio: "2027-07-05" }
+  - { item: 36, titulo: "Matricula no Curso de Formacao Profissional", inicio: "2027-07-06", fim: "2027-07-08", acao: true }
+  - item: 37
+    titulo: "CURSO DE FORMACAO PROFISSIONAL (200 horas)"
+    inicio: "2027-07-12"
+    fim: "2027-08-13"
+    acao: true
+    descricao: >-
+      Eliminatorio: reprovado no curso e reprovado no concurso. Passou de
+      40h no edital antigo para 200 horas, um mes inteiro. Despesas por
+      conta do candidato, sem alojamento. Exige 18 anos na data da matricula.
+  - { item: 38, titulo: "Resultado preliminar do Curso de Formacao", inicio: "2027-08-18" }
+  - { item: 39, titulo: "Recurso contra o resultado do Curso de Formacao", inicio: "2027-08-19", fim: "2027-08-20", acao: true }
+  - { item: 40, titulo: "Resultado definitivo do Curso de Formacao", inicio: "2027-08-27" }
+  - { item: 41, titulo: "RESULTADO FINAL DO CONCURSO", inicio: "2027-08-31" }
