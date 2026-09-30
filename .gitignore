@@ -14,3 +14,6 @@ data/backups/
 .pytest_cache/
 scratchpad/
 *.log
+# os PDFs da banca sao grandes, publicos e rebaixaveis; o que precisa de
+# historico e o seed em texto. O README da pasta fica versionado.
+editais/**/*.pdf
