@@ -1,0 +1,70 @@
+"""Largura das telas em monitor grande.
+
+O app parava em 1280px (max-w-7xl) e sobrava faixa vazia dos dois lados num
+monitor de 1600px ou mais. Acima de 1536px (breakpoint 2xl) o limite sobe.
+
+O que este teste protege NAO e "ser largo" — e a divisao entre as telas que
+ganham com largura e as que perdem:
+
+- Hoje, Agenda e Desempenho sao painel, grade e grafico: cada pixel a mais
+  mostra mais informacao;
+- Cobertura, Apostas, Erros e Cronograma sao telas de LEITURA. Linha de texto
+  muito larga cansa e faz o olho perder a linha ao voltar. Alargar essas seria
+  piorar em nome de preencher tela.
+
+Alguem com pressa de "usar o monitor inteiro" alargaria tudo. O teste existe
+para essa escolha nao se perder.
+"""
+from __future__ import annotations
+
+from pathlib import Path
+
+import pytest
+
+from app.config import BASE_DIR
+
+TEMPLATES = Path(BASE_DIR) / "app" / "templates"
+
+PAINEL = ["dashboard.html", "agenda.html", "desempenho.html"]
+LEITURA = ["cobertura.html", "apostas.html", "erros.html", "cronograma.html"]
+
+
+def _fonte(nome: str) -> str:
+    return (TEMPLATES / nome).read_text(encoding="utf-8")
+
+
+@pytest.mark.parametrize("arquivo", PAINEL)
+def test_telas_de_painel_usam_a_tela_grande(arquivo):
+    fonte = _fonte(arquivo)
+    assert "2xl:max-w-[1760px]" in fonte, (
+        f"{arquivo} e painel: em monitor grande tem que crescer, "
+        "senao sobra faixa vazia dos dois lados"
+    )
+    # o header acompanha o conteudo, senao a barra fica deslocada do corpo
+    assert fonte.count("2xl:max-w-[1760px]") >= 2, (
+        f"{arquivo}: o header precisa da mesma largura do main"
+    )
+
+
+@pytest.mark.parametrize("arquivo", LEITURA)
+def test_telas_de_leitura_nao_sao_alargadas(arquivo):
+    assert "2xl:max-w-" not in _fonte(arquivo), (
+        f"{arquivo} e tela de leitura: alargar faz o olho perder a linha ao "
+        "voltar. Largura nao e ganho por si."
+    )
+
+
+def test_o_container_ocupa_a_largura_disponivel():
+    """Sem w-full, `mx-auto` sozinho nao garante que o bloco estique."""
+    base = _fonte("base.html")
+    assert base.count("mx-auto w-full") >= 2, (
+        "header e main precisam de w-full para o max-w maior valer de fato"
+    )
+
+
+def test_a_lateral_do_hoje_vira_duas_colunas_na_tela_grande():
+    """Com 3 metas no dia, a coluna da esquerda acaba cedo e sobra um vazio
+    enorme embaixo dela. Em duas colunas a lateral preenche esse vazio."""
+    fonte = _fonte("dashboard.html")
+    assert "2xl:grid-cols-4" in fonte
+    assert "2xl:col-span-2" in fonte and "2xl:grid-cols-2" in fonte

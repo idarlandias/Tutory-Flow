@@ -1,7 +1,11 @@
 {% extends "base.html" %}
 {% block titulo %}Hoje · Tutory-Flow{% endblock %}
-{% block largura %}max-w-7xl{% endblock %}
-{% block largura_header %}max-w-7xl{% endblock %}
+{# Em monitor grande o app parava em 1280px e sobrava faixa preta dos dois
+   lados. Acima de 1536px o limite sobe para 1760px — nao e largura livre:
+   linha de texto larga demais fica dificil de ler, e o cartao de meta tem
+   texto. 1760 e o ponto em que a tela enche sem a leitura piorar. #}
+{% block largura %}max-w-7xl 2xl:max-w-[1760px]{% endblock %}
+{% block largura_header %}max-w-7xl 2xl:max-w-[1760px]{% endblock %}
 
 {% block conteudo %}
 
@@ -67,7 +71,10 @@
 <div id="aviso" class="mb-4"></div>
 
 {# ---------- duas colunas: metas + painel lateral ---------- #}
-<div class="grid gap-5 lg:grid-cols-3">
+{# 2xl vira 4 colunas (metas 2 + lateral 2): com 3 metas no dia, a coluna
+   da esquerda acaba cedo e sobrava um vazio enorme embaixo dela enquanto
+   a lateral seguia. Em duas colunas a lateral preenche esse vazio. #}
+<div class="grid gap-5 lg:grid-cols-3 2xl:grid-cols-4">
 
   <div class="min-w-0 lg:col-span-2">
     {% if atrasadas %}
@@ -107,7 +114,7 @@
     </section>
   </div>
 
-  <aside class="min-w-0 space-y-4">
+  <aside class="min-w-0 space-y-4 2xl:col-span-2 2xl:grid 2xl:grid-cols-2 2xl:items-start 2xl:gap-4 2xl:space-y-0">
 
     <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
       <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Proximos dias</h2>
