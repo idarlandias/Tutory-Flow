@@ -49,11 +49,14 @@ html[data-tema="claro"] .bg-slate-700\/30,
 html[data-tema="claro"] .bg-slate-700\/20,
 html[data-tema="claro"] .bg-slate-700 { background-color: #cbd5e1 !important; }
 html[data-tema="claro"] .bg-slate-600 { background-color: #94a3b8 !important; }
+/* selo neutro do caderno de erros (motivo "chute") */
+html[data-tema="claro"] .bg-slate-500\/15 { background-color: #e2e8f0 !important; }
 
 html[data-tema="claro"] .border-slate-800,
 html[data-tema="claro"] .border-slate-800\/80,
 html[data-tema="claro"] .border-slate-800\/70,
 html[data-tema="claro"] .border-slate-700 { border-color: #cbd5e1 !important; }
+html[data-tema="claro"] .border-slate-600\/40,
 html[data-tema="claro"] .border-slate-600,
 html[data-tema="claro"] .border-slate-400 { border-color: #94a3b8 !important; }
 

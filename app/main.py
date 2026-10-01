@@ -20,6 +20,7 @@ from app.routers import (
     cobertura,
     cronograma,
     desempenho,
+    erros,
     materiais,
     metas,
     paginas,
@@ -121,3 +122,4 @@ app.include_router(registros.router)
 app.include_router(apostas.router)
 app.include_router(cronograma.router)
 app.include_router(cobertura.router)
+app.include_router(erros.router)

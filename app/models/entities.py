@@ -310,6 +310,72 @@ class RegistroItem(Base):
         return self.acertos / self.total_questoes if self.total_questoes else None
 
 
+class MotivoErro(str, enum.Enum):
+    """Por que a questao foi errada.
+
+    Os cinco motivos existem porque cada um pede um CONSERTO diferente, e
+    "errei" sozinho nao diz qual. Nao sabia se resolve relendo a teoria;
+    confundi se resolve com quadro comparativo; desatencao nao se resolve
+    estudando mais, e sim mudando o jeito de ler a questao. Juntar tudo em
+    "errei" devolve um numero e nenhuma acao.
+    """
+
+    NAO_SABIA = "nao sabia"
+    CONFUNDI = "confundi"
+    DESATENCAO = "desatencao"
+    PEGADINHA = "pegadinha"
+    CHUTE = "chute"
+
+
+CONSERTO_DO_MOTIVO = {
+    MotivoErro.NAO_SABIA: "reler a teoria do assunto",
+    MotivoErro.CONFUNDI: "montar quadro comparativo do que se parece",
+    MotivoErro.DESATENCAO: "ler a questao de novo antes de marcar",
+    MotivoErro.PEGADINHA: "guardar o padrao: a banca repete pegadinha",
+    MotivoErro.CHUTE: "assunto nao estudado — entra na fila, nao na revisao",
+}
+
+
+class Erro(Base):
+    """Uma questao errada, com o motivo e o que ficou aprendido.
+
+    O painel ja contava acertos, mas contagem nao ensina: saber que fez 6 de
+    10 nao diz o que estudar amanha. O caderno guarda o porque, e e revisto —
+    caderno de erros que nao se revisa e so um diario de frustracao.
+    """
+
+    __tablename__ = "erros"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(ForeignKey("planos.id", ondelete="CASCADE"))
+    assunto_id: Mapped[int] = mapped_column(ForeignKey("assuntos.id", ondelete="CASCADE"))
+    # a meta de onde veio, quando veio de uma. Simulado e lista avulsa nao tem.
+    meta_id: Mapped[int | None] = mapped_column(
+        ForeignKey("metas.id", ondelete="SET NULL"), nullable=True
+    )
+    data: Mapped[date] = mapped_column(Date, default=date.today, index=True)
+    questao: Mapped[str] = mapped_column(String(300), default="")
+    motivo: Mapped[MotivoErro] = mapped_column(
+        Enum(MotivoErro), default=MotivoErro.NAO_SABIA
+    )
+    # o que ficou aprendido. E a parte que faz o caderno valer alguma coisa.
+    anotacao: Mapped[str] = mapped_column(Text, default="")
+    revisado_em: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    criado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+    plano: Mapped[Plano] = relationship()
+    assunto: Mapped[Assunto] = relationship()
+
+    @property
+    def conserto(self) -> str:
+        return CONSERTO_DO_MOTIVO.get(self.motivo, "")
+
+    @property
+    def dias_sem_revisar(self) -> int:
+        base = self.revisado_em.date() if self.revisado_em else self.data
+        return (date.today() - base).days
+
+
 class EventoCronograma(Base):
     """Uma linha do cronograma oficial do concurso.
 

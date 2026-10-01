@@ -1,11 +1,14 @@
 from app.models.entities import (
+    CONSERTO_DO_MOTIVO,
     Assunto,
+    Erro,
     Disciplina,
     Edital,
     EventoCronograma,
     ItemChecklist,
     LeiSecaTexto,
     Meta,
+    MotivoErro,
     Plano,
     Registro,
     RegistroItem,
@@ -16,7 +19,10 @@ from app.models.entities import (
 )
 
 __all__ = [
+    "CONSERTO_DO_MOTIVO",
     "Assunto",
+    "Erro",
+    "MotivoErro",
     "Disciplina",
     "Edital",
     "EventoCronograma",

@@ -1,0 +1,248 @@
+{% extends "base.html" %}
+{% from "partials/selo_incidencia.html" import selo_incidencia %}
+{% block titulo %}Caderno de erros{% endblock %}
+
+{% block conteudo %}
+{% set cor_motivo = {
+  'nao sabia': 'bg-rose-500/15 text-rose-300 border-rose-700/40',
+  'confundi': 'bg-amber-500/15 text-amber-300 border-amber-700/40',
+  'desatencao': 'bg-sky-500/15 text-sky-300 border-sky-700/40',
+  'pegadinha': 'bg-violet-500/15 text-violet-300 border-violet-700/40',
+  'chute': 'bg-slate-500/15 text-slate-300 border-slate-600/40'
+} %}
+
+<div class="mb-5">
+  <h1 class="text-xl font-bold tracking-tight">Caderno de erros</h1>
+  <p class="mt-1 max-w-[75ch] text-sm text-slate-400">
+    Contar acertos diz <em>quanto</em> você errou. O caderno diz <strong class="text-slate-300">por quê</strong> —
+    e é o porquê que muda o que você faz amanhã.
+  </p>
+</div>
+
+{# ---------- a fila de revisao vem primeiro, de proposito ---------- #}
+{% if p.a_rever %}
+<section class="mb-6 rounded-lg border border-amber-700 bg-amber-950/25 p-4">
+  <h2 class="text-sm font-semibold uppercase tracking-wide text-amber-300">
+    {{ p.a_rever | length }} {% if p.a_rever | length == 1 %}erro para revisar{% else %}erros para revisar{% endif %}
+  </h2>
+  <p class="mb-3 mt-1 text-xs text-amber-200/70">
+    Erro volta para esta fila a cada {{ p.dias_para_rever }} dias. Caderno que não se revisa
+    é diário de frustração — o mais antigo aparece primeiro.
+  </p>
+  <div class="space-y-2">
+    {% for e in p.a_rever[:8] %}
+    <div class="flex flex-wrap items-start justify-between gap-2 rounded border border-amber-800/40 bg-slate-900/60 p-2.5">
+      <div class="min-w-0 flex-1">
+        <p class="text-sm">{{ e.questao or e.assunto.nome }}</p>
+        <p class="mt-0.5 text-xs text-slate-500">
+          {{ e.assunto.nome }} · {{ e.data.strftime('%d/%m') }}
+          {% if e.revisado_em %}· revisto em {{ e.revisado_em.strftime('%d/%m') }}{% else %}· nunca revisto{% endif %}
+        </p>
+        {% if e.anotacao %}<p class="mt-1 text-xs text-slate-400">{{ e.anotacao }}</p>{% endif %}
+      </div>
+      <form method="post" action="/erros/{{ e.id }}/revisado">
+        <button class="shrink-0 rounded bg-amber-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-amber-500">
+          revisei
+        </button>
+      </form>
+    </div>
+    {% endfor %}
+  </div>
+  {% if p.a_rever | length > 8 %}
+  <p class="mt-2 text-xs text-amber-200/60">e mais {{ p.a_rever | length - 8 }} abaixo, na lista completa.</p>
+  {% endif %}
+</section>
+{% elif p.total %}
+<p class="mb-6 rounded-lg border border-emerald-800 bg-emerald-950/30 p-3 text-sm text-emerald-300">
+  Nenhum erro vencido para revisar — {% if p.total == 1 %}o único do caderno está{% else %}os {{ p.total }} do caderno estão{% endif %} em dia.
+</p>
+{% endif %}
+
+{# ---------- numeros ---------- #}
+<div class="mb-6 grid gap-3 sm:grid-cols-3">
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <p class="text-xs uppercase tracking-wide text-slate-500">No caderno</p>
+    <p class="mt-1 text-3xl font-bold tabular-nums">{{ p.total }}</p>
+    <p class="mt-1 text-xs text-slate-500">
+      {% if p.desde %}desde {{ p.desde.strftime('%d/%m') }}{% else %}nenhum registro ainda{% endif %}
+    </p>
+  </div>
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <p class="text-xs uppercase tracking-wide text-slate-500">Últimos 7 dias</p>
+    <p class="mt-1 text-3xl font-bold tabular-nums text-sky-400">{{ p.ultimos_7 }}</p>
+    <p class="mt-1 text-xs text-slate-500">errar mais não é piorar: é resolver mais questão</p>
+  </div>
+  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <p class="text-xs uppercase tracking-wide text-slate-500">Nunca revistos</p>
+    <p class="mt-1 text-3xl font-bold tabular-nums {% if p.nunca_revisados %}text-amber-400{% endif %}">{{ p.nunca_revisados }}</p>
+    <p class="mt-1 text-xs text-slate-500">anotado e esquecido não ensina nada</p>
+  </div>
+</div>
+
+{# ---------- registrar ---------- #}
+<section class="mb-8 rounded-lg border border-slate-800 bg-slate-900/60 p-4" x-data="{ aberto: {{ 'false' if p.total else 'true' }} }">
+  <button type="button" @click="aberto = !aberto"
+          class="flex w-full items-center justify-between text-left text-sm font-semibold uppercase tracking-wide text-slate-400">
+    Registrar um erro
+    <span x-text="aberto ? '−' : '+'" class="text-lg leading-none"></span>
+  </button>
+
+  <form method="post" action="/erros" class="mt-4 grid gap-3 sm:grid-cols-2" x-show="aberto" x-cloak>
+    <label class="sm:col-span-2 block text-sm">
+      <span class="text-slate-400">Assunto</span>
+      <select name="assunto_id" required
+              class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
+        {% for a in assuntos %}
+        <option value="{{ a.id }}">{{ a.disciplina.nome }} — {{ a.nome }}</option>
+        {% endfor %}
+      </select>
+    </label>
+
+    <label class="block text-sm">
+      <span class="text-slate-400">Por que errou</span>
+      <select name="motivo" required
+              class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
+        {% for m in motivos %}
+        <option value="{{ m.value }}">{{ m.value }}</option>
+        {% endfor %}
+      </select>
+    </label>
+
+    <label class="block text-sm">
+      <span class="text-slate-400">Data</span>
+      <input type="date" name="data_erro" value="{{ p.hoje or '' }}"
+             class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
+    </label>
+
+    <label class="sm:col-span-2 block text-sm">
+      <span class="text-slate-400">A questão, em uma linha</span>
+      <input type="text" name="questao" maxlength="300" placeholder="ex.: prazo de defesa prévia no processo de multa"
+             class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
+    </label>
+
+    <label class="sm:col-span-2 block text-sm">
+      <span class="text-slate-400">O que ficou aprendido</span>
+      <textarea name="anotacao" rows="2" placeholder="ex.: são 30 dias, contados da notificação da autuação — eu marquei 15"
+                class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm"></textarea>
+      <span class="mt-1 block text-xs text-slate-500">
+        É esta linha que faz o caderno valer alguma coisa. Sem ela, você só registrou que errou.
+      </span>
+    </label>
+
+    <div class="sm:col-span-2">
+      <button class="rounded bg-sky-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-sky-500">
+        Guardar no caderno
+      </button>
+    </div>
+  </form>
+</section>
+
+{% if p.total %}
+{# ---------- onde dói mais ---------- #}
+<section class="mb-8">
+  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Onde dói mais</h2>
+  <p class="mb-3 max-w-[70ch] text-xs text-slate-500">
+    Ordenado por <strong class="text-slate-400">ponto em jogo × erros</strong>, não por quantidade.
+    Oito erros num assunto que não cai valem menos que dois em Licitações.
+  </p>
+  <div class="overflow-x-auto rounded-lg border border-slate-800">
+    <table class="w-full min-w-[520px] text-sm">
+      <thead class="bg-slate-900/80 text-xs uppercase tracking-wide text-slate-500">
+        <tr>
+          <th class="px-3 py-2 text-left font-medium">assunto</th>
+          <th class="px-3 py-2 text-right font-medium">vale</th>
+          <th class="px-3 py-2 text-right font-medium">erros</th>
+          <th class="px-3 py-2 text-right font-medium">a rever</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for a in p.ranking[:12] %}
+        <tr class="border-t border-slate-800/80 {% if loop.index0 % 2 %}bg-slate-900/30{% endif %}">
+          <td class="px-3 py-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ a.assunto.disciplina.cor }}"></span>
+              <span>{{ a.assunto.nome }}</span>
+              {{ selo_incidencia(a.assunto) }}
+            </div>
+          </td>
+          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
+            {% if a.pontos_previstos %}{{ a.pontos_previstos | round(1) }}<span class="text-xs text-slate-600"> pts</span>
+            {% else %}<span class="text-slate-600">—</span>{% endif %}
+          </td>
+          <td class="px-3 py-2 text-right tabular-nums">{{ a.total }}</td>
+          <td class="px-3 py-2 text-right tabular-nums {% if a.a_rever %}text-amber-400{% else %}text-slate-600{% endif %}">
+            {{ a.a_rever or '—' }}
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{# ---------- por que voce erra ---------- #}
+<section class="mb-8">
+  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Por que você erra</h2>
+  <p class="mb-3 max-w-[70ch] text-xs text-slate-500">
+    Cada motivo pede um conserto diferente. Desatenção não se resolve estudando mais.
+  </p>
+  <div class="space-y-2">
+    {% for m in p.por_motivo %}
+    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
+      <div class="flex flex-wrap items-baseline justify-between gap-2">
+        <span class="rounded border px-2 py-0.5 text-xs font-medium {{ cor_motivo.get(m.motivo.value, '') }}">
+          {{ m.motivo.value }}
+        </span>
+        <span class="text-sm tabular-nums">
+          <strong>{{ m.quantos }}</strong>
+          <span class="text-xs text-slate-500">· {{ (m.fatia * 100) | round(0) | int }}% dos erros</span>
+        </span>
+      </div>
+      <div class="mt-2 h-1.5 overflow-hidden rounded bg-slate-800">
+        <div class="h-full rounded bg-sky-500" style="width: {{ (m.fatia * 100) | round(1) }}%"></div>
+      </div>
+      <p class="mt-2 text-xs text-slate-400">&#8594; {{ m.conserto }}</p>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------- tudo ---------- #}
+<section>
+  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">{% if p.total == 1 %}O único registro{% else %}Todos os {{ p.total }}{% endif %}</h2>
+  <div class="space-y-2">
+    {% for e in p.erros %}
+    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
+      <div class="flex flex-wrap items-start justify-between gap-2">
+        <div class="min-w-0 flex-1">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="rounded border px-2 py-0.5 text-[11px] font-medium {{ cor_motivo.get(e.motivo.value, '') }}">
+              {{ e.motivo.value }}
+            </span>
+            <span class="text-xs text-slate-500">{{ e.data.strftime('%d/%m/%Y') }}</span>
+            {% if e.revisado_em %}
+            <span class="text-xs text-emerald-400">revisto {{ e.revisado_em.strftime('%d/%m') }}</span>
+            {% endif %}
+          </div>
+          <p class="mt-1.5 text-sm">{{ e.questao or '(sem enunciado)' }}</p>
+          <p class="mt-0.5 text-xs text-slate-500">{{ e.assunto.nome }}</p>
+          {% if e.anotacao %}
+          <p class="mt-1.5 border-l-2 border-slate-700 pl-2 text-xs text-slate-400">{{ e.anotacao }}</p>
+          {% endif %}
+        </div>
+        <form method="post" action="/erros/{{ e.id }}/excluir"
+              onsubmit="return confirm('Tirar este erro do caderno?')">
+          <button class="shrink-0 -m-2.5 p-2.5 text-xs text-slate-600 hover:text-rose-400" title="excluir">&times;</button>
+        </form>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% else %}
+<p class="rounded-lg border border-slate-800 bg-slate-900/60 p-4 text-sm text-slate-400">
+  Caderno vazio. Da próxima vez que errar uma questão, registre aqui com o motivo —
+  em duas semanas isso vira o mapa do que está te custando ponto.
+</p>
+{% endif %}
+{% endblock %}

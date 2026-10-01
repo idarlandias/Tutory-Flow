@@ -15,8 +15,11 @@ from app.database import Base, SessionLocal, engine
 from app.main import app
 from app.models import Edital
 
-NO_MENU = ["/simulados", "/materiais", "/plano/novo"]
-SOLTOS = ["/", "/agenda", "/cronograma", "/cobertura", "/desempenho", "/apostas"]
+# O cronograma trocou de lugar com o caderno de erros: a proxima acao do
+# cronograma e so em marco de 2027, e o caderno e uso diario. A barra nao
+# comporta um sétimo item solto — ela ja vazou a largura do celular assim.
+NO_MENU = ["/cronograma", "/simulados", "/materiais", "/plano/novo"]
+SOLTOS = ["/", "/agenda", "/erros", "/cobertura", "/desempenho", "/apostas"]
 
 
 @pytest.fixture(scope="module")
