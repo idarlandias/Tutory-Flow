@@ -23,10 +23,24 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.6/Sortable.min.js"></script>
   <link rel="stylesheet" href="/static/style.css">
+  <script>
+    // Aplicado aqui, no fim do head, e nao depois do body: trocar o tema
+    // com a pagina ja pintada da um flash escuro a cada navegacao.
+    try {
+      if (localStorage.getItem('tutory-tema') === 'claro') {
+        document.documentElement.setAttribute('data-tema', 'claro');
+      }
+    } catch (e) { /* navegacao privada: fica no escuro, que e o padrao */ }
+  </script>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen">
   <header class="border-b border-slate-800 bg-slate-900/60 sticky top-0 z-20 backdrop-blur">
     <div class="{% block largura_header %}max-w-5xl{% endblock %} mx-auto px-4 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
+      <button type="button" onclick="alternarTema()" title="Alternar tema claro/escuro"
+              aria-label="Alternar tema claro ou escuro"
+              class="order-last ml-auto -m-2.5 p-2.5 text-slate-400 hover:text-sky-400">
+        <span id="icone-tema" aria-hidden="true">&#9790;</span>
+      </button>
       <a href="/" class="font-bold tracking-tight text-lg">
         Tutory<span class="text-sky-400">-Flow</span>
       </a>
@@ -69,5 +83,19 @@
   </main>
 
   <script src="/static/app.js"></script>
+<script>
+  function alternarTema() {
+    var raiz = document.documentElement;
+    var claro = raiz.getAttribute('data-tema') === 'claro';
+    if (claro) { raiz.removeAttribute('data-tema'); } else { raiz.setAttribute('data-tema', 'claro'); }
+    try { localStorage.setItem('tutory-tema', claro ? 'escuro' : 'claro'); } catch (e) {}
+    pintarIconeTema();
+  }
+  function pintarIconeTema() {
+    var i = document.getElementById('icone-tema');
+    if (i) i.innerHTML = document.documentElement.getAttribute('data-tema') === 'claro' ? '&#9728;' : '&#9790;';
+  }
+  pintarIconeTema();
+</script>
 </body>
 </html>

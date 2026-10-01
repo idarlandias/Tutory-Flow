@@ -10,3 +10,75 @@
 .menu-mais > summary::marker { content: ""; }
 .menu-mais[open] > summary span { transform: rotate(180deg); }
 .menu-mais > summary span { display: inline-block; transition: transform .15s ease; }
+
+/* ===================== TEMA CLARO =====================
+   O app foi escrito inteiro com a paleta slate escura cravada nas classes
+   (406 ocorrencias em 25 variacoes). Reescrever tudo com variantes `dark:`
+   significaria tocar cada template e arriscar regressao visual em telas que
+   funcionam — por um ganho que e so de preferencia.
+
+   Entao o claro e um REMAPEAMENTO: sob `html[data-tema="claro"]`, cada classe
+   escura passa a pintar o tom claro equivalente. A hierarquia visual e
+   preservada (fundo < cartao < borda < texto fraco < texto forte), so que
+   invertida. Vantagem: template nenhum muda, e tela nova nasce com os dois
+   temas de graca. Preco: esta folha precisa acompanhar classe slate nova —
+   por isso o teste tests/test_tema.py cobra que nao apareca cor sem par.
+
+   Os tons claros nao sao o inverso matematico dos escuros: fundo branco puro
+   com texto preto cansa a vista numa sessao de 2h. O fundo e um cinza quente
+   bem claro e o texto para em #1e293b, nao em #000.
+   ====================================================== */
+html[data-tema="claro"] { color-scheme: light; }
+
+html[data-tema="claro"] body,
+html[data-tema="claro"] .bg-slate-950 { background-color: #f1f5f9 !important; }
+
+html[data-tema="claro"] .bg-slate-900\/80,
+html[data-tema="claro"] .bg-slate-900\/60,
+html[data-tema="claro"] .bg-slate-900\/50,
+html[data-tema="claro"] .bg-slate-900\/40,
+html[data-tema="claro"] .bg-slate-900\/30,
+html[data-tema="claro"] .bg-slate-900 { background-color: #ffffff !important; }
+
+html[data-tema="claro"] .bg-slate-900\/70 { background-color: #ffffff !important; }
+html[data-tema="claro"] .bg-slate-800\/60,
+html[data-tema="claro"] .bg-slate-800\/50,
+html[data-tema="claro"] .bg-slate-800 { background-color: #e2e8f0 !important; }
+html[data-tema="claro"] .bg-slate-700\/40,
+html[data-tema="claro"] .bg-slate-700\/30,
+html[data-tema="claro"] .bg-slate-700\/20,
+html[data-tema="claro"] .bg-slate-700 { background-color: #cbd5e1 !important; }
+html[data-tema="claro"] .bg-slate-600 { background-color: #94a3b8 !important; }
+
+html[data-tema="claro"] .border-slate-800,
+html[data-tema="claro"] .border-slate-800\/80,
+html[data-tema="claro"] .border-slate-800\/70,
+html[data-tema="claro"] .border-slate-700 { border-color: #cbd5e1 !important; }
+html[data-tema="claro"] .border-slate-600,
+html[data-tema="claro"] .border-slate-400 { border-color: #94a3b8 !important; }
+
+/* texto: o claro INVERTE a escala. No escuro, numero alto = mais claro =
+   mais forte; no claro, forte e o mais escuro. */
+html[data-tema="claro"] body,
+html[data-tema="claro"] .text-slate-100,
+html[data-tema="claro"] .text-slate-200 { color: #1e293b !important; }
+html[data-tema="claro"] .text-slate-300 { color: #334155 !important; }
+html[data-tema="claro"] .text-slate-400 { color: #475569 !important; }
+html[data-tema="claro"] .text-slate-500 { color: #64748b !important; }
+html[data-tema="claro"] .text-slate-600 { color: #94a3b8 !important; }
+
+html[data-tema="claro"] .ring-slate-950,
+html[data-tema="claro"] .ring-slate-700\/40,
+html[data-tema="claro"] .ring-slate-700\/30,
+html[data-tema="claro"] .ring-slate-600\/40,
+html[data-tema="claro"] .ring-slate-600\/30 { --tw-ring-color: #cbd5e1 !important; }
+
+html[data-tema="claro"] ::-webkit-scrollbar-track { background: #e2e8f0; }
+html[data-tema="claro"] ::-webkit-scrollbar-thumb { background: #94a3b8; }
+
+/* as cores de acento (sky, emerald, amber) ficam como estao: elas carregam
+   significado — verde e feito, ambar e atencao — e trocar confundiria. Só o
+   fundo translucido delas precisa de mais opacidade para aparecer no claro. */
+html[data-tema="claro"] [class*="bg-emerald-950"],
+html[data-tema="claro"] [class*="bg-amber-950"],
+html[data-tema="claro"] [class*="bg-sky-950"] { background-color: #f8fafc !important; }
