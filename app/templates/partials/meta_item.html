@@ -29,6 +29,13 @@
 
       <p class="mt-1 font-medium {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
 
+      {% if meta.assunto and meta.assunto.material_nota %}
+      {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs de
+         nome ilegivel, e sem isto o clique so troca "onde estudo?" por
+         "qual destes?". Aparece mesmo sem link, para o material que so
+         existe no PC. #}
+      <p class="mt-1 text-xs text-slate-500">&#128214; {{ meta.assunto.material_nota }}</p>
+      {% endif %}
       {% if meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url) %}
       <div class="mt-1 flex gap-3 text-xs">
         {% if meta.assunto.material_url %}

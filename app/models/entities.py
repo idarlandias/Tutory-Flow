@@ -95,6 +95,10 @@ class Assunto(Base):
     horas_teoria: Mapped[float] = mapped_column(Float, default=2.0)
     material_url: Mapped[str] = mapped_column(String(500), default="")
     questoes_url: Mapped[str] = mapped_column(String(500), default="")
+    # Qual arquivo abrir e o que ele cobre. O link sozinho leva a uma pasta
+    # com dezenas de PDFs de nome ilegivel ("curso-364357-aula-07-85c6"); sem
+    # esta nota, o clique troca "onde estudo?" por "qual destes?".
+    material_nota: Mapped[str] = mapped_column(String(300), default="")
 
     # Incidencia medida nas provas anteriores da banca (analise/).
     # `incidencia` e a fatia do assunto DENTRO da sua disciplina, em %. Zero

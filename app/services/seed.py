@@ -238,6 +238,7 @@ def importar_edital(
                     horas_teoria=float(assunto.get("horas", 2)),
                     material_url=assunto.get("material_url", ""),
                     questoes_url=assunto.get("questoes_url", ""),
+                    material_nota=assunto.get("material_nota", ""),
                     incidencia=float(assunto.get("incidencia", 0)),
                     provas=str(assunto.get("provas", "")),
                     tendencia=assunto.get("tendencia", ""),
