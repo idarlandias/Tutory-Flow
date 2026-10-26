@@ -1,5 +1,7 @@
 from datetime import date, timedelta
 
+from sqlalchemy import select
+
 from app.models import Meta, StatusMeta, TipoMeta
 from app.services.planner import gerar_plano
 from app.services.scheduler import replanejar
@@ -133,3 +135,38 @@ def test_bloco_maior_que_o_dia_nao_trava_o_reorganizar(db, plano):
     pendentes = [m for m in plano.metas if m.status == StatusMeta.PENDENTE]
     assert all(m.data >= HOJE for m in pendentes)
     assert resultado.movidas > 0
+
+
+def test_reorganizar_nao_deixa_lei_seca_atrasada(db, plano):
+    """Lembrete diario nao se acumula: lei seca atrasada tem que sumir.
+
+    A lei seca fica fora do rodizio de metas, e a reemissao so apagava as
+    pendentes de hoje em diante. As atrasadas ficavam para tras e mantinham o
+    contador de atraso aceso depois de cada reorganizar — 25 delas, no plano
+    real, de 01/10 a 25/10. Nao ha o que "quitar" num lembrete de tres semanas
+    atras: ele e descartado e a serie renasce a partir de hoje.
+    """
+    plano.incluir_lei_seca = True
+    db.commit()
+    _materializar(db, plano)
+
+    antes = [
+        m for m in plano.metas
+        if m.tipo == TipoMeta.LEI_SECA and m.status == StatusMeta.PENDENTE and m.data < HOJE
+    ]
+    assert antes, "cenario precisa ter lei seca atrasada"
+
+    replanejar(db, plano, hoje=HOJE)
+    db.commit()
+
+    sobraram = db.scalars(
+        select(Meta).where(
+            Meta.plano_id == plano.id,
+            Meta.status == StatusMeta.PENDENTE,
+            Meta.data < HOJE,
+        )
+    ).all()
+    assert not sobraram, (
+        f"{len(sobraram)} pendentes atrasadas, tipos "
+        f"{sorted({str(m.tipo) for m in sobraram})}"
+    )

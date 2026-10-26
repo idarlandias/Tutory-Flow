@@ -53,7 +53,9 @@ def replanejar(
     pendentes = metas_pendentes(db, plano.id)
     # lei seca e um lembrete diario fixo: nao entra no rodizio
     fila = [m for m in pendentes if m.tipo != TipoMeta.LEI_SECA]
-    atrasadas = sum(1 for m in fila if m.data < hoje)
+    # conta TODA pendente atrasada, lei seca inclusive. Contar so a fila fazia
+    # o aviso dizer "0 estavam atrasadas" com 25 atrasos na tela de Hoje.
+    atrasadas = sum(1 for m in pendentes if m.data < hoje)
 
     # minutos ja comprometidos por metas concluidas (historico nao se mexe)
     ocupacao: dict[date, int] = {}
@@ -137,23 +139,31 @@ def replanejar(
 def _reemitir_lei_seca(
     db: Session, plano: Plano, hoje: date, ate: date | None
 ) -> None:
-    """Realinha os lembretes de lei seca ao novo intervalo do plano."""
-    if not plano.incluir_lei_seca or not ate:
-        return
+    """Realinha os lembretes de lei seca ao novo intervalo do plano.
 
+    Lembrete diario nao se acumula: nao ha o que "quitar" numa lei seca de
+    tres semanas atras. Por isso TODA pendente e descartada — inclusive a
+    ATRASADA, que antes ficava para tras (o filtro era `data >= hoje`) e
+    mantinha o contador de atraso aceso depois de cada reorganizar. A serie
+    renasce de hoje ate o fim do plano. Concluida nao se toca: e historico.
+    """
     antigas = list(
         db.scalars(
             select(Meta).where(
                 Meta.plano_id == plano.id,
                 Meta.tipo == TipoMeta.LEI_SECA,
                 Meta.status == StatusMeta.PENDENTE,
-                Meta.data >= hoje,
             )
         )
     )
     for meta in antigas:
         db.delete(meta)
     db.flush()
+
+    # Sem lei seca ligada (ou sem plano que caiba), o que havia de pendente
+    # ja foi apagado acima — e e exatamente isso que se quer: nada atrasado.
+    if not plano.incluir_lei_seca or not ate:
+        return
 
     from app.services.planner import metas_lei_seca
 
