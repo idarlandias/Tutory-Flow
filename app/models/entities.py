@@ -486,3 +486,21 @@ class LeiSecaTexto(Base):
     ordem: Mapped[int] = mapped_column(Integer, default=0)
 
     edital: Mapped[Edital] = relationship(back_populates="leis_secas")
+
+
+class CobrancaEnviada(Base):
+    """Marca que a cobranca do dia ja saiu — uma linha por dia, data e a chave.
+
+    Existe por causa do gatilho duplo: o Cloud Scheduler acorda o container e
+    chama o endpoint, mas a instancia local tambem tem o agendador interno. E
+    o Cloud Scheduler reenvia quando a resposta demora, mesmo que o Telegram
+    ja tenha aceito a mensagem. Sem esta trava ele levaria a mesma cobranca
+    duas ou tres vezes, e cobranca repetida vira ruido ignorado.
+    """
+
+    __tablename__ = "cobrancas_enviadas"
+
+    data: Mapped[date] = mapped_column(Date, primary_key=True)
+    enviada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+    # guardado para depurar sem precisar abrir o Telegram
+    resumo: Mapped[str] = mapped_column(String(400), default="")

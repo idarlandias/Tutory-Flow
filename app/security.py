@@ -14,8 +14,10 @@ from starlette.middleware.base import BaseHTTPMiddleware
 from starlette.requests import Request
 from starlette.responses import Response
 
-# rotas que ficam abertas mesmo com senha ligada
-LIVRES = ("/static/", "/health", "/favicon.ico", "/sw.js")
+# rotas que ficam abertas mesmo com senha ligada.
+# /tarefas/ e chamada pelo Cloud Scheduler, que nao sabe fazer HTTP Basic;
+# ela tem autenticacao propria por token no cabecalho X-Tutory-Cron.
+LIVRES = ("/static/", "/health", "/favicon.ico", "/sw.js", "/tarefas/")
 
 
 class BasicAuthMiddleware(BaseHTTPMiddleware):

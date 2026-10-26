@@ -1,6 +1,7 @@
 from app.models.entities import (
     CONSERTO_DO_MOTIVO,
     Assunto,
+    CobrancaEnviada,
     Erro,
     Disciplina,
     Edital,
@@ -21,6 +22,7 @@ from app.models.entities import (
 __all__ = [
     "CONSERTO_DO_MOTIVO",
     "Assunto",
+    "CobrancaEnviada",
     "Erro",
     "MotivoErro",
     "Disciplina",

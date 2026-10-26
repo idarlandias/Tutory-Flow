@@ -429,3 +429,49 @@ pronto para o bot do Telegram (J.A.R.V.I.S.) consumir sem abrir a interface.
 As funcionalidades foram derivadas da descricao publica da plataforma DSO + Tutory
 (metas diarias, ciclos de revisao, replanejamento, painel de desempenho) e reimplementadas
 do zero. Nenhum codigo, texto, marca ou ativo de terceiros foi copiado.
+
+## Cobranca diaria no Telegram
+
+Toda manha o app manda uma mensagem curta: metas de hoje, quantas estao
+atrasadas e quantos dias faltam para a prova.
+
+```
+Tutory — segunda, 26/10
+Hoje: 4 metas, 1,5h.
+Atrasadas: nenhuma.
+Faltam 138 dias para a prova.
+```
+
+Por que nao basta o agendador interno: o Cloud Run roda com `min-instances=0`
+e o container dorme sem uso, entao o `BackgroundScheduler` do app so dispara
+se por acaso houver instancia acordada. Quem garante o disparo e um Cloud
+Scheduler batendo em `POST /tarefas/cobranca`, que acorda o container. Os dois
+caminhos chamam o mesmo servico e a tabela `cobrancas_enviadas` trava em um
+envio por dia, entao a mensagem nunca sai dobrada.
+
+Configurar (uma vez):
+
+1. Peca um bot ao `@BotFather` e guarde o token.
+2. Mande qualquer mensagem ao bot e pegue seu `chat_id` em
+   `https://api.telegram.org/bot<TOKEN>/getUpdates` → `result[0].message.chat.id`
+3. Preencha no `.env.deploy`:
+   `TUTORY_TELEGRAM_TOKEN`, `TUTORY_TELEGRAM_CHAT_ID`
+   (`TUTORY_CRON_TOKEN` e gerado automaticamente; `TUTORY_COBRANCA_HORA` e 07:00)
+4. Suba e agende:
+
+```bash
+powershell -ExecutionPolicy Bypass -File scripts/deploy-cloudrun.ps1 -Projeto residencia-tech-gcp-508118
+powershell -ExecutionPolicy Bypass -File scripts/cobranca-scheduler.ps1 -Projeto residencia-tech-gcp-508118
+```
+
+Testar sem esperar o dia seguinte:
+
+```bash
+gcloud scheduler jobs run tutory-cobranca-diaria --project residencia-tech-gcp-508118 --location southamerica-east1
+```
+
+Seguranca: `/tarefas/cobranca` fica fora do HTTP Basic, porque o Cloud
+Scheduler nao sabe fazer Basic. Quem protege e o segredo no cabecalho
+`X-Tutory-Cron` — por cabecalho e nao na URL de proposito, que query string
+vaza em log de acesso. Sem `TUTORY_CRON_TOKEN` configurado a rota responde
+404: melhor nao existir do que existir aberta.

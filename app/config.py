@@ -32,6 +32,24 @@ class Settings(BaseSettings):
     def protegido(self) -> bool:
         return bool(self.senha) and not self.sem_senha
 
+    # ---------------- cobranca diaria no Telegram ----------------
+    # Token do bot e id da conversa. Vazios = cobranca desligada, e o app roda
+    # exatamente como antes. Ficam no .env.deploy (fora do git) e chegam ao
+    # Cloud Run como variavel de ambiente.
+    # hora da cobranca, no fuso de `tz`. De manha, antes do dia comecar: e o
+    # unico horario em que a cobranca ainda muda o que ele faz no dia.
+    cobranca_hora: str = "07:00"
+    telegram_token: str = ""
+    telegram_chat_id: str = ""
+    # Segredo que o Cloud Scheduler manda no cabecalho X-Tutory-Cron. O
+    # endpoint de cobranca fica fora do HTTP Basic (o Scheduler nao sabe fazer
+    # Basic), entao e ESTE segredo que o protege: vazio = endpoint fechado.
+    cron_token: str = ""
+
+    @property
+    def cobranca_ligada(self) -> bool:
+        return bool(self.telegram_token and self.telegram_chat_id)
+
     # Postgres gerenciado (Cloud Run + Neon). Quando preenchida, vence o
     # db_path: e assim que a mesma imagem roda local em SQLite e na nuvem em
     # Postgres sem mudar codigo.

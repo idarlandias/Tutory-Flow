@@ -26,6 +26,7 @@ from app.routers import (
     paginas,
     planos,
     registros,
+    tarefas,
 )
 from app.security import BasicAuthMiddleware
 from app.services.seed import importar_pasta
@@ -34,24 +35,20 @@ log = logging.getLogger("tutory")
 scheduler = BackgroundScheduler(timezone=settings.tz)
 
 
-def _lembrete_lei_seca() -> None:
-    """Marca no log a leitura pendente do dia (gancho para o bot do Telegram)."""
-    from datetime import date
+def _cobranca_diaria() -> None:
+    """Dispara a cobranca do dia pelo agendador interno.
 
-    from sqlalchemy import select
-
-    from app.models import Meta, StatusMeta, TipoMeta
+    Serve a instancia que fica acordada (local, ou Cloud Run com instancia
+    viva na hora). Na nuvem com min-instances=0 quem garante o disparo e o
+    Cloud Scheduler batendo em /tarefas/cobranca — os dois chamam o mesmo
+    servico, e a trava de um envio por dia impede a mensagem dobrada.
+    """
+    from app.services.cobranca import enviar
 
     with SessionLocal() as db:
-        pendente = db.scalar(
-            select(Meta).where(
-                Meta.tipo == TipoMeta.LEI_SECA,
-                Meta.data == date.today(),
-                Meta.status == StatusMeta.PENDENTE,
-            )
-        )
-        if pendente:
-            log.info("Lei seca pendente hoje: %s", pendente.rotulo)
+        resultado = enviar(db)
+    if not resultado.get("enviado"):
+        log.info("cobranca nao saiu: %s", resultado.get("motivo"))
 
 
 @asynccontextmanager
@@ -61,13 +58,13 @@ async def lifespan(app: FastAPI):
         editais = importar_pasta(db, BASE_DIR / "seeds")
         log.info("Editais disponiveis: %s", [e.nome for e in editais])
 
-    hora, minuto = settings.lei_seca_hora.split(":")
+    hora, minuto = settings.cobranca_hora.split(":")
     scheduler.add_job(
-        _lembrete_lei_seca,
+        _cobranca_diaria,
         "cron",
         hour=int(hora),
         minute=int(minuto),
-        id="lei_seca",
+        id="cobranca_diaria",
         replace_existing=True,
     )
     scheduler.start()
@@ -123,3 +120,4 @@ app.include_router(apostas.router)
 app.include_router(cronograma.router)
 app.include_router(cobertura.router)
 app.include_router(erros.router)
+app.include_router(tarefas.router)

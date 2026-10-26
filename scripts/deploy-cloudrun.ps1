@@ -63,12 +63,22 @@ $usuario = if ($vars['TUTORY_USUARIO']) { $vars['TUTORY_USUARIO'] } else { 'idar
 # aspas simples no YAML: o valor vai literal, e '' escapa aspas internas
 function Yaml-Escape([string]$v) { "'" + $v.Replace("'", "''") + "'" }
 
-@(
+$linhas = @(
     "TUTORY_DATABASE_URL: $(Yaml-Escape $vars['TUTORY_DATABASE_URL'])",
     "TUTORY_SENHA: $(Yaml-Escape $vars['TUTORY_SENHA'])",
     "TUTORY_USUARIO: $(Yaml-Escape $usuario)",
     "TUTORY_TZ: 'America/Fortaleza'"
-) | Set-Content -Path $envFile -Encoding utf8
+)
+
+# Cobranca diaria no Telegram: opcional. Sem estas tres o app sobe igual,
+# so sem notificacao — por isso nao entram na checagem de obrigatorias.
+foreach ($opcional in @("TUTORY_TELEGRAM_TOKEN", "TUTORY_TELEGRAM_CHAT_ID", "TUTORY_CRON_TOKEN", "TUTORY_COBRANCA_HORA")) {
+    if ($vars[$opcional]) {
+        $linhas += "${opcional}: $(Yaml-Escape $vars[$opcional])"
+    }
+}
+
+$linhas | Set-Content -Path $envFile -Encoding utf8
 
 Write-Host "Construindo e publicando (leva alguns minutos na primeira vez)..." -ForegroundColor Cyan
 & gcloud run deploy $Servico `
