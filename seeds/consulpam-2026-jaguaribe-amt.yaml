@@ -6,7 +6,11 @@
 # EDITAL 002/2026, DE 28/09/2026. Nao e edital novo nem concurso novo: e o
 # mesmo certame renumerado, e as inscricoes ja pagas migram sozinhas.
 #
-# Edital 002/2026, de 28/09/2026. Prova objetiva em 13/03/2027 (MANHA).
+# Edital 002/2026, de 28/09/2026 (texto revisado em 20/10/2026: so conserto de
+# numeracao — "DA IMPUGNACAO DO EDITAL" era 24 e virou 25, e a remissao interna
+# 23.15-23.19 virou 24.15-24.19; nada de conteudo, prova ou pontuacao mudou).
+# Cronograma retificado em 23/10/2026 (itens 4, 8, 9, 10 e 11 — ver adiante).
+# Prova objetiva em 13/03/2027 (MANHA).
 # A prova saiu de 29/11/2026 para 13/03/2027 e mudou de turno: era 15h-18h,
 # agora e 9h-12h, com os portoes fechando as 08:40.
 #
@@ -206,7 +210,7 @@ lei_seca:
     - "Codigo Penal - Crimes contra a Administracao Publica"
 
 # ---------------------------------------------------------------------------
-# CRONOGRAMA OFICIAL — Anexo "Cronograma de Atividades" do edital 003/2026.
+# CRONOGRAMA OFICIAL — Anexo "Cronograma de Atividades" do edital 002/2026.
 # Copiado item a item do PDF; o campo `item` e o numero de la, pra conferir.
 #
 # `acao: true` marca o que EXIGE algo de voce (inscrever, enviar documento,
@@ -219,7 +223,11 @@ lei_seca:
 # ---------------------------------------------------------------------------
 
 # Cronograma do EDITAL 002/2026, de 28/09/2026 (o que era o 003/2026).
-# Copiado do "CRONOGRAMA DE ATIVIDADES" publicado em 29/09/2026.
+# Copiado do "CRONOGRAMA DE ATIVIDADES" RETIFICADO EM 23/10/2026 — o PDF diz
+# no cabecalho: "retificado dia 23/10/2026, com alteracao nos itens 4, 8, 9,
+# 10 e 11". Inscricao reaberta (23/10 a 11/11) e os resultados e recursos de
+# outubro empurrados para 16, 17-18 e 24/11/2026.
+# A DATA DA PROVA NAO MUDOU NESSA RETIFICACAO: segue 13/03/2027, 09h-12h.
 # O rodape do proprio cronograma avisa que as datas sao PROVAVEIS e podem
 # mudar. Tudo que e acao do candidato tem `acao: true` — e so isso que a tela
 # pinta de vermelho quando a data chega perto.
@@ -233,13 +241,17 @@ cronograma:
   - item: 4
     titulo: "INSCRICAO NO CONCURSO (novo periodo)"
     inicio: "2026-09-29"
-    fim: "2026-10-14"
+    fim: "2026-11-11"
     acao: true
     descricao: >-
       Novo periodo de inscricao aberto pela reorganizacao. O Comunicado de
       29/09 (itens 5, 6 e 15) garante que inscricao e pagamento ja feitos
       MIGRAM SOZINHOS, sem nova inscricao nem novo pagamento. O boleto pode
       ser pago ate o primeiro dia util seguinte ao fim do periodo.
+      RETIFICACAO DE 23/10/2026: o periodo foi REABERTO de 23/10 a 11/11/2026.
+      O PDF mantem a janela original (29/09 a 14/10) e acrescenta a reabertura,
+      entao quem ja esta inscrito nao faz nada — a reabertura e para novos
+      candidatos. As datas de resultado e recurso foram todas empurradas.
     checklist:
       - titulo: "Confirmar que a inscricao antiga migrou"
         detalhe: >-
@@ -247,7 +259,9 @@ cronograma:
           nao e preciso fazer nada — mas "nao e preciso" e promessa, e promessa
           se confere. Entre na Area do Candidato e veja se a inscricao aparece
           sob o Edital 002/2026 com o cargo Agente Municipal de Transito.
-          Se nao aparecer ate 09/10, ligue: (85) 3224-9369 ou (85) 99857-0197.
+          Prazo real: tem de aparecer antes do resultado preliminar das
+          inscricoes, em 16/11/2026. Se nao aparecer, ligue:
+          (85) 3224-9369 ou (85) 99857-0197.
       - titulo: "Guardar o comprovante de pagamento antigo"
         detalhe: >-
           Item 7 do Comunicado: pagamento nao identificado ou inconsistencia
@@ -258,10 +272,10 @@ cronograma:
   - { item: 6,  titulo: "Recurso contra o resultado da isencao", inicio: "2026-10-08", fim: "2026-10-09", acao: true }
   - { item: 7,  titulo: "Resultado definitivo dos pedidos de isencao", inicio: "2026-10-13",
       descricao: "Quem teve o pedido indeferido pode se inscrever como pagante." }
-  - { item: 8,  titulo: "Resultado preliminar das inscricoes, PcD, cotas e condicoes especiais", inicio: "2026-10-21" }
-  - { item: 9,  titulo: "Recurso contra o resultado preliminar das inscricoes", inicio: "2026-10-22", fim: "2026-10-23", acao: true }
-  - { item: 10, titulo: "Recurso sobre pedidos de condicoes especiais", inicio: "2026-10-22", fim: "2026-10-23", acao: true }
-  - { item: 11, titulo: "Resultado definitivo das inscricoes", inicio: "2026-10-30",
+  - { item: 8,  titulo: "Resultado preliminar das inscricoes, PcD, cotas e condicoes especiais", inicio: "2026-11-16" }
+  - { item: 9,  titulo: "Recurso contra o resultado preliminar das inscricoes", inicio: "2026-11-17", fim: "2026-11-18", acao: true }
+  - { item: 10, titulo: "Recurso sobre pedidos de condicoes especiais", inicio: "2026-11-17", fim: "2026-11-18", acao: true }
+  - { item: 11, titulo: "Resultado definitivo das inscricoes", inicio: "2026-11-24",
       descricao: "A partir daqui a inscricao esta consolidada. Confira que voce consta." }
   - item: 12
     titulo: "Cartao de Identificacao do Candidato"

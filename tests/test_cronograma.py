@@ -117,7 +117,16 @@ def test_seed_carrega_os_41_itens_do_edital(cliente):
         assert prova.acao and prova.inicio == date(2027, 3, 13)
         assert ed.data_prova == date(2027, 3, 13), "o cabecalho tem que bater com o cronograma"
         insc = next(e for e in ed.cronograma if e.titulo.startswith("INSCRICAO NO CONCURSO"))
-        assert insc.acao and insc.fim == date(2026, 10, 14)
+        # retificacao de 23/10/2026: inscricao reaberta, agora fecha em 11/11
+        assert insc.acao and insc.fim == date(2026, 11, 11)
+        # os outros quatro itens que a mesma retificacao empurrou para novembro.
+        # Ficam aqui porque uma retificacao nova costuma mexer exatamente neles,
+        # e sem assercao a data velha passa calada ate ele perder o prazo.
+        por_item = {e.item: e for e in ed.cronograma}
+        assert por_item[8].inicio == date(2026, 11, 16)
+        assert por_item[9].inicio == date(2026, 11, 17) and por_item[9].fim == date(2026, 11, 18)
+        assert por_item[10].inicio == date(2026, 11, 17) and por_item[10].fim == date(2026, 11, 18)
+        assert por_item[11].inicio == date(2026, 11, 24)
         # etapas que nasceram no edital novo
         taf = next(e for e in ed.cronograma if "APTIDAO FISICA" in e.titulo)
         assert taf.acao and taf.inicio == date(2027, 5, 30)
