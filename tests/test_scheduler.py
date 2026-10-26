@@ -86,3 +86,50 @@ def test_sinaliza_metas_que_nao_cabem_ate_a_prova(db, plano):
 
     resultado = replanejar(db, plano, hoje=HOJE)
     assert resultado.nao_couberam > 0
+
+
+def test_reorganizar_nao_deixa_nada_atrasado_mesmo_sem_caber(db, plano):
+    """Reorganizar nao pode devolver meta pendente com data no passado.
+
+    Quando a fila nao cabe ate a prova, as metas sobrando ficavam com a data
+    ANTIGA — que e justamente uma data atrasada. O usuario clicava
+    "reorganizar", via "x metas nao cabem" e continuava com o vermelho de
+    atraso na tela de Hoje, sem nada que ele pudesse fazer a respeito.
+    """
+    _materializar(db, plano)
+    plano.edital.data_prova = HOJE + timedelta(days=1)
+    db.commit()
+
+    resultado = replanejar(db, plano, hoje=HOJE)
+    db.commit()
+
+    assert resultado.nao_couberam > 0, "cenario precisa estourar o horizonte"
+    atrasadas = [
+        m for m in plano.metas if m.status == StatusMeta.PENDENTE and m.data < HOJE
+    ]
+    assert not atrasadas, (
+        f"{len(atrasadas)} metas pendentes continuam atrasadas depois de reorganizar"
+    )
+
+
+def test_bloco_maior_que_o_dia_nao_trava_o_reorganizar(db, plano):
+    """Meta maior que a capacidade de qualquer dia nao pode travar o laco.
+
+    Antes o laco so parava ao passar da data da prova. Sem esse limite (ou com
+    um bloco que nao cabe em dia nenhum) ele giraria procurando um dia que
+    nunca chega. A meta vai sozinha no dia, estourando a capacidade — visivel
+    e corrigivel, ao contrario de um servidor pendurado.
+    """
+    _materializar(db, plano)
+    gigante = next(m for m in plano.metas if m.tipo != TipoMeta.LEI_SECA)
+    gigante.minutos = max(plano.capacidade) * 5
+    gigante.data = HOJE - timedelta(days=3)
+    db.commit()
+
+    resultado = replanejar(db, plano, hoje=HOJE)
+    db.commit()
+
+    assert gigante.data >= HOJE, "o bloco gigante ficou preso no passado"
+    pendentes = [m for m in plano.metas if m.status == StatusMeta.PENDENTE]
+    assert all(m.data >= HOJE for m in pendentes)
+    assert resultado.movidas > 0

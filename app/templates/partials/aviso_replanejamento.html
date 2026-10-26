@@ -3,7 +3,11 @@
   ({{ r.atrasadas }} estavam atrasadas).
   {% if r.novo_fim %}Novo termino: {{ r.novo_fim.strftime('%d/%m/%Y') }}.{% endif %}
   {% if r.nao_couberam %}
-  <span class="text-amber-400">{{ r.nao_couberam }} metas nao cabem ate a prova — reduza escopo ou aumente as horas.</span>
+  <span class="text-amber-400">
+    {{ r.nao_couberam }} metas nao cabem ate a prova
+    {%- if r.fim_excedente %} e foram empilhadas depois dela, ate {{ r.fim_excedente.strftime('%d/%m/%Y') }}{% endif %} —
+    reduza escopo ou aumente as horas. Nada ficou atrasado.
+  </span>
   {% endif %}
   <a href="/" class="ml-2 underline">recarregar</a>
 </div>
