@@ -1,5 +1,8 @@
 # Tutory-Flow
 
+![Tutory-Flow - tela de apostas](assets/capa.png)
+
+
 Organizador pessoal de estudos para concursos: gera um plano a partir do edital e do
 tempo que voce realmente tem, entrega metas diarias com cronometro, registra acertos,
 agenda ciclos de revisao e reorganiza a semana com um clique quando voce atrasa.
