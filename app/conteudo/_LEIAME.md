@@ -67,9 +67,19 @@ python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-baixada.
 ```
 
 Verifica que cada `trecho` esta literalmente na fonte e dentro do artigo
-citado. `tests/test_conteudo.py` repete a conferencia contra os trechos
-guardados em `tests/fontes/` e prova por tabela-verdade o gabarito das
-questoes de logica.
+citado (`art. 24-A`) ou da Base citada (`Base IX`, no Acordo Ortografico).
+`tests/test_conteudo.py` repete a conferencia contra os trechos guardados em
+`tests/fontes/` e refaz o gabarito: tabela-verdade em logica, a conta em
+problemas, a palavra no texto do Acordo em ortografia.
+
+Para entrar um assunto novo:
+
+1. baixe a pagina oficial e escreva o arquivo a partir dela;
+2. rode a conferencia; so entao preencha `conferido_em`;
+3. guarde o trecho usado em `tests/fontes/` e ligue a chave a ele em
+   `FONTE_DE` (`tests/test_conteudo.py`). Conteudo de rotulo `CTB` sem fonte
+   guardada faz o teste falhar;
+4. questao de logica ou de problema entra com a sua prova no teste.
 
 ## O que a conferencia NAO garante
 

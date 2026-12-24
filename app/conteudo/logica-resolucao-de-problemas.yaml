@@ -1,0 +1,317 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Problemas nao tem artigo de lei: a `base` de cada questao e a regra usada, e
+# o gabarito e refeito por conta em tests/test_conteudo.py (so a alternativa
+# do gabarito fecha com o enunciado). Problemas escritos para este app.
+chave: logica-resolucao-de-problemas
+assunto: "Resolucao de problemas"
+rotulo: "Lógica"
+fonte:
+  nome: "Aritmética básica e raciocínio com problemas. Gabarito refeito por conta nos testes do app."
+  url: ""
+  conferido_em: "2026-12-24"
+aviso: >
+  Aqui estão os tipos de problema que se resolvem com raciocínio e as quatro
+  operações. Porcentagem, regra de três, equações e contagem são outros
+  assuntos do plano.
+
+resumo:
+  - titulo: "O método: quatro passos"
+    pontos:
+      - texto: "1. Leia até o fim e descubra o que a pergunta pede. Muita gente erra por responder outra coisa (pede o maior e marca o menor)."
+      - texto: "2. Separe os dados: o que é total, o que é diferença, o que é 'cada um'."
+      - texto: "3. Escolha o caminho: uma conta direta, voltar de trás para frente ou testar as alternativas."
+      - texto: "4. Confira: ponha a resposta no enunciado e veja se tudo fecha."
+
+  - titulo: "Soma e diferença"
+    pontos:
+      - texto: "Quando o problema dá a soma (S) e a diferença (D) de dois números: o maior é (S + D) ÷ 2 e o menor é (S − D) ÷ 2."
+      - texto: "Exemplo: juntos têm 46 e um tem 8 a mais. Maior: (46 + 8) ÷ 2 = 27. Menor: 19. Conferindo: 27 + 19 = 46."
+
+  - titulo: "Partes: o dobro, o triplo, o quádruplo"
+    pontos:
+      - texto: "Chame o menor de 1 parte. Se o outro é o triplo, ele vale 3 partes. Juntos são 4 partes."
+      - texto: "Divida o total pelo número de partes para achar quanto vale 1 parte. Depois multiplique."
+      - texto: "Cuidado: 'o triplo' é multiplicar por 3. '3 a mais' é somar 3. São coisas diferentes."
+
+  - titulo: "De trás para frente"
+    pontos:
+      - texto: "Quando o problema conta uma sequência de contas e dá o resultado final, volte desfazendo cada conta, da última para a primeira."
+      - texto: "Desfazer é usar a conta inversa: somar vira subtrair, multiplicar vira dividir, 'metade' vira 'dobro'."
+
+  - titulo: "Dois tipos misturados (cabeças e rodas)"
+    pontos:
+      - texto: "Quando há dois tipos de coisa e dois totais (por exemplo, veículos e rodas), suponha que todos são do tipo menor."
+      - texto: "Compare com o total real. A sobra, dividida pela diferença entre os dois tipos, dá a quantidade do tipo maior."
+      - texto: "Exemplo: 20 veículos e 56 rodas. Se todos fossem motos: 40 rodas. Sobram 16. Cada carro tem 2 rodas a mais: 16 ÷ 2 = 8 carros."
+
+  - titulo: "Divisão com resto, ciclos e intervalos"
+    pontos:
+      - texto: "'Quantos são necessários?' Se a divisão deixa resto, arredonde para cima: o resto também precisa de lugar."
+      - texto: "Coisas que se repetem em ciclo (dias da semana, semáforo): divida pelo tamanho do ciclo e olhe só o resto."
+      - texto: "Dias da semana repetem de 7 em 7. Daqui a 100 dias: 100 ÷ 7 dá resto 2. É o mesmo que daqui a 2 dias."
+      - texto: "Em linha reta, com ponto no começo e no fim, os pontos são um a mais que os intervalos: 12 intervalos, 13 postes."
+
+  - titulo: "Dois grupos que se misturam"
+    pontos:
+      - texto: "Quem está nos dois grupos foi contado duas vezes. Por isso: pelo menos um = A + B − os dois."
+      - texto: "Nenhum dos dois = total − (A + B − os dois)."
+
+  - titulo: "Garantia: pense no pior caso"
+    pontos:
+      - texto: "'Quantos é preciso tirar para ter certeza?' Imagine o maior azar possível e some 1."
+      - texto: "Duas cores de meia: no pior caso, as duas primeiras são de cores diferentes. A terceira repete uma cor. Resposta: 3."
+
+flashcards:
+  - id: c01
+    frente: "Quais são os quatro passos para resolver um problema?"
+    verso: "1. Entender o que se pede. 2. Separar os dados. 3. Escolher o caminho. 4. Conferir a resposta no enunciado."
+    base: "Método de resolução de problemas"
+  - id: c02
+    frente: "Dados a soma (S) e a diferença (D) de dois números, como achar o maior?"
+    verso: "Maior = (S + D) ÷ 2."
+    base: "Problemas de soma e diferença"
+  - id: c03
+    frente: "Dados a soma (S) e a diferença (D) de dois números, como achar o menor?"
+    verso: "Menor = (S − D) ÷ 2."
+    base: "Problemas de soma e diferença"
+  - id: c04
+    frente: "Um número é o triplo do outro e os dois somam 48. Como começar?"
+    verso: "Menor = 1 parte, maior = 3 partes. São 4 partes: 48 ÷ 4 = 12 cada parte. Menor 12, maior 36."
+    base: "Problemas de partes"
+  - id: c05
+    frente: "Qual é a diferença entre 'o triplo' e '3 a mais'?"
+    verso: "O triplo é multiplicar por 3. 3 a mais é somar 3."
+    base: "Leitura do enunciado"
+  - id: c06
+    frente: "O problema dá o resultado final de uma sequência de contas. Como achar o número inicial?"
+    verso: "Volte de trás para frente, desfazendo cada conta com a inversa: soma vira subtração, multiplicação vira divisão."
+    base: "Operações inversas"
+  - id: c07
+    frente: "Como resolver 'tantos veículos e tantas rodas' sem equação?"
+    verso: "Suponha que todos são motos. Veja quantas rodas sobram em relação ao total real e divida por 2 (cada carro tem 2 rodas a mais). O resultado é o número de carros."
+    base: "Método do falso suposto"
+  - id: c08
+    frente: "300 pessoas, ônibus de 44 lugares. Por que a resposta não é 6?"
+    verso: "Porque 6 × 44 = 264 e sobram 36 pessoas. O resto também precisa de ônibus: são 7."
+    base: "Divisão com resto: arredondar para cima"
+  - id: c09
+    frente: "Como descobrir o dia da semana daqui a muitos dias?"
+    verso: "Divida o número de dias por 7 e use só o resto. Resto 2 é o mesmo que daqui a 2 dias."
+    base: "Ciclos e resto da divisão"
+  - id: c10
+    frente: "Postes a cada 25 m em 300 m de rua reta, com poste nas duas pontas. Quantos postes?"
+    verso: "300 ÷ 25 = 12 intervalos. Postes = intervalos + 1 = 13."
+    base: "Intervalos e pontos em linha aberta"
+  - id: c11
+    frente: "25 gostam de futebol, 18 de vôlei e 7 dos dois. Quantos gostam de pelo menos um?"
+    verso: "25 + 18 − 7 = 36. Quem gosta dos dois foi contado duas vezes, por isso se tira uma vez."
+    base: "Dois conjuntos: A + B − os dois"
+  - id: c12
+    frente: "Como achar quem não está em nenhum dos dois grupos?"
+    verso: "Total − (A + B − os dois)."
+    base: "Dois conjuntos"
+  - id: c13
+    frente: "'Quantos é preciso tirar para ter certeza?' Qual é o raciocínio?"
+    verso: "Pense no pior caso possível (o maior azar) e some 1."
+    base: "Princípio do pior caso"
+  - id: c14
+    frente: "Meias de 2 cores misturadas. Quantas tirar para garantir um par da mesma cor?"
+    verso: "3. No pior caso, as duas primeiras são de cores diferentes; a terceira repete uma delas."
+    base: "Princípio do pior caso"
+  - id: c15
+    frente: "Qual é o último passo, que evita marcar a resposta errada?"
+    verso: "Reler a pergunta e conferir a resposta no enunciado: é mesmo isso que foi pedido? As contas fecham?"
+    base: "Método de resolução de problemas"
+
+questoes:
+  - id: q01
+    enunciado: "Dois irmãos têm, juntos, 46 figurinhas. Um deles tem 8 figurinhas a mais que o outro. Quantas figurinhas tem o irmão que tem mais?"
+    alternativas:
+      - "19"
+      - "23"
+      - "27"
+      - "31"
+      - "38"
+    correta: C
+    base: "Soma e diferença: maior = (soma + diferença) ÷ 2"
+    explicacao: "(46 + 8) ÷ 2 = 27. O outro tem 19. Conferindo: 27 + 19 = 46 e 27 − 19 = 8. Cuidado: 19 é o que tem menos."
+
+  - id: q02
+    enunciado: "A idade de um pai é o triplo da idade do filho. Juntos, eles somam 48 anos. Qual é a idade do pai?"
+    alternativas:
+      - "12 anos"
+      - "16 anos"
+      - "32 anos"
+      - "36 anos"
+      - "40 anos"
+    correta: D
+    base: "Partes: filho = 1 parte, pai = 3 partes, total = 4 partes"
+    explicacao: "48 ÷ 4 = 12 anos por parte. Filho: 12. Pai: 3 × 12 = 36. Conferindo: 36 + 12 = 48."
+
+  - id: q03
+    enunciado: "Pensei em um número. Multipliquei por 3, somei 12 e dividi o resultado por 2. Deu 30. Em que número pensei?"
+    alternativas:
+      - "16"
+      - "18"
+      - "24"
+      - "32"
+      - "48"
+    correta: A
+    base: "De trás para frente, com as operações inversas"
+    explicacao: "Voltando: 30 × 2 = 60; 60 − 12 = 48; 48 ÷ 3 = 16. Conferindo: 16 × 3 = 48; 48 + 12 = 60; 60 ÷ 2 = 30."
+
+  - id: q04
+    enunciado: "Em um pátio há carros e motos: 20 veículos e 56 rodas ao todo. Cada carro tem 4 rodas e cada moto tem 2. Quantos carros há no pátio?"
+    alternativas:
+      - "6"
+      - "8"
+      - "10"
+      - "12"
+      - "14"
+    correta: B
+    base: "Falso suposto: supor que todos são motos e repartir a sobra de rodas"
+    explicacao: "Se os 20 fossem motos: 40 rodas. Sobram 56 − 40 = 16 rodas. Cada carro tem 2 rodas a mais: 16 ÷ 2 = 8 carros. Conferindo: 8 carros (32 rodas) + 12 motos (24 rodas) = 56. Cuidado: 12 é o número de motos."
+
+  - id: q05
+    enunciado: "Hoje é segunda-feira. Que dia da semana será daqui a 100 dias?"
+    alternativas:
+      - "Sábado"
+      - "Domingo"
+      - "Terça-feira"
+      - "Quinta-feira"
+      - "Quarta-feira"
+    correta: E
+    base: "Ciclo de 7 dias: usar o resto da divisão por 7"
+    explicacao: "100 ÷ 7 = 14 semanas e sobram 2 dias. Segunda + 2 dias = quarta-feira."
+
+  - id: q06
+    enunciado: "Em uma turma de 40 alunos, 25 gostam de futebol, 18 gostam de vôlei e 7 gostam dos dois. Quantos alunos não gostam de nenhum dos dois?"
+    alternativas:
+      - "4"
+      - "7"
+      - "11"
+      - "15"
+      - "36"
+    correta: A
+    base: "Dois conjuntos: pelo menos um = A + B − os dois"
+    explicacao: "Gostam de pelo menos um: 25 + 18 − 7 = 36. Nenhum: 40 − 36 = 4."
+
+  - id: q07
+    enunciado: "Uma gaveta tem 10 meias pretas e 10 meias brancas, misturadas. Sem olhar, quantas meias é preciso tirar, no mínimo, para ter certeza de pegar duas da mesma cor?"
+    alternativas:
+      - "2"
+      - "3"
+      - "4"
+      - "11"
+      - "12"
+    correta: B
+    base: "Pior caso: uma meia de cada cor, e mais uma"
+    explicacao: "No pior caso, as duas primeiras são uma preta e uma branca. A terceira repete uma das cores. Com 2 ainda não há garantia."
+
+  - id: q08
+    enunciado: "Uma caixa tem 6 bolas azuis e 9 bolas vermelhas. Sem olhar, quantas bolas é preciso tirar, no mínimo, para ter certeza de pegar pelo menos uma bola azul?"
+    alternativas:
+      - "2"
+      - "7"
+      - "9"
+      - "10"
+      - "15"
+    correta: D
+    base: "Pior caso: sair primeiro tudo o que não serve, e mais uma"
+    explicacao: "No pior caso, saem primeiro as 9 vermelhas. A décima bola só pode ser azul: 9 + 1 = 10."
+
+  - id: q09
+    enunciado: "Uma corda de 60 metros foi cortada em dois pedaços. Um pedaço tem o quádruplo do comprimento do outro. Quanto mede o pedaço maior?"
+    alternativas:
+      - "12 metros"
+      - "15 metros"
+      - "40 metros"
+      - "45 metros"
+      - "48 metros"
+    correta: E
+    base: "Partes: menor = 1 parte, maior = 4 partes, total = 5 partes"
+    explicacao: "60 ÷ 5 = 12 metros por parte. Maior: 4 × 12 = 48 metros. Conferindo: 48 + 12 = 60. Cuidado: 12 é o pedaço menor."
+
+  - id: q10
+    enunciado: "Ana comprou 3 cadernos de R$ 12,00 cada e 2 canetas de R$ 4,50 cada. Pagou com uma nota de R$ 50,00. Quanto recebeu de troco?"
+    alternativas:
+      - "R$ 4,00"
+      - "R$ 4,50"
+      - "R$ 5,00"
+      - "R$ 9,00"
+      - "R$ 14,00"
+    correta: C
+    base: "Problema em etapas: total de cada item, total da compra, troco"
+    explicacao: "Cadernos: 3 × 12 = 36. Canetas: 2 × 4,50 = 9. Compra: 45. Troco: 50 − 45 = R$ 5,00."
+
+  - id: q11
+    enunciado: "Em uma rua reta de 300 metros foram instalados postes a cada 25 metros, com um poste no começo e outro no fim da rua. Quantos postes foram instalados?"
+    alternativas:
+      - "11"
+      - "12"
+      - "13"
+      - "14"
+      - "15"
+    correta: C
+    base: "Linha aberta: pontos = intervalos + 1"
+    explicacao: "300 ÷ 25 = 12 intervalos. Como há poste nas duas pontas, são 12 + 1 = 13 postes."
+
+  - id: q12
+    enunciado: "Um ônibus leva no máximo 44 passageiros sentados. Quantos ônibus são necessários, no mínimo, para levar 300 pessoas sentadas?"
+    alternativas:
+      - "6"
+      - "7"
+      - "8"
+      - "9"
+      - "10"
+    correta: B
+    base: "Divisão com resto: arredondar para cima"
+    explicacao: "300 ÷ 44 = 6 e sobram 36 pessoas (6 × 44 = 264). Essas 36 precisam de mais um ônibus: 7."
+
+  - id: q13
+    enunciado: "Um semáforo repete sempre o mesmo ciclo: 40 segundos verde, 5 segundos amarelo e 35 segundos vermelho. Ele acabou de ficar verde. Daqui a 210 segundos, quantos segundos faltarão para ele voltar a ficar verde?"
+    alternativas:
+      - "30 segundos"
+      - "35 segundos"
+      - "40 segundos"
+      - "50 segundos"
+      - "80 segundos"
+    correta: A
+    base: "Ciclo de 80 segundos: usar o resto da divisão por 80"
+    explicacao: "O ciclo dura 40 + 5 + 35 = 80 segundos. 210 ÷ 80 = 2 ciclos e sobram 50 segundos. Aos 50 segundos do ciclo o sinal está vermelho, e o verde volta aos 80: faltam 30 segundos."
+
+  - id: q14
+    enunciado: "Carlos gastou no mercado metade do dinheiro que tinha. Depois gastou R$ 15,00 na farmácia e ficou com R$ 25,00. Quanto ele tinha no começo?"
+    alternativas:
+      - "R$ 55,00"
+      - "R$ 65,00"
+      - "R$ 70,00"
+      - "R$ 80,00"
+      - "R$ 95,00"
+    correta: D
+    base: "De trás para frente, com as operações inversas"
+    explicacao: "Voltando: 25 + 15 = 40 (o que sobrou depois do mercado). Isso é a metade: 40 × 2 = R$ 80,00. Conferindo: 80 ÷ 2 = 40; 40 − 15 = 25."
+
+  - id: q15
+    enunciado: "Em um grupo de 30 pessoas, todas falam inglês ou espanhol. 22 falam inglês e 15 falam espanhol. Quantas falam os dois idiomas?"
+    alternativas:
+      - "8"
+      - "15"
+      - "22"
+      - "37"
+      - "7"
+    correta: E
+    base: "Dois conjuntos: os dois = A + B − total (quando ninguém fica de fora)"
+    explicacao: "22 + 15 = 37, mas só há 30 pessoas. As 7 a mais são as que foram contadas duas vezes: falam os dois idiomas."
+
+  - id: q16
+    enunciado: "Em uma lanchonete, 2 sucos e 1 salgado custam R$ 19,00. Já 1 suco e 1 salgado custam R$ 12,00. Quanto custa 1 suco?"
+    alternativas:
+      - "R$ 5,00"
+      - "R$ 6,00"
+      - "R$ 7,00"
+      - "R$ 8,00"
+      - "R$ 9,50"
+    correta: C
+    base: "Comparar as duas compras: a diferença entre elas é 1 suco"
+    explicacao: "A primeira compra tem 1 suco a mais que a segunda e custa 19 − 12 = R$ 7,00 a mais. Esse é o preço do suco. O salgado custa 12 − 7 = R$ 5,00."

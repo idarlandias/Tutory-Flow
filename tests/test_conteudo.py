@@ -105,11 +105,42 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
 
 
 # ------------------------------------------------------ citacoes de lei
-def test_citacoes_do_ctb_estao_no_artigo_citado():
-    c = conteudo.por_chave("ctb-normas-de-circulacao")
-    fonte = texto_da_fonte(FONTES / "ctb-art-26-a-67.txt")
+# Conteudo tirado de texto oficial -> trecho da fonte guardado em tests/fontes.
+FONTE_DE = {
+    "ctb-normas-de-circulacao": "ctb-art-26-a-67.txt",
+    "ctb-sistema-nacional-de-transito": "ctb-art-1-a-25.txt",
+    "portugues-ortografia-acentuacao-e-crase": "acordo-ortografico-bases.txt",
+}
+
+
+@pytest.mark.parametrize("chave", sorted(FONTE_DE))
+def test_citacoes_estao_no_artigo_ou_na_base_citada(chave):
+    c = conteudo.por_chave(chave)
+    fonte = texto_da_fonte(FONTES / FONTE_DE[chave])
     assert conferir(c, fonte) == []
     assert all(q.trecho for q in c.questoes), "questao de lei sem citacao literal"
+
+
+def test_todo_conteudo_de_lei_tem_fonte_guardada():
+    """Conteudo de CTB novo nao entra sem a conferencia contra a lei."""
+    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB"}
+    assert de_lei <= set(FONTE_DE), f"sem fonte em tests/fontes: {de_lei - set(FONTE_DE)}"
+
+
+def test_conferidor_separa_artigo_7_do_7_a_e_base_do_acordo():
+    """'Art. 7o-A.' nao e outro art. 7º, e so o titulo abre uma Base (a
+    remissao 'Base I, 3º' dentro da Base XIV nao conta)."""
+    from scripts.conferir_conteudo import artigos, bases
+
+    por_artigo = artigos(texto_da_fonte(FONTES / "ctb-art-1-a-25.txt"))
+    assert por_artigo["7"].startswith("Art. 7º Compõem o Sistema Nacional de Trânsito")
+    assert "autoridade portuária" in por_artigo["7-A"]
+    assert "autoridade portuária" not in por_artigo["7"]
+    assert {"10", "10-A", "24", "24-A", "25"} <= set(por_artigo)
+
+    por_base = bases(texto_da_fonte(FONTES / "acordo-ortografico-bases.txt"))
+    assert set(por_base) == {"III", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"}
+    assert "hübneriano" in por_base["XIV"]  # vem depois da remissao a Base I
 
 
 def test_conferencia_acusa_citacao_trocada():
@@ -319,3 +350,166 @@ def test_logica_todas_as_questoes_tem_prova_ou_sao_de_conceito(logica):
     provadas = set(PROPOSICIONAIS) | {"q07", "q08", "q09", "q10", "q12", "q13", "q14"}
     de_conceito = {"q01"}  # o que e proposicao: definicao, nao calculo
     assert provadas | de_conceito == set(logica)
+
+
+# ------------------------------------ ortografia: a palavra esta no Acordo
+# Palavras do gabarito: cada uma e exemplo dado pelo proprio Acordo.
+PALAVRAS_DO_GABARITO = {
+    "q01": ["herói"],
+    "q02": ["ideia", "heroico"],
+    "q03": ["leem", "veem"],
+    "q06": ["saída", "rainha"],
+    "q07": ["plástico", "rústico", "lâmpada"],
+    "q08": ["facilmente"],
+    "q09": ["tranquilo"],
+    "q10": ["juiz", "juízes"],
+    "q17": ["analisar"],
+    "q18": ["pechincha"],
+    "q19": ["ferrugem"],
+    "q20": ["estender", "extensão"],
+}
+# Forma certa das alternativas erradas, citada na explicacao.
+FORMAS_CERTAS_CITADAS = {
+    # "boia" e nao "jiboia": o proprio texto oficial deixou passar "jibóia"
+    # na lista de palavras com j da Base III, embora a regra (Base IX, 3º)
+    # traga "jiboia". A alternativa errada nao pode existir na fonte.
+    "q01": ["ideia", "heroico", "boia", "assembleia"],
+    "q17": ["pesquisa", "autorizar", "deslizar", "frisar"],
+    "q18": ["flecha", "mexer", "puxar", "enxofre"],
+    "q19": ["gengiva", "jeito", "majestade", "canjica"],
+}
+# Frases: o gabarito sai da regra citada (crase, tem/têm, pôde), nao de uma lista.
+ORTOGRAFIA_POR_REGRA = {"q04", "q05", "q11", "q12", "q13", "q14", "q15", "q16"}
+
+
+def _palavras(texto: str) -> set[str]:
+    import re
+
+    return set(re.findall(r"[^\W\d_]+", texto))
+
+
+@pytest.fixture(scope="module")
+def ortografia():
+    c = conteudo.por_chave("portugues-ortografia-acentuacao-e-crase")
+    return {q.chave.split("/")[1]: q for q in c.questoes}
+
+
+@pytest.fixture(scope="module")
+def acordo():
+    return _palavras(texto_da_fonte(FONTES / "acordo-ortografico-bases.txt"))
+
+
+@pytest.mark.parametrize("ident", sorted(PALAVRAS_DO_GABARITO))
+def test_ortografia_gabarito_esta_no_acordo_e_as_erradas_nao(ortografia, acordo, ident):
+    q = ortografia[ident]
+    certas = PALAVRAS_DO_GABARITO[ident]
+    assert set(certas) <= acordo, "a palavra do gabarito nao esta no texto oficial"
+    assert set(certas) <= _palavras(q.certa)
+    for letra, alternativa in zip(LETRAS, q.alternativas):
+        if letra == q.correta:
+            continue
+        so_dela = _palavras(alternativa) - _palavras(q.certa)
+        assert so_dela, f"{ident} {letra}: igual ao gabarito"
+        assert not so_dela & acordo, f"{ident} {letra}: {so_dela & acordo} existe no Acordo"
+    for forma in FORMAS_CERTAS_CITADAS.get(ident, []):
+        assert forma in acordo and forma in q.explicacao
+
+
+def test_ortografia_exemplos_do_resumo_estao_no_acordo(acordo):
+    """Palavra usada como exemplo de regra do Acordo tem de ser exemplo do Acordo."""
+    c = conteudo.por_chave("portugues-ortografia-acentuacao-e-crase")
+    exemplos = (
+        "está até avó você avô também porém haréns papéis céu herói mesa homem floresta "
+        "amável éden açúcar tórax bíceps órfã órgão jóquei júri álbum vírus ideia assembleia "
+        "heroico jiboia creem deem leem veem enjoo voo público último exército lâmpada plástico "
+        "saída baú país juízes raízes ciúme juiz raiz ruim ainda rainha baiuca facilmente somente "
+        "avozinha chapeuzinho tranquilo frequentar cinquenta linguístico mexer puxar enxofre "
+        "pechincha flecha mancha ferrugem gengiva estrangeiro jeito majestade canjica estender "
+        "extensão analisar pesquisa frisar autorizar deslizar beleza"
+    ).split()
+    resumo = " ".join(p.texto for secao in c.resumo for p in secao.pontos)
+    assert [e for e in exemplos if e not in acordo] == []
+    assert [e for e in exemplos if e not in _palavras(resumo)] == []
+
+
+def test_ortografia_toda_questao_tem_prova_ou_regra(ortografia):
+    assert set(PALAVRAS_DO_GABARITO) | ORTOGRAFIA_POR_REGRA == set(ortografia)
+    assert not set(PALAVRAS_DO_GABARITO) & ORTOGRAFIA_POR_REGRA
+
+
+# ---------------------------------- problemas: o gabarito refeito por conta
+def _reais(centavos: int) -> str:
+    return f"R$ {centavos // 100},{centavos % 100:02d}"
+
+
+def _unico(candidatos):
+    achados = list(candidatos)
+    assert len(achados) == 1, f"esperava uma resposta, achei {achados}"
+    return achados[0]
+
+
+def _respostas_dos_problemas() -> dict[str, str]:
+    from datetime import date, timedelta
+
+    r: dict[str, str] = {}
+    # q01: dois numeros com soma 46 e diferenca 8; pede o maior
+    r["q01"] = str(_unico(a for a in range(47) if a - (46 - a) == 8))
+    # q02: pai = 3 x filho, soma 48; pede o pai
+    r["q02"] = f"{_unico(3 * f for f in range(49) if 3 * f + f == 48)} anos"
+    # q03: (n x 3 + 12) / 2 = 30
+    r["q03"] = str(_unico(n for n in range(1, 500) if (n * 3 + 12) / 2 == 30))
+    # q04: 20 veiculos, 56 rodas; pede os carros
+    r["q04"] = str(_unico(c for c in range(21) if 4 * c + 2 * (20 - c) == 56))
+    # q05: segunda-feira + 100 dias
+    segunda = date(2026, 12, 28)
+    assert segunda.weekday() == 0
+    dias = ["Segunda-feira", "Terça-feira", "Quarta-feira", "Quinta-feira", "Sexta-feira", "Sábado", "Domingo"]
+    r["q05"] = dias[(segunda + timedelta(days=100)).weekday()]
+    # q06: 40 alunos, 25 futebol, 18 volei, 7 os dois; pede nenhum
+    futebol, volei = set(range(25)), set(range(18, 36))
+    assert len(futebol & volei) == 7
+    r["q06"] = str(len(set(range(40)) - (futebol | volei)))
+    # q07: menor n em que TODA retirada de n meias (10 pretas, 10 brancas) tem 2 iguais
+    r["q07"] = str(next(
+        n for n in range(1, 21)
+        if all(max(p, n - p) >= 2 for p in range(11) if 0 <= n - p <= 10)
+    ))
+    # q08: menor n em que TODA retirada de n bolas (6 azuis, 9 vermelhas) tem 1 azul
+    r["q08"] = str(next(
+        n for n in range(1, 16)
+        if all(a >= 1 for a in range(7) if 0 <= n - a <= 9)
+    ))
+    # q09: corda de 60 m, um pedaco e o quadruplo do outro; pede o maior
+    r["q09"] = f"{_unico(4 * m for m in range(61) if 4 * m + m == 60)} metros"
+    # q10: troco de R$ 50 para 3 x 12,00 + 2 x 4,50
+    r["q10"] = _reais(5000 - (3 * 1200 + 2 * 450))
+    # q11: postes de 25 em 25 m, de 0 a 300 m
+    r["q11"] = str(len(range(0, 301, 25)))
+    # q12: menor numero de onibus de 44 lugares para 300 pessoas
+    r["q12"] = str(next(k for k in range(1, 300) if 44 * k >= 300))
+    # q13: semaforo 40 verde, 5 amarelo, 35 vermelho; aos 210 s, quanto falta para o verde
+    ciclo = 40 + 5 + 35
+    posicao = 210 % ciclo
+    assert posicao >= 45, "aos 210 s o sinal tem de estar vermelho"
+    r["q13"] = f"{ciclo - posicao} segundos"
+    # q14: x/2 - 15 = 25
+    r["q14"] = _reais(_unico(x for x in range(0, 50001, 100) if x / 2 - 1500 == 2500))
+    # q15: 30 pessoas, 22 ingles, 15 espanhol, ninguem de fora; pede os dois
+    r["q15"] = str(_unico(k for k in range(16) if 22 + 15 - k == 30))
+    # q16: 2 sucos + 1 salgado = 19,00; 1 suco + 1 salgado = 12,00; pede o suco
+    r["q16"] = _reais(_unico(
+        suco for suco in range(0, 2001, 50) for salgado in range(0, 2001, 50)
+        if 2 * suco + salgado == 1900 and suco + salgado == 1200
+    ))
+    return r
+
+
+def test_problemas_so_a_alternativa_do_gabarito_fecha_a_conta():
+    c = conteudo.por_chave("logica-resolucao-de-problemas")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    respostas = _respostas_dos_problemas()
+    assert set(respostas) == set(questoes), "questao sem conta no teste"
+    for ident, esperado in respostas.items():
+        q = questoes[ident]
+        assert q.certa == esperado, f"{ident}: gabarito {q.certa!r}, a conta da {esperado!r}"
+        assert list(q.alternativas).count(esperado) == 1

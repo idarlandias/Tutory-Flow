@@ -1,0 +1,442 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Acentuacao e uso das letras: Acordo Ortografico (Decreto 6.583/2008), texto
+# oficial do Planalto. Cada `trecho` e citacao literal e foi conferido contra
+# a pagina na data de `conferido_em`. As palavras do gabarito sao exemplos que
+# estao no proprio Acordo. Crase: definicao da Base XII e os testes praticos
+# que saem dela. Frases e questoes escritas para este app.
+chave: portugues-ortografia-acentuacao-e-crase
+assunto: "Ortografia, acentuacao e emprego da crase"
+rotulo: "Português"
+fonte:
+  nome: "Acordo Ortográfico da Língua Portuguesa (Decreto 6.583/2008), página do Planalto"
+  url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm"
+  conferido_em: "2026-12-24"
+aviso: >
+  Este resumo não cobre o hífen. Na crase, a lei só dá a definição (Base XII);
+  os casos práticos daqui são consequência dela e seguem a gramática usada em
+  prova. O texto oficial escreve "tónica/tônica" porque vale para Portugal e
+  para o Brasil.
+
+resumo:
+  - titulo: "Primeiro passo: achar a sílaba tônica"
+    pontos:
+      - texto: "Sílaba tônica é a mais forte da palavra. Oxítona: a última (ca-FÉ). Paroxítona: a penúltima (ME-sa). Proparoxítona: a antepenúltima (LÂM-pa-da)."
+      - texto: "As regras de acento dependem de duas coisas: onde está a sílaba tônica e como a palavra termina."
+
+  - titulo: "Oxítonas"
+    pontos:
+      - texto: "Têm acento as terminadas em a, e, o, seguidas ou não de s: está, até, avó, você, avô."
+        base: "Base VIII, 1º, a, e 2º, a"
+      - texto: "Têm acento as terminadas em em ou ens, com mais de uma sílaba: também, porém, haréns."
+        base: "Base VIII, 1º, c"
+      - texto: "Têm acento os ditongos abertos éi, éu, ói no fim da palavra: papéis, céu, herói."
+        base: "Base VIII, 1º, d"
+
+  - titulo: "Paroxítonas"
+    pontos:
+      - texto: "Em geral não têm acento: mesa, homem, floresta."
+        base: "Base IX, 1º"
+      - texto: "Têm acento as terminadas em l, n, r, x e ps: amável, éden, açúcar, tórax, bíceps."
+        base: "Base IX, 2º, a"
+      - texto: "Têm acento as terminadas em ã, ão, ei, i, um, uns, us: órfã, órgão, jóquei, júri, álbum, vírus."
+        base: "Base IX, 2º, b"
+      - texto: "Ditongo aberto ei ou oi em paroxítona NÃO tem acento: ideia, assembleia, heroico, jiboia."
+        base: "Base IX, 3º"
+      - texto: "Sem acento: creem, deem, leem, veem. Também sem acento: enjoo, voo."
+        base: "Base IX, 7º e 8º"
+      - texto: "Ele tem, ele vem (singular, sem acento). Eles têm, eles vêm (plural, com circunflexo). Nos derivados: ele mantém, eles mantêm."
+        base: "Base IX, 5º, c"
+      - texto: "Acento diferencial que continua: pôde (passado) para separar de pode (presente); pôr (verbo) para separar de por (preposição)."
+        base: "Base IX, 6º, a, e Base VIII, 3º"
+      - texto: "Acento diferencial que acabou: para (verbo parar), pela, pelo, polo."
+        base: "Base IX, 9º"
+
+  - titulo: "Proparoxítonas"
+    pontos:
+      - texto: "Todas têm acento: público, último, exército, lâmpada, plástico."
+        base: "Base XI, 1º e 2º"
+
+  - titulo: "I e U sozinhos depois de vogal (hiato)"
+    pontos:
+      - texto: "I ou u tônico, depois de vogal, sozinho na sílaba ou com s, leva acento: saída, baú, país, juízes, raízes, ciúme."
+        base: "Base X, 1º"
+      - texto: "Não leva acento quando forma sílaba com l, m, n, r ou z, ou quando vem antes de nh: juiz, raiz, ruim, ainda, rainha."
+        base: "Base X, 2º"
+      - texto: "Em paroxítona, i ou u tônico depois de ditongo não leva acento: baiuca."
+        base: "Base X, 4º"
+
+  - titulo: "Palavras derivadas e trema"
+    pontos:
+      - texto: "Com -mente, o acento da palavra de origem cai: fácil vira facilmente; só vira somente."
+        base: "Base XIII, 1º"
+      - texto: "Com sufixo começado por z, o acento também cai: avó vira avozinha; chapéu vira chapeuzinho."
+        base: "Base XIII, 2º"
+      - texto: "O trema não é mais usado em palavras portuguesas: tranquilo, frequentar, cinquenta, linguístico."
+        base: "Base XIV"
+
+  - titulo: "Crase"
+    pontos:
+      - texto: "Crase é a junção da preposição a com o artigo a (ou as). O acento grave marca essa junção: a + a = à; a + as = às."
+        base: "Base XII, 1º, a"
+      - texto: "Também há crase com aquele, aquela e aquilo: àquele, àquela, àquilo."
+        base: "Base XII, 1º, b"
+      - texto: "Teste do masculino: troque a palavra feminina por uma masculina. Se aparecer 'ao', há crase. 'Fui ao mercado', então 'fui à feira'."
+      - texto: "Não há crase onde não cabe o artigo a: antes de palavra masculina (a pé, a prazo), de verbo (começou a estudar) e de pronome pessoal (a ela, a você)."
+      - texto: "Hora determinada leva crase: às 8 horas, à uma hora. O teste confirma: 'ao meio-dia'."
+      - texto: "'De ... a' fica sem crase (de segunda a sexta). 'Da ... à' e 'das ... às' levam crase (das 8h às 17h)."
+      - texto: "Nome de lugar: se 'volto da', há crase na ida (vou à Bahia). Se 'volto de', não há (vou a Fortaleza)."
+      - texto: "A crase é opcional onde o artigo é opcional: antes de pronome possessivo feminino (à minha mãe ou a minha mãe) e de nome próprio de mulher."
+
+  - titulo: "Uso das letras"
+    pontos:
+      - texto: "X ou CH: mexer, puxar, enxofre; pechincha, flecha, mancha."
+        base: "Base III, 1º"
+      - texto: "G ou J: ferrugem, gengiva, estrangeiro; jeito, majestade, canjica."
+        base: "Base III, 2º"
+      - texto: "S ou X antes de consoante: estender (com s), mas extensão (com x)."
+        base: "Base III, 4º"
+      - texto: "S ou Z entre vogais: analisar, pesquisa, frisar (com s); autorizar, deslizar, beleza (com z)."
+        base: "Base III, 6º"
+
+flashcards:
+  - id: c01
+    frente: "Quando uma palavra oxítona leva acento?"
+    verso: "Quando termina em a, e, o (com ou sem s), em em ou ens (com mais de uma sílaba) ou em ditongo aberto éi, éu, ói. Exemplos: está, você, também, herói."
+    base: "Acordo Ortográfico, Base VIII"
+  - id: c02
+    frente: "Qual é a regra geral das paroxítonas?"
+    verso: "Em geral não têm acento (mesa, homem). Têm acento as terminadas em l, n, r, x, ps, ã, ão, ei, i, um, uns, us: amável, açúcar, tórax, órgão, júri, álbum, vírus."
+    base: "Acordo Ortográfico, Base IX, 1º e 2º"
+  - id: c03
+    frente: "Quais proparoxítonas levam acento?"
+    verso: "Todas. Exemplos: público, último, lâmpada."
+    base: "Acordo Ortográfico, Base XI"
+  - id: c04
+    frente: "Por que 'ideia', 'assembleia', 'heroico' e 'jiboia' não têm acento?"
+    verso: "Porque são paroxítonas. Ditongo aberto ei ou oi em paroxítona não é acentuado."
+    base: "Acordo Ortográfico, Base IX, 3º"
+  - id: c05
+    frente: "Por que 'herói', 'papéis' e 'céu' têm acento?"
+    verso: "Porque o ditongo aberto (ói, éi, éu) está no fim da palavra. É a regra das oxítonas."
+    base: "Acordo Ortográfico, Base VIII, 1º, d"
+  - id: c06
+    frente: "Como se escrevem: (eles) leem, veem, creem? E voo, enjoo?"
+    verso: "Todas sem acento."
+    base: "Acordo Ortográfico, Base IX, 7º e 8º"
+  - id: c07
+    frente: "Tem ou têm? Vem ou vêm?"
+    verso: "Singular sem acento: ele tem, ele vem. Plural com circunflexo: eles têm, eles vêm."
+    base: "Acordo Ortográfico, Base IX, 5º, c"
+  - id: c08
+    frente: "Mantém ou mantêm?"
+    verso: "Ele mantém (acento agudo). Eles mantêm (circunflexo). Vale para os derivados de ter e vir: detém/detêm, convém/convêm."
+    base: "Acordo Ortográfico, Base IX, 5º, c"
+  - id: c09
+    frente: "Quais acentos diferenciais continuam obrigatórios?"
+    verso: "Pôde (passado), para separar de pode (presente). Pôr (verbo), para separar de por (preposição)."
+    base: "Acordo Ortográfico, Base IX, 6º, a, e Base VIII, 3º"
+  - id: c10
+    frente: "'Para' (verbo parar), 'pelo' e 'polo' têm acento?"
+    verso: "Não. Esse acento diferencial acabou."
+    base: "Acordo Ortográfico, Base IX, 9º"
+  - id: c11
+    frente: "Por que 'saída' e 'país' têm acento, mas 'juiz', 'raiz' e 'rainha' não?"
+    verso: "I ou u tônico depois de vogal leva acento quando fica sozinho na sílaba ou com s. Não leva quando forma sílaba com l, m, n, r, z ou vem antes de nh."
+    base: "Acordo Ortográfico, Base X, 1º e 2º"
+  - id: c12
+    frente: "O que acontece com o acento em 'fácil' + mente e em 'avó' + zinha?"
+    verso: "O acento cai: facilmente, avozinha."
+    base: "Acordo Ortográfico, Base XIII"
+  - id: c13
+    frente: "O trema ainda é usado em palavras portuguesas?"
+    verso: "Não. Escreve-se tranquilo, frequentar, cinquenta, linguístico."
+    base: "Acordo Ortográfico, Base XIV"
+  - id: c14
+    frente: "O que é crase?"
+    verso: "A junção da preposição a com o artigo a (ou as). O acento grave marca a junção: à, às."
+    base: "Acordo Ortográfico, Base XII, 1º, a"
+  - id: c15
+    frente: "Qual é o teste rápido para saber se há crase?"
+    verso: "Troque a palavra feminina por uma masculina. Se aparecer 'ao', há crase: 'fui ao mercado', então 'fui à feira'."
+    base: "Consequência da definição de crase (Base XII): só há crase onde há preposição a + artigo a"
+  - id: c16
+    frente: "Três casos em que nunca há crase."
+    verso: "Antes de palavra masculina (a pé, a prazo), antes de verbo (começou a estudar) e antes de pronome pessoal (a ela, a você). Em nenhum deles cabe o artigo a."
+    base: "Consequência da definição de crase (Base XII)"
+  - id: c17
+    frente: "Quando se escreve 'àquele', com acento grave?"
+    verso: "Quando a preposição a encontra o demonstrativo aquele: 'entreguei àquele servidor' (entreguei a + aquele)."
+    base: "Acordo Ortográfico, Base XII, 1º, b"
+  - id: c18
+    frente: "'De segunda a sexta' ou 'de segunda à sexta'? E 'das 8h às 17h'?"
+    verso: "'De ... a' fica sem crase: de segunda a sexta. 'Das ... às' leva crase: das 8h às 17h."
+    base: "Consequência da definição de crase (Base XII): 'de' sem artigo pede 'a' sem artigo; 'das' com artigo pede 'às'"
+  - id: c19
+    frente: "Estender ou extender? Extensão ou estensão?"
+    verso: "Estender (com s) e extensão (com x)."
+    base: "Acordo Ortográfico, Base III, 4º"
+  - id: c20
+    frente: "Com s ou com z: analisar, pesquisa, autorizar, deslizar?"
+    verso: "Analisar e pesquisa com s. Autorizar e deslizar com z."
+    base: "Acordo Ortográfico, Base III, 6º"
+
+questoes:
+  - id: q01
+    enunciado: "Qual palavra está acentuada corretamente?"
+    alternativas:
+      - "idéia"
+      - "heróico"
+      - "bóia"
+      - "herói"
+      - "assembléia"
+    correta: D
+    base: "Acordo Ortográfico, Base VIII, 1º, d"
+    trecho: "As palavras oxítonas com os ditongos abertos grafados"
+    explicacao: "Em 'herói', o ditongo aberto ói está no fim da palavra (oxítona), por isso tem acento. Nas outras, o ditongo aberto está em paroxítona, e aí não há acento: ideia, heroico, boia, assembleia (Base IX, 3º)."
+
+  - id: q02
+    enunciado: "Em qual alternativa as duas palavras estão escritas corretamente?"
+    alternativas:
+      - "ideia e heroico"
+      - "idéia e heróico"
+      - "ideia e heróico"
+      - "idéia e heroico"
+      - "ideía e heroíco"
+    correta: A
+    base: "Acordo Ortográfico, Base IX, 3º"
+    trecho: "Não se acentuam graficamente os ditongos representados por ei e oi da sílaba tónica/tônica das palavras paroxítonas"
+    explicacao: "As duas são paroxítonas com ditongo aberto (ei, oi). Nesse caso não há acento."
+
+  - id: q03
+    enunciado: "Qual frase está escrita corretamente?"
+    alternativas:
+      - "Eles lêem o edital e vêem o resultado."
+      - "Eles lêem o edital e veem o resultado."
+      - "Eles leem o edital e veem o resultado."
+      - "Eles leem o edital e vêem o resultado."
+      - "Eles leêm o edital e veêm o resultado."
+    correta: C
+    base: "Acordo Ortográfico, Base IX, 7º"
+    trecho: "Prescinde-se de acento circunflexo nas formas verbais paroxítonas que contêm um e tónico/tônico oral fechado em hiato com a terminação"
+    explicacao: "Creem, deem, leem e veem não têm acento. 'Prescinde-se' quer dizer 'dispensa-se'."
+
+  - id: q04
+    enunciado: "Complete: 'Os candidatos ___ até domingo para se inscrever, e o edital ___ com as regras.'"
+    alternativas:
+      - "tem / vem"
+      - "têm / vem"
+      - "têm / vêm"
+      - "tem / vêm"
+      - "teem / vem"
+    correta: B
+    base: "Acordo Ortográfico, Base IX, 5º, c"
+    trecho: "a fim de se distinguirem de tem e vem"
+    explicacao: "'Os candidatos' é plural: têm, com circunflexo. 'O edital' é singular: vem, sem acento."
+
+  - id: q05
+    enunciado: "Em qual frase a acentuação está correta?"
+    alternativas:
+      - "Ele pára o carro sempre na mesma vaga."
+      - "O gato solta muito pêlo."
+      - "Ontem ele não pode vir."
+      - "Vou por o livro na mesa."
+      - "Ontem ele não pôde vir; hoje ele pode."
+    correta: E
+    base: "Acordo Ortográfico, Base IX, 6º, a"
+    trecho: "Obrigatoriamente, pôde"
+    explicacao: "Pôde (passado) tem acento obrigatório para se separar de pode (presente). Pôr (verbo) também tem acento, para se separar de por (Base VIII, 3º). Já 'para' e 'pelo' não têm mais acento (Base IX, 9º)."
+
+  - id: q06
+    enunciado: "Em qual alternativa as duas palavras estão escritas corretamente?"
+    alternativas:
+      - "saida e rainha"
+      - "saída e rainha"
+      - "saída e raínha"
+      - "saida e raínha"
+      - "sáida e rainha"
+    correta: B
+    base: "Acordo Ortográfico, Base X, 1º e 2º"
+    trecho: "não levam acento agudo quando, antecedidas de vogal com que não formam ditongo, constituem sílaba com a consoante seguinte"
+    explicacao: "Em 'sa-í-da', o i tônico fica sozinho na sílaba, depois de vogal: leva acento. Em 'rainha', o i vem antes de nh: não leva."
+
+  - id: q07
+    enunciado: "Qual alternativa tem só palavras acentuadas corretamente?"
+    alternativas:
+      - "plástico, rústico, lâmpada"
+      - "plastico, rústico, lâmpada"
+      - "plástico, rustico, lâmpada"
+      - "plástico, rústico, lampada"
+      - "plastico, rustico, lampada"
+    correta: A
+    base: "Acordo Ortográfico, Base XI, 1º, a, e 2º, a"
+    trecho: "As palavras proparoxítonas que apresentam na sílaba tónica/tônica as vogais abertas grafadas"
+    explicacao: "As três são proparoxítonas (a sílaba forte é a antepenúltima). Todas as proparoxítonas levam acento."
+
+  - id: q08
+    enunciado: "O adjetivo 'fácil' tem acento. Como se escreve o advérbio formado com -mente?"
+    alternativas:
+      - "fácilmente"
+      - "facílmente"
+      - "facilmente"
+      - "facilménte"
+      - "fàcilmente"
+    correta: C
+    base: "Acordo Ortográfico, Base XIII, 1º"
+    trecho: "derivados de adjetivos com acento agudo ou circunflexo, estes são suprimidos"
+    explicacao: "Com -mente, o acento do adjetivo cai: fácil, facilmente; só, somente."
+
+  - id: q09
+    enunciado: "Qual palavra está escrita corretamente?"
+    alternativas:
+      - "tranqüilo"
+      - "trancuilo"
+      - "tranquílo"
+      - "tranqülo"
+      - "tranquilo"
+    correta: E
+    base: "Acordo Ortográfico, Base XIV"
+    trecho: "O trema, sinal de diérese, é inteiramente suprimido em palavras portuguesas ou aportuguesadas."
+    explicacao: "O trema não é mais usado. A pronúncia não mudou; só a escrita."
+
+  - id: q10
+    enunciado: "Em qual alternativa o singular e o plural estão escritos corretamente?"
+    alternativas:
+      - "juíz e juízes"
+      - "juiz e juizes"
+      - "juíz e juizes"
+      - "juiz e juízes"
+      - "juís e juízes"
+    correta: D
+    base: "Acordo Ortográfico, Base X, 1º e 2º"
+    trecho: "levam acento agudo quando antecedidas de uma vogal com que não formam ditongo"
+    explicacao: "Em 'ju-iz', o i forma sílaba com o z: sem acento. Em 'ju-í-zes', o i fica sozinho na sílaba: com acento. O mesmo vale para raiz e raízes."
+
+  - id: q11
+    enunciado: "Em qual frase o acento grave (crase) está usado corretamente?"
+    alternativas:
+      - "Fui à pé até o trabalho."
+      - "Comecei à estudar ontem."
+      - "Fui à farmácia depois do almoço."
+      - "Entreguei o livro à ele."
+      - "Comprei o carro à prazo."
+    correta: C
+    base: "Acordo Ortográfico, Base XII, 1º, a: crase é preposição a + artigo a"
+    trecho: "Na contração da preposição a com as formas femininas do artigo ou pronome demonstrativo o"
+    explicacao: "'Ir a' + 'a farmácia' = à farmácia. Teste: 'fui ao mercado'. Nas outras não cabe artigo a: 'pé' e 'prazo' são masculinos, 'estudar' é verbo e 'ele' é pronome pessoal."
+
+  - id: q12
+    enunciado: "Complete: 'Entreguei o documento ___ servidor que estava no balcão.'"
+    alternativas:
+      - "àquele"
+      - "aquele"
+      - "à aquele"
+      - "áquele"
+      - "aquêle"
+    correta: A
+    base: "Acordo Ortográfico, Base XII, 1º, b"
+    trecho: "Na contração da preposição a com os demonstrativos aquele, aquela, aqueles, aquelas e aquilo"
+    explicacao: "Quem entrega, entrega algo a alguém. A preposição a se junta com 'aquele': àquele. Teste: 'entreguei a este servidor'."
+
+  - id: q13
+    enunciado: "Qual frase está escrita corretamente?"
+    alternativas:
+      - "A prova começa as 8 horas."
+      - "A prova começa ás 8 horas."
+      - "A prova começa à 8 horas."
+      - "A prova começa às 8 horas."
+      - "A prova começa hás 8 horas."
+    correta: D
+    base: "Acordo Ortográfico, Base XII, 1º, a: a + as = às"
+    trecho: "Na contração da preposição a com as formas femininas do artigo ou pronome demonstrativo o"
+    explicacao: "Hora determinada leva crase: preposição a + artigo as = às. Teste: 'a prova começa ao meio-dia'. O acento é grave (às), nunca agudo (ás)."
+
+  - id: q14
+    enunciado: "Complete: 'O agente se referiu ___ regras do edital e explicou ___ candidata como recorrer.'"
+    alternativas:
+      - "as / a"
+      - "às / à"
+      - "às / a"
+      - "as / à"
+      - "à / às"
+    correta: B
+    base: "Acordo Ortográfico, Base XII, 1º, a: crase é preposição a + artigo a"
+    trecho: "Na contração da preposição a com as formas femininas do artigo ou pronome demonstrativo o"
+    explicacao: "Quem se refere, se refere a algo: a + as regras = às regras. Quem explica, explica a alguém: a + a candidata = à candidata. Teste: 'referiu-se aos itens' e 'explicou ao candidato'."
+
+  - id: q15
+    enunciado: "Complete: 'O atendimento é de segunda ___ sexta, das 8h ___ 17h.'"
+    alternativas:
+      - "à / às"
+      - "a / as"
+      - "à / as"
+      - "á / ás"
+      - "a / às"
+    correta: E
+    base: "Acordo Ortográfico, Base XII, 1º, a: só há crase onde há artigo"
+    trecho: "Na contração da preposição a com as formas femininas do artigo ou pronome demonstrativo o"
+    explicacao: "'De segunda' não tem artigo, então 'a sexta' também não: só preposição, sem crase. 'Das 8h' tem artigo (de + as), então 'às 17h' também: preposição + artigo, com crase."
+
+  - id: q16
+    enunciado: "Complete: 'No feriado vou ___ Fortaleza e depois ___ Bahia.'"
+    alternativas:
+      - "a / à"
+      - "à / à"
+      - "a / a"
+      - "à / a"
+      - "há / à"
+    correta: A
+    base: "Acordo Ortográfico, Base XII, 1º, a: só há crase onde há artigo"
+    trecho: "Na contração da preposição a com as formas femininas do artigo ou pronome demonstrativo o"
+    explicacao: "Teste da volta: 'volto de Fortaleza' (sem artigo), então 'vou a Fortaleza'. 'Volto da Bahia' (com artigo), então 'vou à Bahia'."
+
+  - id: q17
+    enunciado: "Qual palavra está escrita corretamente?"
+    alternativas:
+      - "pesquizar"
+      - "analisar"
+      - "autorisar"
+      - "deslisar"
+      - "frizar"
+    correta: B
+    base: "Acordo Ortográfico, Base III, 6º"
+    trecho: "Distinção gráfica entre as letras interiores"
+    explicacao: "Com s: analisar, pesquisa (pesquisar), frisar. Com z: autorizar, deslizar. Todas estão na lista de exemplos do Acordo."
+
+  - id: q18
+    enunciado: "Qual palavra está escrita corretamente?"
+    alternativas:
+      - "mecher"
+      - "puchar"
+      - "enchofre"
+      - "pechincha"
+      - "flexa"
+    correta: D
+    base: "Acordo Ortográfico, Base III, 1º"
+    trecho: "Distinção gráfica entre ch e x"
+    explicacao: "Com ch: pechincha, flecha. Com x: mexer, puxar, enxofre. Todas estão na lista de exemplos do Acordo."
+
+  - id: q19
+    enunciado: "Qual palavra está escrita corretamente?"
+    alternativas:
+      - "geito"
+      - "magestade"
+      - "ferrugem"
+      - "jengiva"
+      - "cangica"
+    correta: C
+    base: "Acordo Ortográfico, Base III, 2º"
+    trecho: "com valor de fricativa palatal"
+    explicacao: "Com g: ferrugem, gengiva. Com j: jeito, majestade, canjica. Todas estão na lista de exemplos do Acordo."
+
+  - id: q20
+    enunciado: "Em qual alternativa as duas palavras estão escritas corretamente?"
+    alternativas:
+      - "extender e extensão"
+      - "estender e estensão"
+      - "extender e estensão"
+      - "estender e extenção"
+      - "estender e extensão"
+    correta: E
+    base: "Acordo Ortográfico, Base III, 4º"
+    trecho: "Distinção gráfica entre s de fim de sílaba (inicial ou interior) e x e z com idêntico valor"
+    explicacao: "O verbo é estender, com s. O substantivo é extensão, com x. As duas formas estão na lista de exemplos do Acordo."

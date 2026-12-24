@@ -363,10 +363,31 @@ Toda questao cita artigo, paragrafo e inciso. Antes de publicar:
 python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-oficial-baixada.htm>
 ```
 
-O script confirma que cada citacao esta, literalmente, dentro do artigo citado. Os testes
-(`tests/test_conteudo.py`) repetem a conferencia contra o trecho guardado em
-`tests/fontes/`, provam por tabela-verdade o gabarito das questoes de logica e conferem
-que a base de cada questao de interpretacao existe no texto de apoio.
+O script confirma que cada citacao esta, literalmente, dentro do artigo citado (ou da
+Base citada, no Acordo Ortografico). Os testes (`tests/test_conteudo.py`) nao confiam no
+arquivo e refazem o gabarito:
+
+- lei (CTB) e Acordo Ortografico: repetem a conferencia contra o trecho guardado em
+  `tests/fontes/`;
+- ortografia e acentuacao: a palavra do gabarito tem de ser exemplo dado pelo proprio
+  Acordo, e a grafia das alternativas erradas nao pode existir nele;
+- logica: tabela-verdade; problemas: a conta e refeita e so a alternativa do gabarito fecha;
+- interpretacao: a base de cada questao existe no texto de apoio.
+
+Assuntos com conteudo hoje (6 dos 131 da trilha):
+
+| Assunto | Fonte | Cartoes | Questoes |
+|---|---|---|---|
+| CTB, arts. 1 a 25 (Sistema Nacional de Transito) | CTB compilado, Planalto | 18 | 20 |
+| CTB, arts. 26 a 67 (normas de circulacao e conduta) | CTB compilado, Planalto | 16 | 18 |
+| Portugues: interpretacao de textos | textos escritos para o app | 14 | 15 |
+| Portugues: ortografia, acentuacao e crase | Acordo Ortografico (Decreto 6.583/2008), Planalto | 20 | 20 |
+| Logica: nocoes de logica | definicoes usuais, provadas nos testes | 14 | 16 |
+| Logica: resolucao de problemas | aritmetica, conta refeita nos testes | 15 | 16 |
+
+Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
+praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas
+questoes nao tem prova automatica, so a citacao conferida.
 
 **O que isso nao garante.** A conferencia pega citacao inventada e artigo trocado. Nao
 pega enunciado ambiguo. E a lei muda: se a data de conferencia de um assunto estiver

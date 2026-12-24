@@ -3,8 +3,8 @@
     python scripts/conferir_conteudo.py app/conteudo/ctb-normas-de-circulacao.yaml lei.htm
 
 Para cada questao com `trecho`, verifica que a citacao aparece LITERALMENTE
-no texto da lei e, quando a `base` cita um artigo, que ela esta dentro desse
-artigo. A fonte e um arquivo baixado da pagina oficial (HTML do Planalto ou
+no texto da lei e, quando a `base` cita um artigo (ou uma Base do Acordo
+Ortografico), que ela esta dentro desse artigo (ou dessa Base). A fonte e um arquivo baixado da pagina oficial (HTML do Planalto ou
 texto puro); o script nao acessa a rede. Trecho riscado na pagina (revogado)
 e descartado antes da busca.
 
@@ -24,7 +24,15 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from app.services.conteudo import ler_arquivo  # noqa: E402
 
-ARTIGO = re.compile(r"Art\.? ?(\d+(?:-[A-Z])?)\s?[.ºo°]")
+# "Art. 1º", "Art. 10.", "Art. 24-A." e tambem "Art. 7o-A." (ordinal antes do
+# sufixo): sem o segundo caso o art. 7º-A seria lido como outro art. 7º.
+ARTIGO = re.compile(
+    r"Art\.? ?(\d+)\s?(?:[ºo°](?![a-zà-ú])\s?(-[A-Z](?![A-Za-zÀ-ú]))?|(-[A-Z])?\s?\.)"
+)
+BASE = re.compile(r"Base ([IVXL]+)\b")
+# So o titulo da Base ("Base IX Da acentuacao..."): a nota explicativa no fim
+# do decreto cita as Bases de novo ("Base IX, 3º") e nao pode contar.
+TITULO_DE_BASE = re.compile(r"Base ([IVXL]+) D[aeo]s? ")
 
 
 def texto_da_fonte(caminho: Path) -> str:
@@ -44,7 +52,19 @@ def texto_da_fonte(caminho: Path) -> str:
 
 def artigos(texto: str) -> dict[str, str]:
     """Numero do artigo -> texto do artigo (ate o comeco do proximo)."""
-    marcas = [(m.start(), m.group(1)) for m in ARTIGO.finditer(texto)]
+    marcas = [
+        (m.start(), m.group(1) + (m.group(2) or m.group(3) or ""))
+        for m in ARTIGO.finditer(texto)
+    ]
+    return _partes(texto, marcas)
+
+
+def bases(texto: str) -> dict[str, str]:
+    """Numero da Base (Acordo Ortografico) -> texto da Base."""
+    return _partes(texto, [(m.start(), m.group(1)) for m in TITULO_DE_BASE.finditer(texto)])
+
+
+def _partes(texto: str, marcas: list[tuple[int, str]]) -> dict[str, str]:
     partes: dict[str, str] = {}
     for (inicio, numero), (fim, _) in zip(marcas, marcas[1:] + [(len(texto), "")]):
         # a primeira ocorrencia e o proprio artigo; as outras sao remissoes
@@ -58,6 +78,7 @@ def conferir(conteudo, fonte: str) -> list[str]:
     """Problemas nas citacoes de `conteudo` contra o texto `fonte` (ja sem
     marcacao e com espaco simples). Lista vazia = tudo conferido."""
     por_artigo = artigos(fonte)
+    por_base = bases(fonte)
     problemas: list[str] = []
     for q in conteudo.questoes:
         ident = q.chave.split("/")[1]
@@ -70,6 +91,9 @@ def conferir(conteudo, fonte: str) -> list[str]:
         citado = re.search(r"art\. (\d+(?:-[A-Z])?)", q.base)
         if citado and q.trecho not in por_artigo.get(citado.group(1), ""):
             problemas.append(f"{ident}: trecho existe, mas fora do art. {citado.group(1)} ({q.base})")
+        na_base = BASE.search(q.base)
+        if na_base and q.trecho not in por_base.get(na_base.group(1), ""):
+            problemas.append(f"{ident}: trecho existe, mas fora da Base {na_base.group(1)} ({q.base})")
     return problemas
 
 
