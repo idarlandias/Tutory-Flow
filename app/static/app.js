@@ -136,7 +136,7 @@ function ligarArrastar() {
           ligarArrastar();
           avisarAgenda('Movido.');
         } catch (e) {
-          avisarAgenda('Nao deu para mover — recarregando a semana.', true);
+          avisarAgenda('Não deu para mover — recarregando a semana.', true);
           window.location.reload();
         }
       },

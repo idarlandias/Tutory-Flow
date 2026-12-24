@@ -5,7 +5,7 @@
 <span class="inline-flex items-center gap-1 rounded-full border border-slate-700 px-1.5 py-0.5 text-[10px] leading-none text-slate-300"
       title="{{ f.apelido|pt }}">
   <span class="h-1.5 w-1.5 rounded-full" style="background: {{ f.cor }}"></span>
-  {{- f.sigla if curto else f.apelido -}}
+  {{- f.sigla if curto else (f.apelido|pt) -}}
 </span>
 {% endfor -%}
 {% endmacro %}

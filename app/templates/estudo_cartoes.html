@@ -9,7 +9,7 @@
 </p>
 <div class="mb-4">
   <h1 class="text-xl font-semibold leading-snug">Flashcards</h1>
-  <p class="text-sm text-slate-400">{{ conteudo.assunto if conteudo else 'Revisao do dia: cartoes vencidos de todos os assuntos' }}</p>
+  <p class="text-sm text-slate-400">{{ (conteudo.assunto|pt) if conteudo else 'Revisão do dia: cartões vencidos de todos os assuntos' }}</p>
 </div>
 
 {% include "partials/cartao.html" %}

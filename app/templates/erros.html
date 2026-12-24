@@ -33,7 +33,7 @@
     {% for e in p.a_rever[:8] %}
     <div class="flex flex-wrap items-start justify-between gap-2 rounded border border-amber-800/40 bg-slate-900/60 p-2.5">
       <div class="min-w-0 flex-1">
-        <p class="text-sm">{{ e.questao or e.assunto.nome }}</p>
+        <p class="text-sm">{{ e.questao or (e.assunto.nome|pt) }}</p>
         <p class="mt-0.5 text-xs text-slate-500">
           {{ e.assunto.nome|pt }} · {{ e.data.strftime('%d/%m') }}
           {% if e.revisado_em %}· revisto em {{ e.revisado_em.strftime('%d/%m') }}{% else %}· nunca revisto{% endif %}
