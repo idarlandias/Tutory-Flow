@@ -17,6 +17,13 @@ from app.database import Base, SessionLocal, engine
 from app.main import app
 from app.models import Edital, Erro, FichaConcurso, Meta, MotivoErro, Plano, StatusMeta, TipoMeta
 from app.services import concursos
+from app.services.planner import (
+    MODO_TRILHA,
+    REVISAO_ENXUTA,
+    eh_minimo,
+    gerar_plano,
+    minutos_por_semana,
+)
 from app.services.seed import importar_edital
 
 SEMANA = {
@@ -100,6 +107,58 @@ def test_ficha_chega_em_edital_que_ja_existia_sem_reimportar(cliente):
         de_novo = importar_edital(db, BASE_DIR / "seeds" / "consulpam-2026-jaguaribe-amt.yaml")
         assert de_novo.id == edital_id, "o edital foi recriado"
         assert de_novo.ficha is not None and de_novo.ficha.sigla == "J"
+
+
+# ---------------------------------------------------- a trilha de verdade
+def test_trilha_poe_portugues_e_logica_em_paralelo_desde_a_primeira_semana(cliente):
+    """Portugues e Logica sao o ponto fraco de quem vai fazer a prova e
+    eliminam em Itaitinga: nao podem ficar para o fim da fila."""
+    with SessionLocal() as db:
+        edital = _edital(db, "Trilha")
+        cotas = {d.nome: minutos_por_semana(d) for d in edital.disciplinas if eh_minimo(d)}
+        assert cotas == {
+            "Paralelo - Lingua Portuguesa": 180,
+            "Minimo - Conhecimentos de Itaitinga": 60,
+            "Minimo - Raciocinio Logico e Matematica": 120,
+            "Minimo - Informatica": 60,
+        }
+        fila_principal = [d.nome for d in edital.disciplinas if not eh_minimo(d)]
+        assert [n.split(" ")[0] for n in fila_principal] == ["1.", "2.", "3.", "4."]
+        assert fila_principal[0].startswith("1. CTB") and "Resolucoes" in fila_principal[1]
+        # mexer na ordem nao pode perder nem duplicar assunto
+        assert sum(len(d.assuntos) for d in edital.disciplinas) == 131
+
+        inicio = date(2026, 12, 28)  # segunda-feira
+        plano = Plano(
+            edital_id=edital.id, edital=edital, nome="rascunho", data_inicio=inicio,
+            incluir_lei_seca=True, **{chave: 180 for chave in SEMANA},
+        )
+        metas, _ = gerar_plano(plano, modo=MODO_TRILHA, minimo_semanal=True, revisao=REVISAO_ENXUTA)
+        db.rollback()
+
+        def minutos(semana: int) -> dict[str, int]:
+            de, ate = inicio + timedelta(days=7 * semana), inicio + timedelta(days=7 * semana + 7)
+            soma: dict[str, int] = {}
+            for m in metas:
+                if m.assunto is not None and de <= m.data < ate:
+                    nome = m.assunto.disciplina.nome
+                    soma[nome] = soma.get(nome, 0) + m.minutos
+            return soma
+
+        for semana in range(4):
+            feito = minutos(semana)
+            assert set(feito) == {"1. CTB - Codigo de Transito Brasileiro", *cotas}, (
+                f"semana {semana + 1}: a fila principal ainda esta no CTB e as quatro paralelas aparecem"
+            )
+            ctb = feito["1. CTB - Codigo de Transito Brasileiro"]
+            assert all(ctb > v for n, v in feito.items() if not n.startswith("1.")), "CTB e o maior bloco"
+
+        # media de quatro semanas perto da cota: Portugues 3h, Logica 2h
+        media = lambda nome: sum(minutos(s).get(nome, 0) for s in range(4)) / 4  # noqa: E731
+        assert 150 <= media("Paralelo - Lingua Portuguesa") <= 240
+        assert 100 <= media("Minimo - Raciocinio Logico e Matematica") <= 170
+        assert media("Paralelo - Lingua Portuguesa") > media("Minimo - Raciocinio Logico e Matematica")
+        assert media("Minimo - Raciocinio Logico e Matematica") > media("Minimo - Informatica")
 
 
 # ------------------------------------------------------------ comparativo

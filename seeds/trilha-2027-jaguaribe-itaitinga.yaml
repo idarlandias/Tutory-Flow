@@ -20,18 +20,25 @@
 # Jaguaribe entra como feito em todo assunto de mesmo nome.
 #
 # ORDEM E DISCIPLINAS PARALELAS: na ordem "Trilha" o app segue a ordem das
-# disciplinas deste arquivo, uma por vez (1. CTB, 2. Resolucoes...). As que
-# comecam com "Minimo" (ou "Paralelo") ficam fora dessa fila e correm em
-# paralelo: 1h por semana para cada ponto de `peso`. O prefixo no nome e o
-# que o app procura — nao renomeie.
+# disciplinas numeradas deste arquivo, uma por vez (1. CTB, 2. Resolucoes,
+# 3. Guarda, 4. Direito). As que comecam com "Paralelo" ou "Minimo" ficam
+# fora dessa fila e correm ao lado dela desde o primeiro dia, com cota fixa:
+# 1h por semana para cada ponto de `peso`. Hoje: Portugues 3h, Logica 2h,
+# Itaitinga 1h e Informatica 1h. O prefixo no nome e o que o app procura —
+# nao renomeie. Para mudar a cota, mude o `peso`.
+#
+# POR QUE PORTUGUES E LOGICA TEM MAIS HORAS: sao os pontos fracos declarados
+# por quem vai fazer a prova, e as duas eliminam em Itaitinga (menos de 8
+# acertos em 15 em Portugues, menos de 3 em 5 em Logica). Portugues saiu da
+# fila (era a 3a) para nao ficar para as ultimas semanas.
 #
 # O QUE CABE: a 3h por dia, de 24/12/2026 a 12/03/2027, sao cerca de 220h.
 # A trilha inteira pede 329h de materia nova, fora as revisoes. Simulacao
-# dia a dia, partindo do zero, com revisoes enxutas: fecham CTB e
-# Resolucoes, Portugues chega a 6 de 18 assuntos, Logica e Informatica a 4
-# de 11 cada, e Guarda e Direito NAO entram. Com revisoes completas fecha
-# so o CTB. O que ja foi estudado em Jaguaribe entra como feito e melhora
-# essa conta.
+# dia a dia, partindo do zero, com revisoes enxutas: fecha o CTB (20 de 20),
+# Resolucoes chegam a 9 de 21, Portugues a 11 de 18 (os 9 de Itaitinga
+# inteiros), Logica a 9 de 11, Itaitinga 5 de 5, Informatica 4 de 11, e
+# Guarda e Direito NAO entram. O que ja foi estudado em Jaguaribe entra
+# como feito e melhora essa conta.
 #
 # COMO LER CADA ASSUNTO: a nota do material comeca com a etiqueta de para
 # quais provas ele serve: [J+T+G], [J+T], [J+G], [T+G], [J], [T] ou [G].
@@ -52,9 +59,9 @@
 #     o edital nao divide os 20 Especificos; supus Transito = 9 CTB,
 #     5 resolucoes, 6 Direito e Etica; Guarda = 11 leis e processo penal,
 #     8 Direito, 1 CTB.
-#   - `peso` e a frequencia no rodizio: CTB 6, Portugues 4, Resolucoes 3,
-#     Direito 3, Guarda 2 e 1 para cada disciplina de minimo. So vale na
-#     ordem "Rodizio", que INTERCALA; na ordem "Trilha" o peso e ignorado.
+#   - `peso`. Nas disciplinas numeradas e a frequencia no rodizio (CTB 6,
+#     Resolucoes 3, Direito 3, Guarda 2) e so vale na ordem "Rodizio"; na
+#     "Trilha" e ignorado. Nas paralelas e a cota em horas por semana.
 #   - `horas` dos assuntos novos.
 #   - Sem incidencia: a contagem que existe e so da Consulpam e nao vale para
 #     o IDIB. A tela Apostas fica vazia neste plano; ela continua valendo no
@@ -136,35 +143,8 @@ disciplinas:
       - { nome: "Res. CONTRAN 926, 948 e 951/2022", horas: 1, material_nota: "[J]" }
       - { nome: "Res. CONTRAN 1025/2026", horas: 1, material_nota: "[J]" }
 
-  # J 10 questoes (25 pts) + T 15 (15 pts) + G 15 (15 pts).
-  - nome: "3. Lingua Portuguesa"
-    peso: 4
-    questoes: 40
-    pontos: 55.0
-    assuntos:
-      - { nome: "Compreensao e interpretacao de textos", horas: 6, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J+T+G] curso-390443-aula-10, Tipologia Textual, 93p" }
-      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5, material_url: "https://drive.google.com/file/d/1xEBNlZdX3ocVXucr_Do5RPnKYn_y0Lx-/view", material_nota: "[J+T+G] fc-port-aula01 — ortografia, acentuacao e crase" }
-      - { nome: "Pontuacao", horas: 1.5, material_nota: "[J+T+G]" }
-      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J+T+G] curso-390443 aulas 02 e 03, Classes de Palavras, 160p" }
-      - { nome: "Colocacao pronominal", horas: 1, material_nota: "[J+T+G]" }
-      - { nome: "Concordancia nominal e verbal", horas: 2.5, material_url: "https://drive.google.com/file/d/14F8TE6WHVuWZuvOm9KuQszWoh1FnzP8z/view", material_nota: "[J+T+G] curso-390337-aula-04, Concordancia e Vozes, 22p" }
-      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5, material_nota: "[J+T+G]" }
-      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5, material_nota: "[J+T+G]" }
-      - { nome: "Vozes verbais: ativa e passiva", horas: 1, material_nota: "[T+G]" }
-      # So Jaguaribe. 'Termos da oracao' vem primeiro: 18% das questoes de
-      # Portugues da Consulpam e tendencia de alta.
-      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4, material_url: "https://drive.google.com/file/d/1WQtpSCdkjVTJ-9RhwcVgsW1yOcyJyXAo/view", material_nota: "[J] curso-390337-aula-03 e curso-390443-aula-06, 124p" }
-      - { nome: "Emprego de tempos e modos dos verbos", horas: 1, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] curso-390443-aula-04, Verbos e Tempos, 136p" }
-      - { nome: "Tipos e generos textuais", horas: 1, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] curso-390443-aula-10, Tipologia Textual, 93p" }
-      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] flashcard fc-port-conectivos.pdf" }
-      - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5, material_url: "https://drive.google.com/file/d/1tK1qFalwQEbmgWjYIs_DscQcxzMzNo4C/view", material_nota: "[J] curso-390337-aula-02, Classes e Formacao, 33p" }
-      - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5, material_nota: "[J]" }
-      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1, material_nota: "[J]" }
-      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1, material_nota: "[J]" }
-      - { nome: "Producao textual", horas: 0.5, material_nota: "[J]" }
-
   # G 11 questoes (22 pts). So entra na prova da Guarda, salvo os dois [T+G].
-  - nome: "4. Guarda Municipal - leis e processo penal"
+  - nome: "3. Guarda Municipal - leis e processo penal"
     peso: 2
     questoes: 11
     pontos: 22.0
@@ -189,7 +169,7 @@ disciplinas:
       - { nome: "Familia, crianca, adolescente, jovem e idoso (art. 226 ao 230)", horas: 1, material_nota: "[G]" }
 
   # J 11 questoes (27,5 pts) + T 6 (12 pts) + G 8 (16 pts).
-  - nome: "5. Direito - Administrativo, Constitucional e Penal"
+  - nome: "4. Direito - Administrativo, Constitucional e Penal"
     peso: 3
     questoes: 25
     pontos: 55.5
@@ -227,6 +207,35 @@ disciplinas:
       - { nome: "Servicos publicos e orgaos publicos", horas: 1.5, material_nota: "[J]" }
       - { nome: "Processo administrativo", horas: 1.5, material_nota: "[J]" }
 
+  # J 10 questoes (25 pts) + T 15 (15 pts) + G 15 (15 pts). Em Itaitinga ELIMINA com
+  # menos de 8 acertos em 15. Em paralelo desde o primeiro dia, 3h por semana: e ponto
+  # fraco declarado e vale nas tres provas. Os 9 primeiros assuntos sao os de Itaitinga.
+  - nome: "Paralelo - Lingua Portuguesa"
+    peso: 3
+    questoes: 40
+    pontos: 55.0
+    assuntos:
+      - { nome: "Compreensao e interpretacao de textos", horas: 6, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J+T+G] curso-390443-aula-10, Tipologia Textual, 93p" }
+      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5, material_url: "https://drive.google.com/file/d/1xEBNlZdX3ocVXucr_Do5RPnKYn_y0Lx-/view", material_nota: "[J+T+G] fc-port-aula01 — ortografia, acentuacao e crase" }
+      - { nome: "Pontuacao", horas: 1.5, material_nota: "[J+T+G]" }
+      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J+T+G] curso-390443 aulas 02 e 03, Classes de Palavras, 160p" }
+      - { nome: "Colocacao pronominal", horas: 1, material_nota: "[J+T+G]" }
+      - { nome: "Concordancia nominal e verbal", horas: 2.5, material_url: "https://drive.google.com/file/d/14F8TE6WHVuWZuvOm9KuQszWoh1FnzP8z/view", material_nota: "[J+T+G] curso-390337-aula-04, Concordancia e Vozes, 22p" }
+      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5, material_nota: "[J+T+G]" }
+      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5, material_nota: "[J+T+G]" }
+      - { nome: "Vozes verbais: ativa e passiva", horas: 1, material_nota: "[T+G]" }
+      # So Jaguaribe. 'Termos da oracao' vem primeiro: 18% das questoes de
+      # Portugues da Consulpam e tendencia de alta.
+      - { nome: "Termos da oracao, coordenacao e subordinacao", horas: 4, material_url: "https://drive.google.com/file/d/1WQtpSCdkjVTJ-9RhwcVgsW1yOcyJyXAo/view", material_nota: "[J] curso-390337-aula-03 e curso-390443-aula-06, 124p" }
+      - { nome: "Emprego de tempos e modos dos verbos", horas: 1, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] curso-390443-aula-04, Verbos e Tempos, 136p" }
+      - { nome: "Tipos e generos textuais", horas: 1, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] curso-390443-aula-10, Tipologia Textual, 93p" }
+      - { nome: "Estrutura textual: coesao, coerencia e progressao tematica", horas: 1.5, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "[J] flashcard fc-port-conectivos.pdf" }
+      - { nome: "Formacao de palavras: prefixo e sufixo", horas: 1.5, material_url: "https://drive.google.com/file/d/1tK1qFalwQEbmgWjYIs_DscQcxzMzNo4C/view", material_nota: "[J] curso-390337-aula-02, Classes e Formacao, 33p" }
+      - { nome: "Figuras de linguagem e reescrita de frases", horas: 1.5, material_nota: "[J]" }
+      - { nome: "Variedade linguistica e adequacao comunicativa", horas: 1, material_nota: "[J]" }
+      - { nome: "Fonologia: fonemas, silabas e encontros", horas: 1, material_nota: "[J]" }
+      - { nome: "Producao textual", horas: 0.5, material_nota: "[J]" }
+
   # T 5 + G 5. ELIMINA com menos de 3 acertos em 5. Sem material ainda.
   - nome: "Minimo - Conhecimentos de Itaitinga"
     peso: 1
@@ -239,9 +248,10 @@ disciplinas:
       - { nome: "Estatuto dos Servidores de Itaitinga (Lei 386/2010)", horas: 2.5, material_nota: "[T+G]" }
       - { nome: "Administracao municipal e datas comemorativas de Itaitinga", horas: 1, material_nota: "[T+G]" }
 
-  # J 4 (10 pts) + T 5 + G 5. Em Itaitinga ELIMINA com menos de 3 em 5.
+  # J 4 (10 pts) + T 5 + G 5. Em Itaitinga ELIMINA com menos de 3 em 5. Ponto fraco
+  # declarado: 2h por semana em vez de 1h.
   - nome: "Minimo - Raciocinio Logico e Matematica"
-    peso: 1
+    peso: 2
     questoes: 14
     pontos: 20.0
     assuntos:

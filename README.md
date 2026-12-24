@@ -245,7 +245,7 @@ Ao criar o plano voce escolhe a ordem (`app/services/planner.py`):
   menos tempo do que materia — o que nao couber e o fim da lista, e nao um pedaco de cada
   disciplina. Disciplinas cujo nome comeca com `Minimo` ou `Paralelo` ficam fora dessa
   fila e correm em paralelo, com cota fixa: 1h por semana para cada ponto de `peso`
-  (`Minimo - Informatica` com peso 1 = 1h; `Paralelo - Lingua Portuguesa` com peso 4 = 4h).
+  (`Minimo - Informatica` com peso 1 = 1h; `Paralelo - Lingua Portuguesa` com peso 3 = 3h).
   Somadas, nao passam de 60% da materia nova da semana. Serve para nao zerar disciplina
   eliminatoria. Desmarcando a cota semanal, elas vao para o fim.
 
@@ -259,12 +259,17 @@ voce escolhe quanto elas pesam:
 - **Completas** (padrao): tres revisoes (D+1, D+7, D+30) para cada bloco concluido.
 - **Enxutas**: so o bloco de exercicio gera revisao, ou seja, tres revisoes por assunto.
 
-Simulacao dia a dia do edital da trilha, do zero, a 3h por dia por 79 dias (cerca de 220h):
+Simulacao dia a dia do edital da trilha, do zero, a 3h por dia por 79 dias (cerca de 220h).
+Assuntos com a teoria fechada ate a vespera da primeira prova:
 
-| Revisoes | Tempo em revisao | Materia nova estudada | Ate onde a trilha chega |
-|---|---|---|---|
-| Completas | 109h (50%) | 90h | CTB inteiro e 1 de 21 resolucoes |
-| Enxutas | 48h (22%) | 156h | CTB e Resolucoes inteiros, 6 de 18 de Portugues |
+| Revisoes | Tempo em revisao | Materia nova | CTB | Resolucoes | Portugues | Logica |
+|---|---|---|---|---|---|---|
+| Completas | 114h (51%) | 90h | 9 de 20 | 0 de 21 | 6 de 18 | 6 de 11 |
+| Enxutas | 46h (21%) | 159h | 20 de 20 | 9 de 21 | 11 de 18 | 9 de 11 |
+
+Nos dois casos Guarda e Direito, as ultimas da fila, nao entram. Na trilha desse edital,
+Portugues (3h por semana) e Logica (2h) correm em paralelo por serem ponto fraco de quem vai
+fazer a prova e eliminatorias em Itaitinga; mudar a cota e mudar o `peso` no seed.
 
 A escolha fica guardada no plano (tabela `opcoes_plano`) porque vale a cada meta concluida,
 nao so na criacao.
