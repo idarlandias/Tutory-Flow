@@ -66,6 +66,19 @@ h1, h2 { letter-spacing: -0.015em; }
    linha inteira, senao a lista de assuntos fica espremida em meia tela */
 .paralelas > details[open] { grid-column: 1 / -1; }
 
+/* ---------- contraste no tema escuro ----------
+   Medido no navegador: o cinza de legenda (slate-500/600) dava 3.6:1 e 2.4:1
+   sobre o cartao. Sobem um tom, so no texto: borda e fundo com esses numeros
+   continuam como estao. Botao de cor cheia ganha texto branco, e o verde desce
+   um tom para o branco passar de 4.5:1. Item concluido fica menos apagado. */
+html:not([data-tema="claro"]) .text-slate-500 { color: #8b98ad; }
+html:not([data-tema="claro"]) .text-slate-600 { color: #8693a8; }
+html:not([data-tema="claro"]) .bg-sky-600,
+html:not([data-tema="claro"]) .bg-emerald-600 { color: #ffffff; }
+html:not([data-tema="claro"]) .bg-emerald-600 { background-color: #047857; }
+html:not([data-tema="claro"]) .opacity-50,
+html:not([data-tema="claro"]) .opacity-60 { opacity: .95; }
+
 /* ===================== TEMA CLARO =====================
    O app foi escrito inteiro com a paleta slate escura cravada nas classes
    (406 ocorrencias em 25 variacoes). Reescrever tudo com variantes `dark:`

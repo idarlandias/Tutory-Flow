@@ -197,3 +197,17 @@ def test_texto_fraco_e_botao_cheio_tambem_passam_no_claro():
         assert f'html[data-tema="claro"] .{classe}' in CLARO
         assert _contraste("#ffffff", fundo) >= 4.5, f"texto branco em {classe} ({fundo})"
     assert "{ color: #ffffff !important; }" in CLARO
+
+
+def test_legenda_do_tema_escuro_passa_de_4_5():
+    """O cinza de legenda dava 3.6:1 sobre o cartao escuro. A regra fica fora
+    do bloco do claro e so vale quando o tema nao e o claro."""
+    escuro = CSS[:CSS.index("TEMA CLARO")]
+    for classe in ("text-slate-500", "text-slate-600"):
+        achado = re.search(
+            r'html:not\(\[data-tema="claro"\]\) \.' + classe + r" \{ color: (#[0-9a-f]{6})", escuro
+        )
+        assert achado, f"{classe} sem tom proprio no escuro"
+        for fundo in ("#0a0f1e", "#141b2d"):  # pagina e cartao (tailwind.config)
+            assert _contraste(achado.group(1), fundo) >= 4.5, f"{classe} sobre {fundo}"
+    assert _contraste("#ffffff", "#047857") >= 4.5 and _contraste("#ffffff", "#2370cd") >= 4.5
