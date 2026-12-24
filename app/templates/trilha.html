@@ -8,51 +8,122 @@
 {% set ESTADO = {
   'dominado':      ('certo',   'text-emerald-400', '#10b981'),
   'reforcar':      ('refazer', 'text-amber-400',   '#f59e0b'),
-  'falta_treinar': ('lapis',   'text-sky-400',     '#38bdf8'),
+  'falta_treinar': ('lapis',   'text-sky-400',     '#519ced'),
   'em_estudo':     ('meio',    'text-violet-400',  '#a78bfa'),
   'nao_iniciado':  ('circulo', 'text-slate-500',   ''),
 } %}
 {% set ORDEM = ['dominado', 'reforcar', 'falta_treinar', 'em_estudo', 'nao_iniciado'] %}
 {% set ROTULOS = {'dominado': 'Dominado', 'reforcar': 'Reforcar', 'falta_treinar': 'Falta treinar',
                   'em_estudo': 'Em estudo', 'nao_iniciado': 'Nao iniciado'} %}
+{# estados em que ha algo a fazer agora (ja comecou e ainda nao dominou) #}
+{% set EM_ABERTO = ['reforcar', 'falta_treinar', 'em_estudo'] %}
+
+{# Uma linha por assunto: estado (icone + nome), provas em que cai, ultimo
+   resultado, quando e o proximo bloco e o atalho para estudar no app. #}
+{% macro linha(i) %}
+<li class="flex gap-2.5 border-t border-slate-800 py-2.5">
+  <span class="mt-0.5 w-5 shrink-0 text-center {{ ESTADO[i.estado][1] }}" title="{{ i.rotulo }}">
+    {{- icone(ESTADO[i.estado][0], 'h-[18px] w-[18px]') -}}
+  </span>
+  <div class="min-w-0 flex-1">
+    <p class="text-[13px] font-bold leading-snug">{{ i.assunto.nome }}</p>
+    <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
+      <span class="font-bold {{ ESTADO[i.estado][1] }}">{{ i.rotulo }}</span>
+      {{ selos_prova(i.fichas, curto=true) }}
+      {% if i.mini %}
+      <span>mini-simulado {{ i.mini.acertos }}/{{ i.mini.total }} ({{ i.mini.taxa | pct }})</span>
+      {% elif i.questoes %}
+      <span>{{ i.acertos }}/{{ i.questoes }} questoes ({{ i.taxa | pct }})</span>
+      {% endif %}
+      {% if i.sem_meta or i.depois_da_prova %}
+      <span class="font-semibold text-amber-400">&#9888; fora do prazo</span>
+      {% elif i.atrasado %}
+      <span class="font-semibold text-rose-400">&#9888; atrasado desde {{ i.proxima.strftime('%d/%m') }}</span>
+      {% elif i.proxima %}
+      <a href="/?dia={{ i.proxima }}" class="hover:text-sky-400">proximo bloco {{ i.proxima.strftime('%d/%m') }}</a>
+      {% endif %}
+    </div>
+    {% if i.conteudo %}
+    <a href="/estudo/{{ i.conteudo.chave }}"
+       class="mt-1.5 inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2.5 py-1 text-[11px] font-bold text-sky-400 hover:bg-sky-500/25">
+      {{ icone('tocar', 'h-3 w-3') }} Estudar aqui: resumo, flashcards e mini-simulado
+    </a>
+    {% endif %}
+    {% if i.progresso and i.progresso < 100 %}
+    <div class="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-slate-800">
+      <div class="h-full rounded-full bg-sky-500" style="width: {{ i.progresso }}%"></div>
+    </div>
+    {% endif %}
+  </div>
+</li>
+{% endmacro %}
+
+{# Barra e legenda de uma etapa: a barra e a teoria concluida (em tempo); o
+   "x de y" ao lado do nome sao os assuntos com a teoria toda concluida.
+   A barra e sempre azul: e quantidade, nao identidade. Com a cor da
+   disciplina, a do CTB saia vermelha e lia como alerta. #}
+{% macro andamento(e) %}
+<div class="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-slate-800"
+     title="{{ e.progresso | round | int }}% da teoria concluida">
+  <div class="h-full rounded-full bg-sky-500" style="width: {{ e.progresso }}%"></div>
+</div>
+<p class="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] font-semibold text-slate-400">
+  <span>{{ e.progresso | round | int }}% da teoria</span>
+  <span>{{ e.dominados }} {{ 'dominado' if e.dominados == 1 else 'dominados' }}</span>
+  {% if e.falta_min %}<span>faltam {{ e.falta_min | hm }}</span>{% endif %}
+  {% if e.fora %}<span class="text-amber-400">&#9888; {{ e.fora }} fora do prazo</span>{% endif %}
+</p>
+{% endmacro %}
 
 {% block conteudo %}
+{% set sequencia = t.etapas | rejectattr('minimo') | list %}
+{% set paralelas = t.etapas | selectattr('minimo') | list %}
+
 <div class="mb-4">
-  <h1 class="text-xl font-semibold">Trilha</h1>
-  <p class="text-sm text-slate-400">{{ plano.edital.nome }}</p>
+  <h1 class="text-2xl font-extrabold tracking-tight">Trilha</h1>
+  <p class="mt-0.5 text-sm text-slate-400">
+    Uma disciplina por vez, na ordem.{% if paralelas %} As paralelas entram toda semana.{% endif %}
+  </p>
+  <p class="mt-0.5 truncate text-xs text-slate-500">{{ plano.edital.nome }}</p>
 </div>
 
-{# ---------- resumo: quanto da materia esta dominado ---------- #}
-<section class="mb-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
-  <div class="flex items-center gap-4">
-    {% set pct_dom = (t.dominados / t.total_assuntos * 100) if t.total_assuntos else 0 %}
-    <div class="relative h-24 w-24 shrink-0" role="img"
-         aria-label="{{ t.dominados }} de {{ t.total_assuntos }} assuntos dominados">
-      <svg viewBox="0 0 100 100" class="h-24 w-24 -rotate-90">
-        <circle cx="50" cy="50" r="42" fill="none" stroke-width="10" class="trilho"/>
-        <circle cx="50" cy="50" r="42" fill="none" stroke-width="10" stroke-linecap="round"
-                stroke="#10b981" stroke-dasharray="{{ pct_dom * 2.639 }} 263.9"/>
-      </svg>
-      <div class="absolute inset-0 flex flex-col items-center justify-center">
-        <span class="text-xl font-bold leading-none">{{ t.dominados }}</span>
-        <span class="text-[10px] text-slate-500">de {{ t.total_assuntos }}</span>
-      </div>
-    </div>
-    <div class="min-w-0 flex-1">
-      <p class="text-[11px] uppercase tracking-wide text-slate-500">Assuntos dominados</p>
-      <p class="text-sm text-slate-300">
-        Dominado = teoria concluida <strong>e</strong> pelo menos {{ t.questoes_para_dominar }} questoes
-        com {{ (t.taxa_para_dominar * 100) | round | int }}% de acerto.
-      </p>
-      <p class="mt-1 text-xs text-slate-500">
-        As questoes entram quando voce conclui uma meta de exercicio ou de revisao.
-        Onde o assunto tem mini-simulado aqui no app, vale o ultimo que voce entregou:
-        {{ (t.taxa_para_dominar * 100) | round | int }}% ou mais domina; menos que isso fica em Reforcar.
-      </p>
-    </div>
+{# ---------- o que cabe no ritmo de hoje ---------- #}
+{% if t.fora %}
+{% set horas = plano.capacidade %}
+<div class="mb-4 rounded-2xl border border-sky-500/40 bg-sky-500/10 p-3 text-[13px]">
+  <p class="font-bold leading-snug">
+    No ritmo de
+    {% if horas | unique | list | length == 1 %}{{ horas[0] | hm }} por dia{% else %}{{ horas | sum | hm }} por semana{% endif %}
+    cabem, ate {{ t.limite.strftime('%d/%m/%Y') }}:
+    {{ t.total_assuntos - t.fora }} dos {{ t.total_assuntos }} assuntos.
+  </p>
+  <p class="mt-1 text-xs text-slate-300">
+    <span class="font-semibold text-amber-400">&#9888; {{ t.fora }} assuntos nao cabem</span>:
+    sao os ultimos da fila e estao marcados como "fora do prazo" abaixo.
+    {% if plano.opcoes and plano.opcoes.revisao == 'enxuta' -%}
+    A conta ja inclui o tempo das revisoes. Para caber mais: aumente as horas em
+    <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a>.
+    {%- elif plano.opcoes -%}
+    A conta ja inclui o tempo das revisoes. Para caber mais: gere o plano com revisoes
+    enxutas ou aumente as horas em <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a>.
+    {%- else -%}
+    Esta conta nao inclui o tempo das revisoes, entao o corte real vem antes. Gere um plano
+    novo em <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a> para ver a conta completa.
+    {%- endif %}
+  </p>
+</div>
+{% endif %}
+
+{# ---------- resumo: em que estado esta cada assunto ---------- #}
+<section class="mb-5 rounded-2xl border border-slate-800 bg-slate-900 p-4">
+  <div class="flex items-baseline justify-between gap-2">
+    <h2 class="text-base font-extrabold tracking-tight">Assuntos dominados</h2>
+    <p class="text-xs font-bold text-slate-400">
+      <span class="text-base font-extrabold text-slate-100">{{ t.dominados }}</span> de {{ t.total_assuntos }}
+    </p>
   </div>
 
-  <div class="mt-4 flex h-3 w-full gap-0.5 overflow-hidden rounded-full" role="img"
+  <div class="mt-3 flex h-3 w-full gap-0.5 overflow-hidden rounded-full" role="img"
        aria-label="Assuntos por estado">
     {% for chave in ORDEM %}
       {% set n = t.contagem[chave] %}
@@ -63,110 +134,129 @@
       {% endif %}
     {% endfor %}
   </div>
-  <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-300">
+  <ul class="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-xs text-slate-300">
     {% for chave in ORDEM %}
     <li class="flex items-center gap-1.5">
       <span class="{{ ESTADO[chave][1] }}">{{ icone(ESTADO[chave][0], 'h-3.5 w-3.5') }}</span>
-      {{ ROTULOS[chave] }} <span class="font-semibold">{{ t.contagem[chave] }}</span>
+      {{ ROTULOS[chave] }} <span class="font-extrabold">{{ t.contagem[chave] }}</span>
     </li>
     {% endfor %}
   </ul>
+
+  <details class="etapa mt-3 border-t border-slate-800 pt-2.5 text-xs text-slate-400">
+    <summary class="inline-flex cursor-pointer list-none items-center gap-0.5 font-bold text-sky-400">
+      Como um assunto vira dominado {{ icone('seta', 'h-3.5 w-3.5') }}
+    </summary>
+    <p class="mt-2 text-slate-300">
+      Dominado = teoria concluida <strong>e</strong> pelo menos {{ t.questoes_para_dominar }} questoes
+      com {{ (t.taxa_para_dominar * 100) | round | int }}% de acerto.
+    </p>
+    <p class="mt-1">
+      As questoes entram quando voce conclui uma meta de exercicio ou de revisao.
+      Onde o assunto tem mini-simulado aqui no app, vale o ultimo que voce entregou:
+      {{ (t.taxa_para_dominar * 100) | round | int }}% ou mais domina; menos que isso fica em Reforcar.
+    </p>
+  </details>
 </section>
 
-{% if t.fora %}
-<div class="mb-4 rounded-2xl border border-amber-700 bg-amber-900/20 p-3 text-sm text-amber-300">
-  <strong>&#9888; {{ t.fora }} assuntos nao cabem ate {{ t.limite.strftime('%d/%m/%Y') }}</strong>
-  no ritmo atual. Sao os ultimos da fila e estao marcados como "fora do prazo" abaixo.
-  {% if plano.opcoes and plano.opcoes.revisao == 'enxuta' -%}
-  A conta ja inclui o tempo das revisoes. Para caber mais: aumente as horas em
-  <a href="/plano/novo" class="underline">Planos</a>.
-  {%- elif plano.opcoes -%}
-  A conta ja inclui o tempo das revisoes. Para caber mais: gere o plano com revisoes
-  enxutas ou aumente as horas em <a href="/plano/novo" class="underline">Planos</a>.
-  {%- else -%}
-  Esta conta nao inclui o tempo das revisoes, entao o corte real vem antes. Gere um plano
-  novo em <a href="/plano/novo" class="underline">Planos</a> para ver a conta completa.
-  {%- endif %}
-</div>
-{% endif %}
-
-{# ---------- uma etapa por disciplina, na ordem da trilha ---------- #}
-<div class="space-y-3">
-  {% for e in t.etapas %}
-  <details class="group overflow-hidden rounded-2xl border bg-slate-900/60
-                  {{ 'border-sky-500' if e.atual else 'border-slate-800' }}"
-           {% if e.atual %}open{% endif %}>
-    <summary class="flex cursor-pointer list-none items-start gap-3 p-4">
-      <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white"
-            style="background: {{ e.disciplina.cor }}">
+{# ---------- linha do tempo: uma etapa por disciplina, na ordem ---------- #}
+<ol>
+  {% for e in sequencia %}
+  {# o numero ja esta na bolinha: tira o "1. " do comeco do nome #}
+  {% set partes = e.disciplina.nome.split('. ', 1) %}
+  {% set nome = partes[1] if partes | length == 2 and partes[0].isdigit() else e.disciplina.nome %}
+  {% set prontos = e.itens | rejectattr('estado', 'in', ['nao_iniciado', 'em_estudo']) | list | length %}
+  <li class="flex gap-3">
+    <div class="flex w-9 shrink-0 flex-col items-center">
+      <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border-2 text-sm font-extrabold
+                   {% if e.concluida %}border-emerald-600 bg-emerald-600 text-white
+                   {% elif e.atual %}no-atual border-sky-600 bg-sky-600 text-white
+                   {% else %}border-slate-700 bg-slate-900 text-slate-400{% endif %}"
+            {% if e.concluida %}title="Etapa concluida"{% endif %}>
         {% if e.concluida %}{{ icone('certo', 'h-5 w-5') }}{% else %}{{ loop.index }}{% endif %}
       </span>
-      <div class="min-w-0 flex-1">
-        <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
-          <h2 class="font-semibold leading-snug">{{ e.disciplina.nome }}</h2>
-          {% if e.atual %}
-          <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky-400">voce esta aqui</span>
-          {% endif %}
-          {% if e.minimo %}
-          <span class="rounded-full border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400">em paralelo &middot; {{ e.disciplina.peso }}h por semana</span>
-          {% endif %}
-        </div>
-        <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-800"
-             title="{{ e.progresso | round | int }}% da teoria concluida">
-          <div class="h-full rounded-full" style="width: {{ e.progresso }}%; background: {{ e.disciplina.cor }}"></div>
-        </div>
-        <p class="mt-1.5 flex flex-wrap gap-x-3 text-xs text-slate-400">
-          <span>{{ e.progresso | round | int }}% da teoria</span>
-          <span>{{ e.dominados }}/{{ e.total }} dominados</span>
-          {% if e.falta_min %}<span>faltam {{ e.falta_min | hm }}</span>{% endif %}
-          {% if e.fora %}<span class="text-amber-400">&#9888; {{ e.fora }} fora do prazo</span>{% endif %}
-        </p>
-      </div>
-      <span class="mt-1 shrink-0 text-slate-500 transition-transform group-open:rotate-180" aria-hidden="true">&#9662;</span>
-    </summary>
+      {% if not loop.last %}<span class="my-1 w-0.5 flex-1 rounded-full bg-slate-800"></span>{% endif %}
+    </div>
 
-    <ul class="border-t border-slate-800 px-4">
-      {% for i in e.itens %}
-      <li class="flex gap-3 border-b border-slate-800/70 py-2.5 last:border-b-0">
-        <span class="mt-0.5 w-5 shrink-0 text-center {{ ESTADO[i.estado][1] }}" title="{{ i.rotulo }}">
-          {{- icone(ESTADO[i.estado][0], 'h-[18px] w-[18px]') -}}
-        </span>
-        <div class="min-w-0 flex-1">
-          <p class="text-sm leading-snug">{{ i.assunto.nome }}</p>
-          <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
-            <span class="font-medium {{ ESTADO[i.estado][1] }}">{{ i.rotulo }}</span>
-            {{ selos_prova(i.fichas, curto=true) }}
-            {% if i.mini %}
-            <span>mini-simulado {{ i.mini.acertos }}/{{ i.mini.total }} ({{ i.mini.taxa | pct }})</span>
-            {% elif i.questoes %}
-            <span>{{ i.acertos }}/{{ i.questoes }} questoes ({{ i.taxa | pct }})</span>
-            {% endif %}
-            {% if i.sem_meta or i.depois_da_prova %}
-            <span class="text-amber-400">&#9888; fora do prazo</span>
-            {% elif i.atrasado %}
-            <span class="text-rose-400">&#9888; atrasado desde {{ i.proxima.strftime('%d/%m') }}</span>
-            {% elif i.proxima %}
-            <a href="/?dia={{ i.proxima }}" class="hover:text-sky-400">proximo bloco {{ i.proxima.strftime('%d/%m') }}</a>
-            {% endif %}
-          </div>
-          {% if i.conteudo %}
-          <a href="/estudo/{{ i.conteudo.chave }}"
-             class="mt-1.5 inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2.5 py-1 text-[11px] font-semibold text-sky-400 hover:bg-sky-500/25">
-            <span aria-hidden="true">&#9654;</span> Estudar aqui: resumo, flashcards e mini-simulado
-          </a>
-          {% endif %}
-          {% if i.progresso and i.progresso < 100 %}
-          <div class="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-slate-800">
-            <div class="h-full rounded-full" style="width: {{ i.progresso }}%; background: {{ e.disciplina.cor }}"></div>
-          </div>
-          {% endif %}
+    <details class="etapa group mb-3 min-w-0 flex-1 overflow-hidden rounded-2xl border bg-slate-900
+                    {{ 'border-sky-500' if e.atual else 'border-slate-800' }}"
+             {% if e.atual %}open{% endif %}>
+      <summary class="cursor-pointer list-none p-3.5">
+        <div class="flex items-start gap-2">
+          <h2 class="min-w-0 flex-1 text-[15px] font-extrabold leading-snug tracking-tight">{{ nome }}</h2>
+          <span class="shrink-0 whitespace-nowrap pt-0.5 text-xs font-bold text-slate-400">{{ prontos }} de {{ e.total }}</span>
+          <span class="shrink-0 text-slate-500 transition-transform group-open:rotate-90" aria-hidden="true">{{ icone('seta', 'h-4 w-4') }}</span>
         </div>
-      </li>
-      {% endfor %}
+        {% if e.atual %}
+        <p class="mt-1.5">
+          <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-bold text-sky-400">voce esta aqui</span>
+        </p>
+        {% endif %}
+        {{ andamento(e) }}
+      </summary>
+
+      <div class="px-3.5">
+        {% if e.atual %}
+          {# na etapa da vez, primeiro o que esta em aberto e os proximos da
+             fila; o resto fica a um toque #}
+          {% set abertos = e.itens | selectattr('estado', 'in', EM_ABERTO) | list %}
+          {% set novos = e.itens | selectattr('estado', 'equalto', 'nao_iniciado') | list %}
+          {% set escolhidos = abertos + novos[:[5 - (abertos | length), 1] | max] %}
+          {% set foco = e.itens | select('in', escolhidos) | list %}
+          {% set resto = e.itens | reject('in', escolhidos) | list %}
+          <ul>
+            {% for i in foco %}{{ linha(i) }}{% endfor %}
+          </ul>
+          {% if resto %}
+          <details class="etapa border-t border-slate-800">
+            <summary class="flex cursor-pointer list-none items-center gap-0.5 py-3 text-[13px] font-bold text-sky-400">
+              Ver os outros {{ resto | length }} assuntos {{ icone('seta', 'h-4 w-4') }}
+            </summary>
+            <ul>
+              {% for i in resto %}{{ linha(i) }}{% endfor %}
+            </ul>
+          </details>
+          {% endif %}
+        {% else %}
+          <ul>
+            {% for i in e.itens %}{{ linha(i) }}{% endfor %}
+          </ul>
+        {% endif %}
+      </div>
+    </details>
+  </li>
+  {% endfor %}
+</ol>
+
+{# ---------- as que nao esperam a vez: um pouco toda semana ---------- #}
+{% if paralelas %}
+<h2 class="mb-2 mt-3 text-[11px] font-extrabold uppercase tracking-widest text-slate-400">Toda semana, em paralelo</h2>
+<div class="paralelas grid grid-cols-2 gap-2">
+  {% for e in paralelas %}
+  {# "Minimo - Informatica" e "Paralelo - Lingua Portuguesa": o titulo da
+     secao ja diz que e paralela, entao o cartao mostra so a disciplina #}
+  {% set nome = e.disciplina.nome.split(' - ', 1)[-1] %}
+  {% set prontos = e.itens | rejectattr('estado', 'in', ['nao_iniciado', 'em_estudo']) | list | length %}
+  <details class="etapa min-w-0 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
+    <summary class="cursor-pointer list-none p-3" title="{{ e.disciplina.nome }}">
+      <p class="flex items-start gap-1.5 text-[13px] font-extrabold leading-snug">
+        <span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ e.disciplina.cor }}"></span>
+        <span class="min-w-0">{{ nome }}</span>
+      </p>
+      <p class="mt-2 flex flex-wrap items-baseline justify-between gap-x-2">
+        <span class="text-base font-extrabold tracking-tight">{{ prontos }} de {{ e.total }}</span>
+        <span class="text-[11px] font-bold text-slate-400">{{ e.disciplina.peso }}h por semana</span>
+      </p>
+      {{ andamento(e) }}
+    </summary>
+    <ul class="px-3">
+      {% for i in e.itens %}{{ linha(i) }}{% endfor %}
     </ul>
   </details>
   {% endfor %}
 </div>
+<p class="mt-2 text-xs text-slate-500">Toque em uma disciplina para ver os assuntos dela.</p>
+{% endif %}
 
 {% if t.tem_etiqueta %}
 <p class="mt-4 text-xs text-slate-500">

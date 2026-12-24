@@ -8,30 +8,40 @@
 {# id: o cartao "estude agora" rola ate aqui. O evento iniciar-meta liga o
    cronometro desta meta; sem JavaScript, o link ainda rola ate o cartao. #}
 <div id="meta-{{ meta.id }}"
-     class="meta-item scroll-mt-24 rounded-lg border border-slate-800 bg-slate-900/60 p-3 mb-2
+     class="meta-item scroll-mt-24 rounded-2xl border border-slate-800 bg-slate-900 p-3 mb-2
             {% if concluida %}opacity-60{% endif %}"
      x-data="cronometro({{ meta.minutos }}, {{ meta.id }})"
      {% if not concluida and not pulada %}x-on:iniciar-meta.window="if ($event.detail == {{ meta.id }} && !rodando) alternar()"{% endif %}>
 
-  <div class="flex items-start gap-3">
-    <span class="mt-1 h-3 w-3 shrink-0 rounded-full" style="background: {{ cor }}"></span>
+  <div class="flex items-stretch gap-3">
+    {# tarja com a cor da disciplina; o nome dela vem escrito logo ao lado #}
+    <span class="w-1 shrink-0 rounded-full" style="background: {{ cor }}"></span>
 
+    {# No celular o cronometro e os botoes descem para uma linha propria: ao
+       lado do texto eles deixavam o titulo com meia tela e quatro linhas. #}
+    <div class="flex min-w-0 flex-1 flex-col gap-2.5 sm:flex-row sm:items-start sm:gap-3">
     <div class="flex-1 min-w-0">
-      <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400">
-        <span class="rounded bg-slate-800 px-1.5 py-0.5 uppercase tracking-wide">
+      {# linha 1: tipo, disciplina (corta se nao couber) e duracao; os selos
+         de atraso e de incidencia vao para a linha de baixo #}
+      <div class="flex items-center gap-2 text-xs text-slate-400">
+        <span class="shrink-0 rounded-md bg-slate-800 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-300">
           {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}
         </span>
         {% if meta.assunto %}
-        <span class="truncate">{{ meta.assunto.disciplina.nome }}</span>
+        <span class="min-w-0 truncate">{{ meta.assunto.disciplina.nome }}</span>
         {% endif %}
-        <span>· {{ meta.minutos | hm }}</span>
+        <span class="ml-auto shrink-0 font-bold">{{ meta.minutos | hm }}</span>
+      </div>
+      {% if meta.atrasada or (meta.assunto and meta.assunto.provas) %}
+      <div class="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-slate-400">
         {% if meta.atrasada %}
         <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; atrasada {{ meta.data.strftime('%d/%m') }}</span>
         {% endif %}
         {{ selo_incidencia(meta.assunto) }}
       </div>
+      {% endif %}
 
-      <p class="mt-1 font-medium {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
+      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
 
       {% if meta.assunto and meta.assunto.material_nota %}
       {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs de
@@ -89,31 +99,35 @@
       {% endif %}
     </div>
 
-    <div class="flex shrink-0 flex-col items-end gap-1">
+    <div class="flex shrink-0 items-center justify-between gap-2 sm:flex-col sm:items-end sm:justify-start sm:gap-1">
       {% if concluida or pulada %}
-        <button class="text-xs text-slate-400 hover:text-slate-200"
+        <button class="ml-auto text-xs font-semibold text-slate-400 hover:text-slate-200"
                 hx-post="/metas/{{ meta.id }}/reabrir"
                 hx-target="closest .meta-item" hx-swap="outerHTML">
           reabrir
         </button>
       {% else %}
-        <span class="font-mono text-sm tabular-nums"
-              x-bind:class="restaurado ? 'text-amber-400' : ''"
-              x-text="formatado()"></span>
-        <div class="flex flex-wrap items-center justify-end gap-1">
-          <button class="rounded bg-slate-800 px-2 py-0.5 text-xs hover:bg-slate-700"
+        <span class="flex items-baseline gap-2 sm:flex-col sm:items-end sm:gap-0">
+          <span class="font-mono text-base tabular-nums sm:text-sm"
+                x-bind:class="restaurado ? 'text-amber-400' : ''"
+                x-text="formatado()"></span>
+          <span class="text-[10px] text-amber-400" x-show="restaurado" x-cloak>
+            tempo retomado
+          </span>
+        </span>
+        {# botoes maiores no celular: alvo de toque #}
+        <div class="flex flex-wrap items-center justify-end gap-1.5 sm:gap-1">
+          <button class="rounded-lg bg-slate-800 px-3.5 py-2 text-[13px] font-semibold hover:bg-slate-700 sm:px-2.5 sm:py-1 sm:text-xs"
                   x-on:click="alternar()"
                   x-text="rodando ? 'pausar' : (segundos ? 'retomar' : 'iniciar')"></button>
-          <button class="rounded bg-slate-800 px-2 py-0.5 text-xs text-slate-400 hover:bg-slate-700"
+          <button class="rounded-lg bg-slate-800 px-3.5 py-2 text-[13px] font-semibold text-slate-400 hover:bg-slate-700 sm:px-2.5 sm:py-1 sm:text-xs"
                   x-show="segundos > 0 && !rodando" x-cloak
                   x-on:click="zerar()" title="zerar o cronometro">zerar</button>
-          <button class="rounded bg-sky-600 px-2 py-0.5 text-xs hover:bg-sky-500"
+          <button class="rounded-lg bg-sky-600 px-3.5 py-2 text-[13px] font-bold text-white hover:bg-sky-500 sm:px-2.5 sm:py-1 sm:text-xs"
                   x-on:click="abrirForm = !abrirForm">concluir</button>
         </div>
-        <span class="text-[10px] text-amber-400" x-show="restaurado" x-cloak>
-          tempo retomado
-        </span>
       {% endif %}
+    </div>
     </div>
   </div>
 
@@ -145,7 +159,7 @@
     <input type="hidden" name="total_questoes" value="0">
     {% endif %}
 
-    <button class="rounded bg-emerald-600 px-3 py-1.5 text-sm font-medium hover:bg-emerald-500">
+    <button class="rounded-lg bg-emerald-600 px-3 py-1.5 text-sm font-bold text-white hover:bg-emerald-500">
       Registrar
     </button>
     <button type="button" class="text-xs text-slate-500 hover:text-slate-300"

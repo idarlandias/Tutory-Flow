@@ -48,6 +48,21 @@ def estudar_agora(
     }
 
 
+def contagem(provas: list[dict]) -> list[dict]:
+    """As provas agrupadas por data, da mais proxima para a mais distante.
+
+    Duas provas no mesmo dia (Itaitinga: transito de manha, guarda a tarde)
+    viram uma linha so: na tela Hoje o que importa e quantos dias faltam.
+    Prova sem data vai para o fim.
+    """
+    grupos: dict[date | None, dict] = {}
+    for cartao in provas:
+        dia = cartao["edital"].data_prova
+        grupo = grupos.setdefault(dia, {"data": dia, "dias": cartao["dias"], "fichas": []})
+        grupo["fichas"].append(cartao["ficha"])
+    return sorted(grupos.values(), key=lambda g: (g["data"] is None, g["data"] or date.max))
+
+
 def atraso(atrasadas: list[Meta], hoje: date) -> dict | None:
     """Tamanho do atraso e onde ele esta, por disciplina."""
     if not atrasadas:

@@ -17,6 +17,7 @@ from app.database import Base, SessionLocal, engine
 from app.main import app
 from app.models import Edital, Erro, FichaConcurso, Meta, MotivoErro, Plano, StatusMeta, TipoMeta
 from app.services import concursos
+from app.services import hoje as painel_hoje
 from app.services.planner import (
     MODO_TRILHA,
     REVISAO_ENXUTA,
@@ -341,8 +342,30 @@ def test_hoje_mostra_o_que_estudar_agora_e_as_tres_provas(cliente):
     assert "Estude agora" in html and "Comecar agora" in html
     for apelido in ("Jaguaribe - Transito", "Itaitinga - Transito", "Itaitinga - Guarda"):
         assert apelido in html
-    assert "Esta semana" in html and "Andamento por disciplina" in html
+    assert "Esta semana" in html and "Onde voce esta na trilha" in html
     assert "voce esta aqui" in html
+
+
+def test_contagem_das_provas_junta_as_que_caem_no_mesmo_dia(cliente):
+    """Itaitinga tem duas provas em 20/03 (manha e tarde): na tela Hoje elas
+    dividem uma linha so, e a prova mais proxima vem primeiro."""
+    with SessionLocal() as db:
+        grupos = painel_hoje.contagem(concursos.painel(db))
+        datas = [g["data"] for g in grupos]
+        assert datas == sorted(datas), "a prova mais proxima vem primeiro"
+        assert len(datas) == len(set(datas)), "uma linha por data"
+        por_data = {g["data"]: sorted(f.apelido for f in g["fichas"]) for g in grupos}
+    assert por_data[date(2027, 3, 13)] == ["Jaguaribe - Transito"]
+    assert por_data[date(2027, 3, 20)] == ["Itaitinga - Guarda", "Itaitinga - Transito"]
+
+
+def test_o_anel_do_dia_traz_a_contagem_e_e_recarregado_pelo_htmx(cliente):
+    """A contagem saiu de uma faixa propria e foi para dentro do cartao do
+    anel, que e trocado a cada meta concluida: ela tem de vir no fragmento."""
+    fragmento = cliente.get("/fragmentos/agora").text
+    for apelido in ("Jaguaribe - Transito", "Itaitinga - Transito", "Itaitinga - Guarda"):
+        assert apelido in fragmento
+    assert "do dia" in fragmento and 'href="/concursos"' in fragmento
 
 
 def test_atraso_aparece_com_tamanho_e_botao_de_replanejar(cliente):
@@ -360,6 +383,12 @@ def test_atraso_aparece_com_tamanho_e_botao_de_replanejar(cliente):
     assert "Em atraso" in html and "Replanejar tudo" in html
     assert f'hx-post="/planos/{plano_id}/replanejar"' in html
     assert "(3 dias)" in html
+    # ordem da tela no celular: anel do dia, o que estudar agora, o atraso
+    # logo abaixo, depois a lista de atrasadas e as metas do dia
+    ordem = ["do dia</span>", "Estude agora", "Em atraso", 'id="atrasadas"', "Metas do dia",
+             "Onde voce esta na trilha"]
+    posicoes = [html.index(trecho) for trecho in ordem]
+    assert posicoes == sorted(posicoes), dict(zip(ordem, posicoes))
     # o que esta atrasado e o que vem primeiro em "estude agora"
     assert f'href="#meta-{meta_id}"' in html and f'id="meta-{meta_id}"' in html
 
@@ -377,8 +406,13 @@ def test_tela_da_trilha_mostra_etapas_e_estados(cliente):
     r = cliente.get("/trilha")
     assert r.status_code == 200
     html = r.text
-    assert "1. CTB - Codigo de Transito Brasileiro" in html
-    assert "Minimo - Informatica" in html and "em paralelo" in html and "1h por semana" in html
+    # o numero da etapa esta na bolinha da linha do tempo, nao no nome
+    assert "CTB - Codigo de Transito Brasileiro" in html
+    assert "1. CTB - Codigo" not in html
+    # as minimas ficam num bloco a parte, com a cota da semana
+    assert "Toda semana, em paralelo" in html
+    assert "Informatica" in html and "1h por semana" in html
+    assert "Ver os outros" in html, "a etapa da vez mostra o foco e guarda o resto"
     assert "voce esta aqui" in html
     assert "Dominado" in html and "Falta treinar" in html
     assert "fora do prazo" in html, "13h por semana nao cabem: a tela tem de avisar"

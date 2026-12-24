@@ -116,6 +116,33 @@ A faixa se recarrega sozinha a cada meta concluida: a resposta do `POST /metas/{
 traz o cabecalho `HX-Trigger: metaConcluida` e o bloco escuta esse evento. O gatilho fica
 no servidor de proposito — um `hx-on` no formulario e destruido pelo swap antes de rodar.
 
+### 5.1 Visual (`app/templates/base.html`, `app/static/style.css`)
+
+A identidade visual mora em dois lugares, e so neles:
+
+- **`tailwind.config` em `base.html`**: a fonte (Plus Jakarta Sans) e os tons de
+  fundo (`slate`, puxado para o azul-marinho) e de destaque (`sky`). Como os
+  templates usam as classes do Tailwind, mudar um tom ali muda o app inteiro.
+- **`style.css`**: o `@font-face`, os gradientes dos cartoes de destaque, o anel
+  do dia e o tema claro, que continua sendo um remapeamento das classes escuras
+  (`tests/test_tema.py` cobra que toda cor nova tenha par no claro).
+
+A fonte vai junto com o app, em `app/static/fonts/` (arquivo unico, variavel,
+27 KB; licenca SIL OFL no mesmo diretorio). Nada e pedido a servidor de fonte de
+terceiro.
+
+Regras de cor que as telas seguem:
+
+- barra de progresso e anel sao sempre azuis: e quantidade. A cor da disciplina
+  fica na bolinha ou na tarja, sempre com o nome escrito ao lado;
+- verde, ambar e vermelho sao estado (feito, atencao, atraso) e vem com icone e
+  palavra — nunca so a cor.
+
+No celular a tela Hoje segue esta ordem: anel do dia com a contagem das provas,
+"Estude agora", o atraso e os flashcards que vencem, a lista de metas e, por
+fim, onde voce esta na trilha e a semana. A barra de baixo tem Hoje, Trilha,
+Estudo, Erros e Concursos; a Agenda fica na barra de cima.
+
 ### 6. Agenda da semana
 
 Os sete dias aparecem lado a lado (uma coluna por dia em telas largas, empilhados no

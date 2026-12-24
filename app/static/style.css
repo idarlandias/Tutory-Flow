@@ -1,8 +1,23 @@
 [x-cloak] { display: none !important; }
 
+/* ---------- fonte ----------
+   Plus Jakarta Sans (SIL Open Font License, texto em fonts/OFL.txt), servida
+   pelo proprio app. Arquivo variavel: um so para todos os pesos. O subconjunto
+   "latin" cobre o portugues inteiro. A regra no body vale mesmo se o CDN do
+   Tailwind nao carregar. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/static/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+}
+body { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2 { letter-spacing: -0.015em; }
+
 ::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: #0f172a; }
-::-webkit-scrollbar-thumb { background: #334155; border-radius: 5px; }
+::-webkit-scrollbar-track { background: #141b2d; }
+::-webkit-scrollbar-thumb { background: #334063; border-radius: 5px; }
 
 /* O triangulinho padrao do <details> aparece de jeitos diferentes em cada
    navegador; escondemos os dois e desenhamos o nosso no proprio summary. */
@@ -17,16 +32,17 @@
 .aba-ativa { position: relative; font-weight: 600; }
 .aba-ativa::before {
   content: ""; position: absolute; top: 0; left: 30%; right: 30%;
-  height: 3px; border-radius: 0 0 3px 3px; background: #38bdf8;
+  height: 3px; border-radius: 0 0 3px 3px; background: #519ced;
 }
 
 /* ---------- cartoes de destaque ----------
    Gradiente proprio com texto branco: valem iguais nos dois temas, entao
    ficam fora do remapeamento do tema claro. Os tons sao escuros o bastante
    para o branco passar de 4.5:1 de contraste. */
-.cartao-agora { background: linear-gradient(135deg, #0369a1 0%, #4338ca 100%); }
+.cartao-agora { background: linear-gradient(135deg, #1757ac 0%, #2f5fd0 45%, #6a4ce2 100%); }
 .cartao-feito { background: linear-gradient(135deg, #047857 0%, #0f766e 100%); }
-.cartao-agora, .cartao-feito { box-shadow: 0 10px 30px -12px rgba(56, 189, 248, .45); }
+.cartao-agora { box-shadow: 0 18px 36px -18px rgba(106, 76, 226, .9); }
+.cartao-feito { box-shadow: 0 18px 36px -18px rgba(4, 120, 87, .8); }
 .brilho::after {
   content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px;
   border-radius: 9999px; background: rgba(255, 255, 255, .10); pointer-events: none;
@@ -34,11 +50,21 @@
 
 /* ---------- graficos ----------
    O trilho (o que falta) e neutro e recua; a cor forte fica so no dado. */
-.trilho { stroke: #1e293b; }
+.trilho { stroke: #232c44; }
 .anel { transition: stroke-dasharray .5s ease; }
-.meta-item:target { outline: 2px solid #38bdf8; outline-offset: 2px; }
+/* o anel do dia e o "feito" do grafico da semana usam o mesmo azul */
+.anel-dia { stroke: #519ced; }
+.meta-item:target { outline: 2px solid #519ced; outline-offset: 2px; }
 .sem-barra::-webkit-scrollbar { display: none; }
 .sem-barra { scrollbar-width: none; }
+
+/* ---------- trilha em linha do tempo ---------- */
+.etapa > summary::-webkit-details-marker { display: none; }
+/* a bolinha da etapa em que voce esta ganha um halo */
+.no-atual { box-shadow: 0 0 0 5px rgba(81, 156, 237, .2); }
+/* as disciplinas paralelas ficam em duas colunas; a que for aberta ocupa a
+   linha inteira, senao a lista de assuntos fica espremida em meia tela */
+.paralelas > details[open] { grid-column: 1 / -1; }
 
 /* ===================== TEMA CLARO =====================
    O app foi escrito inteiro com a paleta slate escura cravada nas classes
@@ -117,3 +143,5 @@ html[data-tema="claro"] [class*="bg-sky-950"] { background-color: #f8fafc !impor
 
 html[data-tema="claro"] .nav-ativo { color: #0f172a; }
 html[data-tema="claro"] .trilho { stroke: #e2e8f0; }
+html[data-tema="claro"] .anel-dia { stroke: #2370cd; }
+html[data-tema="claro"] .no-atual { box-shadow: 0 0 0 5px rgba(27, 100, 190, .16); }

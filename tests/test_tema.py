@@ -100,3 +100,34 @@ def test_o_botao_de_tema_aparece_em_todas_as_telas(cliente):
         r = cliente.get(rota)
         assert r.status_code == 200, rota
         assert "alternarTema()" in r.text, f"{rota} ficou sem o alternador de tema"
+
+
+# ------------------------------------------------------------ fonte e cores
+def test_a_fonte_vai_junto_com_o_app_e_nao_depende_de_servidor_de_fora(cliente):
+    """Fonte pedida a um servidor de terceiro e uma requisicao a mais a cada
+    tela, falha em rede ruim e avisa esse servidor de cada acesso. O arquivo
+    mora em app/static, que o Dockerfile ja copia."""
+    pasta = Path(BASE_DIR) / "app" / "static" / "fonts"
+    arquivo = pasta / "plus-jakarta-sans-latin.woff2"
+    assert arquivo.read_bytes()[:4] == b"wOF2", "nao e um arquivo WOFF2"
+    assert "SIL OPEN FONT LICENSE" in (pasta / "OFL.txt").read_text(encoding="utf-8"), (
+        "a licenca da fonte exige que o texto dela acompanhe o arquivo"
+    )
+    assert 'url("/static/fonts/plus-jakarta-sans-latin.woff2")' in CSS
+
+    resposta = cliente.get("/static/fonts/plus-jakarta-sans-latin.woff2")
+    assert resposta.status_code == 200 and resposta.content[:4] == b"wOF2"
+
+    html = cliente.get("/").text
+    assert 'href="/static/fonts/plus-jakarta-sans-latin.woff2"' in html, "falta o preload"
+    for servidor in ("fonts.googleapis.com", "fonts.gstatic.com"):
+        assert servidor not in html and servidor not in CSS
+
+
+def test_cor_propria_do_redesenho_tem_versao_clara():
+    """As classes proprias (fora do Tailwind) nao entram no remapeamento
+    automatico: cada uma precisa da sua regra no tema claro."""
+    for classe in (".trilho", ".anel-dia", ".no-atual"):
+        assert classe in CSS[:CSS.index("TEMA CLARO")], f"{classe} sumiu do tema escuro"
+        assert f'html[data-tema="claro"] {classe}' in CLARO, f"{classe} sem versao clara"
+

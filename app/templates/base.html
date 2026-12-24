@@ -10,13 +10,30 @@
   <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
   <!-- use-credentials: o app fica atras de HTTP Basic quando exposto pelo tunel -->
   <link rel="manifest" href="/static/manifest.webmanifest" crossorigin="use-credentials">
-  <meta name="theme-color" content="#0b1220">
+  <meta name="theme-color" content="#0a0f1e">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Tutory-Flow">
+  {# A fonte vai junto com o app (app/static/fonts), sem pedir nada a
+     servidor de terceiro. O preload evita o texto trocar de fonte depois
+     de a tela ja estar pintada. #}
+  <link rel="preload" href="/static/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
-    tailwind.config = { darkMode: 'class' };
+    // Identidade visual em um lugar so: a fonte e os tons de fundo (slate,
+    // puxado para o azul-marinho) e de destaque (sky, um azul mais firme).
+    // As classes dos templates nao mudam; o tema claro continua sendo o
+    // remapeamento de app/static/style.css.
+    tailwind.config = {
+      darkMode: 'class',
+      theme: { extend: {
+        fontFamily: { sans: ['"Plus Jakarta Sans"', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'] },
+        colors: {
+          slate: { 950: '#0a0f1e', 900: '#141b2d', 800: '#232c44', 700: '#334063' },
+          sky: { 400: '#519ced', 500: '#338ced', 600: '#2370cd', 700: '#1b64be' },
+        },
+      } },
+    };
   </script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"></script>
@@ -55,11 +72,13 @@
          No celular a barra ocupa a segunda linha inteira (w-full), com o
          botao de tema na primeira, ao lado da marca: sao cinco itens, e com
          o botao na mesma linha o "Mais" caia para uma terceira. #}
+      {# Agenda aparece aqui tambem no celular: ela cedeu o lugar na barra de
+         baixo para Estudo. #}
       <nav class="order-3 flex w-full min-w-0 flex-wrap items-center gap-x-3 gap-y-1 text-[13px] text-slate-400 sm:w-auto sm:gap-x-4 sm:text-sm">
         <a href="/" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/' }}">Hoje</a>
         <a href="/trilha" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/trilha' }}">Trilha</a>
-        <a href="/agenda" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/agenda' }}">Agenda</a>
-        <a href="/estudo" class="hover:text-sky-400 {{ 'nav-ativo' if caminho.startswith('/estudo') }}">Estudo</a>
+        <a href="/agenda" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/agenda' }}">Agenda</a>
+        <a href="/estudo" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho.startswith('/estudo') }}">Estudo</a>
         <a href="/cobertura" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/cobertura' }}">Cobertura</a>
         <a href="/erros" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/erros' }}">Erros</a>
         <a href="/desempenho" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/desempenho' }}">Desempenho</a>
@@ -93,20 +112,23 @@
   </main>
 
   {# Barra de baixo, so no celular: as cinco telas do dia a dia. E link puro,
-     sem JavaScript — se o CDN cair, a navegacao continua inteira. #}
+     sem JavaScript — se o CDN cair, a navegacao continua inteira. Estudo mora
+     aqui (e o que se abre toda hora); Agenda subiu para a barra de cima. #}
   <nav class="barra-baixo fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-900/80 backdrop-blur sm:hidden"
        aria-label="Navegacao principal">
     <div class="mx-auto flex max-w-md">
       {% for destino, rotulo, desenho in [
         ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
         ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
-        ('/agenda', 'Agenda', 'M4 6.5h16V20H4zM4 10.5h16M8 3.5v4M16 3.5v4'),
+        ('/estudo', 'Estudo', 'M5 5.5a2 2 0 0 1 2-2h12v15H7a2 2 0 0 0-2 2zM5 20.5v-15'),
         ('/erros', 'Erros', 'M6 3.5h12v17H6zM9.5 9.5l5 5M14.5 9.5l-5 5'),
         ('/concursos', 'Concursos', 'M5 21V4M5 4.5h12l-2.5 4 2.5 4H5')] %}
+      {# as telas de estudo (/estudo/<assunto>) tambem acendem a aba Estudo #}
+      {% set ativa = caminho == destino or (destino == '/estudo' and caminho.startswith('/estudo/')) %}
       <a href="{{ destino }}"
-         class="flex flex-1 flex-col items-center gap-0.5 px-1 pb-1.5 pt-2 text-[11px]
-                {{ 'aba-ativa text-sky-400' if caminho == destino else 'text-slate-400' }}"
-         {% if caminho == destino %}aria-current="page"{% endif %}>
+         class="flex flex-1 flex-col items-center gap-0.5 px-1 pb-1.5 pt-2 text-[11px] font-semibold
+                {{ 'aba-ativa text-sky-400' if ativa else 'text-slate-400' }}"
+         {% if ativa %}aria-current="page"{% endif %}>
         <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor"
              stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="{{ desenho }}"/>

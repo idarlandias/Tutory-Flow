@@ -95,7 +95,6 @@ def hoje(
             "dias_para_prova": (plano.edital.data_prova - date.today()).days
             if plano.edital.data_prova
             else None,
-            "provas": concursos.painel(db),
             "semana": painel_hoje.semana(db, plano, semana_de(alvo), date.today()),
             "disciplinas": _andamento(db, plano),
             **_agora(db, plano, alvo, metas, atrasadas),
@@ -114,6 +113,10 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
         "agora": painel_hoje.estudar_agora(db, metas, atrasadas),
         "atraso": painel_hoje.atraso(atrasadas, alvo),
         "cartoes_hoje": estudo.cartoes_para_hoje(db),
+        # a contagem das provas e a sequencia moram no cartao do anel, que o
+        # HTMX recarrega a cada meta concluida
+        "contagem": painel_hoje.contagem(concursos.painel(db)),
+        "sequencia": stats.sequencia(db, plano),
         "anel": {
             "minutos": total,
             "feito": feito,

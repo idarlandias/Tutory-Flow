@@ -24,7 +24,10 @@ SOLTOS = [
     "/concursos",
 ]
 # No celular, estas cinco moram na barra de baixo, ao alcance do polegar.
-BARRA_DE_BAIXO = ["/", "/trilha", "/agenda", "/erros", "/concursos"]
+# Estudo entrou no lugar da Agenda: resumo, flashcards e mini-simulado se abrem
+# varias vezes por dia; a agenda da semana, uma. A Agenda continua a um toque,
+# na barra de cima (teste abaixo).
+BARRA_DE_BAIXO = ["/", "/trilha", "/estudo", "/erros", "/concursos"]
 
 
 @pytest.fixture(scope="module")
@@ -88,3 +91,20 @@ def test_barra_de_baixo_do_celular_tem_as_telas_do_dia_a_dia(cliente):
     assert "x-on" not in bloco and "onclick" not in bloco
     # a tela atual vem marcada
     assert bloco.count('aria-current="page"') == 1
+
+
+def test_agenda_saiu_da_barra_de_baixo_mas_continua_visivel_no_celular(cliente):
+    """Quem sai da barra de baixo nao pode ficar escondido tambem na de cima
+    (hidden sm:inline), senao a tela some para quem esta no telefone."""
+    html = cliente.get("/").text
+    i = html.index('href="/agenda"')
+    link = html[html.rindex("<a", 0, i):html.index(">", i)]
+    assert "hidden" not in link, "a Agenda ficou inalcancavel no celular"
+
+
+def test_telas_de_estudo_acendem_a_aba_estudo(cliente):
+    html = cliente.get("/estudo").text
+    i = html.index('class="barra-baixo')
+    bloco = html[i:html.index("</nav>", i)]
+    marcada = bloco[:bloco.index('aria-current="page"')]
+    assert marcada.rindex('href="/estudo"') > marcada.rindex('href="/trilha"')
