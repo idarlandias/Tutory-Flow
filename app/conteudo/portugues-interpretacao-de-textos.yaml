@@ -1,0 +1,329 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Os tres textos de apoio e as questoes sao originais, escritos para este app.
+# A `base` de cada questao aponta o trecho do texto que sustenta o gabarito.
+chave: portugues-interpretacao-de-textos
+assunto: "Compreensao e interpretacao de textos"
+rotulo: "Português"
+fonte:
+  nome: "Textos e questões originais, escritos para este app. A base de cada questão é o trecho do próprio texto."
+  url: ""
+  conferido_em: "2026-12-24"
+
+textos:
+  t1: >
+    A faixa de pedestres é um acordo pintado no chão. De um lado, quem dirige
+    promete parar; do outro, quem caminha promete atravessar ali, e não em
+    qualquer ponto da rua. O acordo falha quando um dos dois deixa de acreditar
+    no outro. O pedestre que já foi ignorado dez vezes passa a correr entre os
+    carros. O motorista que vê gente atravessando fora da faixa conclui que ela
+    não serve para nada. Fiscalizar ajuda, mas não basta: nenhuma multa ensina
+    tanto quanto o exemplo repetido de um carro que para.
+  t2: >
+    Seu Raimundo dirigiu ônibus por trinta anos sem nunca se envolver em um
+    acidente. Quando lhe perguntavam o segredo, respondia que não tinha pressa
+    de chegar, tinha pressa de ver. Olhava a calçada antes de olhar o semáforo.
+    Dizia que o sinal avisa o que o carro pode fazer, mas é a calçada que avisa
+    o que vai acontecer. Os colegas mais novos riam da frase. Alguns deixaram
+    de rir depois da primeira freada brusca.
+  t3: >
+    AVISO AOS MORADORES. A partir de segunda-feira, a Rua das Flores terá
+    sentido único, da praça em direção à avenida. A mudança vale para carros,
+    motos e bicicletas. O estacionamento continua permitido apenas do lado
+    direito. Nos primeiros quinze dias, agentes de trânsito ficarão no local
+    para orientar os condutores; nesse período, ninguém será multado por entrar
+    na contramão. Depois disso, a fiscalização será normal.
+
+resumo:
+  - titulo: "Compreender e interpretar não são a mesma coisa"
+    pontos:
+      - texto: "Compreender é achar o que está escrito. A resposta está no texto, com outras palavras. O enunciado costuma dizer: segundo o texto, de acordo com o autor."
+      - texto: "Interpretar é concluir a partir do que está escrito. A resposta não está pronta, mas o texto precisa sustentá-la. O enunciado costuma dizer: infere-se, depreende-se, conclui-se."
+      - texto: "Nos dois casos, a resposta certa é a que o texto prova. Opinião sua ou conhecimento de fora não contam."
+
+  - titulo: "Passo a passo para resolver"
+    pontos:
+      - texto: "Leia primeiro o enunciado da questão. Assim você já lê o texto sabendo o que procurar."
+      - texto: "Ache o tema (de que o texto fala) e a ideia central (o que ele afirma sobre o tema). Ela costuma aparecer no começo ou no fim."
+      - texto: "Marque os conectivos. Eles mostram para onde o raciocínio vai."
+      - texto: "Para cada alternativa, volte ao texto e ache a frase que a confirma. Se não achar, desconfie."
+
+  - titulo: "Os erros que as alternativas erradas escondem"
+    pontos:
+      - texto: "Extrapolação: a alternativa vai além do que o texto diz. O texto fala de uma freada brusca e a alternativa fala de acidente."
+      - texto: "Redução: a alternativa pega só uma parte e trata como se fosse o todo."
+      - texto: "Contradição: a alternativa diz o contrário do texto, muitas vezes trocando uma única palavra."
+      - texto: "Palavras fortes pedem cuidado: sempre, nunca, todos, nenhum, apenas, somente. Só marque se o texto também for categórico."
+
+  - titulo: "Conectivos e o sentido que carregam"
+    pontos:
+      - texto: "Mas, porém, contudo, entretanto: oposição ou ressalva. O que vem depois pesa mais."
+      - texto: "Porque, pois, já que: causa ou explicação."
+      - texto: "Portanto, logo, por isso: conclusão."
+      - texto: "Embora, ainda que, apesar de: concessão. Admite um fato, mas ele não impede o outro."
+      - texto: "Se, caso, desde que: condição."
+
+  - titulo: "Sentido das palavras e retomadas"
+    pontos:
+      - texto: "Sentido literal (denotação) é o do dicionário. Sentido figurado (conotação) é o que a palavra ganha no contexto, como em acordo pintado no chão."
+      - texto: "Pronomes e expressões como isso, esse, nesse período e depois disso retomam algo que já foi dito. Para saber o que retomam, olhe a frase anterior."
+
+  - titulo: "Tipos de texto"
+    pontos:
+      - texto: "Narrativo: conta fatos, com personagens e passagem de tempo."
+      - texto: "Descritivo: mostra como algo ou alguém é."
+      - texto: "Dissertativo: expõe um assunto ou defende uma opinião com argumentos."
+      - texto: "Injuntivo ou instrucional: orienta o leitor sobre o que fazer, como avisos, regras e manuais."
+
+flashcards:
+  - id: c01
+    frente: "Qual é a diferença entre compreender e interpretar um texto?"
+    verso: "Compreender é achar o que está escrito. Interpretar é concluir a partir do que está escrito."
+    base: "Compreensão e interpretação"
+  - id: c02
+    frente: "O que é extrapolação em uma alternativa?"
+    verso: "É afirmar mais do que o texto diz."
+    base: "Erros de leitura"
+  - id: c03
+    frente: "O que é redução em uma alternativa?"
+    verso: "É tomar uma parte do texto como se fosse a ideia toda."
+    base: "Erros de leitura"
+  - id: c04
+    frente: "O que é contradição em uma alternativa?"
+    verso: "É dizer o oposto do que o texto afirma."
+    base: "Erros de leitura"
+  - id: c05
+    frente: "Que sentido têm mas, porém, contudo e entretanto?"
+    verso: "Oposição ou ressalva."
+    base: "Conectivos"
+  - id: c06
+    frente: "Que sentido têm portanto, logo e por isso?"
+    verso: "Conclusão."
+    base: "Conectivos"
+  - id: c07
+    frente: "Que sentido têm embora, ainda que e apesar de?"
+    verso: "Concessão: admitem um fato que não impede o outro."
+    base: "Conectivos"
+  - id: c08
+    frente: "Que sentido têm porque, pois e já que?"
+    verso: "Causa ou explicação."
+    base: "Conectivos"
+  - id: c09
+    frente: "O que é sentido figurado (conotação)?"
+    verso: "É o sentido que a palavra ganha no contexto, diferente do sentido do dicionário."
+    base: "Denotação e conotação"
+  - id: c10
+    frente: "O que é a ideia central de um texto?"
+    verso: "É o que o texto afirma sobre o tema. Costuma aparecer no começo ou no fim."
+    base: "Tema e ideia central"
+  - id: c11
+    frente: "Quais palavras em uma alternativa pedem cuidado redobrado?"
+    verso: "As categóricas: sempre, nunca, todos, nenhum, apenas, somente."
+    base: "Erros de leitura"
+  - id: c12
+    frente: "O que marca um texto narrativo?"
+    verso: "Fatos contados, personagens e passagem de tempo."
+    base: "Tipos de texto"
+  - id: c13
+    frente: "O que marca um texto injuntivo ou instrucional?"
+    verso: "Orienta o leitor sobre o que fazer: avisos, regras e manuais."
+    base: "Tipos de texto"
+  - id: c14
+    frente: "Como descobrir o que uma expressão como depois disso retoma?"
+    verso: "Olhando a frase anterior: ela retoma algo que já foi dito."
+    base: "Coesão: retomada"
+
+questoes:
+  - id: q01
+    texto: t1
+    enunciado: "Qual é a ideia central do texto?"
+    alternativas:
+      - "A fiscalização é a única forma de fazer a faixa de pedestres funcionar."
+      - "Os pedestres são os principais culpados pelo desrespeito à faixa."
+      - "A faixa de pedestres só funciona quando motoristas e pedestres confiam uns nos outros."
+      - "A faixa de pedestres deveria ser substituída por outro tipo de travessia."
+      - "Os motoristas param na faixa apenas quando há multa."
+    correta: C
+    base: "Texto 1: O acordo falha quando um dos dois deixa de acreditar no outro."
+    explicacao: "O texto trata a faixa como um acordo entre quem dirige e quem caminha, e diz que ele falha quando um deixa de acreditar no outro. As demais alternativas culpam um lado só ou exageram o papel da multa."
+
+  - id: q02
+    texto: t1
+    enunciado: "Segundo o texto, por que o pedestre passa a correr entre os carros?"
+    alternativas:
+      - "Porque já foi ignorado muitas vezes na faixa."
+      - "Porque não conhece as regras de trânsito."
+      - "Porque a faixa fica longe do seu caminho."
+      - "Porque sabe que não será multado."
+      - "Porque os carros andam devagar."
+    correta: A
+    base: "Texto 1: O pedestre que já foi ignorado dez vezes passa a correr entre os carros."
+    explicacao: "É compreensão: a causa está escrita. O pedestre muda de atitude depois de ser ignorado várias vezes."
+
+  - id: q03
+    texto: t1
+    enunciado: "Na expressão acordo pintado no chão, a palavra acordo foi usada:"
+    alternativas:
+      - "Em sentido literal, porque existe um contrato assinado entre as partes."
+      - "Em sentido literal, porque a faixa é pintada no chão."
+      - "Em sentido figurado, para dizer que a faixa é um enfeite."
+      - "Em sentido figurado, para indicar um compromisso entre motoristas e pedestres."
+      - "Em sentido figurado, para criticar a qualidade da pintura."
+    correta: D
+    base: "Texto 1: quem dirige promete parar; do outro, quem caminha promete atravessar ali."
+    explicacao: "Não há contrato de verdade. A palavra ganha sentido figurado: a faixa representa um compromisso, com uma promessa de cada lado."
+
+  - id: q04
+    texto: t1
+    enunciado: "Qual é a opinião do autor sobre a fiscalização?"
+    alternativas:
+      - "É inútil e deveria acabar."
+      - "É útil, mas sozinha não resolve."
+      - "É a melhor forma de ensinar."
+      - "É injusta com os motoristas."
+      - "É mais importante que o exemplo."
+    correta: B
+    base: "Texto 1: Fiscalizar ajuda, mas não basta."
+    explicacao: "O autor reconhece que fiscalizar ajuda e, em seguida, faz a ressalva: não basta. Dizer que é inútil ou que é a melhor forma contradiz o texto."
+
+  - id: q05
+    texto: t1
+    enunciado: "No trecho Fiscalizar ajuda, mas não basta, a palavra mas indica:"
+    alternativas:
+      - "Causa."
+      - "Conclusão."
+      - "Condição."
+      - "Tempo."
+      - "Oposição ou ressalva."
+    correta: E
+    base: "Conectivo adversativo: mas"
+    explicacao: "Mas liga duas ideias que se opõem: ajuda de um lado, não basta do outro."
+
+  - id: q06
+    texto: t2
+    enunciado: "Quando diz que tinha pressa de ver, Seu Raimundo quer dizer que:"
+    alternativas:
+      - "Queria terminar logo a viagem."
+      - "Dirigia em alta velocidade."
+      - "Procurava observar com atenção o que acontecia ao redor."
+      - "Enxergava mal e precisava se esforçar."
+      - "Preferia olhar o semáforo a olhar a calçada."
+    correta: C
+    base: "Texto 2: Olhava a calçada antes de olhar o semáforo."
+    explicacao: "A frase opõe pressa de chegar a pressa de ver. A sequência mostra o sentido: ele observava a calçada antes de tudo."
+
+  - id: q07
+    texto: t2
+    enunciado: "Do trecho Alguns deixaram de rir depois da primeira freada brusca, infere-se que esses colegas:"
+    alternativas:
+      - "Passaram por um susto que mostrou que Seu Raimundo tinha razão."
+      - "Sofreram um acidente grave."
+      - "Foram demitidos da empresa."
+      - "Brigaram com Seu Raimundo."
+      - "Nunca mais dirigiram ônibus."
+    correta: A
+    base: "Texto 2: Alguns deixaram de rir depois da primeira freada brusca."
+    explicacao: "É interpretação: a freada brusca fez os colegas levarem a frase a sério. Falar em acidente, demissão ou briga é extrapolar, porque o texto não diz isso."
+
+  - id: q08
+    texto: t2
+    enunciado: "Para Seu Raimundo, olhar a calçada serve para:"
+    alternativas:
+      - "Saber o que o carro pode fazer."
+      - "Conferir se o semáforo está funcionando."
+      - "Cumprimentar os passageiros."
+      - "Antecipar o que está para acontecer."
+      - "Achar lugar para estacionar."
+    correta: D
+    base: "Texto 2: é a calçada que avisa o que vai acontecer."
+    explicacao: "O texto separa as duas coisas: o sinal avisa o que o carro pode fazer; a calçada avisa o que vai acontecer."
+
+  - id: q09
+    texto: t2
+    enunciado: "O texto é predominantemente:"
+    alternativas:
+      - "Injuntivo, porque dá ordens ao leitor."
+      - "Narrativo, porque conta fatos da vida de um personagem ao longo do tempo."
+      - "Descritivo, porque detalha a aparência de um ônibus."
+      - "Dissertativo, porque defende uma tese com dados."
+      - "Instrucional, porque ensina a dirigir."
+    correta: B
+    base: "Tipo de texto: narrativo"
+    explicacao: "Há personagem (Seu Raimundo), fatos e passagem de tempo (trinta anos, depois da primeira freada). Isso marca a narração."
+
+  - id: q10
+    texto: t2
+    enunciado: "Qual afirmação pode ser feita com base no texto?"
+    alternativas:
+      - "Seu Raimundo nunca levou uma multa."
+      - "Os colegas mais novos sofreram acidentes."
+      - "Seu Raimundo desrespeitava o semáforo."
+      - "Todos os colegas passaram a concordar com ele."
+      - "Seu Raimundo trabalhou trinta anos como motorista de ônibus sem se envolver em acidente."
+    correta: E
+    base: "Texto 2: dirigiu ônibus por trinta anos sem nunca se envolver em um acidente."
+    explicacao: "Só a alternativa E está escrita no texto. Multa e acidente dos colegas são extrapolações. O texto fala em alguns colegas, não em todos."
+
+  - id: q11
+    texto: t3
+    enunciado: "Qual é a finalidade principal do texto?"
+    alternativas:
+      - "Informar os moradores sobre uma mudança no trânsito e orientar como agir."
+      - "Convencer os moradores a apoiar a mudança."
+      - "Contar a história da Rua das Flores."
+      - "Criticar os condutores que entram na contramão."
+      - "Descrever a paisagem do bairro."
+    correta: A
+    base: "Texto 3: A partir de segunda-feira, a Rua das Flores terá sentido único."
+    explicacao: "É um aviso: comunica a mudança, diz a quem vale e explica o que acontece em cada período. Não há argumento para convencer nem história."
+
+  - id: q12
+    texto: t3
+    enunciado: "Segundo o texto, o condutor que entrar na contramão na primeira semana da mudança:"
+    alternativas:
+      - "Será multado normalmente."
+      - "Terá o veículo removido."
+      - "Será orientado, sem multa."
+      - "Receberá advertência por escrito."
+      - "Perderá o direito de estacionar na rua."
+    correta: C
+    base: "Texto 3: nesse período, ninguém será multado por entrar na contramão."
+    explicacao: "A primeira semana está dentro dos primeiros quinze dias. Nesse período, os agentes orientam e ninguém é multado por isso."
+
+  - id: q13
+    texto: t3
+    enunciado: "A expressão Depois disso retoma:"
+    alternativas:
+      - "A segunda-feira em que a mudança começa."
+      - "A regra do estacionamento."
+      - "A chegada dos agentes de trânsito."
+      - "Os primeiros quinze dias."
+      - "A multa por contramão."
+    correta: D
+    base: "Texto 3: Nos primeiros quinze dias [...] Depois disso, a fiscalização será normal."
+    explicacao: "Disso retoma o período citado na frase anterior. Passados os quinze dias, a fiscalização volta ao normal."
+
+  - id: q14
+    texto: t3
+    enunciado: "De acordo com o texto, o que acontece com o estacionamento na Rua das Flores?"
+    alternativas:
+      - "Passa a ser proibido dos dois lados."
+      - "Segue como estava: permitido só do lado direito."
+      - "Passa a ser permitido dos dois lados."
+      - "Fica suspenso nos primeiros quinze dias."
+      - "Passa a ser permitido só do lado esquerdo."
+    correta: B
+    base: "Texto 3: O estacionamento continua permitido apenas do lado direito."
+    explicacao: "O verbo continua mostra que a regra não muda. As outras alternativas contradizem o texto."
+
+  - id: q15
+    texto: t3
+    enunciado: "Com a mudança, um ciclista que seguir da avenida em direção à praça pela Rua das Flores estará:"
+    alternativas:
+      - "No sentido correto, porque a regra não vale para bicicletas."
+      - "No sentido correto, porque a rua continua com dois sentidos."
+      - "Liberado, porque bicicleta não é fiscalizada."
+      - "No sentido correto, porque o sentido é da avenida para a praça."
+      - "Na contramão, porque o sentido único é da praça para a avenida e vale também para bicicletas."
+    correta: E
+    base: "Texto 3: sentido único, da praça em direção à avenida. A mudança vale para carros, motos e bicicletas."
+    explicacao: "O sentido passa a ser da praça para a avenida, e o texto diz que a regra vale para bicicletas. Quem vai da avenida para a praça está na contramão."

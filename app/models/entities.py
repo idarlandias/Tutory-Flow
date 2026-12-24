@@ -61,6 +61,9 @@ class Edital(Base):
         cascade="all, delete-orphan",
         order_by="EventoCronograma.inicio, EventoCronograma.item",
     )
+    ficha: Mapped[FichaConcurso | None] = relationship(
+        back_populates="edital", cascade="all, delete-orphan", uselist=False
+    )
 
 
 class Disciplina(Base):
@@ -154,6 +157,9 @@ class Plano(Base):
     criado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
 
     edital: Mapped[Edital] = relationship()
+    opcoes: Mapped[OpcoesPlano | None] = relationship(
+        back_populates="plano", cascade="all, delete-orphan", uselist=False
+    )
     metas: Mapped[list[Meta]] = relationship(
         back_populates="plano", cascade="all, delete-orphan", order_by="Meta.data, Meta.ordem"
     )
@@ -284,7 +290,7 @@ class Registro(Base):
             return self.nome
         if self.tipo == TipoRegistro.SIMULADO:
             return f"Simulado de {self.data.strftime('%d/%m')}"
-        return f"Questoes de {self.data.strftime('%d/%m')}"
+        return f"Questões de {self.data.strftime('%d/%m')}"
 
 
 class RegistroItem(Base):
@@ -330,9 +336,9 @@ class MotivoErro(str, enum.Enum):
 CONSERTO_DO_MOTIVO = {
     MotivoErro.NAO_SABIA: "reler a teoria do assunto",
     MotivoErro.CONFUNDI: "montar quadro comparativo do que se parece",
-    MotivoErro.DESATENCAO: "ler a questao de novo antes de marcar",
-    MotivoErro.PEGADINHA: "guardar o padrao: a banca repete pegadinha",
-    MotivoErro.CHUTE: "assunto nao estudado — entra na fila, nao na revisao",
+    MotivoErro.DESATENCAO: "ler a questão de novo antes de marcar",
+    MotivoErro.PEGADINHA: "guardar o padrão: a banca repete pegadinha",
+    MotivoErro.CHUTE: "assunto não estudado — entra na fila, não na revisão",
 }
 
 
@@ -504,3 +510,148 @@ class CobrancaEnviada(Base):
     enviada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
     # guardado para depurar sem precisar abrir o Telegram
     resumo: Mapped[str] = mapped_column(String(400), default="")
+
+
+class FichaConcurso(Base):
+    """O que o concurso tem alem da materia: cargo, vagas, salario e regra.
+
+    E tabela nova de proposito. O app nao tem migracao: `create_all` cria
+    tabela que falta, mas nao acrescenta coluna em tabela que ja existe.
+    Colocar estes campos em `editais` exigiria ALTER manual no banco da
+    nuvem; uma tabela a parte nasce sozinha no proximo boot.
+
+    Nada aqui e progresso do usuario. Por isso a ficha e regravada a cada
+    importacao, mesmo quando o edital ja existe e nao e tocado.
+    """
+
+    __tablename__ = "fichas_concurso"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(
+        ForeignKey("editais.id", ondelete="CASCADE"), unique=True
+    )
+    # letra que marca a prova nas etiquetas da trilha: [J+T+G]
+    sigla: Mapped[str] = mapped_column(String(4), default="")
+    apelido: Mapped[str] = mapped_column(String(60), default="")
+    cargo: Mapped[str] = mapped_column(String(120), default="")
+    orgao: Mapped[str] = mapped_column(String(120), default="")
+    cor: Mapped[str] = mapped_column(String(16), default="#6366f1")
+    horario: Mapped[str] = mapped_column(String(60), default="")
+    duracao_min: Mapped[int] = mapped_column(Integer, default=0)
+    alternativas: Mapped[int] = mapped_column(Integer, default=0)
+    # zero quer dizer "o edital nao diz" — a tela omite em vez de mostrar 0
+    vagas: Mapped[int] = mapped_column(Integer, default=0)
+    cadastro_reserva: Mapped[int] = mapped_column(Integer, default=0)
+    salario: Mapped[float] = mapped_column(Float, default=0.0)
+    taxa: Mapped[float] = mapped_column(Float, default=0.0)
+    inscricao_ate: Mapped[date | None] = mapped_column(Date, nullable=True)
+    # fracao minima dos pontos em CADA disciplina (0.5 = 50%). Zero = sem regra.
+    minimo_disciplina: Mapped[float] = mapped_column(Float, default=0.0)
+    regra: Mapped[str] = mapped_column(Text, default="")
+    # estrutura OFICIAL da prova, em JSON: [{nome, questoes, pontos, minimo}].
+    # Separada das disciplinas porque a divisao em disciplinas do seed pode
+    # ser estimativa (Jaguaribe), e a tela de concursos so mostra o oficial.
+    estrutura_json: Mapped[str] = mapped_column(Text, default="[]")
+
+    edital: Mapped[Edital] = relationship(back_populates="ficha")
+
+    @property
+    def estrutura(self) -> list[dict]:
+        import json
+
+        try:
+            dados = json.loads(self.estrutura_json or "[]")
+        except ValueError:
+            return []
+        return dados if isinstance(dados, list) else []
+
+
+class OpcoesPlano(Base):
+    """Escolhas feitas ao criar o plano que precisam valer depois.
+
+    Tabela a parte pelo mesmo motivo da ficha do concurso: sem migracao,
+    coluna nova em `planos` pediria ALTER manual no banco da nuvem. Plano
+    antigo nao tem linha aqui e segue com o comportamento de sempre.
+    """
+
+    __tablename__ = "opcoes_plano"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(
+        ForeignKey("planos.id", ondelete="CASCADE"), unique=True
+    )
+    ordem: Mapped[str] = mapped_column(String(12), default="rodizio")
+    minimo_semanal: Mapped[bool] = mapped_column(Boolean, default=False)
+    # "completa" = tres revisoes por bloco; "enxuta" = tres por assunto
+    revisao: Mapped[str] = mapped_column(String(12), default="completa")
+
+    plano: Mapped[Plano] = relationship(back_populates="opcoes")
+
+
+class CartaoEstudo(Base):
+    """Onde cada flashcard esta na repeticao espacada.
+
+    O cartao em si (frente, verso, base legal) mora em app/conteudo/*.yaml e
+    vai junto com o codigo; aqui fica so o que e do usuario. A chave e
+    "<conteudo>/<id do cartao>". Cartao que nunca foi visto nao tem linha.
+    """
+
+    __tablename__ = "cartoes_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    chave: Mapped[str] = mapped_column(String(120), unique=True, index=True)
+    # 0 = errou por ultimo (volta hoje); 1 a 5 = caixas com intervalo crescente
+    caixa: Mapped[int] = mapped_column(Integer, default=0)
+    proxima: Mapped[date] = mapped_column(Date, default=date.today, index=True)
+    vistas: Mapped[int] = mapped_column(Integer, default=0)
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    ultima_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+
+class ProvaEstudo(Base):
+    """Uma tentativa de mini-simulado (10 questoes de um assunto)."""
+
+    __tablename__ = "provas_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    tipo: Mapped[str] = mapped_column(String(12), default="mini")
+    conteudo_chave: Mapped[str] = mapped_column(String(80), index=True)
+    # meta de exercicio de onde a prova foi aberta, para oferecer concluir a
+    # meta com o resultado. Sem chave estrangeira: a prova sobrevive a meta.
+    meta_id: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    criada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+    concluida_em: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    total: Mapped[int] = mapped_column(Integer, default=0)
+
+    respostas: Mapped[list[RespostaEstudo]] = relationship(
+        back_populates="prova", cascade="all, delete-orphan", order_by="RespostaEstudo.ordem"
+    )
+
+    @property
+    def taxa(self) -> float:
+        return self.acertos / self.total if self.total else 0.0
+
+    @property
+    def minutos(self) -> int:
+        fim = self.concluida_em or datetime.now()
+        return max(1, round((fim - self.criada_em).total_seconds() / 60))
+
+
+class RespostaEstudo(Base):
+    """Uma questao dentro de uma prova: a ordem sorteada e o que foi marcado."""
+
+    __tablename__ = "respostas_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    prova_id: Mapped[int] = mapped_column(ForeignKey("provas_estudo.id", ondelete="CASCADE"))
+    ordem: Mapped[int] = mapped_column(Integer)
+    questao_chave: Mapped[str] = mapped_column(String(120))
+    # ordem das alternativas nesta tentativa: "CAEBD" quer dizer que a 1a
+    # mostrada e a C do arquivo. Embaralhar evita decorar a posicao.
+    embaralho: Mapped[str] = mapped_column(String(5), default="ABCDE")
+    # letra ORIGINAL (do arquivo) da alternativa marcada; vazio = em branco
+    marcada: Mapped[str] = mapped_column(String(1), default="")
+    correta: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+
+    prova: Mapped[ProvaEstudo] = relationship(back_populates="respostas")

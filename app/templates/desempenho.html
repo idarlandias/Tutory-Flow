@@ -15,7 +15,7 @@
        ('+/- ' ~ resumo.projecao_margem ~ ' pts · minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos) if resumo.questoes else ('precisa de ' ~ resumo.minimo_questoes ~ ' questoes por disciplina')),
       ('Pendencias', resumo.pendentes, resumo.atrasadas ~ ' atrasadas')] %}
   <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-    <p class="text-xs uppercase tracking-wide text-slate-500">{{ rotulo }}</p>
+    <p class="text-xs uppercase tracking-wide text-slate-500">{{ rotulo|pt }}</p>
     <p class="mt-1 text-2xl font-semibold">{{ valor }}</p>
     <p class="text-xs text-slate-500">{{ extra }}</p>
   </div>
@@ -33,7 +33,9 @@
   </div>
 </div>
 
-<div class="grid gap-4 lg:grid-cols-3">
+{# grid-cols-1: sem ele a coluna unica do celular cresce ate caber a tabela
+   inteira e a tela vaza para o lado, em vez de a tabela rolar dentro do cartao #}
+<div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
 <section class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-4 lg:col-span-2">
   <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Por disciplina</h2>
   <div class="overflow-x-auto">
@@ -53,7 +55,7 @@
         <tr class="border-t border-slate-800">
           <td class="py-2">
             <span class="mr-2 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
-            {{ d.nome }}
+            {{ d.nome|pt }}
           </td>
           <td class="text-center text-slate-400">{{ d.peso }}</td>
           <td class="text-center text-slate-400">{{ d.acertos }}/{{ d.questoes }}</td>
@@ -73,7 +75,7 @@
             <span class="text-slate-300">{{ d.pontos_projetados }}</span><span class="text-slate-600">/{{ d.pontos }}</span>
             <span class="block text-[10px] text-slate-500">+/- {{ d.margem }}</span>
             {% elif d.questoes %}
-            <span class="text-slate-600" title="Faltam {{ d.questoes_faltando }} questoes para a projecao ter base">
+            <span class="text-slate-600" title="Faltam {{ d.questoes_faltando }} questões para a projeção ter base">
               sem base
             </span>
             <span class="block text-[10px] text-slate-600">faltam {{ d.questoes_faltando }} q</span>
@@ -92,13 +94,17 @@
   <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Assuntos mais fracos</h2>
   <ul class="space-y-1 text-sm">
     {% for a in piores %}
+    {# duas linhas: com a disciplina ao lado do assunto (e sem poder encolher),
+       um nome comprido de disciplina empurrava a tela do celular para o lado #}
     <li class="flex gap-2">
       <span class="text-amber-400 w-12 shrink-0">{{ a.taxa | pct }}</span>
-      <span class="truncate">{{ a.assunto }}</span>
-      <span class="ml-auto shrink-0 text-xs text-slate-500">{{ a.disciplina }} · {{ a.acertos }}/{{ a.questoes }}</span>
+      <span class="min-w-0 flex-1">
+        <span class="block truncate">{{ a.assunto|pt }}</span>
+        <span class="block truncate text-xs text-slate-500">{{ a.disciplina|pt }} · {{ a.acertos }}/{{ a.questoes }}</span>
+      </span>
     </li>
     {% else %}
-    <li class="text-slate-500">Nenhuma questao registrada ainda.</li>
+    <li class="text-slate-500">Nenhuma questão registrada ainda.</li>
     {% endfor %}
   </ul>
 </section>

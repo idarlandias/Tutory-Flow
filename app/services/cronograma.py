@@ -39,7 +39,7 @@ def _frase(evento: EventoCronograma, situacao: str, dias: int) -> str:
     if situacao == "aberto":
         if evento.janela:
             if dias == 0:
-                return "ULTIMO DIA"
+                return "ÚLTIMO DIA"
             return f"aberto — fecha em {dias} dia{'s' if dias != 1 else ''}"
         return "e hoje"
     if dias == 0:

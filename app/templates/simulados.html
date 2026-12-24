@@ -4,11 +4,11 @@
 {% block largura_header %}max-w-7xl{% endblock %}
 
 {% block conteudo %}
-<h1 class="mb-1 text-xl font-semibold">Simulados e questoes</h1>
+<h1 class="mb-1 text-xl font-semibold">Simulados e questões</h1>
 <p class="mb-5 max-w-3xl text-sm text-slate-400">
-  Tudo que voce resolve fora das metas entra aqui — e conta no painel de desempenho
+  Tudo que você resolve fora das metas entra aqui — e conta no painel de desempenho
   junto com o resto. Simulado completo mede o que mais se parece com a prova;
-  a lista avulsa serve para as questoes soltas do Radar.
+  a lista avulsa serve para as questões soltas do Radar.
 </p>
 
 <div class="grid gap-5 lg:grid-cols-3">
@@ -22,14 +22,14 @@
         Lista avulsa
       </h2>
       <p class="mb-3 text-[11px] text-slate-500">
-        Resolveu questoes soltas de uma disciplina.
+        Resolveu questões soltas de uma disciplina.
       </p>
 
       <form method="post" action="/registros/avulso" class="space-y-2">
         <select name="disciplina_id" required
                 class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm">
           {% for d in disciplinas %}
-          <option value="{{ d.id }}">{{ d.nome }}</option>
+          <option value="{{ d.id }}">{{ d.nome|pt }}</option>
           {% endfor %}
         </select>
 
@@ -55,7 +55,7 @@
                class="w-full rounded bg-slate-800 px-2 py-1.5 text-sm text-slate-100">
 
         <button class="w-full rounded bg-sky-600 px-3 py-1.5 text-sm font-medium hover:bg-sky-500">
-          Registrar questoes
+          Registrar questões
         </button>
       </form>
     </section>
@@ -65,7 +65,7 @@
         Simulado completo
       </h2>
       <p class="mb-3 text-[11px] text-slate-500">
-        Preencha so as disciplinas que caíram — as vazias ficam de fora.
+        Preencha só as disciplinas que caíram — as vazias ficam de fora.
       </p>
 
       <form method="post" action="/registros/simulado" class="space-y-2">
@@ -84,9 +84,9 @@
         <div class="max-h-72 space-y-1 overflow-y-auto pr-1">
           {% for d in disciplinas %}
           <div class="flex items-center gap-2">
-            <span class="w-32 truncate text-xs" title="{{ d.nome }}">
+            <span class="w-32 truncate text-xs" title="{{ d.nome|pt }}">
               <span class="mr-1 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
-              {{ d.nome }}
+              {{ d.nome|pt }}
             </span>
             <input type="number" name="acertos_{{ d.id }}" min="0" placeholder="ac"
                    class="w-14 rounded bg-slate-800 px-1.5 py-1 text-xs text-slate-100 placeholder:text-slate-600">
@@ -109,12 +109,12 @@
     {% if simulados %}
     <section class="mb-4 rounded-xl border border-slate-800 bg-slate-900/60 p-4">
       <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
-        Evolucao nos simulados
+        Evolução nos simulados
       </h2>
       <div class="flex flex-wrap gap-3">
         {% for s in simulados[:6] | reverse %}
         <div class="min-w-[7rem] flex-1 rounded-lg border border-slate-800 p-2">
-          <p class="truncate text-[11px] text-slate-500" title="{{ s.rotulo }}">{{ s.rotulo }}</p>
+          <p class="truncate text-[11px] text-slate-500" title="{{ s.rotulo|pt }}">{{ s.rotulo|pt }}</p>
           <p class="text-lg font-semibold {% if s.taxa and s.taxa >= 0.6 %}text-emerald-400{% elif s.taxa %}text-amber-400{% endif %}">
             {{ s.taxa | pct }}
           </p>
@@ -134,7 +134,7 @@
 
     <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
       <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">
-        Historico
+        Histórico
       </h2>
 
       {% if registros %}
@@ -145,7 +145,7 @@
             <span class="rounded bg-slate-800 px-1.5 py-0.5 text-[10px] uppercase tracking-wide text-slate-400">
               {{ 'simulado' if r.tipo.value == 'simulado' else 'avulsa' }}
             </span>
-            <span class="font-medium">{{ r.rotulo }}</span>
+            <span class="font-medium">{{ r.rotulo|pt }}</span>
             <span class="text-xs text-slate-500">{{ r.data.strftime('%d/%m/%Y') }}</span>
             {% if r.minutos %}<span class="text-xs text-slate-500">· {{ r.minutos | hm }}</span>{% endif %}
 
@@ -164,7 +164,7 @@
             {% for i in r.itens %}
             <span class="text-xs">
               <span class="mr-1 inline-block h-1.5 w-1.5 rounded-full align-middle" style="background: {{ i.disciplina.cor }}"></span>
-              <span class="text-slate-400">{{ i.disciplina.nome }}</span>
+              <span class="text-slate-400">{{ i.disciplina.nome|pt }}</span>
               <span class="{% if i.taxa and i.taxa < 0.6 %}text-amber-400{% else %}text-slate-300{% endif %}">
                 {{ i.acertos }}/{{ i.total_questoes }}
               </span>

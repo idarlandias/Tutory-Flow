@@ -38,6 +38,7 @@ from app.models import (  # noqa: E402
     Edital,
     ItemChecklist,
     Meta,
+    OpcoesPlano,
     Plano,
     StatusMeta,
 )
@@ -234,7 +235,19 @@ def cmd_plano(args) -> int:
         db.refresh(plano)
 
         limite = date.fromisoformat(args.limite) if args.limite else None
-        metas, sobra = planner.gerar_plano(plano, limite=limite)
+        # Sem --revisao o plano sai como sempre saiu: revisoes completas e
+        # nenhum lugar guardado para elas no calendario.
+        if args.revisao:
+            plano.opcoes = OpcoesPlano(
+                ordem=args.ordem, minimo_semanal=not args.sem_minimo, revisao=args.revisao
+            )
+        metas, sobra = planner.gerar_plano(
+            plano,
+            limite=limite,
+            modo=args.ordem,
+            minimo_semanal=not args.sem_minimo,
+            revisao=args.revisao,
+        )
         for m in metas:
             db.add(m)
         db.commit()
@@ -352,6 +365,27 @@ def main(argv=None) -> int:
         help="minutos por dia: seg,ter,qua,qui,sex,sab,dom",
     )
     pp.add_argument("--sem-lei-seca", action="store_true")
+    pp.add_argument(
+        "--ordem",
+        choices=[planner.MODO_RODIZIO, planner.MODO_TRILHA],
+        default=planner.MODO_RODIZIO,
+        help="rodizio intercala pelo peso; trilha fecha uma disciplina antes da seguinte",
+    )
+    pp.add_argument(
+        "--revisao",
+        choices=[planner.REVISAO_COMPLETA, planner.REVISAO_ENXUTA],
+        default=None,
+        help=(
+            "completa = tres revisoes por bloco; enxuta = tres por assunto. Com esta "
+            "opcao o plano ja guarda no calendario o tempo das revisoes; sem ela, "
+            "enche todo dia so com materia nova (comportamento antigo)"
+        ),
+    )
+    pp.add_argument(
+        "--sem-minimo",
+        action="store_true",
+        help="na trilha, deixa as disciplinas paralelas para o fim em vez da cota semanal",
+    )
     pp.add_argument(
         "--forcar",
         action="store_true",

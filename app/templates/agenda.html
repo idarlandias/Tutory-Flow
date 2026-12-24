@@ -9,7 +9,7 @@
     <h1 class="text-xl font-semibold">Semana de {{ dias[0].strftime('%d/%m') }}</h1>
     <p class="text-sm text-slate-400">
       {{ qtd_metas }} metas · {{ minutos_total | hm }} planejados
-      {% if minutos_feito %} · {{ minutos_feito | hm }} concluidos{% endif %}
+      {% if minutos_feito %} · {{ minutos_feito | hm }} concluídos{% endif %}
     </p>
   </div>
   <div class="ml-auto flex gap-2 text-sm">
@@ -39,10 +39,10 @@
 
   <section class="rounded-xl border border-slate-800 bg-slate-900/60 p-4 lg:col-span-2">
     <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">
-      Distribuicao por disciplina
+      Distribuição por disciplina
     </h2>
     <p class="mb-3 text-[11px] text-slate-500">
-      Quanto tempo desta semana cada disciplina leva — o rodizio da mais espaco a quem
+      Quanto tempo desta semana cada disciplina leva — o rodízio dá mais espaço a quem
       tem peso maior no edital.
     </p>
 
@@ -52,7 +52,7 @@
       <li class="flex items-center gap-3">
         <span class="w-32 shrink-0 truncate text-sm sm:w-52">
           <span class="mr-1.5 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
-          {{ d.nome }}
+          {{ d.nome|pt }}
         </span>
         <div class="h-2 flex-1 overflow-hidden rounded-full bg-slate-800">
           <div class="h-full rounded-full" style="width: {{ d.proporcao | round }}%; background: {{ d.cor }}"></div>

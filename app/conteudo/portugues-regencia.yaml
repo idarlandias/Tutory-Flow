@@ -1,0 +1,397 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Regras tiradas do Manual de Redacao da Presidencia da Republica (3a edicao,
+# 2018), item 11.8. Cada `trecho` e citacao literal do Manual, conferida contra
+# o PDF na data de `conferido_em`. As frases das questoes foram escritas para
+# este app. Em tests/test_conteudo.py, a regencia que o Manual pede e procurada
+# nas cinco alternativas: ela so pode aparecer na do gabarito.
+chave: portugues-regencia
+assunto: "Regencia de nomes e verbos e transitividade"
+rotulo: "Português"
+fonte:
+  nome: "Manual de Redação da Presidência da República, 3ª edição (2018), item 11.8"
+  url: "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf"
+  conferido_em: "2026-12-24"
+aviso: >
+  Este resumo cobre os verbos que o Manual de Redação da Presidência lista. A
+  gramática trata de outros verbos que também caem em prova (chegar, ir,
+  esquecer, lembrar, pagar, perdoar, namorar, simpatizar) e que o Manual não
+  traz: esses ficam para o material de aula.
+
+resumo:
+  - titulo: "O que é regência"
+    pontos:
+      - texto: "Regência é a ligação entre uma palavra e o seu complemento. A pergunta de prova é sempre a mesma: esta palavra pede preposição? Qual?"
+        base: "Manual, item 11.8"
+      - texto: "Verbo transitivo direto: o complemento vem sem preposição ('ouvir música'). Verbo transitivo indireto: o complemento vem com preposição ('obedecer à lei')."
+        base: "Manual, item 11.8"
+      - texto: "Regência verbal é a do verbo. Regência nominal é a do substantivo e do adjetivo. Em regra, o nome pede a mesma preposição do verbo: obedecer a, obediência a, obediente a; insistir em, insistência em."
+        base: "Manual, item 11.8"
+
+  - titulo: "Verbos que pedem 'a'"
+    pontos:
+      - texto: "Obedecer a: 'As reformas obedeceram à lógica do programa', 'Todos lhe obedecem.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Assistir a (ver, estar presente): 'Não assisti à reunião', 'Assisti a um documentário.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Aspirar a (desejar): 'Aspirar a um cargo.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Anuir a (concordar): 'Todos anuíram àquela proposta.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Preferir uma coisa a outra: 'Prefiro a democracia ao totalitarismo.' Evite 'preferir do que'. Vale para 'preferível': 'Isto é preferível àquilo.'"
+        base: "Manual, item 11.8.1"
+
+  - titulo: "Mesmo verbo, dois sentidos"
+    pontos:
+      - texto: "Aspirar = respirar: sem preposição ('Aspiramos o ar puro'). Aspirar = desejar: com 'a' ('Aspira a um cargo')."
+        base: "Manual, item 11.8.1"
+      - texto: "Assistir = ajudar, socorrer: com ou sem preposição ('assistir os atingidos' ou 'assistir aos atingidos'). Assistir = ver, estar presente: só com 'a'."
+        base: "Manual, item 11.8.1"
+      - texto: "Constar = ser composto: 'de' ('O relatório consta de dez itens'). Constar = estar registrado: 'de' ou 'em' ('consta da/na Ordem do Dia')."
+        base: "Manual, item 11.8.1"
+      - texto: "Visar = ter por finalidade: a regência original é com 'a' ('visa ao estabelecimento'), mas o Manual registra que se tem admitido sem preposição ('visa o estabelecimento')."
+        base: "Manual, item 11.8.1"
+
+  - titulo: "Onde o erro é comum"
+    pontos:
+      - texto: "Implicar (ter como consequência): sem preposição. 'O convênio implica a aceitação dos novos preços.' 'Implica na' é comum no Brasil, mas o Manual aconselha manter 'implica a'."
+        base: "Manual, item 11.8.1"
+      - texto: "Consistir em: 'O plano consiste em promover uma trégua.' 'Consistir de' é cópia do inglês."
+        base: "Manual, item 11.8.1"
+      - texto: "Pedir a alguém que faça algo: 'Pediu aos interessados que procurassem a repartição.' 'Pedir para que' e 'pedir para fazer' são da fala informal."
+        base: "Manual, item 11.8.1"
+      - texto: "Custar (ser difícil): fica na 3ª pessoa. 'Custa-me entender esse problema.' 'Eu custo a entender' é fala informal."
+        base: "Manual, item 11.8.1"
+      - texto: "Assistir (ver) não aceita voz passiva: 'A reunião foi assistida por dez pessoas' está errado na norma padrão."
+        base: "Manual, item 11.8.1"
+
+  - titulo: "Verbos com dois complementos"
+    pontos:
+      - texto: "Avisar alguém de alguma coisa: 'O Tribunal avisou os eleitores da necessidade do recadastramento.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Informar alguém de alguma coisa ('Informo Vossa Senhoria de que...') ou informar a alguém alguma coisa ('informar à autoridade o teor da proposta'). O erro é pôr os dois sem preposição ou os dois com preposição."
+        base: "Manual, item 11.8.1"
+      - texto: "Incumbir alguém de alguma coisa ou incumbir a alguém alguma coisa."
+        base: "Manual, item 11.8.1"
+
+  - titulo: "Verbos que aceitam duas formas"
+    pontos:
+      - texto: "Comparecer a ou em: 'Compareci ao (ou no) local indicado.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Participar de ou em (tomar parte): 'Os servidores participaram da reunião.'"
+        base: "Manual, item 11.8.1"
+      - texto: "Atender: 'atendeu ao pedido' ou 'atendeu o telefone'; 'atendeu o Ministro' ou 'atendeu ao Ministro'."
+        base: "Manual, item 11.8.1"
+      - texto: "Compartilhar alguma coisa ou de alguma coisa."
+        base: "Manual, item 11.8.1"
+
+  - titulo: "A preposição antes do 'que'"
+    pontos:
+      - texto: "Se o verbo pede preposição, ela aparece antes do 'que': 'Esses são os recursos de que o Estado dispõe' (dispor de). 'Os pontos em que o Governo tem insistido' (insistir em)."
+        base: "Manual, item 11.8.1"
+      - texto: "Como fazer na prova: olhe o verbo do fim da frase, descubra a preposição que ele pede e veja se ela está antes do 'que'."
+
+  - titulo: "Regência e crase"
+    pontos:
+      - texto: "Quando o verbo pede 'a' e a palavra seguinte é feminina com artigo 'a', os dois se juntam e aparece a crase: 'assisti à reunião', 'obedeceram à lógica', 'aspira à estabilidade'."
+        base: "Manual, item 11.8.1"
+      - texto: "Por isso muitas questões de regência parecem questões de crase. 'Assisti a reunião', sem crase, está errado porque falta a preposição que 'assistir' pede."
+
+flashcards:
+  - id: c01
+    frente: "O que a regência estuda?"
+    verso: "A ligação entre uma palavra (verbo, substantivo ou adjetivo) e o seu complemento: se pede preposição e qual."
+    base: "Manual de Redação da PR, item 11.8"
+  - id: c02
+    frente: "A regência do nome costuma seguir o quê?"
+    verso: "A do verbo correspondente: obedecer a, obediência a; insistir em, insistência em."
+    base: "Manual de Redação da PR, item 11.8"
+  - id: c03
+    frente: "'Assisti o jogo' ou 'Assisti ao jogo'?"
+    verso: "'Assisti ao jogo.' Assistir com sentido de ver pede a preposição 'a'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c04
+    frente: "Assistir com sentido de ajudar pede preposição?"
+    verso: "Pode vir com ou sem: 'assistir os atingidos' ou 'assistir aos atingidos'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c05
+    frente: "'A reunião foi assistida por dez pessoas' está certo na norma padrão?"
+    verso: "Não. Assistir com sentido de ver não pode ir para a voz passiva."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c06
+    frente: "Aspirar: quando leva 'a' e quando não leva?"
+    verso: "Respirar: sem preposição ('aspirar o ar'). Desejar: com 'a' ('aspirar a um cargo')."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c07
+    frente: "'Implica na eliminação' ou 'implica a eliminação'?"
+    verso: "'Implica a eliminação.' Implicar com sentido de ter como consequência não pede preposição."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c08
+    frente: "'Consiste de' ou 'consiste em'?"
+    verso: "'Consiste em.' 'Consistir de' é cópia do inglês."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c09
+    frente: "'Obedecer o regulamento' ou 'obedecer ao regulamento'?"
+    verso: "'Obedecer ao regulamento.' Obedecer pede a preposição 'a'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c10
+    frente: "'Prefiro café do que chá' ou 'Prefiro café a chá'?"
+    verso: "'Prefiro café a chá.' Preferir uma coisa a outra; evite 'do que'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c11
+    frente: "'Pediu para que saíssem' ou 'Pediu que saíssem'?"
+    verso: "'Pediu que saíssem.' Pedir a alguém que faça algo. 'Pedir para' é fala informal."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c12
+    frente: "Quais são as duas formas certas de 'informar'?"
+    verso: "Informar alguém de alguma coisa, ou informar a alguém alguma coisa."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c13
+    frente: "Como se usa 'avisar', segundo o Manual?"
+    verso: "Avisar alguém de alguma coisa: 'avisou os eleitores da necessidade do recadastramento'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c14
+    frente: "'Os recursos que o Estado dispõe' ou 'de que o Estado dispõe'?"
+    verso: "'De que o Estado dispõe.' Dispor pede 'de', e a preposição vai antes do 'que'."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c15
+    frente: "Constar 'de' ou 'em'?"
+    verso: "Ser composto: 'de' ('consta de dez itens'). Estar registrado: 'de' ou 'em' ('consta da/na Ordem do Dia')."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c16
+    frente: "'Visar ao bem comum' ou 'visar o bem comum'?"
+    verso: "A regência original é com 'a' ('visa ao'). O Manual registra que o uso sem preposição tem sido admitido."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c17
+    frente: "'Eu custei a entender' ou 'Custou-me entender'?"
+    verso: "Na norma padrão, 'Custou-me entender'. Custar com sentido de ser difícil fica na 3ª pessoa do singular."
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c18
+    frente: "Comparecer pede qual preposição?"
+    verso: "'A' ou 'em': 'Compareci ao (ou no) local indicado.'"
+    base: "Manual de Redação da PR, item 11.8.1"
+  - id: c19
+    frente: "Por que 'assisti à reunião' tem crase?"
+    verso: "Porque 'assistir' pede a preposição 'a' e 'reunião' vem com o artigo 'a': a + a = à."
+    base: "Manual de Redação da PR, item 11.8.1"
+
+questoes:
+  - id: q01
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "Os candidatos assistiram a palestra sobre o edital."
+      - "Os candidatos assistiram à palestra sobre o edital."
+      - "Os candidatos assistiram na palestra sobre o edital."
+      - "Os candidatos assistiram da palestra sobre o edital."
+      - "A palestra sobre o edital foi assistida pelos candidatos."
+    correta: B
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "No sentido de estar presente, comparecer, ver é transitivo indireto"
+    explicacao: "Assistir com sentido de ver ou estar presente pede a preposição 'a'. Como 'palestra' vem com o artigo 'a', aparece a crase: 'assistiram à palestra'. Sem crase falta a preposição. Nesse sentido, o verbo também não aceita voz passiva ('foi assistida')."
+
+  - id: q02
+    enunciado: "Em qual frase o verbo 'aspirar' significa 'desejar' e está com a regência da norma padrão?"
+    alternativas:
+      - "O candidato aspira o cargo de agente de trânsito."
+      - "O candidato aspira no cargo de agente de trânsito."
+      - "O agente aspirou a fumaça dos caminhões."
+      - "O candidato aspira ao cargo de agente de trânsito."
+      - "O candidato aspira pelo cargo de agente de trânsito."
+    correta: D
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "No sentido de desejar ardentemente, de pretender, é transitivo indireto"
+    explicacao: "Aspirar com sentido de desejar pede a preposição 'a': 'aspira ao cargo'. Em 'aspirou a fumaça', o verbo significa respirar e vem sem preposição, o que também está certo, mas não é o sentido pedido."
+
+  - id: q03
+    enunciado: "Segundo a regência que o Manual de Redação da Presidência aconselha, a frase correta é:"
+    alternativas:
+      - "A falta à prova implica a eliminação do candidato."
+      - "A falta à prova implica na eliminação do candidato."
+      - "A falta à prova implica com a eliminação do candidato."
+      - "A falta à prova implica à eliminação do candidato."
+      - "A falta à prova implica de eliminação do candidato."
+    correta: A
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "no sentido de acarretar, produzir como consequência, é transitivo direto"
+    explicacao: "Implicar com sentido de ter como consequência não pede preposição: 'implica a eliminação' ('a' aqui é só o artigo, por isso não tem crase). O Manual reconhece que 'implica na' é comum no Brasil, mas aconselha manter a forma sem preposição."
+
+  - id: q04
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "A prova consiste de cinquenta questões objetivas."
+      - "A prova consiste a cinquenta questões objetivas."
+      - "A prova consiste com cinquenta questões objetivas."
+      - "A prova consiste por cinquenta questões objetivas."
+      - "A prova consiste em cinquenta questões objetivas."
+    correta: E
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "consistir em alguma coisa (consistir de é anglicismo)"
+    explicacao: "O verbo consistir pede a preposição 'em'. 'Consistir de' é cópia do inglês ('consist of') e deve ser evitado."
+
+  - id: q05
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "Os motoristas obedeceram a sinalização."
+      - "Os motoristas obedeceram na sinalização."
+      - "Os motoristas obedeceram à sinalização."
+      - "Os motoristas obedeceram com a sinalização."
+      - "Os motoristas obedeceram pela sinalização."
+    correta: C
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "obedecer a alguém ou a alguma coisa (obedecer-lhe)"
+    explicacao: "Obedecer pede a preposição 'a'. Com 'a sinalização', preposição e artigo se juntam: 'à sinalização'. O Manual dá o exemplo 'As reformas obedeceram à lógica do programa de governo'."
+
+  - id: q06
+    enunciado: "Assinale a frase em que o verbo 'preferir' segue a norma padrão."
+    alternativas:
+      - "Prefiro estudar de manhã do que estudar à noite."
+      - "Prefiro mais estudar de manhã do que estudar à noite."
+      - "Prefiro antes estudar de manhã que estudar à noite."
+      - "Prefiro estudar de manhã a estudar à noite."
+      - "Prefiro estudar de manhã que nem estudar à noite."
+    correta: D
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "preferir uma coisa (preferi-la) a outra (evite: preferir uma coisa do que outra)"
+    explicacao: "Preferir uma coisa a outra: a preposição é 'a'. 'Do que', 'mais' e 'antes' não combinam com preferir na norma padrão."
+
+  - id: q07
+    enunciado: "Assinale a frase em que o verbo 'pedir' segue a norma padrão."
+    alternativas:
+      - "O fiscal pediu aos candidatos que desligassem os celulares."
+      - "O fiscal pediu aos candidatos para que desligassem os celulares."
+      - "O fiscal pediu para os candidatos desligarem os celulares."
+      - "O fiscal pediu os candidatos que desligassem os celulares."
+      - "O fiscal pediu nos candidatos que desligassem os celulares."
+    correta: A
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "Pedir a alguém para fazer alguma coisa é linguagem oral, informal"
+    explicacao: "Pedir a alguém que faça alguma coisa: 'pediu aos candidatos que desligassem'. 'Pedir para que' e 'pedir para alguém fazer' são da fala informal. A pessoa a quem se pede vem com a preposição 'a' ('aos candidatos')."
+
+  - id: q08
+    enunciado: "Em qual frase a regência do verbo 'informar' NÃO segue o Manual de Redação da Presidência?"
+    alternativas:
+      - "A banca informou os candidatos da data da prova."
+      - "A banca informou os candidatos a data da prova."
+      - "A banca informou aos candidatos a data da prova."
+      - "A banca informou-os da data da prova."
+      - "A banca informou-lhes a data da prova."
+    correta: B
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "informar alguém (informá-lo) de alguma coisa"
+    explicacao: "Há duas formas certas: informar alguém de alguma coisa ('informou os candidatos da data') ou informar a alguém alguma coisa ('informou aos candidatos a data'). Em 'informou os candidatos a data', os dois complementos estão sem preposição: falta 'de' ou 'a'."
+
+  - id: q09
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "Estes são os equipamentos que a guarda dispõe."
+      - "Estes são os equipamentos em que a guarda dispõe."
+      - "Estes são os equipamentos a que a guarda dispõe."
+      - "Estes são os equipamentos cuja a guarda dispõe."
+      - "Estes são os equipamentos de que a guarda dispõe."
+    correta: E
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "os verbos que regem determinada preposição, ao serem empregados em orações introduzidas por pronome relativo, mantêm essa regência"
+    explicacao: "Quem dispõe, dispõe de alguma coisa. A preposição 'de' que o verbo pede vai antes do 'que': 'de que a guarda dispõe'. O Manual dá o exemplo 'Esses são os recursos de que o Estado dispõe'."
+
+  - id: q10
+    enunciado: "Em 'O edital consta de cinco capítulos', o verbo 'constar' significa:"
+    alternativas:
+      - "estar registrado, e por isso não pede preposição."
+      - "custar, e por isso pede a preposição 'a'."
+      - "ser composto, e por isso pede a preposição 'de'."
+      - "comparecer, e por isso pede 'a' ou 'em'."
+      - "desejar, e por isso pede a preposição 'a'."
+    correta: C
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "no sentido de ser composto, constituído, rege a preposição"
+    explicacao: "Constar de = ser composto de, ser formado por. O Manual dá o exemplo 'O Relatório consta de dez itens'. Com sentido de estar registrado, o verbo aceita 'de' ou 'em'."
+
+  - id: q11
+    enunciado: "Segundo o Manual de Redação da Presidência, com sentido de 'ter por finalidade', o verbo 'visar':"
+    alternativas:
+      - "nunca aceita preposição."
+      - "pede 'a' na regência original ('visa ao bem comum'), mas o uso sem preposição tem sido admitido."
+      - "pede a preposição 'em' ('visa no bem comum')."
+      - "pede a preposição 'de' ('visa do bem comum')."
+      - "só pode ser usado na voz passiva."
+    correta: B
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "com o sentido de ter por finalidade, a regência originária é transitiva indireta"
+    explicacao: "A regência original de visar (ter por finalidade) é com a preposição 'a': 'visa ao estabelecimento'. O Manual registra que o emprego sem preposição ('visa o estabelecimento') tem sido admitido."
+
+  - id: q12
+    enunciado: "Em qual frase o verbo 'assistir' significa 'ajudar, socorrer'?"
+    alternativas:
+      - "A equipe assistiu ao jogo."
+      - "A equipe assistiu à reunião."
+      - "A equipe assistiu a um documentário."
+      - "A equipe assistiu as vítimas do acidente."
+      - "A equipe assistiu à posse do prefeito."
+    correta: D
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "no sentido de auxiliar, ajudar, socorrer, pode ser transitivo direto ou indireto"
+    explicacao: "Assistir as vítimas = socorrer as vítimas. Com esse sentido, o verbo pode vir com ou sem preposição. Nas outras frases, assistir significa ver ou estar presente (jogo, reunião, documentário, posse) e vem com 'a'."
+
+  - id: q13
+    enunciado: "Com sentido de 'ser difícil', qual frase segue a norma padrão?"
+    alternativas:
+      - "Custou-me entender a questão."
+      - "Eu custei a entender a questão."
+      - "Eu custei entender a questão."
+      - "Custei-me a entender a questão."
+      - "Eu me custei para entender a questão."
+    correta: A
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "No sentido de ser difícil, este verbo se usa na 3a pessoa do sing., na norma padrão"
+    explicacao: "Custar com sentido de ser difícil fica na 3ª pessoa do singular: o que custou foi 'entender a questão'; a pessoa aparece como 'me'. 'Eu custei a entender' é fala informal."
+
+  - id: q14
+    enunciado: "A regência do nome segue a do verbo (obedecer a). Assinale a frase correta."
+    alternativas:
+      - "A obediência as leis de trânsito salva vidas."
+      - "A obediência nas leis de trânsito salva vidas."
+      - "A obediência com as leis de trânsito salva vidas."
+      - "A obediência pelas leis de trânsito salva vidas."
+      - "A obediência às leis de trânsito salva vidas."
+    correta: E
+    base: "Manual de Redação da PR, item 11.8"
+    trecho: "a regência dos nomes segue a dos verbos que lhes correspondem"
+    explicacao: "Obedecer pede 'a'; o substantivo 'obediência' pede a mesma preposição. Com 'as leis', preposição e artigo se juntam: 'às leis'. Sem crase, falta a preposição."
+
+  - id: q15
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "Chegar cedo é preferível do que correr no último minuto."
+      - "Chegar cedo é mais preferível do que correr no último minuto."
+      - "Chegar cedo é preferível a correr no último minuto."
+      - "Chegar cedo é preferível que nem correr no último minuto."
+      - "Chegar cedo é preferível de correr no último minuto."
+    correta: C
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "Isto é preferível àquilo (e não preferível do que...)"
+    explicacao: "'Preferível' segue o verbo preferir: uma coisa é preferível a outra. 'Preferível do que' e 'mais preferível' não seguem a norma padrão."
+
+  - id: q16
+    enunciado: "Assinale a frase em que o verbo 'avisar' segue o Manual de Redação da Presidência."
+    alternativas:
+      - "A prefeitura avisou aos moradores da interdição da rua."
+      - "A prefeitura avisou os moradores a interdição da rua."
+      - "A prefeitura avisou nos moradores a interdição da rua."
+      - "A prefeitura avisou os moradores da interdição da rua."
+      - "A prefeitura avisou com os moradores da interdição da rua."
+    correta: D
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "avisar alguém (avisá-lo) de alguma coisa"
+    explicacao: "Avisar alguém de alguma coisa: a pessoa vem sem preposição ('os moradores') e a coisa vem com 'de' ('da interdição'). O Manual dá o exemplo 'O Tribunal Eleitoral avisou os eleitores da necessidade do recadastramento'."
+
+  - id: q17
+    enunciado: "Segundo o Manual de Redação da Presidência, o verbo 'comparecer' aceita as preposições 'a' ou 'em'. Assinale a frase correta."
+    alternativas:
+      - "Os candidatos compareceram o local de prova."
+      - "Os candidatos compareceram ao local de prova."
+      - "Os candidatos compareceram do local de prova."
+      - "Os candidatos compareceram com o local de prova."
+      - "Os candidatos compareceram pelo local de prova."
+    correta: B
+    base: "Manual de Redação da PR, item 11.8.1"
+    trecho: "comparecer a (ou em) algum lugar ou evento"
+    explicacao: "Comparecer a (ou em) algum lugar: 'compareceram ao local' ou 'compareceram no local'. Sem preposição ou com outra preposição, a frase não segue a norma padrão."

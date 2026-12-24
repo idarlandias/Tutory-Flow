@@ -1,8 +1,23 @@
 [x-cloak] { display: none !important; }
 
+/* ---------- fonte ----------
+   Plus Jakarta Sans (SIL Open Font License, texto em fonts/OFL.txt), servida
+   pelo proprio app. Arquivo variavel: um so para todos os pesos. O subconjunto
+   "latin" cobre o portugues inteiro. A regra no body vale mesmo se o CDN do
+   Tailwind nao carregar. */
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url("/static/fonts/plus-jakarta-sans-latin.woff2") format("woff2");
+}
+body { font-family: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+h1, h2 { letter-spacing: -0.015em; }
+
 ::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-track { background: #0f172a; }
-::-webkit-scrollbar-thumb { background: #334155; border-radius: 5px; }
+::-webkit-scrollbar-track { background: #141b2d; }
+::-webkit-scrollbar-thumb { background: #334063; border-radius: 5px; }
 
 /* O triangulinho padrao do <details> aparece de jeitos diferentes em cada
    navegador; escondemos os dois e desenhamos o nosso no proprio summary. */
@@ -10,6 +25,59 @@
 .menu-mais > summary::marker { content: ""; }
 .menu-mais[open] > summary span { transform: rotate(180deg); }
 .menu-mais > summary span { display: inline-block; transition: transform .15s ease; }
+
+/* ---------- navegacao ---------- */
+.nav-ativo { color: #e2e8f0; font-weight: 600; }
+.barra-baixo { padding-bottom: env(safe-area-inset-bottom); }
+.aba-ativa { position: relative; font-weight: 600; }
+.aba-ativa::before {
+  content: ""; position: absolute; top: 0; left: 30%; right: 30%;
+  height: 3px; border-radius: 0 0 3px 3px; background: #519ced;
+}
+
+/* ---------- cartoes de destaque ----------
+   Gradiente proprio com texto branco: valem iguais nos dois temas, entao
+   ficam fora do remapeamento do tema claro. Os tons sao escuros o bastante
+   para o branco passar de 4.5:1 de contraste. */
+.cartao-agora { background: linear-gradient(135deg, #1757ac 0%, #2f5fd0 45%, #6a4ce2 100%); }
+.cartao-feito { background: linear-gradient(135deg, #047857 0%, #0f766e 100%); }
+.cartao-agora { box-shadow: 0 18px 36px -18px rgba(106, 76, 226, .9); }
+.cartao-feito { box-shadow: 0 18px 36px -18px rgba(4, 120, 87, .8); }
+.brilho::after {
+  content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px;
+  border-radius: 9999px; background: rgba(255, 255, 255, .10); pointer-events: none;
+}
+
+/* ---------- graficos ----------
+   O trilho (o que falta) e neutro e recua; a cor forte fica so no dado. */
+.trilho { stroke: #232c44; }
+.anel { transition: stroke-dasharray .5s ease; }
+/* o anel do dia e o "feito" do grafico da semana usam o mesmo azul */
+.anel-dia { stroke: #519ced; }
+.meta-item:target { outline: 2px solid #519ced; outline-offset: 2px; }
+.sem-barra::-webkit-scrollbar { display: none; }
+.sem-barra { scrollbar-width: none; }
+
+/* ---------- trilha em linha do tempo ---------- */
+.etapa > summary::-webkit-details-marker { display: none; }
+/* a bolinha da etapa em que voce esta ganha um halo */
+.no-atual { box-shadow: 0 0 0 5px rgba(81, 156, 237, .2); }
+/* as disciplinas paralelas ficam em duas colunas; a que for aberta ocupa a
+   linha inteira, senao a lista de assuntos fica espremida em meia tela */
+.paralelas > details[open] { grid-column: 1 / -1; }
+
+/* ---------- contraste no tema escuro ----------
+   Medido no navegador: o cinza de legenda (slate-500/600) dava 3.6:1 e 2.4:1
+   sobre o cartao. Sobem um tom, so no texto: borda e fundo com esses numeros
+   continuam como estao. Botao de cor cheia ganha texto branco, e o verde desce
+   um tom para o branco passar de 4.5:1. Item concluido fica menos apagado. */
+html:not([data-tema="claro"]) .text-slate-500 { color: #8b98ad; }
+html:not([data-tema="claro"]) .text-slate-600 { color: #8693a8; }
+html:not([data-tema="claro"]) .bg-sky-600,
+html:not([data-tema="claro"]) .bg-emerald-600 { color: #ffffff; }
+html:not([data-tema="claro"]) .bg-emerald-600 { background-color: #047857; }
+html:not([data-tema="claro"]) .opacity-50,
+html:not([data-tema="claro"]) .opacity-60 { opacity: .95; }
 
 /* ===================== TEMA CLARO =====================
    O app foi escrito inteiro com a paleta slate escura cravada nas classes
@@ -67,8 +135,8 @@ html[data-tema="claro"] .text-slate-100,
 html[data-tema="claro"] .text-slate-200 { color: #1e293b !important; }
 html[data-tema="claro"] .text-slate-300 { color: #334155 !important; }
 html[data-tema="claro"] .text-slate-400 { color: #475569 !important; }
-html[data-tema="claro"] .text-slate-500 { color: #64748b !important; }
-html[data-tema="claro"] .text-slate-600 { color: #94a3b8 !important; }
+html[data-tema="claro"] .text-slate-500 { color: #56657a !important; }
+html[data-tema="claro"] .text-slate-600 { color: #5b6b80 !important; }
 
 html[data-tema="claro"] .ring-slate-950,
 html[data-tema="claro"] .ring-slate-700\/40,
@@ -79,9 +147,61 @@ html[data-tema="claro"] .ring-slate-600\/30 { --tw-ring-color: #cbd5e1 !importan
 html[data-tema="claro"] ::-webkit-scrollbar-track { background: #e2e8f0; }
 html[data-tema="claro"] ::-webkit-scrollbar-thumb { background: #94a3b8; }
 
-/* as cores de acento (sky, emerald, amber) ficam como estao: elas carregam
-   significado — verde e feito, ambar e atencao — e trocar confundiria. Só o
-   fundo translucido delas precisa de mais opacidade para aparecer no claro. */
-html[data-tema="claro"] [class*="bg-emerald-950"],
-html[data-tema="claro"] [class*="bg-amber-950"],
-html[data-tema="claro"] [class*="bg-sky-950"] { background-color: #f8fafc !important; }
+/* cores de acento: o MATIZ fica (verde e feito, ambar e atencao, vermelho e
+   erro, azul e link), mas o tom desce para o 700/800 da mesma familia. Os
+   tons 300/400 foram escolhidos para fundo escuro; sobre branco ficavam com
+   contraste perto de 2:1. Todos os tons abaixo passam de 4.5:1 sobre o cartao
+   branco e sobre o fundo da pagina (tests/test_tema.py faz a conta). */
+html[data-tema="claro"] .text-sky-200,
+html[data-tema="claro"] .text-sky-300,
+html[data-tema="claro"] .text-sky-400,
+html[data-tema="claro"] .text-sky-500,
+html[data-tema="claro"] .hover\:text-sky-400:hover { color: #1b5eb4 !important; }
+html[data-tema="claro"] .text-emerald-300,
+html[data-tema="claro"] .text-emerald-400,
+html[data-tema="claro"] .text-emerald-600 { color: #047857 !important; }
+html[data-tema="claro"] .text-amber-200\/70,
+html[data-tema="claro"] .text-amber-200\/60,
+html[data-tema="claro"] .text-amber-300,
+html[data-tema="claro"] .text-amber-400 { color: #92400e !important; }
+html[data-tema="claro"] .text-rose-300,
+html[data-tema="claro"] .text-rose-400,
+html[data-tema="claro"] .hover\:text-rose-400:hover,
+html[data-tema="claro"] .hover\:text-red-300:hover,
+html[data-tema="claro"] .hover\:text-red-400:hover { color: #be123c !important; }
+html[data-tema="claro"] .text-violet-300,
+html[data-tema="claro"] .text-violet-400 { color: #6d28d9 !important; }
+
+/* botao de cor cheia: no escuro o texto herdava o cinza-claro do body; no
+   claro herdava o cinza-escuro e ficava ilegivel sobre o azul. Texto branco
+   sempre, e verde/ambar um tom abaixo para o branco passar de 4.5:1. */
+html[data-tema="claro"] .bg-sky-600,
+html[data-tema="claro"] .bg-emerald-600,
+html[data-tema="claro"] .bg-rose-600,
+html[data-tema="claro"] .bg-amber-600 { color: #ffffff !important; }
+html[data-tema="claro"] .bg-emerald-600 { background-color: #047857 !important; }
+html[data-tema="claro"] .bg-amber-600 { background-color: #b45309 !important; }
+
+/* item concluido fica apagado, mas no claro apagar demais tira a leitura:
+   o riscado ja diz que esta feito. */
+html[data-tema="claro"] .opacity-50,
+html[data-tema="claro"] .opacity-60 { opacity: 1 !important; }
+
+/* o fundo translucido delas precisa de mais opacidade para aparecer no claro */
+/* fundo de aviso: no escuro e um tom 900 quase transparente; sobre branco
+   o mesmo tom escurecia o cartao e roubava contraste do texto. No claro vira
+   o tom 50 da mesma familia. */
+html[data-tema="claro"] .bg-emerald-950\/30,
+html[data-tema="claro"] .bg-emerald-900\/20,
+html[data-tema="claro"] .bg-emerald-900\/15 { background-color: #ecfdf5 !important; }
+html[data-tema="claro"] .bg-emerald-600\/30 { background-color: #d1fae5 !important; }
+html[data-tema="claro"] .bg-amber-950\/25,
+html[data-tema="claro"] .bg-amber-900\/20 { background-color: #fffbeb !important; }
+html[data-tema="claro"] .bg-sky-950\/30,
+html[data-tema="claro"] .bg-sky-950\/20,
+html[data-tema="claro"] .bg-sky-900\/30 { background-color: #eff6ff !important; }
+
+html[data-tema="claro"] .nav-ativo { color: #0f172a; }
+html[data-tema="claro"] .trilho { stroke: #e2e8f0; }
+html[data-tema="claro"] .anel-dia { stroke: #2370cd; }
+html[data-tema="claro"] .no-atual { box-shadow: 0 0 0 5px rgba(27, 100, 190, .16); }

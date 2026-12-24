@@ -12,13 +12,23 @@ from app.models import Meta, Plano, StatusMeta
 
 templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
 
-DIAS_PT = ["Segunda", "Terca", "Quarta", "Quinta", "Sexta", "Sabado", "Domingo"]
+DIAS_PT = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
 ROTULO_TIPO = {
     "teoria": "Teoria",
-    "exercicio": "Exercicio",
-    "revisao": "Revisao",
+    "exercicio": "Exercício",
+    "revisao": "Revisão",
     "lei_seca": "Lei seca",
 }
+
+
+def _pt(texto):
+    """Acento so na tela: o banco guarda os nomes sem acento (ver acentos.py)."""
+    from markupsafe import Markup
+
+    from app.services.acentos import acentuar
+
+    pronto = acentuar(texto)
+    return Markup(pronto) if isinstance(texto, Markup) else pronto
 
 
 def _fmt_hm(minutos: int | None) -> str:
@@ -31,10 +41,43 @@ def _pct(valor: float | None) -> str:
     return "—" if valor is None else f"{valor * 100:.0f}%"
 
 
+def _brl(valor: float | None) -> str:
+    """1234.5 -> "R$ 1.234,50" (ponto no milhar, virgula no centavo)."""
+    texto = f"{float(valor or 0):,.2f}"
+    return "R$ " + texto.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _etiquetas(nota: str | None) -> list[str]:
+    # import aqui: o servico importa modelos, e deps e importado por todo router
+    from app.services.concursos import etiquetas
+
+    return etiquetas(nota)
+
+
+def _sem_etiqueta(nota: str | None) -> str:
+    from app.services.concursos import nota_sem_etiqueta
+
+    return nota_sem_etiqueta(nota)
+
+
+def _conteudo_do(nome: str | None):
+    """Conteudo de estudo (resumo, cartoes, questoes) do assunto com este
+    nome, ou None. Os templates usam para mostrar o atalho "Estudar"."""
+    from app.services import conteudo
+
+    return conteudo.por_assunto(nome) if nome else None
+
+
+templates.env.globals["conteudo_do"] = _conteudo_do
+templates.env.filters["etiquetas"] = _etiquetas
+templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm
+templates.env.filters["brl"] = _brl
 templates.env.filters["pct"] = _pct
+templates.env.filters["pt"] = _pt
 templates.env.globals["DIAS_PT"] = DIAS_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
+templates.env.globals["timedelta"] = timedelta
 
 
 def plano_ativo(db: Session) -> Plano | None:

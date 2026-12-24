@@ -1,8 +1,8 @@
 {# Card de KPI. Espera: rotulo, valor, apoio (opcional), barra 0-100 (opcional),
    cor (classe de texto do valor) e cor_barra. #}
-<div class="rounded-xl border border-slate-800 bg-slate-900/60 p-3 {{ extra|default('') }}">
-  <p class="text-[11px] uppercase tracking-wide text-slate-500">{{ rotulo }}</p>
-  <p class="mt-0.5 text-xl sm:text-2xl font-semibold leading-tight {{ cor|default('') }}">{{ valor }}</p>
+<div class="rounded-2xl border border-slate-800 bg-slate-900 p-3 {{ extra|default('') }}">
+  <p class="text-[11px] uppercase tracking-wide text-slate-500">{{ rotulo|pt }}</p>
+  <p class="mt-0.5 text-xl sm:text-2xl font-extrabold leading-tight tracking-tight {{ cor|default('') }}">{{ valor }}</p>
   {% if apoio %}
   <p class="mt-0.5 text-[11px] text-slate-500">{{ apoio }}</p>
   {% endif %}

@@ -97,7 +97,7 @@ def test_envia_uma_vez_por_dia(db, plano, enviadas):
 
     assert primeiro["enviado"] is True
     assert segundo["enviado"] is False
-    assert segundo["motivo"] == "ja enviada hoje"
+    assert segundo["motivo"] == "já enviada hoje"
     assert len(enviadas) == 1
     assert db.get(CobrancaEnviada, HOJE) is not None
 
@@ -140,7 +140,7 @@ def test_sem_telegram_configurado_nao_envia(db, plano, monkeypatch):
     resultado = servico.enviar(db, HOJE)
 
     assert resultado["enviado"] is False
-    assert resultado["motivo"] == "telegram nao configurado"
+    assert resultado["motivo"] == "telegram não configurado"
 
 
 def test_sem_plano_ativo_nao_ha_o_que_cobrar(db, enviadas):

@@ -68,3 +68,24 @@ def test_a_lateral_do_hoje_vira_duas_colunas_na_tela_grande():
     fonte = _fonte("dashboard.html")
     assert "2xl:grid-cols-4" in fonte
     assert "2xl:col-span-2" in fonte and "2xl:grid-cols-2" in fonte
+
+
+def test_meta_empilha_cronometro_e_botoes_no_celular():
+    """Ao lado do texto, o cronometro e os botoes deixavam o titulo da meta
+    com meia tela (quatro linhas num celular de 390px). No celular eles
+    descem para uma linha propria; de sm para cima voltam para o lado."""
+    fonte = _fonte("partials/meta_item.html")
+    assert "flex-col gap-2.5 sm:flex-row" in fonte
+    assert "sm:flex-col sm:items-end" in fonte
+
+
+def test_desempenho_nao_empurra_a_tela_do_celular():
+    """Duas causas ja vazaram a largura aqui: a grade sem grid-cols-1 e a
+    disciplina (nome comprido) sem poder encolher ao lado do assunto."""
+    fonte = _fonte("desempenho.html")
+    assert '<div class="grid grid-cols-1 gap-4 lg:grid-cols-3">' in fonte
+    bloco = fonte[fonte.index("Assuntos mais fracos"):]
+    bloco = bloco[:bloco.index("</ul>")]
+    assert "shrink-0 text-xs" not in bloco, "a disciplina voltou a nao encolher"
+    assert bloco.count("block truncate") == 2
+

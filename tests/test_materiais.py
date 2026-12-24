@@ -10,6 +10,7 @@ from app.database import Base, SessionLocal, engine
 from app.main import app
 from app.models import Assunto, Disciplina, Edital, Meta
 from app.routers.deps import plano_ativo
+from app.services.acentos import acentuar
 
 AULA = "https://exemplo.com/aula-sinalizacao.pdf"
 QUESTOES = "https://exemplo.com/lista-sinalizacao"
@@ -62,7 +63,7 @@ def test_pagina_lista_os_assuntos_do_edital_ativo(client):
 
     assert len(nomes) > 10
     for nome in nomes:
-        assert nome in pagina.text
+        assert acentuar(nome) in pagina.text  # a tela mostra o nome com acento
 
 
 def test_salvar_links_persiste_no_assunto(client):

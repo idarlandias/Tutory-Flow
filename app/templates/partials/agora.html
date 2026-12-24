@@ -1,0 +1,240 @@
+{# Topo da tela Hoje: o anel do dia com a contagem das provas, o que estudar
+   agora e, logo abaixo, o que esta em atraso e os flashcards que vencem.
+   Recarregado por HTMX a cada meta concluida (/fragmentos/agora).
+
+   No celular a ordem e anel -> estude agora -> faixas. Em tela larga o
+   "estude agora" ocupa duas colunas a esquerda e o anel fica a direita
+   (lg:order-*), sem repetir marcacao. #}
+{% from "partials/icones.html" import icone %}
+<div class="grid grid-cols-1 gap-3 lg:grid-cols-3">
+
+  {# ---------- anel do dia + quanto falta para cada prova ---------- #}
+  <section class="order-1 min-w-0 rounded-2xl border border-slate-800 bg-slate-900 p-4 lg:order-2">
+    <div class="flex items-center gap-4">
+      {# um numero so: quanto do dia esta feito. O trilho e neutro e recua. #}
+      <div class="relative h-28 w-28 shrink-0" role="img"
+           aria-label="{{ anel.progresso | round | int }}% do dia concluído">
+        <svg viewBox="0 0 112 112" class="h-28 w-28 -rotate-90">
+          <circle cx="56" cy="56" r="46" fill="none" stroke-width="11" class="trilho"/>
+          {% if anel.progresso > 0 %}
+          <circle cx="56" cy="56" r="46" fill="none" stroke-width="11" stroke-linecap="round"
+                  class="anel anel-dia"
+                  stroke-dasharray="{{ ([anel.progresso, 100] | min) * 2.8903 }} 289.03"/>
+          {% endif %}
+        </svg>
+        <div class="absolute inset-0 flex flex-col items-center justify-center">
+          <span class="text-[26px] font-extrabold leading-none tracking-tight">{{ anel.progresso | round | int }}%</span>
+          <span class="mt-0.5 text-[11px] font-bold text-slate-400">do dia</span>
+        </div>
+      </div>
+      <div class="min-w-0 flex-1">
+        <p class="text-[11px] font-extrabold uppercase tracking-widest text-slate-400">
+          {{ 'Hoje' if dia == hoje else dia.strftime('%d/%m') }}
+        </p>
+        <p class="mt-0.5 text-xl font-extrabold leading-tight tracking-tight">
+          {{ anel.feito | hm }}
+          <span class="text-[13px] font-bold tracking-normal text-slate-400">de {{ anel.minutos | hm }}</span>
+        </p>
+        <p class="mt-0.5 text-xs font-semibold text-slate-400">{{ anel.concluidas }} de {{ anel.metas }} metas concluídas</p>
+        {% if sequencia %}
+        <p class="mt-0.5 text-xs font-semibold text-slate-400">
+          {{ sequencia }} {{ 'dia seguido' if sequencia == 1 else 'dias seguidos' }} estudando
+        </p>
+        {% endif %}
+        {% if not atraso %}
+        <p class="mt-1 flex items-center gap-1 text-xs font-bold text-emerald-400">{{ icone('certo', 'h-3.5 w-3.5') }} sem atraso</p>
+        {% endif %}
+      </div>
+    </div>
+
+    {% if contagem %}
+    <a href="/concursos" class="mt-3 block" aria-label="Ver os concursos lado a lado">
+      {% for g in contagem %}
+      <div class="flex items-center gap-3 border-t border-slate-800 py-2 {{ 'pb-0' if loop.last }}">
+        <p class="shrink-0 whitespace-nowrap">
+          <span class="text-lg font-extrabold leading-none tracking-tight">
+            {%- if g.dias is none %}sem data
+            {%- elif g.dias > 1 %}{{ g.dias }}
+            {%- elif g.dias == 1 %}amanhã
+            {%- elif g.dias == 0 %}é hoje
+            {%- else %}já foi{% endif -%}
+          </span>
+          <span class="text-xs font-bold text-slate-400">
+            {%- if g.dias is not none and g.dias > 1 %} dias{% endif %}
+            {%- if g.data %} &middot; {{ g.data.strftime('%d/%m') }}{% endif -%}
+          </span>
+        </p>
+        <ul class="ml-auto min-w-0 space-y-0.5 text-right text-xs font-semibold text-slate-300">
+          {% for f in g.fichas %}
+          <li class="flex items-center justify-end gap-1.5">
+            <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ f.cor }}"></span>
+            <span class="truncate">{{ f.apelido|pt }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </a>
+    {% endif %}
+  </section>
+
+  {# ---------- o que estudar agora ---------- #}
+  {% if agora %}
+  {% set m = agora.meta %}
+  {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
+  <section class="cartao-agora brilho relative order-2 min-w-0 overflow-hidden rounded-3xl p-[18px] text-white sm:p-5 lg:order-1 lg:col-span-2">
+    <div class="relative flex items-center justify-between gap-3">
+      <p class="shrink-0 text-[11px] font-extrabold uppercase tracking-widest text-white/80">Estude agora</p>
+      {% if m.assunto %}
+      <span class="inline-flex min-w-0 items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-bold">
+        <span class="h-2 w-2 shrink-0 rounded-full ring-2 ring-white/70" style="background: {{ m.assunto.disciplina.cor }}"></span>
+        <span class="truncate">{{ m.assunto.disciplina.nome|pt }}</span>
+      </span>
+      {% endif %}
+    </div>
+
+    {% if agora.atrasada %}
+    <p class="relative mt-2">
+      <span class="inline-flex items-center gap-1 rounded-full bg-white px-2 py-0.5 text-[11px] font-bold text-rose-700">
+        {{ icone('alerta', 'h-3.5 w-3.5') }} em atraso desde {{ m.data.strftime('%d/%m') }}
+      </span>
+    </p>
+    {% endif %}
+
+    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">{{ m.rotulo|pt }}</h2>
+
+    <p class="relative mt-1.5 text-[13px] font-medium text-white/90">
+      {{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) }}
+      <span aria-hidden="true">&middot;</span>
+      <span class="font-bold">{{ m.minutos | hm }}</span>
+      {% if agora.fichas %}
+      <span aria-hidden="true">&middot;</span>
+      vale para:
+      {% for f in agora.fichas %}<span class="font-bold text-white">{{ f.apelido|pt }}</span>{{ ', ' if not loop.last }}{% endfor %}
+      {% endif %}
+    </p>
+
+    {% if agora.nota %}
+    <p class="relative mt-1.5 text-xs text-white/80">&#128214; {{ agora.nota|pt }}</p>
+    {% endif %}
+
+    <div class="relative mt-4 flex flex-wrap items-center gap-2" x-data>
+      <a href="#meta-{{ m.id }}"
+         x-on:click="$dispatch('iniciar-meta', {{ m.id }})"
+         class="inline-flex grow items-center justify-center gap-1.5 rounded-xl bg-white px-4 py-3 text-sm font-extrabold text-indigo-900 shadow hover:bg-sky-50 sm:grow-0">
+        {{ icone('tocar', 'h-4 w-4') }} Começar agora
+      </a>
+      {% if estudo and m.tipo.value in ('exercicio', 'revisao') and estudo.tem_mini %}
+      <form method="post" action="/estudo/{{ estudo.chave }}/mini" class="flex grow sm:grow-0">
+        <input type="hidden" name="meta" value="{{ m.id }}">
+        <button class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20">
+          Mini-simulado
+        </button>
+      </form>
+      {% endif %}
+      {% if estudo %}
+      <a href="/estudo/{{ estudo.chave }}"
+         class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
+        Resumo
+      </a>
+      {% if estudo.cartoes %}
+      <a href="/estudo/{{ estudo.chave }}/cartoes"
+         class="inline-flex grow items-center justify-center gap-1.5 rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
+        {{ icone('cartoes', 'h-4 w-4') }} Flashcards
+      </a>
+      {% endif %}
+      {% endif %}
+      {% if m.assunto and m.assunto.material_url %}
+      <a href="{{ m.assunto.material_url }}" target="_blank" rel="noopener"
+         class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
+        Abrir material
+      </a>
+      {% endif %}
+    </div>
+    {% if agora.depois %}
+    <p class="relative mt-2.5 text-xs text-white/75">depois desta, mais {{ agora.depois }} na fila</p>
+    {% endif %}
+  </section>
+  {% else %}
+  <section class="cartao-feito brilho relative order-2 min-w-0 overflow-hidden rounded-3xl p-[18px] text-white sm:p-5 lg:order-1 lg:col-span-2">
+    <p class="relative text-[11px] font-extrabold uppercase tracking-widest text-white/80">
+      {% if anel.metas %}Dia fechado{% else %}Dia livre{% endif %}
+    </p>
+    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">
+      {% if anel.metas %}{{ icone('certo', 'h-6 w-6') }} Tudo o que estava para este dia foi feito.{% else %}Nada agendado para este dia.{% endif %}
+    </h2>
+    <p class="relative mt-1.5 text-[13px] font-medium text-white/90">Sem atraso e sem pendência. Quer adiantar? Abra o dia seguinte.</p>
+    <div class="relative mt-4 flex flex-wrap gap-2">
+      <a href="/?dia={{ dia + timedelta(days=1) }}"
+         class="inline-flex grow items-center justify-center rounded-xl bg-white px-4 py-3 text-sm font-extrabold text-emerald-900 shadow sm:grow-0">
+        Ver o dia seguinte
+      </a>
+      <a href="/trilha" class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
+        Ver a trilha
+      </a>
+    </div>
+  </section>
+  {% endif %}
+</div>
+
+{# ---------- o que esta em atraso: tamanho, idade e onde esta ---------- #}
+{% if atraso %}
+<section class="mt-3 rounded-2xl border border-rose-500/40 bg-rose-500/10 p-3">
+  <div class="flex items-center gap-3">
+    <span class="shrink-0 text-rose-400">{{ icone('alerta', 'h-6 w-6') }}</span>
+    <div class="min-w-0 flex-1">
+      <p class="text-[11px] font-extrabold uppercase tracking-widest text-rose-400">Em atraso</p>
+      <p class="text-base font-extrabold leading-tight">
+        {{ atraso.metas }} {{ 'meta' if atraso.metas == 1 else 'metas' }} &middot; {{ atraso.minutos | hm }}
+      </p>
+    </div>
+    <button class="shrink-0 rounded-xl bg-rose-600 px-3 py-2.5 text-sm font-bold text-white hover:bg-rose-500"
+            hx-post="/planos/{{ plano.id }}/replanejar"
+            hx-target="#aviso" hx-swap="innerHTML">
+      Replanejar tudo
+    </button>
+  </div>
+  <p class="mt-2 text-xs text-slate-400">
+    a mais antiga é de {{ atraso.desde.strftime('%d/%m') }}
+    ({{ atraso.dias }} {{ 'dia' if atraso.dias == 1 else 'dias' }})
+    &middot; <a href="#atrasadas" class="font-semibold text-sky-400 hover:underline">ver lista</a>
+  </p>
+
+  {# onde o atraso esta: uma barra, um pedaco por disciplina, com legenda.
+     So de sm para cima: no celular a faixa fica curta, e a lista "Atrasadas"
+     logo abaixo ja traz a disciplina de cada meta. #}
+  <div class="mt-3 hidden h-2.5 w-full gap-0.5 overflow-hidden rounded-full sm:flex" role="img"
+       aria-label="Atraso por disciplina">
+    {% for d in atraso.disciplinas %}
+    <div class="h-full" style="width: {{ d.fatia }}%; min-width: 6px; background: {{ d.cor }}"
+         title="{{ d.nome|pt }}: {{ d.minutos | hm }} em {{ d.metas }} metas"></div>
+    {% endfor %}
+  </div>
+  <ul class="mt-2 hidden flex-wrap gap-x-4 gap-y-1 text-xs text-slate-300 sm:flex">
+    {% for d in atraso.disciplinas[:4] %}
+    <li class="flex min-w-0 items-center gap-1.5">
+      <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
+      <span class="truncate">{{ d.nome|pt }}</span> <span class="shrink-0 text-slate-500">{{ d.minutos | hm }}</span>
+    </li>
+    {% endfor %}
+    {% if atraso.disciplinas | length > 4 %}
+    <li class="text-slate-500">+ {{ atraso.disciplinas | length - 4 }} outras</li>
+    {% endif %}
+  </ul>
+</section>
+{% endif %}
+
+{# flashcards que vencem hoje: revisao curta, fora das metas do plano #}
+{% if cartoes_hoje %}
+<a href="/estudo/revisar"
+   class="mt-2 flex items-center gap-3 rounded-2xl border border-sky-500/40 bg-sky-500/10 p-3 hover:bg-sky-500/20">
+  <span class="shrink-0 text-sky-400">{{ icone('cartoes', 'h-6 w-6') }}</span>
+  <span class="min-w-0 flex-1">
+    <span class="block text-sm font-extrabold leading-tight">
+      {{ cartoes_hoje }} {{ 'flashcard vence' if cartoes_hoje == 1 else 'flashcards vencem' }} hoje
+    </span>
+    <span class="block text-xs text-slate-400">Revisão rápida, alguns minutos</span>
+  </span>
+  <span class="inline-flex shrink-0 items-center text-sm font-bold text-sky-400">Revisar {{ icone('seta', 'h-4 w-4') }}</span>
+</a>
+{% endif %}

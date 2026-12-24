@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+{% block titulo %}Estudo · Tutory-Flow{% endblock %}
+{% from "partials/icones.html" import icone %}
+
+{% block conteudo %}
+<div class="mb-4">
+  <h1 class="text-xl font-extrabold tracking-tight">Estudo</h1>
+  <p class="text-sm text-slate-400">Resumo, flashcards e mini-simulado por assunto.</p>
+</div>
+
+{# ---------- o que fazer agora: cartoes vencidos ---------- #}
+{% if para_hoje %}
+<section class="cartao-agora brilho relative mb-4 overflow-hidden rounded-2xl p-4 text-white sm:p-5">
+  <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">Revisar agora</p>
+  <h2 class="mt-2 text-xl font-bold leading-snug sm:text-2xl">
+    {{ para_hoje }} {{ 'cartão vence' if para_hoje == 1 else 'cartões vencem' }} hoje
+  </h2>
+  <p class="mt-1.5 text-sm text-white/90">Leva poucos minutos. Cartão revisado no dia certo fica na memória por mais tempo.</p>
+  <a href="/estudo/revisar"
+     class="mt-4 inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-indigo-800 shadow hover:bg-sky-50">
+    <span aria-hidden="true">&#9654;</span> Revisar {{ para_hoje }} {{ 'cartão' if para_hoje == 1 else 'cartões' }}
+  </a>
+</section>
+{% elif itens %}
+<section class="mb-4 flex items-center gap-3 rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4">
+  <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white">{{ icone('certo', 'h-5 w-5') }}</span>
+  <div>
+    <p class="font-semibold leading-tight">Nenhum cartão vencido hoje</p>
+    <p class="text-xs text-slate-400">Escolha um assunto abaixo para ver cartões novos ou fazer um mini-simulado.</p>
+  </div>
+</section>
+{% endif %}
+
+{# ---------- um cartao por assunto, na ordem do plano, por materia ----------
+   Anel = quanto dos cartoes ja foi aprendido (azul = quantidade). O estado
+   vem do ultimo mini-simulado e sempre traz icone + numero + palavra. #}
+{% if itens %}
+<dl class="mb-5 grid grid-cols-3 gap-2">
+  <div class="rounded-2xl border border-slate-800 bg-slate-900 p-3">
+    <dt class="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Assuntos</dt>
+    <dd class="mt-1 text-xl font-extrabold leading-none">{{ itens | length }}</dd>
+    <dd class="mt-1 text-[11px] leading-tight text-slate-500">prontos</dd>
+  </div>
+  <div class="rounded-2xl border border-slate-800 bg-slate-900 p-3">
+    <dt class="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Dominados</dt>
+    <dd class="mt-1 text-xl font-extrabold leading-none">{{ dominados }}<span class="text-sm font-semibold text-slate-500"> de {{ itens | length }}</span></dd>
+    <dd class="mt-1 text-[11px] leading-tight text-slate-500">80% no mini</dd>
+  </div>
+  <div class="rounded-2xl border border-slate-800 bg-slate-900 p-3">
+    <dt class="text-[11px] font-semibold uppercase tracking-wide text-slate-500">Cartões</dt>
+    <dd class="mt-1 text-xl font-extrabold leading-none">{{ cartoes_aprendidos }}<span class="text-sm font-semibold text-slate-500"> de {{ cartoes_total }}</span></dd>
+    <dd class="mt-1 text-[11px] leading-tight text-slate-500">aprendidos</dd>
+  </div>
+</dl>
+
+{% for g in grupos %}
+<section class="mb-5">
+  <div class="mb-2 flex items-baseline justify-between gap-3">
+    <h2 class="text-base font-extrabold tracking-tight">{{ g.rotulo|pt }}</h2>
+    <p class="text-xs text-slate-500">{{ g.dominados }} de {{ g.itens | length }} {{ 'dominado' if g.itens | length == 1 else 'dominados' }}</p>
+  </div>
+  <div class="grid grid-cols-1 gap-2.5 lg:grid-cols-2">
+    {% for i in g.itens %}
+    {% set c = i.conteudo %}
+    {% set k = i.cartoes %}
+    <article class="rounded-2xl border border-slate-800 bg-slate-900 p-3.5">
+      <div class="flex items-center gap-3">
+        {% if k.total %}
+        <svg viewBox="0 0 44 44" class="h-11 w-11 shrink-0 -rotate-90" role="img"
+             aria-label="{{ k.aprendidos }} de {{ k.total }} cartões aprendidos">
+          <circle cx="22" cy="22" r="18" fill="none" stroke-width="5" class="trilho"></circle>
+          {% if k.aprendidos %}
+          <circle cx="22" cy="22" r="18" fill="none" stroke-width="5" stroke-linecap="round" class="anel-dia"
+                  stroke-dasharray="{{ (k.aprendidos / k.total * 113.1) | round(1) }} 113.1"></circle>
+          {% endif %}
+        </svg>
+        {% endif %}
+        <div class="min-w-0 flex-1">
+          <h3 class="text-[15px] font-bold leading-snug">
+            <a href="/estudo/{{ c.chave }}" class="hover:text-sky-400">{{ c.assunto|pt }}</a>
+          </h3>
+          {% if k.total %}
+          <p class="mt-0.5 flex flex-wrap gap-x-2 text-xs text-slate-400">
+            <span>{{ k.aprendidos }}/{{ k.total }} cartões aprendidos</span>
+            {% if k.para_hoje %}<span class="font-semibold text-sky-400">{{ k.para_hoje }} para hoje</span>{% endif %}
+          </p>
+          {% endif %}
+        </div>
+        {# resultado do ultimo mini-simulado: icone + numero + palavra #}
+        {% if i.prova %}
+        <div class="shrink-0 text-right">
+          <p class="flex items-center justify-end gap-1 text-base font-extrabold leading-none {{ 'text-emerald-400' if i.passou else 'text-amber-400' }}">
+            {{ icone('certo' if i.passou else 'refazer', 'h-4 w-4') }} {{ i.prova.taxa | pct }}
+          </p>
+          <p class="mt-1 text-[11px] text-slate-500">{{ i.prova.acertos }}/{{ i.prova.total }} &middot; {{ 'passou' if i.passou else 'refazer' }}</p>
+        </div>
+        {% else %}
+        <span class="shrink-0 rounded-full bg-slate-800 px-2 py-0.5 text-[11px] font-semibold text-slate-400">novo</span>
+        {% endif %}
+      </div>
+
+      <div class="mt-3 grid grid-cols-[1fr_1fr_1.35fr] gap-2">
+        <a href="/estudo/{{ c.chave }}"
+           class="flex items-center justify-center rounded-xl border border-slate-700 px-2 py-2.5 text-[13px] font-semibold text-slate-200 hover:text-sky-400">Resumo</a>
+        {% if k.total %}
+        <a href="/estudo/{{ c.chave }}/cartoes"
+           class="flex items-center justify-center rounded-xl border border-slate-700 px-2 py-2.5 text-[13px] font-semibold text-slate-200 hover:text-sky-400">Flashcards</a>
+        {% endif %}
+        {% if c.tem_mini %}
+        <form method="post" action="/estudo/{{ c.chave }}/mini" class="contents">
+          <button class="flex items-center justify-center whitespace-nowrap rounded-xl bg-sky-600 px-1 py-2.5 text-[13px] font-bold text-white hover:bg-sky-500">
+            Mini-simulado
+          </button>
+        </form>
+        {% endif %}
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endfor %}
+{% else %}
+<section class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 text-sm text-slate-400">
+  Ainda não há conteúdo de estudo publicado.
+</section>
+{% endif %}
+
+{% if assuntos_do_plano %}
+<p class="mt-4 text-xs text-slate-500">
+  Conteúdo pronto para {{ com_conteudo }} de {{ assuntos_do_plano }} assuntos do seu plano.
+  Os demais entram aos poucos, na ordem da trilha. Onde ainda não há conteúdo, o estudo
+  segue pelo material indicado em cada meta.
+</p>
+{% endif %}
+{% endblock %}

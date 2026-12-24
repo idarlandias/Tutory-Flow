@@ -12,15 +12,25 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.models import Meta, Plano, StatusMeta, TipoMeta
-from app.services.planner import horizonte
+from app.services.planner import (
+    FRACAO_DA_REVISAO,
+    INTERVALOS_PADRAO,  # sem registro de questoes ou 60-85%
+    JANELA_BUSCA_DIAS,
+    MINUTOS_MINIMO_REVISAO,
+    REVISAO_COMPLETA,
+    REVISAO_ENXUTA,
+    gera_revisao,
+    horizonte,
+    minutos_da_revisao,
+    revisao_do_plano,
+)
 
 INTERVALOS_FRACO = (1, 4, 12)  # taxa de acerto < 60%
-INTERVALOS_PADRAO = (1, 7, 30)  # sem registro de questoes ou 60-85%
 INTERVALOS_FORTE = (2, 10, 40)  # taxa de acerto >= 85%
 
-MINUTOS_REVISAO = (0.4, 0.3, 0.25)  # fracao do bloco original por ciclo
-MINUTOS_MINIMO = 20
-JANELA_BUSCA_DIAS = 7
+# nomes antigos, mantidos para quem ja importava daqui
+MINUTOS_REVISAO = FRACAO_DA_REVISAO  # fracao do bloco original por ciclo
+MINUTOS_MINIMO = MINUTOS_MINIMO_REVISAO
 
 
 def intervalos_por_desempenho(taxa: float | None) -> tuple[int, int, int]:
@@ -68,13 +78,25 @@ def primeiro_dia_com_espaco(
     return alvo
 
 
+def modo_de_revisao(plano: Plano) -> str:
+    """Completa (o padrao de sempre) ou enxuta, conforme escolhido no plano."""
+    if revisao_do_plano(plano) == REVISAO_ENXUTA:
+        return REVISAO_ENXUTA
+    return REVISAO_COMPLETA
+
+
 def agendar_revisoes(db: Session, meta: Meta, hoje: date | None = None) -> list[Meta]:
     """Cria as revisoes de uma meta recem-concluida.
 
     Idempotente: se a meta ja tem revisoes agendadas, nao duplica.
     Revisoes que cairiam depois da prova sao descartadas.
+
+    No plano de revisao enxuta, so o bloco de EXERCICIO gera revisao. Como
+    cada assunto tem um exercicio depois da teoria, isso da tres revisoes
+    por assunto em vez de tres por bloco — a carga de revisao cai de cerca
+    de metade do tempo de estudo para perto de um quarto.
     """
-    if meta.tipo in (TipoMeta.REVISAO, TipoMeta.LEI_SECA):
+    if not gera_revisao(meta.tipo, modo_de_revisao(meta.plano)):
         return []
 
     ja_existem = db.scalar(
@@ -89,8 +111,8 @@ def agendar_revisoes(db: Session, meta: Meta, hoje: date | None = None) -> list[
     intervalos = intervalos_por_desempenho(taxa_da_meta(meta))
 
     criadas: list[Meta] = []
-    for ciclo, (dias, fracao) in enumerate(zip(intervalos, MINUTOS_REVISAO), start=1):
-        minutos = max(MINUTOS_MINIMO, int(meta.minutos * fracao))
+    for ciclo, dias in enumerate(intervalos, start=1):
+        minutos = minutos_da_revisao(meta.minutos, ciclo)
         alvo = hoje + timedelta(days=dias)
         if limite and alvo > limite:
             break

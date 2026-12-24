@@ -21,7 +21,7 @@ router = APIRouter(prefix="/tarefas", tags=["tarefas"])
 def _confere_token(recebido: str | None) -> None:
     if not settings.cron_token:
         # 404 e proposital: nao conta para quem sonda que a rota existe
-        raise HTTPException(status_code=404, detail="Nao encontrado")
+        raise HTTPException(status_code=404, detail="Não encontrado")
     if not recebido or not secrets.compare_digest(recebido, settings.cron_token):
         raise HTTPException(status_code=403, detail="Token invalido")
 

@@ -6,9 +6,9 @@
 {% block conteudo %}
 <h1 class="mb-1 text-xl font-semibold">Links dos materiais</h1>
 <p class="mb-4 max-w-3xl text-sm text-slate-400">
-  Cada assunto pode guardar o link da aula ou PDF e o link da lista de questoes.
-  O que voce colar aqui aparece como botao em <strong>toda meta daquele assunto</strong>,
-  inclusive nas revisoes futuras — a meta deixa de ser "estudar sinalizacao" e vira
+  Cada assunto pode guardar o link da aula ou PDF e o link da lista de questões.
+  O que você colar aqui aparece como botão em <strong>toda meta daquele assunto</strong>,
+  inclusive nas revisões futuras — a meta deixa de ser "estudar sinalização" e vira
   "clicou, esta estudando".
 </p>
 
@@ -21,7 +21,7 @@
     <strong class="{% if com_aula %}text-emerald-400{% endif %}">{{ com_aula }}</strong>
   </span>
   <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
-    <span class="text-slate-500">com questoes</span>
+    <span class="text-slate-500">com questões</span>
     <strong class="{% if com_questoes %}text-emerald-400{% endif %}">{{ com_questoes }}</strong>
   </span>
 </div>
@@ -30,7 +30,7 @@
 <section class="mb-5">
   <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold">
     <span class="h-2.5 w-2.5 rounded-full" style="background: {{ d.cor }}"></span>
-    {{ d.nome }}
+    {{ d.nome|pt }}
     <span class="text-xs font-normal text-slate-500">peso {{ d.peso }} · {{ d.pontos }} pts</span>
   </h2>
 

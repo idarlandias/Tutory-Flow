@@ -10,7 +10,9 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
-from app.services import stats
+from app.services import concursos, estudo, stats
+from app.services import hoje as painel_hoje
+from app.services.planner import eh_minimo
 from app.routers.deps import (
     metas_atrasadas,
     metas_do_dia,
@@ -35,6 +37,8 @@ def hoje(
     dia: str | None = None,
     plano_criado: int = 0,
     sobra: int = 0,
+    herdadas: int = 0,
+    sem_par: int = 0,
     db: Session = Depends(get_db),
 ):
     plano = plano_ativo(db)
@@ -62,6 +66,8 @@ def hoje(
             "inicio": _como_data(linha[1]),
             "fim": _como_data(linha[2]),
             "sobra": sobra,
+            "herdadas": herdadas,
+            "sem_par": sem_par,
         }
 
     # meta semanal = soma dos minutos configurados para os 7 dias da semana
@@ -89,7 +95,67 @@ def hoje(
             "dias_para_prova": (plano.edital.data_prova - date.today()).days
             if plano.edital.data_prova
             else None,
+            "semana": painel_hoje.semana(db, plano, semana_de(alvo), date.today()),
+            "disciplinas": _andamento(db, plano),
+            **_agora(db, plano, alvo, metas, atrasadas),
         },
+    )
+
+
+def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
+    """O bloco do topo: o que estudar agora, o anel do dia e o atraso."""
+    total = sum(m.minutos for m in metas)
+    feito = sum(m.minutos for m in metas if m.status == StatusMeta.CONCLUIDA)
+    return {
+        "plano": plano,
+        "dia": alvo,
+        "hoje": date.today(),
+        "agora": painel_hoje.estudar_agora(db, metas, atrasadas),
+        "atraso": painel_hoje.atraso(atrasadas, alvo),
+        "cartoes_hoje": estudo.cartoes_para_hoje(db),
+        # a contagem das provas e a sequencia moram no cartao do anel, que o
+        # HTMX recarrega a cada meta concluida
+        "contagem": painel_hoje.contagem(concursos.painel(db)),
+        "sequencia": stats.sequencia(db, plano),
+        "anel": {
+            "minutos": total,
+            "feito": feito,
+            "progresso": (feito / total * 100) if total else 0,
+            "metas": len(metas),
+            "concluidas": sum(1 for m in metas if m.status == StatusMeta.CONCLUIDA),
+        },
+    }
+
+
+def _andamento(db: Session, plano: Plano) -> list[dict]:
+    """Avanco por disciplina, na ordem do edital, marcando a etapa da vez."""
+    minimas = {d.id for d in plano.edital.disciplinas if eh_minimo(d)}
+    linhas = stats.por_disciplina(db, plano)
+    marcada = False
+    for linha in linhas:
+        linha["minimo"] = linha["id"] in minimas
+        linha["atual"] = False
+        if not marcada and not linha["minimo"] and linha["cobertura"] < 1:
+            linha["atual"] = True
+            marcada = True
+    return linhas
+
+
+@router.get("/fragmentos/agora", response_class=HTMLResponse)
+def fragmento_agora(request: Request, dia: str | None = None, db: Session = Depends(get_db)):
+    """Fragmento HTMX: o topo da tela Hoje, recarregado a cada meta concluida.
+
+    Sem isto o cartao "estude agora" continuaria mostrando a meta que voce
+    acabou de fechar ate recarregar a pagina.
+    """
+    plano = plano_ativo(db)
+    if not plano:
+        return HTMLResponse("")
+    alvo = date.fromisoformat(dia) if dia else date.today()
+    return templates.TemplateResponse(
+        request,
+        "partials/agora.html",
+        _agora(db, plano, alvo, metas_do_dia(db, plano, alvo), metas_atrasadas(db, plano, alvo)),
     )
 
 
@@ -211,5 +277,15 @@ def plano_novo(request: Request, db: Session = Depends(get_db)):
     return templates.TemplateResponse(
         request,
         "plano_novo.html",
-        {"editais": editais, "hoje": date.today(), "plano": ativo, "planos": planos},
+        {
+            "editais": editais,
+            "hoje": date.today(),
+            "plano": ativo,
+            "planos": planos,
+            # edital feito para ser estudado em trilha: o formulario ja
+            # sugere a ordem certa em vez de deixar o rodizio por engano
+            "trilhas": {
+                e.id for e in editais if any(eh_minimo(d) for d in e.disciplinas)
+            },
+        },
     )

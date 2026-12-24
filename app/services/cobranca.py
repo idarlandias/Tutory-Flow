@@ -122,10 +122,10 @@ def enviar(
     hoje = hoje or date.today()
 
     if not settings.cobranca_ligada:
-        return {"enviado": False, "motivo": "telegram nao configurado"}
+        return {"enviado": False, "motivo": "telegram não configurado"}
 
     if not forcar and db.get(CobrancaEnviada, hoje):
-        return {"enviado": False, "motivo": "ja enviada hoje"}
+        return {"enviado": False, "motivo": "já enviada hoje"}
 
     cobranca = montar(db, hoje)
     if cobranca is None:

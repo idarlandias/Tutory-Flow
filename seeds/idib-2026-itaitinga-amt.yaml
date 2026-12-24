@@ -1,0 +1,319 @@
+# IDIB 2026 - Agente Municipal de Transito - ITAITINGA/CE
+#
+# Edital n. 03/2026, de 24/12/2026 (Prefeitura de Itaitinga, banca IDIB).
+# PDF em editais/idib-2026-itaitinga/2026-12-24_edital-03-2026.pdf
+#
+# O QUE E OFICIAL AQUI (lido no edital):
+#   - Prova em 20/03/2027 (sabado), das 08h00 as 12h00, 4 horas (11.4 e 12.1).
+#   - 50 questoes de 5 alternativas, 70 pontos (11.1 e 11.7):
+#       Lingua Portuguesa ................ 15 questoes x 1,0 = 15,0
+#       Conhecimentos Gerais de Itaitinga . 5 questoes x 1,0 =  5,0
+#       Raciocinio Logico Matematico ...... 5 questoes x 1,0 =  5,0
+#       Informatica ....................... 5 questoes x 1,0 =  5,0
+#       Conhecimentos Especificos ........ 20 questoes x 2,0 = 40,0
+#   - Aprovacao (11.6): 50% dos pontos de CADA disciplina E 50% do total.
+#     Sem arredondamento (14.1.1). Na pratica: 8 de 15 em Portugues, 3 de 5
+#     em Itaitinga, em Logica e em Informatica, 10 de 20 nos Especificos.
+#     `nota_minima: 35` guarda o minimo do TOTAL; o minimo por disciplina
+#     esta no bloco `ficha:` (campo `minimo` de cada linha da estrutura).
+#   - 10 vagas (9 ampla + 1 PcD) + 20 de cadastro reserva; R$ 3.928,30; 40h (Anexo I).
+#   - A lista de assuntos (Anexo II) e o cronograma (Anexo V).
+#
+# O QUE E ESTIMATIVA MINHA:
+#   - `horas` de cada assunto. Onde o assunto ja existia no seed de Jaguaribe
+#     a hora foi copiada de la; nos novos e chute de tamanho da materia.
+#   - `peso` aqui e o peso do RODIZIO do plano (quanto a disciplina aparece na
+#     semana), nao o peso da questao. Peso da questao esta em `pontos`.
+#   - A divisao de cada item do Anexo II em assuntos. O edital traz o conteudo
+#     em texto corrido; os nomes iguais aos de Jaguaribe foram mantidos de
+#     proposito, para o progresso poder ser reaproveitado pelo nome.
+#   - SEM incidencia: nao ha contagem de provas anteriores do IDIB. Selo vazio
+#     e honesto, selo chutado nao.
+edital:
+  nome: "IDIB 2026 - Agente Municipal de Transito - Itaitinga/CE"
+  banca: "IDIB"
+  data_prova: "2027-03-20"
+  total_questoes: 50
+  total_pontos: 70
+  nota_minima: 35
+
+# Ficha do concurso: o que aparece na tela Concursos. Tudo lido no edital
+# (Anexo I para vagas e salario; itens 11.1, 11.6, 11.7 e 14.1.1 para a prova).
+# `minimo` e o numero de acertos que da 50% dos pontos da disciplina.
+ficha:
+  sigla: "T"
+  apelido: "Itaitinga - Transito"
+  cargo: "Agente Municipal de Transito"
+  orgao: "Prefeitura de Itaitinga/CE"
+  cor: "#0891b2"
+  horario: "8h as 12h"
+  duracao_min: 240
+  alternativas: 5
+  vagas: 10
+  cadastro_reserva: 20
+  salario: 3928.30
+  taxa: 130.00
+  inscricao_ate: "2027-01-25"
+  minimo_disciplina: 0.5
+  regra: "50% dos pontos em CADA disciplina e 50% do total (35 de 70), sem arredondamento (11.6 e 14.1.1)."
+  estrutura:
+    - { nome: "Lingua Portuguesa", questoes: 15, pontos: 15, minimo: 8 }
+    - { nome: "Conhecimentos de Itaitinga", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Raciocinio Logico Matematico", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Informatica", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Conhecimentos Especificos", questoes: 20, pontos: 40, minimo: 10 }
+
+disciplinas:
+  # 20 questoes, peso 2 = 40 dos 70 pontos. Minimo: 10 acertos. E tambem o
+  # segundo criterio de desempate (14.3, b).
+  - nome: "Conhecimentos Especificos - Agente de Transito"
+    peso: 6
+    questoes: 20
+    pontos: 40.0
+    assuntos:
+      # --- Legislacao de transito: CTB (Lei 9.503/1997) e Anexos I e II
+      - { nome: "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)", horas: 5, material_url: "https://drive.google.com/file/d/1jjiRP3jvCdoNQUad8Hh236nKZHqSYiKr/view", material_nota: "aula 02 — SNT; ver tambem aula 00 (Anexo I, conceitos), 128p" }
+      - { nome: "Normas gerais de circulacao e conduta (art. 26-67)", horas: 7, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 01 — Normas Gerais de Circulacao e Conduta, 171p" }
+      - { nome: "Pedestres e conducao de veiculos nao motorizados (art. 68-71)", horas: 1.5, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 01 — dentro de Normas Gerais, 171p" }
+      - { nome: "Do cidadao e da educacao para o transito (art. 72-79)", horas: 1.5 }
+      - { nome: "Sinalizacao de transito e ordem de prevalencia (art. 80-90)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 03 — Sinalizacao no CTB + Res. 973/22, 47p" }
+      - { nome: "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)", horas: 1, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 04 — Engenharia de Trafego e Fiscalizacao, 77p" }
+      - { nome: "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)", horas: 1.5, material_url: "https://drive.google.com/file/d/1s8KrHmyHYcy285eJCnFYLWK4yVTYqR6v/view", material_nota: "aula 12 — dimensoes de veiculos; ver tambem aula 04 (Veiculos), 38p" }
+      - { nome: "Registro, licenciamento e conducao de escolares (art. 120-139)", horas: 1, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 05 — Registro de Veiculos, 61p" }
+      - { nome: "Habilitacao: categorias, CNH e processo (art. 140-160)", horas: 3 }
+      - { nome: "Infracoes de transito: classificacao (art. 161-255)", horas: 4.5, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 07 — Infracoes por gravidade, 143p" }
+      - { nome: "Penalidades (art. 256-268)", horas: 2, material_url: "https://drive.google.com/file/d/1W34jeKmK5NhiUdnyytuih1h0BhR9tp_4/view", material_nota: "aula 06 — Penalidades e Multa, 92p" }
+      - { nome: "Medidas administrativas e processo de autuacao (art. 269-290)", horas: 2, material_url: "https://drive.google.com/file/d/1hQuwGNzF-0DNgNsdh9Med3IqghQAKOEV/view", material_nota: "aula 13 — Res. 918/22 — processo administrativo de multa, 38p" }
+      - { nome: "Crimes de transito (art. 291-312)", horas: 2, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "aula 08 — Crimes de Transito + artigos mais cobrados, 58p" }
+      - { nome: "CTB Anexo I - Conceitos e definicoes", horas: 1.5 }
+      - { nome: "CTB Anexo II - Sinalizacao", horas: 2 }
+      # --- Resolucoes do CONTRAN, as 15 que o edital cita pelo numero
+      - { nome: "Res. CONTRAN 798/2020 - Fiscalizacao de velocidade", horas: 1.5 }
+      - { nome: "Res. CONTRAN 1031/2026 - Alcoolemia e substancias psicoativas", horas: 2 }
+      - { nome: "Res. CONTRAN 969/2022 - Placas de identificacao de veiculos", horas: 1.5 }
+      - { nome: "Res. CONTRAN 940/2022 - Capacete de seguranca", horas: 1 }
+      - { nome: "Res. CONTRAN 819/2021 - Transporte de criancas menores de 10 anos", horas: 1 }
+      - { nome: "Res. CONTRAN 965/2022 - Areas de estacionamento", horas: 1 }
+      - { nome: "Res. CONTRAN 911/2022 - Veiculos novos antes do registro", horas: 0.5 }
+      - { nome: "Res. CONTRAN 1020/2025 - Formacao de condutores", horas: 2 }
+      - { nome: "Res. CONTRAN 985/2022 - Manual de Fiscalizacao (parte geral, sem fichas)", horas: 3 }
+      - { nome: "Res. CONTRAN 993/2023 - Equipamentos obrigatorios", horas: 1.5 }
+      - { nome: "Res. CONTRAN 996/2023 - Ciclomotores, bicicletas eletricas e autopropelidos", horas: 1.5 }
+      - { nome: "Res. CONTRAN 960/2022 - Vidros: transmitancia luminosa e peliculas", horas: 1 }
+      - { nome: "Res. CONTRAN 968/2022 - Identificacao de veiculos (VIN e vidros)", horas: 1 }
+      - { nome: "Res. CONTRAN 916/2022 - Modificacoes em veiculos", horas: 1 }
+      - { nome: "Res. CONTRAN 955/2022 - Carga nas partes externas do veiculo", horas: 0.5 }
+      # --- Nocoes de Direito Administrativo
+      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2, material_url: "https://drive.google.com/drive/folders/1h5NEr8EocrcUHhrpQQLuP1LHJj6G0xXU", material_nota: "curso-364355 aula 00 — Nocoes Introdutorias, 175p" }
+      - { nome: "Servidores publicos: regimes, cargo, emprego e funcao publica", horas: 2, material_url: "https://drive.google.com/drive/folders/1rJASgOtSEzH4IYyFuRNbCIcwdd7AfET7", material_nota: "flashcards de Direito Administrativo" }
+      - { nome: "Poderes administrativos (com foco no poder de policia)", horas: 2, material_url: "https://drive.google.com/drive/folders/1h5NEr8EocrcUHhrpQQLuP1LHJj6G0xXU", material_nota: "curso-364354 aula 02 — Poderes administrativos, 174p" }
+      # --- Nocoes de Direito Constitucional
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "curso-364346 aula 02 — art. 5, 174p" }
+      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5 }
+      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "curso-364346 aula 06 — Administracao Publica, 195p" }
+      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2 }
+      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2 }
+      # --- Nocoes de Direito Penal e Processual Penal
+      - { nome: "Infracao penal: elementos, especies e sujeitos", horas: 1.5 }
+      - { nome: "Tipicidade, ilicitude, culpabilidade e punibilidade", horas: 2 }
+      - { nome: "Erro de tipo, erro de proibicao e imputabilidade penal", horas: 1.5 }
+      - { nome: "Concurso de pessoas", horas: 1 }
+      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1eP2VHWTPH_aVI_74I-y2AQ_PhDJMXr0T", material_nota: "curso-364348 aulas 02 e 03 — por funcionario e por particular, 312p" }
+      # O edital do Transito diz 'Inquerito policial; notitia criminis', sem artigos.
+      # O nome e o da Guarda (CPP art. 4 ao 23), que e onde o CPP trata do tema.
+      - { nome: "Inquerito policial (CPP art. 4 ao 23)", horas: 1.5 }
+      - { nome: "Acao penal: especies", horas: 1.5 }
+      - { nome: "Jurisdicao e competencia", horas: 1 }
+      - { nome: "Prova: corpo de delito, cadeia de custodia e pericias (CPP art. 158-184)", horas: 2 }
+      # --- Etica profissional
+      - { nome: "Etica profissional, postura e respeito a diversidade", horas: 1 }
+
+  # 15 questoes, peso 1. Minimo: 8 acertos.
+  - nome: "Lingua Portuguesa"
+    peso: 3
+    questoes: 15
+    pontos: 15.0
+    assuntos:
+      - { nome: "Compreensao e interpretacao de textos", horas: 6, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "curso-390443-aula-10, Tipologia Textual, 93p" }
+      - { nome: "Ortografia, acentuacao e emprego da crase", horas: 2.5, material_url: "https://drive.google.com/file/d/1xEBNlZdX3ocVXucr_Do5RPnKYn_y0Lx-/view", material_nota: "fc-port-aula01 — ortografia, acentuacao e crase" }
+      - { nome: "Pontuacao", horas: 1.5 }
+      - { nome: "Classes de palavras e flexao verbal e nominal", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1QeQnHt7zuTR7n7zFf_1eAbS6EtTs0zTl", material_nota: "curso-390443 aulas 02 e 03, Classes de Palavras, 160p" }
+      - { nome: "Vozes verbais: ativa e passiva", horas: 1 }
+      - { nome: "Colocacao pronominal", horas: 1 }
+      - { nome: "Concordancia nominal e verbal", horas: 2.5, material_url: "https://drive.google.com/file/d/14F8TE6WHVuWZuvOm9KuQszWoh1FnzP8z/view", material_nota: "curso-390337-aula-04, Concordancia e Vozes, 22p" }
+      - { nome: "Regencia de nomes e verbos e transitividade", horas: 2.5 }
+      - { nome: "Semantica: sentido dos vocabulos e campos semanticos", horas: 1.5 }
+
+  # 5 questoes, peso 1. Minimo: 3 acertos. SEM MATERIAL ainda: depende da Lei
+  # Organica, da Lei 386/2010 e de fonte oficial sobre o municipio.
+  - nome: "Conhecimentos Gerais do Municipio de Itaitinga"
+    peso: 1
+    questoes: 5
+    pontos: 5.0
+    assuntos:
+      - { nome: "Historia, emancipacao e fundacao de Itaitinga", horas: 1.5 }
+      - { nome: "Geografia, municipios vizinhos e economia de Itaitinga", horas: 1.5 }
+      - { nome: "Lei Organica do Municipio de Itaitinga", horas: 2.5 }
+      - { nome: "Estatuto dos Servidores de Itaitinga (Lei 386/2010)", horas: 2.5 }
+      - { nome: "Administracao municipal e datas comemorativas de Itaitinga", horas: 1 }
+
+  # 5 questoes, peso 1. Minimo: 3 acertos.
+  - nome: "Raciocinio Logico Matematico"
+    peso: 1
+    questoes: 5
+    pontos: 5.0
+    assuntos:
+      - { nome: "Raciocinio logico e nocoes de logica", horas: 2.5 }
+      - { nome: "Resolucao de problemas", horas: 2 }
+      - { nome: "Regra de tres simples e porcentagem", horas: 2 }
+      - { nome: "Conjuntos numericos e operacoes fundamentais", horas: 1.5 }
+      - { nome: "Sequencias, padroes e progressoes (PA e PG)", horas: 1.5 }
+      - { nome: "Equacoes e sistemas do 1 e 2 graus", horas: 1.5 }
+      - { nome: "Contagem: principios, arranjos, combinacoes e permutacoes", horas: 2 }
+      - { nome: "Nocoes de probabilidade", horas: 1.5 }
+      - { nome: "Fundamentos de estatistica", horas: 1.5 }
+      - { nome: "Geometria basica", horas: 1.5 }
+      - { nome: "Sistema monetario brasileiro e sistema de medidas", horas: 1.5 }
+
+  # 5 questoes, peso 1. Minimo: 3 acertos.
+  - nome: "Informatica"
+    peso: 1
+    questoes: 5
+    pontos: 5.0
+    assuntos:
+      - { nome: "Arquitetura de computadores e fundamentos de hardware", horas: 1.5 }
+      - { nome: "Sistemas operacionais: Windows 11 e Ubuntu Linux", horas: 2, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aula 15 (Windows 11, 242p) e aula 16 (Linux, 138p)" }
+      - { nome: "Arquivos, pastas, backup e recuperacao contra desastres", horas: 1.5, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aula 10 — Backup, 48p" }
+      - { nome: "Aplicativos de escritorio: Microsoft Office e Google Workspace", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aulas 11 (Excel), 12 (Word), 13 (PowerPoint), 19-20 (Google)" }
+      - { nome: "LibreOffice: Writer, Calc e Impress", horas: 1.5 }
+      - { nome: "Redes de computadores, Internet e Intranet", horas: 2, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aulas 01 (Protocolos), 02 (Intranet x Extranet), 04 (Busca)" }
+      - { nome: "Navegadores, correio eletronico e mensageria", horas: 1.5, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aulas 05 (Navegadores), 06 (E-mail), 17-18 (redes e WhatsApp)" }
+      - { nome: "Computacao em nuvem: IaaS, PaaS e SaaS", horas: 1.5, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aula 03 — Computacao em Nuvem, 89p" }
+      - { nome: "Seguranca da informacao: malware, antivirus e firewall", horas: 2, material_url: "https://drive.google.com/drive/folders/1gWhJLBBNsH7zAj65z9b886RFkdNzjiyo", material_nota: "aulas 07 (Seguranca), 08 (Malwares), 09 (Antimalware)" }
+      - { nome: "Protecao de dados pessoais e de documentos", horas: 1 }
+
+lei_seca:
+  minutos: 15
+  textos:
+    - "CTB - Normas gerais de circulacao (art. 26-67)"
+    - "CTB - Infracoes (art. 161-255)"
+    - "CTB - Penalidades e medidas administrativas (art. 256-279)"
+    - "CTB - Crimes de transito (art. 291-312)"
+    - "CTB - Habilitacao (art. 140-160)"
+    - "CTB - Anexo I (conceitos e definicoes)"
+    - "Res. CONTRAN 1031/2026 - alcoolemia"
+    - "Res. CONTRAN 798/2020 - velocidade"
+    - "CF/88 - Art. 5 (direitos e garantias)"
+    - "CF/88 - Art. 37 a 41 (administracao publica)"
+    - "Codigo Penal - Crimes contra a Administracao Publica"
+
+# ---------------------------------------------------------------------------
+# CRONOGRAMA OFICIAL - Anexo V do Edital 03/2026, copiado item a item.
+# Os itens 48 (Curso de Formacao) e 49 (Resultado Final) estao no edital como
+# "a definir" e ficam de fora ate terem data: o seed exige data em cada item.
+# O rodape do anexo avisa que as datas podem mudar por retificacao.
+# ---------------------------------------------------------------------------
+cronograma:
+  - { item: 1,  titulo: "Publicacao do edital de abertura", inicio: "2026-12-24" }
+  - { item: 2,  titulo: "Impugnacao ao edital", inicio: "2026-12-24", fim: "2026-12-28", acao: true }
+  - item: 3
+    titulo: "INSCRICOES"
+    inicio: "2026-12-24"
+    fim: "2027-01-25"
+    acao: true
+    descricao: >-
+      Pelo site www.idib.org.br. Taxa de R$ 130,00 por cargo. Subitem 3.5.3:
+      valem as inscricoes em cargos com prova em turnos diferentes, entao da
+      para fazer Agente de Transito (manha) e Guarda Municipal (tarde).
+      Subitem 3.5: dois cargos do MESMO turno, so vale a ultima inscricao.
+    checklist:
+      - titulo: "Fazer a inscricao de Agente Municipal de Transito"
+        detalhe: "No site do IDIB. Conferir o cargo antes de enviar."
+      - titulo: "Pagar a taxa de R$ 130,00"
+        detalhe: "Ultimo dia para gerar e pagar: 25/01/2027 (item 9 do cronograma)."
+        condicional: "nao se aplica com isencao deferida"
+  - item: 4
+    titulo: "Pedido de isencao da taxa"
+    inicio: "2026-12-28"
+    fim: "2026-12-29"
+    acao: true
+    descricao: "So dois dias. Hipoteses e documentos no item 4 do edital (CadUnico e outras)."
+  - { item: 5,  titulo: "Resultado da impugnacao do edital", inicio: "2027-01-04" }
+  - { item: 6,  titulo: "Resultado preliminar dos pedidos de isencao", inicio: "2027-01-08" }
+  - { item: 7,  titulo: "Recurso contra o resultado da isencao", inicio: "2027-01-11", fim: "2027-01-12", acao: true }
+  - { item: 8,  titulo: "Resultado definitivo dos pedidos de isencao", inicio: "2027-01-20" }
+  - { item: 9,  titulo: "Ultimo dia para gerar e pagar a taxa", inicio: "2027-01-25", acao: true }
+  - { item: 10, titulo: "Ultimo dia para documentos de PcD e atendimento especial", inicio: "2027-01-26" }
+  - { item: 11, titulo: "Resultado preliminar de inscricao (PcD e atendimento especial)", inicio: "2027-02-02" }
+  - { item: 12, titulo: "Recurso contra o resultado preliminar de inscricao", inicio: "2027-02-03", fim: "2027-02-04" }
+  - { item: 13, titulo: "Resultado definitivo de inscricao (PcD e atendimento especial)", inicio: "2027-02-22" }
+  - item: 14
+    titulo: "Divulgacao dos locais de prova"
+    inicio: "2027-03-12"
+    acao: true
+    descricao: "No site www.idib.org.br. As provas podem ser em Itaitinga, Fortaleza ou municipios vizinhos (subitem 1.6)."
+    checklist:
+      - titulo: "Baixar o Cartao de Confirmacao de Inscricao (CCI)"
+        detalhe: "O subitem 12.7 pede o CCI no dia da prova."
+      - titulo: "Conferir endereco e trajeto ate o local"
+        detalhe: "Sai na vespera da prova de Jaguaribe (13/03). Ver o trajeto antes."
+  - item: 15
+    titulo: "PROVA OBJETIVA - Agente Municipal de Transito"
+    inicio: "2027-03-20"
+    acao: true
+    descricao: >-
+      Sabado, das 08h00 as 12h00 (horario de Brasilia). 50 questoes, 4 horas.
+      Subitem 12.9: os portoes fecham no horario de inicio da prova.
+    checklist:
+      - titulo: "Chegar 60 minutos antes"
+        detalhe: "Subitem 12.7. Portao fecha as 08h00 e nao entra retardatario."
+      - titulo: "Documento de identidade original com foto"
+      - titulo: "Caneta azul ou preta de material transparente"
+        detalhe: "Subitem 12.7: esferografica, transparente e de ponta grossa."
+      - titulo: "Marcar o tipo de caderno na folha de respostas e assinar"
+        detalhe: "Subitem 11.16: sem o tipo de caderno marcado a nota e zero."
+  - { item: 16, titulo: "Gabaritos preliminares", inicio: "2027-03-22" }
+  - { item: 17, titulo: "Recurso contra os gabaritos preliminares", inicio: "2027-03-23", fim: "2027-03-24", acao: true }
+  - { item: 18, titulo: "Gabaritos definitivos e resultado preliminar da prova objetiva", inicio: "2027-04-12" }
+  - { item: 19, titulo: "Recurso contra o resultado preliminar da prova objetiva", inicio: "2027-04-13", fim: "2027-04-14", acao: true }
+  - { item: 20, titulo: "Resultado definitivo das provas objetivas", inicio: "2027-05-03" }
+  - { item: 21, titulo: "Convocacao para o Teste de Aptidao Fisica (TAF)", inicio: "2027-05-04",
+      descricao: "Anexo VII, 1.1: so quem ficar dentro de 3 vezes (vagas + cadastro reserva)." }
+  - item: 22
+    titulo: "TESTE DE APTIDAO FISICA (TAF)"
+    inicio: "2027-05-15"
+    fim: "2027-05-16"
+    acao: true
+    descricao: >-
+      Eliminatorio. Anexo VII: barra fixa, abdominal supra e corrida de 12
+      minutos, entre outros. Confira os indices no Anexo VII antes de treinar.
+    checklist:
+      - titulo: "Atestado medico no modelo do Anexo VI"
+        detalhe: "Sem o atestado no modelo do edital o candidato e eliminado."
+      - titulo: "Treinar barra fixa"
+        detalhe: "O TAF de Jaguaribe nao tem barra; o de Itaitinga tem."
+  - { item: 23, titulo: "Resultado preliminar do TAF", inicio: "2027-05-19" }
+  - { item: 24, titulo: "Recurso contra o resultado do TAF", inicio: "2027-05-20", fim: "2027-05-21", acao: true }
+  - { item: 25, titulo: "Resultado definitivo do TAF", inicio: "2027-05-31" }
+  - { item: 26, titulo: "Convocacao para a Avaliacao Psicologica", inicio: "2027-06-01" }
+  - { item: 27, titulo: "AVALIACAO PSICOLOGICA", inicio: "2027-06-12", fim: "2027-06-13", acao: true }
+  - { item: 28, titulo: "Resultado preliminar da Avaliacao Psicologica", inicio: "2027-06-29" }
+  - { item: 29, titulo: "Requerimento da entrevista devolutiva", inicio: "2027-06-30", acao: true }
+  - { item: 30, titulo: "Entrevista devolutiva", inicio: "2027-07-03", fim: "2027-07-04" }
+  - { item: 31, titulo: "Recurso contra o resultado da Avaliacao Psicologica", inicio: "2027-07-05", fim: "2027-07-06", acao: true }
+  - { item: 32, titulo: "Resultado definitivo da Avaliacao Psicologica", inicio: "2027-07-15" }
+  - { item: 33, titulo: "Convocacao para Avaliacao Medica e Exame Toxicologico", inicio: "2027-07-16" }
+  - { item: 34, titulo: "Convocacao para a Investigacao Social", inicio: "2027-07-16" }
+  - { item: 35, titulo: "Preencher e enviar a FIC da Investigacao Social", inicio: "2027-07-19", fim: "2027-07-25", acao: true }
+  - { item: 36, titulo: "AVALIACAO MEDICA E EXAME TOXICOLOGICO", inicio: "2027-08-07", fim: "2027-08-08", acao: true }
+  - { item: 37, titulo: "Resultado preliminar da Avaliacao Medica", inicio: "2027-08-11" }
+  - { item: 38, titulo: "Recurso contra o resultado da Avaliacao Medica", inicio: "2027-08-12", fim: "2027-08-13", acao: true }
+  - { item: 39, titulo: "Resultado definitivo da Avaliacao Medica", inicio: "2027-08-23" }
+  - { item: 40, titulo: "Convocacao para a avaliacao biopsicossocial", inicio: "2027-08-24" }
+  - { item: 41, titulo: "Avaliacao biopsicossocial", inicio: "2027-09-04", fim: "2027-09-05" }
+  - { item: 42, titulo: "Resultado preliminar da avaliacao biopsicossocial", inicio: "2027-09-10" }
+  - { item: 43, titulo: "Recurso contra a avaliacao biopsicossocial", inicio: "2027-09-13", fim: "2027-09-14" }
+  - { item: 44, titulo: "Resultado definitivo da avaliacao biopsicossocial", inicio: "2027-09-27" }
+  - { item: 45, titulo: "Resultado preliminar da Investigacao Social", inicio: "2027-09-28" }
+  - { item: 46, titulo: "Recurso contra o resultado da Investigacao Social", inicio: "2027-09-29", fim: "2027-09-30", acao: true }
+  - { item: 47, titulo: "Resultado definitivo da Investigacao Social", inicio: "2027-10-13" }

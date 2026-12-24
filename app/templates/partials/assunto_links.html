@@ -3,8 +3,8 @@
       hx-post="/assuntos/{{ a.id }}/links"
       hx-target="closest .assunto-linha" hx-swap="outerHTML">
 
-  <span class="w-full truncate text-sm sm:w-64" title="{{ a.nome }}">
-    {{ a.nome }}
+  <span class="w-full truncate text-sm sm:w-64" title="{{ a.nome|pt }}">
+    {{ a.nome|pt }}
     {% if salvo %}<span class="ml-1 text-xs text-emerald-400">salvo{% if metas %} · {{ metas }} metas{% endif %}</span>{% endif %}
   </span>
 
@@ -13,7 +13,7 @@
          class="min-w-0 flex-1 rounded bg-slate-800 px-2 py-1 text-xs text-slate-100 placeholder:text-slate-600">
 
   <input type="url" name="questoes_url" value="{{ a.questoes_url }}"
-         placeholder="link das questoes"
+         placeholder="link das questões"
          class="min-w-0 flex-1 rounded bg-slate-800 px-2 py-1 text-xs text-slate-100 placeholder:text-slate-600">
 
   <button class="shrink-0 rounded bg-sky-600 px-3 py-1 text-xs font-medium hover:bg-sky-500">

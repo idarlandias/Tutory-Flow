@@ -33,9 +33,9 @@
     {% for e in p.a_rever[:8] %}
     <div class="flex flex-wrap items-start justify-between gap-2 rounded border border-amber-800/40 bg-slate-900/60 p-2.5">
       <div class="min-w-0 flex-1">
-        <p class="text-sm">{{ e.questao or e.assunto.nome }}</p>
+        <p class="text-sm">{{ e.questao or (e.assunto.nome|pt) }}</p>
         <p class="mt-0.5 text-xs text-slate-500">
-          {{ e.assunto.nome }} · {{ e.data.strftime('%d/%m') }}
+          {{ e.assunto.nome|pt }} · {{ e.data.strftime('%d/%m') }}
           {% if e.revisado_em %}· revisto em {{ e.revisado_em.strftime('%d/%m') }}{% else %}· nunca revisto{% endif %}
         </p>
         {% if e.anotacao %}<p class="mt-1 text-xs text-slate-400">{{ e.anotacao }}</p>{% endif %}
@@ -93,7 +93,7 @@
       <select name="assunto_id" required
               class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
         {% for a in assuntos %}
-        <option value="{{ a.id }}">{{ a.disciplina.nome }} — {{ a.nome }}</option>
+        <option value="{{ a.id }}">{{ a.disciplina.nome|pt }} — {{ a.nome|pt }}</option>
         {% endfor %}
       </select>
     </label>
@@ -103,7 +103,7 @@
       <select name="motivo" required
               class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
         {% for m in motivos %}
-        <option value="{{ m.value }}">{{ m.value }}</option>
+        <option value="{{ m.value }}">{{ m.value|pt }}</option>
         {% endfor %}
       </select>
     </label>
@@ -161,7 +161,7 @@
           <td class="px-3 py-2">
             <div class="flex flex-wrap items-center gap-2">
               <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ a.assunto.disciplina.cor }}"></span>
-              <span>{{ a.assunto.nome }}</span>
+              <span>{{ a.assunto.nome|pt }}</span>
               {{ selo_incidencia(a.assunto) }}
             </div>
           </td>
@@ -191,7 +191,7 @@
     <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
       <div class="flex flex-wrap items-baseline justify-between gap-2">
         <span class="rounded border px-2 py-0.5 text-xs font-medium {{ cor_motivo.get(m.motivo.value, '') }}">
-          {{ m.motivo.value }}
+          {{ m.motivo.value|pt }}
         </span>
         <span class="text-sm tabular-nums">
           <strong>{{ m.quantos }}</strong>
@@ -201,7 +201,7 @@
       <div class="mt-2 h-1.5 overflow-hidden rounded bg-slate-800">
         <div class="h-full rounded bg-sky-500" style="width: {{ (m.fatia * 100) | round(1) }}%"></div>
       </div>
-      <p class="mt-2 text-xs text-slate-400">&#8594; {{ m.conserto }}</p>
+      <p class="mt-2 text-xs text-slate-400">&#8594; {{ m.conserto|pt }}</p>
     </div>
     {% endfor %}
   </div>
@@ -217,7 +217,7 @@
         <div class="min-w-0 flex-1">
           <div class="flex flex-wrap items-center gap-2">
             <span class="rounded border px-2 py-0.5 text-[11px] font-medium {{ cor_motivo.get(e.motivo.value, '') }}">
-              {{ e.motivo.value }}
+              {{ e.motivo.value|pt }}
             </span>
             <span class="text-xs text-slate-500">{{ e.data.strftime('%d/%m/%Y') }}</span>
             {% if e.revisado_em %}
@@ -225,7 +225,7 @@
             {% endif %}
           </div>
           <p class="mt-1.5 text-sm">{{ e.questao or '(sem enunciado)' }}</p>
-          <p class="mt-0.5 text-xs text-slate-500">{{ e.assunto.nome }}</p>
+          <p class="mt-0.5 text-xs text-slate-500">{{ e.assunto.nome|pt }}</p>
           {% if e.anotacao %}
           <p class="mt-1.5 border-l-2 border-slate-700 pl-2 text-xs text-slate-400">{{ e.anotacao }}</p>
           {% endif %}

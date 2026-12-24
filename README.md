@@ -116,6 +116,58 @@ A faixa se recarrega sozinha a cada meta concluida: a resposta do `POST /metas/{
 traz o cabecalho `HX-Trigger: metaConcluida` e o bloco escuta esse evento. O gatilho fica
 no servidor de proposito — um `hx-on` no formulario e destruido pelo swap antes de rodar.
 
+### 5.1 Visual (`app/templates/base.html`, `app/static/style.css`)
+
+A identidade visual mora em dois lugares, e so neles:
+
+- **`tailwind.config` em `base.html`**: a fonte (Plus Jakarta Sans) e os tons de
+  fundo (`slate`, puxado para o azul-marinho) e de destaque (`sky`). Como os
+  templates usam as classes do Tailwind, mudar um tom ali muda o app inteiro.
+- **`style.css`**: o `@font-face`, os gradientes dos cartoes de destaque, o anel
+  do dia e o tema claro, que continua sendo um remapeamento das classes escuras
+  (`tests/test_tema.py` cobra que toda cor nova tenha par no claro).
+  No claro, os acentos (azul, verde, ambar, vermelho) mantem o matiz e descem para o tom
+  700/800, o cinza de legenda e mais escuro e botao de cor cheia tem sempre texto branco:
+  todo texto passa de 4.5:1 (o mesmo teste faz a conta do contraste).
+
+A fonte vai junto com o app, em `app/static/fonts/` (arquivo unico, variavel,
+27 KB; licenca SIL OFL no mesmo diretorio). Nada e pedido a servidor de fonte de
+terceiro.
+
+Regras de cor que as telas seguem:
+
+- barra de progresso e anel sao sempre azuis: e quantidade. A cor da disciplina
+  fica na bolinha ou na tarja, sempre com o nome escrito ao lado;
+- verde, ambar e vermelho sao estado (feito, atencao, atraso) e vem com icone e
+  palavra — nunca so a cor.
+
+No celular a tela Hoje segue esta ordem: anel do dia com a contagem das provas,
+"Estude agora", o atraso e os flashcards que vencem, a lista de metas e, por
+fim, onde voce esta na trilha e a semana. A barra de baixo tem Hoje, Trilha,
+Estudo, Erros e Concursos; a Agenda fica na barra de cima.
+
+
+**Acentos na tela (`app/services/acentos.py`, filtro `|pt`).** O banco e os seeds guardam os
+nomes sem acento ("Infracoes de transito") e eles nao podem ser renomeados: o progresso de
+um plano para o outro e casado pelo nome. O acento entra so na hora de mostrar:
+
+```
+{{ assunto.nome|pt }}   ->   Infrações de trânsito
+```
+
+- Use `|pt` em todo nome que vem do banco ou dos seeds e aparece como texto. Nunca em
+  `value=`, `href=`, `name=` ou atributo HTMX/Alpine (ha teste que barra).
+- Texto fixo de template e mensagem do Python sao escritos ja com acento.
+- O filtro so troca palavra de leitura unica (sufixos -cao/-coes/-ao/-oes e um dicionario).
+  "e"/"é", "esta"/"está", "tem"/"têm", "as"/"às" dependem da frase e ficam como estao: em
+  texto longo vindo dos seeds (descricao de evento do cronograma) ainda pode faltar um "é".
+- Valor gravado nao muda: motivo do erro e titulo de revisao continuam sem acento no banco.
+
+**Tela Estudo.** Lista na ordem do plano, agrupada por materia. Em cada assunto: anel azul
+(quanto dos cartoes ja foi aprendido), resultado do ultimo mini-simulado (icone + numero +
+palavra) e tres botoes do mesmo tamanho. No mini-simulado, os dez numeros das questoes cabem
+em uma linha no celular.
+
 ### 6. Agenda da semana
 
 Os sete dias aparecem lado a lado (uma coluna por dia em telas largas, empilhados no
@@ -236,6 +288,197 @@ Logo apos criar, a tela Hoje confirma com um aviso verde dizendo quantas metas f
 geradas e em que periodo. Sem esse aviso a tela ficava identica a de antes e parecia que
 a criacao tinha falhado.
 
+### Ordem de estudo: rodizio ou trilha
+
+Ao criar o plano voce escolhe a ordem (`app/services/planner.py`):
+
+- **Rodizio** (padrao): intercala as disciplinas pelo peso. Um pouco de cada toda semana.
+- **Trilha**: uma disciplina por vez, na ordem em que estao no edital. Serve a quem tem
+  menos tempo do que materia — o que nao couber e o fim da lista, e nao um pedaco de cada
+  disciplina. Disciplinas cujo nome comeca com `Minimo` ou `Paralelo` ficam fora dessa
+  fila e correm em paralelo, com cota fixa: 1h por semana para cada ponto de `peso`
+  (`Minimo - Informatica` com peso 1 = 1h; `Paralelo - Lingua Portuguesa` com peso 3 = 3h).
+  Somadas, nao passam de 60% da materia nova da semana. Serve para nao zerar disciplina
+  eliminatoria. Desmarcando a cota semanal, elas vao para o fim.
+
+No terminal: `scripts/concurso.py plano ... --ordem trilha [--sem-minimo] [--revisao enxuta]`.
+
+### Revisoes: completas ou enxutas
+
+As revisoes nascem a cada meta concluida e disputam o mesmo tempo do dia. Ao criar o plano
+voce escolhe quanto elas pesam:
+
+- **Completas** (padrao): tres revisoes (D+1, D+7, D+30) para cada bloco concluido.
+- **Enxutas**: so o bloco de exercicio gera revisao, ou seja, tres revisoes por assunto.
+
+Simulacao dia a dia do edital da trilha, do zero, a 3h por dia por 79 dias (cerca de 220h).
+Assuntos com a teoria fechada ate a vespera da primeira prova:
+
+| Revisoes | Tempo em revisao | Materia nova | CTB | Direito comum | Resolucoes | Portugues | Logica |
+|---|---|---|---|---|---|---|---|
+| Completas | 114h (51%) | 90h | 9 de 20 | 0 de 7 | 0 de 21 | 6 de 18 | 6 de 11 |
+| Enxutas | 45h (20%) | 160h | 20 de 20 | 6 de 7 | 0 de 21 | 11 de 18 | 9 de 11 |
+
+Nos dois casos Resolucoes, Guarda e o resto do Direito, as ultimas da fila, nao entram. Na
+trilha desse edital, Portugues (3h por semana) e Logica (2h) correm em paralelo por serem
+ponto fraco de quem vai fazer a prova e eliminatorias em Itaitinga; mudar a cota e mudar o
+`peso` no seed.
+
+A fila principal e: 1. CTB, 2. os 7 assuntos de Direito que caem nas tres provas,
+3. Resolucoes, 4. Guarda, 5. o resto do Direito. O Direito comum subiu porque cada hora
+nele vale para as tres provas. O preco: com as Resolucoes em 2o lugar cabiam 9 das 21
+resolucoes (e nenhum Direito); agora cabem 6 dos 7 de Direito e nenhuma resolucao. Trocar
+de volta e trocar a ordem das disciplinas no seed.
+
+A escolha fica guardada no plano (tabela `opcoes_plano`) porque vale a cada meta concluida,
+nao so na criacao.
+
+**Lugar guardado para as revisoes.** Plano criado com essa escolha ja reserva, nos dias
+futuros, o tempo das revisoes que cada bloco vai gerar (`guardar_lugar_das_revisoes` em
+`app/services/planner.py`; o replanejamento faz o mesmo). Consequencias:
+
+- quem estuda exatamente o combinado nao aparece em atraso (antes a revisao chegava por cima
+  de um dia ja cheio de materia nova, e a simulacao acima pedia de 10 a 21 replanejamentos);
+- a conta de "assuntos que nao cabem ate a prova" da tela Trilha passa a incluir as revisoes;
+- na Agenda, dia futuro aparece com menos minutos que a sua capacidade: o resto e o lugar das
+  revisoes, que so viram meta quando o bloco de origem e concluido;
+- a cota semanal das disciplinas paralelas e medida sobre a materia nova que cabe na semana,
+  e nao sobre a semana inteira (`CARGA_DE_REVISAO`).
+
+Plano antigo, sem linha em `opcoes_plano`, segue como era: revisoes completas e nenhum lugar
+guardado. No terminal o mesmo vale para `plano` sem `--revisao`. `tests/test_ritmo.py` estuda
+o plano dia a dia com as regras do app e cobra tudo isso.
+
+### Trocar de plano sem perder o estudo
+
+Com **Trazer o que ja estudei** marcado, o plano novo recebe uma copia do historico do
+plano ativo (`app/services/migracao.py`): metas concluidas com tempo e acertos, revisoes
+ja agendadas e o caderno de erros. O par e achado pelo **nome do assunto**; assunto que so
+existe no plano antigo fica guardado la, e a tela avisa quantos foram. O plano antigo nao
+e alterado.
+
+## Trilha e Concursos
+
+- **Trilha** (`/trilha`, `app/services/trilha.py`): cada disciplina e uma etapa, com os
+  assuntos e o estado de cada um. *Dominado* exige teoria concluida **e** pelo menos 10
+  questoes registradas no assunto com 80% de acerto; quem so leu fica em *Falta treinar*,
+  e quem treinou abaixo de 80% fica em *Reforcar*. Onde ha mini-simulado no app, quem
+  decide e o ultimo entregue (secao Estudo, abaixo). Assunto que nao cabe ate a prova
+  aparece como *fora do prazo*.
+- **Concursos** (`/concursos`, `app/services/concursos.py`): um cartao por prova com
+  contagem regressiva, vagas, salario, estrutura e nota minima por disciplina; os proximos
+  prazos dos cronogramas; e o que e materia comum ou exclusiva de cada banca. Os dados
+  do cartao vem do bloco `ficha:` do seed (tabela `fichas_concurso`, criada sozinha no
+  boot). O comum x exclusivo vem das etiquetas `[J+T+G]` no comeco de `material_nota`
+  dos assuntos da trilha.
+
+No celular, as cinco telas do dia a dia (Hoje, Trilha, Agenda, Erros, Concursos) ficam
+numa barra fixa embaixo.
+
+## Estudo: resumo, flashcards e mini-simulado
+
+`/estudo` traz o conteudo do proprio app para os assuntos que ja tem arquivo em
+`app/conteudo/`. Cada assunto tem tres passos:
+
+1. **Resumo** (`/estudo/<chave>`): blocos curtos, com o artigo ao lado de cada ponto e a
+   fonte oficial no rodape, com a data em que foi conferida.
+2. **Flashcards** (`/estudo/<chave>/cartoes`): repeticao espacada em caixas. *Errei* traz
+   o cartao de volta no mesmo dia; *Dificil* mantem o intervalo; *Acertei* aumenta. Os
+   intervalos sao 1, 3, 7, 14 e 30 dias. A tela Hoje avisa quando ha cartao vencido, e
+   `/estudo/revisar` junta os vencidos de todos os assuntos.
+3. **Mini-simulado**: 10 questoes sorteadas, com as alternativas embaralhadas a cada
+   tentativa. Passa com 80% (8 de 10). Depois da entrega vem o gabarito comentado, com a
+   base legal, a citacao literal da lei e a explicacao. Cada erro vai para o caderno de
+   erros com a resposta certa. Aberto a partir de uma meta de exercicio ou de revisao, o
+   resultado conclui a meta com um toque.
+
+Na Trilha, onde o assunto tem mini-simulado vale o **ultimo** que foi entregue: 80% ou
+mais (com a teoria concluida) e *Dominado*; menos que isso e *Reforcar*. Sem nenhum mini
+entregue, continua valendo a regra das questoes registradas, entao o historico trazido
+de outro plano nao se perde.
+
+O que mora onde:
+
+- `app/conteudo/*.yaml`: o conteudo (resumo, cartoes, questoes). Vai junto com o codigo e
+  nao e copiado para o banco. Formato e regras em `app/conteudo/_LEIAME.md`.
+- `app/services/conteudo.py`: le e valida os arquivos. Arquivo fora do formato derruba o
+  boot com a mensagem do que esta errado, em vez de publicar gabarito quebrado.
+- `app/services/estudo.py`: as caixas dos flashcards e a correcao do mini-simulado.
+- Tabelas novas, criadas sozinhas no boot: `cartoes_estudo`, `provas_estudo` e
+  `respostas_estudo`. Nenhuma tabela antiga muda. Nao ha chamada a API paga.
+
+**De onde vem o conteudo.** Do texto oficial da lei, escrito em portugues simples. As
+questoes sao originais; nada e copiado de banco de questoes, curso ou prova anterior.
+Toda questao cita artigo, paragrafo e inciso. Antes de publicar:
+
+```
+python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-oficial-baixada.htm>
+```
+
+O script confirma que cada citacao esta, literalmente, dentro do artigo citado (ou da
+Base citada, no Acordo Ortografico; ou do item citado, no Manual de Redacao da Presidencia —
+PDF passa antes por `pdftotext -layout`). Os testes (`tests/test_conteudo.py`) nao confiam no
+arquivo e refazem o gabarito:
+
+- lei (CTB), Acordo Ortografico e Manual de Redacao: repetem a conferencia contra o trecho
+  guardado em `tests/fontes/`;
+- infracoes (CTB, arts. 161 a 255): a gravidade, a multa, a suspensao e a medida
+  administrativa de cada alternativa sao relidas no artigo guardado; so a do gabarito pode
+  bater com a lei;
+- pontuacao: nas questoes "qual frase esta certa", as cinco alternativas sao a mesma frase
+  e a certa e remontada pela regra do Manual;
+- ortografia e acentuacao: a palavra do gabarito tem de ser exemplo dado pelo proprio
+  Acordo, e a grafia das alternativas erradas nao pode existir nele;
+- logica: tabela-verdade; problemas, regra de tres, porcentagem, conjuntos numericos e
+  estatistica: a conta e refeita e so a alternativa do gabarito fecha (as contas usadas no
+  resumo tambem);
+- concordancia e regencia: a forma que o Manual manda usar e procurada nas cinco
+  alternativas e so pode aparecer na do gabarito; as questoes sobre o que o Manual admite
+  (duas formas certas) ficam so com a citacao conferida;
+- interpretacao: a base de cada questao existe no texto de apoio.
+
+Assuntos com conteudo hoje (13 dos 131 da trilha):
+
+| Assunto | Fonte | Cartoes | Questoes |
+|---|---|---|---|
+| CTB, arts. 1 a 25 (Sistema Nacional de Transito) | CTB compilado, Planalto | 18 | 20 |
+| CTB, arts. 26 a 67 (normas de circulacao e conduta) | CTB compilado, Planalto | 16 | 18 |
+| CTB, arts. 161 a 255 (infracoes de transito) | CTB compilado, Planalto | 20 | 20 |
+| Portugues: interpretacao de textos | textos escritos para o app | 14 | 15 |
+| Portugues: ortografia, acentuacao e crase | Acordo Ortografico (Decreto 6.583/2008), Planalto | 20 | 20 |
+| Portugues: pontuacao | Manual de Redacao da Presidencia da Republica, 3a ed. (2018), gov.br | 19 | 16 |
+| Portugues: concordancia nominal e verbal | Manual de Redacao da Presidencia, item 11.7 | 20 | 17 |
+| Portugues: regencia de nomes e verbos | Manual de Redacao da Presidencia, item 11.8 | 19 | 17 |
+| Logica: nocoes de logica | definicoes usuais, provadas nos testes | 14 | 16 |
+| Logica: resolucao de problemas | aritmetica, conta refeita nos testes | 15 | 16 |
+| Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
+| Logica: conjuntos numericos e operacoes fundamentais | aritmetica, conta refeita nos testes | 17 | 16 |
+| Logica: fundamentos de estatistica | aritmetica, conta refeita nos testes | 15 | 16 |
+
+Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
+praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas
+questoes nao tem prova automatica, so a citacao conferida.
+
+Concordancia e regencia: so os casos e os verbos que o Manual traz (itens 11.7 e 11.8). Casos
+de gramatica que ele nao trata ("e proibido", "meio", "bastante"; verbos como chegar, esquecer,
+pagar) nao entram, porque nao ha fonte oficial para citar. Classes de palavras e colocacao
+pronominal vem antes na trilha, mas o Manual nao cobre: ficam sem conteudo ate haver fonte.
+
+Pontuacao: a fonte e o Manual de Redacao da Presidencia (itens 10.1, 10.4, 10.5 e 11.9). Ele
+nao detalha todos os casos de virgula da gramatica (virgula antes de "e", oracoes deslocadas)
+nem trata de reticencias; o resumo avisa isso e nao ensina o que a fonte nao traz. As questoes
+de conceito ("as virgulas separam um aposto") valem pela citacao conferida, sem prova automatica.
+
+Infracoes: o resumo cobre os artigos que mais diferenciam uma infracao da outra, nao os 95.
+Varios artigos ainda escrevem "apreensao do veiculo" como penalidade, embora o inciso do
+art. 256 que a previa tenha sido revogado pela Lei 13.281/2016; as questoes seguem o texto do
+artigo citado e o aviso do assunto diz isso.
+
+**O que isso nao garante.** A conferencia pega citacao inventada e artigo trocado. Nao
+pega enunciado ambiguo. E a lei muda: se a data de conferencia de um assunto estiver
+antiga, rode o script de novo contra a pagina atual. O resumo tambem nao substitui a
+leitura da lei nem o seu material; ele e o roteiro e o treino.
+
 ## Estrutura
 
 ```
@@ -246,7 +489,8 @@ app/
   models/          # Edital, Disciplina, Assunto, Plano, Meta, Sessao
   schemas/         # pydantic (API JSON)
   routers/         # paginas, planos, metas, desempenho
-  services/        # planner, scheduler, revisao, stats, seed
+  services/        # planner, scheduler, revisao, stats, seed, conteudo, estudo
+  conteudo/        # resumo, flashcards e questoes por assunto (YAML)
   templates/       # Jinja2 + HTMX
   static/          # cronometro (Alpine) e css
 seeds/             # editais em YAML

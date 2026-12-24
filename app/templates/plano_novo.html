@@ -7,7 +7,7 @@
 <section class="mb-8">
   <h1 class="mb-1 text-xl font-semibold">Seus planos</h1>
   <p class="mb-3 text-sm text-slate-400">
-    So um fica ativo por vez. Os outros ficam arquivados com o historico intacto —
+    Só um fica ativo por vez. Os outros ficam arquivados com o histórico intacto —
     reative quando quiser voltar.
   </p>
 
@@ -17,13 +17,13 @@
                 {% if p.ativo %}border-emerald-700 bg-emerald-900/15{% else %}border-slate-800 bg-slate-900/50{% endif %}">
       <div class="min-w-0 flex-1">
         <p class="font-medium">
-          {{ p.obj.nome }}
+          {{ p.obj.nome|pt }}
           {% if p.ativo %}
           <span class="ml-1 rounded bg-emerald-600/30 px-1.5 py-0.5 text-xs text-emerald-300">ativo</span>
           {% endif %}
         </p>
         <p class="text-xs text-slate-500">
-          {{ p.obj.edital.nome }} · inicio {{ p.obj.data_inicio.strftime('%d/%m/%Y') }}
+          {{ p.obj.edital.nome|pt }} · início {{ p.obj.data_inicio.strftime('%d/%m/%Y') }}
           · {{ p.metas }} metas · criado {{ p.obj.criado_em.strftime('%d/%m %H:%M') }}
         </p>
       </div>
@@ -36,7 +36,7 @@
           <button class="rounded bg-sky-600 px-3 py-1 text-sm hover:bg-sky-500">ativar</button>
         </form>
         <form method="post" action="/planos/{{ p.obj.id }}/excluir"
-              onsubmit="return confirm('Excluir {{ p.obj.nome }} e as {{ p.metas }} metas dele? Nao da pra desfazer.')">
+              onsubmit="return confirm('Excluir {{ p.obj.nome }} e as {{ p.metas }} metas dele? Não dá pra desfazer.')">
           <button class="rounded px-3 py-1 text-sm text-slate-500 hover:bg-red-900/40 hover:text-red-300">
             excluir
           </button>
@@ -51,20 +51,20 @@
 
 <h1 class="mb-1 text-xl font-semibold">Criar plano de estudos</h1>
 <p class="mb-5 text-sm text-slate-400">
-  O plano intercala as disciplinas pelo peso do edital e respeita os minutos que voce
-  tem em cada dia da semana.
-  {% if plano %}<span class="text-amber-400">Criar um novo arquiva o plano atual (o historico fica salvo).</span>{% endif %}
+  O plano respeita os minutos que você tem em cada dia da semana. A ordem das disciplinas
+  você escolhe abaixo: rodízio ou trilha.
+  {% if plano %}<span class="text-amber-400">Criar um novo arquiva o plano atual (o histórico fica salvo).</span>{% endif %}
 </p>
 
 <form method="post" action="/planos" class="space-y-5">
   <div class="grid gap-4 sm:grid-cols-2">
     <label class="block text-sm">
       <span class="text-slate-400">Edital</span>
-      <select name="edital_id" required
+      <select name="edital_id" id="campo-edital" required
               class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
         {% for e in editais %}
-        <option value="{{ e.id }}">
-          {{ e.nome }}
+        <option value="{{ e.id }}" {% if e.id in trilhas %}data-trilha="1"{% endif %}>
+          {{ e.nome|pt }}
           {%- if e.data_prova %} — prova {{ e.data_prova.strftime('%d/%m/%Y') }}
           {%- else %} — sem data definida{% endif %}
         </option>
@@ -73,7 +73,7 @@
     </label>
 
     <label class="block text-sm">
-      <span class="text-slate-400">Inicio</span>
+      <span class="text-slate-400">Início</span>
       <input type="date" name="data_inicio" value="{{ hoje }}" required
              class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
     </label>
@@ -86,14 +86,14 @@
   </label>
 
   <fieldset>
-    <legend class="mb-2 text-sm text-slate-400">Minutos disponiveis por dia</legend>
+    <legend class="mb-2 text-sm text-slate-400">Minutos disponíveis por dia</legend>
     <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
       {% for campo, rotulo, valor in [
-        ('minutos_seg','Seg',120), ('minutos_ter','Ter',120), ('minutos_qua','Qua',120),
-        ('minutos_qui','Qui',120), ('minutos_sex','Sex',120), ('minutos_sab','Sab',180),
-        ('minutos_dom','Dom',0)] %}
+        ('minutos_seg','Seg',180), ('minutos_ter','Ter',180), ('minutos_qua','Qua',180),
+        ('minutos_qui','Qui',180), ('minutos_sex','Sex',180), ('minutos_sab','Sab',180),
+        ('minutos_dom','Dom',180)] %}
       <label class="block text-center text-xs text-slate-400">
-        {{ rotulo }}
+        {{ rotulo|pt }}
         <input type="number" name="{{ campo }}" value="{{ valor }}" min="0" step="15"
                class="mt-1 w-full rounded bg-slate-800 px-2 py-1.5 text-center text-slate-100">
       </label>
@@ -104,11 +104,74 @@
   <label class="flex items-center gap-2 text-sm">
     <input type="checkbox" name="incluir_lei_seca" value="true" checked
            class="h-4 w-4 rounded bg-slate-800">
-    <span>Incluir leitura diaria de lei seca (reserva 15 min de cada dia)</span>
+    <span>Incluir leitura diária de lei seca (reserva 15 min de cada dia)</span>
   </label>
+
+  <fieldset class="space-y-2 rounded-lg border border-slate-800 p-3">
+    <legend class="px-1 text-sm text-slate-400">Ordem de estudo</legend>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="ordem" value="rodizio" checked class="mt-1 h-4 w-4">
+      <span><strong>Rodízio</strong> — intercala as disciplinas pelo peso. Um pouco de cada toda semana.</span>
+    </label>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="ordem" value="trilha" id="ordem-trilha" class="mt-1 h-4 w-4">
+      <span><strong>Trilha</strong> — uma disciplina por vez, na ordem do edital. Se faltar tempo,
+        fica de fora o fim da lista, e não um pedaço de cada matéria.</span>
+    </label>
+    <label class="flex items-start gap-2 pl-6 text-sm text-slate-300">
+      <input type="checkbox" name="minimo_semanal" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">
+      <span>Na trilha, manter a cota semanal das disciplinas paralelas (as que começam com
+        "Mínimo" ou "Paralelo" no edital: 1h por semana para cada ponto de peso). Evita
+        zerar uma disciplina eliminatória.</span>
+    </label>
+  </fieldset>
+
+  <fieldset class="space-y-2 rounded-lg border border-slate-800 p-3">
+    <legend class="px-1 text-sm text-slate-400">Revisões</legend>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="revisao" value="completa" checked class="mt-1 h-4 w-4">
+      <span><strong>Completas</strong> — três revisões para cada bloco concluído. Fixa mais,
+        mas toma perto de metade do tempo de estudo.</span>
+    </label>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="revisao" value="enxuta" id="revisao-enxuta" class="mt-1 h-4 w-4">
+      <span><strong>Enxutas</strong> — três revisões por assunto, depois do exercício. Toma
+        perto de um quinto do tempo e deixa o resto para matéria nova. Indicado quando
+        o edital é maior que o tempo até a prova.</span>
+    </label>
+  </fieldset>
+
+  {% if plano %}
+  <label class="flex items-start gap-2 text-sm">
+    <input type="checkbox" name="trazer_progresso" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">
+    <span>Trazer o que já estudei em <strong>{{ plano.nome|pt }}</strong>. Assunto com o mesmo nome
+      entra como já feito, com acertos, revisões agendadas e caderno de erros. O plano atual
+      fica arquivado sem perder nada.</span>
+  </label>
+  {% endif %}
 
   <button class="rounded bg-sky-600 px-4 py-2 font-medium hover:bg-sky-500">
     Gerar plano
   </button>
+
+  <script>
+    // Edital feito para trilha ja sugere a ordem e a revisao certas. E so
+    // sugestao: quem quiser outra coisa troca o botao antes de gerar.
+    (function () {
+      var campo = document.getElementById('campo-edital');
+      var trilha = document.getElementById('ordem-trilha');
+      var enxuta = document.getElementById('revisao-enxuta');
+      if (!campo || !trilha) return;
+      function sugerir() {
+        var opcao = campo.options[campo.selectedIndex];
+        if (opcao && opcao.dataset.trilha) {
+          trilha.checked = true;
+          if (enxuta) enxuta.checked = true;
+        }
+      }
+      campo.addEventListener('change', sugerir);
+      sugerir();
+    })();
+  </script>
 </form>
 {% endblock %}

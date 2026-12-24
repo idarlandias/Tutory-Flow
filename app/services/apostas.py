@@ -45,10 +45,10 @@ def _confianca(assunto) -> tuple[str, str]:
     uma prova so.
     """
     if not assunto.provas or "/" not in assunto.provas:
-        return "baixa", "sem medicao"
+        return "baixa", "sem medição"
     com, total = (int(x) for x in assunto.provas.split("/"))
     if total == 0:
-        return "baixa", "sem medicao"
+        return "baixa", "sem medição"
     razao = com / total
 
     if assunto.tendencia == "alta":
@@ -60,7 +60,7 @@ def _confianca(assunto) -> tuple[str, str]:
     if razao >= 0.4:
         return "media", f"apareceu em {com} das {total} provas"
     if com == 0:
-        return "baixa", f"nao apareceu nas {total} provas medidas"
+        return "baixa", f"não apareceu nas {total} provas medidas"
     return "baixa", f"so {com} vez em {total} provas"
 
 

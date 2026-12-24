@@ -15,7 +15,7 @@ class SessaoIn(BaseModel):
     @model_validator(mode="after")
     def valida_acertos(self) -> "SessaoIn":
         if self.acertos > self.total_questoes:
-            raise ValueError("acertos nao podem superar o total de questoes")
+            raise ValueError("acertos não podem superar o total de questões")
         return self
 
 

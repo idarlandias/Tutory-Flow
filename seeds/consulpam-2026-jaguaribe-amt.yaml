@@ -50,6 +50,22 @@ edital:
   total_pontos: 100
   nota_minima: 50
 
+# Ficha do concurso: o que aparece na tela Concursos. So entra o que esta no
+# edital. Vagas, salario e taxa ficam de fora de proposito: nao estao neste
+# arquivo, e campo ausente a tela omite em vez de inventar.
+ficha:
+  sigla: "J"
+  apelido: "Jaguaribe - Transito"
+  cargo: "Agente Municipal de Transito"
+  orgao: "Prefeitura de Jaguaribe/CE"
+  cor: "#6366f1"
+  horario: "9h as 12h (portoes fecham 08h40)"
+  duracao_min: 180
+  regra: "Minimo de 50 pontos (50% do total) e pelo menos um acerto em cada uma das duas areas (13.4)."
+  estrutura:
+    - { nome: "Conhecimentos Gerais", questoes: 20, pontos: 50, minimo: 1 }
+    - { nome: "Conhecimentos Especificos", questoes: 20, pontos: 50, minimo: 1 }
+
 disciplinas:
   # ---------------- CONHECIMENTOS ESPECIFICOS (20 questoes, 50 pts) ---------
   - nome: "Legislacao de Transito (CTB + CONTRAN + MBST)"

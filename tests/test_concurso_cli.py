@@ -58,6 +58,36 @@ def test_plano_gera_e_cobre_todos_os_assuntos(banco, capsys):
     assert concurso.main(["conferir"]) == 0
 
 
+def test_plano_com_revisao_guarda_lugar_e_diz_o_que_nao_cabe(banco, capsys):
+    """O mesmo plano do teste acima, agora contando o tempo das revisoes:
+    151h de materia nova mais tres revisoes por bloco nao cabem em 235h. O
+    comando tem de dizer isso em vez de prometer cobertura total."""
+    assert concurso.main([
+        "plano", "--edital", "Jaguaribe", "--nome", "Com revisao",
+        "--inicio", "2026-09-15", "--limite", "2026-11-24",
+        "--semana", "210,210,210,210,210,240,120", "--revisao", "completa",
+    ]) == 0
+    completa = capsys.readouterr().out
+    assert "NAO COUBERAM" in completa
+
+    assert concurso.main([
+        "plano", "--edital", "Jaguaribe", "--nome", "Enxuto",
+        "--inicio", "2026-09-15", "--limite", "2026-11-24",
+        "--semana", "210,210,210,210,210,240,120", "--revisao", "enxuta",
+    ]) == 0
+    enxuta = capsys.readouterr().out
+
+    def de_fora(saida: str) -> int:
+        if "NAO COUBERAM" not in saida:
+            return 0
+        return int(saida.split("NAO COUBERAM")[1].split()[0])
+
+    assert de_fora(enxuta) < de_fora(completa), "a revisao enxuta tem de caber mais"
+    with SessionLocal() as db:
+        plano = db.query(Plano).filter(Plano.nome == "Enxuto").one()
+        assert plano.opcoes.revisao == "enxuta"
+
+
 def test_plano_avisa_quando_nao_cabe(banco, capsys):
     """Meia hora por dia nao cabe 151h. O comando tem que DIZER isso, nao
     entregar um plano pela metade em silencio."""

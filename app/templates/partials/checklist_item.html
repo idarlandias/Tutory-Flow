@@ -10,7 +10,7 @@
           hx-target="#prov-{{ item.id }}"
           hx-swap="outerHTML"
           aria-pressed="{{ 'true' if item.feito else 'false' }}"
-          aria-label="{{ 'Desmarcar' if item.feito else 'Marcar' }}: {{ item.titulo }}"
+          aria-label="{{ 'Desmarcar' if item.feito else 'Marcar' }}: {{ item.titulo|pt }}"
           {# O padding do botao e a area de toque (20px do quadrado + 2x10 de
              padding = 40px), e o -m-2.5 desconta isso do layout pra nao abrir
              buraco na linha. No celular um alvo de 20px erra o dedo. #}
@@ -25,17 +25,17 @@
 
   <div class="min-w-0 flex-1">
     <p class="text-sm {% if item.feito %}text-slate-500 line-through{% else %}text-slate-200{% endif %}">
-      {{ item.titulo }}
+      {{ item.titulo|pt }}
       {% if item.condicional %}
       <span class="ml-1 rounded bg-slate-800 px-1.5 py-0.5 align-middle text-[10px] uppercase tracking-wide text-slate-400"
-            title="Se isto nao se aplica a voce, deixe desmarcado — nao e pendencia">
-        {{ item.condicional }}
+            title="Se isto não se aplica a você, deixe desmarcado — não e pendência">
+        {{ item.condicional|pt }}
       </span>
       {% endif %}
     </p>
     {% if item.detalhe %}
     <p class="mt-0.5 text-xs {% if item.feito %}text-slate-600{% else %}text-slate-400{% endif %}">
-      {{ item.detalhe }}
+      {{ item.detalhe|pt }}
     </p>
     {% endif %}
     {% if item.feito and item.feito_em %}

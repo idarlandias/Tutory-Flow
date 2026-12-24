@@ -1,6 +1,7 @@
 """Importacao de editais a partir de arquivos YAML em seeds/."""
 from __future__ import annotations
 
+import json
 from datetime import date, datetime
 from pathlib import Path
 
@@ -13,6 +14,7 @@ from app.models import (
     Disciplina,
     Edital,
     EventoCronograma,
+    FichaConcurso,
     ItemChecklist,
     LeiSecaTexto,
     Meta,
@@ -173,6 +175,11 @@ def importar_edital(
 
     existente = db.scalar(select(Edital).where(Edital.nome == cabecalho["nome"]))
     if existente and not sobrescrever:
+        # O edital fica como esta, mas a ficha e regravada: ela nao guarda
+        # progresso, e e assim que um edital importado antes de a ficha
+        # existir (Jaguaribe, no banco da nuvem) passa a ter a sua.
+        if gravar_ficha(db, existente, dados.get("ficha")):
+            db.commit()
         return existente
 
     if existente and not forcar:
@@ -278,9 +285,50 @@ def importar_edital(
     for k, texto in enumerate(lei_seca.get("textos", [])):
         db.add(LeiSecaTexto(edital=edital, texto=texto, minutos=minutos, ordem=k))
 
+    gravar_ficha(db, edital, dados.get("ficha"))
     db.commit()
     db.refresh(edital)
     return edital
+
+
+CAMPOS_DA_FICHA = (
+    "sigla",
+    "apelido",
+    "cargo",
+    "orgao",
+    "cor",
+    "horario",
+    "duracao_min",
+    "alternativas",
+    "vagas",
+    "cadastro_reserva",
+    "salario",
+    "taxa",
+    "minimo_disciplina",
+    "regra",
+)
+
+
+def gravar_ficha(db: Session, edital: Edital, dados: dict | None) -> bool:
+    """Cria ou atualiza a ficha do concurso a partir do bloco `ficha:` do seed.
+
+    Devolve True se gravou algo. Seed sem `ficha:` nao apaga ficha que ja
+    existe: a trilha, por exemplo, nao e concurso e nao tem ficha nenhuma.
+    """
+    if not dados:
+        return False
+
+    ficha = edital.ficha
+    if ficha is None:
+        ficha = FichaConcurso(edital=edital)
+        db.add(ficha)
+
+    for campo in CAMPOS_DA_FICHA:
+        if campo in dados:
+            setattr(ficha, campo, dados[campo])
+    ficha.inscricao_ate = _data(dados.get("inscricao_ate"))
+    ficha.estrutura_json = json.dumps(dados.get("estrutura") or [], ensure_ascii=False)
+    return True
 
 
 def importar_pasta(db: Session, pasta: Path) -> list[Edital]:

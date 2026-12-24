@@ -1,0 +1,310 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Logica nao tem artigo de lei: a `base` de cada questao e a regra usada, e o
+# gabarito e provado por tabela-verdade em tests/test_conteudo.py.
+chave: logica-nocoes-de-logica
+assunto: "Raciocinio logico e nocoes de logica"
+rotulo: "Lógica"
+fonte:
+  nome: "Lógica proposicional: definições e leis usuais. Gabarito provado por tabela-verdade nos testes do app."
+  url: ""
+  conferido_em: "2026-12-24"
+
+resumo:
+  - titulo: "O que é proposição"
+    pontos:
+      - texto: "Proposição é uma frase que afirma algo e pode ser julgada verdadeira (V) ou falsa (F). Exemplo: Fortaleza é a capital do Ceará."
+      - texto: "Não são proposições: perguntas, ordens, exclamações e sentenças abertas, como x + 2 = 5, porque não dá para dizer se são V ou F."
+      - texto: "Proposição simples tem uma só ideia. Proposição composta junta duas ou mais com conectivos."
+
+  - titulo: "Os conectivos e quando cada um é verdadeiro"
+    pontos:
+      - texto: "Negação (não P): troca o valor. Se P é V, não P é F."
+      - texto: "Conjunção (P e Q): só é V quando as duas são V."
+      - texto: "Disjunção (P ou Q): só é F quando as duas são F."
+      - texto: "Disjunção exclusiva (ou P, ou Q): é V quando apenas uma das duas é V."
+      - texto: "Condicional (se P, então Q): só é F quando P é V e Q é F. P é o antecedente e Q é o consequente."
+      - texto: "Bicondicional (P se e somente se Q): é V quando P e Q têm o mesmo valor."
+
+  - titulo: "Tabela-verdade"
+    pontos:
+      - texto: "A tabela-verdade lista todas as combinações de V e F. Com n proposições simples, tem 2 elevado a n linhas: 2 proposições dão 4 linhas; 3 dão 8."
+      - texto: "Tautologia é a proposição composta que dá V em todas as linhas, como P ou não P."
+      - texto: "Contradição dá F em todas as linhas, como P e não P."
+
+  - titulo: "Como negar"
+    pontos:
+      - texto: "Negação de P e Q: não P ou não Q. Nega as duas e troca o e por ou."
+        base: "Lei de De Morgan"
+      - texto: "Negação de P ou Q: não P e não Q. Nega as duas e troca o ou por e."
+        base: "Lei de De Morgan"
+      - texto: "Negação de se P, então Q: P e não Q. Mantém a primeira e nega a segunda. A negação da condicional não é outra condicional."
+      - texto: "Negação de todo A é B: algum A não é B. Basta um que não seja."
+      - texto: "Negação de algum A é B: nenhum A é B."
+
+  - titulo: "Equivalências da condicional"
+    pontos:
+      - texto: "Se P, então Q equivale a: se não Q, então não P. Inverte a ordem e nega as duas."
+        base: "Contrapositiva"
+      - texto: "Se P, então Q também equivale a: não P ou Q."
+      - texto: "Cuidado: se Q, então P não equivale à frase original."
+
+  - titulo: "Suficiente, necessária e argumentos"
+    pontos:
+      - texto: "Em se P, então Q: P é condição suficiente para Q, e Q é condição necessária para P."
+      - texto: "Argumento válido: se P, então Q. Vale P. Logo, vale Q."
+        base: "Modus ponens"
+      - texto: "Argumento válido: se P, então Q. Não vale Q. Logo, não vale P."
+        base: "Modus tollens"
+      - texto: "Erro comum: se P, então Q. Vale Q. Disso não dá para concluir P."
+        base: "Falácia da afirmação do consequente"
+
+flashcards:
+  - id: c01
+    frente: "Quando a conjunção P e Q é verdadeira?"
+    verso: "Só quando P e Q são verdadeiras."
+    base: "Tabela-verdade da conjunção"
+  - id: c02
+    frente: "Quando a disjunção P ou Q é falsa?"
+    verso: "Só quando P e Q são falsas."
+    base: "Tabela-verdade da disjunção"
+  - id: c03
+    frente: "Quando a condicional se P, então Q é falsa?"
+    verso: "Só quando P é verdadeira e Q é falsa."
+    base: "Tabela-verdade da condicional"
+  - id: c04
+    frente: "Quando a bicondicional P se e somente se Q é verdadeira?"
+    verso: "Quando P e Q têm o mesmo valor: as duas verdadeiras ou as duas falsas."
+    base: "Tabela-verdade da bicondicional"
+  - id: c05
+    frente: "Quando a disjunção exclusiva ou P, ou Q é verdadeira?"
+    verso: "Quando apenas uma das duas é verdadeira."
+    base: "Tabela-verdade da disjunção exclusiva"
+  - id: c06
+    frente: "Qual é a negação de P e Q?"
+    verso: "Não P ou não Q."
+    base: "Lei de De Morgan"
+  - id: c07
+    frente: "Qual é a negação de P ou Q?"
+    verso: "Não P e não Q."
+    base: "Lei de De Morgan"
+  - id: c08
+    frente: "Qual é a negação de se P, então Q?"
+    verso: "P e não Q."
+    base: "Negação da condicional"
+  - id: c09
+    frente: "Quais são as duas equivalentes de se P, então Q?"
+    verso: "Se não Q, então não P (contrapositiva) e não P ou Q."
+    base: "Equivalências da condicional"
+  - id: c10
+    frente: "Qual é a negação de todo A é B?"
+    verso: "Algum A não é B."
+    base: "Negação do quantificador universal"
+  - id: c11
+    frente: "Qual é a negação de algum A é B?"
+    verso: "Nenhum A é B."
+    base: "Negação do quantificador existencial"
+  - id: c12
+    frente: "Quantas linhas tem a tabela-verdade com n proposições simples?"
+    verso: "2 elevado a n. Com 3 proposições, 8 linhas."
+    base: "Tabela-verdade"
+  - id: c13
+    frente: "Em se P, então Q, quem é a condição suficiente e quem é a necessária?"
+    verso: "P é suficiente para Q. Q é necessária para P."
+    base: "Condição suficiente e necessária"
+  - id: c14
+    frente: "O que é tautologia? E contradição?"
+    verso: "Tautologia é sempre verdadeira (P ou não P). Contradição é sempre falsa (P e não P)."
+    base: "Tabela-verdade"
+
+questoes:
+  - id: q01
+    enunciado: "Qual das frases abaixo é uma proposição?"
+    alternativas:
+      - "Que horas começa a prova?"
+      - "Feche a porta ao sair."
+      - "Fortaleza é a capital do Ceará."
+      - "Que trânsito horrível!"
+      - "x + 2 = 5."
+    correta: C
+    base: "Conceito de proposição"
+    explicacao: "Proposição é a frase que pode ser julgada verdadeira ou falsa. Pergunta, ordem, exclamação e sentença aberta (com x) não podem."
+
+  - id: q02
+    enunciado: "Qual é a negação de: João é guarda e Maria é agente de trânsito?"
+    alternativas:
+      - "João não é guarda e Maria não é agente de trânsito."
+      - "João não é guarda ou Maria não é agente de trânsito."
+      - "João é guarda ou Maria é agente de trânsito."
+      - "Se João não é guarda, então Maria não é agente de trânsito."
+      - "João é guarda e Maria não é agente de trânsito."
+    correta: B
+    base: "Lei de De Morgan: negação da conjunção"
+    explicacao: "Para negar P e Q, nega as duas partes e troca o e por ou: não P ou não Q."
+
+  - id: q03
+    enunciado: "Qual é a negação de: O agente aplica a multa ou libera o veículo?"
+    alternativas:
+      - "O agente não aplica a multa ou não libera o veículo."
+      - "O agente aplica a multa e libera o veículo."
+      - "Se o agente não aplica a multa, então libera o veículo."
+      - "O agente não aplica a multa e não libera o veículo."
+      - "O agente aplica a multa e não libera o veículo."
+    correta: D
+    base: "Lei de De Morgan: negação da disjunção"
+    explicacao: "Para negar P ou Q, nega as duas partes e troca o ou por e: não P e não Q."
+
+  - id: q04
+    enunciado: "Qual é a negação de: Se chove, então a pista fica molhada?"
+    alternativas:
+      - "Chove e a pista não fica molhada."
+      - "Se não chove, então a pista não fica molhada."
+      - "Se chove, então a pista não fica molhada."
+      - "Não chove e a pista fica molhada."
+      - "Não chove ou a pista fica molhada."
+    correta: A
+    base: "Negação da condicional"
+    explicacao: "A negação de se P, então Q é P e não Q: mantém a primeira e nega a segunda. Não é outra frase com se."
+
+  - id: q05
+    enunciado: "Qual frase é equivalente a: Se o sinal está vermelho, então o condutor para?"
+    alternativas:
+      - "Se o condutor para, então o sinal está vermelho."
+      - "Se o sinal não está vermelho, então o condutor não para."
+      - "O sinal está vermelho e o condutor para."
+      - "O sinal está vermelho ou o condutor não para."
+      - "Se o condutor não para, então o sinal não está vermelho."
+    correta: E
+    base: "Equivalência da condicional: contrapositiva"
+    explicacao: "Se P, então Q equivale a se não Q, então não P. Inverter sem negar (alternativa A) ou negar sem inverter (alternativa B) não mantém o sentido."
+
+  - id: q06
+    enunciado: "Qual frase é equivalente a: Se o candidato estuda, então ele é aprovado?"
+    alternativas:
+      - "O candidato estuda e é aprovado."
+      - "O candidato não estuda ou é aprovado."
+      - "O candidato estuda ou não é aprovado."
+      - "O candidato não estuda e não é aprovado."
+      - "Se o candidato é aprovado, então ele estuda."
+    correta: B
+    base: "Equivalência da condicional: não P ou Q"
+    explicacao: "Se P, então Q equivale a não P ou Q: nega a primeira, troca por ou e mantém a segunda."
+
+  - id: q07
+    enunciado: "Sabe-se que P é verdadeira e Q é falsa. Qual proposição composta é verdadeira?"
+    alternativas:
+      - "P e Q."
+      - "Se P, então Q."
+      - "P se e somente se Q."
+      - "P ou Q."
+      - "Não P."
+    correta: D
+    base: "Tabela-verdade dos conectivos"
+    explicacao: "Com P verdadeira e Q falsa: a conjunção é falsa, a condicional é falsa (caso V e F), a bicondicional é falsa (valores diferentes) e não P é falsa. A disjunção é verdadeira, porque basta uma parte verdadeira."
+
+  - id: q08
+    enunciado: "A proposição se P, então Q é falsa em qual caso?"
+    alternativas:
+      - "P verdadeira e Q verdadeira."
+      - "P falsa e Q verdadeira."
+      - "P verdadeira e Q falsa."
+      - "P falsa e Q falsa."
+      - "Em nenhum caso."
+    correta: C
+    base: "Tabela-verdade da condicional"
+    explicacao: "A condicional só é falsa quando o antecedente é verdadeiro e o consequente é falso."
+
+  - id: q09
+    enunciado: "Qual é a negação de: Todo agente de trânsito usa uniforme?"
+    alternativas:
+      - "Nenhum agente de trânsito usa uniforme."
+      - "Todo agente de trânsito não usa uniforme."
+      - "Algum agente de trânsito usa uniforme."
+      - "Quem usa uniforme é agente de trânsito."
+      - "Algum agente de trânsito não usa uniforme."
+    correta: E
+    base: "Negação do quantificador universal"
+    explicacao: "Para negar todo A é B, basta existir um A que não seja B: algum A não é B. Nenhum é forte demais."
+
+  - id: q10
+    enunciado: "Qual é a negação de: Algum candidato faltou à prova?"
+    alternativas:
+      - "Nenhum candidato faltou à prova."
+      - "Algum candidato não faltou à prova."
+      - "Todo candidato faltou à prova."
+      - "Nem todo candidato faltou à prova."
+      - "Apenas um candidato faltou à prova."
+    correta: A
+    base: "Negação do quantificador existencial"
+    explicacao: "A negação de algum A é B é nenhum A é B."
+
+  - id: q11
+    enunciado: "Considere verdadeira a frase: Se a pessoa é cearense, então é brasileira. É correto afirmar que:"
+    alternativas:
+      - "Ser brasileiro é condição suficiente para ser cearense."
+      - "Ser cearense é condição necessária para ser brasileiro."
+      - "Ser cearense é condição suficiente para ser brasileiro."
+      - "Ser cearense é condição necessária e suficiente para ser brasileiro."
+      - "Não ser cearense é condição suficiente para não ser brasileiro."
+    correta: C
+    base: "Condição suficiente e necessária"
+    explicacao: "Em se P, então Q, P é suficiente para Q, e Q é necessária para P. Ser cearense basta para ser brasileiro; ser brasileiro é necessário para ser cearense."
+
+  - id: q12
+    enunciado: "Considere verdadeiras as frases: Se o condutor bebeu, então não pode dirigir. O condutor pode dirigir. O que se conclui?"
+    alternativas:
+      - "O condutor bebeu."
+      - "O condutor não bebeu."
+      - "Nada se pode concluir."
+      - "O condutor bebeu e pode dirigir."
+      - "O condutor não pode dirigir."
+    correta: B
+    base: "Modus tollens"
+    explicacao: "Se P, então Q. Não vale Q (ele pode dirigir). Logo, não vale P: ele não bebeu."
+
+  - id: q13
+    enunciado: "Considere verdadeiras as frases: Se chove, então a rua fica molhada. A rua está molhada. O que se conclui sobre a chuva?"
+    alternativas:
+      - "Choveu, com certeza."
+      - "Não choveu, com certeza."
+      - "Choveu e a rua não está molhada."
+      - "Não é possível concluir se choveu ou não."
+      - "A rua só fica molhada quando chove."
+    correta: D
+    base: "Falácia da afirmação do consequente"
+    explicacao: "Saber que Q é verdadeira não diz nada sobre P. A rua pode estar molhada por outro motivo."
+
+  - id: q14
+    enunciado: "Quantas linhas tem a tabela-verdade de uma proposição composta por 3 proposições simples diferentes?"
+    alternativas:
+      - "3."
+      - "6."
+      - "9."
+      - "16."
+      - "8."
+    correta: E
+    base: "Tabela-verdade: 2 elevado a n linhas"
+    explicacao: "São 2 elevado a 3 linhas: 2 x 2 x 2 = 8."
+
+  - id: q15
+    enunciado: "Qual das proposições abaixo é uma tautologia, ou seja, é verdadeira em todos os casos?"
+    alternativas:
+      - "P ou não P."
+      - "P e não P."
+      - "P e Q."
+      - "Se P, então Q."
+      - "P ou Q."
+    correta: A
+    base: "Tautologia"
+    explicacao: "P ou não P é sempre verdadeira: se P é falsa, não P é verdadeira. P e não P é o contrário, uma contradição."
+
+  - id: q16
+    enunciado: "A proposição ou P, ou Q (disjunção exclusiva) é verdadeira em qual caso?"
+    alternativas:
+      - "Quando P e Q são verdadeiras."
+      - "Quando P e Q são falsas."
+      - "Quando apenas uma das duas é verdadeira."
+      - "Quando pelo menos uma das duas é verdadeira."
+      - "Em todos os casos."
+    correta: C
+    base: "Tabela-verdade da disjunção exclusiva"
+    explicacao: "A disjunção exclusiva exige exatamente uma verdadeira. Com as duas verdadeiras, ela é falsa. É isso que a separa do ou comum."

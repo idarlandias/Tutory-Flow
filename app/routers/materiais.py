@@ -62,14 +62,14 @@ def salvar(
     """Grava os dois links de um assunto e devolve a linha atualizada."""
     assunto = db.get(Assunto, assunto_id)
     if not assunto:
-        raise HTTPException(404, "Assunto nao encontrado")
+        raise HTTPException(404, "Assunto não encontrado")
 
     material_url = material_url.strip()
     questoes_url = questoes_url.strip()
 
     for valor in (material_url, questoes_url):
         if valor and not valor.startswith(ESQUEMAS_ACEITOS):
-            raise HTTPException(400, "O link precisa comecar com http:// ou https://")
+            raise HTTPException(400, "O link precisa começar com http:// ou https://")
 
     assunto.material_url = material_url
     assunto.questoes_url = questoes_url

@@ -9,9 +9,10 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Meta, Sessao, StatusMeta
+from app.models import Meta, Sessao, StatusMeta, TipoMeta
 from app.routers.deps import templates
-from app.services.revisao import agendar_revisoes
+from app.services.planner import REVISAO_ENXUTA
+from app.services.revisao import agendar_revisoes, modo_de_revisao
 
 router = APIRouter(prefix="/metas", tags=["metas"])
 
@@ -33,9 +34,9 @@ def concluir(
 ):
     meta = db.get(Meta, meta_id)
     if not meta:
-        raise HTTPException(404, "Meta nao encontrada")
+        raise HTTPException(404, "Meta não encontrada")
     if acertos > total_questoes:
-        raise HTTPException(400, "Acertos nao podem superar o total de questoes")
+        raise HTTPException(400, "Acertos não podem superar o total de questões")
 
     meta.status = StatusMeta.CONCLUIDA
     meta.concluida_em = datetime.now()
@@ -58,7 +59,15 @@ def concluir(
     return templates.TemplateResponse(
         request,
         "partials/meta_item.html",
-        {"meta": meta, "revisoes_criadas": len(revisoes)},
+        {
+            "meta": meta,
+            "revisoes_criadas": len(revisoes),
+            # na revisao enxuta a teoria nao agenda nada: avisa para nao
+            # parecer que a revisao se perdeu
+            "revisao_adiada": not revisoes
+            and meta.tipo == TipoMeta.TEORIA
+            and modo_de_revisao(meta.plano) == REVISAO_ENXUTA,
+        },
         headers=GATILHO,
     )
 
@@ -79,9 +88,9 @@ def mover(
     """
     meta = db.get(Meta, meta_id)
     if not meta:
-        raise HTTPException(404, "Meta nao encontrada")
+        raise HTTPException(404, "Meta não encontrada")
     if meta.status != StatusMeta.PENDENTE:
-        raise HTTPException(400, "Metas ja concluidas ou puladas nao podem ser movidas")
+        raise HTTPException(400, "Metas já concluídas ou puladas não podem ser movidas")
 
     try:
         destino = date.fromisoformat(data)
@@ -152,7 +161,7 @@ def _fragmento_agenda(request: Request, db: Session, plano, dia: date) -> HTMLRe
 def reabrir(meta_id: int, request: Request, db: Session = Depends(get_db)):
     meta = db.get(Meta, meta_id)
     if not meta:
-        raise HTTPException(404, "Meta nao encontrada")
+        raise HTTPException(404, "Meta não encontrada")
 
     meta.status = StatusMeta.PENDENTE
     meta.concluida_em = None
@@ -173,7 +182,7 @@ def reabrir(meta_id: int, request: Request, db: Session = Depends(get_db)):
 def pular(meta_id: int, request: Request, db: Session = Depends(get_db)):
     meta = db.get(Meta, meta_id)
     if not meta:
-        raise HTTPException(404, "Meta nao encontrada")
+        raise HTTPException(404, "Meta não encontrada")
     meta.status = StatusMeta.PULADA
     db.commit()
     db.refresh(meta)

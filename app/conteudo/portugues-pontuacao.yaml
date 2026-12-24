@@ -1,0 +1,372 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Regras tiradas do Manual de Redacao da Presidencia da Republica (3a edicao,
+# 2018). Cada `trecho` e citacao literal do Manual, conferida contra o PDF na
+# data de `conferido_em`. As frases das questoes foram escritas para este app.
+# Nas questoes "qual frase esta certa", as alternativas sao a mesma frase com
+# pontuacao diferente, e a certa e remontada pela regra em tests/test_conteudo.py.
+chave: portugues-pontuacao
+assunto: "Pontuacao"
+rotulo: "Português"
+fonte:
+  nome: "Manual de Redação da Presidência da República, 3ª edição (2018), itens 10.1, 10.4, 10.5 e 11.9"
+  url: "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf"
+  conferido_em: "2026-12-24"
+aviso: >
+  Este resumo cobre os casos que o Manual de Redação da Presidência traz. A
+  gramática tem outros casos de vírgula (por exemplo, antes de "e" e com
+  orações deslocadas) que o Manual não detalha e que ficam para o material de
+  aula. Reticências não aparecem no Manual.
+
+resumo:
+  - titulo: "Para que serve a pontuação"
+    pontos:
+      - texto: "A pontuação está ligada à estrutura da frase. Ela marca as pausas e a entoação, separa o que merece destaque e esclarece o sentido, tirando a ambiguidade."
+        base: "Manual, item 11.9"
+      - texto: "Na prova, não pontue 'pelo ouvido'. Ache primeiro o sujeito e o verbo. Depois veja o que está sobrando no meio ou fora do lugar: é isso que a vírgula separa."
+
+  - titulo: "Vírgula: onde ela entra"
+    pontos:
+      - texto: "Lista sem conjunção: 'Levou caneta, documento, garrafa de água e lanche.' Antes do 'e' final, não vai vírgula nessa lista."
+        base: "Manual, item 11.9.1, a"
+      - texto: "Intercalação (algo que corta a frase no meio) fica entre duas vírgulas: 'A prova, segundo o edital, terá quatro horas.'"
+        base: "Manual, item 11.9.1, b"
+      - texto: "Expressões que explicam ou corrigem ('isto é', 'ou seja', 'ou melhor', 'por exemplo') ficam entre vírgulas: 'O mínimo é 50%, ou seja, metade dos pontos.'"
+        base: "Manual, item 11.9.1, c"
+      - texto: "Conjunção fora do começo da oração ('porém', 'contudo', 'pois') fica entre vírgulas: 'O motorista, porém, não avançou.'"
+        base: "Manual, item 11.9.1, d"
+      - texto: "Vocativo (o chamado): 'Senhores candidatos, a prova começa às oito horas.'"
+        base: "Manual, item 11.9.1, e"
+      - texto: "Aposto (explica o nome que veio antes): 'Itaitinga, município do Ceará, abriu concurso.'"
+        base: "Manual, item 11.9.1, e"
+      - texto: "Oração adjetiva explicativa: 'O CTB, que é uma lei federal, vale em todo o país.' Tirando o trecho entre vírgulas, a frase continua inteira."
+        base: "Manual, item 11.9.1, e"
+      - texto: "Verbo escondido (elipse): 'O turno da manhã começa às seis horas; o da tarde, às catorze.' A vírgula está no lugar de 'começa'."
+        base: "Manual, item 11.9.1, f"
+      - texto: "Data: o nome do lugar é separado por vírgula. 'Itaitinga, 20 de março de 2027.'"
+        base: "Manual, item 11.9.1, g"
+
+  - titulo: "Vírgula: onde ela NÃO entra"
+    pontos:
+      - texto: "Entre o sujeito e o verbo. Errado: 'O guarda municipal, registrou a ocorrência.' Certo: 'O guarda municipal registrou a ocorrência.'"
+        base: "Manual, item 11.9.1"
+      - texto: "Entre o verbo (ou o nome) e o seu complemento. Errado: 'O agente entregou, o relatório.' Certo: 'O agente entregou o relatório.'"
+        base: "Manual, item 11.9.1"
+      - texto: "Teste rápido: pergunte 'quem fez?' e 'fez o quê?'. Se há UMA vírgula sozinha entre essas respostas, ela está errada. Duas vírgulas com algo no meio (intercalação) podem estar certas."
+
+  - titulo: "Ponto e vírgula"
+    pontos:
+      - texto: "Separa partes coordenadas que já têm vírgulas dentro delas: 'Na segunda, estudo CTB; na terça, Português; na quarta, Lógica.'"
+        base: "Manual, item 11.9.2"
+      - texto: "Também pode ficar no lugar da vírgula para dar ênfase. O Manual mostra como exemplo os incisos de um artigo, separados por ponto e vírgula."
+        base: "Manual, item 11.9.2"
+
+  - titulo: "Dois-pontos"
+    pontos:
+      - texto: "Introduzem uma citação, a fala de um diálogo ou um esclarecimento, um resumo ou uma consequência do que foi dito antes."
+        base: "Manual, item 11.9.3"
+      - texto: "Exemplo de esclarecimento: 'O edital é claro: a prova terá cinquenta questões.'"
+
+  - titulo: "Interrogação e exclamação"
+    pontos:
+      - texto: "Ponto de interrogação só na pergunta direta: 'Onde será a prova?'"
+        base: "Manual, item 11.9.4"
+      - texto: "Na pergunta indireta, não se usa: 'O candidato perguntou onde seria a prova.'"
+        base: "Manual, item 11.9.4"
+      - texto: "Ponto de exclamação indica surpresa, espanto, admiração ou súplica. Em texto oficial, quase só aparece em discursos."
+        base: "Manual, item 11.9.5"
+
+  - titulo: "Aspas, parênteses e travessão"
+    pontos:
+      - texto: "Aspas: antes e depois de uma citação textual direta de até três linhas."
+        base: "Manual, item 10.1"
+      - texto: "Parênteses: intercalam explicações, indicações, comentários e observações, como uma data, uma referência ou uma sigla."
+        base: "Manual, item 10.4"
+      - texto: "Travessão (–): pode substituir parênteses, vírgulas e dois-pontos. 'O CTB – a lei do trânsito – vale em todo o país.' Não se usa hífen (-) no lugar do travessão."
+        base: "Manual, item 10.5"
+
+flashcards:
+  - id: c01
+    frente: "Quais são as três finalidades dos sinais de pontuação?"
+    verso: "Marcar as pausas e a entoação; separar o que merece destaque; esclarecer o sentido da frase, tirando ambiguidades."
+    base: "Manual de Redação da PR, item 11.9"
+  - id: c02
+    frente: "Lista de palavras sem conjunção: como se pontua?"
+    verso: "Com vírgula entre os itens. Exemplo: 'Levou caneta, documento, garrafa de água e lanche.'"
+    base: "Manual de Redação da PR, item 11.9.1, a"
+  - id: c03
+    frente: "Como se pontua uma intercalação, como 'segundo o edital' no meio da frase?"
+    verso: "Entre duas vírgulas: 'A prova, segundo o edital, terá quatro horas.' Uma vírgula só está errada."
+    base: "Manual de Redação da PR, item 11.9.1, b"
+  - id: c04
+    frente: "'Ou seja', 'isto é', 'por exemplo': como se pontuam?"
+    verso: "Entre vírgulas. 'O mínimo é 50%, ou seja, metade dos pontos.'"
+    base: "Manual de Redação da PR, item 11.9.1, c"
+  - id: c05
+    frente: "'Porém' no meio da oração: como se pontua?"
+    verso: "Entre vírgulas: 'O motorista, porém, não avançou.' Vale para conjunções coordenativas intercaladas ou pospostas."
+    base: "Manual de Redação da PR, item 11.9.1, d"
+  - id: c06
+    frente: "O que é vocativo e como se pontua?"
+    verso: "É o chamado, a pessoa a quem se fala. Vem separado por vírgula: 'Senhores candidatos, a prova começa às oito horas.'"
+    base: "Manual de Redação da PR, item 11.9.1, e"
+  - id: c07
+    frente: "O que é aposto e como se pontua?"
+    verso: "É o termo que explica o nome anterior. Vem separado por vírgulas: 'Itaitinga, município do Ceará, abriu concurso.'"
+    base: "Manual de Redação da PR, item 11.9.1, e"
+  - id: c08
+    frente: "Oração adjetiva explicativa leva vírgula?"
+    verso: "Sim: 'O CTB, que é uma lei federal, vale em todo o país.' O Manual manda separar por vírgula as orações adjetivas não restritivas (explicativas)."
+    base: "Manual de Redação da PR, item 11.9.1, e"
+  - id: c09
+    frente: "Em 'O turno da manhã começa às seis horas; o da tarde, às catorze', o que a vírgula indica?"
+    verso: "A elipse (ocultação) do verbo 'começa'."
+    base: "Manual de Redação da PR, item 11.9.1, f"
+  - id: c10
+    frente: "Como se escreve a data de um documento, com o nome da cidade?"
+    verso: "O nome do lugar, vírgula, a data: 'Itaitinga, 20 de março de 2027.'"
+    base: "Manual de Redação da PR, item 11.9.1, g"
+  - id: c11
+    frente: "Pode haver vírgula entre o sujeito e o verbo?"
+    verso: "Não. É erro: 'O guarda municipal, registrou a ocorrência.' O certo é sem vírgula."
+    base: "Manual de Redação da PR, item 11.9.1"
+  - id: c12
+    frente: "Pode haver vírgula entre o verbo e o seu complemento?"
+    verso: "Não. É erro: 'O agente entregou, o relatório.' O certo é sem vírgula."
+    base: "Manual de Redação da PR, item 11.9.1"
+  - id: c13
+    frente: "Para que serve o ponto e vírgula?"
+    verso: "Em princípio, separa estruturas coordenadas que já têm vírgulas internas. Também substitui a vírgula para dar ênfase."
+    base: "Manual de Redação da PR, item 11.9.2"
+  - id: c14
+    frente: "Quais são os três usos dos dois-pontos?"
+    verso: "Introduzir citações; marcar a fala em diálogos; indicar esclarecimento, resumo ou consequência do que se afirmou."
+    base: "Manual de Redação da PR, item 11.9.3"
+  - id: c15
+    frente: "Pergunta indireta leva ponto de interrogação?"
+    verso: "Não. Só a pergunta direta leva: 'Onde será a prova?' Na indireta, usa-se ponto: 'Perguntou onde seria a prova.'"
+    base: "Manual de Redação da PR, item 11.9.4"
+  - id: c16
+    frente: "O que o ponto de exclamação indica?"
+    verso: "Surpresa, espanto, admiração, súplica."
+    base: "Manual de Redação da PR, item 11.9.5"
+  - id: c17
+    frente: "Quando se usam aspas em uma citação?"
+    verso: "Antes e depois de uma citação textual direta de até três linhas."
+    base: "Manual de Redação da PR, item 10.1"
+  - id: c18
+    frente: "O travessão pode substituir quais sinais?"
+    verso: "Parênteses, vírgulas e dois-pontos. Não se usa hífen no lugar do travessão."
+    base: "Manual de Redação da PR, item 10.5"
+  - id: c19
+    frente: "Para que servem os parênteses?"
+    verso: "Para intercalar explicações, indicações, comentários e observações, como uma data, uma referência ou uma sigla."
+    base: "Manual de Redação da PR, item 10.4"
+
+questoes:
+  - id: q01
+    enunciado: "Assinale a frase em que a pontuação está correta."
+    alternativas:
+      - "Senhores candidatos, a prova começa às oito horas."
+      - "Senhores candidatos a prova, começa às oito horas."
+      - "Senhores, candidatos a prova começa às oito horas."
+      - "Senhores candidatos a prova começa, às oito horas."
+      - "Senhores candidatos a prova começa às oito, horas."
+    correta: A
+    base: "Manual de Redação da PR, item 11.9.1, e"
+    trecho: "Vocativos, apostos, orações adjetivas não-restritivas (explicativas) devem ser separados por vírgula"
+    explicacao: "'Senhores candidatos' é o vocativo: a quem a frase se dirige. O vocativo inteiro é separado por vírgula do resto da frase. Nas outras, a vírgula corta o vocativo ao meio ou separa o sujeito ('a prova') do verbo ('começa')."
+
+  - id: q02
+    enunciado: "Em qual frase há erro de pontuação?"
+    alternativas:
+      - "O agente de trânsito orientou os motoristas."
+      - "Os motoristas, atentos, reduziram a velocidade."
+      - "O guarda municipal, registrou a ocorrência."
+      - "Ontem, a avenida ficou interditada."
+      - "Maria, a nova supervisora, chegou cedo."
+    correta: C
+    base: "Manual de Redação da PR, item 11.9.1"
+    trecho: "constitui erro usar a vírgula entre termos que mantêm entre si estreita ligação sintática – por exemplo, entre sujeito e verbo, entre verbos ou nomes e seus complementos"
+    explicacao: "'O guarda municipal' é o sujeito e 'registrou' é o verbo: não pode haver uma vírgula sozinha entre eles. Nas outras frases, as vírgulas separam uma intercalação ('atentos'), uma inversão ('Ontem') e um aposto ('a nova supervisora')."
+
+  - id: q03
+    enunciado: "Na frase 'Itaitinga, município do Ceará, abriu concurso público', as vírgulas separam:"
+    alternativas:
+      - "um vocativo."
+      - "um aposto."
+      - "os itens de uma lista."
+      - "uma pergunta indireta."
+      - "o verbo do seu complemento."
+    correta: B
+    base: "Manual de Redação da PR, item 11.9.1, e"
+    trecho: "Vocativos, apostos, orações adjetivas não-restritivas (explicativas) devem ser separados por vírgula"
+    explicacao: "'Município do Ceará' explica o nome 'Itaitinga': é um aposto, e o aposto vem entre vírgulas. Não é vocativo, porque a frase não está chamando ninguém."
+
+  - id: q04
+    enunciado: "Na frase 'O turno da manhã começa às seis horas; o da tarde, às catorze', a vírgula depois de 'tarde' indica:"
+    alternativas:
+      - "um vocativo."
+      - "um aposto."
+      - "o fim de uma pergunta."
+      - "a omissão (elipse) do verbo 'começa'."
+      - "um erro, porque separa o sujeito do verbo."
+    correta: D
+    base: "Manual de Redação da PR, item 11.9.1, f"
+    trecho: "A vírgula também é empregada para indicar a elipse (ocultação) de verbo ou outro termo anterior"
+    explicacao: "A segunda parte quer dizer 'o da tarde começa às catorze'. O verbo foi omitido para não repetir, e a vírgula marca o lugar dele."
+
+  - id: q05
+    enunciado: "Assinale a frase em que a pontuação está correta."
+    alternativas:
+      - "O candidato levou caneta documento, garrafa de água e lanche."
+      - "O candidato levou, caneta, documento, garrafa de água e lanche."
+      - "O candidato, levou caneta, documento, garrafa de água e lanche."
+      - "O candidato levou caneta, documento, garrafa de água, e, lanche."
+      - "O candidato levou caneta, documento, garrafa de água e lanche."
+    correta: E
+    base: "Manual de Redação da PR, item 11.9.1, a"
+    trecho: "Para separar palavras ou orações paralelas justapostas, isto é, não ligadas por conjunção"
+    explicacao: "Os itens da lista que não estão ligados por conjunção são separados por vírgula: caneta, documento, garrafa de água. O último vem ligado por 'e'. Não vai vírgula depois do verbo 'levou' nem depois do sujeito 'O candidato'."
+
+  - id: q06
+    enunciado: "Assinale a frase em que a expressão 'ou seja' está pontuada corretamente."
+    alternativas:
+      - "O mínimo é 50% em cada disciplina ou seja, metade dos pontos."
+      - "O mínimo é 50% em cada disciplina, ou seja, metade dos pontos."
+      - "O mínimo é 50% em cada disciplina, ou seja metade dos pontos."
+      - "O mínimo é 50% em cada disciplina ou, seja, metade dos pontos."
+      - "O mínimo, é 50% em cada disciplina ou seja metade dos pontos."
+    correta: B
+    base: "Manual de Redação da PR, item 11.9.1, c"
+    trecho: "“ou seja”, “por exemplo” etc., devem ser colocadas entre vírgulas"
+    explicacao: "Expressões explicativas como 'ou seja' ficam entre vírgulas: uma antes e outra depois."
+
+  - id: q07
+    enunciado: "Assinale a frase em que a conjunção 'porém' está pontuada corretamente."
+    alternativas:
+      - "O sinal estava verde; o motorista porém, não avançou."
+      - "O sinal estava verde; o motorista, porém não avançou."
+      - "O sinal estava verde; o motorista, porém, não avançou."
+      - "O sinal estava verde; o motorista porém não, avançou."
+      - "O sinal, estava verde; o motorista porém não avançou."
+    correta: C
+    base: "Manual de Redação da PR, item 11.9.1, d"
+    trecho: "Conjunções coordenativas intercaladas ou pospostas devem ser colocadas entre vírgulas"
+    explicacao: "'Porém' está no meio da oração, e não no começo. Conjunção intercalada fica entre vírgulas."
+
+  - id: q08
+    enunciado: "No cabeçalho de um documento, o local e a data devem ser escritos assim:"
+    alternativas:
+      - "Itaitinga 20 de março, de 2027."
+      - "Itaitinga, 20, de março de 2027."
+      - "Itaitinga 20, de março de 2027."
+      - "Itaitinga, 20 de março de 2027."
+      - "Itaitinga 20 de, março de 2027."
+    correta: D
+    base: "Manual de Redação da PR, item 11.9.1, g"
+    trecho: "Nas datas, separam-se os topônimos"
+    explicacao: "Topônimo é o nome do lugar. Na data, ele é separado por vírgula: 'Itaitinga, 20 de março de 2027.' Não há vírgula dentro da data."
+
+  - id: q09
+    enunciado: "Segundo o Manual de Redação da Presidência da República, o ponto e vírgula, em princípio, serve para:"
+    alternativas:
+      - "marcar o final de uma pergunta direta."
+      - "introduzir uma citação."
+      - "separar o sujeito do verbo."
+      - "indicar surpresa ou espanto."
+      - "separar estruturas coordenadas que já têm vírgulas internas."
+    correta: E
+    base: "Manual de Redação da PR, item 11.9.2"
+    trecho: "O ponto e vírgula, em princípio, separa estruturas coordenadas já portadoras de vírgulas internas."
+    explicacao: "Quando as partes já têm vírgulas dentro delas, o ponto e vírgula mostra onde termina uma parte e começa a outra. Exemplo: 'Na segunda, estudo CTB; na terça, Português.'"
+
+  - id: q10
+    enunciado: "Na frase 'O edital é claro: a prova terá cinquenta questões', os dois-pontos:"
+    alternativas:
+      - "indicam um esclarecimento do que se afirmou antes."
+      - "marcam a fala de um personagem em um diálogo."
+      - "separam os itens de uma lista."
+      - "indicam a omissão de um verbo."
+      - "estão errados: o certo seria ponto de interrogação."
+    correta: A
+    base: "Manual de Redação da PR, item 11.9.3"
+    trecho: "Emprega-se este sinal de pontuação para introduzir citações, marcar enunciados de diálogo e indicar um esclarecimento, um resumo ou uma consequência do que se afirmou."
+    explicacao: "A segunda parte explica em que o edital é claro. É o uso dos dois-pontos para indicar um esclarecimento. Não há diálogo nem lista na frase."
+
+  - id: q11
+    enunciado: "Em qual frase o ponto de interrogação está empregado corretamente?"
+    alternativas:
+      - "O candidato perguntou onde seria a prova?"
+      - "Onde será a prova?"
+      - "Não sei quando sai o resultado?"
+      - "Diga-me qual é o seu nome?"
+      - "Quero saber quantas vagas há?"
+    correta: B
+    base: "Manual de Redação da PR, item 11.9.4"
+    trecho: "é utilizado para marcar o final de uma frase interrogativa direta"
+    explicacao: "Só 'Onde será a prova?' é pergunta direta. As outras são perguntas indiretas, encaixadas em uma frase que afirma ou pede ('perguntou onde', 'não sei quando', 'diga-me qual', 'quero saber quantas'), e terminam com ponto."
+
+  - id: q12
+    enunciado: "Em qual frase a vírgula está errada porque separa o verbo do seu complemento?"
+    alternativas:
+      - "Na segunda-feira, o agente entregou o relatório."
+      - "O agente, cansado, entregou o relatório."
+      - "Colegas, o agente entregou o relatório."
+      - "O agente entregou, o relatório ao supervisor."
+      - "O agente entregou o relatório, a escala e o mapa."
+    correta: D
+    base: "Manual de Redação da PR, item 11.9.1"
+    trecho: "entre sujeito e verbo, entre verbos ou nomes e seus complementos"
+    explicacao: "Entregou o quê? O relatório. 'O relatório' é o complemento do verbo e não pode ser separado dele por vírgula. Nas outras frases, as vírgulas separam uma inversão, uma intercalação, um vocativo e os itens de uma lista."
+
+  - id: q13
+    enunciado: "Na frase 'O CTB, que é uma lei federal, vale em todo o país', as vírgulas estão:"
+    alternativas:
+      - "erradas, porque separam o sujeito do verbo."
+      - "corretas, porque separam um vocativo."
+      - "erradas, porque o certo seria usar ponto e vírgula."
+      - "corretas, porque indicam a omissão de um verbo."
+      - "corretas, porque separam uma oração adjetiva explicativa."
+    correta: E
+    base: "Manual de Redação da PR, item 11.9.1, e"
+    trecho: "orações adjetivas não-restritivas (explicativas) devem ser separados por vírgula"
+    explicacao: "'Que é uma lei federal' é uma oração adjetiva explicativa: dá uma informação a mais sobre o CTB. Ela vem entre vírgulas. São duas vírgulas com um trecho no meio, e não uma vírgula sozinha entre sujeito e verbo."
+
+  - id: q14
+    enunciado: "Segundo o Manual de Redação da Presidência da República, o travessão pode substituir:"
+    alternativas:
+      - "o ponto final."
+      - "o hífen das palavras compostas."
+      - "parênteses, vírgulas e dois-pontos."
+      - "o ponto de interrogação."
+      - "o acento grave."
+    correta: C
+    base: "Manual de Redação da PR, item 10.5"
+    trecho: "substitui parênteses, vírgulas, dois-pontos"
+    explicacao: "O travessão pode ficar no lugar de parênteses, vírgulas e dois-pontos. Exemplo: 'O CTB – a lei do trânsito – vale em todo o país.' Hífen e travessão são sinais diferentes."
+
+  - id: q15
+    enunciado: "Assinale a frase em que a pontuação está correta."
+    alternativas:
+      - "A prova segundo o edital, terá quatro horas de duração."
+      - "A prova, segundo o edital terá quatro horas de duração."
+      - "A prova segundo o edital terá, quatro horas de duração."
+      - "A prova, segundo o edital, terá quatro horas de duração."
+      - "A prova segundo, o edital, terá quatro horas de duração."
+    correta: D
+    base: "Manual de Redação da PR, item 11.9.1, b"
+    trecho: "As intercalações, por cortarem o que está sintaticamente ligado, devem ser colocadas entre vírgulas"
+    explicacao: "'Segundo o edital' corta a ligação entre o sujeito ('A prova') e o verbo ('terá'). A intercalação inteira fica entre duas vírgulas. Com uma vírgula só, a frase está errada."
+
+  - id: q16
+    enunciado: "Segundo o Manual de Redação da Presidência da República, o ponto de exclamação é utilizado para indicar:"
+    alternativas:
+      - "surpresa, espanto, admiração ou súplica."
+      - "o início de uma citação."
+      - "a omissão de um verbo."
+      - "uma pergunta indireta."
+      - "a separação entre os itens de uma lista."
+    correta: A
+    base: "Manual de Redação da PR, item 11.9.5"
+    trecho: "O ponto de exclamação é utilizado para indicar surpresa, espanto, admiração, súplica etc."
+    explicacao: "É o sinal da surpresa, do espanto, da admiração e da súplica. Na redação oficial, o Manual diz que o uso fica geralmente restrito aos discursos."

@@ -1,0 +1,391 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Regras tiradas do Manual de Redacao da Presidencia da Republica (3a edicao,
+# 2018), item 11.7. Cada `trecho` e citacao literal do Manual, conferida contra
+# o PDF na data de `conferido_em`. As frases das questoes foram escritas para
+# este app. Em tests/test_conteudo.py, a forma que a regra pede e procurada nas
+# cinco alternativas: ela so pode aparecer na do gabarito.
+chave: portugues-concordancia
+assunto: "Concordancia nominal e verbal"
+rotulo: "Português"
+fonte:
+  nome: "Manual de Redação da Presidência da República, 3ª edição (2018), item 11.7"
+  url: "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf"
+  conferido_em: "2026-12-24"
+aviso: >
+  Este resumo cobre os casos de concordância que o Manual de Redação da
+  Presidência traz. A gramática tem outros (por exemplo "é proibido", "meio",
+  "bastante", "menos") que o Manual não detalha e que ficam para o material
+  de aula.
+
+resumo:
+  - titulo: "A regra que resolve a maioria das questões"
+    pontos:
+      - texto: "O verbo concorda com o sujeito em pessoa e número. Sujeito no plural, verbo no plural: 'Os agentes orientaram os motoristas.'"
+        base: "Manual, item 11.7.1"
+      - texto: "Na prova, ache primeiro o sujeito. Pergunte ao verbo: quem? 'Chegaram ontem as novas viaturas.' Quem chegou? As novas viaturas. Por isso 'chegaram'."
+      - texto: "Sujeito com dois núcleos (sujeito composto) antes do verbo: verbo no plural. 'O agente e o guarda chegaram cedo.'"
+        base: "Manual, item 11.7.1"
+      - texto: "Se um dos núcleos é 'eu', o verbo vai para 'nós': 'Eu e Maria queremos viajar em maio.'"
+        base: "Manual, item 11.7.1"
+
+  - titulo: "Haver e fazer: sempre no singular"
+    pontos:
+      - texto: "'Haver' com sentido de existir não tem sujeito e fica no singular: 'Houve muitos acidentes', 'Se houver dúvidas, pergunte.' Nunca 'houveram acidentes'."
+        base: "Manual, item 11.7.1, a, II"
+      - texto: "Truque do Manual: troque por 'há'. Ninguém diz 'hão dúvidas'; então também não se diz 'houveram dúvidas'."
+        base: "Manual, item 11.7.1, a, II"
+      - texto: "'Fazer' indicando tempo que passou também fica no singular: 'Faz cinco anos que não vou a Brasília.' Nunca 'fazem cinco anos'."
+        base: "Manual, item 11.7.1, a, III"
+      - texto: "O verbo que vem junto (auxiliar) também fica no singular: 'Deve haver soluções', 'Pode haver vagas', 'Vai fazer cinco anos'."
+        base: "Manual, item 11.7.1, a, III"
+
+  - titulo: "Verbo com 'se'"
+    pontos:
+      - texto: "Sem preposição depois do verbo, ele concorda com o que vem depois: 'Vendem-se apartamentos' (apartamentos são vendidos), 'Aluga-se uma sala', 'Alugam-se salas'."
+        base: "Manual, item 11.7.1, h"
+      - texto: "Com preposição depois do verbo, ele fica no singular: 'Precisa-se de homens corajosos', 'Trata-se de questões preliminares', 'Assiste-se a mudanças radicais'."
+        base: "Manual, item 11.7.1, i"
+      - texto: "Teste rápido: dá para dizer 'são vendidos'? Então concorda. Não dá para dizer 'são precisados de'? Então fica no singular."
+
+  - titulo: "Quando singular e plural estão certos"
+    pontos:
+      - texto: "Sujeito composto depois do verbo: plural ou concordância com o mais próximo. 'Chegaram o motorista e o passageiro' ou 'Chegou o motorista e o passageiro'."
+        base: "Manual, item 11.7.1, b"
+      - texto: "'A maioria de', 'grande parte de', 'metade de' + plural: 'A maioria dos condenados acabou (ou acabaram) por confessar.'"
+        base: "Manual, item 11.7.1, j"
+      - texto: "'Um dos que': 'Um dos fatores que influenciaram (ou influenciou) a decisão.' O plural é o mais usado hoje."
+        base: "Manual, item 11.7.1, f"
+      - texto: "'Quem': 'Fui eu quem resolveu' ou 'Fui eu quem resolvi'."
+        base: "Manual, item 11.7.1, g"
+      - texto: "Cuidado com a pegadinha: se a alternativa diz que só uma dessas formas está certa, ela está errada."
+
+  - titulo: "Um ou outro, nem um nem outro"
+    pontos:
+      - texto: "'Um ou outro' e 'nem um, nem outro' pedem verbo no singular: 'Uma ou outra opção acabará por prevalecer', 'Nem uma, nem outra medida resolverá o problema.'"
+        base: "Manual, item 11.7.1, e"
+      - texto: "Já 'um e outro' aceita singular ou plural: 'Um e outro decreto trata (ou tratam) da mesma questão.'"
+        base: "Manual, item 11.7.1, d"
+
+  - titulo: "O verbo ser"
+    pontos:
+      - texto: "Horas, datas e distâncias: o verbo ser concorda com o número. 'Agora são seis horas', 'Hoje são dez de julho', mas 'Hoje é dia quinze' (concorda com 'dia')."
+        base: "Manual, item 11.7.1, k, I"
+      - texto: "Com 'tudo', 'isto', 'isso', 'aquilo' como sujeito, o verbo concorda com o plural que vem depois: 'Tudo são comemorações', 'Aquilo foram gastos inúteis.'"
+        base: "Manual, item 11.7.1, k, III"
+      - texto: "Com pronome pessoal depois do verbo, concorda com o pronome: 'O assessor especial fui eu', 'O autor do projeto somos nós.'"
+        base: "Manual, item 11.7.1, k, V"
+      - texto: "'É muito', 'é pouco', 'é mais de', 'é menos de': verbo no singular. 'Três semanas é muito', 'Duas horas é pouco.'"
+        base: "Manual, item 11.7.1, k, VI"
+
+  - titulo: "Dois verbos juntos e concordância nominal"
+    pontos:
+      - texto: "Dois verbos com o mesmo sujeito: só o primeiro vai para o plural. 'As assessoras podem ter dúvidas', nunca 'podem terem'."
+        base: "Manual, item 11.7.1, m"
+      - texto: "Concordância nominal: adjetivo, artigo e numeral concordam em gênero e número com o substantivo. 'Todas as outras duzentas causas examinadas.'"
+        base: "Manual, item 11.7.2"
+      - texto: "'Anexo' e 'incluso' são adjetivos e concordam: 'Vão anexos os pareceres', 'Segue anexa a minuta.'"
+        base: "Manual, item 11.7.2, a"
+
+flashcards:
+  - id: c01
+    frente: "Qual é a regra geral da concordância verbal?"
+    verso: "O verbo concorda com o sujeito em pessoa e número."
+    base: "Manual de Redação da PR, item 11.7.1"
+  - id: c02
+    frente: "'Houveram muitos acidentes' ou 'Houve muitos acidentes'?"
+    verso: "'Houve muitos acidentes.' Haver com sentido de existir não tem sujeito e fica no singular."
+    base: "Manual de Redação da PR, item 11.7.1, a, II"
+  - id: c03
+    frente: "Qual é o truque para saber se 'haver' fica no singular?"
+    verso: "Trocar por 'há'. Se cabe 'há dúvidas' (e nunca 'hão dúvidas'), o verbo fica no singular em qualquer tempo: houve, havia, haverá."
+    base: "Manual de Redação da PR, item 11.7.1, a, II"
+  - id: c04
+    frente: "'Fazem cinco anos' ou 'Faz cinco anos'?"
+    verso: "'Faz cinco anos.' Fazer indicando tempo que passou fica no singular."
+    base: "Manual de Redação da PR, item 11.7.1, a, III"
+  - id: c05
+    frente: "'Devem haver soluções' ou 'Deve haver soluções'?"
+    verso: "'Deve haver soluções.' Haver passa o singular para o verbo que o acompanha."
+    base: "Manual de Redação da PR, item 11.7.1, a, III"
+  - id: c06
+    frente: "'Vão fazer dois anos' ou 'Vai fazer dois anos'?"
+    verso: "'Vai fazer dois anos.' Fazer (tempo) passa o singular para o verbo que o acompanha."
+    base: "Manual de Redação da PR, item 11.7.1, a, III"
+  - id: c07
+    frente: "'Vende-se apartamentos' ou 'Vendem-se apartamentos'?"
+    verso: "'Vendem-se apartamentos.' Sem preposição, o verbo concorda com o que vem depois (apartamentos são vendidos)."
+    base: "Manual de Redação da PR, item 11.7.1, h"
+  - id: c08
+    frente: "'Precisam-se de agentes' ou 'Precisa-se de agentes'?"
+    verso: "'Precisa-se de agentes.' Verbo que pede preposição fica na 3ª pessoa do singular."
+    base: "Manual de Redação da PR, item 11.7.1, i"
+  - id: c09
+    frente: "'Tratam-se de questões simples' ou 'Trata-se de questões simples'?"
+    verso: "'Trata-se de questões simples.' Há preposição ('de'): verbo no singular."
+    base: "Manual de Redação da PR, item 11.7.1, i"
+  - id: c10
+    frente: "'A maioria dos candidatos terminou' ou 'terminaram'?"
+    verso: "As duas formas estão certas. Com 'a maioria de' + plural, o verbo pode ficar no singular ou no plural."
+    base: "Manual de Redação da PR, item 11.7.1, j"
+  - id: c11
+    frente: "Sujeito composto depois do verbo: como fica o verbo?"
+    verso: "Pode ir para o plural ou concordar com o mais próximo: 'Chegaram (ou chegou) o motorista e o passageiro.'"
+    base: "Manual de Redação da PR, item 11.7.1, b"
+  - id: c12
+    frente: "'Nem um, nem outro candidato faltou' ou 'faltaram'?"
+    verso: "'Faltou.' 'Um ou outro' e 'nem um, nem outro' pedem verbo no singular."
+    base: "Manual de Redação da PR, item 11.7.1, e"
+  - id: c13
+    frente: "'Fui eu quem resolveu' ou 'Fui eu quem resolvi'?"
+    verso: "As duas formas estão certas. Com 'quem', o verbo fica na 3ª pessoa do singular ou concorda com o antecedente ('eu')."
+    base: "Manual de Redação da PR, item 11.7.1, g"
+  - id: c14
+    frente: "'Agora é seis horas' ou 'Agora são seis horas'?"
+    verso: "'Agora são seis horas.' Em horas, datas e distâncias, o verbo ser concorda com o número."
+    base: "Manual de Redação da PR, item 11.7.1, k, I"
+  - id: c15
+    frente: "'Hoje são dia quinze' ou 'Hoje é dia quinze'?"
+    verso: "'Hoje é dia quinze.' O verbo concorda com 'dia'. Sem a palavra 'dia': 'Hoje são quinze de março.'"
+    base: "Manual de Redação da PR, item 11.7.1, k, I"
+  - id: c16
+    frente: "'Duas horas são pouco' ou 'Duas horas é pouco'?"
+    verso: "'Duas horas é pouco.' Com 'é muito', 'é pouco', 'é mais de', 'é menos de', o verbo ser fica no singular."
+    base: "Manual de Redação da PR, item 11.7.1, k, VI"
+  - id: c17
+    frente: "'O responsável é eu' ou 'O responsável sou eu'?"
+    verso: "'O responsável sou eu.' Com pronome pessoal depois do verbo ser, o verbo concorda com o pronome."
+    base: "Manual de Redação da PR, item 11.7.1, k, V"
+  - id: c18
+    frente: "'Os candidatos devem chegarem cedo' ou 'devem chegar cedo'?"
+    verso: "'Devem chegar cedo.' Dois verbos com o mesmo sujeito: só o primeiro concorda."
+    base: "Manual de Redação da PR, item 11.7.1, m"
+  - id: c19
+    frente: "'Seguem anexo as cópias' ou 'Seguem anexas as cópias'?"
+    verso: "'Seguem anexas as cópias.' 'Anexo' é adjetivo: concorda em gênero e número com o substantivo."
+    base: "Manual de Redação da PR, item 11.7.2, a"
+  - id: c20
+    frente: "O que concorda com o substantivo na concordância nominal?"
+    verso: "Adjetivos, artigos e numerais, em gênero e número."
+    base: "Manual de Redação da PR, item 11.7.2"
+
+questoes:
+  - id: q01
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "Houveram muitos acidentes na avenida."
+      - "Haviam muitos acidentes na avenida."
+      - "Houve muitos acidentes na avenida."
+      - "Hão muitos acidentes na avenida."
+      - "Haverão muitos acidentes na avenida."
+    correta: C
+    base: "Manual de Redação da PR, item 11.7.1, a, II"
+    trecho: "Verbo haver é empregado no sentido de existir ou de tempo transcorrido"
+    explicacao: "Aqui 'haver' significa 'existir'. Nesse sentido a oração não tem sujeito e o verbo fica no singular, em qualquer tempo: há, houve, havia, haverá. 'Muitos acidentes' não é o sujeito."
+
+  - id: q02
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "Faz dois anos que o município não abre concurso."
+      - "Fazem dois anos que o município não abre concurso."
+      - "Vão fazer dois anos que o município não abre concurso."
+      - "Fizeram dois anos que o município não abre concurso."
+      - "Devem fazer dois anos que o município não abre concurso."
+    correta: A
+    base: "Manual de Redação da PR, item 11.7.1, a, III"
+    trecho: "Verbo fazer é empregado no sentido de tempo transcorrido"
+    explicacao: "'Fazer' indicando tempo que passou não tem sujeito: fica no singular ('Faz dois anos'). O verbo que o acompanha também fica no singular: o certo seria 'Vai fazer' e 'Deve fazer'."
+
+  - id: q03
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "Devem haver vagas para os dois cargos."
+      - "Podem haver vagas para os dois cargos."
+      - "Vão haver vagas para os dois cargos."
+      - "Hão de haver vagas para os dois cargos."
+      - "Deve haver vagas para os dois cargos."
+    correta: E
+    base: "Manual de Redação da PR, item 11.7.1, a, III"
+    trecho: "os verbos haver e fazer transmitem sua impessoalidade ao verbo auxiliar"
+    explicacao: "'Haver' com sentido de existir fica no singular e passa o singular para o verbo que vem junto: 'Deve haver', 'Pode haver', 'Vai haver', 'Há de haver'."
+
+  - id: q04
+    enunciado: "Assinale a frase em que a concordância do verbo com 'se' está correta."
+    alternativas:
+      - "Precisam-se de agentes de trânsito."
+      - "Vendem-se casas no centro da cidade."
+      - "Tratam-se de questões simples."
+      - "Aluga-se salas comerciais."
+      - "Assistem-se a muitas mudanças no trânsito."
+    correta: B
+    base: "Manual de Redação da PR, item 11.7.1, h"
+    trecho: "deve concordar com o sujeito que, no caso, está sempre expresso"
+    explicacao: "Em 'Vendem-se casas' não há preposição: 'casas' é o sujeito (casas são vendidas) e o verbo vai para o plural. Pelo mesmo motivo, o certo é 'Alugam-se salas'. Com preposição ('de', 'a'), o verbo fica no singular: 'Precisa-se de', 'Trata-se de', 'Assiste-se a'."
+
+  - id: q05
+    enunciado: "Em 'Precisa-se de guardas municipais', o verbo fica no singular porque:"
+    alternativas:
+      - "'guardas municipais' é o sujeito e está no singular."
+      - "o verbo 'precisar' nunca vai para o plural."
+      - "a palavra 'se' é o sujeito da frase e está no plural."
+      - "o verbo pede preposição ('de'); nesse caso ele fica na 3ª pessoa do singular."
+      - "a frase está errada: o certo é 'Precisam-se de guardas municipais'."
+    correta: D
+    base: "Manual de Redação da PR, item 11.7.1, i"
+    trecho: "verbo transitivo indireto (isto é, que rege preposição) fica na terceira pessoa do singular"
+    explicacao: "'Precisar de' pede preposição. Verbo assim não forma voz passiva com 'se', então não concorda com o que vem depois: fica na 3ª pessoa do singular. O Manual dá o exemplo 'Precisa-se de homens corajosos' (e não 'Precisam-se de')."
+
+  - id: q06
+    enunciado: "Complete: 'Eu e o supervisor ___ o relatório ontem.'"
+    alternativas:
+      - "entregaram"
+      - "entregou"
+      - "entregamos"
+      - "entreguei"
+      - "entregastes"
+    correta: C
+    base: "Manual de Redação da PR, item 11.7.1"
+    trecho: "Quando o sujeito for composto, ou seja, possuir mais de um núcleo, o verbo vai para o plural"
+    explicacao: "O sujeito tem dois núcleos ('eu' e 'o supervisor'): o verbo vai para o plural. Como um deles é 'eu', a 1ª pessoa tem prioridade: 'eu e ele' = 'nós'. Por isso 'entregamos'. O Manual dá o exemplo 'Eu e Maria queremos viajar em maio'."
+
+  - id: q07
+    enunciado: "Segundo o Manual de Redação da Presidência, na frase 'A maioria dos candidatos ___ a prova', o verbo:"
+    alternativas:
+      - "pode ficar no singular ('terminou') ou no plural ('terminaram')."
+      - "só pode ficar no singular ('terminou')."
+      - "só pode ficar no plural ('terminaram')."
+      - "deve ir para a 1ª pessoa do plural ('terminamos')."
+      - "fica sempre no infinitivo ('terminar')."
+    correta: A
+    base: "Manual de Redação da PR, item 11.7.1, j"
+    trecho: "admitem concordância verbal no singular ou no plural"
+    explicacao: "Com expressões de quantidade ('a maioria de', 'grande parte de', 'metade de') seguidas de palavra no plural, o verbo pode concordar com 'a maioria' (singular) ou com 'candidatos' (plural). O Manual dá o exemplo 'A maioria dos condenados acabou (ou acabaram) por confessar sua culpa'."
+
+  - id: q08
+    enunciado: "Complete: 'Nem um, nem outro motorista ___ a sinalização.'"
+    alternativas:
+      - "respeitaram"
+      - "respeitamos"
+      - "respeitastes"
+      - "respeitarem"
+      - "respeitou"
+    correta: E
+    base: "Manual de Redação da PR, item 11.7.1, e"
+    trecho: "exigem o verbo no singular"
+    explicacao: "As locuções 'um ou outro' e 'nem um, nem outro' pedem o verbo no singular. O Manual dá o exemplo 'Nem uma, nem outra medida resolverá o problema'."
+
+  - id: q09
+    enunciado: "Assinale a frase em que o verbo ser está com a concordância correta."
+    alternativas:
+      - "Agora é oito horas."
+      - "Agora são oito horas."
+      - "Hoje são dia vinte."
+      - "Da prefeitura ao terminal é dois quilômetros."
+      - "Já é quatro da tarde."
+    correta: B
+    base: "Manual de Redação da PR, item 11.7.1, k, I"
+    trecho: "Agora são seis horas."
+    explicacao: "Em horas, datas e distâncias, o verbo ser concorda com o número: 'são oito horas', 'são dois quilômetros', 'são quatro da tarde'. Com a palavra 'dia', concorda com ela: 'Hoje é dia vinte'."
+
+  - id: q10
+    enunciado: "Complete: 'Quatro horas ___ pouco para uma prova de cinquenta questões.'"
+    alternativas:
+      - "são"
+      - "foram"
+      - "eram"
+      - "é"
+      - "serão"
+    correta: D
+    base: "Manual de Redação da PR, item 11.7.1, k, VI"
+    trecho: "o verbo ser fica no singular"
+    explicacao: "Com as expressões 'é muito', 'é pouco', 'é mais de' e 'é menos de', o verbo ser fica no singular, mesmo com o número no plural. O Manual dá os exemplos 'Três semanas é muito' e 'Duas horas é pouco'."
+
+  - id: q11
+    enunciado: "Em 'Tudo são comemorações no aniversário do município', o verbo está no plural porque:"
+    alternativas:
+      - "o sujeito 'tudo' está no plural."
+      - "o verbo ser nunca fica no singular."
+      - "'aniversário' é o sujeito da frase."
+      - "a frase está errada segundo o Manual de Redação da Presidência."
+      - "o sujeito é 'tudo' e, nesse caso, o verbo ser concorda com o plural que vem depois ('comemorações')."
+    correta: E
+    base: "Manual de Redação da PR, item 11.7.1, k, III"
+    trecho: "Tudo são comemorações no aniversário do município."
+    explicacao: "Quando 'tudo', 'isto', 'isso' ou 'aquilo' é o sujeito, o verbo ser concorda com a palavra que vem depois dele (o predicativo). Como 'comemorações' está no plural, o verbo fica 'são'. A frase é exemplo do próprio Manual."
+
+  - id: q12
+    enunciado: "Complete: 'O responsável pela escala ___ eu.'"
+    alternativas:
+      - "sou"
+      - "é"
+      - "somos"
+      - "são"
+      - "foi"
+    correta: A
+    base: "Manual de Redação da PR, item 11.7.1, k, V"
+    trecho: "Quando um pronome pessoal desempenhar a função de predicativo"
+    explicacao: "Quando depois do verbo ser vem um pronome pessoal ('eu', 'tu', 'nós'), o verbo concorda com o pronome: 'sou eu'. O Manual dá os exemplos 'o assessor especial fui eu' e 'O autor do projeto somos nós'."
+
+  - id: q13
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "Os candidatos devem chegarem com uma hora de antecedência."
+      - "Os candidatos deve chegar com uma hora de antecedência."
+      - "Os candidatos deve chegarem com uma hora de antecedência."
+      - "Os candidatos devem chegar com uma hora de antecedência."
+      - "Os candidatos devemos chegarem com uma hora de antecedência."
+    correta: D
+    base: "Manual de Redação da PR, item 11.7.1, m"
+    trecho: "O infinitivo é não flexionável nas combinações com outro verbo de um só e mesmo sujeito"
+    explicacao: "'Devem chegar' são dois verbos com o mesmo sujeito ('os candidatos'). Só o primeiro concorda com o sujeito ('devem'); o segundo fica no infinitivo sem flexão ('chegar'). O Manual dá o exemplo 'As assessoras podem ter dúvidas'."
+
+  - id: q14
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "Seguem anexo as cópias dos documentos."
+      - "Seguem anexas as cópias dos documentos."
+      - "Seguem anexos as cópias dos documentos."
+      - "Segue anexa as cópias dos documentos."
+      - "Segue anexo as cópias dos documentos."
+    correta: B
+    base: "Manual de Redação da PR, item 11.7.2, a"
+    trecho: "como adjetivos, concordam com o substantivo em gênero e número"
+    explicacao: "'Anexo' é adjetivo e concorda com 'cópias' (feminino, plural): 'anexas'. O verbo também concorda com o sujeito 'as cópias': 'seguem'. O Manual dá o exemplo 'Vão anexos os pareceres'."
+
+  - id: q15
+    enunciado: "Assinale a frase em que a concordância está correta."
+    alternativas:
+      - "As duas primeira viaturas novas chegaram ontem."
+      - "As duas primeiras viaturas novo chegaram ontem."
+      - "As duas primeiras viaturas novas chegaram ontem."
+      - "Os dois primeiras viaturas novas chegaram ontem."
+      - "As duas primeiras viaturas novas chegou ontem."
+    correta: C
+    base: "Manual de Redação da PR, item 11.7.2"
+    trecho: "adjetivos (nomes ou pronomes), artigos e numerais concordam em gênero e número com os substantivos de que dependem"
+    explicacao: "'Viaturas' é feminino e plural. O artigo ('as'), os numerais ('duas', 'primeiras') e o adjetivo ('novas') ficam no feminino plural. O verbo concorda com o sujeito no plural: 'chegaram'."
+
+  - id: q16
+    enunciado: "Segundo o Manual de Redação da Presidência, quando o sujeito composto vem depois do verbo, como em '___ o motorista e o passageiro', o verbo:"
+    alternativas:
+      - "só pode ir para o plural ('Chegaram')."
+      - "só pode ficar no singular ('Chegou')."
+      - "fica obrigatoriamente no infinitivo ('Chegar')."
+      - "deve ir para a 1ª pessoa do plural ('Chegamos')."
+      - "pode ir para o plural ('Chegaram') ou concordar com o mais próximo ('Chegou')."
+    correta: E
+    base: "Manual de Redação da PR, item 11.7.1, b"
+    trecho: "quando o sujeito composto figurar após o verbo, pode este flexionar-se no plural ou concordar com o elemento mais próximo"
+    explicacao: "Com o sujeito composto depois do verbo, as duas formas estão certas: plural ('Chegaram o motorista e o passageiro') ou concordância com o mais próximo ('Chegou o motorista e o passageiro'). Se o sujeito composto vier antes do verbo, aí o plural é obrigatório."
+
+  - id: q17
+    enunciado: "Segundo o Manual de Redação da Presidência, em 'Fui eu quem ___ a ocorrência', estão corretas as formas:"
+    alternativas:
+      - "'registrou' e 'registrei'."
+      - "só 'registrou'."
+      - "só 'registrei'."
+      - "'registraram' e 'registramos'."
+      - "só 'registramos'."
+    correta: A
+    base: "Manual de Redação da PR, item 11.7.1, g"
+    trecho: "tanto pode ficar na terceira pessoa do singular, como pode concordar com a pessoa gramatical do antecedente"
+    explicacao: "Quando o sujeito do verbo é o pronome 'quem', o verbo pode ficar na 3ª pessoa do singular ('quem registrou') ou concordar com o antecedente 'eu' ('quem registrei'). O Manual dá o exemplo 'Fui eu quem resolveu' ou 'Fui eu quem resolvi a questão'."
