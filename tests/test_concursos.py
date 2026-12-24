@@ -122,9 +122,27 @@ def test_trilha_poe_portugues_e_logica_em_paralelo_desde_a_primeira_semana(clien
             "Minimo - Raciocinio Logico e Matematica": 120,
             "Minimo - Informatica": 60,
         }
-        fila_principal = [d.nome for d in edital.disciplinas if not eh_minimo(d)]
-        assert [n.split(" ")[0] for n in fila_principal] == ["1.", "2.", "3.", "4."]
-        assert fila_principal[0].startswith("1. CTB") and "Resolucoes" in fila_principal[1]
+        fila_principal = [d for d in edital.disciplinas if not eh_minimo(d)]
+        nomes = [d.nome for d in fila_principal]
+        assert [n.split(" ")[0] for n in nomes] == ["1.", "2.", "3.", "4.", "5."]
+        assert nomes[0].startswith("1. CTB")
+        # logo depois do CTB vem o Direito que cai nas TRES provas, e so ele:
+        # cada hora ali vale tres vezes. As Resolucoes ficam em seguida.
+        comum = fila_principal[1]
+        assert comum.nome.startswith("2. Direito") and len(comum.assuntos) == 7
+        assert all(
+            concursos.etiquetas(a.material_nota) == ["J", "T", "G"] for a in comum.assuntos
+        )
+        assert "Resolucoes" in nomes[2] and "Guarda" in nomes[3] and nomes[4].startswith("5. Direito")
+        # nenhum assunto das tres provas ficou para tras no Direito do fim da fila
+        assert not any(
+            concursos.etiquetas(a.material_nota) == ["J", "T", "G"]
+            for a in fila_principal[4].assuntos
+        )
+        # dividir o Direito em duas disciplinas nao muda o total de questoes e pontos
+        assert comum.questoes + fila_principal[4].questoes == 25
+        assert comum.pontos + fila_principal[4].pontos == 55.5
+        assert sum(d.questoes for d in edital.disciplinas) == edital.total_questoes == 140
         # mexer na ordem nao pode perder nem duplicar assunto
         assert sum(len(d.assuntos) for d in edital.disciplinas) == 131
 

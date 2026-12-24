@@ -262,14 +262,21 @@ voce escolhe quanto elas pesam:
 Simulacao dia a dia do edital da trilha, do zero, a 3h por dia por 79 dias (cerca de 220h).
 Assuntos com a teoria fechada ate a vespera da primeira prova:
 
-| Revisoes | Tempo em revisao | Materia nova | CTB | Resolucoes | Portugues | Logica |
-|---|---|---|---|---|---|---|
-| Completas | 114h (51%) | 90h | 9 de 20 | 0 de 21 | 6 de 18 | 6 de 11 |
-| Enxutas | 46h (21%) | 159h | 20 de 20 | 9 de 21 | 11 de 18 | 9 de 11 |
+| Revisoes | Tempo em revisao | Materia nova | CTB | Direito comum | Resolucoes | Portugues | Logica |
+|---|---|---|---|---|---|---|---|
+| Completas | 114h (51%) | 90h | 9 de 20 | 0 de 7 | 0 de 21 | 6 de 18 | 6 de 11 |
+| Enxutas | 45h (20%) | 160h | 20 de 20 | 6 de 7 | 0 de 21 | 11 de 18 | 9 de 11 |
 
-Nos dois casos Guarda e Direito, as ultimas da fila, nao entram. Na trilha desse edital,
-Portugues (3h por semana) e Logica (2h) correm em paralelo por serem ponto fraco de quem vai
-fazer a prova e eliminatorias em Itaitinga; mudar a cota e mudar o `peso` no seed.
+Nos dois casos Resolucoes, Guarda e o resto do Direito, as ultimas da fila, nao entram. Na
+trilha desse edital, Portugues (3h por semana) e Logica (2h) correm em paralelo por serem
+ponto fraco de quem vai fazer a prova e eliminatorias em Itaitinga; mudar a cota e mudar o
+`peso` no seed.
+
+A fila principal e: 1. CTB, 2. os 7 assuntos de Direito que caem nas tres provas,
+3. Resolucoes, 4. Guarda, 5. o resto do Direito. O Direito comum subiu porque cada hora
+nele vale para as tres provas. O preco: com as Resolucoes em 2o lugar cabiam 9 das 21
+resolucoes (e nenhum Direito); agora cabem 6 dos 7 de Direito e nenhuma resolucao. Trocar
+de volta e trocar a ordem das disciplinas no seed.
 
 A escolha fica guardada no plano (tabela `opcoes_plano`) porque vale a cada meta concluida,
 nao so na criacao.

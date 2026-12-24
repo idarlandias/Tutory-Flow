@@ -20,8 +20,9 @@
 # Jaguaribe entra como feito em todo assunto de mesmo nome.
 #
 # ORDEM E DISCIPLINAS PARALELAS: na ordem "Trilha" o app segue a ordem das
-# disciplinas numeradas deste arquivo, uma por vez (1. CTB, 2. Resolucoes,
-# 3. Guarda, 4. Direito). As que comecam com "Paralelo" ou "Minimo" ficam
+# disciplinas numeradas deste arquivo, uma por vez (1. CTB, 2. Direito comum
+# as tres provas, 3. Resolucoes, 4. Guarda, 5. resto do Direito). As que
+# comecam com "Paralelo" ou "Minimo" ficam
 # fora dessa fila e correm ao lado dela desde o primeiro dia, com cota fixa:
 # 1h por semana para cada ponto de `peso`. Hoje: Portugues 3h, Logica 2h,
 # Itaitinga 1h e Informatica 1h. O prefixo no nome e o que o app procura —
@@ -32,13 +33,20 @@
 # acertos em 15 em Portugues, menos de 3 em 5 em Logica). Portugues saiu da
 # fila (era a 3a) para nao ficar para as ultimas semanas.
 #
+# POR QUE O DIREITO ESTA EM DOIS PEDACOS: 7 assuntos de Direito caem nas
+# tres provas. Eles formam a disciplina 2, logo depois do CTB, porque cada
+# hora ali vale para Jaguaribe, Transito e Guarda. O resto do Direito fica no
+# fim (disciplina 5). Decisao de quem vai fazer a prova, em 24/12/2026.
+#
 # O QUE CABE: a 3h por dia, de 24/12/2026 a 12/03/2027, sao cerca de 220h.
 # A trilha inteira pede 329h de materia nova, fora as revisoes. Simulacao
 # dia a dia, partindo do zero, com revisoes enxutas: fecha o CTB (20 de 20),
-# Resolucoes chegam a 9 de 21, Portugues a 11 de 18 (os 9 de Itaitinga
+# o Direito comum chega a 6 de 7, Portugues a 11 de 18 (os 9 de Itaitinga
 # inteiros), Logica a 9 de 11, Itaitinga 5 de 5, Informatica 4 de 11, e
-# Guarda e Direito NAO entram. O que ja foi estudado em Jaguaribe entra
-# como feito e melhora essa conta.
+# Resolucoes, Guarda e o resto do Direito NAO entram. O PRECO da ordem atual:
+# com as Resolucoes em 2o lugar (ordem anterior) cabiam 9 das 21 resolucoes e
+# nenhum Direito. O que ja foi estudado em Jaguaribe entra como feito e
+# melhora essa conta.
 #
 # COMO LER CADA ASSUNTO: a nota do material comeca com a etiqueta de para
 # quais provas ele serve: [J+T+G], [J+T], [J+G], [T+G], [J], [T] ou [G].
@@ -60,15 +68,17 @@
 #     5 resolucoes, 6 Direito e Etica; Guarda = 11 leis e processo penal,
 #     8 Direito, 1 CTB.
 #   - `peso`. Nas disciplinas numeradas e a frequencia no rodizio (CTB 6,
-#     Resolucoes 3, Direito 3, Guarda 2) e so vale na ordem "Rodizio"; na
+#     Resolucoes 3, Direito 2 + 2, Guarda 2) e so vale na ordem "Rodizio"; na
 #     "Trilha" e ignorado. Nas paralelas e a cota em horas por semana.
+#   - A divisao das questoes de Direito entre as disciplinas 2 e 5 e
+#     proporcional ao numero de assuntos de cada prova.
 #   - `horas` dos assuntos novos.
 #   - Sem incidencia: a contagem que existe e so da Consulpam e nao vale para
 #     o IDIB. A tela Apostas fica vazia neste plano; ela continua valendo no
 #     edital de Jaguaribe.
 #
-# AVISO SOBRE O 80/20: em pontos somados, Portugues (55) e Direito (55,5)
-# valem mais que CTB (40). O CTB vem primeiro porque e a base dos
+# AVISO SOBRE O 80/20: em pontos somados, Portugues (55) e Direito (55,5,
+# nas duas disciplinas) valem mais que CTB (40). O CTB vem primeiro porque e a base dos
 # Especificos de duas das tres provas e criterio de desempate em Itaitinga.
 edital:
   # O nome nao leva "Jaguaribe" nem "Itaitinga" de proposito: o CLI e os testes
@@ -111,8 +121,25 @@ disciplinas:
       - { nome: "MBST VIII - Sinalizacao cicloviaria", horas: 1, material_url: "https://drive.google.com/drive/folders/142hGkYsP39WXx_d0MLsmNZzVzEWZXB9O", material_nota: "[J] aula 03 — Res. 973/22, Anexo V (semaforica), 47p" }
       - { nome: "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)", horas: 0.5, material_url: "https://drive.google.com/file/d/1jjiRP3jvCdoNQUad8Hh236nKZHqSYiKr/view", material_nota: "[J] aula 02 — Conducao por Motoristas Profissionais, 128p" }
 
+  # Os 7 assuntos de Direito que caem nas TRES provas. Vem logo depois do CTB,
+  # antes das Resolucoes: cada hora aqui vale para Jaguaribe, Transito e Guarda.
+  # J 4 questoes (10 pts) + T 3 (6 pts) + G 3 (6 pts): parte proporcional do
+  # Direito de cada prova (7 de 20 assuntos em J, 7 de 16 em T, 7 de 17 em G).
+  - nome: "2. Direito - comum as tres provas"
+    peso: 2
+    questoes: 10
+    pontos: 22.0
+    assuntos:
+      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "[J+T+G] curso-364346 aula 02 — art. 5, 174p" }
+      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "[J+T+G] curso-364346 aula 06 — Administracao Publica, 195p" }
+      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1eP2VHWTPH_aVI_74I-y2AQ_PhDJMXr0T", material_nota: "[J+T+G] curso-364348 aulas 02 e 03 — por funcionario e por particular, 312p" }
+      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5, material_nota: "[J+T+G]" }
+      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2, material_url: "https://drive.google.com/drive/folders/1h5NEr8EocrcUHhrpQQLuP1LHJj6G0xXU", material_nota: "[J+T+G] curso-364355 aula 00 — Nocoes Introdutorias, 175p" }
+      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2, material_nota: "[J+T+G]" }
+      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2, material_nota: "[J+T+G]" }
+
   # J 4 questoes (10 pts, com MBST) + T 5 (10 pts).
-  - nome: "2. Resolucoes do CONTRAN"
+  - nome: "3. Resolucoes do CONTRAN"
     peso: 3
     questoes: 9
     pontos: 20.0
@@ -144,7 +171,7 @@ disciplinas:
       - { nome: "Res. CONTRAN 1025/2026", horas: 1, material_nota: "[J]" }
 
   # G 11 questoes (22 pts). So entra na prova da Guarda, salvo os dois [T+G].
-  - nome: "3. Guarda Municipal - leis e processo penal"
+  - nome: "4. Guarda Municipal - leis e processo penal"
     peso: 2
     questoes: 11
     pontos: 22.0
@@ -168,20 +195,15 @@ disciplinas:
       - { nome: "Politica urbana (art. 182 e 183)", horas: 1, material_nota: "[G]" }
       - { nome: "Familia, crianca, adolescente, jovem e idoso (art. 226 ao 230)", horas: 1, material_nota: "[G]" }
 
-  # J 11 questoes (27,5 pts) + T 6 (12 pts) + G 8 (16 pts).
-  - nome: "4. Direito - Administrativo, Constitucional e Penal"
-    peso: 3
-    questoes: 25
-    pontos: 55.5
+  # O resto do Direito: J 7 questoes (17,5 pts) + T 3 (6 pts) + G 5 (10 pts).
+  # Somado a disciplina 2 da o Direito inteiro: 25 questoes, 55,5 pontos.
+  - nome: "5. Direito - Administrativo, Constitucional e Penal"
+    peso: 2
+    questoes: 15
+    pontos: 33.5
     assuntos:
-      # Do que serve as tres provas para o que serve a uma so.
-      - { nome: "Direitos e garantias fundamentais (art. 5)", horas: 3, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "[J+T+G] curso-364346 aula 02 — art. 5, 174p" }
-      - { nome: "Administracao Publica na CF/88 (art. 37 ao 41)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1mcm-soCCxRpjJrFldTHKTeRF-rq17epa", material_nota: "[J+T+G] curso-364346 aula 06 — Administracao Publica, 195p" }
-      - { nome: "Crimes contra a Administracao Publica (art. 312 ao 337-A)", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1eP2VHWTPH_aVI_74I-y2AQ_PhDJMXr0T", material_nota: "[J+T+G] curso-364348 aulas 02 e 03 — por funcionario e por particular, 312p" }
-      - { nome: "Organizacao politico-administrativa e Municipios (art. 18-31)", horas: 2.5, material_nota: "[J+T+G]" }
-      - { nome: "Estado, Governo e Administracao Publica: conceitos e principios", horas: 2, material_url: "https://drive.google.com/drive/folders/1h5NEr8EocrcUHhrpQQLuP1LHJj6G0xXU", material_nota: "[J+T+G] curso-364355 aula 00 — Nocoes Introdutorias, 175p" }
-      - { nome: "Direitos sociais (art. 6 ao 11)", horas: 2, material_nota: "[J+T+G]" }
-      - { nome: "Nacionalidade e direitos politicos (art. 12 ao 16)", horas: 2, material_nota: "[J+T+G]" }
+      # Os 7 assuntos que caem nas tres provas foram para a disciplina 2.
+      # Aqui: do que serve a duas provas para o que serve a uma so.
       - { nome: "Poderes administrativos (com foco no poder de policia)", horas: 2, material_url: "https://drive.google.com/drive/folders/1h5NEr8EocrcUHhrpQQLuP1LHJj6G0xXU", material_nota: "[J+T] curso-364354 aula 02 — Poderes administrativos, 174p" }
       - { nome: "Servidores publicos: regimes, cargo, emprego e funcao publica", horas: 2, material_url: "https://drive.google.com/drive/folders/1rJASgOtSEzH4IYyFuRNbCIcwdd7AfET7", material_nota: "[J+T] flashcards de Direito Administrativo" }
       - { nome: "Ato administrativo: conceito, requisitos, atributos e especies", horas: 2.5, material_url: "https://drive.google.com/drive/folders/1sqkqYDBk2VMT1pUxesWNEimPbQY3B6yV", material_nota: "[J+G] Atos Administrativos — DSO Cards" }
