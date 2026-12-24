@@ -4,11 +4,18 @@ Gabarito errado ensina errado, entao aqui o teste nao confia no arquivo:
   - cada citacao de lei tem de existir, literal, no artigo citado;
   - cada questao de logica proposicional tem o gabarito PROVADO por
     tabela-verdade: exatamente uma alternativa e equivalente ao que se pede;
-  - cada questao de interpretacao aponta um trecho que existe no texto.
+  - cada questao de interpretacao aponta um trecho que existe no texto;
+  - cada questao de infracao tem a gravidade, a multa e a medida da
+    alternativa certa relidas no artigo guardado, e as erradas tem de falhar;
+  - cada questao de conta (problemas, regra de tres, porcentagem) e refeita;
+  - nas questoes "qual frase esta bem pontuada", as cinco alternativas sao a
+    mesma frase e a certa e remontada pela regra do Manual.
 """
 from __future__ import annotations
 
+import re
 from collections import Counter
+from fractions import Fraction
 from itertools import combinations, product
 from pathlib import Path
 
@@ -107,9 +114,11 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
 # ------------------------------------------------------ citacoes de lei
 # Conteudo tirado de texto oficial -> trecho da fonte guardado em tests/fontes.
 FONTE_DE = {
+    "ctb-infracoes-de-transito": "ctb-art-161-a-255.txt",
     "ctb-normas-de-circulacao": "ctb-art-26-a-67.txt",
     "ctb-sistema-nacional-de-transito": "ctb-art-1-a-25.txt",
     "portugues-ortografia-acentuacao-e-crase": "acordo-ortografico-bases.txt",
+    "portugues-pontuacao": "manual-redacao-pr-pontuacao.txt",
 }
 
 
@@ -155,6 +164,23 @@ def test_conferencia_acusa_citacao_trocada():
     assert "NAO esta na fonte" in conferir(inventada, fonte)[0]
     artigo_errado = replace(c, questoes=(replace(q, base="CTB, art. 61"),))
     assert "fora do art. 61" in conferir(artigo_errado, fonte)[0]
+
+
+def test_conferidor_prende_a_citacao_ao_item_do_manual():
+    """Base "item 11.9.2" so aceita trecho que esta no item 11.9.2."""
+    from dataclasses import replace
+
+    from scripts.conferir_conteudo import itens
+
+    fonte = texto_da_fonte(FONTES / "manual-redacao-pr-pontuacao.txt")
+    por_item = itens(fonte)
+    assert set(por_item) == {"10.1", "10.4", "10.5", "11.9", "11.9.1", "11.9.2", "11.9.3", "11.9.4", "11.9.5"}
+    assert "elipse" in por_item["11.9.1"] and "elipse" not in por_item["11.9.2"]
+
+    c = conteudo.por_chave("portugues-pontuacao")
+    q = next(q for q in c.questoes if "item 11.9.1, f" in q.base)
+    trocada = replace(c, questoes=(replace(q, base="Manual de Redação da PR, item 11.9.2"),))
+    assert "fora do item 11.9.2" in conferir(trocada, fonte)[0]
 
 
 # ------------------------------------------- interpretacao: trecho no texto
@@ -513,3 +539,270 @@ def test_problemas_so_a_alternativa_do_gabarito_fecha_a_conta():
         q = questoes[ident]
         assert q.certa == esperado, f"{ident}: gabarito {q.certa!r}, a conta da {esperado!r}"
         assert list(q.alternativas).count(esperado) == 1
+
+
+
+# ------------------------------- infracoes: a pena da alternativa esta na lei
+# ident -> (artigo, comeco do inciso ou do caput). A gravidade, a multa e a
+# medida sao LIDAS do artigo guardado; nada disso e repetido aqui.
+INFRACAO_NA_LEI = {
+    "q03": ("165", "Dirigir sob a influência de álcool"),
+    "q05": ("167", "Deixar o condutor ou passageiro de usar o cinto"),
+    "q06": ("168", "Transportar crianças em veículo automotor"),
+    "q07": ("169", "Dirigir sem atenção"),
+    "q08": ("175", "Utilizar-se de veículo para demonstrar ou exibir manobra perigosa"),
+    "q09": ("176", "Deixar o condutor envolvido em sinistro com vítima"),
+    "q10": ("181", "XI - ao lado de outro veículo em fila dupla"),
+    "q11": ("182", "VI - no passeio ou sobre faixa destinada a pedestres"),
+    "q12": ("186", "II - vias com sinalização de regulamentação de sentido único"),
+    "q13": ("193", "Transitar com o veículo em calçadas"),
+    "q14": ("201", "Deixar de guardar a distância lateral"),
+    "q15": ("202", "Ultrapassar outro veículo"),
+    "q17": ("218", "III - quando a velocidade for superior à máxima em mais de 50%"),
+    "q18": ("244", "I - sem usar capacete de segurança"),
+}
+# Questoes em que as alternativas nao sao penas: valem pela citacao literal.
+INFRACAO_SO_TEXTO = {"q01", "q02", "q04", "q16", "q19", "q20"}
+
+ANOTACAO = re.compile(r"\((?:Redação|Incluíd[oa]|Vigência|Vide|Renumerad)[^)]*\)")
+PENA = re.compile(
+    r"Infração\s*[-–]\s*(leve|média|grave|gravíssima)\s*;?\s*"
+    r"Penalidade\s*[-–]\s*([^;.]*)[;.]?\s*"
+    r"(?:Medida administrativa\s*[-–]\s*([^;.]*))?"
+)
+GRAVIDADE = re.compile(r"\b(leve|média|grave|gravíssima)\b")
+
+
+def _pena_na_lei(artigo: str, comeco: str) -> dict:
+    """O que o artigo da para o inciso que comeca em `comeco`: a primeira
+    'Infracao - ...; Penalidade - ...; Medida administrativa - ...' depois dele."""
+    limpo = " ".join(ANOTACAO.sub(" ", artigo).split())
+    achado = PENA.search(limpo, limpo.index(comeco))
+    return {
+        "artigo": limpo,
+        "gravidade": achado.group(1),
+        "penalidade": achado.group(2),
+        "medida": achado.group(3) or "",
+    }
+
+
+def _afirma_o_que_a_lei_diz(alternativa: str, lei: dict) -> bool:
+    """A alternativa so e verdadeira se TUDO o que ela afirma esta no artigo.
+    Alternativa que nao afirma nada conferivel conta como falsa."""
+    pena, medida = lei["penalidade"], lei["medida"]
+    afirmou = False
+
+    gravidades = set(GRAVIDADE.findall(alternativa))
+    if gravidades:
+        afirmou = True
+        if gravidades != {lei["gravidade"]}:
+            return False
+    vezes = re.search(r"\((\w+) vezes\)", alternativa)
+    vezes_na_lei = re.search(r"\((\w+) vezes\)", pena)
+    if vezes:
+        afirmou = True
+        if not vezes_na_lei or vezes.group(1) != vezes_na_lei.group(1):
+            return False
+    if "multa simples" in alternativa and vezes_na_lei:
+        return False
+    if "sem multa" in alternativa or "advertência" in alternativa:
+        return False  # todo artigo deste capitulo pune com multa
+    if "sem suspensão" in alternativa:
+        afirmou = True
+        if "suspensão" in pena:
+            return False
+    elif "suspensão" in alternativa:
+        afirmou = True
+        if "suspensão" not in pena:
+            return False
+    meses = re.search(r"por (\d+) meses", alternativa)
+    if meses and f"por {meses.group(1)} (" not in pena:
+        return False
+    if "apreensão" in alternativa:
+        afirmou = True
+        if "apreensão" not in pena:
+            return False
+    if "sem medida administrativa" in alternativa:
+        afirmou = True
+        if medida:
+            return False
+    for palavra in ("remoção", "retenção"):
+        if palavra in alternativa:
+            afirmou = True
+            if palavra not in medida:
+                return False
+    if "metro" in alternativa:  # distancia: "um metro e cinquenta centimetros; ..."
+        afirmou = True
+        distancia = alternativa.split(";")[0].replace("cinquenta", "cinqüenta")
+        if f"de {distancia} ao" not in lei["artigo"]:
+            return False
+    return afirmou
+
+
+def test_infracoes_so_a_alternativa_do_gabarito_bate_com_o_artigo():
+    from scripts.conferir_conteudo import artigos
+
+    c = conteudo.por_chave("ctb-infracoes-de-transito")
+    por_artigo = artigos(texto_da_fonte(FONTES / FONTE_DE[c.chave]))
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    assert set(INFRACAO_NA_LEI) | INFRACAO_SO_TEXTO == set(questoes), "questao sem prova"
+    for ident, (artigo, comeco) in INFRACAO_NA_LEI.items():
+        q = questoes[ident]
+        assert f"art. {artigo}" in q.base, f"{ident}: a base nao cita o art. {artigo}"
+        lei = _pena_na_lei(por_artigo[artigo], comeco)
+        verdadeiras = [a for a in q.alternativas if _afirma_o_que_a_lei_diz(a, lei)]
+        assert verdadeiras == [q.certa], f"{ident}: pela lei {lei['gravidade']!r}, batem {verdadeiras}"
+
+
+def test_infracoes_o_leitor_da_pena_acerta_casos_conhecidos():
+    """O leitor acima tem de separar incisos do mesmo artigo."""
+    from scripts.conferir_conteudo import artigos
+
+    por_artigo = artigos(texto_da_fonte(FONTES / "ctb-art-161-a-255.txt"))
+    estacionar = _pena_na_lei(por_artigo["181"], "VIII - no passeio")
+    parar = _pena_na_lei(por_artigo["182"], "VI - no passeio")
+    assert (estacionar["gravidade"], parar["gravidade"]) == ("grave", "leve")
+    assert "remoção" in estacionar["medida"] and parar["medida"] == ""
+    alcool = _pena_na_lei(por_artigo["165"], "Dirigir sob a influência")
+    assert alcool["gravidade"] == "gravíssima"
+    assert "(dez vezes)" in alcool["penalidade"] and "12 (doze) meses" in alcool["penalidade"]
+    velocidade = [
+        _pena_na_lei(por_artigo["218"], f"{inciso} - quando a velocidade")["gravidade"]
+        for inciso in ("I", "II", "III")
+    ]
+    assert velocidade == ["média", "grave", "gravíssima"]
+
+
+# ------------------------------ pontuacao: a frase certa remontada pela regra
+# Cada regra do Manual (item 11.9.1) monta a frase a partir dos seus pedacos.
+def _entre_virgulas(antes: str, meio: str, depois: str) -> str:
+    return f"{antes}, {meio}, {depois}"
+
+
+FRASE_PELA_REGRA = {
+    # e) vocativo separado por virgula
+    "q01": "Senhores candidatos" + ", " + "a prova começa às oito horas.",
+    # a) itens justapostos separados por virgula; o ultimo vem com "e"
+    "q05": "O candidato levou " + ", ".join(["caneta", "documento", "garrafa de água"]) + " e lanche.",
+    # c) expressao explicativa entre virgulas
+    "q06": _entre_virgulas("O mínimo é 50% em cada disciplina", "ou seja", "metade dos pontos."),
+    # d) conjuncao intercalada entre virgulas
+    "q07": _entre_virgulas("O sinal estava verde; o motorista", "porém", "não avançou."),
+    # g) toponimo separado da data
+    "q08": "Itaitinga" + ", " + "20 de março de 2027.",
+    # b) intercalacao entre virgulas
+    "q15": _entre_virgulas("A prova", "segundo o edital", "terá quatro horas de duração."),
+}
+
+
+def _so_as_palavras(frase: str) -> str:
+    return " ".join(re.sub(r"[,;.]", " ", frase).split())
+
+
+def test_pontuacao_frase_certa_e_a_que_a_regra_monta():
+    c = conteudo.por_chave("portugues-pontuacao")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    for ident, esperada in FRASE_PELA_REGRA.items():
+        q = questoes[ident]
+        assert q.certa == esperada, f"{ident}: gabarito {q.certa!r}, a regra monta {esperada!r}"
+        # as cinco sao a mesma frase: so a pontuacao muda de uma para outra
+        assert {_so_as_palavras(a) for a in q.alternativas} == {_so_as_palavras(esperada)}, ident
+        assert len(set(q.alternativas)) == 5
+
+
+def test_pontuacao_exemplos_do_resumo_seguem_o_gabarito_das_questoes():
+    """A frase ensinada no resumo e a mesma que a questao cobra como certa."""
+    c = conteudo.por_chave("portugues-pontuacao")
+    resumo = " ".join(p.texto for bloco in c.resumo for p in bloco.pontos)
+    for trecho in (
+        "Senhores candidatos, a prova começa às oito horas.",
+        "Levou caneta, documento, garrafa de água e lanche.",
+        "O motorista, porém, não avançou.",
+        "Itaitinga, 20 de março de 2027.",
+        "O guarda municipal registrou a ocorrência.",
+    ):
+        assert trecho in resumo, trecho
+
+
+# ------------------------- regra de tres e porcentagem: a conta refeita
+def _reais_br(valor: Fraction) -> str:
+    centavos = valor * 100
+    assert centavos.denominator == 1, f"valor com fracao de centavo: {valor}"
+    inteiro, resto = divmod(int(centavos), 100)
+    return f"R$ {inteiro:,}".replace(",", ".") + f",{resto:02d}"
+
+
+def _inteiro(valor: Fraction) -> int:
+    assert valor.denominator == 1, f"esperava numero inteiro, deu {valor}"
+    return int(valor)
+
+
+def _respostas_de_regra_de_tres() -> dict[str, str]:
+    F = Fraction
+    r: dict[str, str] = {}
+    # q01 direta: 4 cadernos custam 36; 7 custam x
+    r["q01"] = _reais_br(F(36) * 7 / 4)
+    # q02 inversa: 6 pintores, 12 dias; 9 pintores, x dias (mesmo trabalho)
+    r["q02"] = f"{_inteiro(F(6 * 12, 9))} dias"
+    # q03 direta: 150 km com 12 litros; x km com 20 litros
+    r["q03"] = f"{_inteiro(F(150) * 20 / 12)} km"
+    # q04 inversa: 60 km/h por 4 h; a 80 km/h, x horas (mesma distancia)
+    r["q04"] = f"{_inteiro(F(60 * 4, 80))} horas"
+    # q05: 70% de 50 questoes
+    r["q05"] = str(_inteiro(F(50) * 70 / 100))
+    # q06: 14 de 40, em porcentagem
+    r["q06"] = f"{_inteiro(F(14, 40) * 100)}%"
+    # q07: 130 com 20% de desconto
+    r["q07"] = _reais_br(F(130) * (100 - 20) / 100)
+    # q08: 2.275,30 com reajuste de 10%
+    r["q08"] = _reais_br(F(227530, 100) * 110 / 100)
+    # q09: 30% dos inscritos sao 180
+    r["q09"] = str(_inteiro(F(180) * 100 / 30))
+    # q10: 200 com dois aumentos seguidos de 10%
+    r["q10"] = _reais_br(F(200) * F(110, 100) * F(110, 100))
+    # q11: 100 sobe 20% e depois cai 20%
+    r["q11"] = _reais_br(F(100) * F(120, 100) * F(80, 100))
+    # q12: 50% de 40 pontos, 2 pontos por questao
+    r["q12"] = f"{_inteiro(F(40) * 50 / 100 / 2)} questões"
+    # q13 inversa: 3 torneiras, 10 horas; x torneiras, 6 horas
+    r["q13"] = f"{_inteiro(F(3 * 10, 6))} torneiras"
+    # q14: de 25 para 20, reducao sobre o valor antigo
+    r["q14"] = f"{_inteiro(F(25 - 20, 25) * 100)}%"
+    # q15: pagou 150 com 25% de desconto; preco cheio
+    r["q15"] = _reais_br(F(150) / F(100 - 25, 100))
+    # q16 direta: 45 paginas em 3 minutos; x em 10 minutos
+    r["q16"] = str(_inteiro(F(45) * 10 / 3))
+    return r
+
+
+def test_regra_de_tres_so_a_alternativa_do_gabarito_fecha_a_conta():
+    c = conteudo.por_chave("logica-regra-de-tres-e-porcentagem")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    respostas = _respostas_de_regra_de_tres()
+    assert set(respostas) == set(questoes), "questao sem conta no teste"
+    for ident, esperado in respostas.items():
+        q = questoes[ident]
+        assert q.certa == esperado, f"{ident}: gabarito {q.certa!r}, a conta da {esperado!r}"
+        assert list(q.alternativas).count(esperado) == 1
+
+
+def test_regra_de_tres_contas_do_resumo_fecham():
+    """Os numeros usados para ensinar tambem sao refeitos."""
+    F = Fraction
+    assert F(12) * 5 / 3 == 20                      # 3 canetas custam 12; 5 custam 20
+    assert F(4 * 15, 6) == 10                       # 4 pedreiros, 15 dias; 6 pedreiros
+    assert F(80) * 25 / 100 == 20                   # 25% de 80
+    assert F(40) * 35 / 100 == 4 * 3 + 2 == 14      # 35% de 40 pelos atalhos
+    assert F(12, 48) * 100 == 25                    # 12 de 48
+    assert F(60, 30) * 100 == 200                   # 30% valem 60
+    assert F(60 - 50, 50) * 100 == 20               # de 50 para 60
+    assert F(100) * F(110, 100) * F(90, 100) == 99  # sobe 10%, desce 10%
+    assert F(100) * F(110, 100) ** 2 == 121         # dois aumentos de 10%
+    assert F(80) / F(80, 100) == 100                # pagou 80 com 20% de desconto
+    assert F(70) / 2 == 35 and F(20 * 2) / 2 / 2 == 10   # minimos da prova
+    c = conteudo.por_chave("logica-regra-de-tres-e-porcentagem")
+    resumo = " ".join(p.texto for bloco in c.resumo for p in bloco.pontos)
+    for numero in ("R$ 20,00", "10 dias", "= 20.", "35% é 14", "= 25%", "vale 200", "= 20%",
+                   "desce para 99", "depois a 121", "R$ 100,00", "35 pontos", "10 questões certas"):
+        assert numero in resumo, numero
+

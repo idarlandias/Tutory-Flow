@@ -1,0 +1,482 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Escrito a partir do texto oficial. Cada `trecho` e citacao literal da lei e
+# foi conferido contra a pagina do Planalto na data de `conferido_em`.
+# A gravidade afirmada em cada questao e refeita em tests/test_conteudo.py,
+# lendo o artigo guardado em tests/fontes/.
+chave: ctb-infracoes-de-transito
+assunto: "Infracoes de transito: classificacao (art. 161-255)"
+rotulo: "CTB"
+fonte:
+  nome: "Lei 9.503/1997 (Código de Trânsito Brasileiro), texto compilado do Planalto"
+  url: "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+  conferido_em: "2026-12-24"
+aviso: >
+  São 95 artigos. Este resumo traz os que mais diferenciam uma infração da
+  outra; não substitui a leitura da lei. O valor de cada multa e os pontos na
+  habilitação estão nos arts. 258 e 259, que são outro assunto do plano
+  (Penalidades). Vários artigos ainda escrevem "apreensão do veículo" como
+  penalidade, mas o inciso que previa essa penalidade no art. 256 foi revogado
+  pela Lei 13.281/2016: nas questões, vale o texto do artigo citado.
+
+resumo:
+  - titulo: "Como ler um artigo de infração"
+    pontos:
+      - texto: "Infração de trânsito é descumprir qualquer preceito do CTB ou da legislação complementar. O infrator fica sujeito às penalidades e às medidas administrativas de cada artigo."
+        base: "art. 161"
+      - texto: "Cada artigo traz três linhas: Infração (a gravidade: leve, média, grave ou gravíssima), Penalidade (multa e, às vezes, suspensão do direito de dirigir) e Medida administrativa (o que o agente faz na hora: reter ou remover o veículo, recolher o documento)."
+      - texto: "Quando a lei escreve 'multa (três vezes)', 'multa (cinco vezes)' ou 'multa (dez vezes)', a multa da infração gravíssima é multiplicada por esse número."
+      - texto: "Não decore os 95 artigos de uma vez. Decore primeiro os grupos: o que é gravíssima com multa multiplicada, o que suspende o direito de dirigir e os pares que a banca troca (parar × estacionar, fone × celular na mão)."
+
+  - titulo: "Habilitação e documentos"
+    pontos:
+      - texto: "Dirigir sem possuir habilitação, ou com a habilitação cassada ou suspensa: gravíssima, multa (três vezes)."
+        base: "art. 162, I e II"
+      - texto: "Dirigir com habilitação de categoria diferente da do veículo: gravíssima, multa (duas vezes)."
+        base: "art. 162, III"
+      - texto: "Dirigir com a CNH vencida há mais de 30 dias: gravíssima, multa simples. Até 30 dias de vencida, não há essa infração."
+        base: "art. 162, V"
+      - texto: "Entregar a direção a quem está nessas condições, ou permitir que essa pessoa tome posse do veículo e dirija, é infração com as mesmas penalidades."
+        base: "arts. 163 e 164"
+      - texto: "Conduzir sem os documentos de porte obrigatório: leve, com retenção do veículo até a apresentação do documento."
+        base: "art. 232"
+      - texto: "Conduzir veículo que não esteja registrado e devidamente licenciado: gravíssima, com remoção do veículo."
+        base: "art. 230, V"
+
+  - titulo: "Álcool e outras substâncias"
+    pontos:
+      - texto: "Dirigir sob a influência de álcool ou de outra substância psicoativa que determine dependência: gravíssima, multa (dez vezes) e suspensão do direito de dirigir por 12 meses. Medida: recolhimento do documento de habilitação e retenção do veículo."
+        base: "art. 165"
+      - texto: "Recusar-se a fazer o teste, o exame clínico ou a perícia é infração própria, com a mesma penalidade: gravíssima, multa (dez vezes) e suspensão por 12 meses."
+        base: "art. 165-A"
+      - texto: "Nos dois casos, a multa é aplicada em dobro se houver reincidência em até 12 meses."
+        base: "arts. 165 e 165-A, parágrafo único"
+      - texto: "Entregar a direção a pessoa que, mesmo habilitada, não esteja em condições físicas ou psíquicas de dirigir com segurança: gravíssima."
+        base: "art. 166"
+
+  - titulo: "Segurança de quem está no veículo"
+    pontos:
+      - texto: "Condutor ou passageiro sem cinto de segurança: grave. O veículo fica retido até o infrator colocar o cinto."
+        base: "art. 167"
+      - texto: "Transportar crianças sem as normas de segurança especiais: gravíssima, com retenção até sanar a irregularidade."
+        base: "art. 168"
+      - texto: "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: leve."
+        base: "art. 169"
+      - texto: "Moto, motoneta ou ciclomotor sem capacete (condutor ou passageiro), fazendo malabarismo ou levando criança menor de 10 anos: gravíssima, multa e suspensão do direito de dirigir."
+        base: "art. 244, I a V"
+      - texto: "Dirigir com fones nos ouvidos ou usando telefone celular: média. Se o condutor estiver segurando ou manuseando o celular, a infração passa a ser gravíssima."
+        base: "art. 252, VI e parágrafo único"
+
+  - titulo: "Racha, manobra perigosa e bloqueio"
+    pontos:
+      - texto: "Disputar corrida, promover ou participar de competição sem permissão e exibir manobra perigosa (arrancada brusca, derrapagem, frenagem com arrastamento de pneus): gravíssima, multa (dez vezes) e suspensão do direito de dirigir."
+        base: "arts. 173, 174 e 175"
+      - texto: "Forçar passagem entre veículos que vêm em sentidos opostos, numa ultrapassagem: gravíssima, multa (dez vezes) e suspensão."
+        base: "art. 191"
+      - texto: "Dirigir ameaçando pedestres ou outros veículos: gravíssima, multa e suspensão."
+        base: "art. 170"
+      - texto: "Transpor bloqueio viário policial sem autorização: gravíssima, com suspensão do direito de dirigir."
+        base: "art. 210"
+      - texto: "Usar veículo para interromper ou perturbar a circulação de propósito, sem autorização: gravíssima, multa (vinte vezes) e suspensão por 12 meses. Para os organizadores, a multa é agravada em 60 vezes."
+        base: "art. 253-A, caput e § 1º"
+
+  - titulo: "Sinistro: o que o condutor não pode deixar de fazer"
+    pontos:
+      - texto: "Condutor envolvido em sinistro com vítima que deixa de prestar socorro (podendo fazê-lo), de evitar perigo no local, de preservar o local, de remover o veículo quando o agente mandar ou de se identificar ao policial: gravíssima, multa (cinco vezes) e suspensão."
+        base: "art. 176"
+      - texto: "Deixar de prestar socorro à vítima quando a autoridade ou os seus agentes pedem: grave."
+        base: "art. 177"
+      - texto: "Em sinistro sem vítima, deixar de remover o veículo quando isso é necessário para a segurança e a fluidez: média."
+        base: "art. 178"
+
+  - titulo: "Estacionar não é parar"
+    pontos:
+      - texto: "A lei pune separado: estacionar (art. 181) e parar (art. 182). A mesma situação costuma ser mais grave quando o veículo está estacionado."
+      - texto: "No passeio ou sobre a faixa de pedestres: estacionar é grave; parar é leve."
+        base: "art. 181, VIII; art. 182, VI"
+      - texto: "Na pista de rolamento de estradas, rodovias e vias de trânsito rápido: estacionar é gravíssima; parar é grave."
+        base: "art. 181, V; art. 182, V"
+      - texto: "Fila dupla (estacionar ao lado de outro veículo): grave, com remoção do veículo."
+        base: "art. 181, XI"
+      - texto: "Estacionar em vaga reservada a pessoa com deficiência ou a idoso, sem a credencial: gravíssima, com remoção."
+        base: "art. 181, XX"
+      - texto: "Estacionar nas esquinas e a menos de cinco metros do alinhamento da via transversal: média."
+        base: "art. 181, I"
+
+  - titulo: "Circulação, ultrapassagem e preferência"
+    pontos:
+      - texto: "Contramão em via de duplo sentido: grave (a ultrapassagem pelo tempo necessário é a exceção). Contramão em via de sentido único: gravíssima."
+        base: "art. 186"
+      - texto: "Transitar em calçadas, passeios, ciclovias, ciclofaixas, acostamentos, canteiros e jardins públicos: gravíssima, multa (três vezes)."
+        base: "art. 193"
+      - texto: "Ultrapassar pelo acostamento ou em interseções e passagens de nível: gravíssima, multa (cinco vezes). O mesmo vale para ultrapassar pela contramão em curva sem visibilidade, faixa de pedestre, ponte, viaduto, túnel ou linha contínua amarela."
+        base: "arts. 202 e 203"
+      - texto: "Ultrapassar pela direita: média. A exceção é o veículo da frente estar na faixa apropriada e sinalizar que vai entrar à esquerda."
+        base: "art. 199"
+      - texto: "Avançar o sinal vermelho ou o de parada obrigatória: gravíssima. Não há infração onde a sinalização permite a livre conversão à direita."
+        base: "art. 208"
+      - texto: "Deixar de dar preferência ao pedestre que está na faixa, que não concluiu a travessia ou que seja pessoa com deficiência, criança, idoso ou gestante: gravíssima."
+        base: "art. 214, I a III"
+      - texto: "Deixar de parar antes de transpor linha férrea: gravíssima."
+        base: "art. 212"
+
+  - titulo: "Velocidade"
+    pontos:
+      - texto: "Acima da máxima em até 20%: média. Mais de 20% até 50%: grave. Mais de 50%: gravíssima, multa (três vezes) e suspensão do direito de dirigir."
+        base: "art. 218"
+      - texto: "Conta rápida numa via de 60 km/h: 20% de 60 é 12, então até 72 é média; 50% de 60 é 30, então até 90 é grave; acima de 90 é gravíssima."
+      - texto: "Andar a menos da metade da velocidade máxima, atrapalhando o trânsito: média. Não há infração se o veículo estiver na faixa da direita ou se as condições de tráfego e do tempo não permitirem."
+        base: "art. 219"
+      - texto: "Deixar de reduzir a velocidade perto de escolas, hospitais, pontos de embarque ou onde haja muito pedestre, e ao ultrapassar ciclista: gravíssima."
+        base: "art. 220, XIII e XIV"
+
+  - titulo: "Pedestre e ciclista também respondem"
+    pontos:
+      - texto: "O pedestre comete infração leve se, por exemplo, anda na pista de rolamento, atravessa fora da faixa ou desobedece à sinalização. A multa é de 50% do valor da infração leve."
+        base: "art. 254"
+      - texto: "Conduzir bicicleta em passeio onde não é permitido, ou de forma agressiva: média, com remoção da bicicleta mediante recibo."
+        base: "art. 255"
+      - texto: "O motorista que não guarda um metro e cinquenta centímetros ao passar ou ultrapassar bicicleta comete infração média."
+        base: "art. 201"
+
+flashcards:
+  - id: c01
+    frente: "O que é infração de trânsito?"
+    verso: "É a inobservância de qualquer preceito do CTB ou da legislação complementar."
+    base: "CTB, art. 161"
+  - id: c02
+    frente: "Dirigir sem possuir habilitação: qual a gravidade e a multa?"
+    verso: "Gravíssima, multa (três vezes). O veículo fica retido até aparecer um condutor habilitado."
+    base: "CTB, art. 162, I"
+  - id: c03
+    frente: "A partir de quantos dias de vencida a CNH gera infração?"
+    verso: "Vencida há mais de 30 dias. A infração é gravíssima."
+    base: "CTB, art. 162, V"
+  - id: c04
+    frente: "Dirigir sob a influência de álcool: qual a penalidade?"
+    verso: "Infração gravíssima: multa (dez vezes) e suspensão do direito de dirigir por 12 meses."
+    base: "CTB, art. 165"
+  - id: c05
+    frente: "Recusar o teste do bafômetro é infração?"
+    verso: "Sim, é infração própria (art. 165-A), com a mesma penalidade de dirigir sob a influência de álcool: gravíssima, multa (dez vezes) e suspensão por 12 meses."
+    base: "CTB, art. 165-A"
+  - id: c06
+    frente: "Sem cinto de segurança: gravidade e medida administrativa?"
+    verso: "Grave. Retenção do veículo até o infrator colocar o cinto. Vale para condutor e passageiro."
+    base: "CTB, art. 167"
+  - id: c07
+    frente: "Transportar criança sem as normas de segurança: gravidade?"
+    verso: "Gravíssima, com retenção do veículo até a irregularidade ser sanada."
+    base: "CTB, art. 168"
+  - id: c08
+    frente: "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: gravidade?"
+    verso: "Leve."
+    base: "CTB, art. 169"
+  - id: c09
+    frente: "Racha (disputar corrida): qual a penalidade escrita no artigo?"
+    verso: "Gravíssima: multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo."
+    base: "CTB, art. 173"
+  - id: c10
+    frente: "Condutor envolvido em sinistro com vítima que não presta socorro, podendo fazê-lo: penalidade?"
+    verso: "Gravíssima: multa (cinco vezes) e suspensão do direito de dirigir."
+    base: "CTB, art. 176"
+  - id: c11
+    frente: "No passeio: qual a diferença entre estacionar e parar?"
+    verso: "Estacionar no passeio é grave (art. 181, VIII). Parar no passeio é leve (art. 182, VI)."
+    base: "CTB, arts. 181, VIII e 182, VI"
+  - id: c12
+    frente: "Fila dupla: gravidade e medida administrativa?"
+    verso: "Grave, com remoção do veículo."
+    base: "CTB, art. 181, XI"
+  - id: c13
+    frente: "Contramão: em que tipo de via é gravíssima?"
+    verso: "Em via com sinalização de sentido único. Em via de duplo sentido, é grave."
+    base: "CTB, art. 186"
+  - id: c14
+    frente: "Transitar com o veículo em calçada, ciclovia ou acostamento: gravidade e multa?"
+    verso: "Gravíssima, multa (três vezes)."
+    base: "CTB, art. 193"
+  - id: c15
+    frente: "Ultrapassar pelo acostamento: gravidade e multa?"
+    verso: "Gravíssima, multa (cinco vezes)."
+    base: "CTB, art. 202"
+  - id: c16
+    frente: "Excesso de velocidade: quais são as três faixas?"
+    verso: "Até 20% acima da máxima: média. Mais de 20% até 50%: grave. Mais de 50%: gravíssima, multa (três vezes) e suspensão."
+    base: "CTB, art. 218"
+  - id: c17
+    frente: "Celular ao volante: quando é média e quando é gravíssima?"
+    verso: "Usar fones ou telefone celular: média (art. 252, VI). Segurando ou manuseando o celular: gravíssima (parágrafo único)."
+    base: "CTB, art. 252"
+  - id: c18
+    frente: "Moto sem capacete: qual a penalidade?"
+    verso: "Gravíssima: multa e suspensão do direito de dirigir. Medida: retenção do veículo até regularizar e recolhimento do documento de habilitação."
+    base: "CTB, art. 244, I"
+  - id: c19
+    frente: "Qual a multa do pedestre que comete infração do art. 254?"
+    verso: "A infração é leve e a multa é de 50% do valor da infração de natureza leve."
+    base: "CTB, art. 254"
+  - id: c20
+    frente: "Que distância o motorista deve guardar ao passar por uma bicicleta? E se não guardar?"
+    verso: "Um metro e cinquenta centímetros. Não guardar é infração média."
+    base: "CTB, art. 201"
+
+questoes:
+  - id: q01
+    enunciado: "Para o CTB, comete infração de trânsito quem:"
+    alternativas:
+      - "causa um sinistro com vítima, e só nesse caso."
+      - "descumpre qualquer preceito do Código ou da legislação complementar."
+      - "é condenado pela Justiça por crime de trânsito."
+      - "descumpre uma ordem do agente, mesmo que ela não esteja na lei."
+      - "dirige veículo automotor; pedestres e ciclistas nunca cometem infração."
+    correta: B
+    base: "CTB, art. 161"
+    trecho: "Constitui infração de trânsito a inobservância de qualquer preceito deste Código ou da legislação complementar"
+    explicacao: "Infração é descumprir qualquer regra do CTB ou da legislação complementar. Não depende de sinistro nem de condenação. Pedestre (art. 254) e ciclista (art. 255) também podem cometer infração."
+
+  - id: q02
+    enunciado: "A CNH de Paulo venceu. Dirigir com a habilitação vencida passa a ser infração do art. 162 quando o vencimento ocorreu há mais de:"
+    alternativas:
+      - "30 dias."
+      - "15 dias."
+      - "60 dias."
+      - "90 dias."
+      - "1 dia: no dia seguinte ao vencimento já é infração."
+    correta: A
+    base: "CTB, art. 162, V"
+    trecho: "com Carteira Nacional de Habilitação vencida há mais de 30 (trinta) dias:"
+    explicacao: "A infração (gravíssima) é dirigir com a CNH vencida há mais de 30 dias. Dentro dos 30 dias, o art. 162, V não se aplica."
+
+  - id: q03
+    enunciado: "Um condutor é flagrado dirigindo sob a influência de álcool. A penalidade escrita no art. 165 do CTB é:"
+    alternativas:
+      - "multa simples e retenção do veículo."
+      - "multa (cinco vezes), sem suspensão do direito de dirigir."
+      - "multa (três vezes) e suspensão do direito de dirigir por 6 meses."
+      - "multa (dez vezes) e suspensão do direito de dirigir por 12 meses."
+      - "apenas a suspensão do direito de dirigir por 12 meses, sem multa."
+    correta: D
+    base: "CTB, art. 165"
+    trecho: "Penalidade - multa (dez vezes) e suspensão do direito de dirigir por 12 (doze) meses."
+    explicacao: "A infração é gravíssima e a penalidade tem duas partes: multa multiplicada por dez e suspensão do direito de dirigir por 12 meses. Em caso de reincidência em até 12 meses, a multa é aplicada em dobro."
+
+  - id: q04
+    enunciado: "Numa fiscalização, a condutora se recusa a fazer o teste do etilômetro (bafômetro). Pelo CTB, essa recusa:"
+    alternativas:
+      - "não tem consequência, porque ninguém é obrigado a fazer o teste."
+      - "só é infração se o agente provar, de outro modo, que ela bebeu."
+      - "é infração leve, punida com advertência por escrito."
+      - "é infração do pedestre, e não do condutor."
+      - "é, ela mesma, uma infração de trânsito prevista em artigo próprio."
+    correta: E
+    base: "CTB, art. 165-A"
+    trecho: "Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento que permita certificar influência de álcool ou outra substância psicoativa, na forma estabelecida pelo art. 277:"
+    explicacao: "A recusa é a própria conduta descrita no art. 165-A. A infração é gravíssima, com multa (dez vezes) e suspensão do direito de dirigir por 12 meses."
+
+  - id: q05
+    enunciado: "O agente de trânsito aborda um carro em que o passageiro do banco de trás está sem cinto de segurança. A infração é:"
+    alternativas:
+      - "leve, sem medida administrativa."
+      - "média, com remoção do veículo."
+      - "grave, com retenção do veículo até o infrator colocar o cinto."
+      - "gravíssima, com suspensão do direito de dirigir."
+      - "inexistente, porque o cinto só é obrigatório para o condutor."
+    correta: C
+    base: "CTB, art. 167"
+    trecho: "Deixar o condutor ou passageiro de usar o cinto de segurança, conforme previsto no art. 65: Infração - grave; Penalidade - multa; Medida administrativa - retenção do veículo até colocação do cinto pelo infrator."
+    explicacao: "O artigo fala em condutor ou passageiro. A infração é grave e o veículo fica retido até o cinto ser colocado."
+
+  - id: q06
+    enunciado: "Transportar crianças em veículo automotor sem observar as normas de segurança especiais do CTB é infração:"
+    alternativas:
+      - "gravíssima, com retenção do veículo até que a irregularidade seja sanada."
+      - "grave, com remoção do veículo."
+      - "média, sem medida administrativa."
+      - "leve, com advertência por escrito."
+      - "grave, com suspensão do direito de dirigir."
+    correta: A
+    base: "CTB, art. 168"
+    trecho: "Transportar crianças em veículo automotor sem observância das normas de segurança especiais estabelecidas neste Código: Infração - gravíssima; Penalidade - multa; Medida administrativa - retenção do veículo até que a irregularidade seja sanada."
+    explicacao: "É gravíssima, e a medida administrativa é a retenção do veículo até sanar a irregularidade. Compare com o cinto (art. 167), que é infração grave."
+
+  - id: q07
+    enunciado: "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança é infração de natureza:"
+    alternativas:
+      - "gravíssima."
+      - "grave."
+      - "média."
+      - "leve."
+      - "nenhuma: a lei só recomenda atenção, sem punir."
+    correta: D
+    base: "CTB, art. 169"
+    trecho: "Dirigir sem atenção ou sem os cuidados indispensáveis à segurança: Infração - leve; Penalidade - multa."
+    explicacao: "É uma das poucas infrações leves do capítulo. A penalidade é multa."
+
+  - id: q08
+    enunciado: "Numa avenida, um motorista usa o carro para exibir manobra perigosa, com derrapagem e arrastamento de pneus. O art. 175 do CTB prevê:"
+    alternativas:
+      - "infração média e multa."
+      - "infração gravíssima, multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo."
+      - "infração grave e retenção do veículo para regularização."
+      - "infração gravíssima e multa simples, sem suspensão."
+      - "infração grave, multa (três vezes) e remoção do veículo."
+    correta: B
+    base: "CTB, art. 175"
+    trecho: "Infração - gravíssima; Penalidade - multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo;"
+    explicacao: "Manobra perigosa (art. 175), racha (art. 173) e competição sem permissão (art. 174) têm a mesma resposta no texto: gravíssima, multa (dez vezes), suspensão do direito de dirigir e apreensão do veículo. A medida administrativa é o recolhimento do documento de habilitação e a remoção do veículo."
+
+  - id: q09
+    enunciado: "O condutor envolvido em sinistro com vítima vai embora sem prestar socorro, embora pudesse fazê-lo. Pelo art. 176 do CTB, a infração é:"
+    alternativas:
+      - "grave, com multa simples."
+      - "média, com remoção do veículo."
+      - "gravíssima, com multa simples e sem suspensão."
+      - "grave, com multa (cinco vezes)."
+      - "gravíssima, com multa (cinco vezes) e suspensão do direito de dirigir."
+    correta: E
+    base: "CTB, art. 176"
+    trecho: "Infração - gravíssima; Penalidade - multa (cinco vezes) e suspensão do direito de dirigir; Medida administrativa - recolhimento do documento de habilitação."
+    explicacao: "O art. 176 vale para o condutor envolvido em sinistro com vítima. A multa é multiplicada por cinco e há suspensão. Não confunda com o art. 177 (deixar de socorrer quando a autoridade pede), que é infração grave."
+
+  - id: q10
+    enunciado: "Estacionar ao lado de outro veículo, em fila dupla, é infração:"
+    alternativas:
+      - "leve, sem medida administrativa."
+      - "média, com remoção do veículo."
+      - "grave, com remoção do veículo."
+      - "gravíssima, com retenção do veículo."
+      - "média, com retenção do veículo."
+    correta: C
+    base: "CTB, art. 181, XI"
+    trecho: "XI - ao lado de outro veículo em fila dupla: Infração - grave; Penalidade - multa; Medida administrativa - remoção do veículo;"
+    explicacao: "Fila dupla é infração grave e a medida administrativa é a remoção do veículo."
+
+  - id: q11
+    enunciado: "Um motorista para o carro sobre o passeio só para um passageiro descer. No CTB, parar (e não estacionar) no passeio é infração:"
+    alternativas:
+      - "leve."
+      - "média."
+      - "grave."
+      - "gravíssima."
+      - "grave, com remoção do veículo."
+    correta: A
+    base: "CTB, art. 182, VI"
+    trecho: "VI - no passeio ou sobre faixa destinada a pedestres, nas ilhas, refúgios, canteiros centrais e divisores de pista de rolamento e marcas de canalização: Infração - leve; Penalidade - multa;"
+    explicacao: "Parar no passeio é infração leve (art. 182, VI). Estacionar no passeio é que é grave, com remoção do veículo (art. 181, VIII). A banca costuma trocar um pelo outro."
+
+  - id: q12
+    enunciado: "Transitar pela contramão de direção numa via com sinalização de sentido único de circulação é infração:"
+    alternativas:
+      - "leve."
+      - "média."
+      - "grave."
+      - "gravíssima."
+      - "grave, com suspensão do direito de dirigir."
+    correta: D
+    base: "CTB, art. 186, II"
+    trecho: "II - vias com sinalização de regulamentação de sentido único de circulação: Infração - gravíssima; Penalidade - multa."
+    explicacao: "Em via de sentido único, a contramão é gravíssima. Em via de duplo sentido (inciso I), é grave, e a ultrapassagem pelo tempo necessário é a exceção."
+
+  - id: q13
+    enunciado: "Para fugir do congestionamento, um motociclista transita pela calçada. Pelo art. 193 do CTB, a infração é:"
+    alternativas:
+      - "média, com multa simples."
+      - "gravíssima, com multa (três vezes)."
+      - "grave, com multa simples."
+      - "gravíssima, com multa (dez vezes)."
+      - "leve, com multa de 50% do valor."
+    correta: B
+    base: "CTB, art. 193"
+    trecho: "Transitar com o veículo em calçadas, passeios, passarelas, ciclovias, ciclofaixas, ilhas, refúgios, ajardinamentos, canteiros centrais e divisores de pista de rolamento, acostamentos, marcas de canalização, gramados e jardins públicos: Infração - gravíssima; Penalidade - multa (três vezes)."
+    explicacao: "Transitar em calçada, passeio, ciclovia, ciclofaixa ou acostamento é infração gravíssima com multa multiplicada por três."
+
+  - id: q14
+    enunciado: "Ao passar por um ciclista, o motorista deixa de guardar a distância lateral que o CTB exige. Essa distância e a gravidade da infração são:"
+    alternativas:
+      - "um metro; infração leve."
+      - "um metro; infração média."
+      - "dois metros; infração grave."
+      - "um metro e cinquenta centímetros; infração gravíssima."
+      - "um metro e cinquenta centímetros; infração média."
+    correta: E
+    base: "CTB, art. 201"
+    trecho: "Deixar de guardar a distância lateral de um metro e cinqüenta centímetros ao passar ou ultrapassar bicicleta: Infração - média; Penalidade - multa."
+    explicacao: "A distância é de um metro e cinquenta centímetros e a infração é média. Outra coisa é deixar de reduzir a velocidade ao ultrapassar ciclista (art. 220, XIII), que é gravíssima."
+
+  - id: q15
+    enunciado: "Numa rodovia com trânsito lento, um motorista ultrapassa os outros veículos pelo acostamento. Pelo art. 202 do CTB, a infração é:"
+    alternativas:
+      - "leve."
+      - "média."
+      - "gravíssima."
+      - "grave."
+      - "média, com remoção do veículo."
+    correta: C
+    base: "CTB, art. 202, I"
+    trecho: "Ultrapassar outro veículo: I - pelo acostamento; II - em interseções e passagens de nível; Infração - gravíssima;"
+    explicacao: "Ultrapassar pelo acostamento, ou em interseções e passagens de nível, é infração gravíssima. A multa é multiplicada por cinco."
+
+  - id: q16
+    enunciado: "Avançar o sinal vermelho do semáforo é infração gravíssima. O art. 208 do CTB abre uma exceção para o caso de:"
+    alternativas:
+      - "haver sinalização que permita a livre conversão à direita."
+      - "o condutor estar atrasado para o trabalho."
+      - "não haver nenhum outro veículo no cruzamento."
+      - "ser madrugada, entre as vinte e duas e as seis horas."
+      - "o veículo ser de transporte coletivo de passageiros."
+    correta: A
+    base: "CTB, art. 208"
+    trecho: "Avançar o sinal vermelho do semáforo ou o de parada obrigatória, exceto onde houver sinalização que permita a livre conversão à direita prevista no art. 44-A deste Código:"
+    explicacao: "A única exceção escrita no artigo é a livre conversão à direita, onde houver sinalização que a permita (art. 44-A). Horário e cruzamento vazio não aparecem no texto."
+
+  - id: q17
+    enunciado: "Numa via em que a velocidade máxima é 60 km/h, um veículo é autuado a 100 km/h. Essa velocidade supera a máxima em mais de 50%. Pelo art. 218 do CTB, a infração é:"
+    alternativas:
+      - "média, com multa."
+      - "grave, com multa."
+      - "grave, com multa (três vezes)."
+      - "gravíssima, com multa (três vezes) e suspensão do direito de dirigir."
+      - "gravíssima, com multa (dez vezes) e suspensão por 12 meses."
+    correta: D
+    base: "CTB, art. 218, III"
+    trecho: "III - quando a velocidade for superior à máxima em mais de 50% (cinqüenta por cento):"
+    explicacao: "50% de 60 é 30. Acima de 90 km/h, a velocidade supera a máxima em mais de 50% e cai no inciso III: gravíssima, multa (três vezes) e suspensão do direito de dirigir. Até 72 km/h seria média; de 72 a 90, grave."
+
+  - id: q18
+    enunciado: "Um motociclista é abordado conduzindo a motocicleta sem capacete de segurança. A penalidade prevista no art. 244 do CTB para esse caso é:"
+    alternativas:
+      - "multa simples, por ser infração média."
+      - "multa e suspensão do direito de dirigir."
+      - "advertência por escrito."
+      - "multa (dez vezes) e apreensão do veículo."
+      - "multa simples, por ser infração grave."
+    correta: B
+    base: "CTB, art. 244, I"
+    trecho: "Penalidade - multa e suspensão do direito de dirigir;"
+    explicacao: "Conduzir moto sem capacete é infração gravíssima, punida com multa e suspensão do direito de dirigir. A medida administrativa é a retenção do veículo até a regularização e o recolhimento do documento de habilitação."
+
+  - id: q19
+    enunciado: "Dirigir usando telefone celular é infração média (art. 252, VI). O parágrafo único do art. 252 diz que a infração é gravíssima quando o condutor:"
+    alternativas:
+      - "usa o viva-voz do veículo."
+      - "está com fones nos dois ouvidos."
+      - "atende a ligação com o veículo parado no semáforo."
+      - "transporta um passageiro que usa o celular."
+      - "está segurando ou manuseando o telefone celular."
+    correta: E
+    base: "CTB, art. 252, parágrafo único"
+    trecho: "A hipótese prevista no inciso V caracterizar-se-á como infração gravíssima no caso de o condutor estar segurando ou manuseando telefone celular."
+    explicacao: "O parágrafo único agrava para gravíssima o caso de o condutor dirigir com apenas uma das mãos por estar segurando ou manuseando o celular. O uso de fones ou do telefone, sem essa situação, é infração média."
+
+  - id: q20
+    enunciado: "Um pedestre atravessa a pista fora da faixa, em local com faixa própria. Pelo art. 254 do CTB, a multa dele corresponde a:"
+    alternativas:
+      - "o valor inteiro da infração leve."
+      - "o dobro do valor da infração leve."
+      - "50% do valor da infração de natureza leve."
+      - "50% do valor da infração de natureza média."
+      - "nada: o CTB não prevê multa para pedestre."
+    correta: C
+    base: "CTB, art. 254"
+    trecho: "Penalidade - multa, em 50% (cinqüenta por cento) do valor da infração de natureza leve."
+    explicacao: "O art. 254 lista o que é proibido ao pedestre. A infração é leve e a multa é de 50% do valor da infração de natureza leve."

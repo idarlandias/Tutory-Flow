@@ -391,30 +391,50 @@ python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-oficial-
 ```
 
 O script confirma que cada citacao esta, literalmente, dentro do artigo citado (ou da
-Base citada, no Acordo Ortografico). Os testes (`tests/test_conteudo.py`) nao confiam no
+Base citada, no Acordo Ortografico; ou do item citado, no Manual de Redacao da Presidencia —
+PDF passa antes por `pdftotext -layout`). Os testes (`tests/test_conteudo.py`) nao confiam no
 arquivo e refazem o gabarito:
 
-- lei (CTB) e Acordo Ortografico: repetem a conferencia contra o trecho guardado em
-  `tests/fontes/`;
+- lei (CTB), Acordo Ortografico e Manual de Redacao: repetem a conferencia contra o trecho
+  guardado em `tests/fontes/`;
+- infracoes (CTB, arts. 161 a 255): a gravidade, a multa, a suspensao e a medida
+  administrativa de cada alternativa sao relidas no artigo guardado; so a do gabarito pode
+  bater com a lei;
+- pontuacao: nas questoes "qual frase esta certa", as cinco alternativas sao a mesma frase
+  e a certa e remontada pela regra do Manual;
 - ortografia e acentuacao: a palavra do gabarito tem de ser exemplo dado pelo proprio
   Acordo, e a grafia das alternativas erradas nao pode existir nele;
-- logica: tabela-verdade; problemas: a conta e refeita e so a alternativa do gabarito fecha;
+- logica: tabela-verdade; problemas, regra de tres e porcentagem: a conta e refeita e so a
+  alternativa do gabarito fecha (as contas usadas no resumo tambem);
 - interpretacao: a base de cada questao existe no texto de apoio.
 
-Assuntos com conteudo hoje (6 dos 131 da trilha):
+Assuntos com conteudo hoje (9 dos 131 da trilha):
 
 | Assunto | Fonte | Cartoes | Questoes |
 |---|---|---|---|
 | CTB, arts. 1 a 25 (Sistema Nacional de Transito) | CTB compilado, Planalto | 18 | 20 |
 | CTB, arts. 26 a 67 (normas de circulacao e conduta) | CTB compilado, Planalto | 16 | 18 |
+| CTB, arts. 161 a 255 (infracoes de transito) | CTB compilado, Planalto | 20 | 20 |
 | Portugues: interpretacao de textos | textos escritos para o app | 14 | 15 |
 | Portugues: ortografia, acentuacao e crase | Acordo Ortografico (Decreto 6.583/2008), Planalto | 20 | 20 |
+| Portugues: pontuacao | Manual de Redacao da Presidencia da Republica, 3a ed. (2018), gov.br | 19 | 16 |
 | Logica: nocoes de logica | definicoes usuais, provadas nos testes | 14 | 16 |
 | Logica: resolucao de problemas | aritmetica, conta refeita nos testes | 15 | 16 |
+| Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
 
 Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
 praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas
 questoes nao tem prova automatica, so a citacao conferida.
+
+Pontuacao: a fonte e o Manual de Redacao da Presidencia (itens 10.1, 10.4, 10.5 e 11.9). Ele
+nao detalha todos os casos de virgula da gramatica (virgula antes de "e", oracoes deslocadas)
+nem trata de reticencias; o resumo avisa isso e nao ensina o que a fonte nao traz. As questoes
+de conceito ("as virgulas separam um aposto") valem pela citacao conferida, sem prova automatica.
+
+Infracoes: o resumo cobre os artigos que mais diferenciam uma infracao da outra, nao os 95.
+Varios artigos ainda escrevem "apreensao do veiculo" como penalidade, embora o inciso do
+art. 256 que a previa tenha sido revogado pela Lei 13.281/2016; as questoes seguem o texto do
+artigo citado e o aviso do assunto diz isso.
 
 **O que isso nao garante.** A conferencia pega citacao inventada e artigo trocado. Nao
 pega enunciado ambiguo. E a lei muda: se a data de conferencia de um assunto estiver

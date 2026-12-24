@@ -3,10 +3,12 @@
     python scripts/conferir_conteudo.py app/conteudo/ctb-normas-de-circulacao.yaml lei.htm
 
 Para cada questao com `trecho`, verifica que a citacao aparece LITERALMENTE
-no texto da lei e, quando a `base` cita um artigo (ou uma Base do Acordo
-Ortografico), que ela esta dentro desse artigo (ou dessa Base). A fonte e um arquivo baixado da pagina oficial (HTML do Planalto ou
-texto puro); o script nao acessa a rede. Trecho riscado na pagina (revogado)
-e descartado antes da busca.
+no texto da fonte e, quando a `base` cita um artigo ("art. 29"), uma Base do
+Acordo Ortografico ("Base IX") ou um item numerado de manual ("item 11.9.1"),
+que ela esta dentro desse artigo, dessa Base ou desse item. A fonte e um
+arquivo baixado da pagina oficial (HTML do Planalto ou texto puro; PDF passa
+antes por `pdftotext -layout`); o script nao acessa a rede. Trecho riscado na
+pagina (revogado) e descartado antes da busca.
 
 E esta conferencia que autoriza escrever `conferido_em` no arquivo. Ela pega
 citacao inventada, artigo trocado e lei alterada; nao pega enunciado mal
@@ -33,6 +35,10 @@ BASE = re.compile(r"Base ([IVXL]+)\b")
 # So o titulo da Base ("Base IX Da acentuacao..."): a nota explicativa no fim
 # do decreto cita as Bases de novo ("Base IX, 3º") e nao pode contar.
 TITULO_DE_BASE = re.compile(r"Base ([IVXL]+) D[aeo]s? ")
+# Item numerado de manual: a `base` diz "item 11.9.1" e, na fonte, o titulo e
+# "11.9.1 Virgula" (numero, espaco, maiuscula).
+ITEM = re.compile(r"\bitem (\d+(?:\.\d+)+)")
+TITULO_DE_ITEM = re.compile(r"(?<![\d.])(\d+\.\d+(?:\.\d+)?) (?=[A-ZÀ-Ú])")
 
 
 def texto_da_fonte(caminho: Path) -> str:
@@ -64,6 +70,11 @@ def bases(texto: str) -> dict[str, str]:
     return _partes(texto, [(m.start(), m.group(1)) for m in TITULO_DE_BASE.finditer(texto)])
 
 
+def itens(texto: str) -> dict[str, str]:
+    """Numero do item ("11.9.1") -> texto do item, ate o titulo do proximo."""
+    return _partes(texto, [(m.start(), m.group(1)) for m in TITULO_DE_ITEM.finditer(texto)])
+
+
 def _partes(texto: str, marcas: list[tuple[int, str]]) -> dict[str, str]:
     partes: dict[str, str] = {}
     for (inicio, numero), (fim, _) in zip(marcas, marcas[1:] + [(len(texto), "")]):
@@ -79,6 +90,7 @@ def conferir(conteudo, fonte: str) -> list[str]:
     marcacao e com espaco simples). Lista vazia = tudo conferido."""
     por_artigo = artigos(fonte)
     por_base = bases(fonte)
+    por_item = itens(fonte)
     problemas: list[str] = []
     for q in conteudo.questoes:
         ident = q.chave.split("/")[1]
@@ -94,6 +106,9 @@ def conferir(conteudo, fonte: str) -> list[str]:
         na_base = BASE.search(q.base)
         if na_base and q.trecho not in por_base.get(na_base.group(1), ""):
             problemas.append(f"{ident}: trecho existe, mas fora da Base {na_base.group(1)} ({q.base})")
+        no_item = ITEM.search(q.base)
+        if no_item and q.trecho not in por_item.get(no_item.group(1), ""):
+            problemas.append(f"{ident}: trecho existe, mas fora do item {no_item.group(1)} ({q.base})")
     return problemas
 
 

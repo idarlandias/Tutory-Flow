@@ -1,0 +1,322 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Conta nao tem artigo de lei: a `base` de cada questao e a regra usada, e o
+# gabarito e refeito por conta em tests/test_conteudo.py (so a alternativa do
+# gabarito fecha com o enunciado). Problemas escritos para este app.
+chave: logica-regra-de-tres-e-porcentagem
+assunto: "Regra de tres simples e porcentagem"
+rotulo: "Lógica"
+fonte:
+  nome: "Aritmética básica: proporção e porcentagem. Gabarito refeito por conta nos testes do app."
+  url: ""
+  conferido_em: "2026-12-24"
+aviso: >
+  Aqui estão a regra de três simples (duas grandezas) e a porcentagem. Regra
+  de três composta, juros e equações são outros assuntos do plano.
+
+resumo:
+  - titulo: "Regra de três em três passos"
+    pontos:
+      - texto: "1. Monte uma tabela com duas colunas, uma para cada grandeza (por exemplo: cadernos e reais). Ponha o X no que a pergunta pede."
+      - texto: "2. Pergunte: quando uma grandeza aumenta, a outra aumenta ou diminui? Se aumenta junto, é direta. Se diminui, é inversa."
+      - texto: "3. Direta: multiplique em cruz. Inversa: multiplique na mesma linha."
+      - texto: "Confira sempre pelo bom senso: mais cadernos têm de custar mais; mais pintores têm de levar menos dias. Se a resposta foi para o lado errado, você trocou direta por inversa."
+
+  - titulo: "Direta: as duas sobem juntas"
+    pontos:
+      - texto: "Exemplo: 3 canetas custam R$ 12,00. Quanto custam 5? Mais canetas, mais reais: direta. X = 12 × 5 ÷ 3 = R$ 20,00."
+      - texto: "Atalho: ache o valor de 1 unidade. Uma caneta custa 12 ÷ 3 = 4. Cinco custam 5 × 4 = 20."
+      - texto: "São diretas, em geral: quantidade e preço; tempo e produção no mesmo ritmo; distância e combustível no mesmo consumo."
+
+  - titulo: "Inversa: uma sobe, a outra desce"
+    pontos:
+      - texto: "Exemplo: 4 pedreiros fazem um muro em 15 dias. E 6 pedreiros? Mais pedreiros, menos dias: inversa. X = 4 × 15 ÷ 6 = 10 dias."
+      - texto: "Atalho: o total de trabalho não muda. 4 × 15 = 60 'dias de pedreiro'. Com 6 pedreiros: 60 ÷ 6 = 10 dias."
+      - texto: "São inversas, em geral: trabalhadores e dias para a mesma obra; velocidade e tempo para o mesmo trajeto; torneiras e tempo para encher o mesmo tanque."
+
+  - titulo: "Porcentagem: por cento é dividir por 100"
+    pontos:
+      - texto: "25% = 25 ÷ 100 = 0,25. Para achar 25% de 80: 80 × 25 ÷ 100 = 20."
+      - texto: "Atalhos de cabeça: 50% é a metade; 25% é a quarta parte; 20% é a quinta parte; 10% é dividir por 10; 1% é dividir por 100; 5% é a metade de 10%."
+      - texto: "Monte qualquer porcentagem com os atalhos. 35% de 40: 10% é 4; 30% é 12; 5% é 2; então 35% é 14."
+
+  - titulo: "Que porcentagem é? E quanto é o todo?"
+    pontos:
+      - texto: "Que porcentagem a parte é do todo: parte ÷ todo × 100. Exemplo: 12 de 48 é 12 ÷ 48 × 100 = 25%."
+      - texto: "Achar o todo: se 30% valem 60, então 1% vale 60 ÷ 30 = 2 e o todo (100%) vale 200."
+      - texto: "Variação: (novo − antigo) ÷ antigo × 100. A base é sempre o valor ANTIGO. De 50 para 60, o aumento é 10 ÷ 50 × 100 = 20%."
+
+  - titulo: "Aumento e desconto"
+    pontos:
+      - texto: "Aumento de 20%: o valor passa a ser 120% do que era. Multiplique por 1,20. Desconto de 20%: sobra 80%. Multiplique por 0,80."
+      - texto: "Armadilha 1: subir 10% e depois descer 10% NÃO volta ao começo. 100 sobe para 110; 10% de 110 é 11; desce para 99."
+      - texto: "Armadilha 2: dois aumentos seguidos de 10% dão 21%, e não 20%. 100 vai a 110 e depois a 121."
+      - texto: "Armadilha 3: para achar o preço antes do desconto, divida. Pagou R$ 80,00 com 20% de desconto: 80 é 80% do preço. O preço era 80 ÷ 0,80 = R$ 100,00."
+
+  - titulo: "Use na sua prova"
+    pontos:
+      - texto: "A prova vale 70 pontos. O mínimo de 50% no total são 35 pontos."
+      - texto: "Conhecimentos Específicos: 20 questões de peso 2 valem 40 pontos. O mínimo de 50% são 20 pontos, ou seja, 10 questões certas."
+      - texto: "Disciplina com 5 questões: 50% são 2,5 questões. Como não existe meia questão, é preciso acertar 3."
+
+flashcards:
+  - id: c01
+    frente: "Como saber se a regra de três é direta ou inversa?"
+    verso: "Pergunte: se uma grandeza aumenta, a outra aumenta ou diminui? Aumenta junto: direta. Diminui: inversa."
+    base: "Regra de três simples"
+  - id: c02
+    frente: "Na regra de três direta, como se faz a conta?"
+    verso: "Multiplica em cruz. 3 canetas custam 12; 5 custam X. X = 12 × 5 ÷ 3 = 20."
+    base: "Regra de três direta"
+  - id: c03
+    frente: "Na regra de três inversa, como se faz a conta?"
+    verso: "Multiplica na mesma linha. 4 pedreiros, 15 dias; 6 pedreiros, X dias. X = 4 × 15 ÷ 6 = 10."
+    base: "Regra de três inversa"
+  - id: c04
+    frente: "Trabalhadores e dias para a mesma obra: direta ou inversa?"
+    verso: "Inversa. Mais trabalhadores, menos dias."
+    base: "Regra de três inversa"
+  - id: c05
+    frente: "Velocidade e tempo para o mesmo trajeto: direta ou inversa?"
+    verso: "Inversa. Mais velocidade, menos tempo."
+    base: "Regra de três inversa"
+  - id: c06
+    frente: "Quantidade comprada e preço a pagar: direta ou inversa?"
+    verso: "Direta. Mais unidades, mais reais."
+    base: "Regra de três direta"
+  - id: c07
+    frente: "Como achar X% de um valor?"
+    verso: "Valor × X ÷ 100. Exemplo: 25% de 80 = 80 × 25 ÷ 100 = 20."
+    base: "Porcentagem de um valor"
+  - id: c08
+    frente: "Atalhos: quanto é 50%, 25%, 20% e 10% de um valor?"
+    verso: "50%: a metade. 25%: a quarta parte. 20%: a quinta parte. 10%: o valor dividido por 10."
+    base: "Porcentagem de um valor"
+  - id: c09
+    frente: "Como descobrir que porcentagem uma parte é do todo?"
+    verso: "Parte ÷ todo × 100. Exemplo: 12 de 48 = 25%."
+    base: "Parte sobre o todo"
+  - id: c10
+    frente: "Se 30% de um total valem 60, quanto é o total?"
+    verso: "1% vale 60 ÷ 30 = 2. O total (100%) vale 200."
+    base: "Achar o todo"
+  - id: c11
+    frente: "Aumento de 20%: multiplicar por quanto?"
+    verso: "Por 1,20. O valor passa a ser 120% do que era."
+    base: "Aumento percentual"
+  - id: c12
+    frente: "Desconto de 20%: multiplicar por quanto?"
+    verso: "Por 0,80. Sobra 80% do valor."
+    base: "Desconto percentual"
+  - id: c13
+    frente: "R$ 100,00 sobe 10% e depois desce 10%. Quanto fica?"
+    verso: "R$ 99,00. Sobe para 110; 10% de 110 é 11; desce para 99. Não volta ao começo."
+    base: "Aumento e desconto seguidos"
+  - id: c14
+    frente: "Dois aumentos seguidos de 10% dão quanto de aumento no total?"
+    verso: "21%. 100 vai a 110 e depois a 121. O segundo aumento incide sobre o valor já aumentado."
+    base: "Aumentos seguidos"
+  - id: c15
+    frente: "Pagou R$ 80,00 com 20% de desconto. Qual era o preço cheio?"
+    verso: "R$ 100,00. 80 é 80% do preço: 80 ÷ 0,80 = 100. Não é 80 mais 20%."
+    base: "Valor antes do desconto"
+  - id: c16
+    frente: "Na variação percentual, qual valor vai embaixo, na divisão?"
+    verso: "O valor antigo. Variação = (novo − antigo) ÷ antigo × 100."
+    base: "Variação percentual"
+  - id: c17
+    frente: "Na sua prova, quantas questões de Específicos (20 questões, peso 2) dão o mínimo de 50%?"
+    verso: "10 questões. Elas valem 20 pontos, que é metade dos 40 pontos da disciplina."
+    base: "Porcentagem de um valor"
+
+questoes:
+  - id: q01
+    enunciado: "Se 4 cadernos iguais custam R$ 36,00, quanto custam 7 desses cadernos?"
+    alternativas:
+      - "R$ 48,00"
+      - "R$ 54,00"
+      - "R$ 60,00"
+      - "R$ 63,00"
+      - "R$ 72,00"
+    correta: D
+    base: "Regra de três direta: mais cadernos, mais reais"
+    explicacao: "Um caderno custa 36 ÷ 4 = 9. Sete cadernos custam 7 × 9 = R$ 63,00. Pela regra de três: 36 × 7 ÷ 4 = 63."
+
+  - id: q02
+    enunciado: "Seis pintores pintam um muro em 12 dias. No mesmo ritmo, em quantos dias 9 pintores pintam o mesmo muro?"
+    alternativas:
+      - "6 dias"
+      - "8 dias"
+      - "10 dias"
+      - "16 dias"
+      - "18 dias"
+    correta: B
+    base: "Regra de três inversa: mais pintores, menos dias"
+    explicacao: "O trabalho total é 6 × 12 = 72 'dias de pintor'. Com 9 pintores: 72 ÷ 9 = 8 dias. Cuidado: 18 dias é o resultado de quem tratou como direta, e mais pintores não podem levar mais tempo."
+
+  - id: q03
+    enunciado: "Um carro percorre 150 km com 12 litros de combustível. Com o mesmo consumo, quantos quilômetros ele percorre com 20 litros?"
+    alternativas:
+      - "90 km"
+      - "180 km"
+      - "200 km"
+      - "240 km"
+      - "250 km"
+    correta: E
+    base: "Regra de três direta: mais litros, mais quilômetros"
+    explicacao: "150 × 20 ÷ 12 = 250 km. Ou: com 1 litro, anda 150 ÷ 12 = 12,5 km; com 20 litros, 20 × 12,5 = 250 km."
+
+  - id: q04
+    enunciado: "A 60 km/h, uma viagem leva 4 horas. Mantendo 80 km/h, em quanto tempo se faz o mesmo trajeto?"
+    alternativas:
+      - "3 horas"
+      - "3 horas e 20 minutos"
+      - "3 horas e 30 minutos"
+      - "5 horas"
+      - "5 horas e 20 minutos"
+    correta: A
+    base: "Regra de três inversa: mais velocidade, menos tempo"
+    explicacao: "A distância é 60 × 4 = 240 km. A 80 km/h: 240 ÷ 80 = 3 horas. Cuidado: 5 horas e 20 minutos é o resultado de quem tratou como direta."
+
+  - id: q05
+    enunciado: "Uma prova tem 50 questões. Para acertar 70% da prova, é preciso acertar quantas questões?"
+    alternativas:
+      - "30"
+      - "32"
+      - "35"
+      - "37"
+      - "40"
+    correta: C
+    base: "Porcentagem de um valor: valor × taxa ÷ 100"
+    explicacao: "50 × 70 ÷ 100 = 35. De cabeça: 10% de 50 é 5; 70% é 7 × 5 = 35."
+
+  - id: q06
+    enunciado: "De 40 autuações feitas em um dia, 14 foram por estacionamento irregular. Que porcentagem das autuações isso representa?"
+    alternativas:
+      - "14%"
+      - "26%"
+      - "28%"
+      - "35%"
+      - "40%"
+    correta: D
+    base: "Parte sobre o todo: parte ÷ todo × 100"
+    explicacao: "14 ÷ 40 × 100 = 35%. De cabeça: 10% de 40 é 4; 14 é 3 vezes e meia o 4, ou seja, 35%."
+
+  - id: q07
+    enunciado: "Uma taxa de R$ 130,00 teve desconto de 20%. Qual é o valor a pagar?"
+    alternativas:
+      - "R$ 26,00"
+      - "R$ 104,00"
+      - "R$ 106,00"
+      - "R$ 110,00"
+      - "R$ 156,00"
+    correta: B
+    base: "Desconto percentual: sobra 80% do valor"
+    explicacao: "20% de 130 é 26. O valor a pagar é 130 − 26 = R$ 104,00. Cuidado: R$ 26,00 é só o desconto, e não o que se paga."
+
+  - id: q08
+    enunciado: "Um salário de R$ 2.275,30 recebe um reajuste de 10%. Qual é o novo salário?"
+    alternativas:
+      - "R$ 227,53"
+      - "R$ 2.285,30"
+      - "R$ 2.502,83"
+      - "R$ 2.525,30"
+      - "R$ 2.730,36"
+    correta: C
+    base: "Aumento percentual: o valor passa a 110%"
+    explicacao: "10% de 2.275,30 é 227,53 (basta andar a vírgula uma casa). O novo salário é 2.275,30 + 227,53 = R$ 2.502,83. Cuidado: R$ 227,53 é só o aumento."
+
+  - id: q09
+    enunciado: "Em um concurso, 30% dos inscritos faltaram à prova. Se faltaram 180 pessoas, quantos eram os inscritos?"
+    alternativas:
+      - "126"
+      - "234"
+      - "420"
+      - "540"
+      - "600"
+    correta: E
+    base: "Achar o todo: se 30% valem 180, 100% valem 180 ÷ 30 × 100"
+    explicacao: "Se 30% são 180, então 10% são 60 e 100% são 600. Cuidado: 420 é o número de pessoas que fizeram a prova, e não o de inscritos."
+
+  - id: q10
+    enunciado: "Um produto de R$ 200,00 teve dois aumentos seguidos de 10%. Qual é o preço depois dos dois aumentos?"
+    alternativas:
+      - "R$ 220,00"
+      - "R$ 240,00"
+      - "R$ 242,00"
+      - "R$ 244,00"
+      - "R$ 260,00"
+    correta: C
+    base: "Aumentos seguidos: o segundo incide sobre o valor já aumentado"
+    explicacao: "Primeiro aumento: 200 + 20 = 220. Segundo aumento: 10% de 220 é 22; 220 + 22 = R$ 242,00. Cuidado: R$ 240,00 é o resultado de quem somou 10% + 10% = 20%."
+
+  - id: q11
+    enunciado: "Um preço de R$ 100,00 sobe 20% e, depois, cai 20%. Qual é o preço final?"
+    alternativas:
+      - "R$ 96,00"
+      - "R$ 98,00"
+      - "R$ 100,00"
+      - "R$ 104,00"
+      - "R$ 120,00"
+    correta: A
+    base: "Aumento e desconto seguidos: a base muda"
+    explicacao: "Sobe para 120. A queda de 20% é sobre 120: 20% de 120 é 24; 120 − 24 = R$ 96,00. Não volta a R$ 100,00, porque o desconto foi calculado sobre um valor maior."
+
+  - id: q12
+    enunciado: "Numa prova, a parte de Conhecimentos Específicos vale 40 pontos, e cada questão vale 2 pontos. Para atingir o mínimo de 50% dos pontos dessa parte, o candidato precisa acertar pelo menos:"
+    alternativas:
+      - "5 questões"
+      - "10 questões"
+      - "12 questões"
+      - "15 questões"
+      - "20 questões"
+    correta: B
+    base: "Porcentagem de um valor: 50% é a metade"
+    explicacao: "50% de 40 pontos são 20 pontos. Como cada questão vale 2 pontos, são 20 ÷ 2 = 10 questões."
+
+  - id: q13
+    enunciado: "Três torneiras iguais enchem um tanque em 10 horas. Para encher o mesmo tanque em 6 horas, quantas torneiras iguais a essas são necessárias?"
+    alternativas:
+      - "2 torneiras"
+      - "3 torneiras"
+      - "4 torneiras"
+      - "5 torneiras"
+      - "18 torneiras"
+    correta: D
+    base: "Regra de três inversa: menos tempo exige mais torneiras"
+    explicacao: "O trabalho total é 3 × 10 = 30 'horas de torneira'. Para terminar em 6 horas: 30 ÷ 6 = 5 torneiras."
+
+  - id: q14
+    enunciado: "O número de sinistros em um cruzamento caiu de 25, em um ano, para 20, no ano seguinte. De quanto foi a redução, em porcentagem?"
+    alternativas:
+      - "20%"
+      - "25%"
+      - "45%"
+      - "75%"
+      - "80%"
+    correta: A
+    base: "Variação percentual: (novo − antigo) ÷ antigo × 100"
+    explicacao: "A redução foi de 5 sinistros. A base é o valor antigo: 5 ÷ 25 × 100 = 20%. Cuidado: 25% é o resultado de quem dividiu pelo valor novo (5 ÷ 20)."
+
+  - id: q15
+    enunciado: "Com 25% de desconto, um tênis saiu por R$ 150,00. Qual era o preço sem o desconto?"
+    alternativas:
+      - "R$ 112,50"
+      - "R$ 175,00"
+      - "R$ 187,50"
+      - "R$ 190,00"
+      - "R$ 200,00"
+    correta: E
+    base: "Valor antes do desconto: o valor pago é 75% do preço"
+    explicacao: "Com 25% de desconto, paga-se 75% do preço. Se 75% são 150, então 25% são 50 e 100% são R$ 200,00. Cuidado: R$ 187,50 é o resultado de quem somou 25% de 150."
+
+  - id: q16
+    enunciado: "Uma impressora imprime 45 páginas em 3 minutos. No mesmo ritmo, quantas páginas ela imprime em 10 minutos?"
+    alternativas:
+      - "135"
+      - "150"
+      - "165"
+      - "300"
+      - "450"
+    correta: B
+    base: "Regra de três direta: mais minutos, mais páginas"
+    explicacao: "Em 1 minuto, imprime 45 ÷ 3 = 15 páginas. Em 10 minutos, 10 × 15 = 150 páginas."

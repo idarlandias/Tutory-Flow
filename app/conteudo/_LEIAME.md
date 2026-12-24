@@ -67,10 +67,13 @@ python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-baixada.
 ```
 
 Verifica que cada `trecho` esta literalmente na fonte e dentro do artigo
-citado (`art. 24-A`) ou da Base citada (`Base IX`, no Acordo Ortografico).
+citado (`art. 24-A`), da Base citada (`Base IX`, no Acordo Ortografico) ou do
+item citado (`item 11.9.1`, em manual com itens numerados). Fonte em PDF passa
+antes por `pdftotext -layout arquivo.pdf arquivo.txt`; a conferencia le o .txt.
 `tests/test_conteudo.py` repete a conferencia contra os trechos guardados em
 `tests/fontes/` e refaz o gabarito: tabela-verdade em logica, a conta em
-problemas, a palavra no texto do Acordo em ortografia.
+problemas e porcentagem, a palavra no texto do Acordo em ortografia, a pena
+relida no artigo em infracoes, a frase remontada pela regra em pontuacao.
 
 Para entrar um assunto novo:
 
@@ -79,7 +82,10 @@ Para entrar um assunto novo:
 3. guarde o trecho usado em `tests/fontes/` e ligue a chave a ele em
    `FONTE_DE` (`tests/test_conteudo.py`). Conteudo de rotulo `CTB` sem fonte
    guardada faz o teste falhar;
-4. questao de logica ou de problema entra com a sua prova no teste.
+4. questao de logica, de conta ou de pena de infracao entra com a sua prova
+   no teste. Um `trecho` nao pode atravessar uma anotacao da pagina do
+   Planalto ("(Redacao dada pela Lei ...)", "(Incluido ...)"): cite so o texto
+   da lei, de um lado ou do outro da anotacao.
 
 ## O que a conferencia NAO garante
 
