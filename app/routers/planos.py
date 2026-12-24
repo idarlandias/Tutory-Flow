@@ -9,10 +9,16 @@ from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Edital, Plano
+from app.models import Edital, OpcoesPlano, Plano
 from app.routers.deps import plano_ativo, templates
 from app.services.migracao import levar_historico
-from app.services.planner import MODO_RODIZIO, MODO_TRILHA, gerar_plano
+from app.services.planner import (
+    MODO_RODIZIO,
+    MODO_TRILHA,
+    REVISAO_COMPLETA,
+    REVISAO_ENXUTA,
+    gerar_plano,
+)
 from app.services.scheduler import replanejar
 
 router = APIRouter(prefix="/planos", tags=["planos"])
@@ -34,6 +40,7 @@ def criar(
     ordem: str = Form(MODO_RODIZIO),
     minimo_semanal: bool = Form(False),
     trazer_progresso: bool = Form(False),
+    revisao: str = Form(REVISAO_COMPLETA),
     db: Session = Depends(get_db),
 ):
     edital = db.get(Edital, edital_id)
@@ -41,6 +48,8 @@ def criar(
         raise HTTPException(404, "Edital nao encontrado")
     if ordem not in (MODO_RODIZIO, MODO_TRILHA):
         raise HTTPException(422, f"Ordem invalida: {ordem}")
+    if revisao not in (REVISAO_COMPLETA, REVISAO_ENXUTA):
+        raise HTTPException(422, f"Revisao invalida: {revisao}")
 
     # lido ANTES de arquivar: e do plano ativo que o estudo ja feito vem
     anterior = plano_ativo(db) if trazer_progresso else None
@@ -64,6 +73,9 @@ def criar(
         incluir_lei_seca=incluir_lei_seca,
     )
     db.add(plano)
+    # guardado porque vale depois da criacao: a revisao enxuta e decidida a
+    # cada meta concluida, nao so na hora de gerar o plano
+    plano.opcoes = OpcoesPlano(ordem=ordem, minimo_semanal=minimo_semanal, revisao=revisao)
     db.flush()
 
     # O estudo ja feito vem como copia: o plano antigo nao perde nada, e o
@@ -76,6 +88,7 @@ def criar(
         minimo_semanal=minimo_semanal,
         feito=herdado.feito if herdado else None,
         ocupacao=herdado.ocupacao if herdado else None,
+        revisao=revisao,
     )
     for meta in metas:
         meta.plano_id = plano.id

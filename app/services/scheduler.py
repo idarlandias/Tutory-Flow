@@ -18,7 +18,12 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models import Meta, Plano, StatusMeta, TipoMeta
-from app.services.planner import horizonte, minutos_lei_seca
+from app.services.planner import (
+    guardar_lugar_das_revisoes,
+    horizonte,
+    minutos_lei_seca,
+    revisao_do_plano,
+)
 
 
 @dataclass
@@ -49,6 +54,11 @@ def replanejar(
     limite = horizonte(plano)
     capacidade = plano.capacidade
     reserva = minutos_lei_seca(plano)
+    # Plano novo guarda no calendario o tempo das revisoes que ainda vao
+    # nascer (ver planner.guardar_lugar_das_revisoes). Sem repetir isso aqui,
+    # o primeiro replanejamento encheria todo dia de novo e a folga sumia.
+    revisao = revisao_do_plano(plano)
+    guardado: dict[date, int] = {}
 
     pendentes = metas_pendentes(db, plano.id)
     # lei seca e um lembrete diario fixo: nao entra no rodizio
@@ -83,7 +93,9 @@ def replanejar(
 
     while indice < len(fila):
         bruto = capacidade[dia.weekday()]
-        disponivel = (bruto - reserva if bruto > 0 else 0) - ocupacao.get(dia, 0)
+        disponivel = (
+            (bruto - reserva if bruto > 0 else 0) - ocupacao.get(dia, 0) - guardado.get(dia, 0)
+        )
         ordem = 0
         colocou = False
 
@@ -95,6 +107,9 @@ def replanejar(
             meta.ordem = ordem
             disponivel -= meta.minutos
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
+            guardar_lugar_das_revisoes(
+                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite
+            )
             if limite and dia > limite:
                 nao_couberam += 1
                 fim_excedente = dia
@@ -114,6 +129,9 @@ def replanejar(
                 movidas += 1
             meta.ordem = 0
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
+            guardar_lugar_das_revisoes(
+                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite
+            )
             if limite and dia > limite:
                 nao_couberam += 1
                 fim_excedente = dia

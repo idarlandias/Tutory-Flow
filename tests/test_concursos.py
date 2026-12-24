@@ -189,7 +189,8 @@ def test_trocar_para_a_trilha_leva_o_estudo_sem_apagar_o_plano_antigo(cliente):
         "/planos",
         data={
             "edital_id": trilha, "nome": "Tres provas", "data_inicio": hoje.isoformat(),
-            "ordem": "trilha", "minimo_semanal": "true", "trazer_progresso": "true", **SEMANA,
+            "ordem": "trilha", "minimo_semanal": "true", "trazer_progresso": "true",
+            "revisao": "enxuta", **SEMANA,
         },
         follow_redirects=False,
     )
@@ -200,6 +201,10 @@ def test_trocar_para_a_trilha_leva_o_estudo_sem_apagar_o_plano_antigo(cliente):
     with SessionLocal() as db:
         novo = _ativo(db)
         assert novo.edital_id == trilha and novo.id != ids[0]
+        # as escolhas do formulario ficam guardadas no plano
+        assert (novo.opcoes.ordem, novo.opcoes.revisao, novo.opcoes.minimo_semanal) == (
+            "trilha", "enxuta", True,
+        )
 
         # o plano antigo esta inteiro: arquivado, com as mesmas metas
         velho = db.get(Plano, ids[0])
@@ -236,6 +241,21 @@ def test_trocar_para_a_trilha_leva_o_estudo_sem_apagar_o_plano_antigo(cliente):
             key=lambda m: (m.data, m.ordem, m.id),
         )
         assert pendentes[0].assunto.disciplina.nome.startswith("1. CTB")
+
+
+def test_opcao_invalida_e_recusada_sem_mexer_no_plano_ativo(cliente):
+    with SessionLocal() as db:
+        antes = _ativo(db).id
+        trilha = _edital(db, "Trilha").id
+    for campo, valor in (("revisao", "nenhuma"), ("ordem", "aleatoria")):
+        r = cliente.post(
+            "/planos",
+            data={"edital_id": trilha, "data_inicio": date.today().isoformat(), campo: valor, **SEMANA},
+            follow_redirects=False,
+        )
+        assert r.status_code == 422
+    with SessionLocal() as db:
+        assert _ativo(db).id == antes, "o plano ativo foi arquivado por um pedido invalido"
 
 
 # ----------------------------------------------------------------- telas
@@ -281,7 +301,7 @@ def test_tela_da_trilha_mostra_etapas_e_estados(cliente):
     assert r.status_code == 200
     html = r.text
     assert "1. CTB - Codigo de Transito Brasileiro" in html
-    assert "Minimo - Informatica" in html and "minimo semanal" in html
+    assert "Minimo - Informatica" in html and "em paralelo" in html and "1h por semana" in html
     assert "voce esta aqui" in html
     assert "Dominado" in html and "Falta treinar" in html
     assert "fora do prazo" in html, "13h por semana nao cabem: a tela tem de avisar"
@@ -298,6 +318,38 @@ def test_tela_de_concursos_mostra_as_tres_provas_e_a_regra(cliente):
     ):
         assert texto in html, f"faltou {texto!r}"
     assert html.count("8 acertos") == 2 and html.count("10 acertos") == 2
+
+
+def test_concluir_teoria_na_enxuta_avisa_que_a_revisao_vem_depois(cliente):
+    """O plano da trilha foi criado com revisao enxuta. Sem o aviso, a meta
+    concluida sem "3 revisoes agendadas" parece defeito."""
+    with SessionLocal() as db:
+        plano = _ativo(db)
+        assert plano.opcoes.revisao == "enxuta"
+
+        def primeira(tipo):
+            return db.scalars(
+                select(Meta)
+                .where(Meta.plano_id == plano.id, Meta.tipo == tipo, Meta.status == StatusMeta.PENDENTE)
+                .order_by(Meta.data, Meta.ordem, Meta.id)
+            ).first()
+
+        teoria, exercicio = primeira(TipoMeta.TEORIA).id, primeira(TipoMeta.EXERCICIO).id
+
+    r = cliente.post(f"/metas/{teoria}/concluir", data={"minutos": 60})
+    assert r.status_code == 200
+    assert "revisoes entram depois do exercicio" in r.text
+    assert "revisoes agendadas" not in r.text
+
+    r = cliente.post(
+        f"/metas/{exercicio}/concluir", data={"minutos": 45, "acertos": 9, "total_questoes": 10}
+    )
+    assert r.status_code == 200
+    assert "3 revisoes agendadas" in r.text
+    with SessionLocal() as db:
+        revisoes = db.scalars(select(Meta).where(Meta.origem_id == exercicio)).all()
+        assert sorted(m.ciclo for m in revisoes) == [1, 2, 3]
+        assert db.scalars(select(Meta).where(Meta.origem_id == teoria)).all() == []
 
 
 def test_concursos_abre_mesmo_sem_plano_ativo(cliente):

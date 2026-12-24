@@ -157,6 +157,9 @@ class Plano(Base):
     criado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
 
     edital: Mapped[Edital] = relationship()
+    opcoes: Mapped[OpcoesPlano | None] = relationship(
+        back_populates="plano", cascade="all, delete-orphan", uselist=False
+    )
     metas: Mapped[list[Meta]] = relationship(
         back_populates="plano", cascade="all, delete-orphan", order_by="Meta.data, Meta.ordem"
     )
@@ -561,3 +564,25 @@ class FichaConcurso(Base):
         except ValueError:
             return []
         return dados if isinstance(dados, list) else []
+
+
+class OpcoesPlano(Base):
+    """Escolhas feitas ao criar o plano que precisam valer depois.
+
+    Tabela a parte pelo mesmo motivo da ficha do concurso: sem migracao,
+    coluna nova em `planos` pediria ALTER manual no banco da nuvem. Plano
+    antigo nao tem linha aqui e segue com o comportamento de sempre.
+    """
+
+    __tablename__ = "opcoes_plano"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(
+        ForeignKey("planos.id", ondelete="CASCADE"), unique=True
+    )
+    ordem: Mapped[str] = mapped_column(String(12), default="rodizio")
+    minimo_semanal: Mapped[bool] = mapped_column(Boolean, default=False)
+    # "completa" = tres revisoes por bloco; "enxuta" = tres por assunto
+    revisao: Mapped[str] = mapped_column(String(12), default="completa")
+
+    plano: Mapped[Plano] = relationship(back_populates="opcoes")

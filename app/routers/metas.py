@@ -9,9 +9,10 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Meta, Sessao, StatusMeta
+from app.models import Meta, Sessao, StatusMeta, TipoMeta
 from app.routers.deps import templates
-from app.services.revisao import agendar_revisoes
+from app.services.planner import REVISAO_ENXUTA
+from app.services.revisao import agendar_revisoes, modo_de_revisao
 
 router = APIRouter(prefix="/metas", tags=["metas"])
 
@@ -58,7 +59,15 @@ def concluir(
     return templates.TemplateResponse(
         request,
         "partials/meta_item.html",
-        {"meta": meta, "revisoes_criadas": len(revisoes)},
+        {
+            "meta": meta,
+            "revisoes_criadas": len(revisoes),
+            # na revisao enxuta a teoria nao agenda nada: avisa para nao
+            # parecer que a revisao se perdeu
+            "revisao_adiada": not revisoes
+            and meta.tipo == TipoMeta.TEORIA
+            and modo_de_revisao(meta.plano) == REVISAO_ENXUTA,
+        },
         headers=GATILHO,
     )
 

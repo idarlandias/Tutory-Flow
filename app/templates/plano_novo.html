@@ -89,9 +89,9 @@
     <legend class="mb-2 text-sm text-slate-400">Minutos disponiveis por dia</legend>
     <div class="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-7">
       {% for campo, rotulo, valor in [
-        ('minutos_seg','Seg',120), ('minutos_ter','Ter',120), ('minutos_qua','Qua',120),
-        ('minutos_qui','Qui',120), ('minutos_sex','Sex',120), ('minutos_sab','Sab',180),
-        ('minutos_dom','Dom',0)] %}
+        ('minutos_seg','Seg',180), ('minutos_ter','Ter',180), ('minutos_qua','Qua',180),
+        ('minutos_qui','Qui',180), ('minutos_sex','Sex',180), ('minutos_sab','Sab',180),
+        ('minutos_dom','Dom',180)] %}
       <label class="block text-center text-xs text-slate-400">
         {{ rotulo }}
         <input type="number" name="{{ campo }}" value="{{ valor }}" min="0" step="15"
@@ -120,8 +120,24 @@
     </label>
     <label class="flex items-start gap-2 pl-6 text-sm text-slate-300">
       <input type="checkbox" name="minimo_semanal" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">
-      <span>Na trilha, reservar cerca de 1h por semana para cada disciplina de minimo
-        (as que comecam com "Minimo" no edital). Evita zerar uma disciplina eliminatoria.</span>
+      <span>Na trilha, manter a cota semanal das disciplinas paralelas (as que comecam com
+        "Minimo" ou "Paralelo" no edital: 1h por semana para cada ponto de peso). Evita
+        zerar uma disciplina eliminatoria.</span>
+    </label>
+  </fieldset>
+
+  <fieldset class="space-y-2 rounded-lg border border-slate-800 p-3">
+    <legend class="px-1 text-sm text-slate-400">Revisoes</legend>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="revisao" value="completa" checked class="mt-1 h-4 w-4">
+      <span><strong>Completas</strong> — tres revisoes para cada bloco concluido. Fixa mais,
+        mas toma perto de metade do tempo de estudo.</span>
+    </label>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="revisao" value="enxuta" id="revisao-enxuta" class="mt-1 h-4 w-4">
+      <span><strong>Enxutas</strong> — tres revisoes por assunto, depois do exercicio. Toma
+        perto de um quinto do tempo e deixa o resto para materia nova. Indicado quando
+        o edital e maior que o tempo ate a prova.</span>
     </label>
   </fieldset>
 
@@ -139,15 +155,19 @@
   </button>
 
   <script>
-    // Edital feito para trilha ja sugere a ordem certa. E so sugestao: quem
-    // quiser rodizio troca o botao antes de gerar.
+    // Edital feito para trilha ja sugere a ordem e a revisao certas. E so
+    // sugestao: quem quiser outra coisa troca o botao antes de gerar.
     (function () {
       var campo = document.getElementById('campo-edital');
       var trilha = document.getElementById('ordem-trilha');
+      var enxuta = document.getElementById('revisao-enxuta');
       if (!campo || !trilha) return;
       function sugerir() {
         var opcao = campo.options[campo.selectedIndex];
-        if (opcao && opcao.dataset.trilha) trilha.checked = true;
+        if (opcao && opcao.dataset.trilha) {
+          trilha.checked = true;
+          if (enxuta) enxuta.checked = true;
+        }
       }
       campo.addEventListener('change', sugerir);
       sugerir();

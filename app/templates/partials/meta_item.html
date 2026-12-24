@@ -64,7 +64,8 @@
       <p class="mt-1 text-xs text-emerald-400">
         {{ s.minutos | hm }} registrados
         {% if s.total_questoes %} · {{ s.acertos }}/{{ s.total_questoes }} ({{ s.taxa | pct }}){% endif %}
-        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisoes agendadas{% endif %}
+        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisoes agendadas
+        {% elif revisao_adiada %} · revisoes entram depois do exercicio deste assunto{% endif %}
       </p>
       {% endif %}
     </div>

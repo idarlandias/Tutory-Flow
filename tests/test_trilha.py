@@ -70,24 +70,19 @@ def test_sem_minimo_semanal_as_disciplinas_de_minimo_ficam_para_o_fim(db):
     assert all(n.startswith("Minimo") for n in nomes[primeiro_minimo:])
 
 
-def test_minimo_semanal_espalha_cerca_de_uma_hora_por_disciplina_por_semana(db):
+def test_minimo_semanal_mistura_as_paralelas_sem_perder_bloco(db):
+    """A cota por semana e cobrada dia a dia em tests/test_ritmo.py. Aqui so
+    a forma da fila: comeca pela trilha, as paralelas se revezam e nenhum
+    bloco some."""
     ed = _edital_com_minimo(db)
-    semana = 780
-    fila = fila_em_trilha(ed.disciplinas, minutos_semana=semana, minimo_semanal=True)
+    fila = fila_em_trilha(ed.disciplinas, minutos_semana=780, minimo_semanal=True)
     nomes = _nomes(fila)
 
     assert nomes[0] == "1. Primeira", "o plano comeca pela primeira disciplina da trilha"
 
-    # olha a primeira semana de fila: tem minimo no meio, mas e minoria
-    acumulado = 0
-    na_semana = []
-    for bloco in fila:
-        if acumulado >= semana:
-            break
-        na_semana.append(bloco)
-        acumulado += bloco.minutos
-    do_minimo = sum(b.minutos for b in na_semana if eh_minimo(b.assunto.disciplina))
-    assert 60 <= do_minimo <= 0.3 * semana + 60, f"{do_minimo} min de minimo na semana"
+    # tem paralela no meio da trilha principal, e nao so no fim
+    ultimo_principal = max(i for i, n in enumerate(nomes) if not n.startswith("Minimo"))
+    assert any(n.startswith("Minimo") for n in nomes[:ultimo_principal])
 
     # as duas disciplinas de minimo se revezam, nenhuma monopoliza
     primeiros = [n for n in nomes if n.startswith("Minimo")][:2]

@@ -22,8 +22,25 @@ HORIZONTE_PADRAO_DIAS = 180  # usado quando o edital nao tem data de prova futur
 
 MODO_RODIZIO = "rodizio"  # intercala as disciplinas pelo peso (o padrao de sempre)
 MODO_TRILHA = "trilha"  # uma disciplina por vez, na ordem em que estao no edital
-MINUTOS_MINIMO_SEMANA = 60  # o que cada disciplina de minimo recebe por semana
-TETO_DO_MINIMO = 0.3  # somadas, as de minimo nunca passam de 30% da semana
+MINUTOS_MINIMO_SEMANA = 60  # por ponto de `peso` de cada disciplina paralela
+TETO_DO_PARALELO = 0.6  # somadas, as paralelas ficam com no maximo 60% da materia nova
+
+REVISAO_COMPLETA = "completa"  # tres revisoes para CADA bloco concluido
+REVISAO_ENXUTA = "enxuta"  # tres revisoes por ASSUNTO, depois do exercicio
+# Minutos de revisao que cada minuto de materia nova gera. Um bloco de 60
+# rende 24+20+20 de revisao e um exercicio de 45 rende 20+20+20: perto de 1
+# para 1. Na enxuta so o exercicio gera revisao: 60 min por assunto de ~2h30.
+# Sem este fator o plano acha que a semana inteira e de materia nova, e o
+# "minimo semanal" sai pela metade do prometido.
+CARGA_DE_REVISAO = {REVISAO_COMPLETA: 1.0, REVISAO_ENXUTA: 0.4}
+
+# Como nasce uma revisao: quantos dias depois e com que fracao do bloco de
+# origem. `revisao.py` usa estes numeros ao agendar; o plano usa os mesmos
+# para guardar lugar no calendario antes de a revisao existir.
+INTERVALOS_PADRAO = (1, 7, 30)
+FRACAO_DA_REVISAO = (0.4, 0.3, 0.25)
+MINUTOS_MINIMO_REVISAO = 20
+JANELA_BUSCA_DIAS = 7  # ate onde se procura um dia de estudo para a revisao
 SOBRA_DESPREZIVEL_MIN = 15  # resto de bloco menor que isto conta como feito
 
 
@@ -35,6 +52,58 @@ class Bloco:
     tipo: TipoMeta
     minutos: int
     titulo: str = ""
+
+
+def revisao_do_plano(plano: Plano) -> str | None:
+    """Modo de revisao escolhido ao criar o plano; None em plano antigo.
+
+    Plano antigo nao tem linha em `opcoes_plano` e segue como sempre foi:
+    revisoes completas e nenhum lugar guardado para elas no calendario.
+    """
+    opcoes = plano.opcoes
+    return opcoes.revisao if opcoes is not None else None
+
+
+def minutos_da_revisao(minutos_do_bloco: int, ciclo: int) -> int:
+    """Tamanho da revisao do `ciclo` (1, 2 ou 3) de um bloco concluido."""
+    return max(MINUTOS_MINIMO_REVISAO, int(minutos_do_bloco * FRACAO_DA_REVISAO[ciclo - 1]))
+
+
+def gera_revisao(tipo: TipoMeta, revisao: str | None) -> bool:
+    """Se concluir uma meta desse tipo agenda revisoes, no modo dado."""
+    if tipo in (TipoMeta.REVISAO, TipoMeta.LEI_SECA):
+        return False
+    return revisao != REVISAO_ENXUTA or tipo == TipoMeta.EXERCICIO
+
+
+def guardar_lugar_das_revisoes(
+    guardado: dict[date, int],
+    dia: date,
+    minutos: int,
+    tipo: TipoMeta,
+    revisao: str | None,
+    capacidade: list[int],
+    limite: date | None = None,
+) -> None:
+    """Guarda, nos dias futuros, o tempo das revisoes que este bloco vai gerar.
+
+    A revisao so vira meta quando o bloco e concluido. Sem guardar lugar, o
+    plano enche todo dia com materia nova, a revisao chega por cima e o dia
+    estoura: quem estuda exatamente o combinado aparece "em atraso" todo dia,
+    e a conta do que cabe ate a prova sai otimista pela metade.
+    """
+    if revisao is None or not gera_revisao(tipo, revisao):
+        return
+    for ciclo, dias in enumerate(INTERVALOS_PADRAO, start=1):
+        alvo = dia + timedelta(days=dias)
+        # dia sem estudo (ex.: domingo zerado) empurra para o proximo dia util
+        for _ in range(JANELA_BUSCA_DIAS):
+            if capacidade[alvo.weekday()] > 0:
+                break
+            alvo += timedelta(days=1)
+        if limite and alvo > limite:
+            break
+        guardado[alvo] = guardado.get(alvo, 0) + minutos_da_revisao(minutos, ciclo)
 
 
 def blocos_do_assunto(assunto: Assunto) -> list[Bloco]:
@@ -91,13 +160,19 @@ def fila_ponderada(disciplinas: list[Disciplina]) -> list[Bloco]:
 
 
 def eh_minimo(disciplina: Disciplina) -> bool:
-    """Disciplina de manutencao: entra pouco toda semana, fora da fila principal.
+    """Disciplina paralela: tem cota fixa por semana, fora da fila principal.
 
-    A marca e o nome comecar com "Minimo" (ver seeds/trilha-*.yaml). E
-    convencao de seed, e nao coluna, porque o app nao tem migracao: coluna
-    nova em `disciplinas` pediria ALTER manual no banco da nuvem.
+    A marca e o nome comecar com "Minimo" ou "Paralelo" (ver
+    seeds/trilha-*.yaml). E convencao de seed, e nao coluna, porque o app nao
+    tem migracao: coluna nova em `disciplinas` pediria ALTER manual no banco
+    da nuvem. A cota e o `peso`, em horas por semana (peso 1 = 1h).
     """
-    return disciplina.nome.strip().lower().startswith("minimo")
+    return disciplina.nome.strip().lower().startswith(("minimo", "paralelo"))
+
+
+def minutos_por_semana(disciplina: Disciplina) -> int:
+    """Cota semanal de uma disciplina paralela: 1h por ponto de peso."""
+    return MINUTOS_MINIMO_SEMANA * max(disciplina.peso, 1)
 
 
 def _blocos_da_disciplina(disciplina: Disciplina) -> list[Bloco]:
@@ -112,35 +187,49 @@ def fila_em_trilha(
     minutos_semana: int,
     minimo_semanal: bool = True,
     feito: dict[tuple[int, TipoMeta], int] | None = None,
+    revisao: str = REVISAO_COMPLETA,
 ) -> list[Bloco]:
     """Uma disciplina por vez, na ordem do edital: fecha a 1 antes de abrir a 2.
 
     E o contrario do rodizio. Serve a quem tem menos tempo do que materia: o
     que ficar de fora e o FIM da lista, nao um pedaco de cada disciplina.
 
-    As disciplinas de minimo (ver `eh_minimo`) nao entram nessa fila. Com
-    `minimo_semanal`, cada uma ganha cerca de 1h por semana, espalhada entre
-    os blocos principais — e o que segura a nota de corte por disciplina em
-    prova que elimina quem zera uma delas. Sem ele, ficam todas para o fim.
+    As disciplinas paralelas (ver `eh_minimo`) nao entram nessa fila. Com
+    `minimo_semanal`, cada uma ganha a sua cota por semana (1h por ponto de
+    peso), espalhada entre os blocos principais — e o que segura a nota de
+    corte por disciplina em prova que elimina quem zera uma delas. Sem ele,
+    ficam todas para o fim.
+
+    `minutos_semana` e o tempo de estudo da semana; `revisao` diz quanto
+    desse tempo as revisoes vao tomar (ver CARGA_DE_REVISAO).
     """
     principais = [d for d in disciplinas if not eh_minimo(d)]
-    filas_minimo = [_blocos_da_disciplina(d) for d in disciplinas if eh_minimo(d)]
-    filas_minimo = [f for f in filas_minimo if f]
+    paralelas = [
+        (minutos_por_semana(d), _blocos_da_disciplina(d)) for d in disciplinas if eh_minimo(d)
+    ]
+    paralelas = [(cota, blocos) for cota, blocos in paralelas if blocos]
+    cota_pedida = sum(cota for cota, _ in paralelas)
 
     fila: list[Bloco] = []
     for disc in principais:
         fila.extend(_blocos_da_disciplina(disc))
 
-    # as de minimo se revezam entre si, um bloco de cada por vez
+    # As paralelas se revezam entre si na proporcao das cotas: entra sempre
+    # a que esta mais atrasada em relacao ao que lhe cabe.
     reserva: list[Bloco] = []
-    while any(filas_minimo):
-        for blocos in filas_minimo:
-            if blocos:
-                reserva.append(blocos.pop(0))
+    consumo = [0.0] * len(paralelas)
+    while any(blocos for _, blocos in paralelas):
+        i = min(
+            (k for k, (_, blocos) in enumerate(paralelas) if blocos),
+            key=lambda k: (consumo[k] / paralelas[k][0], k),
+        )
+        bloco = paralelas[i][1].pop(0)
+        consumo[i] += bloco.minutos
+        reserva.append(bloco)
 
     # O que ja foi estudado sai ANTES de misturar as duas filas. Descontar
-    # depois deixaria o ritmo do minimo torto: os blocos principais do comeco
-    # somem e o primeiro bloco de minimo cairia logo no primeiro dia.
+    # depois deixaria o ritmo torto: os blocos principais do comeco somem e
+    # o primeiro bloco paralelo cairia logo no primeiro dia.
     if feito:
         fila = descontar_feito(fila, feito)
         reserva = descontar_feito(reserva, feito)
@@ -150,21 +239,23 @@ def fila_em_trilha(
     if not minimo_semanal or minutos_semana <= 0 or not fila:
         return fila + reserva
 
-    por_semana = min(
-        MINUTOS_MINIMO_SEMANA * len(filas_minimo), TETO_DO_MINIMO * minutos_semana
-    )
-    blocos_por_semana = max(1, round(por_semana / BLOCO_MAX_MIN))
-    # minutos de trilha principal entre um bloco de minimo e o seguinte
-    intervalo = max(BLOCO_MAX_MIN, (minutos_semana - por_semana) / blocos_por_semana)
+    # Quanto da semana sobra para materia nova depois das revisoes: e sobre
+    # ISSO que a cota das paralelas tem de ser medida.
+    novo_por_semana = minutos_semana / (1 + CARGA_DE_REVISAO.get(revisao, 1.0))
+    por_semana = min(cota_pedida, TETO_DO_PARALELO * novo_por_semana)
+    # Cada minuto de trilha principal "paga" esta fracao de minuto paralelo.
+    # Conta corrida, sem arredondar para blocos inteiros por semana: com
+    # arredondamento, 2h de cota em blocos de 52 min viravam 1h45.
+    taxa = por_semana / max(novo_por_semana - por_semana, 1)
 
     saida: list[Bloco] = []
-    acumulado = 0.0
+    credito = 0.0
     for bloco in fila:
         saida.append(bloco)
-        acumulado += bloco.minutos
-        if acumulado >= intervalo and reserva:
+        credito += bloco.minutos * taxa
+        while reserva and credito >= reserva[0].minutos:
+            credito -= reserva[0].minutos
             saida.append(reserva.pop(0))
-            acumulado = 0.0
     saida.extend(reserva)
     return saida
 
@@ -204,15 +295,19 @@ def distribuir(
     ocupacao: dict[date, int] | None = None,
     limite: date | None = None,
     reserva: int = 0,
+    revisao: str | None = None,
 ) -> tuple[list[Meta], list[Bloco]]:
     """Encaixa blocos no calendario a partir de `inicio`.
 
     `ocupacao` permite considerar minutos ja comprometidos em cada dia (usado
     no replanejamento e ao inserir revisoes). `reserva` tira um naco fixo de
-    todo dia de estudo (a leitura de lei seca). Devolve as metas geradas e os
-    blocos que nao couberam ate `limite`.
+    todo dia de estudo (a leitura de lei seca). Com `revisao` (o modo do
+    plano), cada bloco colocado guarda lugar para as revisoes que vai gerar
+    — ver `guardar_lugar_das_revisoes`. Devolve as metas geradas e os blocos
+    que nao couberam ate `limite`.
     """
     ocupacao = dict(ocupacao or {})
+    guardado: dict[date, int] = {}
     capacidade = plano.capacidade
     metas: list[Meta] = []
     fila = list(blocos)
@@ -224,7 +319,9 @@ def distribuir(
             break
 
         bruto = capacidade[dia.weekday()]
-        disponivel = (bruto - reserva if bruto > 0 else 0) - ocupacao.get(dia, 0)
+        disponivel = (
+            (bruto - reserva if bruto > 0 else 0) - ocupacao.get(dia, 0) - guardado.get(dia, 0)
+        )
         ordem = _proxima_ordem(metas, dia, ocupacao)
 
         while fila and disponivel >= min(fila[0].minutos, BLOCO_MIN_MIN):
@@ -235,6 +332,9 @@ def distribuir(
                     break
                 bloco.minutos -= disponivel
                 metas.append(_meta(plano, bloco, dia, disponivel, ordem))
+                guardar_lugar_das_revisoes(
+                    guardado, dia, disponivel, bloco.tipo, revisao, capacidade, limite
+                )
                 ocupacao[dia] = ocupacao.get(dia, 0) + disponivel
                 disponivel = 0
                 ordem += 1
@@ -242,6 +342,9 @@ def distribuir(
 
             fila.pop(0)
             metas.append(_meta(plano, bloco, dia, bloco.minutos, ordem))
+            guardar_lugar_das_revisoes(
+                guardado, dia, bloco.minutos, bloco.tipo, revisao, capacidade, limite
+            )
             ocupacao[dia] = ocupacao.get(dia, 0) + bloco.minutos
             disponivel -= bloco.minutos
             ordem += 1
@@ -333,6 +436,7 @@ def gerar_plano(
     minimo_semanal: bool = True,
     feito: dict[tuple[int, TipoMeta], int] | None = None,
     ocupacao: dict[date, int] | None = None,
+    revisao: str | None = None,
 ) -> tuple[list[Meta], list[Bloco]]:
     """Ponto de entrada: gera todas as metas iniciais do plano.
 
@@ -340,22 +444,36 @@ def gerar_plano(
     vem de `migracao.levar_historico`, quando o plano novo herda o estudo de
     outro: o que ja foi feito sai da fila, e o dia que ja tem estudo
     registrado nao recebe carga cheia de novo.
+
+    `revisao` e o modo de revisao do plano (se omitido, o que estiver em
+    `plano.opcoes`). Com ele, o calendario ja guarda o tempo das revisoes
+    futuras. Sem ele — plano antigo ou chamada antiga — todo dia e enchido
+    so com materia nova, como sempre foi.
     """
     disciplinas = plano.edital.disciplinas if plano.edital else []
     limite = limite or horizonte(plano)
     reserva = minutos_lei_seca(plano)
+    revisao = revisao or revisao_do_plano(plano)
 
     if modo == MODO_TRILHA:
         dias_de_estudo = sum(1 for m in plano.capacidade if m > 0)
         liquido = sum(plano.capacidade) - reserva * dias_de_estudo
-        fila = fila_em_trilha(disciplinas, liquido, minimo_semanal, feito)
+        fila = fila_em_trilha(
+            disciplinas, liquido, minimo_semanal, feito, revisao or REVISAO_COMPLETA
+        )
     else:
         fila = fila_ponderada(disciplinas)
         if feito:
             fila = descontar_feito(fila, feito)
 
     metas, sobra = distribuir(
-        fila, plano, plano.data_inicio, ocupacao=ocupacao, limite=limite, reserva=reserva
+        fila,
+        plano,
+        plano.data_inicio,
+        ocupacao=ocupacao,
+        limite=limite,
+        reserva=reserva,
+        revisao=revisao,
     )
 
     if metas:

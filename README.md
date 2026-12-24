@@ -243,11 +243,47 @@ Ao criar o plano voce escolhe a ordem (`app/services/planner.py`):
 - **Rodizio** (padrao): intercala as disciplinas pelo peso. Um pouco de cada toda semana.
 - **Trilha**: uma disciplina por vez, na ordem em que estao no edital. Serve a quem tem
   menos tempo do que materia — o que nao couber e o fim da lista, e nao um pedaco de cada
-  disciplina. Disciplinas cujo nome comeca com `Minimo` ficam fora dessa fila e recebem
-  cerca de 1h por semana cada (no maximo 30% da semana somadas), para nao zerar disciplina
-  eliminatoria. Desmarcando o minimo semanal, elas vao para o fim.
+  disciplina. Disciplinas cujo nome comeca com `Minimo` ou `Paralelo` ficam fora dessa
+  fila e correm em paralelo, com cota fixa: 1h por semana para cada ponto de `peso`
+  (`Minimo - Informatica` com peso 1 = 1h; `Paralelo - Lingua Portuguesa` com peso 4 = 4h).
+  Somadas, nao passam de 60% da materia nova da semana. Serve para nao zerar disciplina
+  eliminatoria. Desmarcando a cota semanal, elas vao para o fim.
 
-No terminal: `scripts/concurso.py plano ... --ordem trilha [--sem-minimo]`.
+No terminal: `scripts/concurso.py plano ... --ordem trilha [--sem-minimo] [--revisao enxuta]`.
+
+### Revisoes: completas ou enxutas
+
+As revisoes nascem a cada meta concluida e disputam o mesmo tempo do dia. Ao criar o plano
+voce escolhe quanto elas pesam:
+
+- **Completas** (padrao): tres revisoes (D+1, D+7, D+30) para cada bloco concluido.
+- **Enxutas**: so o bloco de exercicio gera revisao, ou seja, tres revisoes por assunto.
+
+Simulacao dia a dia do edital da trilha, do zero, a 3h por dia por 79 dias (cerca de 220h):
+
+| Revisoes | Tempo em revisao | Materia nova estudada | Ate onde a trilha chega |
+|---|---|---|---|
+| Completas | 109h (50%) | 90h | CTB inteiro e 1 de 21 resolucoes |
+| Enxutas | 48h (22%) | 156h | CTB e Resolucoes inteiros, 6 de 18 de Portugues |
+
+A escolha fica guardada no plano (tabela `opcoes_plano`) porque vale a cada meta concluida,
+nao so na criacao.
+
+**Lugar guardado para as revisoes.** Plano criado com essa escolha ja reserva, nos dias
+futuros, o tempo das revisoes que cada bloco vai gerar (`guardar_lugar_das_revisoes` em
+`app/services/planner.py`; o replanejamento faz o mesmo). Consequencias:
+
+- quem estuda exatamente o combinado nao aparece em atraso (antes a revisao chegava por cima
+  de um dia ja cheio de materia nova, e a simulacao acima pedia de 10 a 21 replanejamentos);
+- a conta de "assuntos que nao cabem ate a prova" da tela Trilha passa a incluir as revisoes;
+- na Agenda, dia futuro aparece com menos minutos que a sua capacidade: o resto e o lugar das
+  revisoes, que so viram meta quando o bloco de origem e concluido;
+- a cota semanal das disciplinas paralelas e medida sobre a materia nova que cabe na semana,
+  e nao sobre a semana inteira (`CARGA_DE_REVISAO`).
+
+Plano antigo, sem linha em `opcoes_plano`, segue como era: revisoes completas e nenhum lugar
+guardado. No terminal o mesmo vale para `plano` sem `--revisao`. `tests/test_ritmo.py` estuda
+o plano dia a dia com as regras do app e cobra tudo isso.
 
 ### Trocar de plano sem perder o estudo
 

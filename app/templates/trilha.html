@@ -75,7 +75,16 @@
 <div class="mb-4 rounded-2xl border border-amber-700 bg-amber-900/20 p-3 text-sm text-amber-300">
   <strong>&#9888; {{ t.fora }} assuntos nao cabem ate {{ t.limite.strftime('%d/%m/%Y') }}</strong>
   no ritmo atual. Sao os ultimos da fila e estao marcados como "fora do prazo" abaixo.
-  Para caber mais: aumente as horas em <a href="/plano/novo" class="underline">Planos</a>.
+  {% if plano.opcoes and plano.opcoes.revisao == 'enxuta' -%}
+  A conta ja inclui o tempo das revisoes. Para caber mais: aumente as horas em
+  <a href="/plano/novo" class="underline">Planos</a>.
+  {%- elif plano.opcoes -%}
+  A conta ja inclui o tempo das revisoes. Para caber mais: gere o plano com revisoes
+  enxutas ou aumente as horas em <a href="/plano/novo" class="underline">Planos</a>.
+  {%- else -%}
+  Esta conta nao inclui o tempo das revisoes, entao o corte real vem antes. Gere um plano
+  novo em <a href="/plano/novo" class="underline">Planos</a> para ver a conta completa.
+  {%- endif %}
 </div>
 {% endif %}
 
@@ -97,7 +106,7 @@
           <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-semibold text-sky-400">voce esta aqui</span>
           {% endif %}
           {% if e.minimo %}
-          <span class="rounded-full border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400">minimo semanal</span>
+          <span class="rounded-full border border-slate-700 px-2 py-0.5 text-[10px] text-slate-400">em paralelo &middot; {{ e.disciplina.peso }}h por semana</span>
           {% endif %}
         </div>
         <div class="mt-2 h-2 w-full overflow-hidden rounded-full bg-slate-800"
