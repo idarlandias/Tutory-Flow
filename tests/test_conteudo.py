@@ -13,6 +13,7 @@ Gabarito errado ensina errado, entao aqui o teste nao confia no arquivo:
 """
 from __future__ import annotations
 
+import math
 import re
 from collections import Counter
 from fractions import Fraction
@@ -118,7 +119,9 @@ FONTE_DE = {
     "ctb-normas-de-circulacao": "ctb-art-26-a-67.txt",
     "ctb-sistema-nacional-de-transito": "ctb-art-1-a-25.txt",
     "portugues-ortografia-acentuacao-e-crase": "acordo-ortografico-bases.txt",
+    "portugues-concordancia": "manual-redacao-pr-concordancia-e-regencia.txt",
     "portugues-pontuacao": "manual-redacao-pr-pontuacao.txt",
+    "portugues-regencia": "manual-redacao-pr-concordancia-e-regencia.txt",
 }
 
 
@@ -806,3 +809,252 @@ def test_regra_de_tres_contas_do_resumo_fecham():
                    "desce para 99", "depois a 121", "R$ 100,00", "35 pontos", "10 questões certas"):
         assert numero in resumo, numero
 
+
+
+# ------------------- concordancia e regencia: a forma que a regra pede
+# Para cada questao de "qual frase esta certa" ou de lacuna, a forma que o
+# Manual manda usar. Ela tem de aparecer em UMA alternativa so, e essa
+# alternativa tem de ser a do gabarito. Pega letra trocada e alternativa
+# errada que, sem querer, tambem ficou certa.
+FORMA_DA_CONCORDANCIA = {
+    "q01": r"^Houve muitos",                 # haver = existir: singular
+    "q02": r"^Faz dois anos",                # fazer = tempo: singular
+    "q03": r"^Deve haver",                   # o auxiliar herda o singular
+    "q04": r"^Vendem-se casas",              # sem preposicao: concorda
+    "q06": r"^entregamos$",                  # eu + ele = nos
+    "q08": r"^respeitou$",                   # nem um, nem outro: singular
+    "q09": r"^Agora são oito horas",         # ser concorda com as horas
+    "q10": r"^é$",                           # "e pouco": singular
+    "q12": r"^sou$",                         # ser concorda com o pronome
+    "q13": r"candidatos devem chegar com",   # so o primeiro verbo flexiona
+    "q14": r"^Seguem anexas as",             # anexo concorda com copias
+    "q15": r"^As duas primeiras viaturas novas chegaram",
+}
+# Questoes sobre o que o Manual admite (duas formas certas) ou sobre o motivo
+# da regra: a prova e a citacao do item, conferida contra a fonte.
+CONCORDANCIA_SO_REGRA = {"q05", "q07", "q11", "q16", "q17"}
+
+FORMA_DA_REGENCIA = {
+    "q01": r"assistiram à palestra",                 # assistir a (ver)
+    "q02": r"aspira ao cargo",                       # aspirar a (desejar)
+    "q03": r"implica a eliminação",                  # implicar sem preposicao
+    "q04": r"consiste em ",                          # consistir em
+    "q05": r"obedeceram à sinalização",              # obedecer a
+    "q06": r"^Prefiro estudar de manhã a estudar",   # preferir uma coisa a outra
+    "q07": r"pediu aos candidatos que desligassem",  # pedir a alguem que
+    "q09": r"equipamentos de que a guarda",          # dispor de: "de que"
+    "q13": r"^Custou-me entender",                   # custar na 3a pessoa
+    "q14": r"obediência às leis",                    # o nome segue o verbo
+    "q15": r"é preferível a correr",                 # preferivel a
+    "q16": r"avisou os moradores da interdição",     # avisar alguem de algo
+    "q17": r"compareceram (ao|no) local",            # comparecer a ou em
+}
+REGENCIA_SO_REGRA = {"q08", "q10", "q11", "q12"}
+
+
+@pytest.mark.parametrize(
+    ("chave", "formas", "so_regra"),
+    [
+        ("portugues-concordancia", FORMA_DA_CONCORDANCIA, CONCORDANCIA_SO_REGRA),
+        ("portugues-regencia", FORMA_DA_REGENCIA, REGENCIA_SO_REGRA),
+    ],
+)
+def test_forma_que_o_manual_pede_so_aparece_no_gabarito(chave, formas, so_regra):
+    c = conteudo.por_chave(chave)
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    assert set(formas) | so_regra == set(questoes), "questao sem prova e fora da lista de regra"
+    assert not set(formas) & so_regra
+    for ident, forma in formas.items():
+        q = questoes[ident]
+        batem = [a for a in q.alternativas if re.search(forma, a)]
+        assert batem == [q.certa], f"{ident}: a forma da regra bate com {batem}, gabarito {q.certa!r}"
+
+
+def test_regencia_informar_a_errada_e_a_que_deixa_os_dois_sem_preposicao():
+    """q08 pede a frase que NAO segue o Manual: as duas regencias certas sao
+    'informar alguem de algo' e 'informar a alguem algo'."""
+    q = {q.chave.split("/")[1]: q for q in conteudo.por_chave("portugues-regencia").questoes}["q08"]
+    certas = re.compile(r"informou (os candidatos da|aos candidatos a) data|informou-os da|informou-lhes a")
+    fora = [a for a in q.alternativas if not certas.search(a)]
+    assert fora == [q.certa]
+
+
+def test_concordancia_e_regencia_exemplos_do_resumo_estao_no_manual():
+    """Exemplo entre aspas simples no resumo, quando e frase do Manual, tem
+    de estar la letra por letra (os demais sao frases escritas para o app)."""
+    manual = texto_da_fonte(FONTES / "manual-redacao-pr-concordancia-e-regencia.txt")
+    for trecho in (
+        "Eu e Maria queremos viajar em maio.",
+        "Faz cinco anos que não vou a Brasília.",
+        "Precisa-se de homens corajosos",
+        "Uma ou outra opção acabará por prevalecer.",
+        "Nem uma, nem outra medida resolverá o problema.",
+        "Duas horas é pouco.",
+        "As assessoras podem (ou devem) ter dúvidas",
+        "Vão anexos os pareceres",
+        "As reformas obedeceram à lógica do programa de governo.",
+        "Prefiro a democracia ao totalitarismo.",
+        "O Relatório consta de dez itens.",
+        "Custa-me entender esse problema.",
+        "Esses são os recursos de que o Estado dispõe",
+        "A reunião foi assistida por dez pessoas.",
+    ):
+        assert trecho in manual, trecho
+
+
+# ----------------- conjuntos numericos e operacoes: a conta refeita
+def _fracao_br(valor: Fraction) -> str:
+    return str(valor.numerator) if valor.denominator == 1 else f"{valor.numerator}/{valor.denominator}"
+
+
+def _decimal_br(valor: Fraction) -> str:
+    texto = f"{float(valor):.3f}".rstrip("0").rstrip(".")
+    assert Fraction(texto) == valor, f"decimal nao exato: {valor}"
+    return texto.replace(".", ",").replace("-", "−")
+
+
+def _numero(texto: str) -> Fraction | None:
+    """Le '−1/2', '0,5', '12'. Raiz que nao e exata devolve None (irracional)."""
+    texto = texto.replace("−", "-").replace(",", ".")
+    if texto.startswith("√"):
+        n = int(texto[1:])
+        raiz = math.isqrt(n)
+        return Fraction(raiz) if raiz * raiz == n else None
+    return Fraction(texto)
+
+
+def _primo(n: int) -> bool:
+    return n > 1 and all(n % d for d in range(2, math.isqrt(n) + 1))
+
+
+def _respostas_de_conjuntos() -> dict[str, str]:
+    F = Fraction
+    r: dict[str, str] = {}
+    r["q01"] = str(_inteiro(8 + F(12, 4) * 3))
+    r["q02"] = str(_inteiro((-6) * (-4) - F(30, -5)))
+    r["q03"] = _fracao_br(F(2, 3) + F(3, 4))
+    r["q04"] = str(_inteiro(F(3, 5) * 250))
+    r["q05"] = _fracao_br(F(3, 4) / F(3, 8))
+    r["q06"] = str(math.lcm(12, 18))
+    r["q07"] = str(math.gcd(48, 60))
+    r["q11"] = _decimal_br(F(25, 100) + F(1, 2) + F(125, 1000))
+    r["q14"] = str(2**3 * 5 - 3**2)
+    r["q15"] = _fracao_br(1 - F(1, 4) - F(1, 3))
+    r["q16"] = _reais_br(F(50) - 3 * F(750, 100))
+    return r
+
+
+def test_conjuntos_so_a_alternativa_do_gabarito_fecha_a_conta():
+    c = conteudo.por_chave("logica-conjuntos-numericos-e-operacoes")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    respostas = _respostas_de_conjuntos()
+    for ident, esperado in respostas.items():
+        q = questoes[ident]
+        assert q.certa == esperado, f"{ident}: gabarito {q.certa!r}, a conta da {esperado!r}"
+        assert list(q.alternativas).count(esperado) == 1
+
+    # q08: a unica alternativa irracional
+    assert [a for a in questoes["q08"].alternativas if _numero(a) is None] == [questoes["q08"].certa]
+    # q09: a unica inteira e negativa (inteiro que nao e natural)
+    q = questoes["q09"]
+    assert [a for a in q.alternativas if _numero(a).denominator == 1 and _numero(a) < 0] == [q.certa]
+    # q10: a ordem crescente de verdade
+    q = questoes["q10"]
+    em_ordem = "; ".join(sorted(["−2", "0,5", "−1/2", "3/4"], key=_numero))
+    assert q.certa == em_ordem and list(q.alternativas).count(em_ordem) == 1
+    # q12: divisivel por 3 e por 5; q13: primo
+    q = questoes["q12"]
+    assert [a for a in q.alternativas if int(a) % 15 == 0] == [q.certa]
+    q = questoes["q13"]
+    assert [a for a in q.alternativas if _primo(int(a))] == [q.certa]
+    provadas = set(respostas) | {"q08", "q09", "q10", "q12", "q13"}
+    assert provadas == set(questoes), "questao sem conta no teste"
+
+
+def test_conjuntos_contas_do_resumo_fecham():
+    F = Fraction
+    assert 5 + 3 * 4 == 17 and (5 + 3) * 4 == 32
+    assert F(20, 4) * 2 == 10
+    assert (-3) * (-5) == 15 and F(-12, 4) == -3 and 7 - (-2) == 9
+    assert F(1, 2) + F(1, 3) == F(5, 6)
+    assert F(2, 5) * F(3, 4) == F(3, 10)
+    assert F(1, 2) / F(1, 4) == 2
+    assert F(2, 5) * 100 == 40
+    assert (F(1, 2), F(1, 4), F(3, 4), F(1, 8), F(1, 5)) == (
+        F("0.5"), F("0.25"), F("0.75"), F("0.125"), F("0.2"))
+    assert math.lcm(4, 6) == 12 and math.gcd(18, 24) == 6
+    assert 123 % 3 == 0 and sum(map(int, "123")) == 6
+    assert [n for n in range(30) if _primo(n)] == [2, 3, 5, 7, 11, 13, 17, 19, 23, 29]
+    assert math.isqrt(9) ** 2 == 9 and math.isqrt(2) ** 2 != 2
+
+
+# ------------------------------------ estatistica: a conta refeita
+def _media(valores) -> Fraction:
+    return Fraction(sum(valores), len(valores))
+
+
+def _mediana(valores) -> Fraction:
+    v = sorted(valores)
+    meio = len(v) // 2
+    return Fraction(v[meio]) if len(v) % 2 else Fraction(v[meio - 1] + v[meio], 2)
+
+
+def _moda(valores) -> list[int]:
+    from collections import Counter
+
+    conta = Counter(valores)
+    topo = max(conta.values())
+    return sorted(v for v, n in conta.items() if n == topo)
+
+
+def _respostas_de_estatistica() -> dict[str, str]:
+    F = Fraction
+    multas = [4, 6, 5, 9, 6]
+    salarios = [2, 2, 2, 3, 21]
+    r: dict[str, str] = {}
+    r["q01"] = _decimal_br(_media([6, 8, 7, 9, 10]))
+    r["q02"] = _decimal_br(_mediana([3, 9, 5, 7, 1]))
+    r["q03"] = _decimal_br(_mediana([4, 8, 6, 10]))
+    (moda,) = _moda([2, 3, 3, 5, 7, 3, 5])
+    r["q04"] = str(moda)
+    idades = [12, 7, 19, 4, 15]
+    r["q05"] = str(max(idades) - min(idades))
+    r["q06"] = _decimal_br(F(6 * 1 + 9 * 2, 1 + 2))
+    r["q07"] = str(7 * 4 - (6 + 8 + 5))
+    r["q08"] = str(12 * 5)
+    r["q09"] = _decimal_br(_media(multas))
+    r["q10"] = f"{_inteiro(F(max(multas), sum(multas)) * 100)}%"
+    r["q11"] = f"{_inteiro(F(10, 40) * 100)}%"
+    antes, depois = _media([4, 6, 8]), _media([n + 2 for n in (4, 6, 8)])
+    r["q12"] = f"Sobe de {_decimal_br(antes)} para {_decimal_br(depois)}."
+    r["q13"] = f"{_decimal_br(_media(salarios))} e {_decimal_br(_mediana(salarios))}"
+    r["q14"] = _decimal_br(F(30 * 4 + 40, 5))
+    r["q15"] = _decimal_br(F(2 * 30 + 3 * 40, 2 + 3))
+    return r
+
+
+def test_estatistica_so_a_alternativa_do_gabarito_fecha_a_conta():
+    c = conteudo.por_chave("logica-fundamentos-de-estatistica")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    respostas = _respostas_de_estatistica()
+    for ident, esperado in respostas.items():
+        q = questoes[ident]
+        assert q.certa == esperado, f"{ident}: gabarito {q.certa!r}, a conta da {esperado!r}"
+        assert list(q.alternativas).count(esperado) == 1
+    # q16: quatro notas 5 -> media, mediana e moda iguais a 5
+    notas = [5, 5, 5, 5]
+    assert _media(notas) == _mediana(notas) == 5 and _moda(notas) == [5]
+    assert questoes["q16"].certa == "as três são iguais a 5."
+    assert set(respostas) | {"q16"} == set(questoes), "questao sem conta no teste"
+
+
+def test_estatistica_contas_do_resumo_fecham():
+    F = Fraction
+    assert _media([6, 7, 8]) == 7 and 7 * 4 == 28
+    assert F(6 * 1 + 9 * 2, 3) == 8
+    assert F(2 * 30 + 3 * 40, 5) == 36
+    assert _mediana([1, 3, 5, 7, 9]) == 5 and _mediana([4, 6, 8, 10]) == 7
+    assert _moda([2, 3, 3, 5, 7, 3, 5]) == [3]
+    assert max([4, 7, 12, 15, 19]) - min([4, 7, 12, 15, 19]) == 15
+    assert _media([2, 2, 2, 3, 21]) == 6 and _mediana([2, 2, 2, 3, 21]) == 2
+    assert F(10, 40) * 100 == 25

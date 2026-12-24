@@ -1,0 +1,245 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Conta nao tem artigo de lei: a `base` de cada questao e a regra usada, e o
+# gabarito e refeito por conta em tests/test_conteudo.py (so a alternativa do
+# gabarito fecha com o enunciado). Problemas escritos para este app.
+chave: logica-conjuntos-numericos-e-operacoes
+assunto: "Conjuntos numericos e operacoes fundamentais"
+rotulo: "Lógica"
+fonte:
+  nome: "Aritmética básica: conjuntos numéricos, operações, frações, MMC e MDC. Gabarito refeito por conta nos testes do app."
+  url: ""
+  conferido_em: "2026-12-24"
+aviso: >
+  Aqui estão os conjuntos numéricos, a ordem das operações, sinais, frações,
+  decimais, MMC, MDC, divisibilidade e números primos. Equações, porcentagem
+  e regra de três são outros assuntos do plano.
+
+resumo:
+  - titulo: "Os conjuntos, do menor para o maior"
+    pontos:
+      - texto: "Naturais (N): os números de contar: 0, 1, 2, 3..."
+      - texto: "Inteiros (Z): os naturais mais os negativos: ..., −2, −1, 0, 1, 2..."
+      - texto: "Racionais (Q): todo número que pode ser escrito como fração de inteiros: 1/2, −3, 0,25, 0,333..."
+      - texto: "Irracionais: não podem ser escritos como fração. A parte decimal não acaba e não repete: √2, √3, π."
+      - texto: "Reais (R): os racionais e os irracionais juntos."
+      - texto: "Um conjunto está dentro do outro: todo natural é inteiro, todo inteiro é racional, todo racional é real. Cuidado: √9 = 3 é racional; só a raiz que não dá exata é irracional."
+
+  - titulo: "Ordem das operações"
+    pontos:
+      - texto: "1º parênteses; 2º potências; 3º multiplicação e divisão, da esquerda para a direita; 4º soma e subtração, da esquerda para a direita."
+      - texto: "Exemplo: 5 + 3 × 4 = 5 + 12 = 17. Quem soma primeiro chega a 32 e erra."
+      - texto: "Exemplo: 20 ÷ 4 × 2 = 5 × 2 = 10. Divisão e multiplicação têm a mesma força: vale a que aparece primeiro."
+
+  - titulo: "Regra de sinais"
+    pontos:
+      - texto: "Multiplicação e divisão: sinais iguais dão positivo, sinais diferentes dão negativo. (−3) × (−5) = 15; (−12) ÷ 4 = −3."
+      - texto: "Menos na frente de número negativo vira soma: 7 − (−2) = 7 + 2 = 9."
+
+  - titulo: "Frações"
+    pontos:
+      - texto: "Somar ou subtrair: iguale os denominadores (use o MMC). 1/2 + 1/3 = 3/6 + 2/6 = 5/6."
+      - texto: "Multiplicar: numerador com numerador, denominador com denominador. 2/5 × 3/4 = 6/20 = 3/10."
+      - texto: "Dividir: repita a primeira e multiplique pelo inverso da segunda. 1/2 ÷ 1/4 = 1/2 × 4/1 = 2."
+      - texto: "Fração de um número: divida pelo de baixo e multiplique pelo de cima. 2/5 de 100 = 100 ÷ 5 × 2 = 40."
+      - texto: "Fração e decimal: 1/2 = 0,5; 1/4 = 0,25; 3/4 = 0,75; 1/8 = 0,125; 1/5 = 0,2."
+
+  - titulo: "MMC e MDC: quando usar"
+    pontos:
+      - texto: "MMC (menor múltiplo comum): quando a pergunta é 'de quanto em quanto tempo acontece junto de novo?'. Sinais de 4 e de 6 minutos coincidem a cada 12 minutos."
+      - texto: "MDC (maior divisor comum): quando a pergunta é 'qual o maior número de grupos iguais, sem sobrar?'. Com 18 e 24 itens dá para montar 6 grupos iguais."
+      - texto: "Dica: MMC é sempre maior ou igual ao maior número; MDC é sempre menor ou igual ao menor número. Se a sua resposta fugir disso, trocou um pelo outro."
+
+  - titulo: "Divisibilidade e primos"
+    pontos:
+      - texto: "Por 2: termina em número par. Por 5: termina em 0 ou 5. Por 10: termina em 0."
+      - texto: "Por 3: a soma dos algarismos é divisível por 3. Exemplo: 123 (1 + 2 + 3 = 6)."
+      - texto: "Primo é o número maior que 1 que só se divide por 1 e por ele mesmo: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29..."
+      - texto: "O 1 não é primo. O 2 é o único primo par."
+
+flashcards:
+  - id: c01
+    frente: "Qual é a ordem das operações?"
+    verso: "Parênteses, potências, multiplicação e divisão (da esquerda para a direita), soma e subtração (da esquerda para a direita)."
+    base: "Ordem das operações"
+  - id: c02
+    frente: "Quanto é 5 + 3 × 4?"
+    verso: "17. Primeiro a multiplicação (3 × 4 = 12), depois a soma."
+    base: "Ordem das operações"
+  - id: c03
+    frente: "Negativo vezes negativo dá o quê?"
+    verso: "Positivo. Sinais iguais dão positivo; sinais diferentes dão negativo."
+    base: "Regra de sinais"
+  - id: c04
+    frente: "Quanto é 7 − (−2)?"
+    verso: "9. Menos na frente de negativo vira soma: 7 + 2."
+    base: "Regra de sinais"
+  - id: c05
+    frente: "Como somar frações com denominadores diferentes?"
+    verso: "Iguale os denominadores pelo MMC e some os numeradores. 1/2 + 1/3 = 3/6 + 2/6 = 5/6."
+    base: "Soma de frações"
+  - id: c06
+    frente: "Como dividir uma fração por outra?"
+    verso: "Repita a primeira e multiplique pelo inverso da segunda. 1/2 ÷ 1/4 = 1/2 × 4 = 2."
+    base: "Divisão de frações"
+  - id: c07
+    frente: "Como calcular 2/5 de 100?"
+    verso: "Divida pelo de baixo e multiplique pelo de cima: 100 ÷ 5 × 2 = 40."
+    base: "Fração de um número"
+  - id: c08
+    frente: "Quando usar MMC?"
+    verso: "Quando a pergunta é quando dois eventos que se repetem vão acontecer juntos de novo."
+    base: "MMC"
+  - id: c09
+    frente: "Quando usar MDC?"
+    verso: "Quando a pergunta é o maior número de grupos iguais (ou o maior tamanho igual) sem sobrar nada."
+    base: "MDC"
+  - id: c10
+    frente: "O que é número racional?"
+    verso: "Todo número que pode ser escrito como fração de inteiros: 1/2, −3, 0,25, 0,333..."
+    base: "Conjuntos numéricos"
+  - id: c11
+    frente: "O que é número irracional? Dê um exemplo."
+    verso: "Número que não pode ser escrito como fração; a parte decimal não acaba e não repete. Exemplos: √2 e π."
+    base: "Conjuntos numéricos"
+  - id: c12
+    frente: "√9 é irracional?"
+    verso: "Não. √9 = 3, que é natural, inteiro e racional. Só a raiz que não dá exata é irracional."
+    base: "Conjuntos numéricos"
+  - id: c13
+    frente: "Todo inteiro é racional?"
+    verso: "Sim. Todo inteiro pode ser escrito como fração com denominador 1: −3 = −3/1."
+    base: "Conjuntos numéricos"
+  - id: c14
+    frente: "Como saber se um número é divisível por 3?"
+    verso: "Some os algarismos. Se a soma for divisível por 3, o número também é. 123: 1 + 2 + 3 = 6."
+    base: "Divisibilidade"
+  - id: c15
+    frente: "O que é número primo?"
+    verso: "Número maior que 1 que só se divide por 1 e por ele mesmo: 2, 3, 5, 7, 11, 13..."
+    base: "Números primos"
+  - id: c16
+    frente: "O 1 é primo? E o 2?"
+    verso: "O 1 não é primo. O 2 é primo, e é o único primo par."
+    base: "Números primos"
+  - id: c17
+    frente: "Quanto valem 1/4, 3/4 e 1/8 em decimal?"
+    verso: "0,25; 0,75; 0,125."
+    base: "Fração e decimal"
+
+questoes:
+  - id: q01
+    enunciado: "Quanto vale 8 + 12 ÷ 4 × 3?"
+    alternativas: ["15", "9", "17", "24", "60"]
+    correta: C
+    base: "Ordem das operações: divisão e multiplicação antes da soma"
+    explicacao: "Primeiro a divisão e a multiplicação, da esquerda para a direita: 12 ÷ 4 = 3; 3 × 3 = 9. Depois a soma: 8 + 9 = 17."
+
+  - id: q02
+    enunciado: "Quanto vale (−6) × (−4) − 30 ÷ (−5)?"
+    alternativas: ["30", "18", "−30", "−18", "24"]
+    correta: A
+    base: "Regra de sinais e ordem das operações"
+    explicacao: "(−6) × (−4) = 24 (sinais iguais, positivo). 30 ÷ (−5) = −6 (sinais diferentes, negativo). Então 24 − (−6) = 24 + 6 = 30."
+
+  - id: q03
+    enunciado: "Quanto vale 2/3 + 3/4?"
+    alternativas: ["5/7", "5/12", "6/12", "9/8", "17/12"]
+    correta: E
+    base: "Soma de frações: igualar os denominadores"
+    explicacao: "O MMC de 3 e 4 é 12. 2/3 = 8/12 e 3/4 = 9/12. Somando: 17/12. Somar em cima e embaixo (5/7) é o erro mais comum."
+
+  - id: q04
+    enunciado: "Um concurso teve 250 inscritos para um cargo. Se 3/5 deles compareceram à prova, quantos compareceram?"
+    alternativas: ["100", "150", "125", "175", "200"]
+    correta: B
+    base: "Fração de um número"
+    explicacao: "250 ÷ 5 = 50 (um quinto). Três quintos: 3 × 50 = 150."
+
+  - id: q05
+    enunciado: "Quanto vale (3/4) ÷ (3/8)?"
+    alternativas: ["9/32", "1/2", "4", "2", "3/2"]
+    correta: D
+    base: "Divisão de frações: multiplicar pelo inverso"
+    explicacao: "Repita a primeira e multiplique pelo inverso da segunda: 3/4 × 8/3 = 24/12 = 2."
+
+  - id: q06
+    enunciado: "Duas linhas de ônibus saem juntas do terminal às 8h. Uma sai a cada 12 minutos e a outra a cada 18 minutos. Depois de quantos minutos elas voltam a sair juntas?"
+    alternativas: ["36", "6", "30", "72", "216"]
+    correta: A
+    base: "MMC: eventos que se repetem e coincidem"
+    explicacao: "Procura-se o menor múltiplo comum de 12 e 18. Múltiplos de 12: 12, 24, 36. Múltiplos de 18: 18, 36. O primeiro que aparece nos dois é 36 minutos."
+
+  - id: q07
+    enunciado: "Um agente tem 48 cones e 60 placas. Ele quer montar o maior número possível de kits iguais, usando tudo, sem sobrar nada. Quantos kits ele monta?"
+    alternativas: ["6", "4", "12", "24", "108"]
+    correta: C
+    base: "MDC: maior número de grupos iguais sem sobra"
+    explicacao: "Procura-se o maior divisor comum de 48 e 60, que é 12. Cada kit fica com 48 ÷ 12 = 4 cones e 60 ÷ 12 = 5 placas."
+
+  - id: q08
+    enunciado: "Qual dos números abaixo é irracional?"
+    alternativas: ["√9", "0,5", "−7", "2/3", "√2"]
+    correta: E
+    base: "Conjuntos numéricos: racionais e irracionais"
+    explicacao: "√2 = 1,41421... não acaba e não repete: não pode ser escrito como fração. Os outros são racionais: √9 = 3, 0,5 = 1/2, −7 = −7/1 e 2/3 já é fração."
+
+  - id: q09
+    enunciado: "Qual dos números abaixo é inteiro, mas não é natural?"
+    alternativas: ["12", "−3", "5", "1/2", "2,5"]
+    correta: B
+    base: "Conjuntos numéricos: naturais e inteiros"
+    explicacao: "Os naturais são os números de contar (não têm sinal negativo). O −3 é inteiro, mas não é natural. 12 e 5 são naturais; 1/2 e 2,5 nem inteiros são."
+
+  - id: q10
+    enunciado: "Coloque em ordem crescente (do menor para o maior): −2; 0,5; −1/2; 3/4."
+    alternativas:
+      - "−1/2; −2; 0,5; 3/4"
+      - "−2; −1/2; 3/4; 0,5"
+      - "0,5; 3/4; −1/2; −2"
+      - "−2; −1/2; 0,5; 3/4"
+      - "3/4; 0,5; −1/2; −2"
+    correta: D
+    base: "Comparação de números racionais"
+    explicacao: "Em decimal: −2; 0,5; −0,5; 0,75. Entre os negativos, o menor é o que está mais longe do zero: −2 vem antes de −0,5. Depois vêm 0,5 e 0,75."
+
+  - id: q11
+    enunciado: "Quanto vale 0,25 + 1/2 + 0,125?"
+    alternativas: ["0,75", "0,875", "0,425", "0,8", "1,125"]
+    correta: B
+    base: "Fração e decimal"
+    explicacao: "1/2 = 0,5. Somando: 0,25 + 0,5 = 0,75; 0,75 + 0,125 = 0,875."
+
+  - id: q12
+    enunciado: "Qual dos números abaixo é divisível por 3 e por 5 ao mesmo tempo?"
+    alternativas: ["125", "133", "140", "153", "135"]
+    correta: E
+    base: "Divisibilidade por 3 e por 5"
+    explicacao: "Para ser divisível por 5, termina em 0 ou 5: sobram 125, 140 e 135. Para ser divisível por 3, a soma dos algarismos tem de ser divisível por 3: 1 + 3 + 5 = 9. Só o 135 passa nos dois testes."
+
+  - id: q13
+    enunciado: "Qual dos números abaixo é primo?"
+    alternativas: ["21", "27", "29", "33", "39"]
+    correta: C
+    base: "Números primos"
+    explicacao: "29 só se divide por 1 e por 29. Os outros têm divisores: 21 = 3 × 7; 27 = 3 × 9; 33 = 3 × 11; 39 = 3 × 13."
+
+  - id: q14
+    enunciado: "Quanto vale 2³ × 5 − 3²?"
+    alternativas: ["31", "21", "91", "1", "49"]
+    correta: A
+    base: "Ordem das operações: potências primeiro"
+    explicacao: "Primeiro as potências: 2³ = 8 e 3² = 9. Depois a multiplicação: 8 × 5 = 40. Por último a subtração: 40 − 9 = 31."
+
+  - id: q15
+    enunciado: "Um servidor gasta 1/4 do salário com aluguel e 1/3 com alimentação. Que fração do salário sobra?"
+    alternativas: ["7/12", "2/7", "5/7", "5/12", "1/12"]
+    correta: D
+    base: "Soma e subtração de frações"
+    explicacao: "1/4 + 1/3 = 3/12 + 4/12 = 7/12 (gasto). Sobra 12/12 − 7/12 = 5/12."
+
+  - id: q16
+    enunciado: "Uma pessoa compra 3 cadernos de R$ 7,50 cada um e paga com uma nota de R$ 50,00. Quanto recebe de troco?"
+    alternativas: ["R$ 22,50", "R$ 42,50", "R$ 25,00", "R$ 28,50", "R$ 27,50"]
+    correta: E
+    base: "Operações com decimais"
+    explicacao: "3 × 7,50 = 22,50 (total da compra). Troco: 50,00 − 22,50 = R$ 27,50."

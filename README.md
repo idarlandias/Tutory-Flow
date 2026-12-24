@@ -126,6 +126,9 @@ A identidade visual mora em dois lugares, e so neles:
 - **`style.css`**: o `@font-face`, os gradientes dos cartoes de destaque, o anel
   do dia e o tema claro, que continua sendo um remapeamento das classes escuras
   (`tests/test_tema.py` cobra que toda cor nova tenha par no claro).
+  No claro, os acentos (azul, verde, ambar, vermelho) mantem o matiz e descem para o tom
+  700/800, o cinza de legenda e mais escuro e botao de cor cheia tem sempre texto branco:
+  todo texto passa de 4.5:1 (o mesmo teste faz a conta do contraste).
 
 A fonte vai junto com o app, em `app/static/fonts/` (arquivo unico, variavel,
 27 KB; licenca SIL OFL no mesmo diretorio). Nada e pedido a servidor de fonte de
@@ -426,11 +429,15 @@ arquivo e refazem o gabarito:
   e a certa e remontada pela regra do Manual;
 - ortografia e acentuacao: a palavra do gabarito tem de ser exemplo dado pelo proprio
   Acordo, e a grafia das alternativas erradas nao pode existir nele;
-- logica: tabela-verdade; problemas, regra de tres e porcentagem: a conta e refeita e so a
-  alternativa do gabarito fecha (as contas usadas no resumo tambem);
+- logica: tabela-verdade; problemas, regra de tres, porcentagem, conjuntos numericos e
+  estatistica: a conta e refeita e so a alternativa do gabarito fecha (as contas usadas no
+  resumo tambem);
+- concordancia e regencia: a forma que o Manual manda usar e procurada nas cinco
+  alternativas e so pode aparecer na do gabarito; as questoes sobre o que o Manual admite
+  (duas formas certas) ficam so com a citacao conferida;
 - interpretacao: a base de cada questao existe no texto de apoio.
 
-Assuntos com conteudo hoje (9 dos 131 da trilha):
+Assuntos com conteudo hoje (13 dos 131 da trilha):
 
 | Assunto | Fonte | Cartoes | Questoes |
 |---|---|---|---|
@@ -440,13 +447,22 @@ Assuntos com conteudo hoje (9 dos 131 da trilha):
 | Portugues: interpretacao de textos | textos escritos para o app | 14 | 15 |
 | Portugues: ortografia, acentuacao e crase | Acordo Ortografico (Decreto 6.583/2008), Planalto | 20 | 20 |
 | Portugues: pontuacao | Manual de Redacao da Presidencia da Republica, 3a ed. (2018), gov.br | 19 | 16 |
+| Portugues: concordancia nominal e verbal | Manual de Redacao da Presidencia, item 11.7 | 20 | 17 |
+| Portugues: regencia de nomes e verbos | Manual de Redacao da Presidencia, item 11.8 | 19 | 17 |
 | Logica: nocoes de logica | definicoes usuais, provadas nos testes | 14 | 16 |
 | Logica: resolucao de problemas | aritmetica, conta refeita nos testes | 15 | 16 |
 | Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
+| Logica: conjuntos numericos e operacoes fundamentais | aritmetica, conta refeita nos testes | 17 | 16 |
+| Logica: fundamentos de estatistica | aritmetica, conta refeita nos testes | 15 | 16 |
 
 Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
 praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas
 questoes nao tem prova automatica, so a citacao conferida.
+
+Concordancia e regencia: so os casos e os verbos que o Manual traz (itens 11.7 e 11.8). Casos
+de gramatica que ele nao trata ("e proibido", "meio", "bastante"; verbos como chegar, esquecer,
+pagar) nao entram, porque nao ha fonte oficial para citar. Classes de palavras e colocacao
+pronominal vem antes na trilha, mas o Manual nao cobre: ficam sem conteudo ate haver fonte.
 
 Pontuacao: a fonte e o Manual de Redacao da Presidencia (itens 10.1, 10.4, 10.5 e 11.9). Ele
 nao detalha todos os casos de virgula da gramatica (virgula antes de "e", oracoes deslocadas)

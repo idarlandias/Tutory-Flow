@@ -1,0 +1,241 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Conta nao tem artigo de lei: a `base` de cada questao e a regra usada, e o
+# gabarito e refeito por conta em tests/test_conteudo.py (so a alternativa do
+# gabarito fecha com o enunciado). Problemas escritos para este app.
+chave: logica-fundamentos-de-estatistica
+assunto: "Fundamentos de estatistica"
+rotulo: "Lógica"
+fonte:
+  nome: "Estatística básica: média, mediana, moda, amplitude e frequência. Gabarito refeito por conta nos testes do app."
+  url: ""
+  conferido_em: "2026-12-24"
+aviso: >
+  Aqui estão média, média ponderada, mediana, moda, amplitude e frequência.
+  Variância, desvio padrão e leitura de gráficos não estão neste resumo.
+
+resumo:
+  - titulo: "Média"
+    pontos:
+      - texto: "Some tudo e divida pela quantidade. Notas 6, 7 e 8: (6 + 7 + 8) ÷ 3 = 7."
+      - texto: "O caminho de volta cai muito em prova: soma = média × quantidade. Se a média de 4 notas é 7, a soma é 28."
+      - texto: "Para achar a nota que falta: calcule a soma que a média exige e tire as notas que você já tem."
+      - texto: "Se todos os valores aumentam 2, a média aumenta 2."
+
+  - titulo: "Média ponderada (com pesos)"
+    pontos:
+      - texto: "Multiplique cada valor pelo seu peso, some, e divida pela soma dos pesos."
+      - texto: "Exemplo: nota 6 com peso 1 e nota 9 com peso 2: (6 × 1 + 9 × 2) ÷ (1 + 2) = 24 ÷ 3 = 8."
+      - texto: "É a conta da sua prova: Específicos tem peso 2, as outras disciplinas têm peso 1."
+      - texto: "Valor que se repete funciona como peso: 2 pessoas com 30 acertos e 3 com 40: (2 × 30 + 3 × 40) ÷ 5 = 36."
+
+  - titulo: "Mediana"
+    pontos:
+      - texto: "É o valor do meio, depois de pôr os dados em ordem. Nunca calcule sem ordenar."
+      - texto: "Quantidade ímpar: é o do meio. 1, 3, 5, 7, 9: mediana 5."
+      - texto: "Quantidade par: é a média dos dois do meio. 4, 6, 8, 10: (6 + 8) ÷ 2 = 7."
+
+  - titulo: "Moda e amplitude"
+    pontos:
+      - texto: "Moda é o valor que mais aparece. Em 2, 3, 3, 5, 7, 3, 5 a moda é 3."
+      - texto: "Pode haver mais de uma moda, ou nenhuma (quando nenhum valor se repete)."
+      - texto: "Amplitude é o maior menos o menor. Em 4, 7, 12, 15, 19: 19 − 4 = 15."
+
+  - titulo: "Média ou mediana?"
+    pontos:
+      - texto: "Um valor muito alto ou muito baixo puxa a média, mas quase não mexe na mediana."
+      - texto: "Salários de 2, 2, 2, 3 e 21 mil: a média é 6 mil, a mediana é 2 mil. A mediana mostra melhor o salário típico."
+
+  - titulo: "Frequência"
+    pontos:
+      - texto: "Frequência absoluta é quantas vezes o valor aparece. Frequência relativa é essa quantidade dividida pelo total, em geral em porcentagem."
+      - texto: "Exemplo: de 40 candidatos, 10 faltaram. Frequência relativa das faltas: 10 ÷ 40 = 25%."
+
+flashcards:
+  - id: c01
+    frente: "Como calcular a média?"
+    verso: "Some todos os valores e divida pela quantidade."
+    base: "Média aritmética"
+  - id: c02
+    frente: "A média de 4 notas é 7. Qual é a soma das notas?"
+    verso: "28. Soma = média × quantidade."
+    base: "Média aritmética"
+  - id: c03
+    frente: "Como achar a nota que falta quando se sabe a média?"
+    verso: "Calcule a soma que a média exige (média × quantidade) e subtraia as notas conhecidas."
+    base: "Média aritmética"
+  - id: c04
+    frente: "Como calcular a média ponderada?"
+    verso: "Multiplique cada valor pelo peso, some, e divida pela soma dos pesos."
+    base: "Média ponderada"
+  - id: c05
+    frente: "Nota 6 com peso 1 e nota 9 com peso 2. Qual é a média ponderada?"
+    verso: "8. (6 × 1 + 9 × 2) ÷ 3 = 24 ÷ 3."
+    base: "Média ponderada"
+  - id: c06
+    frente: "O que é a mediana?"
+    verso: "O valor do meio, depois de pôr os dados em ordem."
+    base: "Mediana"
+  - id: c07
+    frente: "Como achar a mediana com quantidade par de valores?"
+    verso: "Ordene e faça a média dos dois valores do meio. 4, 6, 8, 10: (6 + 8) ÷ 2 = 7."
+    base: "Mediana"
+  - id: c08
+    frente: "Qual é o primeiro passo para achar a mediana?"
+    verso: "Pôr os valores em ordem. Sem ordenar, a resposta sai errada."
+    base: "Mediana"
+  - id: c09
+    frente: "O que é a moda?"
+    verso: "O valor que mais aparece. Pode haver mais de uma, ou nenhuma."
+    base: "Moda"
+  - id: c10
+    frente: "O que é a amplitude?"
+    verso: "O maior valor menos o menor."
+    base: "Amplitude"
+  - id: c11
+    frente: "Qual medida é mais puxada por um valor muito alto: média ou mediana?"
+    verso: "A média. A mediana quase não muda."
+    base: "Média e mediana"
+  - id: c12
+    frente: "Se todas as notas sobem 2 pontos, o que acontece com a média?"
+    verso: "Sobe 2 pontos."
+    base: "Média aritmética"
+  - id: c13
+    frente: "O que é frequência relativa?"
+    verso: "A quantidade de vezes que o valor aparece dividida pelo total, em geral em porcentagem."
+    base: "Frequência"
+  - id: c14
+    frente: "De 40 candidatos, 10 faltaram. Qual é a frequência relativa das faltas?"
+    verso: "25%. 10 ÷ 40 = 0,25."
+    base: "Frequência"
+  - id: c15
+    frente: "2 pessoas acertaram 30 questões e 3 acertaram 40. Qual é a média?"
+    verso: "36. (2 × 30 + 3 × 40) ÷ 5 = 180 ÷ 5."
+    base: "Média com valores repetidos"
+
+questoes:
+  - id: q01
+    enunciado: "As notas de um candidato em cinco simulados foram 6, 8, 7, 9 e 10. Qual é a média?"
+    alternativas: ["7", "7,5", "8", "8,5", "9"]
+    correta: C
+    base: "Média aritmética"
+    explicacao: "Soma: 6 + 8 + 7 + 9 + 10 = 40. Média: 40 ÷ 5 = 8."
+
+  - id: q02
+    enunciado: "Qual é a mediana dos valores 3, 9, 5, 7 e 1?"
+    alternativas: ["5", "3", "7", "9", "1"]
+    correta: A
+    base: "Mediana com quantidade ímpar de valores"
+    explicacao: "Em ordem: 1, 3, 5, 7, 9. O valor do meio é 5. Quem não ordena responde 5 por sorte aqui, mas erra em outras questões: ordene sempre."
+
+  - id: q03
+    enunciado: "Qual é a mediana dos valores 4, 8, 6 e 10?"
+    alternativas: ["6", "8", "6,5", "7,5", "7"]
+    correta: E
+    base: "Mediana com quantidade par de valores"
+    explicacao: "Em ordem: 4, 6, 8, 10. São quatro valores: a mediana é a média dos dois do meio: (6 + 8) ÷ 2 = 7."
+
+  - id: q04
+    enunciado: "Em uma semana, um agente registrou por dia: 2, 3, 3, 5, 7, 3 e 5 infrações. Qual é a moda?"
+    alternativas: ["2", "3", "4", "5", "7"]
+    correta: B
+    base: "Moda"
+    explicacao: "A moda é o valor que mais aparece. O 3 aparece três vezes; o 5, duas; os outros, uma vez."
+
+  - id: q05
+    enunciado: "As idades de cinco candidatos são 12, 7, 19, 4 e 15 anos. Qual é a amplitude?"
+    alternativas: ["11", "12", "8", "15", "19"]
+    correta: D
+    base: "Amplitude: maior menos menor"
+    explicacao: "Maior valor: 19. Menor valor: 4. Amplitude: 19 − 4 = 15."
+
+  - id: q06
+    enunciado: "Em uma prova, Português tem peso 1 e Conhecimentos Específicos tem peso 2. Um candidato tirou 6 em Português e 9 em Específicos. Qual é a média ponderada?"
+    alternativas: ["7", "7,5", "8", "8,5", "9"]
+    correta: C
+    base: "Média ponderada"
+    explicacao: "(6 × 1 + 9 × 2) ÷ (1 + 2) = (6 + 18) ÷ 3 = 24 ÷ 3 = 8. A média simples seria 7,5: o peso 2 puxa a média para a nota de Específicos."
+
+  - id: q07
+    enunciado: "Para ser aprovado, um aluno precisa de média 7 em quatro provas. Nas três primeiras tirou 6, 8 e 5. Quanto precisa tirar na quarta?"
+    alternativas: ["9", "7", "8", "10", "6"]
+    correta: A
+    base: "Média: soma = média × quantidade"
+    explicacao: "A média 7 em quatro provas exige soma 7 × 4 = 28. Ele já tem 6 + 8 + 5 = 19. Falta 28 − 19 = 9."
+
+  - id: q08
+    enunciado: "A média de cinco números é 12. Qual é a soma desses números?"
+    alternativas: ["17", "24", "50", "120", "60"]
+    correta: E
+    base: "Média: soma = média × quantidade"
+    explicacao: "Soma = média × quantidade = 12 × 5 = 60."
+
+  - id: q09
+    enunciado: "Multas aplicadas em uma avenida, de segunda a sexta: 4, 6, 5, 9 e 6. Qual é a média de multas por dia?"
+    alternativas: ["5", "6", "6,5", "7", "30"]
+    correta: B
+    base: "Média aritmética"
+    explicacao: "Soma: 4 + 6 + 5 + 9 + 6 = 30. Média: 30 ÷ 5 = 6 multas por dia."
+
+  - id: q10
+    enunciado: "Multas aplicadas em uma avenida, de segunda a sexta: 4, 6, 5, 9 e 6. O dia com mais multas representa que porcentagem do total da semana?"
+    alternativas: ["9%", "20%", "25%", "30%", "45%"]
+    correta: D
+    base: "Frequência relativa"
+    explicacao: "Total da semana: 30 multas. O dia com mais multas teve 9. Frequência relativa: 9 ÷ 30 = 0,30 = 30%."
+
+  - id: q11
+    enunciado: "De 40 candidatos inscritos, 10 faltaram à prova. Qual é a frequência relativa das faltas?"
+    alternativas: ["10%", "40%", "25%", "30%", "4%"]
+    correta: C
+    base: "Frequência relativa"
+    explicacao: "Frequência relativa = quantidade ÷ total = 10 ÷ 40 = 0,25 = 25%."
+
+  - id: q12
+    enunciado: "As notas de uma turma foram 4, 6 e 8. A banca anulou uma questão e todos ganharam 2 pontos. O que acontece com a média da turma?"
+    alternativas:
+      - "Sobe de 6 para 8."
+      - "Sobe de 6 para 12."
+      - "Continua 6."
+      - "Sobe de 6 para 7."
+      - "Sobe de 6 para 6,5."
+    correta: A
+    base: "Média: somar o mesmo valor a todos"
+    explicacao: "Antes: (4 + 6 + 8) ÷ 3 = 6. Depois: (6 + 8 + 10) ÷ 3 = 8. Quando todos os valores sobem 2, a média sobe 2."
+
+  - id: q13
+    enunciado: "Os salários de cinco servidores, em mil reais, são 2, 2, 2, 3 e 21. A média e a mediana são, nessa ordem:"
+    alternativas:
+      - "2 e 6"
+      - "6 e 3"
+      - "3 e 2"
+      - "21 e 2"
+      - "6 e 2"
+    correta: E
+    base: "Média e mediana com valor extremo"
+    explicacao: "Média: (2 + 2 + 2 + 3 + 21) ÷ 5 = 30 ÷ 5 = 6. Mediana: em ordem (2, 2, 2, 3, 21), o valor do meio é 2. O salário de 21 puxa a média para cima, mas não muda a mediana."
+
+  - id: q14
+    enunciado: "Uma equipe de 4 guardas tem média de idade de 30 anos. Entra um novo guarda, de 40 anos. Qual passa a ser a média de idade da equipe?"
+    alternativas: ["35", "32", "31", "34", "33"]
+    correta: B
+    base: "Média: soma = média × quantidade"
+    explicacao: "Soma das idades antes: 30 × 4 = 120. Com o novo guarda: 120 + 40 = 160. Nova média: 160 ÷ 5 = 32."
+
+  - id: q15
+    enunciado: "Em um simulado, 2 candidatos acertaram 30 questões e 3 candidatos acertaram 40 questões. Qual é a média de acertos?"
+    alternativas: ["35", "34", "38", "36", "37"]
+    correta: D
+    base: "Média com valores repetidos (média ponderada)"
+    explicacao: "(2 × 30 + 3 × 40) ÷ (2 + 3) = (60 + 120) ÷ 5 = 180 ÷ 5 = 36. Fazer só (30 + 40) ÷ 2 = 35 ignora que há mais gente com 40."
+
+  - id: q16
+    enunciado: "As notas de quatro candidatos foram 5, 5, 5 e 5. Sobre média, mediana e moda, é correto dizer que:"
+    alternativas:
+      - "a média é 5, mas não existe moda."
+      - "a média é 20 e a mediana é 5."
+      - "as três são iguais a 5."
+      - "a mediana é 10 e a moda é 5."
+      - "a média é 5 e a mediana é 2,5."
+    correta: C
+    base: "Média, mediana e moda"
+    explicacao: "Média: 20 ÷ 4 = 5. Mediana: média dos dois valores do meio, (5 + 5) ÷ 2 = 5. Moda: o valor que mais aparece, 5. As três medidas coincidem."
