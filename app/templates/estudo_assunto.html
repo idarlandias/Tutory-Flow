@@ -1,13 +1,13 @@
 {% extends "base.html" %}
-{% block titulo %}{{ conteudo.rotulo }} · Resumo · Tutory-Flow{% endblock %}
+{% block titulo %}{{ conteudo.rotulo|pt }} · Resumo · Tutory-Flow{% endblock %}
 {% block largura %}max-w-3xl{% endblock %}
 {% from "partials/icones.html" import icone %}
 
 {% block conteudo %}
 <p class="mb-2 text-xs text-slate-500"><a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a></p>
 <div class="mb-4">
-  <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ conteudo.rotulo }}</span>
-  <h1 class="mt-1.5 text-xl font-semibold leading-snug">{{ conteudo.assunto }}</h1>
+  <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ conteudo.rotulo|pt }}</span>
+  <h1 class="mt-1.5 text-xl font-semibold leading-snug">{{ conteudo.assunto|pt }}</h1>
 </div>
 
 {# ---------- os tres passos: ler, fixar, provar ---------- #}
@@ -31,7 +31,7 @@
       <p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">3 &middot; Provar</p>
       <p class="mt-1 text-sm font-semibold">Mini-simulado</p>
       <p class="text-[11px] {{ 'text-emerald-400' if passou else ('text-amber-400' if prova else 'text-slate-400') }}">
-        {% if em_aberto %}continuar{% elif prova %}{{ prova.acertos }}/{{ prova.total }} &middot; {{ 'passou' if passou else 'refazer' }}{% else %}10 questoes{% endif %}
+        {% if em_aberto %}continuar{% elif prova %}{{ prova.acertos }}/{{ prova.total }} &middot; {{ 'passou' if passou else 'refazer' }}{% else %}10 questões{% endif %}
       </p>
     </button>
   </form>
@@ -39,7 +39,7 @@
 
 {% if conteudo.aviso %}
 <p class="mb-4 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-slate-200">
-  <span class="font-semibold text-amber-400">&#9888; Atencao:</span> {{ conteudo.aviso }}
+  <span class="font-semibold text-amber-400">&#9888; Atenção:</span> {{ conteudo.aviso }}
 </p>
 {% endif %}
 
@@ -49,7 +49,7 @@
   <section class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
     <h2 class="flex items-center gap-2 font-semibold leading-snug">
       <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">{{ loop.index }}</span>
-      {{ secao.titulo }}
+      {{ secao.titulo|pt }}
     </h2>
     <ul class="mt-3 space-y-2.5">
       {% for ponto in secao.pontos %}

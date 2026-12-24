@@ -143,7 +143,7 @@ def comparativo(db: Session, preferido: Edital | None = None) -> dict | None:
     grupos: dict[str, dict] = {
         "comum": {
             "chave": "comum",
-            "titulo": "Comum as bancas",
+            "titulo": "Comum às bancas",
             "resumo": "Estuda uma vez, vale em mais de uma prova.",
             "cor": "#10b981",
         }
@@ -154,7 +154,7 @@ def comparativo(db: Session, preferido: Edital | None = None) -> dict | None:
             banca,
             {
                 "chave": banca,
-                "titulo": f"So {banca}",
+                "titulo": f"Só {banca}",
                 "resumo": "",
                 "cor": ficha.cor,
             },
@@ -202,7 +202,7 @@ def comparativo(db: Session, preferido: Edital | None = None) -> dict | None:
                 for f in por_sigla.values()
                 if (f.edital.banca or f.apelido) == grupo["chave"]
             ]
-            grupo["resumo"] = "Cai so em: " + ", ".join(provas) + "."
+            grupo["resumo"] = "Cai só em: " + ", ".join(provas) + "."
     return {
         "edital": trilha,
         "grupos": lista,

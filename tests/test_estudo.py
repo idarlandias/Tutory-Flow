@@ -370,7 +370,7 @@ def test_flashcard_pelo_navegador_com_e_sem_htmx(cliente, ctb):
         assert db.query(CartaoEstudo).count() == 2
     # o que errou hoje aparece na revisao do dia e no aviso da tela Estudo
     assert ctb.cartoes[1].frente in cliente.get("/estudo/revisar").text
-    assert "1 cartao vence hoje" in cliente.get("/estudo").text
+    assert "1 cartão vence hoje" in cliente.get("/estudo").text
 
 
 def test_mini_simulado_completo_ate_dominar_na_trilha(cliente, ctb):
@@ -396,8 +396,8 @@ def test_mini_simulado_completo_ate_dominar_na_trilha(cliente, ctb):
     assert r.headers["location"] == destino
 
     tela = cliente.get(destino)
-    assert tela.status_code == 200 and "Questao 1 de 10" in tela.text
-    assert "Gabarito comentado" not in tela.text, "gabarito so depois da entrega"
+    assert tela.status_code == 200 and "Questão 1 de 10" in tela.text
+    assert "Gabarito comentado" not in tela.text, "gabarito só depois da entrega"
 
     with SessionLocal() as db:
         prova = db.get(ProvaEstudo, prova_id)
@@ -487,7 +487,7 @@ def test_hoje_e_cartao_da_meta_levam_ao_estudo(cliente, ctb):
         dia, chave = meta.data, acervo.por_assunto(meta.assunto.nome).chave
     html = cliente.get(f"/?dia={dia}").text
     assert f'href="/estudo/{chave}"' in html
-    assert 'href="/estudo/revisar"' in html, "o cartao errado no teste de flashcards vence hoje"
+    assert 'href="/estudo/revisar"' in html, "o cartão errado no teste de flashcards vence hoje"
 
     # meta de exercicio pendente de um assunto com conteudo: o cartao abre o
     # mini ja ligado a meta, para o resultado poder conclui-la

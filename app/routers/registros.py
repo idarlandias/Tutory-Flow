@@ -79,9 +79,9 @@ async def criar_avulso(request: Request, db: Session = Depends(get_db)):
     minutos = int(form.get("minutos") or 0)
 
     if total <= 0:
-        raise HTTPException(400, "Informe quantas questoes foram resolvidas")
+        raise HTTPException(400, "Informe quantas questões foram resolvidas")
     if acertos > total:
-        raise HTTPException(400, "Acertos nao podem superar o total de questoes")
+        raise HTTPException(400, "Acertos não podem superar o total de questões")
     if not db.get(Disciplina, disciplina_id):
         raise HTTPException(400, "Disciplina invalida")
 
@@ -135,7 +135,7 @@ async def criar_simulado(request: Request, db: Session = Depends(get_db)):
         acertos = int(form.get(f"acertos_{disc.id}") or 0)
         if acertos > total:
             raise HTTPException(
-                400, f"{disc.nome}: acertos nao podem superar o total de questoes"
+                400, f"{disc.nome}: acertos não podem superar o total de questões"
             )
         registro.itens.append(
             RegistroItem(
@@ -156,7 +156,7 @@ async def criar_simulado(request: Request, db: Session = Depends(get_db)):
 def excluir(registro_id: int, db: Session = Depends(get_db)):
     registro = db.get(Registro, registro_id)
     if not registro:
-        raise HTTPException(404, "Registro nao encontrado")
+        raise HTTPException(404, "Registro não encontrado")
     db.delete(registro)
     db.commit()
     return RedirectResponse("/simulados", status_code=303)

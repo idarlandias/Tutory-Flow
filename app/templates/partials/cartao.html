@@ -5,7 +5,7 @@
 <div id="cartao-da-vez">
   {% if cartao %}
   <p class="mb-2 text-xs text-slate-400">
-    {{ faltam }} {{ 'cartao' if faltam == 1 else 'cartoes' }} nesta rodada
+    {{ faltam }} {{ 'cartão' if faltam == 1 else 'cartões' }} nesta rodada
   </p>
   <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60">
     <div class="p-5">
@@ -22,7 +22,7 @@
         <p class="mt-2 text-lg leading-snug">{{ cartao.verso }}</p>
         <p class="mt-2 text-xs text-slate-400">{{ cartao.base }}</p>
 
-        <p class="mt-5 text-xs text-slate-400">Voce sabia a resposta antes de abrir?</p>
+        <p class="mt-5 text-xs text-slate-400">Você sabia a resposta antes de abrir?</p>
         <form method="post" action="/estudo/cartoes/responder"
               hx-post="/estudo/cartoes/responder" hx-target="#cartao-da-vez" hx-swap="outerHTML"
               class="mt-2 grid grid-cols-3 gap-2">
@@ -34,7 +34,7 @@
           </button>
           <button name="resultado" value="dificil"
                   class="rounded-xl border border-amber-500/60 bg-amber-500/10 px-2 py-3 text-sm font-semibold text-amber-400 hover:bg-amber-500/20">
-            Dificil<span class="block text-[10px] font-normal text-slate-400">volta logo</span>
+            Difícil<span class="block text-[10px] font-normal text-slate-400">volta logo</span>
           </button>
           <button name="resultado" value="acertei"
                   class="rounded-xl border border-emerald-500/60 bg-emerald-500/10 px-2 py-3 text-sm font-semibold text-emerald-400 hover:bg-emerald-500/20">
@@ -47,8 +47,8 @@
   {% else %}
   <section class="cartao-feito brilho relative overflow-hidden rounded-2xl p-5 text-white">
     <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">Rodada fechada</p>
-    <h2 class="mt-2 text-xl font-bold leading-snug">{{ icone('certo', 'h-6 w-6') }} Nenhum cartao para agora.</h2>
-    <p class="mt-1.5 text-sm text-white/90">Cada cartao volta sozinho no dia certo: 1, 3, 7, 14 e 30 dias depois de cada acerto.</p>
+    <h2 class="mt-2 text-xl font-bold leading-snug">{{ icone('certo', 'h-6 w-6') }} Nenhum cartão para agora.</h2>
+    <p class="mt-1.5 text-sm text-white/90">Cada cartão volta sozinho no dia certo: 1, 3, 7, 14 e 30 dias depois de cada acerto.</p>
     <div class="mt-4 flex flex-wrap gap-2">
       {% if escopo != 'todos' %}
       <form method="post" action="/estudo/{{ escopo }}/mini">

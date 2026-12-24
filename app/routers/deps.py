@@ -12,13 +12,23 @@ from app.models import Meta, Plano, StatusMeta
 
 templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
 
-DIAS_PT = ["Segunda", "Terca", "Quarta", "Quinta", "Sexta", "Sabado", "Domingo"]
+DIAS_PT = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
 ROTULO_TIPO = {
     "teoria": "Teoria",
-    "exercicio": "Exercicio",
-    "revisao": "Revisao",
+    "exercicio": "Exercício",
+    "revisao": "Revisão",
     "lei_seca": "Lei seca",
 }
+
+
+def _pt(texto):
+    """Acento so na tela: o banco guarda os nomes sem acento (ver acentos.py)."""
+    from markupsafe import Markup
+
+    from app.services.acentos import acentuar
+
+    pronto = acentuar(texto)
+    return Markup(pronto) if isinstance(texto, Markup) else pronto
 
 
 def _fmt_hm(minutos: int | None) -> str:
@@ -64,6 +74,7 @@ templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm
 templates.env.filters["brl"] = _brl
 templates.env.filters["pct"] = _pct
+templates.env.filters["pt"] = _pt
 templates.env.globals["DIAS_PT"] = DIAS_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
 templates.env.globals["timedelta"] = timedelta

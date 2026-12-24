@@ -95,7 +95,7 @@ def _ritmo(plano: Plano, feitos: int, restantes: int, hoje: date) -> dict:
             "confiavel": False,
             "dias_corridos": max(dias, 0),
             "dias_ate_prova": dias_ate_prova,
-            "motivo": "menos de 7 dias de historico" if dias < 7 else "nada concluido ainda",
+            "motivo": "menos de 7 dias de histórico" if dias < 7 else "nada concluído ainda",
         }
 
     por_dia = feitos / dias

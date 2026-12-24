@@ -31,7 +31,7 @@
       </button>
     </div>
   </div>
-  <p class="mt-0.5 truncate text-sm text-slate-400">{{ plano.edital.nome }}</p>
+  <p class="mt-0.5 truncate text-sm text-slate-400">{{ plano.edital.nome|pt }}</p>
 </div>
 
 {# A contagem das provas mora dentro do cartao do anel (partials/agora.html). #}
@@ -53,24 +53,24 @@
 
 {% if criado %}
 <div class="mb-4 rounded-lg border border-emerald-700 bg-emerald-900/20 p-3 text-sm text-emerald-300">
-  <strong>Plano criado: {{ plano.nome }}.</strong>
+  <strong>Plano criado: {{ plano.nome|pt }}.</strong>
   {{ criado.metas }} metas geradas
   {% if criado.inicio and criado.fim %}
   de {{ criado.inicio.strftime('%d/%m/%Y') }} a {{ criado.fim.strftime('%d/%m/%Y') }}
   {% endif %}.
   {% if criado.sobra %}
   <span class="text-amber-400">
-    {{ criado.sobra }} blocos nao couberam no prazo — reduza o escopo ou aumente as horas.
+    {{ criado.sobra }} blocos não couberam no prazo — reduza o escopo ou aumente as horas.
   </span>
   {% endif %}
   {% if criado.herdadas %}
   <span class="block mt-1">
-    {{ criado.herdadas }} metas ja concluidas vieram do plano anterior — o que voce
-    estudou nao voltou para a fila.
+    {{ criado.herdadas }} metas já concluídas vieram do plano anterior — o que você
+    estudou não voltou para a fila.
     {% if criado.sem_par %}
     <span class="text-amber-400">
-      {{ criado.sem_par }} assuntos estudados nao existem neste edital com o mesmo nome e
-      ficaram guardados so no plano antigo.
+      {{ criado.sem_par }} assuntos estudados não existem neste edital com o mesmo nome e
+      ficaram guardados só no plano antigo.
     </span>
     {% endif %}
   </span>
@@ -81,13 +81,13 @@
 
 {% if plano.edital.data_prova is none %}
 <div class="mb-4 rounded-lg border border-slate-700 bg-slate-900/60 p-3 text-sm text-slate-300">
-  Este edital ainda nao tem data de prova — o plano foi montado num horizonte de 180 dias.
+  Este edital ainda não tem data de prova — o plano foi montado num horizonte de 180 dias.
   Quando o edital sair, preencha <code>data_prova</code> no YAML em <code>seeds/</code>
   e gere o plano de novo.
 </div>
 {% elif dias_para_prova is not none and dias_para_prova < 0 %}
 <div class="mb-4 rounded-lg border border-amber-700 bg-amber-900/20 p-3 text-sm text-amber-300">
-  A data de prova deste edital ({{ plano.edital.data_prova.strftime('%d/%m/%Y') }}) ja passou —
+  A data de prova deste edital ({{ plano.edital.data_prova.strftime('%d/%m/%Y') }}) já passou —
   o plano foi montado num horizonte de 180 dias.
 </div>
 {% endif %}
@@ -122,7 +122,7 @@
       <div class="mb-2 flex items-baseline justify-between">
         <h2 class="text-base font-extrabold tracking-tight">Metas do dia</h2>
         <span class="text-xs font-bold text-slate-400">
-          {{ metas | selectattr('status.value', 'equalto', 'concluida') | list | length }}/{{ metas | length }} concluidas
+          {{ metas | selectattr('status.value', 'equalto', 'concluida') | list | length }}/{{ metas | length }} concluídas
         </span>
       </div>
 
@@ -144,7 +144,7 @@
        cresce ate caber o nome mais comprido de disciplina e a tela vaza #}
     <section class="min-w-0 rounded-2xl border border-slate-800 bg-slate-900 p-4">
       <div class="flex items-baseline justify-between gap-2">
-        <h2 class="text-base font-extrabold tracking-tight">Onde voce esta na trilha</h2>
+        <h2 class="text-base font-extrabold tracking-tight">Onde você está na trilha</h2>
         <a href="/trilha" class="inline-flex shrink-0 items-center text-[13px] font-bold text-sky-400 hover:underline">
           Abrir {{ icone('seta', 'h-4 w-4') }}
         </a>
@@ -154,14 +154,14 @@
         <li>
           <div class="flex items-center gap-2 text-[13px]">
             <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
-            <span class="truncate {{ 'font-bold' if d.atual else 'font-semibold text-slate-300' }}">{{ d.nome }}</span>
+            <span class="truncate {{ 'font-bold' if d.atual else 'font-semibold text-slate-300' }}">{{ d.nome|pt }}</span>
             {% if d.atual %}
-            <span class="shrink-0 rounded-full bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-bold text-sky-400">voce esta aqui</span>
+            <span class="shrink-0 rounded-full bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-bold text-sky-400">você está aqui</span>
             {% endif %}
             <span class="ml-auto shrink-0 text-xs font-bold text-slate-400">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
           </div>
           <div class="mt-1.5 h-2 w-full overflow-hidden rounded-full bg-slate-800"
-               title="{{ d.nome }}: teoria concluida em {{ d.assuntos_feitos }} de {{ d.assuntos_total }} assuntos">
+               title="{{ d.nome|pt }}: teoria concluída em {{ d.assuntos_feitos }} de {{ d.assuntos_total }} assuntos">
             {# barra azul (quantidade); a cor da disciplina fica so na bolinha #}
             <div class="h-full rounded-full bg-sky-500" style="width: {{ (d.cobertura * 100) | round }}%"></div>
           </div>
@@ -199,12 +199,12 @@
       <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-400">
         <li class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-sm bg-sky-500"></span>feito</li>
         <li class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-sm bg-slate-700"></span>planejado</li>
-        <li class="flex items-center gap-1.5"><span class="text-rose-400">&#9888;</span>metas que ficaram para tras</li>
+        <li class="flex items-center gap-1.5"><span class="text-rose-400">&#9888;</span>metas que ficaram para trás</li>
       </ul>
     </section>
 
     <section class="rounded-2xl border border-slate-800 bg-slate-900 p-4">
-      <h2 class="mb-3 text-base font-extrabold tracking-tight">Proximos dias</h2>
+      <h2 class="mb-3 text-base font-extrabold tracking-tight">Próximos dias</h2>
       {% if proximos %}
       <ul class="space-y-2 text-sm">
         {% for p in proximos %}
@@ -227,14 +227,14 @@
     <section class="rounded-2xl border border-slate-800 bg-slate-900 p-4">
       <h2 class="text-base font-extrabold tracking-tight">Pontos a conquistar</h2>
       <p class="mb-3 text-[11px] text-slate-500">
-        Onde a prova mais paga e voce ainda nao cobriu.
+        Onde a prova mais paga e você ainda não cobriu.
       </p>
       <ul class="space-y-2.5">
         {% for d in risco %}
         <li>
           <div class="flex items-baseline gap-2 text-sm">
             <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
-            <span class="truncate">{{ d.nome }}</span>
+            <span class="truncate">{{ d.nome|pt }}</span>
             <span class="ml-auto shrink-0 text-xs text-slate-400">{{ d.risco }} pts</span>
           </div>
           <div class="mt-1 flex items-center gap-2 pl-4">
@@ -255,10 +255,10 @@
       <dl class="space-y-1.5 text-sm">
         <div class="flex justify-between gap-2">
           <dt class="text-slate-500">Nome</dt>
-          <dd class="truncate">{{ plano.nome }}</dd>
+          <dd class="truncate">{{ plano.nome|pt }}</dd>
         </div>
         <div class="flex justify-between gap-2">
-          <dt class="text-slate-500">Concluidas</dt>
+          <dt class="text-slate-500">Concluídas</dt>
           <dd>{{ resumo.concluidas }}</dd>
         </div>
         <div class="flex justify-between gap-2">

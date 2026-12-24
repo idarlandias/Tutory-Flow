@@ -28,7 +28,7 @@
           {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}
         </span>
         {% if meta.assunto %}
-        <span class="min-w-0 truncate">{{ meta.assunto.disciplina.nome }}</span>
+        <span class="min-w-0 truncate">{{ meta.assunto.disciplina.nome|pt }}</span>
         {% endif %}
         <span class="ml-auto shrink-0 font-bold">{{ meta.minutos | hm }}</span>
       </div>
@@ -41,7 +41,7 @@
       </div>
       {% endif %}
 
-      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ meta.rotulo }}</p>
+      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ meta.rotulo|pt }}</p>
 
       {% if meta.assunto and meta.assunto.material_nota %}
       {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs de
@@ -55,7 +55,7 @@
         <span class="mr-0.5 inline-block rounded border border-slate-700 px-1 text-[10px] font-semibold text-slate-300"
               title="cai na prova {{ letra }}">{{ letra }}</span>
         {% endfor %}
-        {% if meta.assunto.material_nota | sem_etiqueta %}&#128214; {{ meta.assunto.material_nota | sem_etiqueta }}{% endif %}
+        {% if meta.assunto.material_nota | sem_etiqueta %}&#128214; {{ meta.assunto.material_nota | sem_etiqueta|pt }}{% endif %}
       </p>
       {% endif %}
       {% if meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url) %}
@@ -64,7 +64,7 @@
         <a class="text-sky-400 hover:underline" href="{{ meta.assunto.material_url }}" target="_blank" rel="noopener">Aula / PDF</a>
         {% endif %}
         {% if meta.assunto.questoes_url %}
-        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.questoes_url }}" target="_blank" rel="noopener">Questoes</a>
+        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.questoes_url }}" target="_blank" rel="noopener">Questões</a>
         {% endif %}
       </div>
       {% endif %}
@@ -93,8 +93,8 @@
       <p class="mt-1 text-xs text-emerald-400">
         {{ s.minutos | hm }} registrados
         {% if s.total_questoes %} · {{ s.acertos }}/{{ s.total_questoes }} ({{ s.taxa | pct }}){% endif %}
-        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisoes agendadas
-        {% elif revisao_adiada %} · revisoes entram depois do exercicio deste assunto{% endif %}
+        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisões agendadas
+        {% elif revisao_adiada %} · revisões entram depois do exercício deste assunto{% endif %}
       </p>
       {% endif %}
     </div>
@@ -122,7 +122,7 @@
                   x-text="rodando ? 'pausar' : (segundos ? 'retomar' : 'iniciar')"></button>
           <button class="rounded-lg bg-slate-800 px-3.5 py-2 text-[13px] font-semibold text-slate-400 hover:bg-slate-700 sm:px-2.5 sm:py-1 sm:text-xs"
                   x-show="segundos > 0 && !rodando" x-cloak
-                  x-on:click="zerar()" title="zerar o cronometro">zerar</button>
+                  x-on:click="zerar()" title="zerar o cronômetro">zerar</button>
           <button class="rounded-lg bg-sky-600 px-3.5 py-2 text-[13px] font-bold text-white hover:bg-sky-500 sm:px-2.5 sm:py-1 sm:text-xs"
                   x-on:click="abrirForm = !abrirForm">concluir</button>
         </div>

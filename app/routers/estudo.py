@@ -22,14 +22,14 @@ TODOS = "todos"  # escopo da revisao geral: cartoes vencidos de todos os assunto
 def _conteudo(chave: str):
     conteudo = acervo.por_chave(chave)
     if conteudo is None:
-        raise HTTPException(404, "Assunto sem conteudo de estudo")
+        raise HTTPException(404, "Assunto sem conteúdo de estudo")
     return conteudo
 
 
 def _prova(db: Session, prova_id: int) -> ProvaEstudo:
     prova = db.get(ProvaEstudo, prova_id)
     if prova is None or acervo.por_chave(prova.conteudo_chave) is None:
-        raise HTTPException(404, "Prova nao encontrada")
+        raise HTTPException(404, "Prova não encontrada")
     return prova
 
 
@@ -95,7 +95,7 @@ def responder_cartao(
     if resultado not in motor.RESULTADOS:
         raise HTTPException(422, f"Resultado invalido: {resultado}")
     if acervo.cartao(chave) is None:
-        raise HTTPException(404, "Cartao nao encontrado")
+        raise HTTPException(404, "Cartão não encontrado")
     if escopo != TODOS:
         _conteudo(escopo)
     motor.responder_cartao(db, chave, resultado)
@@ -164,7 +164,7 @@ def ver_prova(prova_id: int, request: Request, q: int = 0, db: Session = Depends
     atual = respostas[ordem - 1]
     questao = acervo.questao(atual.questao_chave)
     if questao is None:
-        raise HTTPException(404, "Questao retirada do acervo; inicie outro mini-simulado")
+        raise HTTPException(404, "Questão retirada do acervo; inicie outro mini-simulado")
     return templates.TemplateResponse(
         request,
         "estudo_prova.html",
@@ -250,7 +250,7 @@ def cartoes(chave: str, request: Request, db: Session = Depends(get_db)):
 def iniciar_mini(chave: str, meta: int | None = Form(None), db: Session = Depends(get_db)):
     conteudo = _conteudo(chave)
     if not conteudo.tem_mini:
-        raise HTTPException(422, "Este assunto ainda nao tem 10 questoes")
+        raise HTTPException(422, "Este assunto ainda não tem 10 questões")
     # prova aberta e retomada, e nao abandonada: evita pilha de tentativas vazias
     prova = motor.prova_em_aberto(db, conteudo) or motor.iniciar_mini(db, conteudo, meta_id=meta)
     if meta and prova.meta_id != meta:

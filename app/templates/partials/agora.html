@@ -13,7 +13,7 @@
     <div class="flex items-center gap-4">
       {# um numero so: quanto do dia esta feito. O trilho e neutro e recua. #}
       <div class="relative h-28 w-28 shrink-0" role="img"
-           aria-label="{{ anel.progresso | round | int }}% do dia concluido">
+           aria-label="{{ anel.progresso | round | int }}% do dia concluído">
         <svg viewBox="0 0 112 112" class="h-28 w-28 -rotate-90">
           <circle cx="56" cy="56" r="46" fill="none" stroke-width="11" class="trilho"/>
           {% if anel.progresso > 0 %}
@@ -35,7 +35,7 @@
           {{ anel.feito | hm }}
           <span class="text-[13px] font-bold tracking-normal text-slate-400">de {{ anel.minutos | hm }}</span>
         </p>
-        <p class="mt-0.5 text-xs font-semibold text-slate-400">{{ anel.concluidas }} de {{ anel.metas }} metas concluidas</p>
+        <p class="mt-0.5 text-xs font-semibold text-slate-400">{{ anel.concluidas }} de {{ anel.metas }} metas concluídas</p>
         {% if sequencia %}
         <p class="mt-0.5 text-xs font-semibold text-slate-400">
           {{ sequencia }} {{ 'dia seguido' if sequencia == 1 else 'dias seguidos' }} estudando
@@ -55,9 +55,9 @@
           <span class="text-lg font-extrabold leading-none tracking-tight">
             {%- if g.dias is none %}sem data
             {%- elif g.dias > 1 %}{{ g.dias }}
-            {%- elif g.dias == 1 %}amanha
-            {%- elif g.dias == 0 %}e hoje
-            {%- else %}ja foi{% endif -%}
+            {%- elif g.dias == 1 %}amanhã
+            {%- elif g.dias == 0 %}é hoje
+            {%- else %}já foi{% endif -%}
           </span>
           <span class="text-xs font-bold text-slate-400">
             {%- if g.dias is not none and g.dias > 1 %} dias{% endif %}
@@ -68,7 +68,7 @@
           {% for f in g.fichas %}
           <li class="flex items-center justify-end gap-1.5">
             <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ f.cor }}"></span>
-            <span class="truncate">{{ f.apelido }}</span>
+            <span class="truncate">{{ f.apelido|pt }}</span>
           </li>
           {% endfor %}
         </ul>
@@ -88,7 +88,7 @@
       {% if m.assunto %}
       <span class="inline-flex min-w-0 items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-bold">
         <span class="h-2 w-2 shrink-0 rounded-full ring-2 ring-white/70" style="background: {{ m.assunto.disciplina.cor }}"></span>
-        <span class="truncate">{{ m.assunto.disciplina.nome }}</span>
+        <span class="truncate">{{ m.assunto.disciplina.nome|pt }}</span>
       </span>
       {% endif %}
     </div>
@@ -101,7 +101,7 @@
     </p>
     {% endif %}
 
-    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">{{ m.rotulo }}</h2>
+    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">{{ m.rotulo|pt }}</h2>
 
     <p class="relative mt-1.5 text-[13px] font-medium text-white/90">
       {{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) }}
@@ -110,19 +110,19 @@
       {% if agora.fichas %}
       <span aria-hidden="true">&middot;</span>
       vale para:
-      {% for f in agora.fichas %}<span class="font-bold text-white">{{ f.apelido }}</span>{{ ', ' if not loop.last }}{% endfor %}
+      {% for f in agora.fichas %}<span class="font-bold text-white">{{ f.apelido|pt }}</span>{{ ', ' if not loop.last }}{% endfor %}
       {% endif %}
     </p>
 
     {% if agora.nota %}
-    <p class="relative mt-1.5 text-xs text-white/80">&#128214; {{ agora.nota }}</p>
+    <p class="relative mt-1.5 text-xs text-white/80">&#128214; {{ agora.nota|pt }}</p>
     {% endif %}
 
     <div class="relative mt-4 flex flex-wrap items-center gap-2" x-data>
       <a href="#meta-{{ m.id }}"
          x-on:click="$dispatch('iniciar-meta', {{ m.id }})"
          class="inline-flex grow items-center justify-center gap-1.5 rounded-xl bg-white px-4 py-3 text-sm font-extrabold text-indigo-900 shadow hover:bg-sky-50 sm:grow-0">
-        {{ icone('tocar', 'h-4 w-4') }} Comecar agora
+        {{ icone('tocar', 'h-4 w-4') }} Começar agora
       </a>
       {% if estudo and m.tipo.value in ('exercicio', 'revisao') and estudo.tem_mini %}
       <form method="post" action="/estudo/{{ estudo.chave }}/mini" class="flex grow sm:grow-0">
@@ -163,7 +163,7 @@
     <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">
       {% if anel.metas %}{{ icone('certo', 'h-6 w-6') }} Tudo o que estava para este dia foi feito.{% else %}Nada agendado para este dia.{% endif %}
     </h2>
-    <p class="relative mt-1.5 text-[13px] font-medium text-white/90">Sem atraso e sem pendencia. Quer adiantar? Abra o dia seguinte.</p>
+    <p class="relative mt-1.5 text-[13px] font-medium text-white/90">Sem atraso e sem pendência. Quer adiantar? Abra o dia seguinte.</p>
     <div class="relative mt-4 flex flex-wrap gap-2">
       <a href="/?dia={{ dia + timedelta(days=1) }}"
          class="inline-flex grow items-center justify-center rounded-xl bg-white px-4 py-3 text-sm font-extrabold text-emerald-900 shadow sm:grow-0">
@@ -195,7 +195,7 @@
     </button>
   </div>
   <p class="mt-2 text-xs text-slate-400">
-    a mais antiga e de {{ atraso.desde.strftime('%d/%m') }}
+    a mais antiga é de {{ atraso.desde.strftime('%d/%m') }}
     ({{ atraso.dias }} {{ 'dia' if atraso.dias == 1 else 'dias' }})
     &middot; <a href="#atrasadas" class="font-semibold text-sky-400 hover:underline">ver lista</a>
   </p>
@@ -207,14 +207,14 @@
        aria-label="Atraso por disciplina">
     {% for d in atraso.disciplinas %}
     <div class="h-full" style="width: {{ d.fatia }}%; min-width: 6px; background: {{ d.cor }}"
-         title="{{ d.nome }}: {{ d.minutos | hm }} em {{ d.metas }} metas"></div>
+         title="{{ d.nome|pt }}: {{ d.minutos | hm }} em {{ d.metas }} metas"></div>
     {% endfor %}
   </div>
   <ul class="mt-2 hidden flex-wrap gap-x-4 gap-y-1 text-xs text-slate-300 sm:flex">
     {% for d in atraso.disciplinas[:4] %}
     <li class="flex min-w-0 items-center gap-1.5">
       <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
-      <span class="truncate">{{ d.nome }}</span> <span class="shrink-0 text-slate-500">{{ d.minutos | hm }}</span>
+      <span class="truncate">{{ d.nome|pt }}</span> <span class="shrink-0 text-slate-500">{{ d.minutos | hm }}</span>
     </li>
     {% endfor %}
     {% if atraso.disciplinas | length > 4 %}
@@ -233,7 +233,7 @@
     <span class="block text-sm font-extrabold leading-tight">
       {{ cartoes_hoje }} {{ 'flashcard vence' if cartoes_hoje == 1 else 'flashcards vencem' }} hoje
     </span>
-    <span class="block text-xs text-slate-400">Revisao rapida, alguns minutos</span>
+    <span class="block text-xs text-slate-400">Revisão rápida, alguns minutos</span>
   </span>
   <span class="inline-flex shrink-0 items-center text-sm font-bold text-sky-400">Revisar {{ icone('seta', 'h-4 w-4') }}</span>
 </a>

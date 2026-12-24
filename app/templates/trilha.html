@@ -13,8 +13,8 @@
   'nao_iniciado':  ('circulo', 'text-slate-500',   ''),
 } %}
 {% set ORDEM = ['dominado', 'reforcar', 'falta_treinar', 'em_estudo', 'nao_iniciado'] %}
-{% set ROTULOS = {'dominado': 'Dominado', 'reforcar': 'Reforcar', 'falta_treinar': 'Falta treinar',
-                  'em_estudo': 'Em estudo', 'nao_iniciado': 'Nao iniciado'} %}
+{% set ROTULOS = {'dominado': 'Dominado', 'reforcar': 'Reforçar', 'falta_treinar': 'Falta treinar',
+                  'em_estudo': 'Em estudo', 'nao_iniciado': 'Não iniciado'} %}
 {# estados em que ha algo a fazer agora (ja comecou e ainda nao dominou) #}
 {% set EM_ABERTO = ['reforcar', 'falta_treinar', 'em_estudo'] %}
 
@@ -22,25 +22,25 @@
    resultado, quando e o proximo bloco e o atalho para estudar no app. #}
 {% macro linha(i) %}
 <li class="flex gap-2.5 border-t border-slate-800 py-2.5">
-  <span class="mt-0.5 w-5 shrink-0 text-center {{ ESTADO[i.estado][1] }}" title="{{ i.rotulo }}">
+  <span class="mt-0.5 w-5 shrink-0 text-center {{ ESTADO[i.estado][1] }}" title="{{ i.rotulo|pt }}">
     {{- icone(ESTADO[i.estado][0], 'h-[18px] w-[18px]') -}}
   </span>
   <div class="min-w-0 flex-1">
-    <p class="text-[13px] font-bold leading-snug">{{ i.assunto.nome }}</p>
+    <p class="text-[13px] font-bold leading-snug">{{ i.assunto.nome|pt }}</p>
     <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
-      <span class="font-bold {{ ESTADO[i.estado][1] }}">{{ i.rotulo }}</span>
+      <span class="font-bold {{ ESTADO[i.estado][1] }}">{{ i.rotulo|pt }}</span>
       {{ selos_prova(i.fichas, curto=true) }}
       {% if i.mini %}
       <span>mini-simulado {{ i.mini.acertos }}/{{ i.mini.total }} ({{ i.mini.taxa | pct }})</span>
       {% elif i.questoes %}
-      <span>{{ i.acertos }}/{{ i.questoes }} questoes ({{ i.taxa | pct }})</span>
+      <span>{{ i.acertos }}/{{ i.questoes }} questões ({{ i.taxa | pct }})</span>
       {% endif %}
       {% if i.sem_meta or i.depois_da_prova %}
       <span class="font-semibold text-amber-400">&#9888; fora do prazo</span>
       {% elif i.atrasado %}
       <span class="font-semibold text-rose-400">&#9888; atrasado desde {{ i.proxima.strftime('%d/%m') }}</span>
       {% elif i.proxima %}
-      <a href="/?dia={{ i.proxima }}" class="hover:text-sky-400">proximo bloco {{ i.proxima.strftime('%d/%m') }}</a>
+      <a href="/?dia={{ i.proxima }}" class="hover:text-sky-400">próximo bloco {{ i.proxima.strftime('%d/%m') }}</a>
       {% endif %}
     </div>
     {% if i.conteudo %}
@@ -64,7 +64,7 @@
    disciplina, a do CTB saia vermelha e lia como alerta. #}
 {% macro andamento(e) %}
 <div class="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-slate-800"
-     title="{{ e.progresso | round | int }}% da teoria concluida">
+     title="{{ e.progresso | round | int }}% da teoria concluída">
   <div class="h-full rounded-full bg-sky-500" style="width: {{ e.progresso }}%"></div>
 </div>
 <p class="mt-1.5 flex flex-wrap gap-x-3 gap-y-0.5 text-[11px] font-semibold text-slate-400">
@@ -84,7 +84,7 @@
   <p class="mt-0.5 text-sm text-slate-400">
     Uma disciplina por vez, na ordem.{% if paralelas %} As paralelas entram toda semana.{% endif %}
   </p>
-  <p class="mt-0.5 truncate text-xs text-slate-500">{{ plano.edital.nome }}</p>
+  <p class="mt-0.5 truncate text-xs text-slate-500">{{ plano.edital.nome|pt }}</p>
 </div>
 
 {# ---------- o que cabe no ritmo de hoje ---------- #}
@@ -94,20 +94,20 @@
   <p class="font-bold leading-snug">
     No ritmo de
     {% if horas | unique | list | length == 1 %}{{ horas[0] | hm }} por dia{% else %}{{ horas | sum | hm }} por semana{% endif %}
-    cabem, ate {{ t.limite.strftime('%d/%m/%Y') }}:
+    cabem, até {{ t.limite.strftime('%d/%m/%Y') }}:
     {{ t.total_assuntos - t.fora }} dos {{ t.total_assuntos }} assuntos.
   </p>
   <p class="mt-1 text-xs text-slate-300">
-    <span class="font-semibold text-amber-400">&#9888; {{ t.fora }} assuntos nao cabem</span>:
-    sao os ultimos da fila e estao marcados como "fora do prazo" abaixo.
+    <span class="font-semibold text-amber-400">&#9888; {{ t.fora }} assuntos não cabem</span>:
+    são os últimos da fila e estão marcados como "fora do prazo" abaixo.
     {% if plano.opcoes and plano.opcoes.revisao == 'enxuta' -%}
-    A conta ja inclui o tempo das revisoes. Para caber mais: aumente as horas em
+    A conta já inclui o tempo das revisões. Para caber mais: aumente as horas em
     <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a>.
     {%- elif plano.opcoes -%}
-    A conta ja inclui o tempo das revisoes. Para caber mais: gere o plano com revisoes
+    A conta já inclui o tempo das revisões. Para caber mais: gere o plano com revisões
     enxutas ou aumente as horas em <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a>.
     {%- else -%}
-    Esta conta nao inclui o tempo das revisoes, entao o corte real vem antes. Gere um plano
+    Esta conta não inclui o tempo das revisões, então o corte real vem antes. Gere um plano
     novo em <a href="/plano/novo" class="font-semibold text-sky-400 underline">Planos</a> para ver a conta completa.
     {%- endif %}
   </p>
@@ -148,13 +148,13 @@
       Como um assunto vira dominado {{ icone('seta', 'h-3.5 w-3.5') }}
     </summary>
     <p class="mt-2 text-slate-300">
-      Dominado = teoria concluida <strong>e</strong> pelo menos {{ t.questoes_para_dominar }} questoes
+      Dominado = teoria concluída <strong>e</strong> pelo menos {{ t.questoes_para_dominar }} questões
       com {{ (t.taxa_para_dominar * 100) | round | int }}% de acerto.
     </p>
     <p class="mt-1">
-      As questoes entram quando voce conclui uma meta de exercicio ou de revisao.
-      Onde o assunto tem mini-simulado aqui no app, vale o ultimo que voce entregou:
-      {{ (t.taxa_para_dominar * 100) | round | int }}% ou mais domina; menos que isso fica em Reforcar.
+      As questões entram quando você conclui uma meta de exercício ou de revisão.
+      Onde o assunto tem mini-simulado aqui no app, vale o último que você entregou:
+      {{ (t.taxa_para_dominar * 100) | round | int }}% ou mais domina; menos que isso fica em Reforçar.
     </p>
   </details>
 </section>
@@ -172,7 +172,7 @@
                    {% if e.concluida %}border-emerald-600 bg-emerald-600 text-white
                    {% elif e.atual %}no-atual border-sky-600 bg-sky-600 text-white
                    {% else %}border-slate-700 bg-slate-900 text-slate-400{% endif %}"
-            {% if e.concluida %}title="Etapa concluida"{% endif %}>
+            {% if e.concluida %}title="Etapa concluída"{% endif %}>
         {% if e.concluida %}{{ icone('certo', 'h-5 w-5') }}{% else %}{{ loop.index }}{% endif %}
       </span>
       {% if not loop.last %}<span class="my-1 w-0.5 flex-1 rounded-full bg-slate-800"></span>{% endif %}
@@ -183,13 +183,13 @@
              {% if e.atual %}open{% endif %}>
       <summary class="cursor-pointer list-none p-3.5">
         <div class="flex items-start gap-2">
-          <h2 class="min-w-0 flex-1 text-[15px] font-extrabold leading-snug tracking-tight">{{ nome }}</h2>
+          <h2 class="min-w-0 flex-1 text-[15px] font-extrabold leading-snug tracking-tight">{{ nome|pt }}</h2>
           <span class="shrink-0 whitespace-nowrap pt-0.5 text-xs font-bold text-slate-400">{{ prontos }} de {{ e.total }}</span>
           <span class="shrink-0 text-slate-500 transition-transform group-open:rotate-90" aria-hidden="true">{{ icone('seta', 'h-4 w-4') }}</span>
         </div>
         {% if e.atual %}
         <p class="mt-1.5">
-          <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-bold text-sky-400">voce esta aqui</span>
+          <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[10px] font-bold text-sky-400">você está aqui</span>
         </p>
         {% endif %}
         {{ andamento(e) }}
@@ -238,10 +238,10 @@
   {% set nome = e.disciplina.nome.split(' - ', 1)[-1] %}
   {% set prontos = e.itens | rejectattr('estado', 'in', ['nao_iniciado', 'em_estudo']) | list | length %}
   <details class="etapa min-w-0 overflow-hidden rounded-2xl border border-slate-800 bg-slate-900">
-    <summary class="cursor-pointer list-none p-3" title="{{ e.disciplina.nome }}">
+    <summary class="cursor-pointer list-none p-3" title="{{ e.disciplina.nome|pt }}">
       <p class="flex items-start gap-1.5 text-[13px] font-extrabold leading-snug">
         <span class="mt-1 h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ e.disciplina.cor }}"></span>
-        <span class="min-w-0">{{ nome }}</span>
+        <span class="min-w-0">{{ nome|pt }}</span>
       </p>
       <p class="mt-2 flex flex-wrap items-baseline justify-between gap-x-2">
         <span class="text-base font-extrabold tracking-tight">{{ prontos }} de {{ e.total }}</span>

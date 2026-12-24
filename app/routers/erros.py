@@ -59,7 +59,7 @@ def criar(
     if not plano:
         raise HTTPException(status_code=400, detail="Sem plano ativo")
     if db.get(Assunto, assunto_id) is None:
-        raise HTTPException(status_code=404, detail="Assunto nao encontrado")
+        raise HTTPException(status_code=404, detail="Assunto não encontrado")
     try:
         escolhido = MotivoErro(motivo)
     except ValueError:
@@ -83,7 +83,7 @@ def criar(
 def revisar(erro_id: int, db: Session = Depends(get_db)):
     erro = db.get(Erro, erro_id)
     if erro is None:
-        raise HTTPException(status_code=404, detail="Erro nao encontrado")
+        raise HTTPException(status_code=404, detail="Erro não encontrado")
     motor.marcar_revisado(db, erro)
     return RedirectResponse("/erros", status_code=303)
 
@@ -92,7 +92,7 @@ def revisar(erro_id: int, db: Session = Depends(get_db)):
 def excluir(erro_id: int, db: Session = Depends(get_db)):
     erro = db.get(Erro, erro_id)
     if erro is None:
-        raise HTTPException(status_code=404, detail="Erro nao encontrado")
+        raise HTTPException(status_code=404, detail="Erro não encontrado")
     db.delete(erro)
     db.commit()
     return RedirectResponse("/erros", status_code=303)

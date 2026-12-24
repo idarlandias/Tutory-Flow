@@ -17,7 +17,7 @@
         <span class="text-slate-500">{{ dia.strftime('%d/%m') }}</span>
       </a>
       <span class="shrink-0 text-[11px] {% if carga > capacidade %}text-amber-400{% else %}text-slate-500{% endif %}"
-            title="{{ carga }} min agendados / {{ capacidade }} min disponiveis">
+            title="{{ carga }} min agendados / {{ capacidade }} min disponíveis">
         {{ carga | hm }}{% if carga > capacidade %} !{% endif %}
       </span>
     </div>
@@ -31,9 +31,9 @@
                   {% if travada %}bloco-travado opacity-50{% else %}cursor-grab active:cursor-grabbing{% endif %}"
            data-meta-id="{{ meta.id }}"
            style="background: {{ cor }}22; border-left: 3px solid {{ cor }}"
-           title="{{ meta.rotulo }} — {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}{% if travada %} (concluida, nao se move){% endif %}">
+           title="{{ meta.rotulo|pt }} — {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}{% if travada %} (concluída, não se move){% endif %}">
         <span class="flex items-baseline gap-1">
-          <span class="truncate {% if travada %}line-through{% endif %}">{{ meta.rotulo }}</span>
+          <span class="truncate {% if travada %}line-through{% endif %}">{{ meta.rotulo|pt }}</span>
           <span class="ml-auto shrink-0 text-slate-400">{{ meta.minutos }}'</span>
         </span>
       </div>
@@ -44,7 +44,7 @@
 
     {% if metas %}
     <p class="mt-2 border-t border-slate-800 pt-1.5 text-[11px] text-slate-500">
-      {{ feito }}/{{ metas | length }} concluidas
+      {{ feito }}/{{ metas | length }} concluídas
     </p>
     {% endif %}
   </div>

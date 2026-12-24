@@ -51,7 +51,7 @@ def alternar(item_id: int, request: Request, db: Session = Depends(get_db)):
     """
     item = db.get(ItemChecklist, item_id)
     if not item:
-        raise HTTPException(status_code=404, detail="Providencia nao encontrada")
+        raise HTTPException(status_code=404, detail="Providencia não encontrada")
 
     item.feito = not item.feito
     item.feito_em = datetime.now() if item.feito else None

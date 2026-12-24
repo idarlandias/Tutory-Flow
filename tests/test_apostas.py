@@ -87,7 +87,7 @@ def test_tendencia_aparece_no_motivo():
     por_nome = {a.assunto.nome: a for a in motor.apostas_do_edital(ed)}
     assert "subindo" in por_nome["Sinalizacao"].motivo
     assert "queda" in por_nome["Resolucoes"].motivo
-    assert "nao apareceu" in por_nome["Engenharia"].motivo
+    assert "não apareceu" in por_nome["Engenharia"].motivo
 
 
 def test_ordenacao_da_maior_para_a_menor():
@@ -110,4 +110,4 @@ def test_pagina_apostas_responde(cliente_com_plano):
     assert r.status_code == 200
     assert "aposta" in r.text.lower()
     # o aviso de que isto e previsao nao pode sumir da tela
-    assert "nao gabarito" in r.text.lower() or "não gabarito" in r.text.lower()
+    assert "não gabarito" in r.text.lower() or "não gabarito" in r.text.lower()

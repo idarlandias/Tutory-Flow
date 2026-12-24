@@ -50,7 +50,7 @@
   {% else %}border-amber-700 bg-amber-950/25{% endif %}">
   {% if not p.ritmo.confiavel %}
     <p class="text-slate-400">
-      <strong class="text-slate-300">Ritmo ainda não calculado</strong> — {{ p.ritmo.motivo }}.
+      <strong class="text-slate-300">Ritmo ainda não calculado</strong> — {{ p.ritmo.motivo|pt }}.
       Nos primeiros dias, um dia bom ou ruim distorce a projeção inteira, e uma data de término
       calculada em cima disso seria chute com cara de previsão.
       {% if p.ritmo.dias_ate_prova is not none %}
@@ -92,7 +92,7 @@
       <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
         <h3 class="flex min-w-0 items-center gap-2 font-medium">
           <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ d.disciplina.cor }}"></span>
-          <span class="truncate">{{ d.disciplina.nome }}</span>
+          <span class="truncate">{{ d.disciplina.nome|pt }}</span>
         </h3>
         <span class="shrink-0 text-sm tabular-nums">
           <strong>{{ (d.fracao * 100) | round(0) | int }}%</strong>
@@ -114,7 +114,7 @@
       <div class="mt-2 flex flex-wrap gap-1">
         {% for i in d.itens %}
         <span class="h-2 w-5 rounded-sm {{ cor_sit[i.situacao] }}"
-              title="{{ i.assunto.nome }} — {{ (i.fracao * 100) | round(0) | int }}% da teoria{% if i.exercicio_feito %}, exercício feito{% endif %}"></span>
+              title="{{ i.assunto.nome|pt }} — {{ (i.fracao * 100) | round(0) | int }}% da teoria{% if i.exercicio_feito %}, exercício feito{% endif %}"></span>
         {% endfor %}
       </div>
     </div>
@@ -153,10 +153,10 @@
           <td class="px-3 py-2">
             <div class="flex flex-wrap items-center gap-2">
               <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ i.assunto.disciplina.cor }}"></span>
-              <span>{{ i.assunto.nome }}</span>
+              <span>{{ i.assunto.nome|pt }}</span>
               {{ selo_incidencia(i.assunto) }}
             </div>
-            <p class="mt-0.5 pl-[18px] text-xs text-slate-500">{{ i.assunto.disciplina.nome }}</p>
+            <p class="mt-0.5 pl-[18px] text-xs text-slate-500">{{ i.assunto.disciplina.nome|pt }}</p>
           </td>
           <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
             {% if i.assunto.pontos_previstos %}

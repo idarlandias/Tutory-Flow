@@ -54,7 +54,7 @@ def test_acao_futura_proxima_fica_critica_e_distante_nao():
 
 def test_ultimo_dia_da_janela_avisa_em_maiuscula():
     e = _evento(inicio=date(2026, 9, 1), fim=HOJE, acao=True)
-    assert motor.linha(e, HOJE).frase == "ULTIMO DIA"
+    assert motor.linha(e, HOJE).frase == "ÚLTIMO DIA"
 
 
 def test_encerrado_quando_a_janela_ja_fechou():
@@ -137,7 +137,7 @@ def test_pagina_cronograma_responde(cliente):
     assert r.status_code == 200
     assert "Cronograma do concurso" in r.text
     # o aviso de que as datas podem mudar nao pode sumir
-    assert "provaveis" in r.text or "prováveis" in r.text
+    assert "prováveis" in r.text or "prováveis" in r.text
 
 
 # --------------------------------------------------------------- checklist

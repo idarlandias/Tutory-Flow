@@ -143,10 +143,10 @@ def iniciar_mini(
 def marcar(db: Session, prova: ProvaEstudo, ordem: int, posicao: int) -> RespostaEstudo:
     """Marca a alternativa mostrada na `posicao` (0 a 4) da questao `ordem`."""
     if prova.concluida_em:
-        raise ValueError("prova ja entregue")
+        raise ValueError("prova já entregue")
     resposta = next((r for r in prova.respostas if r.ordem == ordem), None)
     if resposta is None or not 0 <= posicao < len(LETRAS):
-        raise ValueError("questao ou alternativa invalida")
+        raise ValueError("questão ou alternativa invalida")
     resposta.marcada = resposta.embaralho[posicao]
     db.flush()
     return resposta

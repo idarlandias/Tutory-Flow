@@ -290,7 +290,7 @@ class Registro(Base):
             return self.nome
         if self.tipo == TipoRegistro.SIMULADO:
             return f"Simulado de {self.data.strftime('%d/%m')}"
-        return f"Questoes de {self.data.strftime('%d/%m')}"
+        return f"Questões de {self.data.strftime('%d/%m')}"
 
 
 class RegistroItem(Base):
@@ -336,9 +336,9 @@ class MotivoErro(str, enum.Enum):
 CONSERTO_DO_MOTIVO = {
     MotivoErro.NAO_SABIA: "reler a teoria do assunto",
     MotivoErro.CONFUNDI: "montar quadro comparativo do que se parece",
-    MotivoErro.DESATENCAO: "ler a questao de novo antes de marcar",
-    MotivoErro.PEGADINHA: "guardar o padrao: a banca repete pegadinha",
-    MotivoErro.CHUTE: "assunto nao estudado — entra na fila, nao na revisao",
+    MotivoErro.DESATENCAO: "ler a questão de novo antes de marcar",
+    MotivoErro.PEGADINHA: "guardar o padrão: a banca repete pegadinha",
+    MotivoErro.CHUTE: "assunto não estudado — entra na fila, não na revisão",
 }
 
 

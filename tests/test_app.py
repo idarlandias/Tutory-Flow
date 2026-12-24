@@ -51,7 +51,7 @@ def test_editais_do_seed_sao_importados(client):
     resposta = client.get("/plano/novo")
     assert resposta.status_code == 200
     assert "PPRN 2026" in resposta.text
-    assert "Consulpam 2026 - Agente de Transito" in resposta.text
+    assert "Consulpam 2026 - Agente de Trânsito" in resposta.text
     assert "Consulpam 2026 - Guarda Municipal" in resposta.text
     # edital sem data publicada precisa aparecer rotulado, nao em branco
     assert "sem data definida" in resposta.text
@@ -130,7 +130,7 @@ def test_fluxo_completo_criar_plano_concluir_meta_e_ver_painel(client):
     # a faixa de KPIs precisa refletir a conclusao que acabou de acontecer
     kpis = client.get("/fragmentos/resumo-dia")
     assert kpis.status_code == 200
-    assert "Sequencia" in kpis.text
+    assert "Sequência" in kpis.text
     assert "55min" in kpis.text
 
     painel = client.get("/api/desempenho")
@@ -146,10 +146,10 @@ def test_fluxo_completo_criar_plano_concluir_meta_e_ver_painel(client):
     agenda = client.get("/agenda")
     assert agenda.status_code == 200
     # a semana inteira aparece de uma vez, com a leitura por disciplina e tipo
-    assert "Distribuicao por disciplina" in agenda.text
+    assert "Distribuição por disciplina" in agenda.text
     assert "Tipo de estudo" in agenda.text
-    assert "Legislacao de Transito" in agenda.text
-    for abreviacao in ("Seg", "Ter", "Qua", "Qui", "Sex", "Sab", "Dom"):
+    assert "Legislação de Trânsito" in agenda.text
+    for abreviacao in ("Seg", "Ter", "Qua", "Qui", "Sex", "Sáb", "Dom"):
         assert abreviacao in agenda.text
 
     assert client.get("/desempenho").status_code == 200

@@ -5,7 +5,7 @@
 {% block conteudo %}
 <div class="mb-4">
   <h1 class="text-xl font-semibold">Concursos</h1>
-  <p class="text-sm text-slate-400">As provas lado a lado: quando e, como e a nota e o que estudar para cada uma.</p>
+  <p class="text-sm text-slate-400">As provas lado a lado: quando é, como é a nota e o que estudar para cada uma.</p>
 </div>
 
 {% if not cartoes %}
@@ -22,9 +22,9 @@
     {# a cor da prova escurecida: o texto branco precisa de contraste #}
     <header class="brilho relative overflow-hidden p-4 text-white"
             style="background-color: {{ f.cor }}; background-image: linear-gradient(135deg, color-mix(in srgb, {{ f.cor }} 80%, black), color-mix(in srgb, {{ f.cor }} 52%, black))">
-      <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">{{ c.edital.banca }}</p>
-      <h2 class="mt-0.5 text-lg font-bold leading-snug">{{ f.cargo }}</h2>
-      <p class="text-sm text-white/90">{{ f.orgao }}</p>
+      <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">{{ c.edital.banca|pt }}</p>
+      <h2 class="mt-0.5 text-lg font-bold leading-snug">{{ f.cargo|pt }}</h2>
+      <p class="text-sm text-white/90">{{ f.orgao|pt }}</p>
       <div class="mt-3 flex items-end gap-2">
         {% if c.dias is none %}
         <span class="text-2xl font-extrabold leading-none">sem data</span>
@@ -55,25 +55,25 @@
         {% endif %}
         {% if f.salario %}
         <div>
-          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Salario</dt>
+          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Salário</dt>
           <dd class="font-semibold">{{ f.salario | brl }}</dd>
         </div>
         {% endif %}
         <div>
           <dt class="text-[11px] uppercase tracking-wide text-slate-500">Prova</dt>
-          <dd class="font-semibold">{{ c.edital.total_questoes }} questoes <span class="font-normal text-slate-400">&middot; {{ c.edital.total_pontos }} pontos</span></dd>
+          <dd class="font-semibold">{{ c.edital.total_questoes }} questões <span class="font-normal text-slate-400">&middot; {{ c.edital.total_pontos }} pontos</span></dd>
         </div>
         {% if f.duracao_min %}
         <div>
-          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Duracao</dt>
+          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Duração</dt>
           <dd class="font-semibold">{{ f.duracao_min | hm }}{% if f.alternativas %} <span class="font-normal text-slate-400">&middot; {{ f.alternativas }} alternativas</span>{% endif %}</dd>
         </div>
         {% endif %}
         {% if f.inscricao_ate %}
         <div class="col-span-2">
-          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Inscricao</dt>
+          <dt class="text-[11px] uppercase tracking-wide text-slate-500">Inscrição</dt>
           <dd class="font-semibold">
-            ate {{ f.inscricao_ate.strftime('%d/%m/%Y') }}{% if f.taxa %} <span class="font-normal text-slate-400">&middot; {{ f.taxa | brl }}</span>{% endif %}
+            até {{ f.inscricao_ate.strftime('%d/%m/%Y') }}{% if f.taxa %} <span class="font-normal text-slate-400">&middot; {{ f.taxa | brl }}</span>{% endif %}
             {% if c.dias_inscricao is not none and c.dias_inscricao >= 0 %}
             <span class="ml-1 rounded-full bg-amber-500/15 px-2 py-0.5 text-[11px] font-semibold text-amber-400">
               {{ 'termina hoje' if c.dias_inscricao == 0 else 'faltam ' ~ c.dias_inscricao ~ ' dias' }}
@@ -88,20 +88,20 @@
 
       {% if c.estrutura %}
       <div>
-        <h3 class="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">Como e a prova</h3>
+        <h3 class="mb-1.5 text-[11px] font-semibold uppercase tracking-wide text-slate-500">Como é a prova</h3>
         <table class="w-full text-sm">
           <thead>
             <tr class="text-left text-[11px] text-slate-500">
               <th class="pb-1 font-normal">Disciplina</th>
-              <th class="pb-1 pl-3 text-right font-normal">Questoes</th>
+              <th class="pb-1 pl-3 text-right font-normal">Questões</th>
               <th class="pb-1 pl-3 text-right font-normal">Pontos</th>
-              <th class="pb-1 pl-3 text-right font-normal">Minimo</th>
+              <th class="pb-1 pl-3 text-right font-normal">Mínimo</th>
             </tr>
           </thead>
           <tbody>
             {% for linha in c.estrutura %}
             <tr class="border-t border-slate-800">
-              <td class="py-1.5 pr-1">{{ linha.nome }}</td>
+              <td class="py-1.5 pr-1">{{ linha.nome|pt }}</td>
               <td class="py-1.5 pl-3 text-right tabular-nums">{{ linha.questoes }}</td>
               <td class="py-1.5 pl-3 text-right tabular-nums">{{ '%g' | format(linha.pontos) }}</td>
               <td class="whitespace-nowrap py-1.5 pl-3 text-right font-semibold tabular-nums text-amber-400">
@@ -122,7 +122,7 @@
 
       {% if f.regra %}
       <p class="mt-auto rounded-xl border border-amber-700 bg-amber-900/20 p-3 text-xs text-amber-300">
-        <strong>&#9888; Para nao ser eliminado:</strong> {{ f.regra }}
+        <strong>&#9888; Para não ser eliminado:</strong> {{ f.regra|pt }}
       </p>
       {% endif %}
     </div>
@@ -134,7 +134,7 @@
 {% if prazos %}
 <section class="mt-6 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
   <div class="flex items-baseline justify-between gap-2">
-    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Proximos prazos</h2>
+    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Próximos prazos</h2>
     <a href="/cronograma" class="text-xs text-sky-400 hover:underline">cronograma completo</a>
   </div>
   <ul class="mt-2">
@@ -145,9 +145,9 @@
         <p class="text-[11px] uppercase text-slate-500">{{ ['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][p.inicio.month - 1] }}</p>
       </div>
       <div class="min-w-0 flex-1">
-        <p class="text-sm font-medium leading-snug">{{ p.titulo }}</p>
+        <p class="text-sm font-medium leading-snug">{{ p.titulo|pt }}</p>
         <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
-          {% if p.fim and p.fim != p.inicio %}<span>ate {{ p.fim.strftime('%d/%m') }}</span>{% endif %}
+          {% if p.fim and p.fim != p.inicio %}<span>até {{ p.fim.strftime('%d/%m') }}</span>{% endif %}
           {% if p.aberto %}
           <span class="rounded-full bg-emerald-500/15 px-1.5 py-0.5 font-semibold text-emerald-400">
             aberto{% if p.dias_fim == 0 %} &middot; termina hoje{% elif p.dias_fim > 0 %} &middot; mais {{ p.dias_fim }} dias{% endif %}
@@ -156,7 +156,7 @@
           <span>em {{ p.dias }} {{ 'dia' if p.dias == 1 else 'dias' }}</span>
           {% endif %}
           {% if p.acao %}
-          <span class="rounded-full bg-amber-500/15 px-1.5 py-0.5 font-semibold text-amber-400">&#9888; exige acao sua</span>
+          <span class="rounded-full bg-amber-500/15 px-1.5 py-0.5 font-semibold text-amber-400">&#9888; exige ação sua</span>
           {% endif %}
           {{ selos_prova(p.fichas) }}
         </div>
@@ -171,7 +171,7 @@
 {% if comparativo %}
 {% set cp = comparativo %}
 <section class="mt-6 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
-  <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">O que e comum e o que e so de cada banca</h2>
+  <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">O que é comum e o que é só de cada banca</h2>
   <p class="mt-1 text-sm text-slate-300">
     {{ cp.total_assuntos }} assuntos, {{ '%g' | format(cp.total_horas) }}h de teoria.
     {% if cp.nas_tres %}<strong>{{ cp.nas_tres }} caem nas {{ cp.fichas | length }} provas.</strong>{% endif %}
@@ -181,7 +181,7 @@
        aria-label="Horas de estudo por grupo">
     {% for g in cp.grupos %}
     <div class="h-full" style="width: {{ g.fatia }}%; min-width: 6px; background: {{ g.cor }}"
-         title="{{ g.titulo }}: {{ '%g' | format(g.horas) }}h"></div>
+         title="{{ g.titulo|pt }}: {{ '%g' | format(g.horas) }}h"></div>
     {% endfor %}
   </div>
 
@@ -191,7 +191,7 @@
       <summary class="flex cursor-pointer list-none items-start gap-2">
         <span class="mt-1 h-3 w-3 shrink-0 rounded-sm" style="background: {{ g.cor }}"></span>
         <div class="min-w-0 flex-1">
-          <p class="font-semibold leading-snug">{{ g.titulo }}</p>
+          <p class="font-semibold leading-snug">{{ g.titulo|pt }}</p>
           <p class="text-xs text-slate-400">
             {{ g.assuntos }} assuntos &middot; {{ '%g' | format(g.horas) }}h &middot; {{ g.fatia | round | int }}% do estudo
           </p>
@@ -203,13 +203,13 @@
         {% for d in g.disciplinas %}
         <div>
           <p class="flex items-center gap-1.5 text-xs font-semibold text-slate-300">
-            <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>{{ d.nome }}
+            <span class="h-2 w-2 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>{{ d.nome|pt }}
             <span class="font-normal text-slate-500">({{ d.itens | length }})</span>
           </p>
           <ul class="mt-1 space-y-1.5 pl-3.5">
             {% for i in d.itens %}
             <li class="text-xs leading-snug text-slate-400">
-              {{ i.nome }}
+              {{ i.nome|pt }}
               <span class="ml-1 inline-flex flex-wrap gap-1 align-middle">{{ selos_prova(i.fichas, curto=true) }}</span>
             </li>
             {% endfor %}
@@ -222,7 +222,7 @@
   </div>
 
   <p class="mt-3 text-[11px] text-slate-500">
-    {% for f in cp.fichas %}<span class="mr-3 inline-flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full" style="background: {{ f.cor }}"></span><strong>{{ f.sigla }}</strong> = {{ f.apelido }}</span>{% endfor %}
+    {% for f in cp.fichas %}<span class="mr-3 inline-flex items-center gap-1"><span class="h-1.5 w-1.5 rounded-full" style="background: {{ f.cor }}"></span><strong>{{ f.sigla }}</strong> = {{ f.apelido|pt }}</span>{% endfor %}
   </p>
 </section>
 {% endif %}

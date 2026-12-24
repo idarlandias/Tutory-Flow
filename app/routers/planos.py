@@ -45,11 +45,11 @@ def criar(
 ):
     edital = db.get(Edital, edital_id)
     if not edital:
-        raise HTTPException(404, "Edital nao encontrado")
+        raise HTTPException(404, "Edital não encontrado")
     if ordem not in (MODO_RODIZIO, MODO_TRILHA):
         raise HTTPException(422, f"Ordem invalida: {ordem}")
     if revisao not in (REVISAO_COMPLETA, REVISAO_ENXUTA):
-        raise HTTPException(422, f"Revisao invalida: {revisao}")
+        raise HTTPException(422, f"Revisão invalida: {revisao}")
 
     # lido ANTES de arquivar: e do plano ativo que o estudo ja feito vem
     anterior = plano_ativo(db) if trazer_progresso else None
@@ -108,7 +108,7 @@ def criar(
 def replanejar_plano(plano_id: int, request: Request, db: Session = Depends(get_db)):
     plano = db.get(Plano, plano_id)
     if not plano:
-        raise HTTPException(404, "Plano nao encontrado")
+        raise HTTPException(404, "Plano não encontrado")
 
     resultado = replanejar(db, plano)
     db.commit()
@@ -125,7 +125,7 @@ def ativar(plano_id: int, db: Session = Depends(get_db)):
     """Retoma um plano arquivado sem perder o historico do atual."""
     plano = db.get(Plano, plano_id)
     if not plano:
-        raise HTTPException(404, "Plano nao encontrado")
+        raise HTTPException(404, "Plano não encontrado")
     db.execute(update(Plano).values(ativo=False))
     plano.ativo = True
     db.commit()
@@ -140,7 +140,7 @@ def excluir(plano_id: int, db: Session = Depends(get_db)):
     """
     plano = db.get(Plano, plano_id)
     if not plano:
-        raise HTTPException(404, "Plano nao encontrado")
+        raise HTTPException(404, "Plano não encontrado")
     if plano.ativo:
         raise HTTPException(400, "Ative outro plano antes de excluir o atual")
 

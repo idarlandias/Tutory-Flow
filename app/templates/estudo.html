@@ -13,20 +13,20 @@
 <section class="cartao-agora brilho relative mb-4 overflow-hidden rounded-2xl p-4 text-white sm:p-5">
   <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">Revisar agora</p>
   <h2 class="mt-2 text-xl font-bold leading-snug sm:text-2xl">
-    {{ para_hoje }} {{ 'cartao vence' if para_hoje == 1 else 'cartoes vencem' }} hoje
+    {{ para_hoje }} {{ 'cartão vence' if para_hoje == 1 else 'cartões vencem' }} hoje
   </h2>
-  <p class="mt-1.5 text-sm text-white/90">Leva poucos minutos. Cartao revisado no dia certo fica na memoria por mais tempo.</p>
+  <p class="mt-1.5 text-sm text-white/90">Leva poucos minutos. Cartão revisado no dia certo fica na memória por mais tempo.</p>
   <a href="/estudo/revisar"
      class="mt-4 inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-indigo-800 shadow hover:bg-sky-50">
-    <span aria-hidden="true">&#9654;</span> Revisar {{ para_hoje }} {{ 'cartao' if para_hoje == 1 else 'cartoes' }}
+    <span aria-hidden="true">&#9654;</span> Revisar {{ para_hoje }} {{ 'cartão' if para_hoje == 1 else 'cartões' }}
   </a>
 </section>
 {% elif itens %}
 <section class="mb-4 flex items-center gap-3 rounded-2xl border border-emerald-500/40 bg-emerald-500/10 p-4">
   <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-600 text-white">{{ icone('certo', 'h-5 w-5') }}</span>
   <div>
-    <p class="font-semibold leading-tight">Nenhum cartao vencido hoje</p>
-    <p class="text-xs text-slate-400">Escolha um assunto abaixo para ver cartoes novos ou fazer um mini-simulado.</p>
+    <p class="font-semibold leading-tight">Nenhum cartão vencido hoje</p>
+    <p class="text-xs text-slate-400">Escolha um assunto abaixo para ver cartões novos ou fazer um mini-simulado.</p>
   </div>
 </section>
 {% endif %}
@@ -39,9 +39,9 @@
   <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
     <div class="flex items-start gap-3">
       <div class="min-w-0 flex-1">
-        <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ c.rotulo }}</span>
+        <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ c.rotulo|pt }}</span>
         <h2 class="mt-1.5 font-semibold leading-snug">
-          <a href="/estudo/{{ c.chave }}" class="hover:text-sky-400">{{ c.assunto }}</a>
+          <a href="/estudo/{{ c.chave }}" class="hover:text-sky-400">{{ c.assunto|pt }}</a>
         </h2>
       </div>
       {# resultado do ultimo mini-simulado: icone + numero + palavra #}
@@ -60,11 +60,11 @@
     {% if k.total %}
     <div class="mt-3">
       <div class="h-2 w-full overflow-hidden rounded-full bg-slate-800" role="img"
-           aria-label="{{ k.aprendidos }} de {{ k.total }} cartoes aprendidos">
+           aria-label="{{ k.aprendidos }} de {{ k.total }} cartões aprendidos">
         <div class="h-full rounded-full bg-emerald-500" style="width: {{ k.aprendidos / k.total * 100 }}%"></div>
       </div>
       <p class="mt-1.5 flex flex-wrap gap-x-3 text-xs text-slate-400">
-        <span>{{ k.aprendidos }}/{{ k.total }} cartoes aprendidos</span>
+        <span>{{ k.aprendidos }}/{{ k.total }} cartões aprendidos</span>
         {% if k.para_hoje %}<span class="font-medium text-sky-400">{{ k.para_hoje }} para hoje</span>{% endif %}
         {% if k.novos %}<span>{{ k.novos }} novos</span>{% endif %}
       </p>
@@ -91,14 +91,14 @@
 </div>
 {% else %}
 <section class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 text-sm text-slate-400">
-  Ainda nao ha conteudo de estudo publicado.
+  Ainda não há conteúdo de estudo publicado.
 </section>
 {% endif %}
 
 {% if assuntos_do_plano %}
 <p class="mt-4 text-xs text-slate-500">
-  Conteudo pronto para {{ com_conteudo }} de {{ assuntos_do_plano }} assuntos do seu plano.
-  Os demais entram aos poucos, na ordem da trilha. Onde ainda nao ha conteudo, o estudo
+  Conteúdo pronto para {{ com_conteudo }} de {{ assuntos_do_plano }} assuntos do seu plano.
+  Os demais entram aos poucos, na ordem da trilha. Onde ainda não há conteúdo, o estudo
   segue pelo material indicado em cada meta.
 </p>
 {% endif %}

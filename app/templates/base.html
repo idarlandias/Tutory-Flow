@@ -102,7 +102,7 @@
         </details>
       </nav>
       {% if plano is defined and plano %}
-      <span class="order-4 ml-auto text-xs text-slate-500 hidden sm:block">{{ plano.nome }}</span>
+      <span class="order-4 ml-auto text-xs text-slate-500 hidden sm:block">{{ plano.nome|pt }}</span>
       {% endif %}
     </div>
   </header>
@@ -115,7 +115,7 @@
      sem JavaScript — se o CDN cair, a navegacao continua inteira. Estudo mora
      aqui (e o que se abre toda hora); Agenda subiu para a barra de cima. #}
   <nav class="barra-baixo fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-900/80 backdrop-blur sm:hidden"
-       aria-label="Navegacao principal">
+       aria-label="Navegação principal">
     <div class="mx-auto flex max-w-md">
       {% for destino, rotulo, desenho in [
         ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
@@ -133,7 +133,7 @@
              stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="{{ desenho }}"/>
         </svg>
-        {{ rotulo }}
+        {{ rotulo|pt }}
       </a>
       {% endfor %}
     </div>

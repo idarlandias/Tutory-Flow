@@ -37,10 +37,10 @@ REFORCAR = "reforcar"
 DOMINADO = "dominado"
 
 ROTULO_ESTADO = {
-    NAO_INICIADO: "Nao iniciado",
+    NAO_INICIADO: "Não iniciado",
     EM_ESTUDO: "Em estudo",
     FALTA_TREINAR: "Falta treinar",
-    REFORCAR: "Reforcar",
+    REFORCAR: "Reforçar",
     DOMINADO: "Dominado",
 }
 

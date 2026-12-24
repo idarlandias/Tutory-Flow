@@ -339,11 +339,11 @@ def test_opcao_invalida_e_recusada_sem_mexer_no_plano_ativo(cliente):
 # ----------------------------------------------------------------- telas
 def test_hoje_mostra_o_que_estudar_agora_e_as_tres_provas(cliente):
     html = cliente.get("/").text
-    assert "Estude agora" in html and "Comecar agora" in html
-    for apelido in ("Jaguaribe - Transito", "Itaitinga - Transito", "Itaitinga - Guarda"):
+    assert "Estude agora" in html and "Começar agora" in html
+    for apelido in ("Jaguaribe - Trânsito", "Itaitinga - Trânsito", "Itaitinga - Guarda"):
         assert apelido in html
-    assert "Esta semana" in html and "Onde voce esta na trilha" in html
-    assert "voce esta aqui" in html
+    assert "Esta semana" in html and "Onde você está na trilha" in html
+    assert "você está aqui" in html
 
 
 def test_contagem_das_provas_junta_as_que_caem_no_mesmo_dia(cliente):
@@ -363,7 +363,7 @@ def test_o_anel_do_dia_traz_a_contagem_e_e_recarregado_pelo_htmx(cliente):
     """A contagem saiu de uma faixa propria e foi para dentro do cartao do
     anel, que e trocado a cada meta concluida: ela tem de vir no fragmento."""
     fragmento = cliente.get("/fragmentos/agora").text
-    for apelido in ("Jaguaribe - Transito", "Itaitinga - Transito", "Itaitinga - Guarda"):
+    for apelido in ("Jaguaribe - Trânsito", "Itaitinga - Trânsito", "Itaitinga - Guarda"):
         assert apelido in fragmento
     assert "do dia" in fragmento and 'href="/concursos"' in fragmento
 
@@ -386,7 +386,7 @@ def test_atraso_aparece_com_tamanho_e_botao_de_replanejar(cliente):
     # ordem da tela no celular: anel do dia, o que estudar agora, o atraso
     # logo abaixo, depois a lista de atrasadas e as metas do dia
     ordem = ["do dia</span>", "Estude agora", "Em atraso", 'id="atrasadas"', "Metas do dia",
-             "Onde voce esta na trilha"]
+             "Onde você está na trilha"]
     posicoes = [html.index(trecho) for trecho in ordem]
     assert posicoes == sorted(posicoes), dict(zip(ordem, posicoes))
     # o que esta atrasado e o que vem primeiro em "estude agora"
@@ -407,15 +407,15 @@ def test_tela_da_trilha_mostra_etapas_e_estados(cliente):
     assert r.status_code == 200
     html = r.text
     # o numero da etapa esta na bolinha da linha do tempo, nao no nome
-    assert "CTB - Codigo de Transito Brasileiro" in html
-    assert "1. CTB - Codigo" not in html
+    assert "CTB - Código de Trânsito Brasileiro" in html
+    assert "1. CTB - Código" not in html
     # as minimas ficam num bloco a parte, com a cota da semana
     assert "Toda semana, em paralelo" in html
-    assert "Informatica" in html and "1h por semana" in html
+    assert "Informática" in html and "1h por semana" in html
     assert "Ver os outros" in html, "a etapa da vez mostra o foco e guarda o resto"
-    assert "voce esta aqui" in html
+    assert "você está aqui" in html
     assert "Dominado" in html and "Falta treinar" in html
-    assert "fora do prazo" in html, "13h por semana nao cabem: a tela tem de avisar"
+    assert "fora do prazo" in html, "13h por semana não cabem: a tela tem de avisar"
 
 
 def test_tela_de_concursos_mostra_as_tres_provas_e_a_regra(cliente):
@@ -423,9 +423,9 @@ def test_tela_de_concursos_mostra_as_tres_provas_e_a_regra(cliente):
     assert r.status_code == 200
     html = r.text
     for texto in (
-        "Agente Municipal de Transito", "Guarda Municipal", "Prefeitura de Itaitinga/CE",
-        "R$ 3.928,30", "R$ 2.275,30", "R$ 130,00", "Para nao ser eliminado",
-        "Comum as bancas", "So IDIB", "So Instituto Consulpam", "Proximos prazos",
+        "Agente Municipal de Trânsito", "Guarda Municipal", "Prefeitura de Itaitinga/CE",
+        "R$ 3.928,30", "R$ 2.275,30", "R$ 130,00", "Para não ser eliminado",
+        "Comum às bancas", "Só IDIB", "Só Instituto Consulpam", "Próximos prazos",
     ):
         assert texto in html, f"faltou {texto!r}"
     assert html.count("8 acertos") == 2 and html.count("10 acertos") == 2
@@ -449,14 +449,14 @@ def test_concluir_teoria_na_enxuta_avisa_que_a_revisao_vem_depois(cliente):
 
     r = cliente.post(f"/metas/{teoria}/concluir", data={"minutos": 60})
     assert r.status_code == 200
-    assert "revisoes entram depois do exercicio" in r.text
-    assert "revisoes agendadas" not in r.text
+    assert "revisões entram depois do exercício" in r.text
+    assert "revisões agendadas" not in r.text
 
     r = cliente.post(
         f"/metas/{exercicio}/concluir", data={"minutos": 45, "acertos": 9, "total_questoes": 10}
     )
     assert r.status_code == 200
-    assert "3 revisoes agendadas" in r.text
+    assert "3 revisões agendadas" in r.text
     with SessionLocal() as db:
         revisoes = db.scalars(select(Meta).where(Meta.origem_id == exercicio)).all()
         assert sorted(m.ciclo for m in revisoes) == [1, 2, 3]
