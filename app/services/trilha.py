@@ -8,6 +8,12 @@ Tres estados por assunto, do mais claro ao mais forte:
 
 "Dominado" nao e "li tudo". Quem so leu fica em "falta treinar" ate resolver
 questao — e quem resolveu e ficou abaixo de 80% fica em "reforcar".
+
+Onde o assunto tem mini-simulado no app, quem decide e o ULTIMO mini entregue:
+80% ou mais domina, menos que isso manda reforcar — mesmo que a soma antiga de
+questoes diga outra coisa. E o ultimo, e nao o melhor, porque a pergunta e
+"voce sabe hoje?". Sem nenhum mini entregue, vale a regra das questoes
+registradas: o historico trazido de outro plano nao se perde.
 """
 from __future__ import annotations
 
@@ -17,7 +23,8 @@ from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
-from app.services import concursos
+from app.services import concursos, estudo
+from app.services import conteudo as acervo
 from app.services.planner import eh_minimo, horizonte
 
 QUESTOES_PARA_DOMINAR = 10
@@ -39,15 +46,23 @@ ROTULO_ESTADO = {
 
 
 def estado_do_assunto(
-    teoria_feita: int, teoria_total: int, acertos: int, questoes: int
+    teoria_feita: int,
+    teoria_total: int,
+    acertos: int,
+    questoes: int,
+    mini: bool | None = None,
 ) -> str:
+    """`mini`: True/False = passou ou nao no ultimo mini-simulado entregue;
+    None = nunca entregou um (ou o assunto nao tem mini)."""
     if teoria_total and teoria_feita >= teoria_total:
+        if mini is not None:
+            return DOMINADO if mini else REFORCAR
         if questoes >= QUESTOES_PARA_DOMINAR:
             if acertos / questoes >= TAXA_PARA_DOMINAR:
                 return DOMINADO
             return REFORCAR
         return FALTA_TREINAR
-    if teoria_feita or questoes:
+    if teoria_feita or questoes or mini is not None:
         return EM_ESTUDO
     return NAO_INICIADO
 
@@ -97,6 +112,7 @@ def panorama(db: Session, plano: Plano, hoje: date | None = None) -> dict:
     }
 
     siglas = {f.sigla: f for f in concursos.fichas(db) if f.sigla}
+    ultimas = estudo.ultimas_provas(db)
 
     etapas = []
     atual_marcada = False
@@ -112,7 +128,11 @@ def panorama(db: Session, plano: Plano, hoje: date | None = None) -> dict:
             # edital preve, senao ele sumiria da conta de "quanto falta"
             total = max(t["total"], previsto)
             acertos, total_q = questoes.get(assunto.id, (0, 0))
-            estado = estado_do_assunto(t["feito"], total, acertos, total_q)
+            material = acervo.por_assunto(assunto.nome)
+            prova = ultimas.get(material.chave) if material else None
+            estado = estado_do_assunto(
+                t["feito"], total, acertos, total_q, estudo.passou(prova) if prova else None
+            )
             contagem[estado] += 1
             feito_min += min(t["feito"], total)
             total_min += total
@@ -133,6 +153,8 @@ def panorama(db: Session, plano: Plano, hoje: date | None = None) -> dict:
                     "questoes": total_q,
                     "taxa": (acertos / total_q) if total_q else None,
                     "proxima": proxima,
+                    "conteudo": material,
+                    "mini": prova,
                     "sem_meta": t["total"] == 0,
                     "depois_da_prova": bool(proxima and proxima > limite),
                     "atrasado": bool(proxima and proxima < hoje),

@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
-from app.services import concursos, stats
+from app.services import concursos, estudo, stats
 from app.services import hoje as painel_hoje
 from app.services.planner import eh_minimo
 from app.routers.deps import (
@@ -113,6 +113,7 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
         "hoje": date.today(),
         "agora": painel_hoje.estudar_agora(db, metas, atrasadas),
         "atraso": painel_hoje.atraso(atrasadas, alvo),
+        "cartoes_hoje": estudo.cartoes_para_hoje(db),
         "anel": {
             "minutos": total,
             "feito": feito,

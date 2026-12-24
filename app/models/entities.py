@@ -586,3 +586,72 @@ class OpcoesPlano(Base):
     revisao: Mapped[str] = mapped_column(String(12), default="completa")
 
     plano: Mapped[Plano] = relationship(back_populates="opcoes")
+
+
+class CartaoEstudo(Base):
+    """Onde cada flashcard esta na repeticao espacada.
+
+    O cartao em si (frente, verso, base legal) mora em app/conteudo/*.yaml e
+    vai junto com o codigo; aqui fica so o que e do usuario. A chave e
+    "<conteudo>/<id do cartao>". Cartao que nunca foi visto nao tem linha.
+    """
+
+    __tablename__ = "cartoes_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    chave: Mapped[str] = mapped_column(String(120), unique=True, index=True)
+    # 0 = errou por ultimo (volta hoje); 1 a 5 = caixas com intervalo crescente
+    caixa: Mapped[int] = mapped_column(Integer, default=0)
+    proxima: Mapped[date] = mapped_column(Date, default=date.today, index=True)
+    vistas: Mapped[int] = mapped_column(Integer, default=0)
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    ultima_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+
+class ProvaEstudo(Base):
+    """Uma tentativa de mini-simulado (10 questoes de um assunto)."""
+
+    __tablename__ = "provas_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    tipo: Mapped[str] = mapped_column(String(12), default="mini")
+    conteudo_chave: Mapped[str] = mapped_column(String(80), index=True)
+    # meta de exercicio de onde a prova foi aberta, para oferecer concluir a
+    # meta com o resultado. Sem chave estrangeira: a prova sobrevive a meta.
+    meta_id: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    criada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+    concluida_em: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
+    acertos: Mapped[int] = mapped_column(Integer, default=0)
+    total: Mapped[int] = mapped_column(Integer, default=0)
+
+    respostas: Mapped[list[RespostaEstudo]] = relationship(
+        back_populates="prova", cascade="all, delete-orphan", order_by="RespostaEstudo.ordem"
+    )
+
+    @property
+    def taxa(self) -> float:
+        return self.acertos / self.total if self.total else 0.0
+
+    @property
+    def minutos(self) -> int:
+        fim = self.concluida_em or datetime.now()
+        return max(1, round((fim - self.criada_em).total_seconds() / 60))
+
+
+class RespostaEstudo(Base):
+    """Uma questao dentro de uma prova: a ordem sorteada e o que foi marcado."""
+
+    __tablename__ = "respostas_estudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    prova_id: Mapped[int] = mapped_column(ForeignKey("provas_estudo.id", ondelete="CASCADE"))
+    ordem: Mapped[int] = mapped_column(Integer)
+    questao_chave: Mapped[str] = mapped_column(String(120))
+    # ordem das alternativas nesta tentativa: "CAEBD" quer dizer que a 1a
+    # mostrada e a C do arquivo. Embaralhar evita decorar a posicao.
+    embaralho: Mapped[str] = mapped_column(String(5), default="ABCDE")
+    # letra ORIGINAL (do arquivo) da alternativa marcada; vazio = em branco
+    marcada: Mapped[str] = mapped_column(String(1), default="")
+    correta: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+
+    prova: Mapped[ProvaEstudo] = relationship(back_populates="respostas")

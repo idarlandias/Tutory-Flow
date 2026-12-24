@@ -46,6 +46,20 @@
          class="inline-flex items-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-indigo-800 shadow hover:bg-sky-50">
         <span aria-hidden="true">&#9654;</span> Comecar agora
       </a>
+      {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
+      {% if estudo and m.tipo.value in ('exercicio', 'revisao') and estudo.tem_mini %}
+      <form method="post" action="/estudo/{{ estudo.chave }}/mini">
+        <input type="hidden" name="meta" value="{{ m.id }}">
+        <button class="inline-flex items-center rounded-xl border border-white/60 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
+          Mini-simulado
+        </button>
+      </form>
+      {% elif estudo %}
+      <a href="/estudo/{{ estudo.chave }}"
+         class="inline-flex items-center rounded-xl border border-white/60 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
+        Resumo e flashcards
+      </a>
+      {% endif %}
       {% if m.assunto and m.assunto.material_url %}
       <a href="{{ m.assunto.material_url }}" target="_blank" rel="noopener"
          class="inline-flex items-center rounded-xl border border-white/60 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10">
@@ -107,6 +121,19 @@
     </div>
   </section>
 </div>
+
+{# cartoes de memoria que vencem hoje: revisao curta, fora das metas do plano #}
+{% if cartoes_hoje %}
+<a href="/estudo/revisar"
+   class="mt-3 flex items-center gap-3 rounded-2xl border border-sky-500/50 bg-sky-500/10 p-3 hover:bg-sky-500/20">
+  <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sky-600 text-sm font-bold text-white">{{ cartoes_hoje }}</span>
+  <span class="min-w-0 flex-1">
+    <span class="block text-sm font-semibold leading-tight">{{ 'Flashcard vence' if cartoes_hoje == 1 else 'Flashcards vencem' }} hoje</span>
+    <span class="block text-xs text-slate-400">Revisao rapida, alguns minutos</span>
+  </span>
+  <span class="shrink-0 text-sm font-semibold text-sky-400">Revisar <span aria-hidden="true">&rarr;</span></span>
+</a>
+{% endif %}
 
 {% if atraso %}
 <section class="mt-3 rounded-2xl border border-rose-500/50 bg-rose-500/10 p-4">

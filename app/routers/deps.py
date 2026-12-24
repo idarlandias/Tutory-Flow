@@ -50,6 +50,15 @@ def _sem_etiqueta(nota: str | None) -> str:
     return nota_sem_etiqueta(nota)
 
 
+def _conteudo_do(nome: str | None):
+    """Conteudo de estudo (resumo, cartoes, questoes) do assunto com este
+    nome, ou None. Os templates usam para mostrar o atalho "Estudar"."""
+    from app.services import conteudo
+
+    return conteudo.por_assunto(nome) if nome else None
+
+
+templates.env.globals["conteudo_do"] = _conteudo_do
 templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm

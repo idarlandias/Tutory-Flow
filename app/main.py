@@ -21,6 +21,7 @@ from app.routers import (
     cronograma,
     desempenho,
     erros,
+    estudo,
     materiais,
     metas,
     paginas,
@@ -30,6 +31,7 @@ from app.routers import (
     trilha,
 )
 from app.security import BasicAuthMiddleware
+from app.services import conteudo
 from app.services.seed import importar_pasta
 
 log = logging.getLogger("tutory")
@@ -58,6 +60,11 @@ async def lifespan(app: FastAPI):
     with SessionLocal() as db:
         editais = importar_pasta(db, BASE_DIR / "seeds")
         log.info("Editais disponiveis: %s", [e.nome for e in editais])
+
+    # Le o conteudo de estudo ja no boot: arquivo fora do formato derruba a
+    # subida com a mensagem do erro, em vez de virar erro 500 na tela Hoje
+    # depois que a versao nova ja esta no ar.
+    log.info("Conteudo de estudo: %d assuntos", len(conteudo.todos()))
 
     hora, minuto = settings.cobranca_hora.split(":")
     scheduler.add_job(
@@ -123,3 +130,4 @@ app.include_router(cobertura.router)
 app.include_router(erros.router)
 app.include_router(tarefas.router)
 app.include_router(trilha.router)
+app.include_router(estudo.router)

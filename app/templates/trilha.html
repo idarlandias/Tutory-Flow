@@ -46,6 +46,8 @@
       </p>
       <p class="mt-1 text-xs text-slate-500">
         As questoes entram quando voce conclui uma meta de exercicio ou de revisao.
+        Onde o assunto tem mini-simulado aqui no app, vale o ultimo que voce entregou:
+        {{ (t.taxa_para_dominar * 100) | round | int }}% ou mais domina; menos que isso fica em Reforcar.
       </p>
     </div>
   </div>
@@ -134,7 +136,9 @@
           <div class="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-slate-500">
             <span class="font-medium {{ ESTADO[i.estado][1] }}">{{ i.rotulo }}</span>
             {{ selos_prova(i.fichas, curto=true) }}
-            {% if i.questoes %}
+            {% if i.mini %}
+            <span>mini-simulado {{ i.mini.acertos }}/{{ i.mini.total }} ({{ i.mini.taxa | pct }})</span>
+            {% elif i.questoes %}
             <span>{{ i.acertos }}/{{ i.questoes }} questoes ({{ i.taxa | pct }})</span>
             {% endif %}
             {% if i.sem_meta or i.depois_da_prova %}
@@ -145,6 +149,12 @@
             <a href="/?dia={{ i.proxima }}" class="hover:text-sky-400">proximo bloco {{ i.proxima.strftime('%d/%m') }}</a>
             {% endif %}
           </div>
+          {% if i.conteudo %}
+          <a href="/estudo/{{ i.conteudo.chave }}"
+             class="mt-1.5 inline-flex items-center gap-1 rounded-full bg-sky-500/15 px-2.5 py-1 text-[11px] font-semibold text-sky-400 hover:bg-sky-500/25">
+            <span aria-hidden="true">&#9654;</span> Estudar aqui: resumo, flashcards e mini-simulado
+          </a>
+          {% endif %}
           {% if i.progresso and i.progresso < 100 %}
           <div class="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-slate-800">
             <div class="h-full rounded-full" style="width: {{ i.progresso }}%; background: {{ e.disciplina.cor }}"></div>

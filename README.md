@@ -303,7 +303,8 @@ e alterado.
 - **Trilha** (`/trilha`, `app/services/trilha.py`): cada disciplina e uma etapa, com os
   assuntos e o estado de cada um. *Dominado* exige teoria concluida **e** pelo menos 10
   questoes registradas no assunto com 80% de acerto; quem so leu fica em *Falta treinar*,
-  e quem treinou abaixo de 80% fica em *Reforcar*. Assunto que nao cabe ate a prova
+  e quem treinou abaixo de 80% fica em *Reforcar*. Onde ha mini-simulado no app, quem
+  decide e o ultimo entregue (secao Estudo, abaixo). Assunto que nao cabe ate a prova
   aparece como *fora do prazo*.
 - **Concursos** (`/concursos`, `app/services/concursos.py`): um cartao por prova com
   contagem regressiva, vagas, salario, estrutura e nota minima por disciplina; os proximos
@@ -315,6 +316,56 @@ e alterado.
 No celular, as cinco telas do dia a dia (Hoje, Trilha, Agenda, Erros, Concursos) ficam
 numa barra fixa embaixo.
 
+## Estudo: resumo, flashcards e mini-simulado
+
+`/estudo` traz o conteudo do proprio app para os assuntos que ja tem arquivo em
+`app/conteudo/`. Cada assunto tem tres passos:
+
+1. **Resumo** (`/estudo/<chave>`): blocos curtos, com o artigo ao lado de cada ponto e a
+   fonte oficial no rodape, com a data em que foi conferida.
+2. **Flashcards** (`/estudo/<chave>/cartoes`): repeticao espacada em caixas. *Errei* traz
+   o cartao de volta no mesmo dia; *Dificil* mantem o intervalo; *Acertei* aumenta. Os
+   intervalos sao 1, 3, 7, 14 e 30 dias. A tela Hoje avisa quando ha cartao vencido, e
+   `/estudo/revisar` junta os vencidos de todos os assuntos.
+3. **Mini-simulado**: 10 questoes sorteadas, com as alternativas embaralhadas a cada
+   tentativa. Passa com 80% (8 de 10). Depois da entrega vem o gabarito comentado, com a
+   base legal, a citacao literal da lei e a explicacao. Cada erro vai para o caderno de
+   erros com a resposta certa. Aberto a partir de uma meta de exercicio ou de revisao, o
+   resultado conclui a meta com um toque.
+
+Na Trilha, onde o assunto tem mini-simulado vale o **ultimo** que foi entregue: 80% ou
+mais (com a teoria concluida) e *Dominado*; menos que isso e *Reforcar*. Sem nenhum mini
+entregue, continua valendo a regra das questoes registradas, entao o historico trazido
+de outro plano nao se perde.
+
+O que mora onde:
+
+- `app/conteudo/*.yaml`: o conteudo (resumo, cartoes, questoes). Vai junto com o codigo e
+  nao e copiado para o banco. Formato e regras em `app/conteudo/_LEIAME.md`.
+- `app/services/conteudo.py`: le e valida os arquivos. Arquivo fora do formato derruba o
+  boot com a mensagem do que esta errado, em vez de publicar gabarito quebrado.
+- `app/services/estudo.py`: as caixas dos flashcards e a correcao do mini-simulado.
+- Tabelas novas, criadas sozinhas no boot: `cartoes_estudo`, `provas_estudo` e
+  `respostas_estudo`. Nenhuma tabela antiga muda. Nao ha chamada a API paga.
+
+**De onde vem o conteudo.** Do texto oficial da lei, escrito em portugues simples. As
+questoes sao originais; nada e copiado de banco de questoes, curso ou prova anterior.
+Toda questao cita artigo, paragrafo e inciso. Antes de publicar:
+
+```
+python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-oficial-baixada.htm>
+```
+
+O script confirma que cada citacao esta, literalmente, dentro do artigo citado. Os testes
+(`tests/test_conteudo.py`) repetem a conferencia contra o trecho guardado em
+`tests/fontes/`, provam por tabela-verdade o gabarito das questoes de logica e conferem
+que a base de cada questao de interpretacao existe no texto de apoio.
+
+**O que isso nao garante.** A conferencia pega citacao inventada e artigo trocado. Nao
+pega enunciado ambiguo. E a lei muda: se a data de conferencia de um assunto estiver
+antiga, rode o script de novo contra a pagina atual. O resumo tambem nao substitui a
+leitura da lei nem o seu material; ele e o roteiro e o treino.
+
 ## Estrutura
 
 ```
@@ -325,7 +376,8 @@ app/
   models/          # Edital, Disciplina, Assunto, Plano, Meta, Sessao
   schemas/         # pydantic (API JSON)
   routers/         # paginas, planos, metas, desempenho
-  services/        # planner, scheduler, revisao, stats, seed
+  services/        # planner, scheduler, revisao, stats, seed, conteudo, estudo
+  conteudo/        # resumo, flashcards e questoes por assunto (YAML)
   templates/       # Jinja2 + HTMX
   static/          # cronometro (Alpine) e css
 seeds/             # editais em YAML

@@ -1,0 +1,79 @@
+# Conteudo de estudo
+
+Um arquivo `.yaml` por assunto: resumo, flashcards e questoes. O app le esta
+pasta ao iniciar (`app/services/conteudo.py`); nada daqui vai para o banco.
+Fica dentro de `app/` porque o Dockerfile so copia `app` e `seeds`.
+
+## Regras
+
+1. **Fonte oficial.** O conteudo sai do texto da lei ou da resolucao, na
+   pagina oficial (Planalto, Senatran, prefeitura). Nao sai de apostila.
+2. **Questao original.** Nada copiado de banco de questoes, de curso ou de
+   prova anterior. A questao e escrita para este app, a partir da lei.
+3. **Toda questao cita a base**: artigo, paragrafo e inciso (`base`) e, quando
+   a base e lei, a citacao literal (`trecho`). Em Portugues e Logica, a `base`
+   e a regra usada ou o trecho do texto de apoio.
+4. **Gabarito nao se inventa.** Se a lei nao responde, a questao nao entra.
+5. **Portugues simples**, com acento. Frase curta. Sem juridiques no enunciado.
+6. `conferido_em` e a data em que as citacoes foram conferidas contra a fonte.
+   So muda depois de rodar a conferencia (abaixo).
+
+## Formato
+
+```yaml
+chave: ctb-normas-de-circulacao          # minusculas, numeros e hifen; nao muda depois de publicado
+assunto: "Normas gerais de circulacao e conduta (art. 26-67)"   # nome EXATO do assunto no seed
+rotulo: "CTB"
+fonte:
+  nome: "Lei 9.503/1997 (CTB), texto compilado do Planalto"
+  url: "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"   # pode ficar vazio
+  conferido_em: "2026-12-24"
+aviso: "opcional: o que este conteudo NAO cobre"
+textos:                                   # opcional: textos de apoio (interpretacao)
+  t1: "..."
+resumo:
+  - titulo: "..."
+    pontos:
+      - texto: "..."
+        base: "art. 29, I"                # opcional no resumo
+flashcards:
+  - id: c01
+    frente: "pergunta"
+    verso: "resposta"
+    base: "CTB, art. 29, II"
+questoes:
+  - id: q01
+    texto: t1                             # opcional: chave de `textos`
+    enunciado: "..."
+    alternativas: ["...", "...", "...", "...", "..."]   # sempre 5, todas diferentes
+    correta: C                            # letra da alternativa certa, na ordem do arquivo
+    base: "CTB, art. 61, § 1º, I, b"
+    trecho: "citacao literal da lei"      # obrigatorio quando a base e lei
+    explicacao: "por que a certa e certa"
+```
+
+O mini-simulado sorteia 10 questoes e embaralha as alternativas a cada
+tentativa; por isso o assunto precisa de pelo menos 10 questoes, e nenhuma
+alternativa pode dizer "a alternativa anterior" ou "todas as anteriores".
+
+`id` de cartao e de questao nao muda depois de publicado: o progresso do
+usuario aponta para `<chave>/<id>`. Para retirar uma questao, apague-a; o
+historico de provas antigas simplesmente deixa de mostra-la.
+
+## Conferencia
+
+```
+python scripts/conferir_conteudo.py app/conteudo/<arquivo>.yaml <pagina-baixada.htm>
+```
+
+Verifica que cada `trecho` esta literalmente na fonte e dentro do artigo
+citado. `tests/test_conteudo.py` repete a conferencia contra os trechos
+guardados em `tests/fontes/` e prova por tabela-verdade o gabarito das
+questoes de logica.
+
+## O que a conferencia NAO garante
+
+Ela pega citacao inventada, artigo trocado e lei alterada. Nao pega enunciado
+ambiguo nem alternativa "errada" que tambem possa ser defendida. Isso e
+leitura humana: se uma questao parecer errada, confira o `trecho` e corrija o
+arquivo.

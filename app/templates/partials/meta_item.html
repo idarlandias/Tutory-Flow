@@ -59,6 +59,25 @@
       </div>
       {% endif %}
 
+      {# conteudo do proprio app para este assunto: ler, fixar e provar #}
+      {% set estudo = conteudo_do(meta.assunto.nome) if meta.assunto else none %}
+      {% if estudo %}
+      <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs">
+        <a href="/estudo/{{ estudo.chave }}"
+           class="rounded-full bg-sky-500/15 px-2.5 py-1 font-semibold text-sky-400 hover:bg-sky-500/25">Resumo</a>
+        {% if estudo.cartoes %}
+        <a href="/estudo/{{ estudo.chave }}/cartoes"
+           class="rounded-full bg-sky-500/15 px-2.5 py-1 font-semibold text-sky-400 hover:bg-sky-500/25">Flashcards</a>
+        {% endif %}
+        {% if estudo.tem_mini and not concluida and not pulada and meta.tipo.value in ('exercicio', 'revisao') %}
+        <form method="post" action="/estudo/{{ estudo.chave }}/mini">
+          <input type="hidden" name="meta" value="{{ meta.id }}">
+          <button class="rounded-full bg-sky-600 px-2.5 py-1 font-semibold text-white hover:bg-sky-500">Mini-simulado</button>
+        </form>
+        {% endif %}
+      </div>
+      {% endif %}
+
       {% if concluida and meta.sessoes %}
       {% set s = meta.sessoes[-1] %}
       <p class="mt-1 text-xs text-emerald-400">

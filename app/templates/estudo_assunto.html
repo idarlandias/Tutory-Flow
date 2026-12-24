@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block titulo %}{{ conteudo.rotulo }} · Resumo · Tutory-Flow{% endblock %}
+{% block largura %}max-w-3xl{% endblock %}
+{% from "partials/icones.html" import icone %}
+
+{% block conteudo %}
+<p class="mb-2 text-xs text-slate-500"><a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a></p>
+<div class="mb-4">
+  <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ conteudo.rotulo }}</span>
+  <h1 class="mt-1.5 text-xl font-semibold leading-snug">{{ conteudo.assunto }}</h1>
+</div>
+
+{# ---------- os tres passos: ler, fixar, provar ---------- #}
+<section class="mb-4 grid grid-cols-3 gap-2 text-center">
+  <a href="#resumo" class="rounded-xl border border-slate-800 bg-slate-900/60 p-3 hover:border-sky-500">
+    <p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">1 &middot; Ler</p>
+    <p class="mt-1 text-sm font-semibold">Resumo</p>
+    <p class="text-[11px] text-slate-400">{{ conteudo.resumo | length }} blocos</p>
+  </a>
+  <a href="/estudo/{{ conteudo.chave }}/cartoes" class="rounded-xl border border-slate-800 bg-slate-900/60 p-3 hover:border-sky-500">
+    <p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">2 &middot; Fixar</p>
+    <p class="mt-1 text-sm font-semibold">Flashcards</p>
+    <p class="text-[11px] {{ 'font-medium text-sky-400' if cartoes.para_hoje else 'text-slate-400' }}">
+      {% if cartoes.para_hoje %}{{ cartoes.para_hoje }} para hoje{% elif cartoes.novos %}{{ cartoes.novos }} novos{% else %}{{ cartoes.aprendidos }}/{{ cartoes.total }} aprendidos{% endif %}
+    </p>
+  </a>
+  <form method="post" action="/estudo/{{ conteudo.chave }}/mini" class="contents">
+    <button {% if not conteudo.tem_mini %}disabled{% endif %}
+            class="rounded-xl border p-3 text-center
+                   {{ 'border-emerald-500/50 bg-emerald-500/10' if passou else 'border-slate-800 bg-slate-900/60 hover:border-sky-500' }}">
+      <p class="text-[10px] font-bold uppercase tracking-widest text-slate-500">3 &middot; Provar</p>
+      <p class="mt-1 text-sm font-semibold">Mini-simulado</p>
+      <p class="text-[11px] {{ 'text-emerald-400' if passou else ('text-amber-400' if prova else 'text-slate-400') }}">
+        {% if em_aberto %}continuar{% elif prova %}{{ prova.acertos }}/{{ prova.total }} &middot; {{ 'passou' if passou else 'refazer' }}{% else %}10 questoes{% endif %}
+      </p>
+    </button>
+  </form>
+</section>
+
+{% if conteudo.aviso %}
+<p class="mb-4 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm text-slate-200">
+  <span class="font-semibold text-amber-400">&#9888; Atencao:</span> {{ conteudo.aviso }}
+</p>
+{% endif %}
+
+{# ---------- resumo: um cartao por bloco, a base de cada ponto ao lado ---------- #}
+<div id="resumo" class="scroll-mt-24 space-y-3">
+  {% for secao in conteudo.resumo %}
+  <section class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+    <h2 class="flex items-center gap-2 font-semibold leading-snug">
+      <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">{{ loop.index }}</span>
+      {{ secao.titulo }}
+    </h2>
+    <ul class="mt-3 space-y-2.5">
+      {% for ponto in secao.pontos %}
+      <li class="flex gap-2.5 text-[15px] leading-relaxed">
+        <span class="mt-2.5 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400" aria-hidden="true"></span>
+        <p class="min-w-0">
+          {{ ponto.texto }}
+          {% if ponto.base %}
+          <span class="ml-1 whitespace-nowrap rounded border border-slate-700 px-1.5 py-0.5 align-middle text-[11px] font-medium text-slate-400">{{ ponto.base }}</span>
+          {% endif %}
+        </p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endfor %}
+</div>
+
+{# ---------- de onde veio ---------- #}
+<p class="mt-4 text-xs leading-relaxed text-slate-500">
+  Fonte: {% if conteudo.fonte_url %}<a href="{{ conteudo.fonte_url }}" target="_blank" rel="noopener" class="text-sky-400 hover:underline">{{ conteudo.fonte_nome }}</a>{% else %}{{ conteudo.fonte_nome }}{% endif %}.
+  Conferido em {{ conteudo.conferido_br }}.
+  {% if conteudo.fonte_url %}Lei muda: se a data estiver antiga, confira o texto atual antes da prova.{% endif %}
+</p>
+
+<div class="mt-4 flex flex-wrap gap-2">
+  <a href="/estudo/{{ conteudo.chave }}/cartoes"
+     class="inline-flex items-center rounded-xl border border-slate-700 px-4 py-2.5 text-sm font-semibold text-slate-200 hover:text-sky-400">
+    Ir para os flashcards
+  </a>
+  {% if conteudo.tem_mini %}
+  <form method="post" action="/estudo/{{ conteudo.chave }}/mini">
+    <button class="inline-flex items-center rounded-xl bg-sky-600 px-4 py-2.5 text-sm font-bold text-white hover:bg-sky-500">
+      {{ 'Continuar o mini-simulado' if em_aberto else 'Fazer o mini-simulado' }}
+    </button>
+  </form>
+  {% endif %}
+</div>
+{% endblock %}

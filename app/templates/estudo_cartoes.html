@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block titulo %}Flashcards · Tutory-Flow{% endblock %}
+{% block largura %}max-w-xl{% endblock %}
+
+{% block conteudo %}
+<p class="mb-2 text-xs text-slate-500">
+  {% if conteudo %}<a href="/estudo/{{ conteudo.chave }}" class="hover:text-sky-400">&larr; {{ conteudo.rotulo }} &middot; resumo</a>
+  {% else %}<a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a>{% endif %}
+</p>
+<div class="mb-4">
+  <h1 class="text-xl font-semibold leading-snug">Flashcards</h1>
+  <p class="text-sm text-slate-400">{{ conteudo.assunto if conteudo else 'Revisao do dia: cartoes vencidos de todos os assuntos' }}</p>
+</div>
+
+{% include "partials/cartao.html" %}
+
+<p class="mt-4 text-xs leading-relaxed text-slate-500">
+  Tente responder de cabeca antes de abrir. Errei: o cartao volta ainda hoje.
+  Dificil: fica no mesmo intervalo. Acertei: o intervalo cresce.
+</p>
+{% endblock %}

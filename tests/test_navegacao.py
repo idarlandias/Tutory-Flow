@@ -20,7 +20,8 @@ from app.models import Edital
 # comporta um sétimo item solto — ela ja vazou a largura do celular assim.
 NO_MENU = ["/cronograma", "/simulados", "/materiais", "/plano/novo"]
 SOLTOS = [
-    "/", "/trilha", "/agenda", "/erros", "/cobertura", "/desempenho", "/apostas", "/concursos",
+    "/", "/trilha", "/agenda", "/erros", "/estudo", "/cobertura", "/desempenho", "/apostas",
+    "/concursos",
 ]
 # No celular, estas cinco moram na barra de baixo, ao alcance do polegar.
 BARRA_DE_BAIXO = ["/", "/trilha", "/agenda", "/erros", "/concursos"]
