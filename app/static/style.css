@@ -122,8 +122,8 @@ html[data-tema="claro"] .text-slate-100,
 html[data-tema="claro"] .text-slate-200 { color: #1e293b !important; }
 html[data-tema="claro"] .text-slate-300 { color: #334155 !important; }
 html[data-tema="claro"] .text-slate-400 { color: #475569 !important; }
-html[data-tema="claro"] .text-slate-500 { color: #64748b !important; }
-html[data-tema="claro"] .text-slate-600 { color: #94a3b8 !important; }
+html[data-tema="claro"] .text-slate-500 { color: #56657a !important; }
+html[data-tema="claro"] .text-slate-600 { color: #5b6b80 !important; }
 
 html[data-tema="claro"] .ring-slate-950,
 html[data-tema="claro"] .ring-slate-700\/40,
@@ -134,12 +134,59 @@ html[data-tema="claro"] .ring-slate-600\/30 { --tw-ring-color: #cbd5e1 !importan
 html[data-tema="claro"] ::-webkit-scrollbar-track { background: #e2e8f0; }
 html[data-tema="claro"] ::-webkit-scrollbar-thumb { background: #94a3b8; }
 
-/* as cores de acento (sky, emerald, amber) ficam como estao: elas carregam
-   significado — verde e feito, ambar e atencao — e trocar confundiria. Só o
-   fundo translucido delas precisa de mais opacidade para aparecer no claro. */
-html[data-tema="claro"] [class*="bg-emerald-950"],
-html[data-tema="claro"] [class*="bg-amber-950"],
-html[data-tema="claro"] [class*="bg-sky-950"] { background-color: #f8fafc !important; }
+/* cores de acento: o MATIZ fica (verde e feito, ambar e atencao, vermelho e
+   erro, azul e link), mas o tom desce para o 700/800 da mesma familia. Os
+   tons 300/400 foram escolhidos para fundo escuro; sobre branco ficavam com
+   contraste perto de 2:1. Todos os tons abaixo passam de 4.5:1 sobre o cartao
+   branco e sobre o fundo da pagina (tests/test_tema.py faz a conta). */
+html[data-tema="claro"] .text-sky-200,
+html[data-tema="claro"] .text-sky-300,
+html[data-tema="claro"] .text-sky-400,
+html[data-tema="claro"] .text-sky-500,
+html[data-tema="claro"] .hover\:text-sky-400:hover { color: #1b5eb4 !important; }
+html[data-tema="claro"] .text-emerald-300,
+html[data-tema="claro"] .text-emerald-400,
+html[data-tema="claro"] .text-emerald-600 { color: #047857 !important; }
+html[data-tema="claro"] .text-amber-200\/70,
+html[data-tema="claro"] .text-amber-200\/60,
+html[data-tema="claro"] .text-amber-300,
+html[data-tema="claro"] .text-amber-400 { color: #92400e !important; }
+html[data-tema="claro"] .text-rose-300,
+html[data-tema="claro"] .text-rose-400,
+html[data-tema="claro"] .hover\:text-rose-400:hover,
+html[data-tema="claro"] .hover\:text-red-300:hover,
+html[data-tema="claro"] .hover\:text-red-400:hover { color: #be123c !important; }
+html[data-tema="claro"] .text-violet-300,
+html[data-tema="claro"] .text-violet-400 { color: #6d28d9 !important; }
+
+/* botao de cor cheia: no escuro o texto herdava o cinza-claro do body; no
+   claro herdava o cinza-escuro e ficava ilegivel sobre o azul. Texto branco
+   sempre, e verde/ambar um tom abaixo para o branco passar de 4.5:1. */
+html[data-tema="claro"] .bg-sky-600,
+html[data-tema="claro"] .bg-emerald-600,
+html[data-tema="claro"] .bg-rose-600,
+html[data-tema="claro"] .bg-amber-600 { color: #ffffff !important; }
+html[data-tema="claro"] .bg-emerald-600 { background-color: #047857 !important; }
+html[data-tema="claro"] .bg-amber-600 { background-color: #b45309 !important; }
+
+/* item concluido fica apagado, mas no claro apagar demais tira a leitura:
+   o riscado ja diz que esta feito. */
+html[data-tema="claro"] .opacity-50,
+html[data-tema="claro"] .opacity-60 { opacity: 1 !important; }
+
+/* o fundo translucido delas precisa de mais opacidade para aparecer no claro */
+/* fundo de aviso: no escuro e um tom 900 quase transparente; sobre branco
+   o mesmo tom escurecia o cartao e roubava contraste do texto. No claro vira
+   o tom 50 da mesma familia. */
+html[data-tema="claro"] .bg-emerald-950\/30,
+html[data-tema="claro"] .bg-emerald-900\/20,
+html[data-tema="claro"] .bg-emerald-900\/15 { background-color: #ecfdf5 !important; }
+html[data-tema="claro"] .bg-emerald-600\/30 { background-color: #d1fae5 !important; }
+html[data-tema="claro"] .bg-amber-950\/25,
+html[data-tema="claro"] .bg-amber-900\/20 { background-color: #fffbeb !important; }
+html[data-tema="claro"] .bg-sky-950\/30,
+html[data-tema="claro"] .bg-sky-950\/20,
+html[data-tema="claro"] .bg-sky-900\/30 { background-color: #eff6ff !important; }
 
 html[data-tema="claro"] .nav-ativo { color: #0f172a; }
 html[data-tema="claro"] .trilho { stroke: #e2e8f0; }
