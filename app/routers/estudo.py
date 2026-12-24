@@ -61,12 +61,34 @@ def indice(request: Request, db: Session = Depends(get_db)):
     nomes = (
         {a.nome for d in plano.edital.disciplinas for a in d.assuntos} if plano else set()
     )
+    # a lista segue a ordem em que o plano manda estudar, agrupada por materia
+    posicao = (
+        {
+            a.nome: (i, j)
+            for i, d in enumerate(plano.edital.disciplinas)
+            for j, a in enumerate(d.assuntos)
+        }
+        if plano
+        else {}
+    )
+    fora_do_plano = (len(posicao), 0)
+    itens.sort(key=lambda i: (posicao.get(i["conteudo"].assunto, fora_do_plano), i["conteudo"].assunto))
+    grupos: dict[str, dict] = {}
+    for item in itens:
+        grupo = grupos.setdefault(item["conteudo"].rotulo, {"rotulo": item["conteudo"].rotulo, "itens": []})
+        grupo["itens"].append(item)
+    for grupo in grupos.values():
+        grupo["dominados"] = sum(1 for i in grupo["itens"] if i["passou"])
     return templates.TemplateResponse(
         request,
         "estudo.html",
         {
             "plano": plano,
             "itens": itens,
+            "grupos": list(grupos.values()),
+            "dominados": sum(1 for i in itens if i["passou"]),
+            "cartoes_aprendidos": sum(i["cartoes"]["aprendidos"] for i in itens),
+            "cartoes_total": sum(i["cartoes"]["total"] for i in itens),
             "para_hoje": motor.cartoes_para_hoje(db),
             "assuntos_do_plano": len(nomes),
             "com_conteudo": sum(1 for c in acervo.todos() if c.assunto in nomes),

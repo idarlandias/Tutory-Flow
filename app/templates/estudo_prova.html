@@ -16,10 +16,10 @@
 
 {# navegacao: um botao por questao. Respondida = cheia; em branco = contorno;
    a atual tem anel. O numero esta sempre escrito: a cor nao e o unico sinal. #}
-<nav class="mb-4 flex flex-wrap gap-1.5" aria-label="Questões">
+<nav class="mb-4 grid grid-cols-10 gap-1.5" aria-label="Questões">
   {% for r in respostas %}
   <a href="/estudo/prova/{{ prova.id }}?q={{ r.ordem }}"
-     class="flex h-9 w-9 items-center justify-center rounded-lg text-sm font-semibold
+     class="flex h-9 items-center justify-center rounded-lg text-sm font-semibold
             {{ 'bg-sky-600 text-white' if r.marcada else 'border border-slate-700 text-slate-400' }}
             {{ 'ring-2 ring-sky-400 ring-offset-2 ring-offset-transparent' if r.ordem == atual.ordem }}"
      {% if r.ordem == atual.ordem %}aria-current="step"{% endif %}

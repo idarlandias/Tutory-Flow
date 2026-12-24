@@ -143,6 +143,28 @@ No celular a tela Hoje segue esta ordem: anel do dia com a contagem das provas,
 fim, onde voce esta na trilha e a semana. A barra de baixo tem Hoje, Trilha,
 Estudo, Erros e Concursos; a Agenda fica na barra de cima.
 
+
+**Acentos na tela (`app/services/acentos.py`, filtro `|pt`).** O banco e os seeds guardam os
+nomes sem acento ("Infracoes de transito") e eles nao podem ser renomeados: o progresso de
+um plano para o outro e casado pelo nome. O acento entra so na hora de mostrar:
+
+```
+{{ assunto.nome|pt }}   ->   Infrações de trânsito
+```
+
+- Use `|pt` em todo nome que vem do banco ou dos seeds e aparece como texto. Nunca em
+  `value=`, `href=`, `name=` ou atributo HTMX/Alpine (ha teste que barra).
+- Texto fixo de template e mensagem do Python sao escritos ja com acento.
+- O filtro so troca palavra de leitura unica (sufixos -cao/-coes/-ao/-oes e um dicionario).
+  "e"/"é", "esta"/"está", "tem"/"têm", "as"/"às" dependem da frase e ficam como estao: em
+  texto longo vindo dos seeds (descricao de evento do cronograma) ainda pode faltar um "é".
+- Valor gravado nao muda: motivo do erro e titulo de revisao continuam sem acento no banco.
+
+**Tela Estudo.** Lista na ordem do plano, agrupada por materia. Em cada assunto: anel azul
+(quanto dos cartoes ja foi aprendido), resultado do ultimo mini-simulado (icone + numero +
+palavra) e tres botoes do mesmo tamanho. No mini-simulado, os dez numeros das questoes cabem
+em uma linha no celular.
+
 ### 6. Agenda da semana
 
 Os sete dias aparecem lado a lado (uma coluna por dia em telas largas, empilhados no
