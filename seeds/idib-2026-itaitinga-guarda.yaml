@@ -14,8 +14,8 @@
 #   - Aprovacao (11.6): 50% dos pontos de CADA disciplina E 50% do total.
 #     Sem arredondamento (14.1.1). Na pratica: 8 de 15 em Portugues, 3 de 5
 #     em Itaitinga, em Logica e em Informatica, 10 de 20 nos Especificos.
-#     `nota_minima: 35` guarda so o minimo do TOTAL; o minimo por disciplina
-#     ainda nao tem campo no app.
+#     `nota_minima: 35` guarda o minimo do TOTAL; o minimo por disciplina
+#     esta no bloco `ficha:` (campo `minimo` de cada linha da estrutura).
 #   - 25 vagas (23 ampla + 2 PcD) + 50 de cadastro reserva; R$ 2.275,30; 36h (Anexo I).
 #   - A lista de assuntos (Anexo II) e o cronograma (Anexo V).
 #
@@ -36,6 +36,32 @@ edital:
   total_questoes: 50
   total_pontos: 70
   nota_minima: 35
+
+# Ficha do concurso: o que aparece na tela Concursos. Tudo lido no edital
+# (Anexo I para vagas e salario; itens 11.1, 11.6, 11.7 e 14.1.1 para a prova).
+# `minimo` e o numero de acertos que da 50% dos pontos da disciplina.
+ficha:
+  sigla: "G"
+  apelido: "Itaitinga - Guarda"
+  cargo: "Guarda Municipal"
+  orgao: "Prefeitura de Itaitinga/CE"
+  cor: "#c026d3"
+  horario: "14h as 18h"
+  duracao_min: 240
+  alternativas: 5
+  vagas: 25
+  cadastro_reserva: 50
+  salario: 2275.30
+  taxa: 130.00
+  inscricao_ate: "2027-01-25"
+  minimo_disciplina: 0.5
+  regra: "50% dos pontos em CADA disciplina e 50% do total (35 de 70), sem arredondamento (11.6 e 14.1.1)."
+  estrutura:
+    - { nome: "Lingua Portuguesa", questoes: 15, pontos: 15, minimo: 8 }
+    - { nome: "Conhecimentos de Itaitinga", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Raciocinio Logico Matematico", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Informatica", questoes: 5, pontos: 5, minimo: 3 }
+    - { nome: "Conhecimentos Especificos", questoes: 20, pontos: 40, minimo: 10 }
 
 disciplinas:
   # 20 questoes, peso 2 = 40 dos 70 pontos. Minimo: 10 acertos. E tambem o

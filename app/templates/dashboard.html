@@ -32,6 +32,38 @@
   </div>
 </div>
 
+{% if provas %}
+{# contagem regressiva de cada prova; rola de lado no celular #}
+<a href="/concursos" class="sem-barra -mx-4 mb-4 flex gap-2 overflow-x-auto px-4 sm:mx-0 sm:px-0"
+   aria-label="Ver os concursos lado a lado">
+  {% for c in provas %}
+  <div class="flex min-w-[150px] flex-1 items-center gap-3 rounded-xl border border-slate-800 bg-slate-900/60 px-3 py-2">
+    <span class="h-9 w-1.5 shrink-0 rounded-full" style="background: {{ c.ficha.cor }}"></span>
+    <div class="min-w-0">
+      <p class="truncate text-[11px] text-slate-400">{{ c.ficha.apelido }}</p>
+      <p class="text-base font-bold leading-tight">
+        {% if c.dias is none %}sem data
+        {% elif c.dias > 1 %}{{ c.dias }} dias
+        {% elif c.dias == 1 %}amanha
+        {% elif c.dias == 0 %}e hoje
+        {% else %}ja foi{% endif %}
+      </p>
+      {% if c.edital.data_prova %}
+      <p class="text-[10px] text-slate-500">{{ c.edital.data_prova.strftime('%d/%m/%Y') }}</p>
+      {% endif %}
+    </div>
+  </div>
+  {% endfor %}
+</a>
+{% endif %}
+
+<div id="agora" class="mb-4"
+     hx-get="/fragmentos/agora?dia={{ dia }}"
+     hx-trigger="metaConcluida from:body"
+     hx-swap="innerHTML">
+  {% include "partials/agora.html" %}
+</div>
+
 <div id="resumo-dia" class="mb-5"
      hx-get="/fragmentos/resumo-dia?dia={{ dia }}"
      hx-trigger="metaConcluida from:body"
@@ -49,6 +81,18 @@
   {% if criado.sobra %}
   <span class="text-amber-400">
     {{ criado.sobra }} blocos nao couberam no prazo — reduza o escopo ou aumente as horas.
+  </span>
+  {% endif %}
+  {% if criado.herdadas %}
+  <span class="block mt-1">
+    {{ criado.herdadas }} metas ja concluidas vieram do plano anterior — o que voce
+    estudou nao voltou para a fila.
+    {% if criado.sem_par %}
+    <span class="text-amber-400">
+      {{ criado.sem_par }} assuntos estudados nao existem neste edital com o mesmo nome e
+      ficaram guardados so no plano antigo.
+    </span>
+    {% endif %}
   </span>
   {% endif %}
   <a href="/agenda" class="ml-1 underline">ver a semana</a>
@@ -70,6 +114,69 @@
 
 <div id="aviso" class="mb-4"></div>
 
+{# ---------- a semana e o andamento por disciplina ---------- #}
+{# grid-cols-1 e min-w-0: sem eles a coluna unica do celular cresce ate caber
+   o nome mais comprido de disciplina e a tela inteira vaza para o lado #}
+<div class="mb-5 grid grid-cols-1 gap-4 lg:grid-cols-2">
+
+  <section class="min-w-0 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+    <div class="flex items-baseline justify-between gap-2">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Esta semana</h2>
+      <p class="text-xs text-slate-400">
+        <span class="font-semibold text-slate-200">{{ semana.feito | hm }}</span> de {{ semana.planejado | hm }}
+      </p>
+    </div>
+    <div class="mt-3 flex items-end gap-1.5 sm:gap-3">
+      {% for c in semana.colunas %}
+      <a href="/?dia={{ c.dia }}" class="flex min-w-0 flex-1 flex-col items-center gap-1"
+         title="{{ DIAS_PT[c.dia.weekday()] }} {{ c.dia.strftime('%d/%m') }}: {{ c.feito | hm }} feitos de {{ c.planejado | hm }}{% if c.pendentes %} — {{ c.pendentes }} pendentes{% endif %}">
+        <span class="h-3 text-[10px] leading-none text-slate-400">{{ c.feito | hm if c.feito }}</span>
+        <div class="relative flex h-24 w-full max-w-[30px] items-end">
+          <div class="w-full rounded-t bg-slate-700" style="height: {{ [c.altura, 2] | max }}%"></div>
+          <div class="absolute bottom-0 w-full rounded-t bg-emerald-500" style="height: {{ c.altura_feito }}%"></div>
+        </div>
+        <span class="text-[11px] {{ 'font-bold text-sky-400' if c.hoje else 'text-slate-500' }}">
+          {{ DIAS_PT[c.dia.weekday()][:3] }}
+        </span>
+        <span class="h-3 text-[10px] leading-none text-rose-400">
+          {% if c.pendentes %}&#9888; {{ c.pendentes }}{% endif %}
+        </span>
+      </a>
+      {% endfor %}
+    </div>
+    <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-[11px] text-slate-400">
+      <li class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-sm bg-emerald-500"></span>feito</li>
+      <li class="flex items-center gap-1.5"><span class="h-2 w-2 rounded-sm bg-slate-700"></span>planejado</li>
+      <li class="flex items-center gap-1.5"><span class="text-rose-400">&#9888;</span>metas que ficaram para tras</li>
+    </ul>
+  </section>
+
+  <section class="min-w-0 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+    <div class="flex items-baseline justify-between gap-2">
+      <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Andamento por disciplina</h2>
+      <a href="/trilha" class="text-xs text-sky-400 hover:underline">abrir a trilha</a>
+    </div>
+    <ul class="mt-3 space-y-2.5">
+      {% for d in disciplinas %}
+      <li>
+        <div class="flex items-center gap-2 text-sm">
+          <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ d.cor }}"></span>
+          <span class="truncate {{ 'font-semibold' if d.atual }}">{{ d.nome }}</span>
+          {% if d.atual %}
+          <span class="shrink-0 rounded-full bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-sky-400">voce esta aqui</span>
+          {% endif %}
+          <span class="ml-auto shrink-0 text-xs text-slate-400">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
+        </div>
+        <div class="mt-1 h-1.5 w-full overflow-hidden rounded-full bg-slate-800"
+             title="{{ d.nome }}: teoria concluida em {{ d.assuntos_feitos }} de {{ d.assuntos_total }} assuntos">
+          <div class="h-full rounded-full" style="width: {{ (d.cobertura * 100) | round }}%; background: {{ d.cor }}"></div>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+
 {# ---------- duas colunas: metas + painel lateral ---------- #}
 {# 2xl vira 4 colunas (metas 2 + lateral 2): com 3 metas no dia, a coluna
    da esquerda acaba cedo e sobrava um vazio enorme embaixo dela enquanto
@@ -78,10 +185,10 @@
 
   <div class="min-w-0 lg:col-span-2">
     {% if atrasadas %}
-    <section class="mb-6">
-      <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-amber-400">
-        Atrasadas
-        <span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-xs">{{ atrasadas | length }}</span>
+    <section id="atrasadas" class="mb-6 scroll-mt-24">
+      <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold uppercase tracking-wide text-rose-400">
+        &#9888; Atrasadas
+        <span class="rounded bg-rose-500/15 px-1.5 py-0.5 text-xs">{{ atrasadas | length }}</span>
       </h2>
       {% for meta in atrasadas[:5] %}
         {% include "partials/meta_item.html" %}

@@ -236,6 +236,44 @@ Logo apos criar, a tela Hoje confirma com um aviso verde dizendo quantas metas f
 geradas e em que periodo. Sem esse aviso a tela ficava identica a de antes e parecia que
 a criacao tinha falhado.
 
+### Ordem de estudo: rodizio ou trilha
+
+Ao criar o plano voce escolhe a ordem (`app/services/planner.py`):
+
+- **Rodizio** (padrao): intercala as disciplinas pelo peso. Um pouco de cada toda semana.
+- **Trilha**: uma disciplina por vez, na ordem em que estao no edital. Serve a quem tem
+  menos tempo do que materia — o que nao couber e o fim da lista, e nao um pedaco de cada
+  disciplina. Disciplinas cujo nome comeca com `Minimo` ficam fora dessa fila e recebem
+  cerca de 1h por semana cada (no maximo 30% da semana somadas), para nao zerar disciplina
+  eliminatoria. Desmarcando o minimo semanal, elas vao para o fim.
+
+No terminal: `scripts/concurso.py plano ... --ordem trilha [--sem-minimo]`.
+
+### Trocar de plano sem perder o estudo
+
+Com **Trazer o que ja estudei** marcado, o plano novo recebe uma copia do historico do
+plano ativo (`app/services/migracao.py`): metas concluidas com tempo e acertos, revisoes
+ja agendadas e o caderno de erros. O par e achado pelo **nome do assunto**; assunto que so
+existe no plano antigo fica guardado la, e a tela avisa quantos foram. O plano antigo nao
+e alterado.
+
+## Trilha e Concursos
+
+- **Trilha** (`/trilha`, `app/services/trilha.py`): cada disciplina e uma etapa, com os
+  assuntos e o estado de cada um. *Dominado* exige teoria concluida **e** pelo menos 10
+  questoes registradas no assunto com 80% de acerto; quem so leu fica em *Falta treinar*,
+  e quem treinou abaixo de 80% fica em *Reforcar*. Assunto que nao cabe ate a prova
+  aparece como *fora do prazo*.
+- **Concursos** (`/concursos`, `app/services/concursos.py`): um cartao por prova com
+  contagem regressiva, vagas, salario, estrutura e nota minima por disciplina; os proximos
+  prazos dos cronogramas; e o que e materia comum ou exclusiva de cada banca. Os dados
+  do cartao vem do bloco `ficha:` do seed (tabela `fichas_concurso`, criada sozinha no
+  boot). O comum x exclusivo vem das etiquetas `[J+T+G]` no comeco de `material_nota`
+  dos assuntos da trilha.
+
+No celular, as cinco telas do dia a dia (Hoje, Trilha, Agenda, Erros, Concursos) ficam
+numa barra fixa embaixo.
+
 ## Estrutura
 
 ```

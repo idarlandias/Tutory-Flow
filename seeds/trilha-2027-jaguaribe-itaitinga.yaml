@@ -11,9 +11,18 @@
 #
 # POR QUE EXISTE: o app trabalha com um plano ativo de um edital por vez.
 # Juntar as tres provas num "edital" so e o jeito de ter metas do dia,
-# replanejamento, cronometro, caderno de erros e historico para tudo, sem
-# mudar o codigo. O plano de Jaguaribe que ja existe nao e apagado: criar o
-# plano desta trilha so arquiva o antigo, com o historico inteiro.
+# replanejamento, cronometro, caderno de erros e historico para tudo. O plano
+# de Jaguaribe que ja existe nao e apagado: criar o plano desta trilha so
+# arquiva o antigo, com o historico inteiro.
+#
+# COMO CRIAR O PLANO: em Planos, escolha este edital, ordem "Trilha" e deixe
+# marcado "Trazer o que ja estudei". O estudo de Jaguaribe entra como feito
+# em todo assunto de mesmo nome.
+#
+# ORDEM E DISCIPLINAS DE MINIMO: na ordem "Trilha" o app segue a ordem das
+# disciplinas deste arquivo, uma por vez (1. CTB, 2. Resolucoes...). As que
+# comecam com "Minimo" ficam fora dessa fila e ganham cerca de 1h por semana
+# cada. O prefixo "Minimo" no nome e o que o app procura — nao renomeie.
 #
 # COMO LER CADA ASSUNTO: a nota do material comeca com a etiqueta de para
 # quais provas ele serve: [J+T+G], [J+T], [J+G], [T+G], [J], [T] ou [G].
@@ -35,8 +44,8 @@
 #     5 resolucoes, 6 Direito e Etica; Guarda = 11 leis e processo penal,
 #     8 Direito, 1 CTB.
 #   - `peso` e a frequencia no rodizio: CTB 6, Portugues 4, Resolucoes 3,
-#     Direito 3, Guarda 2 e 1 para cada disciplina de minimo. O rodizio do
-#     app INTERCALA; ele nao termina o CTB antes de abrir Portugues.
+#     Direito 3, Guarda 2 e 1 para cada disciplina de minimo. So vale na
+#     ordem "Rodizio", que INTERCALA; na ordem "Trilha" o peso e ignorado.
 #   - `horas` dos assuntos novos.
 #   - Sem incidencia: a contagem que existe e so da Consulpam e nao vale para
 #     o IDIB. A tela Apostas fica vazia neste plano; ela continua valendo no

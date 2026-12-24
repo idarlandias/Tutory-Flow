@@ -31,10 +31,33 @@ def _pct(valor: float | None) -> str:
     return "—" if valor is None else f"{valor * 100:.0f}%"
 
 
+def _brl(valor: float | None) -> str:
+    """1234.5 -> "R$ 1.234,50" (ponto no milhar, virgula no centavo)."""
+    texto = f"{float(valor or 0):,.2f}"
+    return "R$ " + texto.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def _etiquetas(nota: str | None) -> list[str]:
+    # import aqui: o servico importa modelos, e deps e importado por todo router
+    from app.services.concursos import etiquetas
+
+    return etiquetas(nota)
+
+
+def _sem_etiqueta(nota: str | None) -> str:
+    from app.services.concursos import nota_sem_etiqueta
+
+    return nota_sem_etiqueta(nota)
+
+
+templates.env.filters["etiquetas"] = _etiquetas
+templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm
+templates.env.filters["brl"] = _brl
 templates.env.filters["pct"] = _pct
 templates.env.globals["DIAS_PT"] = DIAS_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
+templates.env.globals["timedelta"] = timedelta
 
 
 def plano_ativo(db: Session) -> Plano | None:

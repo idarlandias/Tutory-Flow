@@ -1,0 +1,18 @@
+{# Icones em SVG, e nao em caractere: "✔" e "◐" viram emoji cinza em varios
+   celulares e ignoram a cor do texto. O SVG herda a cor (currentColor). #}
+{% macro icone(nome, classe="h-4 w-4") %}
+{%- set DESENHOS = {
+  'certo':   'M5 12.5l4.5 4.5L19 7.5',
+  'refazer': 'M20 11a8 8 0 0 0-14.3-4.3L4 8.5M4 4v4.5h4.5M4 13a8 8 0 0 0 14.3 4.3L20 15.5M20 20v-4.5h-4.5',
+  'lapis':   'M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4',
+  'circulo': 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z',
+} -%}
+<svg viewBox="0 0 24 24" class="inline-block shrink-0 {{ classe }}" fill="none" stroke="currentColor"
+     stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  {%- if nome == 'meio' -%}
+  <path d="M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z"/><path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/>
+  {%- else -%}
+  <path d="{{ DESENHOS[nome] }}"/>
+  {%- endif -%}
+</svg>
+{%- endmacro %}

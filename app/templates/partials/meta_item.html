@@ -5,9 +5,13 @@
 {% set concluida = meta.status.value == 'concluida' %}
 {% set pulada = meta.status.value == 'pulada' %}
 {% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
-<div class="meta-item rounded-lg border border-slate-800 bg-slate-900/60 p-3 mb-2
+{# id: o cartao "estude agora" rola ate aqui. O evento iniciar-meta liga o
+   cronometro desta meta; sem JavaScript, o link ainda rola ate o cartao. #}
+<div id="meta-{{ meta.id }}"
+     class="meta-item scroll-mt-24 rounded-lg border border-slate-800 bg-slate-900/60 p-3 mb-2
             {% if concluida %}opacity-60{% endif %}"
-     x-data="cronometro({{ meta.minutos }}, {{ meta.id }})">
+     x-data="cronometro({{ meta.minutos }}, {{ meta.id }})"
+     {% if not concluida and not pulada %}x-on:iniciar-meta.window="if ($event.detail == {{ meta.id }} && !rodando) alternar()"{% endif %}>
 
   <div class="flex items-start gap-3">
     <span class="mt-1 h-3 w-3 shrink-0 rounded-full" style="background: {{ cor }}"></span>
@@ -22,7 +26,7 @@
         {% endif %}
         <span>· {{ meta.minutos | hm }}</span>
         {% if meta.atrasada %}
-        <span class="rounded bg-amber-500/15 px-1.5 py-0.5 text-amber-400">atrasada {{ meta.data.strftime('%d/%m') }}</span>
+        <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; atrasada {{ meta.data.strftime('%d/%m') }}</span>
         {% endif %}
         {{ selo_incidencia(meta.assunto) }}
       </div>
@@ -34,7 +38,15 @@
          nome ilegivel, e sem isto o clique so troca "onde estudo?" por
          "qual destes?". Aparece mesmo sem link, para o material que so
          existe no PC. #}
-      <p class="mt-1 text-xs text-slate-500">&#128214; {{ meta.assunto.material_nota }}</p>
+      {# a etiqueta [J+T+G] do comeco da nota vira selo: sao as provas em que
+         o assunto cai (as letras estao explicadas na tela Concursos) #}
+      <p class="mt-1 text-xs text-slate-500">
+        {% for letra in meta.assunto.material_nota | etiquetas %}
+        <span class="mr-0.5 inline-block rounded border border-slate-700 px-1 text-[10px] font-semibold text-slate-300"
+              title="cai na prova {{ letra }}">{{ letra }}</span>
+        {% endfor %}
+        {% if meta.assunto.material_nota | sem_etiqueta %}&#128214; {{ meta.assunto.material_nota | sem_etiqueta }}{% endif %}
+      </p>
       {% endif %}
       {% if meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url) %}
       <div class="mt-1 flex gap-3 text-xs">

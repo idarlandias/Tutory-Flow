@@ -11,7 +11,8 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models import Edital, Plano
 from app.routers.deps import plano_ativo, templates
-from app.services.planner import gerar_plano
+from app.services.migracao import levar_historico
+from app.services.planner import MODO_RODIZIO, MODO_TRILHA, gerar_plano
 from app.services.scheduler import replanejar
 
 router = APIRouter(prefix="/planos", tags=["planos"])
@@ -30,11 +31,19 @@ def criar(
     minutos_sab: int = Form(180),
     minutos_dom: int = Form(0),
     incluir_lei_seca: bool = Form(False),
+    ordem: str = Form(MODO_RODIZIO),
+    minimo_semanal: bool = Form(False),
+    trazer_progresso: bool = Form(False),
     db: Session = Depends(get_db),
 ):
     edital = db.get(Edital, edital_id)
     if not edital:
         raise HTTPException(404, "Edital nao encontrado")
+    if ordem not in (MODO_RODIZIO, MODO_TRILHA):
+        raise HTTPException(422, f"Ordem invalida: {ordem}")
+
+    # lido ANTES de arquivar: e do plano ativo que o estudo ja feito vem
+    anterior = plano_ativo(db) if trazer_progresso else None
 
     # so um plano ativo por vez: o anterior fica arquivado com o historico intacto
     db.execute(update(Plano).values(ativo=False))
@@ -57,7 +66,17 @@ def criar(
     db.add(plano)
     db.flush()
 
-    metas, sobra = gerar_plano(plano)
+    # O estudo ja feito vem como copia: o plano antigo nao perde nada, e o
+    # novo nao recomeca do zero o que tem o mesmo nome nos dois editais.
+    herdado = levar_historico(db, anterior, plano) if anterior else None
+
+    metas, sobra = gerar_plano(
+        plano,
+        modo=ordem,
+        minimo_semanal=minimo_semanal,
+        feito=herdado.feito if herdado else None,
+        ocupacao=herdado.ocupacao if herdado else None,
+    )
     for meta in metas:
         meta.plano_id = plano.id
         db.add(meta)
@@ -67,6 +86,8 @@ def criar(
     destino = f"/?plano_criado={plano.id}"
     if sobra:
         destino += f"&sobra={len(sobra)}"
+    if herdado:
+        destino += f"&herdadas={herdado.metas}&sem_par={len(herdado.sem_par)}"
     return RedirectResponse(destino, status_code=303)
 
 

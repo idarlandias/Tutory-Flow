@@ -19,7 +19,11 @@ from app.models import Edital
 # cronograma e so em marco de 2027, e o caderno e uso diario. A barra nao
 # comporta um sétimo item solto — ela ja vazou a largura do celular assim.
 NO_MENU = ["/cronograma", "/simulados", "/materiais", "/plano/novo"]
-SOLTOS = ["/", "/agenda", "/erros", "/cobertura", "/desempenho", "/apostas"]
+SOLTOS = [
+    "/", "/trilha", "/agenda", "/erros", "/cobertura", "/desempenho", "/apostas", "/concursos",
+]
+# No celular, estas cinco moram na barra de baixo, ao alcance do polegar.
+BARRA_DE_BAIXO = ["/", "/trilha", "/agenda", "/erros", "/concursos"]
 
 
 @pytest.fixture(scope="module")
@@ -68,3 +72,18 @@ def test_todas_as_telas_da_barra_respondem(cliente):
     for destino in SOLTOS + NO_MENU:
         r = cliente.get(destino, follow_redirects=True)
         assert r.status_code == 200, f"{destino} devolveu {r.status_code}"
+
+
+def test_barra_de_baixo_do_celular_tem_as_telas_do_dia_a_dia(cliente):
+    """A barra de cima escondeu esses links no celular (hidden sm:inline). Se
+    a de baixo perder um deles, a tela some para quem esta no telefone."""
+    html = cliente.get("/").text
+    i = html.index('class="barra-baixo')
+    bloco = html[i:html.index("</nav>", i)]
+    assert "sm:hidden" in bloco, "a barra de baixo e so do celular"
+    for destino in BARRA_DE_BAIXO:
+        assert f'href="{destino}"' in bloco, f"{destino} sumiu da barra de baixo"
+    # e link puro: funciona sem JavaScript
+    assert "x-on" not in bloco and "onclick" not in bloco
+    # a tela atual vem marcada
+    assert bloco.count('aria-current="page"') == 1

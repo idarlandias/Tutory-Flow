@@ -61,6 +61,9 @@ class Edital(Base):
         cascade="all, delete-orphan",
         order_by="EventoCronograma.inicio, EventoCronograma.item",
     )
+    ficha: Mapped[FichaConcurso | None] = relationship(
+        back_populates="edital", cascade="all, delete-orphan", uselist=False
+    )
 
 
 class Disciplina(Base):
@@ -504,3 +507,57 @@ class CobrancaEnviada(Base):
     enviada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
     # guardado para depurar sem precisar abrir o Telegram
     resumo: Mapped[str] = mapped_column(String(400), default="")
+
+
+class FichaConcurso(Base):
+    """O que o concurso tem alem da materia: cargo, vagas, salario e regra.
+
+    E tabela nova de proposito. O app nao tem migracao: `create_all` cria
+    tabela que falta, mas nao acrescenta coluna em tabela que ja existe.
+    Colocar estes campos em `editais` exigiria ALTER manual no banco da
+    nuvem; uma tabela a parte nasce sozinha no proximo boot.
+
+    Nada aqui e progresso do usuario. Por isso a ficha e regravada a cada
+    importacao, mesmo quando o edital ja existe e nao e tocado.
+    """
+
+    __tablename__ = "fichas_concurso"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    edital_id: Mapped[int] = mapped_column(
+        ForeignKey("editais.id", ondelete="CASCADE"), unique=True
+    )
+    # letra que marca a prova nas etiquetas da trilha: [J+T+G]
+    sigla: Mapped[str] = mapped_column(String(4), default="")
+    apelido: Mapped[str] = mapped_column(String(60), default="")
+    cargo: Mapped[str] = mapped_column(String(120), default="")
+    orgao: Mapped[str] = mapped_column(String(120), default="")
+    cor: Mapped[str] = mapped_column(String(16), default="#6366f1")
+    horario: Mapped[str] = mapped_column(String(60), default="")
+    duracao_min: Mapped[int] = mapped_column(Integer, default=0)
+    alternativas: Mapped[int] = mapped_column(Integer, default=0)
+    # zero quer dizer "o edital nao diz" — a tela omite em vez de mostrar 0
+    vagas: Mapped[int] = mapped_column(Integer, default=0)
+    cadastro_reserva: Mapped[int] = mapped_column(Integer, default=0)
+    salario: Mapped[float] = mapped_column(Float, default=0.0)
+    taxa: Mapped[float] = mapped_column(Float, default=0.0)
+    inscricao_ate: Mapped[date | None] = mapped_column(Date, nullable=True)
+    # fracao minima dos pontos em CADA disciplina (0.5 = 50%). Zero = sem regra.
+    minimo_disciplina: Mapped[float] = mapped_column(Float, default=0.0)
+    regra: Mapped[str] = mapped_column(Text, default="")
+    # estrutura OFICIAL da prova, em JSON: [{nome, questoes, pontos, minimo}].
+    # Separada das disciplinas porque a divisao em disciplinas do seed pode
+    # ser estimativa (Jaguaribe), e a tela de concursos so mostra o oficial.
+    estrutura_json: Mapped[str] = mapped_column(Text, default="[]")
+
+    edital: Mapped[Edital] = relationship(back_populates="ficha")
+
+    @property
+    def estrutura(self) -> list[dict]:
+        import json
+
+        try:
+            dados = json.loads(self.estrutura_json or "[]")
+        except ValueError:
+            return []
+        return dados if isinstance(dados, list) else []

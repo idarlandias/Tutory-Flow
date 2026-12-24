@@ -51,8 +51,8 @@
 
 <h1 class="mb-1 text-xl font-semibold">Criar plano de estudos</h1>
 <p class="mb-5 text-sm text-slate-400">
-  O plano intercala as disciplinas pelo peso do edital e respeita os minutos que voce
-  tem em cada dia da semana.
+  O plano respeita os minutos que voce tem em cada dia da semana. A ordem das disciplinas
+  voce escolhe abaixo: rodizio ou trilha.
   {% if plano %}<span class="text-amber-400">Criar um novo arquiva o plano atual (o historico fica salvo).</span>{% endif %}
 </p>
 
@@ -60,10 +60,10 @@
   <div class="grid gap-4 sm:grid-cols-2">
     <label class="block text-sm">
       <span class="text-slate-400">Edital</span>
-      <select name="edital_id" required
+      <select name="edital_id" id="campo-edital" required
               class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
         {% for e in editais %}
-        <option value="{{ e.id }}">
+        <option value="{{ e.id }}" {% if e.id in trilhas %}data-trilha="1"{% endif %}>
           {{ e.nome }}
           {%- if e.data_prova %} — prova {{ e.data_prova.strftime('%d/%m/%Y') }}
           {%- else %} — sem data definida{% endif %}
@@ -107,8 +107,51 @@
     <span>Incluir leitura diaria de lei seca (reserva 15 min de cada dia)</span>
   </label>
 
+  <fieldset class="space-y-2 rounded-lg border border-slate-800 p-3">
+    <legend class="px-1 text-sm text-slate-400">Ordem de estudo</legend>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="ordem" value="rodizio" checked class="mt-1 h-4 w-4">
+      <span><strong>Rodizio</strong> — intercala as disciplinas pelo peso. Um pouco de cada toda semana.</span>
+    </label>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="radio" name="ordem" value="trilha" id="ordem-trilha" class="mt-1 h-4 w-4">
+      <span><strong>Trilha</strong> — uma disciplina por vez, na ordem do edital. Se faltar tempo,
+        fica de fora o fim da lista, e nao um pedaco de cada materia.</span>
+    </label>
+    <label class="flex items-start gap-2 pl-6 text-sm text-slate-300">
+      <input type="checkbox" name="minimo_semanal" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">
+      <span>Na trilha, reservar cerca de 1h por semana para cada disciplina de minimo
+        (as que comecam com "Minimo" no edital). Evita zerar uma disciplina eliminatoria.</span>
+    </label>
+  </fieldset>
+
+  {% if plano %}
+  <label class="flex items-start gap-2 text-sm">
+    <input type="checkbox" name="trazer_progresso" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">
+    <span>Trazer o que ja estudei em <strong>{{ plano.nome }}</strong>. Assunto com o mesmo nome
+      entra como ja feito, com acertos, revisoes agendadas e caderno de erros. O plano atual
+      fica arquivado sem perder nada.</span>
+  </label>
+  {% endif %}
+
   <button class="rounded bg-sky-600 px-4 py-2 font-medium hover:bg-sky-500">
     Gerar plano
   </button>
+
+  <script>
+    // Edital feito para trilha ja sugere a ordem certa. E so sugestao: quem
+    // quiser rodizio troca o botao antes de gerar.
+    (function () {
+      var campo = document.getElementById('campo-edital');
+      var trilha = document.getElementById('ordem-trilha');
+      if (!campo || !trilha) return;
+      function sugerir() {
+        var opcao = campo.options[campo.selectedIndex];
+        if (opcao && opcao.dataset.trilha) trilha.checked = true;
+      }
+      campo.addEventListener('change', sugerir);
+      sugerir();
+    })();
+  </script>
 </form>
 {% endblock %}

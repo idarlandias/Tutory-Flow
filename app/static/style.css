@@ -11,6 +11,35 @@
 .menu-mais[open] > summary span { transform: rotate(180deg); }
 .menu-mais > summary span { display: inline-block; transition: transform .15s ease; }
 
+/* ---------- navegacao ---------- */
+.nav-ativo { color: #e2e8f0; font-weight: 600; }
+.barra-baixo { padding-bottom: env(safe-area-inset-bottom); }
+.aba-ativa { position: relative; font-weight: 600; }
+.aba-ativa::before {
+  content: ""; position: absolute; top: 0; left: 30%; right: 30%;
+  height: 3px; border-radius: 0 0 3px 3px; background: #38bdf8;
+}
+
+/* ---------- cartoes de destaque ----------
+   Gradiente proprio com texto branco: valem iguais nos dois temas, entao
+   ficam fora do remapeamento do tema claro. Os tons sao escuros o bastante
+   para o branco passar de 4.5:1 de contraste. */
+.cartao-agora { background: linear-gradient(135deg, #0369a1 0%, #4338ca 100%); }
+.cartao-feito { background: linear-gradient(135deg, #047857 0%, #0f766e 100%); }
+.cartao-agora, .cartao-feito { box-shadow: 0 10px 30px -12px rgba(56, 189, 248, .45); }
+.brilho::after {
+  content: ""; position: absolute; right: -60px; top: -60px; width: 200px; height: 200px;
+  border-radius: 9999px; background: rgba(255, 255, 255, .10); pointer-events: none;
+}
+
+/* ---------- graficos ----------
+   O trilho (o que falta) e neutro e recua; a cor forte fica so no dado. */
+.trilho { stroke: #1e293b; }
+.anel { transition: stroke-dasharray .5s ease; }
+.meta-item:target { outline: 2px solid #38bdf8; outline-offset: 2px; }
+.sem-barra::-webkit-scrollbar { display: none; }
+.sem-barra { scrollbar-width: none; }
+
 /* ===================== TEMA CLARO =====================
    O app foi escrito inteiro com a paleta slate escura cravada nas classes
    (406 ocorrencias em 25 variacoes). Reescrever tudo com variantes `dark:`
@@ -85,3 +114,6 @@ html[data-tema="claro"] ::-webkit-scrollbar-thumb { background: #94a3b8; }
 html[data-tema="claro"] [class*="bg-emerald-950"],
 html[data-tema="claro"] [class*="bg-amber-950"],
 html[data-tema="claro"] [class*="bg-sky-950"] { background-color: #f8fafc !important; }
+
+html[data-tema="claro"] .nav-ativo { color: #0f172a; }
+html[data-tema="claro"] .trilho { stroke: #e2e8f0; }

@@ -27,6 +27,7 @@ from app.routers import (
     planos,
     registros,
     tarefas,
+    trilha,
 )
 from app.security import BasicAuthMiddleware
 from app.services.seed import importar_pasta
@@ -121,3 +122,4 @@ app.include_router(cronograma.router)
 app.include_router(cobertura.router)
 app.include_router(erros.router)
 app.include_router(tarefas.router)
+app.include_router(trilha.router)

@@ -34,6 +34,7 @@
   </script>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen">
+  {% set caminho = request.url.path if request is defined else '' %}
   <header class="border-b border-slate-800 bg-slate-900/60 sticky top-0 z-20 backdrop-blur">
     <div class="{% block largura_header %}max-w-5xl{% endblock %} mx-auto w-full px-4 py-3 flex flex-wrap items-center gap-x-6 gap-y-2">
       <button type="button" onclick="alternarTema()" title="Alternar tema claro/escuro"
@@ -49,13 +50,17 @@
          para o menu. Ele e um <details> nativo de proposito — se o CDN do
          Alpine cair, o menu continua abrindo e essas tres telas nao ficam
          inalcancaveis. O Alpine so acrescenta o fechar-ao-clicar-fora. #}
+      {# No celular, o que se usa todo dia mora na barra de baixo (ao alcance
+         do polegar); aqui em cima esses links so aparecem de sm para cima. #}
       <nav class="flex min-w-0 flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate-400">
-        <a href="/" class="hover:text-sky-400">Hoje</a>
-        <a href="/agenda" class="hover:text-sky-400">Agenda</a>
-        <a href="/cobertura" class="hover:text-sky-400">Cobertura</a>
-        <a href="/erros" class="hover:text-sky-400">Erros</a>
-        <a href="/desempenho" class="hover:text-sky-400">Desempenho</a>
-        <a href="/apostas" class="hover:text-sky-400">Apostas</a>
+        <a href="/" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/' }}">Hoje</a>
+        <a href="/trilha" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/trilha' }}">Trilha</a>
+        <a href="/agenda" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/agenda' }}">Agenda</a>
+        <a href="/cobertura" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/cobertura' }}">Cobertura</a>
+        <a href="/erros" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/erros' }}">Erros</a>
+        <a href="/desempenho" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/desempenho' }}">Desempenho</a>
+        <a href="/apostas" class="hover:text-sky-400 {{ 'nav-ativo' if caminho == '/apostas' }}">Apostas</a>
+        <a href="/concursos" class="hidden sm:inline hover:text-sky-400 {{ 'nav-ativo' if caminho == '/concursos' }}">Concursos</a>
 
         <details class="menu-mais relative"
                  x-data
@@ -64,7 +69,7 @@
           <summary class="flex cursor-pointer list-none items-center gap-1 hover:text-sky-400">
             Mais <span class="text-[10px] leading-none" aria-hidden="true">&#9662;</span>
           </summary>
-          <div class="absolute left-0 top-full z-30 mt-2 min-w-[150px] overflow-hidden
+          <div class="absolute right-0 top-full z-30 mt-2 min-w-[150px] overflow-hidden sm:left-0 sm:right-auto
                       rounded-lg border border-slate-700 bg-slate-900 py-1 shadow-xl">
             <a href="/cronograma" class="block px-3 py-1.5 hover:bg-slate-800 hover:text-sky-400">Cronograma</a>
             <a href="/simulados" class="block px-3 py-1.5 hover:bg-slate-800 hover:text-sky-400">Simulados</a>
@@ -79,9 +84,34 @@
     </div>
   </header>
 
-  <main class="{% block largura %}max-w-5xl{% endblock %} mx-auto w-full px-4 py-6">
+  <main class="{% block largura %}max-w-5xl{% endblock %} mx-auto w-full px-4 pt-5 pb-24 sm:py-6">
     {% block conteudo %}{% endblock %}
   </main>
+
+  {# Barra de baixo, so no celular: as cinco telas do dia a dia. E link puro,
+     sem JavaScript — se o CDN cair, a navegacao continua inteira. #}
+  <nav class="barra-baixo fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-900/80 backdrop-blur sm:hidden"
+       aria-label="Navegacao principal">
+    <div class="mx-auto flex max-w-md">
+      {% for destino, rotulo, desenho in [
+        ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
+        ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
+        ('/agenda', 'Agenda', 'M4 6.5h16V20H4zM4 10.5h16M8 3.5v4M16 3.5v4'),
+        ('/erros', 'Erros', 'M6 3.5h12v17H6zM9.5 9.5l5 5M14.5 9.5l-5 5'),
+        ('/concursos', 'Concursos', 'M5 21V4M5 4.5h12l-2.5 4 2.5 4H5')] %}
+      <a href="{{ destino }}"
+         class="flex flex-1 flex-col items-center gap-0.5 px-1 pb-1.5 pt-2 text-[11px]
+                {{ 'aba-ativa text-sky-400' if caminho == destino else 'text-slate-400' }}"
+         {% if caminho == destino %}aria-current="page"{% endif %}>
+        <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor"
+             stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="{{ desenho }}"/>
+        </svg>
+        {{ rotulo }}
+      </a>
+      {% endfor %}
+    </div>
+  </nav>
 
   <script src="/static/app.js"></script>
 <script>

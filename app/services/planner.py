@@ -20,6 +20,12 @@ BLOCO_EXERCICIO_MIN = 45
 HORIZONTE_MAX_DIAS = 400  # trava de seguranca contra loop infinito
 HORIZONTE_PADRAO_DIAS = 180  # usado quando o edital nao tem data de prova futura
 
+MODO_RODIZIO = "rodizio"  # intercala as disciplinas pelo peso (o padrao de sempre)
+MODO_TRILHA = "trilha"  # uma disciplina por vez, na ordem em que estao no edital
+MINUTOS_MINIMO_SEMANA = 60  # o que cada disciplina de minimo recebe por semana
+TETO_DO_MINIMO = 0.3  # somadas, as de minimo nunca passam de 30% da semana
+SOBRA_DESPREZIVEL_MIN = 15  # resto de bloco menor que isto conta como feito
+
 
 @dataclass
 class Bloco:
@@ -82,6 +88,113 @@ def fila_ponderada(disciplinas: list[Disciplina]) -> list[Bloco]:
             del pendentes[idx]
 
     return fila
+
+
+def eh_minimo(disciplina: Disciplina) -> bool:
+    """Disciplina de manutencao: entra pouco toda semana, fora da fila principal.
+
+    A marca e o nome comecar com "Minimo" (ver seeds/trilha-*.yaml). E
+    convencao de seed, e nao coluna, porque o app nao tem migracao: coluna
+    nova em `disciplinas` pediria ALTER manual no banco da nuvem.
+    """
+    return disciplina.nome.strip().lower().startswith("minimo")
+
+
+def _blocos_da_disciplina(disciplina: Disciplina) -> list[Bloco]:
+    blocos: list[Bloco] = []
+    for assunto in disciplina.assuntos:
+        blocos.extend(blocos_do_assunto(assunto))
+    return blocos
+
+
+def fila_em_trilha(
+    disciplinas: list[Disciplina],
+    minutos_semana: int,
+    minimo_semanal: bool = True,
+    feito: dict[tuple[int, TipoMeta], int] | None = None,
+) -> list[Bloco]:
+    """Uma disciplina por vez, na ordem do edital: fecha a 1 antes de abrir a 2.
+
+    E o contrario do rodizio. Serve a quem tem menos tempo do que materia: o
+    que ficar de fora e o FIM da lista, nao um pedaco de cada disciplina.
+
+    As disciplinas de minimo (ver `eh_minimo`) nao entram nessa fila. Com
+    `minimo_semanal`, cada uma ganha cerca de 1h por semana, espalhada entre
+    os blocos principais — e o que segura a nota de corte por disciplina em
+    prova que elimina quem zera uma delas. Sem ele, ficam todas para o fim.
+    """
+    principais = [d for d in disciplinas if not eh_minimo(d)]
+    filas_minimo = [_blocos_da_disciplina(d) for d in disciplinas if eh_minimo(d)]
+    filas_minimo = [f for f in filas_minimo if f]
+
+    fila: list[Bloco] = []
+    for disc in principais:
+        fila.extend(_blocos_da_disciplina(disc))
+
+    # as de minimo se revezam entre si, um bloco de cada por vez
+    reserva: list[Bloco] = []
+    while any(filas_minimo):
+        for blocos in filas_minimo:
+            if blocos:
+                reserva.append(blocos.pop(0))
+
+    # O que ja foi estudado sai ANTES de misturar as duas filas. Descontar
+    # depois deixaria o ritmo do minimo torto: os blocos principais do comeco
+    # somem e o primeiro bloco de minimo cairia logo no primeiro dia.
+    if feito:
+        fila = descontar_feito(fila, feito)
+        reserva = descontar_feito(reserva, feito)
+
+    if not reserva:
+        return fila
+    if not minimo_semanal or minutos_semana <= 0 or not fila:
+        return fila + reserva
+
+    por_semana = min(
+        MINUTOS_MINIMO_SEMANA * len(filas_minimo), TETO_DO_MINIMO * minutos_semana
+    )
+    blocos_por_semana = max(1, round(por_semana / BLOCO_MAX_MIN))
+    # minutos de trilha principal entre um bloco de minimo e o seguinte
+    intervalo = max(BLOCO_MAX_MIN, (minutos_semana - por_semana) / blocos_por_semana)
+
+    saida: list[Bloco] = []
+    acumulado = 0.0
+    for bloco in fila:
+        saida.append(bloco)
+        acumulado += bloco.minutos
+        if acumulado >= intervalo and reserva:
+            saida.append(reserva.pop(0))
+            acumulado = 0.0
+    saida.extend(reserva)
+    return saida
+
+
+def descontar_feito(
+    fila: list[Bloco], feito: dict[tuple[int, TipoMeta], int]
+) -> list[Bloco]:
+    """Tira da fila o que ja foi estudado em outro plano.
+
+    `feito` traz os minutos concluidos por (assunto, tipo). A conta e em
+    minutos, e nao em blocos, porque a distribuicao parte bloco de teoria
+    quando o dia acaba: dois blocos concluidos de 30 valem um de 60.
+    """
+    saldo = dict(feito)
+    restante: list[Bloco] = []
+    for bloco in fila:
+        chave = (bloco.assunto.id, bloco.tipo)
+        tem = saldo.get(chave, 0)
+        if tem <= 0:
+            restante.append(bloco)
+            continue
+        falta = bloco.minutos - tem
+        if falta < SOBRA_DESPREZIVEL_MIN:
+            saldo[chave] = max(0, tem - bloco.minutos)
+            continue
+        saldo[chave] = 0
+        if bloco.tipo == TipoMeta.TEORIA:
+            bloco.minutos = falta
+        restante.append(bloco)
+    return restante
 
 
 def distribuir(
@@ -213,14 +326,37 @@ def horizonte(plano: Plano) -> date:
     return plano.data_inicio + timedelta(days=HORIZONTE_PADRAO_DIAS)
 
 
-def gerar_plano(plano: Plano, limite: date | None = None) -> tuple[list[Meta], list[Bloco]]:
-    """Ponto de entrada: gera todas as metas iniciais do plano."""
+def gerar_plano(
+    plano: Plano,
+    limite: date | None = None,
+    modo: str = MODO_RODIZIO,
+    minimo_semanal: bool = True,
+    feito: dict[tuple[int, TipoMeta], int] | None = None,
+    ocupacao: dict[date, int] | None = None,
+) -> tuple[list[Meta], list[Bloco]]:
+    """Ponto de entrada: gera todas as metas iniciais do plano.
+
+    `modo` escolhe a ordem (rodizio por peso ou trilha). `feito` e `ocupacao`
+    vem de `migracao.levar_historico`, quando o plano novo herda o estudo de
+    outro: o que ja foi feito sai da fila, e o dia que ja tem estudo
+    registrado nao recebe carga cheia de novo.
+    """
     disciplinas = plano.edital.disciplinas if plano.edital else []
-    fila = fila_ponderada(disciplinas)
     limite = limite or horizonte(plano)
     reserva = minutos_lei_seca(plano)
 
-    metas, sobra = distribuir(fila, plano, plano.data_inicio, limite=limite, reserva=reserva)
+    if modo == MODO_TRILHA:
+        dias_de_estudo = sum(1 for m in plano.capacidade if m > 0)
+        liquido = sum(plano.capacidade) - reserva * dias_de_estudo
+        fila = fila_em_trilha(disciplinas, liquido, minimo_semanal, feito)
+    else:
+        fila = fila_ponderada(disciplinas)
+        if feito:
+            fila = descontar_feito(fila, feito)
+
+    metas, sobra = distribuir(
+        fila, plano, plano.data_inicio, ocupacao=ocupacao, limite=limite, reserva=reserva
+    )
 
     if metas:
         fim = max(m.data for m in metas)

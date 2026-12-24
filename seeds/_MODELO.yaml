@@ -41,6 +41,30 @@ edital:
 # provas     = "4/4", "9/13" — em quantas provas da amostra apareceu. Com
 #              amostra pequena isso vale mais que o percentual.
 # tendencia  = "alta" ou "baixa", so quando a serie contraria a media.
+# OPCIONAL. Ficha do concurso: e o que aparece na tela Concursos. So preencha
+# o que estiver no edital — campo que faltar a tela omite. `sigla` e a letra
+# usada nas etiquetas de uma trilha ("[J+T]" no comeco de material_nota).
+# `minimo` e o numero de acertos exigido na linha; `minimo_disciplina` e a
+# fracao (0.5 = 50%) quando o edital elimina por disciplina.
+# ficha:
+#   sigla: "X"
+#   apelido: "Cidade - Cargo"
+#   cargo: "Nome do cargo"
+#   orgao: "Prefeitura de ..."
+#   cor: "#6366f1"
+#   horario: "8h as 12h"
+#   duracao_min: 240
+#   alternativas: 5
+#   vagas: 10
+#   cadastro_reserva: 20
+#   salario: 3000.00
+#   taxa: 100.00
+#   inscricao_ate: "AAAA-MM-DD"
+#   minimo_disciplina: 0.5
+#   regra: "Texto curto da regra de aprovacao, com o item do edital."
+#   estrutura:
+#     - { nome: "Lingua Portuguesa", questoes: 15, pontos: 15, minimo: 8 }
+
 disciplinas:
   - nome: "Disciplina de maior peso"
     peso: 3

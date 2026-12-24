@@ -234,7 +234,9 @@ def cmd_plano(args) -> int:
         db.refresh(plano)
 
         limite = date.fromisoformat(args.limite) if args.limite else None
-        metas, sobra = planner.gerar_plano(plano, limite=limite)
+        metas, sobra = planner.gerar_plano(
+            plano, limite=limite, modo=args.ordem, minimo_semanal=not args.sem_minimo
+        )
         for m in metas:
             db.add(m)
         db.commit()
@@ -352,6 +354,17 @@ def main(argv=None) -> int:
         help="minutos por dia: seg,ter,qua,qui,sex,sab,dom",
     )
     pp.add_argument("--sem-lei-seca", action="store_true")
+    pp.add_argument(
+        "--ordem",
+        choices=[planner.MODO_RODIZIO, planner.MODO_TRILHA],
+        default=planner.MODO_RODIZIO,
+        help="rodizio intercala pelo peso; trilha fecha uma disciplina antes da seguinte",
+    )
+    pp.add_argument(
+        "--sem-minimo",
+        action="store_true",
+        help="na trilha, deixa as disciplinas 'Minimo' para o fim em vez de 1h por semana",
+    )
     pp.add_argument(
         "--forcar",
         action="store_true",
