@@ -48,6 +48,20 @@ def estudar_agora(
     }
 
 
+def passos_do_dia(metas: list[Meta], atual: Meta | None) -> list[dict]:
+    """O dia em ordem, para o quadro "Faca agora": o que ja foi feito, o
+    passo da vez e o que vem depois. Meta pulada sai da lista: nao e passo."""
+    return [
+        {
+            "meta": m,
+            "feito": m.status == StatusMeta.CONCLUIDA,
+            "atual": atual is not None and m.id == atual.id,
+        }
+        for m in metas
+        if m.status in (StatusMeta.PENDENTE, StatusMeta.CONCLUIDA)
+    ]
+
+
 def contagem(provas: list[dict]) -> list[dict]:
     """As provas agrupadas por data, da mais proxima para a mais distante.
 

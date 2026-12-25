@@ -84,7 +84,7 @@
   {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
   <section class="cartao-agora brilho relative order-2 min-w-0 overflow-hidden rounded-3xl p-[18px] text-white sm:p-5 lg:order-1 lg:col-span-2">
     <div class="relative flex items-center justify-between gap-3">
-      <p class="shrink-0 text-[11px] font-extrabold uppercase tracking-widest text-white/80">Estude agora</p>
+      <p class="shrink-0 text-[11px] font-extrabold uppercase tracking-widest text-white/80">Faça agora</p>
       {% if m.assunto %}
       <span class="inline-flex min-w-0 items-center gap-1.5 rounded-full bg-white/15 px-2.5 py-1 text-[11px] font-bold">
         <span class="h-2 w-2 shrink-0 rounded-full ring-2 ring-white/70" style="background: {{ m.assunto.disciplina.cor }}"></span>
@@ -118,41 +118,73 @@
     <p class="relative mt-1.5 text-xs text-white/80">&#128214; {{ agora.nota|pt }}</p>
     {% endif %}
 
-    <div class="relative mt-4 flex flex-wrap items-center gap-2" x-data>
+    {# Um botao so. O resto (resumo, flashcards, mini-simulado, material)
+       sao atalhos em texto: com cinco botoes do mesmo peso, a duvida era
+       por onde comecar. #}
+    <div class="relative mt-4" x-data>
       <a href="#meta-{{ m.id }}"
          x-on:click="$dispatch('iniciar-meta', {{ m.id }})"
-         class="inline-flex grow items-center justify-center gap-1.5 rounded-xl bg-white px-4 py-3 text-sm font-extrabold text-indigo-900 shadow hover:bg-sky-50 sm:grow-0">
+         class="flex min-h-12 w-full items-center justify-center gap-1.5 rounded-xl bg-white px-4 py-3 text-base font-extrabold text-indigo-900 shadow hover:bg-sky-50 sm:w-auto sm:px-8">
         {{ icone('tocar', 'h-4 w-4') }} Começar agora
       </a>
-      {% if estudo and m.tipo.value in ('exercicio', 'revisao') and estudo.tem_mini %}
-      <form method="post" action="/estudo/{{ estudo.chave }}/mini" class="flex grow sm:grow-0">
-        <input type="hidden" name="meta" value="{{ m.id }}">
-        <button class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20">
-          Mini-simulado
-        </button>
-      </form>
-      {% endif %}
+    </div>
+    {% if estudo or (m.assunto and m.assunto.material_url) %}
+    <div class="relative mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] font-semibold text-white/90">
+      <span class="text-white/70">Apoio:</span>
       {% if estudo %}
-      <a href="/estudo/{{ estudo.chave }}"
-         class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
-        Resumo
-      </a>
+      <a href="/estudo/{{ estudo.chave }}" class="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white">Resumo</a>
       {% if estudo.cartoes %}
-      <a href="/estudo/{{ estudo.chave }}/cartoes"
-         class="inline-flex grow items-center justify-center gap-1.5 rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
-        {{ icone('cartoes', 'h-4 w-4') }} Flashcards
-      </a>
+      <a href="/estudo/{{ estudo.chave }}/cartoes" class="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white">Flashcards</a>
+      {% endif %}
+      {% if m.tipo.value in ('exercicio', 'revisao') and estudo.tem_mini %}
+      <form method="post" action="/estudo/{{ estudo.chave }}/mini" class="inline-flex">
+        <input type="hidden" name="meta" value="{{ m.id }}">
+        <button class="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white">Mini-simulado</button>
+      </form>
       {% endif %}
       {% endif %}
       {% if m.assunto and m.assunto.material_url %}
-      <a href="{{ m.assunto.material_url }}" target="_blank" rel="noopener"
-         class="inline-flex grow items-center justify-center rounded-xl border border-white/30 bg-white/10 px-4 py-3 text-sm font-bold text-white hover:bg-white/20 sm:grow-0">
-        Abrir material
-      </a>
+      <a href="{{ m.assunto.material_url }}" target="_blank" rel="noopener" class="inline-flex min-h-10 items-center underline underline-offset-4 hover:text-white">Material</a>
       {% endif %}
     </div>
-    {% if agora.depois %}
-    <p class="relative mt-2.5 text-xs text-white/75">depois desta, mais {{ agora.depois }} na fila</p>
+    {% endif %}
+
+    {# Os passos do dia, em ordem: feito, o da vez, o que vem. E o mapa para
+       nao se perder — a lista completa, com cronometro, fica mais abaixo. #}
+    {% if passos %}
+    <div class="relative mt-3 border-t border-white/20 pt-3">
+      <p class="text-[11px] font-extrabold uppercase tracking-widest text-white/80">
+        Passos do dia
+        <span class="font-bold normal-case tracking-normal text-white/70">&middot; {{ passos | selectattr('feito') | list | length }} de {{ passos | length }} feitos</span>
+      </p>
+      <ol class="mt-1.5 space-y-1 text-[13px]">
+        {% if agora.atrasada %}
+        <li class="flex items-start gap-2 font-bold text-white">
+          <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-white text-[11px] font-extrabold text-rose-700">!</span>
+          <span class="min-w-0">Antes, o atraso: {{ m.rotulo|pt }}</span>
+        </li>
+        {% endif %}
+        {% for p in passos %}
+        <li class="flex items-start gap-2 {{ 'text-white/60' if p.feito else ('font-bold text-white' if p.atual else 'text-white/90') }}">
+          <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full text-[11px] font-extrabold
+                       {{ 'bg-white/25 text-white' if p.feito else ('bg-white text-indigo-900' if p.atual else 'border border-white/50 text-white') }}">
+            {%- if p.feito %}&#10003;{% else %}{{ loop.index }}{% endif -%}
+          </span>
+          <a href="#meta-{{ p.meta.id }}" class="min-w-0 {{ 'line-through' if p.feito }} hover:underline">
+            {{ p.meta.rotulo|pt }}
+            <span class="whitespace-nowrap font-medium text-white/70">&middot; {{ p.meta.minutos | hm }}</span>
+            {% if p.atual %}<span class="whitespace-nowrap font-extrabold">&larr; agora</span>{% endif %}
+          </a>
+        </li>
+        {% endfor %}
+        {% if cartoes_hoje %}
+        <li class="flex items-start gap-2 text-white/90">
+          <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-white/50 text-[11px] font-extrabold text-white">+</span>
+          <a href="/estudo/revisar" class="min-w-0 hover:underline">Revisar os flashcards que vencem hoje</a>
+        </li>
+        {% endif %}
+      </ol>
+    </div>
     {% endif %}
   </section>
   {% else %}
