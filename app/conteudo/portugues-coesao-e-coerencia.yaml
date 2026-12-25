@@ -1,0 +1,218 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Exemplos e questoes originais.
+chave: portugues-coesao-e-coerencia
+assunto: 'Estrutura textual: coesao, coerencia e progressao tematica'
+rotulo: Português
+fonte:
+  nome: Textos e questões originais, escritos para este app, com as regras da gramática normativa.
+  url: ''
+  conferido_em: '2026-12-25'
+aviso: O valor de um conectivo depende da frase. Decore a lista, mas teste sempre o sentido.
+resumo:
+- titulo: Coesão e coerência
+  pontos:
+  - texto: 'Coesão é a ligação entre as partes do texto: pronomes, conectivos, sinônimos, elipse.'
+  - texto: 'Coerência é o sentido: as ideias não se contradizem e combinam com a realidade do texto.'
+  - texto: 'Um texto pode ter conectivos e ser incoerente: ''Choveu muito, portanto a rua ficou seca.'''
+- titulo: 'Coesão referencial: retomar'
+  pontos:
+  - texto: 'Anáfora: retoma o que já apareceu. ''O agente chegou. Ele sinalizou.'''
+  - texto: 'Catáfora: anuncia o que vem depois. ''Só peço isto: atenção.'''
+  - texto: 'Elipse: o termo some, mas se entende. ''O guarda parou e (ele) anotou a placa.'''
+  - texto: Na norma padrão, 'isso' retoma e 'isto' anuncia. Com dois termos já citados, 'este' é o mais próximo
+      e 'aquele' é o mais distante.
+  - texto: 'Dêixis: aponta para fora do texto. ''Aqui'', ''hoje'' e ''eu'' dependem de quem fala, de onde e de quando.'
+- titulo: 'Coesão sequencial: ligar'
+  pontos:
+  - texto: 'Oposição: mas, porém, contudo, todavia, entretanto, no entanto.'
+  - texto: 'Concessão: embora, ainda que, mesmo que, conquanto (pedem subjuntivo); apesar de (pede infinitivo ou
+      nome).'
+  - texto: 'Conclusão: logo, portanto, por isso, assim. ''Pois'' depois do verbo também conclui.'
+  - texto: 'Causa: porque, já que, visto que, uma vez que, como (no início da frase).'
+  - texto: 'Condição: se, caso, desde que, contanto que. Finalidade: para que, a fim de que.'
+  - texto: 'Proporção: à medida que, à proporção que. Conformidade: conforme, segundo, consoante.'
+- titulo: Progressão temática
+  pontos:
+  - texto: O texto avança quando junta o que já foi dito com uma informação nova.
+  - texto: Só repetir deixa o texto parado. Só trazer novidade, sem ligação, deixa o texto solto.
+  - texto: 'Tema constante: cada frase fala do mesmo assunto. Progressão linear: a novidade de uma frase vira o
+      assunto da próxima.'
+flashcards:
+- id: c01
+  frente: 'Coesão ou coerência: qual trata da ligação entre palavras e frases?'
+  verso: Coesão. Coerência trata do sentido.
+  base: Coesão e coerência
+- id: c02
+  frente: O que é anáfora?
+  verso: Retomar um termo que já apareceu no texto.
+  base: Coesão referencial
+- id: c03
+  frente: O que é catáfora?
+  verso: Anunciar um termo que ainda vai aparecer.
+  base: Coesão referencial
+- id: c04
+  frente: '''Só quero isto: descansar.'' Anáfora ou catáfora?'
+  verso: 'Catáfora: ''isto'' anuncia ''descansar''.'
+  base: Coesão referencial
+- id: c05
+  frente: O que é elipse?
+  verso: Omitir um termo que o leitor recupera pelo contexto.
+  base: Coesão referencial
+- id: c06
+  frente: '''Embora'' e ''mas'' têm o mesmo valor?'
+  verso: Os dois marcam contraste, mas 'embora' é concessivo e pede subjuntivo; 'mas' é adversativo.
+  base: Conectivos
+- id: c07
+  frente: Que valor tem 'conquanto'?
+  verso: Concessão, igual a 'embora'. Não confunda com 'porquanto', que indica causa ou explicação.
+  base: Conectivos
+- id: c08
+  frente: '''Contanto que'' indica o quê?'
+  verso: Condição, igual a 'desde que'.
+  base: Conectivos
+- id: c09
+  frente: Que valor tem 'à medida que'?
+  verso: Proporção. 'Na medida em que' indica causa.
+  base: Conectivos
+- id: c10
+  frente: '''Pois'' depois do verbo indica o quê?'
+  verso: 'Conclusão: ''Estudou; está, pois, preparado.'''
+  base: Conectivos
+- id: c11
+  frente: '''Aqui'' e ''hoje'' retomam algo do texto?'
+  verso: 'Em regra, não. São dêiticos: dependem da situação de fala.'
+  base: Dêixis
+- id: c12
+  frente: O que é progressão temática?
+  verso: 'O avanço do texto: informação já conhecida somada a informação nova.'
+  base: Progressão temática
+questoes:
+- id: q01
+  enunciado: 'No trecho ''Os agentes sinalizaram o desvio. Eles ficaram no local até a noite'', o pronome ''Eles'':'
+  alternativas:
+  - anuncia 'a noite', em uma relação de catáfora.
+  - retoma 'o desvio', em uma relação de anáfora.
+  - aponta para pessoas de fora do texto.
+  - retoma 'Os agentes', em uma relação de anáfora.
+  correta: D
+  base: 'Anáfora: retomada de termo já citado'
+  explicacao: '''Eles'' está no plural e concorda com ''Os agentes'', que já apareceu. Retomar é anáfora.'
+- id: q02
+  enunciado: 'Em ''O instrutor repetia sempre isto: use o cinto'', a palavra ''isto'':'
+  alternativas:
+  - antecipa a informação 'use o cinto', em uma relação de catáfora.
+  - retoma 'O instrutor', em uma relação de anáfora.
+  - indica o lugar em que o instrutor fala.
+  - tem valor de conclusão.
+  correta: A
+  base: 'Catáfora: anúncio de termo que vem depois'
+  explicacao: A informação só aparece depois dos dois-pontos. Anunciar o que vem é catáfora.
+- id: q03
+  enunciado: Assinale a frase que apresenta problema de coerência.
+  alternativas:
+  - Embora a pista estivesse seca, o motorista reduziu a velocidade.
+  - Como a pista estava seca, o carro derrapou na poça de água.
+  - A pista estava molhada; por isso, o motorista reduziu a velocidade.
+  - A pista estava molhada, mas o carro não derrapou.
+  correta: B
+  base: 'Coerência: as ideias não podem se contradizer'
+  explicacao: Pista seca e poça de água se contradizem. As outras frases têm relação lógica entre as partes.
+- id: q04
+  enunciado: 'Em ''Embora a multa fosse baixa, o condutor recorreu'', o conectivo ''Embora'' pode ser trocado, sem
+    mudança de sentido, por:'
+  alternativas:
+  - Visto que.
+  - Contanto que.
+  - Ainda que.
+  - À medida que.
+  correta: C
+  base: Conectivos de concessão
+  explicacao: '''Embora'' e ''ainda que'' são concessivos. ''Visto que'' é causa, ''contanto que'' é condição e
+    ''à medida que'' é proporção.'
+- id: q05
+  enunciado: 'Em ''O semáforo está quebrado; portanto, reduza a velocidade'', a palavra ''portanto'' indica:'
+  alternativas:
+  - oposição.
+  - conclusão.
+  - condição.
+  - concessão.
+  correta: B
+  base: Conectivos de conclusão
+  explicacao: A segunda parte é o resultado lógico da primeira. 'Logo' e 'por isso' caberiam no lugar.
+- id: q06
+  enunciado: Assinale a frase em que o conectivo indica causa.
+  alternativas:
+  - Se a rua alagar, o trânsito será desviado.
+  - A rua alagou, mas o trânsito seguiu.
+  - Desviaram o trânsito para que a rua fosse limpa.
+  - Como a rua alagou, o trânsito foi desviado.
+  correta: D
+  base: Conectivos de causa
+  explicacao: '''Como'' no início da frase vale ''já que''. As outras têm condição, oposição e finalidade.'
+- id: q07
+  enunciado: '''O curso terá duas aulas: uma de legislação e uma de primeiros socorros. Esta será no sábado; aquela,
+    no domingo.'' Conforme a norma padrão, no domingo haverá:'
+  alternativas:
+  - a aula de primeiros socorros.
+  - as duas aulas.
+  - a aula de legislação.
+  - nenhuma das duas aulas.
+  correta: C
+  base: Este (mais próximo) e aquele (mais distante)
+  explicacao: '''Esta'' retoma o termo mais próximo, primeiros socorros. ''Aquela'' retoma o mais distante, legislação.'
+- id: q08
+  enunciado: 'Em ''O guarda ouviu a denúncia, anotou o endereço e saiu'', a ligação entre os verbos e quem pratica
+    a ação é feita por:'
+  alternativas:
+  - elipse do sujeito 'o guarda'.
+  - repetição do sujeito.
+  - uso de pronome demonstrativo.
+  - uso de conjunção concessiva.
+  correta: A
+  base: 'Elipse: omissão de termo recuperável'
+  explicacao: '''Anotou'' e ''saiu'' têm o mesmo sujeito, ''o guarda'', que foi omitido para não repetir.'
+- id: q09
+  enunciado: Que conectivo completa a frase com valor de condição? 'Você poderá recorrer, ____ respeite o prazo.'
+  alternativas:
+  - contanto que
+  - conquanto
+  - porquanto
+  - enquanto
+  correta: A
+  base: 'Contanto que: condição'
+  explicacao: '''Contanto que'' vale ''desde que''. ''Conquanto'' é concessão, ''porquanto'' é causa ou explicação
+    e ''enquanto'' é tempo.'
+- id: q10
+  enunciado: Assinale a opção em que a segunda frase faz o texto progredir, retomando a primeira e trazendo informação
+    nova.
+  alternativas:
+  - A cidade ganhou uma ciclovia. Uma ciclovia foi o que a cidade ganhou.
+  - A cidade ganhou uma ciclovia. O café subiu de preço no mês passado.
+  - A cidade ganhou uma ciclovia. A obra liga o centro à escola técnica.
+  - A cidade ganhou uma ciclovia. A cidade agora tem uma ciclovia.
+  correta: C
+  base: 'Progressão temática: o já dito mais o novo'
+  explicacao: '''A obra'' retoma ''ciclovia'', e o trajeto é novidade. As outras só repetem ou mudam de assunto
+    sem ligação.'
+- id: q11
+  enunciado: 'Sobre coesão e coerência, é correto afirmar que:'
+  alternativas:
+  - todo texto com conectivos é coerente.
+  - um texto pode ter conectivos e, ainda assim, ser incoerente.
+  - coesão trata do sentido global, e coerência, só da ligação entre palavras.
+  - a repetição de palavras é a única forma de coesão.
+  correta: B
+  base: Diferença entre coesão e coerência
+  explicacao: '''Choveu, portanto a rua ficou seca'' tem conectivo, mas não tem lógica. Coesão liga; coerência dá
+    sentido.'
+- id: q12
+  enunciado: 'Em ''À medida que o prazo se aproximava, o número de pedidos crescia'', a expressão ''À medida que''
+    indica:'
+  alternativas:
+  - causa.
+  - condição.
+  - conformidade.
+  - proporção.
+  correta: D
+  base: 'À medida que: proporção'
+  explicacao: As duas coisas mudam juntas. Para causa, a expressão seria 'na medida em que'.

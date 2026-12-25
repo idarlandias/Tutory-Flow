@@ -1,0 +1,211 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Texto de apoio e questoes originais.
+chave: portugues-producao-textual
+assunto: Producao textual
+rotulo: Português
+fonte:
+  nome: Textos e questões originais, escritos para este app, com as regras da gramática normativa.
+  url: ''
+  conferido_em: '2026-12-25'
+aviso: A prova de Jaguaribe não tem redação. Aqui o assunto está no nível em que pode aparecer em questão de múltipla
+  escolha.
+textos:
+  t1: A faixa elevada em frente à escola reduziu a velocidade dos carros. Antes dela, as crianças esperavam muito
+    para atravessar; hoje, os motoristas param. A medida é simples e barata. Por isso, o município deveria adotá-la
+    nas demais escolas da cidade.
+resumo:
+- titulo: Tipos de texto
+  pontos:
+  - texto: 'Narrar: conta fatos no tempo, com personagens. Descrever: mostra como algo é.'
+  - texto: 'Dissertar: expõe ideias (expositivo) ou defende uma opinião (argumentativo).'
+  - texto: 'Injuntivo: orienta ou manda fazer: manual, receita, aviso.'
+  - texto: 'Tipo é o modo de organizar o texto. Gênero é a forma que circula: ofício, notícia, receita, bilhete.'
+- titulo: O texto dissertativo-argumentativo
+  pontos:
+  - texto: 'Introdução: apresenta o tema e a tese, que é a opinião a defender.'
+  - texto: 'Desenvolvimento: traz os argumentos. Uma ideia central por parágrafo.'
+  - texto: 'Conclusão: fecha o raciocínio, retoma a tese e pode propor solução. Não abre argumento novo.'
+  - texto: 'Tópico frasal: a frase que resume a ideia do parágrafo. Costuma vir no começo.'
+- titulo: Fato, opinião e argumento
+  pontos:
+  - texto: Fato pode ser conferido. Opinião é ponto de vista. Argumento é a razão que sustenta a opinião.
+  - texto: 'Tipos comuns: exemplo, dado estatístico, citação de autoridade, comparação, causa e consequência.'
+- titulo: Qualidades e defeitos
+  pontos:
+  - texto: Clareza, concisão, correção, coesão e coerência.
+  - texto: 'Ambiguidade: dois sentidos. ''O agente viu o motorista em seu carro.'' Carro de quem?'
+  - texto: 'Pleonasmo vicioso: repetição inútil: ''subir para cima'', ''há dois anos atrás''.'
+  - texto: 'Cacofonia: som desagradável na junção de palavras: ''boca dela''.'
+flashcards:
+- id: c01
+  frente: O que é tese?
+  verso: A opinião central que o texto defende.
+  base: Texto argumentativo
+- id: c02
+  frente: O que é tópico frasal?
+  verso: A frase que resume a ideia central do parágrafo.
+  base: Parágrafo
+- id: c03
+  frente: A conclusão pode trazer argumento novo?
+  verso: Não deve. Ela fecha o que já foi desenvolvido.
+  base: Estrutura da dissertação
+- id: c04
+  frente: 'Tipo ou gênero: ''narração'' e ''notícia''?'
+  verso: Narração é tipo. Notícia é gênero.
+  base: Tipo e gênero
+- id: c05
+  frente: Que tipo de texto predomina em um manual de instruções?
+  verso: Injuntivo.
+  base: Tipos textuais
+- id: c06
+  frente: Diferença entre texto expositivo e argumentativo?
+  verso: O expositivo explica. O argumentativo defende uma opinião.
+  base: Tipos textuais
+- id: c07
+  frente: 'Fato ou opinião: ''A via tem dois semáforos''?'
+  verso: Fato. Pode ser conferido.
+  base: Fato e opinião
+- id: c08
+  frente: O que é ambiguidade?
+  verso: A frase admite mais de um sentido.
+  base: Vícios de linguagem
+- id: c09
+  frente: '''Há dois anos atrás'' tem qual defeito?'
+  verso: 'Pleonasmo vicioso: ''há'' já indica passado.'
+  base: Vícios de linguagem
+- id: c10
+  frente: O que é argumento de autoridade?
+  verso: Apoiar a tese na fala de um especialista ou instituição.
+  base: Tipos de argumento
+- id: c11
+  frente: O que é concisão?
+  verso: Dizer o necessário com poucas palavras.
+  base: Qualidades do texto
+questoes:
+- id: q01
+  texto: t1
+  enunciado: 'A tese defendida no texto é a de que:'
+  alternativas:
+  - o município deveria adotar a faixa elevada nas demais escolas.
+  - as crianças esperavam muito para atravessar.
+  - os motoristas da cidade são imprudentes.
+  - a faixa elevada é cara, mas necessária.
+  correta: A
+  base: '''o município deveria adotá-la nas demais escolas da cidade'''
+  explicacao: A tese é a opinião defendida. A espera das crianças é um fato usado como argumento, e o texto diz
+    que a medida é barata.
+- id: q02
+  texto: t1
+  enunciado: 'No texto, a frase ''A medida é simples e barata'' funciona como:'
+  alternativas:
+  - tese do texto.
+  - contra-argumento.
+  - argumento a favor da tese.
+  - narração de um fato passado.
+  correta: C
+  base: '''A medida é simples e barata. Por isso, o município deveria adotá-la'''
+  explicacao: 'O ''Por isso'' mostra a relação: ser simples e barata é a razão para adotar a medida.'
+- id: q03
+  enunciado: 'Em um texto dissertativo-argumentativo, a introdução tem a função de:'
+  alternativas:
+  - detalhar todos os argumentos.
+  - apresentar o tema e a tese.
+  - apresentar somente a solução do problema.
+  - contar uma história com personagens.
+  correta: B
+  base: 'Estrutura da dissertação: introdução'
+  explicacao: Os argumentos ficam no desenvolvimento, e a solução, quando existe, costuma ficar na conclusão.
+- id: q04
+  enunciado: 'A frase que apresenta a ideia central do parágrafo e orienta o restante dele é chamada de:'
+  alternativas:
+  - conectivo.
+  - epígrafe.
+  - título.
+  - tópico frasal.
+  correta: D
+  base: 'Parágrafo: tópico frasal'
+  explicacao: É o tópico frasal. Costuma vir no início, e as outras frases o desenvolvem.
+- id: q05
+  enunciado: '''Vire o registro para a direita. Espere dez segundos. Só depois ligue o motor.'' Nesse trecho, predomina
+    o tipo textual:'
+  alternativas:
+  - injuntivo.
+  - narrativo.
+  - descritivo.
+  - argumentativo.
+  correta: A
+  base: 'Tipo injuntivo: orienta ações'
+  explicacao: 'Os verbos no imperativo dão instruções: vire, espere, ligue.'
+- id: q06
+  enunciado: Assinale a alternativa que contém uma opinião, e não apenas um fato.
+  alternativas:
+  - A nova avenida tem quatro faixas.
+  - A nova avenida foi aberta em maio.
+  - A nova avenida ficou mais bonita do que a antiga.
+  - A nova avenida passa em frente ao hospital.
+  correta: C
+  base: Diferença entre fato e opinião
+  explicacao: '''Mais bonita'' é julgamento pessoal. Número de faixas, data e lugar podem ser conferidos.'
+- id: q07
+  enunciado: Assinale a frase em que há ambiguidade.
+  alternativas:
+  - O fiscal, em seu carro, encontrou o colega.
+  - O fiscal encontrou o carro do colega.
+  - O fiscal encontrou o colega em seu carro.
+  - O fiscal e o colega estavam no pátio.
+  correta: C
+  base: Ambiguidade no uso de 'seu'
+  explicacao: '''Seu carro'' pode ser do fiscal ou do colega. Nas outras frases há um só sentido.'
+- id: q08
+  enunciado: Assinale a frase em que NÃO há pleonasmo vicioso.
+  alternativas:
+  - O agente subiu para cima do palco.
+  - O agente entrou na sala às oito horas.
+  - O agente saiu para fora da sala.
+  - O agente chegou há duas horas atrás.
+  correta: B
+  base: 'Pleonasmo vicioso: repetição inútil'
+  explicacao: Subir já é para cima, sair já é para fora, e 'há' já indica tempo passado.
+- id: q09
+  enunciado: 'Na conclusão de um texto dissertativo-argumentativo, deve-se evitar:'
+  alternativas:
+  - retomar a tese.
+  - fechar o raciocínio.
+  - propor uma solução ligada ao tema.
+  - apresentar um argumento novo, sem desenvolvimento.
+  correta: D
+  base: 'Estrutura da dissertação: conclusão'
+  explicacao: Argumento novo pede desenvolvimento, e a conclusão é o fechamento. As outras três ações são próprias
+    dela.
+- id: q10
+  enunciado: '''Segundo a Organização Mundial da Saúde, o uso do capacete salva vidas.'' O recurso argumentativo
+    usado é:'
+  alternativas:
+  - a comparação.
+  - o contra-argumento.
+  - a narração de um caso.
+  - o argumento de autoridade.
+  correta: D
+  base: Tipos de argumento
+  explicacao: A frase apoia a ideia em uma instituição reconhecida no assunto.
+- id: q11
+  enunciado: Assinale a alternativa que relaciona corretamente um tipo e um gênero textual.
+  alternativas:
+  - 'Tipo: narrativo. Gênero: conto.'
+  - 'Tipo: notícia. Gênero: narrativo.'
+  - 'Tipo: receita. Gênero: injuntivo.'
+  - 'Tipo: ofício. Gênero: descritivo.'
+  correta: A
+  base: Diferença entre tipo e gênero
+  explicacao: Tipo é o modo de organizar (narrativo, injuntivo). Gênero é a forma que circula (conto, notícia, receita,
+    ofício).
+- id: q12
+  enunciado: Qual versão é mais concisa e mantém o sentido de 'O agente fez a realização da vistoria no veículo'?
+  alternativas:
+  - O agente fez a realização de uma vistoria.
+  - O agente vistoriou o veículo.
+  - O agente realizou o ato de fazer a vistoria do veículo.
+  - O agente viu o veículo.
+  correta: B
+  base: 'Concisão: dizer o necessário com poucas palavras'
+  explicacao: '''Vistoriou'' resume a expressão inteira. ''Viu'' é mais curto, mas muda o sentido.'

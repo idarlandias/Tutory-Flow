@@ -1,0 +1,262 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Citacoes conferidas contra o Planalto em 25/12/2026 (tests/fontes/direito-jurisdicao-e-competencia.txt).
+chave: direito-jurisdicao-e-competencia
+assunto: Jurisdicao e competencia
+rotulo: Direito
+fonte:
+  nome: Código de Processo Penal e Constituição Federal, texto compilado do Planalto
+  url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
+  conferido_em: '2026-12-25'
+aviso: A aula trata de jurisdição e competência no processo penal, que é onde o edital de Itaitinga (Trânsito) põe
+  o assunto. O art. 78, I, já está com a redação da Lei 15.358/2026.
+resumo:
+- titulo: Jurisdição
+  pontos:
+  - texto: Jurisdição é o poder do Estado de dizer o direito no caso concreto, de forma definitiva. Todo juiz tem
+      jurisdição.
+  - texto: 'Competência é o limite dela: em quais causas e em que lugar cada juiz pode atuar.'
+  - texto: 'Delegado não tem competência jurisdicional: tem atribuição, exercida em uma circunscrição.'
+- titulo: Princípios da jurisdição
+  pontos:
+  - texto: 'Inércia: em regra, o juiz só age se for provocado.'
+  - texto: 'Inafastabilidade: a lei não pode impedir ninguém de ir ao Judiciário.'
+    base: CF, art. 5º, XXXV
+  - texto: 'Juiz natural: não há tribunal de exceção, e só a autoridade competente processa e sentencia.'
+    base: CF, art. 5º, XXXVII e LIII
+  - texto: 'Indelegabilidade: quem recebeu a jurisdição não a transfere.'
+- titulo: O que define a competência
+  pontos:
+  - texto: 'São sete critérios: lugar da infração; domicílio ou residência do réu; natureza da infração; distribuição;
+      conexão ou continência; prevenção; prerrogativa de função.'
+    base: CPP, art. 69
+- titulo: Pelo lugar
+  pontos:
+  - texto: 'Regra: onde o crime se consumou. Tentativa: onde foi praticado o último ato de execução.'
+    base: CPP, art. 70
+  - texto: 'Estelionato por depósito, cheque sem fundo ou transferência: domicílio da VÍTIMA.'
+    base: CPP, art. 70, § 4º
+  - texto: 'Crime continuado ou permanente em mais de uma área: prevenção.'
+    base: CPP, art. 71
+  - texto: 'Lugar desconhecido: domicílio ou residência do réu.'
+    base: CPP, art. 72
+  - texto: 'Ação exclusivamente privada: o querelante pode escolher o domicílio do réu, mesmo sabendo o lugar do
+      crime.'
+    base: CPP, art. 73
+- titulo: Qual Justiça
+  pontos:
+  - texto: 'Especial: Eleitoral e Militar. O que sobra é da comum, Federal ou Estadual. A Estadual fica com o resto
+      (residual).'
+  - texto: 'Federal: crime contra bens, serviços ou interesse da União, de suas autarquias ou empresas públicas.
+      Contravenção fica fora.'
+    base: CF, art. 109, IV
+  - texto: 'Sociedade de economia mista não está no art. 109, IV: em regra, o crime contra ela é da Justiça Estadual.'
+  - texto: 'Crime federal conexo com estadual: a Justiça Federal julga os dois (Súmula 122 do STJ).'
+- titulo: Conexão, continência e quem prevalece
+  pontos:
+  - texto: 'Conexão liga infrações diferentes. Continência: várias pessoas acusadas pela mesma infração.'
+    base: CPP, art. 76 e art. 77
+  - texto: 'Júri e outro órgão da jurisdição comum: prevalece o júri. Exceção desde 2026: homicídio cometido por
+      membro de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, na forma da Lei 15.358/2026.'
+    base: CPP, art. 78, I
+  - texto: 'Comum e especial: prevalece a especial.'
+    base: CPP, art. 78, IV
+  - texto: 'Comum e militar, ou comum e juízo de menores: os processos se separam.'
+    base: CPP, art. 79
+flashcards:
+- id: c01
+  frente: Jurisdição e competência são a mesma coisa?
+  verso: Não. Jurisdição é o poder de dizer o direito; competência é o limite desse poder para cada juiz.
+  base: Doutrina
+- id: c02
+  frente: Delegado tem competência ou atribuição?
+  verso: Atribuição, exercida na sua circunscrição. Competência jurisdicional é de juiz.
+  base: Doutrina
+- id: c03
+  frente: O que garante o princípio do juiz natural?
+  verso: Não haver tribunal de exceção e só ser julgado pela autoridade competente.
+  base: CF, art. 5º, XXXVII e LIII
+- id: c04
+  frente: Qual é a regra geral da competência pelo lugar?
+  verso: O lugar em que a infração se consumou.
+  base: CPP, art. 70
+- id: c05
+  frente: E no crime tentado?
+  verso: O lugar do último ato de execução.
+  base: CPP, art. 70
+- id: c06
+  frente: 'Golpe por transferência bancária (estelionato): qual foro?'
+  verso: O do domicílio da vítima. Com várias vítimas, prevenção.
+  base: CPP, art. 70, § 4º
+- id: c07
+  frente: Não se sabe onde o crime ocorreu. Qual foro?
+  verso: O do domicílio ou residência do réu.
+  base: CPP, art. 72
+- id: c08
+  frente: 'Crime permanente que atravessa duas comarcas: como se define o juiz?'
+  verso: Por prevenção.
+  base: CPP, art. 71
+- id: c09
+  frente: O que é prevenção?
+  verso: Entre juízes igualmente competentes, fica com o caso quem praticou primeiro algum ato do processo ou medida
+    relativa a ele.
+  base: CPP, art. 83
+- id: c10
+  frente: Contravenção contra bem da União vai para a Justiça Federal?
+  verso: Não. O art. 109, IV, exclui as contravenções.
+  base: CF, art. 109, IV
+- id: c11
+  frente: 'Duas pessoas acusadas pela mesma infração: conexão ou continência?'
+  verso: Continência.
+  base: CPP, art. 77, I
+- id: c12
+  frente: 'Crime comum conexo com crime militar: julgamento junto?'
+  verso: Não. Os processos se separam.
+  base: CPP, art. 79, I
+questoes:
+- id: q01
+  enunciado: 'Um furto foi consumado no Município A. O réu mora no Município B e foi preso no Município C. Pela
+    regra geral do CPP, a competência é do juízo:'
+  alternativas:
+  - do Município B, onde o réu reside.
+  - do Município A, onde a infração se consumou.
+  - do Município C, onde ocorreu a prisão.
+  - de qualquer dos três Municípios, à escolha da acusação.
+  correta: B
+  base: CPP, art. 70
+  trecho: A competência será, de regra, determinada pelo lugar em que se consumar a infração
+  explicacao: A regra é o lugar da consumação. O domicílio do réu só entra quando o lugar é desconhecido ou na escolha
+    do art. 73.
+- id: q02
+  enunciado: 'Em caso de crime tentado, a competência, em regra, é determinada pelo lugar:'
+  alternativas:
+  - em que foi praticado o último ato de execução.
+  - em que foi praticado o primeiro ato de execução.
+  - em que o crime deveria ter se consumado.
+  - em que a vítima tem domicílio.
+  correta: A
+  base: CPP, art. 70
+  trecho: no caso de tentativa, pelo lugar em que for praticado o último ato de execução
+  explicacao: Na tentativa não há consumação; por isso vale o último ato de execução.
+- id: q03
+  enunciado: 'Moradora de Itaitinga cai em golpe e transfere dinheiro para conta aberta em outro Estado. No crime
+    de estelionato mediante transferência de valores, a competência é definida:'
+  alternativas:
+  - pelo local da agência que recebeu o dinheiro.
+  - pelo local do domicílio do réu.
+  - pelo local do domicílio da vítima.
+  - sempre pela prevenção.
+  correta: C
+  base: CPP, art. 70, § 4º
+  trecho: a competência será definida pelo local do domicílio da vítima
+  explicacao: A regra especial vale para depósito, cheque sem fundo ou frustrado e transferência. A prevenção só
+    entra se houver várias vítimas.
+- id: q04
+  enunciado: 'Um sequestro, crime permanente, começou em uma comarca e continuou em outra. A competência será firmada:'
+  alternativas:
+  - pelo domicílio do réu.
+  - pela comarca de maior população.
+  - pela distribuição entre as duas comarcas.
+  - pela prevenção.
+  correta: D
+  base: CPP, art. 71
+  trecho: praticada em território de duas ou mais jurisdições, a competência firmar-se-á pela prevenção
+  explicacao: 'Infração continuada ou permanente em mais de uma jurisdição: prevenção.'
+- id: q05
+  enunciado: 'Não sendo conhecido o lugar da infração, a competência será regulada:'
+  alternativas:
+  - pelo domicílio ou residência do réu.
+  - pelo domicílio ou residência da vítima.
+  - pelo lugar em que foi registrada a ocorrência.
+  - pela Capital do Estado.
+  correta: A
+  base: CPP, art. 72
+  trecho: Não sendo conhecido o lugar da infração, a competência regular-se-á pelo domicílio ou residência do réu
+  explicacao: Lugar desconhecido leva ao domicílio do réu. A banca costuma trocar por vítima.
+- id: q06
+  enunciado: 'Nos casos de ação exclusivamente privada, o querelante:'
+  alternativas:
+  - deve propor a ação no próprio domicílio.
+  - pode preferir o foro do domicílio ou da residência do réu, ainda que conheça o lugar da infração.
+  - só pode escolher o foro do réu se o lugar da infração for desconhecido.
+  - pode escolher qualquer foro do Estado.
+  correta: B
+  base: CPP, art. 73
+  trecho: o querelante poderá preferir o foro de domicílio ou da residência do réu, ainda quando conhecido o lugar
+    da infração
+  explicacao: É uma escolha do querelante, e só existe na ação exclusivamente privada.
+- id: q07
+  enunciado: 'Duas pessoas são acusadas pela mesma infração penal. A reunião em um só processo decorre da:'
+  alternativas:
+  - conexão.
+  - prevenção.
+  - continência.
+  - prerrogativa de função.
+  correta: C
+  base: CPP, art. 77, I
+  trecho: 'A competência será determinada pela continência quando: I - duas ou mais pessoas forem acusadas pela
+    mesma infração'
+  explicacao: Uma só infração com vários acusados é continência. Conexão liga duas ou mais infrações.
+- id: q08
+  enunciado: 'A prova do crime de receptação depende da prova do furto que o antecedeu. Nesse caso, a competência
+    é determinada pela:'
+  alternativas:
+  - continência.
+  - conexão.
+  - distribuição.
+  - residência do réu.
+  correta: B
+  base: CPP, art. 76, III
+  trecho: quando a prova de uma infração ou de qualquer de suas circunstâncias elementares influir na prova de outra
+    infração
+  explicacao: 'São infrações diferentes ligadas pela prova: é a chamada conexão instrumental ou probatória.'
+- id: q09
+  enunciado: 'No concurso entre a jurisdição comum e a especial, por conexão, prevalecerá:'
+  alternativas:
+  - a comum.
+  - a que primeiro receber a denúncia.
+  - a especial.
+  - a do lugar com maior número de infrações.
+  correta: C
+  base: CPP, art. 78, IV
+  trecho: no concurso entre a jurisdição comum e a especial, prevalecerá esta
+  explicacao: '''Esta'' é a especial. Por isso a Justiça Eleitoral julga também o crime comum conexo ao eleitoral.
+    Com a militar, o art. 79 manda separar.'
+- id: q10
+  enunciado: 'Com a redação dada pela Lei 15.358/2026 ao art. 78, I, do CPP, no concurso entre o júri e outro órgão
+    da jurisdição comum:'
+  alternativas:
+  - prevalece o júri em todos os casos, inclusive homicídio cometido por membro de milícia privada.
+  - prevalece o outro órgão, salvo nos crimes dolosos contra a vida cometidos por milícia privada.
+  - os processos são sempre separados, e cada órgão julga o crime da sua competência.
+  - prevalece o júri, salvo homicídio cometido por membro de milícia privada ou de grupo equiparado pela lei.
+  correta: D
+  base: CPP, art. 78, I
+  trecho: prevalecerá a competência do júri, salvo os casos de homicídios cometidos por membros de organizações
+    criminosas ultraviolentas, grupo paramilitar ou milícia privada
+  explicacao: A regra continua sendo o júri. A exceção é nova, de março de 2026, e muita apostila antiga ainda não
+    a traz.
+- id: q11
+  enunciado: 'Compete aos juízes federais julgar as infrações penais praticadas em detrimento de bens, serviços
+    ou interesse da União, de suas autarquias ou empresas públicas:'
+  alternativas:
+  - excluídas as contravenções.
+  - incluídas as contravenções.
+  - excluídos os crimes políticos.
+  - incluídos os crimes eleitorais.
+  correta: A
+  base: CF, art. 109, IV
+  trecho: excluídas as contravenções e ressalvada a competência da Justiça Militar e da Justiça Eleitoral
+  explicacao: Contravenção vai para a Justiça Estadual, mesmo contra bem da União. Crimes políticos são, sim, da
+    Justiça Federal.
+- id: q12
+  enunciado: 'A garantia de que ninguém será processado nem sentenciado senão pela autoridade competente expressa
+    o princípio:'
+  alternativas:
+  - da inércia da jurisdição.
+  - da inafastabilidade da jurisdição.
+  - da publicidade.
+  - do juiz natural.
+  correta: D
+  base: CF, art. 5º, LIII
+  trecho: ninguém será processado nem sentenciado senão pela autoridade competente
+  explicacao: Junto com a proibição de tribunal de exceção (inciso XXXVII), forma o juiz natural.

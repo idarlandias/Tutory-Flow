@@ -1,0 +1,219 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Exemplos e questoes originais.
+chave: portugues-formacao-de-palavras
+assunto: 'Formacao de palavras: prefixo e sufixo'
+rotulo: Português
+fonte:
+  nome: Textos e questões originais, escritos para este app, com as regras da gramática normativa.
+  url: ''
+  conferido_em: '2026-12-25'
+resumo:
+- titulo: As partes da palavra
+  pontos:
+  - texto: 'Radical: a base do sentido. Em ''pedreiro'', é ''pedr''.'
+  - texto: 'Prefixo vem antes do radical: DESleal. Sufixo vem depois: lealDADE.'
+  - texto: 'Desinência só flexiona (gênero, número, tempo, pessoa). Não cria palavra nova: menino, meninaS.'
+  - texto: 'Cognatas são palavras do mesmo radical: pedra, pedreiro, apedrejar.'
+- titulo: 'Derivação: um só radical'
+  pontos:
+  - texto: 'Prefixal: infeliz, refazer. Sufixal: felicidade, lealmente.'
+  - texto: 'Prefixal e sufixal: os afixos entram separados. Tire um e a palavra continua existindo: deslealdade
+      → desleal, lealdade.'
+  - texto: 'Parassintética: os dois entram juntos. Tire um e a palavra não existe: entardecer → ''entarde'' e ''tardecer''
+      não existem.'
+  - texto: 'Regressiva: o verbo perde a parte final e vira nome de ação: comprar → compra; atrasar → atraso.'
+  - texto: 'Imprópria (conversão): muda a classe sem mudar a forma: ''O jantar esfriou'', ''um não''.'
+- titulo: 'Composição: dois ou mais radicais'
+  pontos:
+  - texto: 'Justaposição: nada se perde no som: passatempo, girassol, guarda-chuva.'
+  - texto: 'Aglutinação: há perda ou mudança de som: planalto (plano + alto), embora (em + boa + hora).'
+- titulo: Outros processos
+  pontos:
+  - texto: 'Hibridismo: radicais de línguas diferentes: automóvel (grego + latim).'
+  - texto: 'Redução: moto, foto, pneu. Sigla: SUS, CTB. Onomatopeia: tique-taque.'
+- titulo: Prefixos e sufixos que caem
+  pontos:
+  - texto: 'Negação ou falta: in-/im-/i- (ilegal), des- (desleal), a-/an- (anormal, analfabeto).'
+  - texto: 'Posição: ante- é antes (antebraço); anti- é contra (antiaéreo). Sub- e hipo- são abaixo; super- e hiper-
+      são acima.'
+  - texto: 'O prefixo nem sempre nega: em ''importar'', ''in-'' indica movimento para dentro.'
+  - texto: 'Sufixos: -dade, -ez, -eza formam substantivo de adjetivo; -mente forma advérbio; -ável, -ível indicam
+      possibilidade.'
+flashcards:
+- id: c01
+  frente: 'Prefixo ou sufixo: qual vem antes do radical?'
+  verso: Prefixo. O sufixo vem depois.
+  base: Afixos
+- id: c02
+  frente: Desinência forma palavra nova?
+  verso: 'Não. Só flexiona: gênero, número, tempo e pessoa.'
+  base: Desinências
+- id: c03
+  frente: Como testar se é parassíntese?
+  verso: Tire o prefixo e depois o sufixo. Se nenhuma das sobras existe, é parassíntese.
+  base: Derivação parassintética
+- id: c04
+  frente: '''Entardecer'' é formada por qual processo?'
+  verso: 'Parassíntese: não existem ''entarde'' nem ''tardecer''.'
+  base: Derivação parassintética
+- id: c05
+  frente: '''Deslealdade'' é parassíntese?'
+  verso: 'Não. Existem ''desleal'' e ''lealdade'': é derivação prefixal e sufixal.'
+  base: Derivação prefixal e sufixal
+- id: c06
+  frente: '''O atraso'' vem de ''atrasar''. Qual é o processo?'
+  verso: Derivação regressiva.
+  base: Derivação regressiva
+- id: c07
+  frente: '''O olhar dela mudou.'' Que processo há em ''olhar''?'
+  verso: 'Derivação imprópria: verbo usado como substantivo.'
+  base: Derivação imprópria
+- id: c08
+  frente: Diferença entre justaposição e aglutinação?
+  verso: Na justaposição nada se perde no som. Na aglutinação há perda ou mudança.
+  base: Composição
+- id: c09
+  frente: '''Planalto'' e ''passatempo'': quais processos?'
+  verso: 'Planalto: aglutinação. Passatempo: justaposição.'
+  base: Composição
+- id: c10
+  frente: Diferença entre 'ante-' e 'anti-'?
+  verso: Ante- é antes. Anti- é contra.
+  base: Prefixos
+- id: c11
+  frente: O que é hibridismo?
+  verso: Palavra formada com elementos de línguas diferentes, como 'automóvel'.
+  base: Hibridismo
+- id: c12
+  frente: '''Pneu'' e ''moto'' vêm de qual processo?'
+  verso: Redução (ou abreviação).
+  base: Redução
+questoes:
+- id: q01
+  enunciado: 'A palavra ''anoitecer'' é formada por derivação:'
+  alternativas:
+  - parassintética.
+  - prefixal e sufixal.
+  - regressiva.
+  - imprópria.
+  correta: A
+  base: Derivação parassintética
+  explicacao: 'A base é ''noite''. Não existem o substantivo ''anoite'' nem o verbo ''noitecer'': o prefixo e o
+    sufixo entraram juntos.'
+- id: q02
+  enunciado: Assinale a palavra formada por derivação prefixal e sufixal, com afixos que entraram de forma independente.
+  alternativas:
+  - entristecer
+  - amanhecer
+  - empobrecer
+  - infelizmente
+  correta: D
+  base: Derivação prefixal e sufixal
+  explicacao: 'Existem ''infeliz'' e ''felizmente''. Nas outras três, sem o prefixo ou sem o sufixo não sobra palavra:
+    são parassintéticas.'
+- id: q03
+  enunciado: 'Em ''A compra foi cancelada'', o substantivo ''compra'', derivado do verbo ''comprar'', é exemplo
+    de derivação:'
+  alternativas:
+  - sufixal.
+  - parassintética.
+  - regressiva.
+  - prefixal.
+  correta: C
+  base: Derivação regressiva
+  explicacao: 'O verbo perde a parte final e vira substantivo que nomeia a ação: comprar → compra.'
+- id: q04
+  enunciado: Em qual frase há palavra formada por derivação imprópria?
+  alternativas:
+  - A queda do poste atrasou a vistoria.
+  - A chuva atrasou a vistoria.
+  - O cair da tarde atrasou a vistoria.
+  - O motorista atrasou a vistoria.
+  correta: C
+  base: Derivação imprópria
+  explicacao: '''Cair'' é verbo e foi usado como substantivo, com o artigo ''O'', sem mudar de forma.'
+- id: q05
+  enunciado: 'As palavras ''planalto'' e ''pernalta'' são formadas por composição por:'
+  alternativas:
+  - justaposição.
+  - hibridismo.
+  - redução.
+  - aglutinação.
+  correta: D
+  base: Composição por aglutinação
+  explicacao: 'Houve perda de som: plano + alto; perna + alta. Na justaposição, os elementos ficam inteiros.'
+- id: q06
+  enunciado: Assinale a palavra formada por composição por justaposição.
+  alternativas:
+  - embora
+  - passatempo
+  - aguardente
+  - planalto
+  correta: B
+  base: Composição por justaposição
+  explicacao: '''Passa'' e ''tempo'' continuam inteiros. ''Embora'' (em boa hora), ''aguardente'' (água ardente)
+    e ''planalto'' (plano alto) perderam som.'
+- id: q07
+  enunciado: 'O prefixo da palavra ''antebraço'' tem o mesmo sentido do prefixo de:'
+  alternativas:
+  - antessala.
+  - antiaéreo.
+  - antídoto.
+  - anormal.
+  correta: A
+  base: 'Ante-: posição que vem antes'
+  explicacao: '''Ante-'' indica o que vem antes. Em ''antiaéreo'' e ''antídoto'', ''anti-'' é contra; em ''anormal'',
+    ''a-'' é negação.'
+- id: q08
+  enunciado: Em qual alternativa todas as palavras têm prefixo com sentido de negação?
+  alternativas:
+  - importar, infeliz, imoral
+  - rever, reler, desfazer
+  - subsolo, ilegível, impróprio
+  - ilegal, desleal, anormal
+  correta: D
+  base: Prefixos de negação
+  explicacao: Ilegal, desleal e anormal negam o radical. Em 'importar' há movimento para dentro; em 'rever', repetição;
+    em 'subsolo', posição inferior.
+- id: q09
+  enunciado: 'Na palavra ''legalidade'', o sufixo ''-dade'' transforma:'
+  alternativas:
+  - substantivo em adjetivo.
+  - adjetivo em substantivo.
+  - verbo em substantivo.
+  - adjetivo em advérbio.
+  correta: B
+  base: Sufixos formadores de substantivo
+  explicacao: '''Legal'' é adjetivo; ''legalidade'' é substantivo. O mesmo ocorre em leal → lealdade.'
+- id: q10
+  enunciado: 'São palavras cognatas, isto é, com o mesmo radical:'
+  alternativas:
+  - terra, terror, terrível
+  - terra, terreno, enterrar
+  - pedra, pedal, pedestre
+  - mar, marcar, marido
+  correta: B
+  base: Radical e palavras cognatas
+  explicacao: Terra, terreno e enterrar têm o radical 'terr' com o sentido de solo. Nos outros grupos, a semelhança
+    é só de letras.
+- id: q11
+  enunciado: 'Em ''agentes'', o ''-s'' final é:'
+  alternativas:
+  - desinência de número.
+  - sufixo.
+  - prefixo.
+  - radical.
+  correta: A
+  base: Desinência nominal de número
+  explicacao: O '-s' marca o plural. Desinência flexiona a mesma palavra; sufixo forma palavra nova.
+- id: q12
+  enunciado: 'As palavras ''moto'', ''foto'' e ''pneu'' são formadas por:'
+  alternativas:
+  - sigla.
+  - aglutinação.
+  - redução.
+  - derivação regressiva.
+  correta: C
+  base: Redução (abreviação)
+  explicacao: São formas curtas de motocicleta, fotografia e pneumático. A regressiva forma nome de ação a partir
+    de verbo.

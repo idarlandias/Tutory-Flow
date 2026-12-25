@@ -1,0 +1,218 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Questoes originais. A consulta SQL do texto t1 e executada em tests/test_conteudo.py.
+chave: informatica-banco-de-dados
+assunto: Nocoes de banco de dados
+rotulo: Informática
+fonte:
+  nome: Questões originais, escritas para este app, com os conceitos usuais de bancos de dados relacionais.
+  url: ''
+  conferido_em: '2026-12-25'
+aviso: Fica no nível de noções. Cobre conceitos, modelo relacional, SQL básico e as partes do Access.
+textos:
+  t1: 'Tabela VEICULOS: (placa: AAA1A11, cor: preto, ano: 2020); (placa: BBB2B22, cor: branco, ano: 2018); (placa:
+    CCC3C33, cor: preto, ano: 2015).'
+resumo:
+- titulo: Conceitos
+  pontos:
+  - texto: 'Dado é o valor bruto: 82. Informação é o dado com contexto: 82 km/h na avenida.'
+  - texto: 'Banco de dados: coleção organizada de dados relacionados, com uma finalidade.'
+  - texto: 'SGBD: o programa que cria, consulta e protege o banco. Exemplos: MySQL, PostgreSQL, Oracle, SQL Server.
+      O banco são os dados; o SGBD é o programa.'
+  - texto: 'Metadados: dados sobre os dados, como o nome e o tipo de cada campo.'
+- titulo: Modelo relacional
+  pontos:
+  - texto: Tabela é a relação. Linha é o registro (tupla). Coluna é o campo (atributo).
+  - texto: 'Chave primária: identifica cada linha. Não se repete e não fica vazia (nula).'
+  - texto: 'Chave estrangeira: campo que aponta para a chave de outra tabela. É ela que liga as tabelas.'
+  - texto: 'Relacionamentos: um para um (1:1), um para muitos (1:N) e muitos para muitos (N:N). O N:N usa uma tabela
+      no meio.'
+- titulo: SQL
+  pontos:
+  - texto: SELECT consulta, INSERT inclui, UPDATE altera e DELETE apaga linhas.
+  - texto: 'CREATE, ALTER e DROP mexem na estrutura: criam, mudam e eliminam tabelas.'
+  - texto: WHERE filtra as linhas. ORDER BY ordena. SELECT * traz todas as colunas.
+  - texto: DELETE sem WHERE apaga todas as linhas, mas a tabela continua. DROP TABLE elimina a tabela.
+- titulo: 'Transação: ACID'
+  pontos:
+  - texto: 'Atomicidade: tudo ou nada. Consistência: as regras do banco são respeitadas.'
+  - texto: 'Isolamento: uma transação não atrapalha a outra. Durabilidade: o que foi confirmado não se perde.'
+- titulo: Access
+  pontos:
+  - texto: É o SGBD do Microsoft Office. Arquivo .accdb.
+  - texto: Tabela guarda, consulta filtra, formulário serve para digitar e ver, relatório serve para imprimir.
+flashcards:
+- id: c01
+  frente: Banco de dados e SGBD são a mesma coisa?
+  verso: Não. O banco são os dados; o SGBD é o programa que os gerencia.
+  base: Conceitos
+- id: c02
+  frente: O que são metadados?
+  verso: 'Dados sobre os dados: nome, tipo e tamanho dos campos, por exemplo.'
+  base: Conceitos
+- id: c03
+  frente: Linha e coluna de uma tabela têm quais outros nomes?
+  verso: 'Linha: registro ou tupla. Coluna: campo ou atributo.'
+  base: Modelo relacional
+- id: c04
+  frente: A chave primária pode repetir ou ficar vazia?
+  verso: Nem uma coisa nem outra.
+  base: Modelo relacional
+- id: c05
+  frente: Para que serve a chave estrangeira?
+  verso: Para ligar uma tabela à chave de outra.
+  base: Modelo relacional
+- id: c06
+  frente: Como se monta um relacionamento N:N?
+  verso: Com uma tabela intermediária.
+  base: Modelo relacional
+- id: c07
+  frente: Qual comando SQL consulta dados?
+  verso: SELECT.
+  base: SQL
+- id: c08
+  frente: Diferença entre DELETE e DROP TABLE?
+  verso: DELETE apaga linhas. DROP TABLE elimina a tabela inteira.
+  base: SQL
+- id: c09
+  frente: O que o WHERE faz?
+  verso: Filtra as linhas por uma condição.
+  base: SQL
+- id: c10
+  frente: O que significa ACID?
+  verso: Atomicidade, Consistência, Isolamento e Durabilidade.
+  base: Transações
+- id: c11
+  frente: No Access, qual objeto serve para digitar dados em tela amigável?
+  verso: Formulário.
+  base: Microsoft Access
+- id: c12
+  frente: No Access, qual objeto é próprio para impressão?
+  verso: Relatório.
+  base: Microsoft Access
+questoes:
+- id: q01
+  enunciado: 'O software que permite criar, consultar, atualizar e proteger um banco de dados é chamado de:'
+  alternativas:
+  - planilha eletrônica.
+  - SGBD.
+  - metadado.
+  - navegador.
+  correta: B
+  base: 'SGBD: sistema gerenciador de banco de dados'
+  explicacao: SGBD é o programa. Banco de dados é a coleção de dados que ele gerencia.
+- id: q02
+  enunciado: 'Em uma tabela de banco de dados relacional, cada linha corresponde a:'
+  alternativas:
+  - um registro.
+  - um campo.
+  - um atributo.
+  - um banco de dados.
+  correta: A
+  base: 'Linha: registro ou tupla'
+  explicacao: Linha é registro (ou tupla). Campo e atributo são nomes da coluna.
+- id: q03
+  enunciado: 'Sobre a chave primária de uma tabela, é correto afirmar que ela:'
+  alternativas:
+  - pode se repetir, desde que não seja nula.
+  - pode ser nula, desde que não se repita.
+  - serve apenas para ordenar os registros.
+  - identifica cada registro, sem repetição e sem valor nulo.
+  correta: D
+  base: 'Chave primária: única e não nula'
+  explicacao: 'As duas condições valem juntas: não repete e não fica vazia.'
+- id: q04
+  enunciado: 'Uma tabela MULTAS tem o campo placa, que aponta para a chave primária da tabela VEICULOS. Em MULTAS,
+    esse campo é:'
+  alternativas:
+  - uma chave primária composta.
+  - uma chave estrangeira.
+  - um metadado.
+  - uma consulta.
+  correta: B
+  base: 'Chave estrangeira: liga tabelas'
+  explicacao: O campo aponta para a chave de outra tabela; por isso é estrangeira.
+- id: q05
+  enunciado: 'Um veículo pode ter várias multas, e cada multa pertence a um só veículo. O relacionamento entre VEICULOS
+    e MULTAS é:'
+  alternativas:
+  - um para um (1:1).
+  - muitos para muitos (N:N).
+  - um para muitos (1:N).
+  - inexistente, por serem tabelas diferentes.
+  correta: C
+  base: Cardinalidade 1:N
+  explicacao: De um lado, um veículo; do outro, várias multas. É o caso mais comum de relacionamento.
+- id: q06
+  texto: t1
+  enunciado: 'Considere a tabela do texto. O comando SELECT placa FROM VEICULOS WHERE cor = ''preto'' AND ano >
+    2016; retorna:'
+  alternativas:
+  - AAA1A11
+  - AAA1A11 e CCC3C33
+  - BBB2B22
+  - AAA1A11 e BBB2B22
+  correta: A
+  base: 'SQL: SELECT com WHERE e AND'
+  explicacao: As duas condições precisam valer. CCC3C33 é preto, mas é de 2015; BBB2B22 é branco.
+- id: q07
+  enunciado: 'O comando SQL usado para alterar o conteúdo de registros que já existem é:'
+  alternativas:
+  - INSERT.
+  - SELECT.
+  - UPDATE.
+  - ALTER.
+  correta: C
+  base: 'SQL: UPDATE altera dados'
+  explicacao: INSERT inclui, SELECT consulta e ALTER muda a estrutura da tabela, não os dados.
+- id: q08
+  enunciado: 'O comando DELETE FROM MULTAS; executado sem a cláusula WHERE:'
+  alternativas:
+  - apaga todos os registros, mas mantém a tabela.
+  - apaga somente o primeiro registro.
+  - elimina a tabela e sua estrutura.
+  - não apaga nada, porque a cláusula WHERE é obrigatória.
+  correta: A
+  base: 'SQL: DELETE sem WHERE'
+  explicacao: Sem filtro, atinge todas as linhas. Para eliminar a própria tabela, o comando é DROP TABLE.
+- id: q09
+  enunciado: 'Em uma transferência entre contas, ou o débito e o crédito acontecem, ou nenhum dos dois acontece.
+    Essa propriedade é a:'
+  alternativas:
+  - durabilidade.
+  - redundância.
+  - atomicidade.
+  - cardinalidade.
+  correta: C
+  base: 'ACID: atomicidade'
+  explicacao: Atomicidade é tudo ou nada. Durabilidade garante que o que foi confirmado não se perca.
+- id: q10
+  enunciado: 'As informações sobre o nome, o tipo e o tamanho dos campos de uma tabela são exemplos de:'
+  alternativas:
+  - registros.
+  - metadados.
+  - transações.
+  - relatórios.
+  correta: B
+  base: 'Metadados: dados sobre os dados'
+  explicacao: Elas descrevem a estrutura dos dados, e não o conteúdo guardado.
+- id: q11
+  enunciado: 'No Microsoft Access, o objeto usado para selecionar registros que atendem a certos critérios é:'
+  alternativas:
+  - o relatório.
+  - a macro.
+  - o módulo.
+  - a consulta.
+  correta: D
+  base: Objetos do Access
+  explicacao: A consulta filtra e combina dados das tabelas. O relatório apresenta os dados para impressão.
+- id: q12
+  enunciado: 'Em um sistema de atendimento, o valor ''82'' guardado sozinho e a frase ''82 km/h, medidos na avenida
+    central'' são exemplos, nesta ordem, de:'
+  alternativas:
+  - informação e dado.
+  - metadado e dado.
+  - informação e metadado.
+  - dado e informação.
+  correta: D
+  base: Dado e informação
+  explicacao: Sozinho, 82 é valor bruto. Com unidade e contexto, passa a informar.

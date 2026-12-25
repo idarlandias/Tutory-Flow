@@ -475,13 +475,14 @@ arquivo e refazem o gabarito:
   (duas formas certas) ficam so com a citacao conferida;
 - interpretacao: a base de cada questao existe no texto de apoio.
 
-Assuntos com conteudo escrito aqui, com citacao conferida (14 dos 131 da trilha):
+Assuntos com conteudo escrito aqui, com citacao conferida (23 dos 131 da trilha):
 
 | Assunto | Fonte | Cartoes | Questoes |
 |---|---|---|---|
 | CTB, arts. 1 a 25 (Sistema Nacional de Transito) | CTB compilado, Planalto | 18 | 20 |
 | CTB, arts. 26 a 67 (normas de circulacao e conduta) | CTB compilado, Planalto | 16 | 18 |
 | CTB, arts. 161 a 255 (infracoes de transito) | CTB compilado, Planalto | 20 | 20 |
+| CTB Anexo II (sinalizacao, gestos e apitos) | Res. Contran 973/2022 e MBST II a VI; gestos: Res. 160/2004 (revogada) | 12 | 12 |
 | Portugues: interpretacao de textos | textos escritos para o app | 14 | 15 |
 | Portugues: ortografia, acentuacao e crase | Acordo Ortografico (Decreto 6.583/2008), Planalto | 20 | 20 |
 | Portugues: pontuacao | Manual de Redacao da Presidencia da Republica, 3a ed. (2018), gov.br | 19 | 16 |
@@ -493,15 +494,21 @@ Assuntos com conteudo escrito aqui, com citacao conferida (14 dos 131 da trilha)
 | Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
 | Logica: conjuntos numericos e operacoes fundamentais | aritmetica, conta refeita nos testes | 17 | 16 |
 | Logica: fundamentos de estatistica | aritmetica, conta refeita nos testes | 15 | 16 |
+| Direito: Estado, Governo e Administracao Publica | CF e DL 200/1967, Planalto; conceitos de doutrina "a conferir" | 13 | 12 |
+| Direito: invalidacao, anulacao, revogacao e prescricao | Lei 9.784/1999, LINDB, Decreto 20.910/1932, Sumula 473 do STF | 12 | 12 |
+| Direito: jurisdicao e competencia | CPP e CF, Planalto | 12 | 12 |
+| Portugues: coesao, coerencia e progressao tematica | gramatica, questoes originais | 12 | 12 |
+| Portugues: formacao de palavras | gramatica, questoes originais | 12 | 12 |
+| Portugues: fonologia | gramatica, fonemas recontados nos testes | 12 | 12 |
+| Portugues: producao textual | gramatica, questoes originais | 11 | 12 |
+| Informatica: nocoes de banco de dados | conceitos usuais, SQL executado nos testes | 12 | 12 |
 
 ### Conteudo de pacote (importado da pagina de estudos)
 
-Alem dos 14 acima, `app/conteudo/pacote-*.yaml` traz os 58 assuntos da pagina "Estudo
+Alem dos 23 acima, `app/conteudo/pacote-*.yaml` traz os 58 assuntos da pagina "Estudo
 transito e guarda" (582 questoes, 910 cartoes), gerados por
-`scripts/importar_pacote.py conteudo.json`. Com eles, **122 dos 131 assuntos da trilha**
-tem conteudo. Faltam: CTB Anexo II, Estado/Governo/Administracao Publica, Invalidacao e
-anulacao de atos, Jurisdicao e competencia, Coesao e coerencia, Fonologia, Formacao de
-palavras, Producao textual e Nocoes de banco de dados.
+`scripts/importar_pacote.py conteudo.json`. Com eles, **os 131 assuntos da trilha**
+tem conteudo.
 
 O que muda em relacao ao conteudo escrito aqui:
 

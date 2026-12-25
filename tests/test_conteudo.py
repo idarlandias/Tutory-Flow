@@ -188,7 +188,10 @@ def test_questao_com_quatro_alternativas_e_aceita(tmp_path):
 
 
 def test_arquivo_fora_do_formato_e_recusado(tmp_path):
-    bom = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+    # arquivo de cinco alternativas: so nele "mais uma" vira a sexta, proibida
+    modelo = next(a for a in ARQUIVOS if a.stem == "ctb-infracoes-de-transito")
+    bom = yaml.safe_load(modelo.read_text(encoding="utf-8"))
+    assert len(bom["questoes"][0]["alternativas"]) == 5
 
     def grava(dados) -> Path:
         destino = tmp_path / f"{dados['chave']}.yaml"
@@ -214,7 +217,7 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
         lambda d: d["fonte"].update(conferido_em="ontem"),
         lambda d: d["questoes"][0].update(texto="nao-existe"),
     ):
-        ruim = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+        ruim = yaml.safe_load(modelo.read_text(encoding="utf-8"))
         estrago(ruim)
         with pytest.raises(ConteudoInvalido):
             ler_arquivo(grava(ruim))
@@ -223,6 +226,7 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
 # ------------------------------------------------------ citacoes de lei
 # Conteudo tirado de texto oficial -> trecho da fonte guardado em tests/fontes.
 FONTE_DE = {
+    "ctb-anexo-ii-sinalizacao": "ctb-anexo-ii-sinalizacao.txt",
     "ctb-infracoes-de-transito": "ctb-art-161-a-255.txt",
     "ctb-normas-de-circulacao": "ctb-art-26-a-67.txt",
     "ctb-sistema-nacional-de-transito": "ctb-art-1-a-25.txt",
@@ -231,6 +235,9 @@ FONTE_DE = {
     "portugues-pontuacao": "manual-redacao-pr-pontuacao.txt",
     "portugues-regencia": "manual-redacao-pr-concordancia-e-regencia.txt",
     "portugues-termos-da-oracao": "manual-redacao-pr-construcao-de-frases.txt",
+    "direito-estado-governo-e-administracao": "direito-estado-e-administracao.txt",
+    "direito-invalidacao-revogacao-e-prescricao": "direito-invalidacao-e-prescricao.txt",
+    "direito-jurisdicao-e-competencia": "direito-jurisdicao-e-competencia.txt",
 }
 
 
@@ -249,7 +256,7 @@ def test_citacoes_estao_no_artigo_ou_na_base_citada(chave):
 def test_todo_conteudo_de_lei_tem_fonte_guardada():
     """Conteudo de CTB novo nao entra sem a conferencia contra a lei."""
     # o de pacote entra sem citacao literal, com aviso na tela (teste proprio)
-    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB" and not c.pacote}
+    de_lei = {c.chave for c in conteudo.todos() if c.rotulo in ("CTB", "Direito") and not c.pacote}
     assert de_lei <= set(FONTE_DE), f"sem fonte em tests/fontes: {de_lei - set(FONTE_DE)}"
 
 
@@ -1215,3 +1222,47 @@ def test_termos_da_oracao_forma_da_regra_so_aparece_no_gabarito():
         "O novo procurador é jurista renomado e tem sólida formação acadêmica.",
     ):
         assert trecho in manual, trecho
+
+
+# ------------------------------------------- aulas que faltavam (25/12/2026)
+def test_todo_assunto_da_trilha_tem_aula():
+    seed = yaml.safe_load(
+        (Path(BASE_DIR) / "seeds" / "trilha-2027-jaguaribe-itaitinga.yaml").read_text(encoding="utf-8")
+    )
+    nomes = [a["nome"] for d in seed["disciplinas"] for a in d["assuntos"]]
+    assert len(nomes) == 131
+    assert [n for n in nomes if not conteudo.do_assunto(n)] == []
+
+
+def _fonemas(palavra: str) -> int:
+    """Conta os sons das palavras usadas na aula: digrafo vale um, X de "taxi" vale dois."""
+    p = re.sub(r"ch|lh|nh|rr|ss|qu(?=[ei])|gu(?=[ei])", "1", palavra)
+    p = re.sub(r"(?<=[aeiou])[mn](?![aeiou1])", "", p)
+    p = p.replace("x", "ks")
+    return len(re.sub(r"^h", "", p))
+
+
+def test_fonologia_letras_e_fonemas_refeitos():
+    assert [_fonemas(p) for p in ("hora", "táxi", "campo", "onda", "pato")] == [3, 5, 4, 3, 4]
+    questoes = {q.chave.split("/")[1]: q for q in conteudo.por_chave("portugues-fonologia").questoes}
+    menos = [a for a in questoes["q01"].alternativas if _fonemas(a) < len(a)]
+    mais = [a for a in questoes["q03"].alternativas if _fonemas(a) > len(a)]
+    assert menos == [questoes["q01"].certa] and mais == [questoes["q03"].certa]
+    assert questoes["q02"].certa == f"{len('guerra')} letras e {_fonemas('guerra')} fonemas."
+
+
+def test_banco_de_dados_a_consulta_do_enunciado_devolve_o_gabarito():
+    import sqlite3
+
+    c = conteudo.por_chave("informatica-banco-de-dados")
+    q = next(q for q in c.questoes if q.chave.endswith("/q06"))
+    linhas = re.findall(r"placa: (\w+), cor: (\w+), ano: (\d+)", q.texto)
+    assert len(linhas) == 3
+    banco = sqlite3.connect(":memory:")
+    banco.execute("CREATE TABLE VEICULOS (placa TEXT PRIMARY KEY, cor TEXT, ano INTEGER)")
+    banco.executemany("INSERT INTO VEICULOS VALUES (?, ?, ?)", linhas)
+    sql = re.search(r"SELECT .*?;", q.enunciado).group(0)
+    assert " e ".join(p for (p,) in banco.execute(sql)) == q.certa
+    banco.execute("DELETE FROM VEICULOS;")  # q08: sem WHERE some tudo, menos a tabela
+    assert banco.execute("SELECT count(*) FROM VEICULOS").fetchone() == (0,)
+    banco.close()
