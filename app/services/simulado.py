@@ -399,6 +399,55 @@ def nota(feito: SimuladoFeito) -> Nota | None:
     return corrigir(simulado, marcadas(feito)) if simulado else None
 
 
+def historico(db: Session, limite: int = 20) -> list[dict]:
+    """As provas entregues, da mais recente para a mais antiga, com a nota por
+    materia. E o que o painel de Desempenho e /api/desempenho mostram.
+
+    Fica fora da taxa de acerto e da projecao do plano de proposito: aquelas
+    contas sao por disciplina do edital do plano ativo, e o simulado tem a
+    regra de pontos da propria prova."""
+    feitos = db.scalars(
+        select(SimuladoFeito)
+        .where(SimuladoFeito.entregue_em.is_not(None))
+        .order_by(SimuladoFeito.entregue_em.desc(), SimuladoFeito.id.desc())
+        .limit(limite)
+    )
+    linhas = []
+    for feito in feitos:
+        simulado, resultado = por_chave(feito.simulado_chave), nota(feito)
+        if simulado is None or resultado is None:
+            continue  # arquivo do simulado saiu do repositorio
+        linhas.append(
+            {
+                "id": feito.id,
+                "chave": simulado.chave,
+                "nome": simulado.nome,
+                "banca": simulado.banca,
+                "entregue_em": feito.entregue_em.isoformat(timespec="minutes"),
+                "automatica": feito.automatica,
+                "minutos_usados": feito.segundos_usados // 60,
+                "acertos": resultado.acertos,
+                "total": resultado.total,
+                "em_branco": resultado.em_branco,
+                "pontos": resultado.pontos,
+                "total_de_pontos": resultado.total_de_pontos,
+                "minimo_total": resultado.minimo_total,
+                "aprovado": resultado.aprovado,
+                "materias": [
+                    {
+                        "materia": m.materia,
+                        "acertos": m.acertos,
+                        "questoes": m.questoes,
+                        "minimo": m.minimo,
+                        "passou": m.passou,
+                    }
+                    for m in resultado.materias
+                ],
+            }
+        )
+    return linhas
+
+
 # ----------------------------------------------------------------- o relogio
 def segundos_usados(feito: SimuladoFeito, agora: datetime | None = None) -> int:
     """Tempo de prova ja gasto, sem as pausas, limitado a duracao."""

@@ -549,7 +549,7 @@ em `app/simulados/<id>.yaml`, geradas pelo mesmo `scripts/importar_pacote.py`:
   `create_all`.
 
 A tela **Simulados** (`/simulados`) continua servindo para registrar prova feita fora do app;
-o resultado do simulado feito aqui ainda nao entra sozinho no painel de Desempenho.
+o simulado feito aqui aparece em Desempenho (quadro "Simulados completos") e em `/api/desempenho`, com a nota por materia; nao entra na taxa de acerto nem na projecao do plano.
 
 Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
 praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas

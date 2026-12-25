@@ -4,7 +4,13 @@
     {
       "name": "tutory-flow",
       "runtimeExecutable": ".venv/Scripts/python.exe",
-      "runtimeArgs": ["-m", "uvicorn", "app.main:app", "--port", "8600"],
+      "runtimeArgs": [
+        "-m",
+        "uvicorn",
+        "app.main:app",
+        "--port",
+        "8600"
+      ],
       "port": 8600
     },
     {
@@ -15,6 +21,15 @@
         "import os; os.environ['TUTORY_SEM_SENHA']='1'; import uvicorn; uvicorn.run('app.main:app', host='127.0.0.1', port=8610)"
       ],
       "port": 8610
+    },
+    {
+      "name": "tutory-teste",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "-c",
+        "import os; os.environ['TUTORY_SEM_SENHA']='1'; os.environ['TUTORY_DATABASE_URL']=''; os.environ['TUTORY_DB_PATH']='data/teste-navegador.db'; os.environ['TUTORY_TELEGRAM_TOKEN']=''; from app.database import engine; assert engine.dialect.name == 'sqlite', 'banco de teste tem de ser SQLite'; import uvicorn; uvicorn.run('app.main:app', host='127.0.0.1', port=8620)"
+      ],
+      "port": 8620
     }
   ]
 }

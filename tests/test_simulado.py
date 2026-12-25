@@ -575,3 +575,25 @@ def test_rotas_de_simulado_que_nao_existem_dao_404(cliente):
     assert cliente.post("/simulado/nao-existe/iniciar").status_code == 404
     assert cliente.get("/simulado/prova/999999").status_code == 404
     assert cliente.post("/simulado/prova/999999/entregar").status_code == 404
+
+
+def test_simulado_entregue_aparece_no_painel_de_desempenho(db):
+    """Sem isto o resultado ficava so na tela do proprio simulado."""
+    from datetime import datetime, timedelta
+
+    from app.services import simulado as provas
+
+    assert provas.historico(db) == []
+    sim = provas.por_chave("sim-j")
+    inicio = datetime(2027, 1, 10, 8, 0)
+    feito = provas.iniciar(db, sim, agora=inicio)
+    assert provas.historico(db) == [], "prova aberta nao entra"
+    for q in sim.questoes[:30]:
+        provas.marcar(db, feito, q.numero, q.gabarito, agora=inicio)
+    provas.entregar(db, feito, agora=inicio + timedelta(minutes=90))
+
+    (linha,) = provas.historico(db)
+    assert (linha["chave"], linha["acertos"], linha["total"], linha["em_branco"]) == ("sim-j", 30, 40, 10)
+    assert linha["pontos"] == 75 and linha["aprovado"] is True and linha["minutos_usados"] == 90
+    assert [m["materia"] for m in linha["materias"]] == [r.materia for r in sim.regra]
+    assert sum(m["acertos"] for m in linha["materias"]) == 30
