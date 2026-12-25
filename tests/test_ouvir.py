@@ -112,7 +112,7 @@ def _alvos_existem(html: str) -> list[str]:
 
 
 def test_base_carrega_o_script_em_toda_tela(cliente):
-    assert '<script src="/static/ouvir.js"></script>' in cliente.get("/estudo").text
+    assert '<script src="/static/ouvir.js?v=' in cliente.get("/estudo").text
     r = cliente.get("/static/ouvir.js")
     assert r.status_code == 200 and "TutoryOuvir" in r.text
 

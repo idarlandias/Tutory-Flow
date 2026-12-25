@@ -100,7 +100,20 @@ elif settings.sem_senha and settings.senha:
         "So use assim em instancia presa em 127.0.0.1."
     )
 
-app.mount("/static", StaticFiles(directory=BASE_DIR / "app" / "static"), name="static")
+class Estaticos(StaticFiles):
+    """Arquivo estatico que o navegador confere a cada uso (304 se nao mudou).
+
+    Sem Cache-Control o navegador inventa um prazo, de dias, e mistura folha de
+    estilo velha com tela nova.
+    """
+
+    def file_response(self, *args, **kwargs):
+        resposta = super().file_response(*args, **kwargs)
+        resposta.headers["Cache-Control"] = "no-cache"
+        return resposta
+
+
+app.mount("/static", Estaticos(directory=BASE_DIR / "app" / "static"), name="static")
 
 
 ESTATICOS = BASE_DIR / "app" / "static"

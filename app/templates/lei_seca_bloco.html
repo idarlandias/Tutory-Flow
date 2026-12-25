@@ -157,5 +157,5 @@
   </div>
 {% endif %}
 {{ fonte(fontes) }}
-{% if passo == 3 %}<script src="/static/lei-seca.js?v=1" defer></script>{% endif %}
+{% if passo == 3 %}<script src="{{ estatico('lei-seca.js') }}" defer></script>{% endif %}
 {% endblock %}
