@@ -1,7 +1,8 @@
 # Lei em vigor na data do edital.
 #
-# Cada prova cobra a lei como estava na publicacao do seu edital. Este arquivo
-# diz qual e essa data, que normas sairam depois dela e o que muda no estudo.
+# Jaguaribe cobra a lei como estava na publicacao do edital. Itaitinga so fixa
+# essa data para as resolucoes do Contran; para as leis o edital nao diz corte.
+# Este arquivo guarda as datas, as normas posteriores e o que muda no estudo.
 # tests/test_vigencia.py reprova aula, cartao ou questao que cite uma norma
 # daqui sem aviso, e reprova norma de 2026 que ninguem datou.
 #
@@ -15,7 +16,7 @@ provas:
   itaitinga:
     nome: Itaitinga
     edital: "2026-12-24"
-    regra: ""  # o PDF do edital nao esta no projeto: regra ainda nao conferida
+    regra: "Edital 03/2026, Anexo II: resoluções do Contran com as alterações em vigor até a publicação do edital. CTB e demais leis: \"e suas alterações\", sem data-limite."
 
 # Publicacao no DOU, lida na pagina de cada norma no Planalto em 25/12/2026.
 # So as posteriores ao edital de Jaguaribe.
@@ -43,6 +44,14 @@ futuras:
 # 2026 sao as Leis 15.428 (5/6), 15.452 (1/7) e 15.503 (14/9), todas antes de
 # 28/09/2026. A MP 1.360 (art. 139-A) perdeu a vigencia.
 ctb_conferido_em: "2026-12-25"
+
+# As 15 resolucoes do edital de Itaitinga estao em vigor na lista oficial da
+# Senatran (25/12/2026), que vai ate a 1.033 (DOU 28/10/2026). Mudancas de 2026
+# nelas: 916 (Anexo IV, pela 1.021) e 985 (Anexo, pelas 1.022, 1.023 e 1.031).
+contran_conferido_em: "2026-12-25"
+# CF, CP, CPP e leis da Guarda: nenhuma mudanca posterior a 24/12/2026. Como o
+# edital nao fixa corte para lei, conferir de novo antes de 20/03/2027.
+leis_itaitinga_conferidas_em: "2026-12-25"
 
 avisos:
   - norma: "EC 142/2026"
