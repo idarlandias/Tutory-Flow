@@ -1,7 +1,7 @@
 # Backup do banco do Tutory-Flow.
 #
 # Le do banco ATIVO (respeita TUTORY_DATABASE_URL) e grava um SQLite portatil
-# no OneDrive, com data no nome, mantendo as ultimas 30 copias.
+# no Google Drive, com data no nome, mantendo as ultimas 30 copias.
 #
 # Desde que o app foi para o Cloud Run, a verdade esta no Postgres do Neon:
 # copiar o data/tutory.db geraria um backup de dados congelados sem ninguem
@@ -12,7 +12,7 @@
 #     powershell -ExecutionPolicy Bypass -File scripts/backup.ps1
 
 param(
-    [string]$Destino = (Join-Path $env:OneDrive "Backups\Tutory-Flow"),
+    [string]$Destino = "H:\Meu Drive\Backups\Tutory-Flow",
     [int]$Manter = 30
 )
 
