@@ -497,7 +497,7 @@ Assuntos com conteudo escrito aqui, com citacao conferida (14 dos 131 da trilha)
 ### Conteudo de pacote (importado da pagina de estudos)
 
 Alem dos 14 acima, `app/conteudo/pacote-*.yaml` traz os 58 assuntos da pagina "Estudo
-transito e guarda" (580 questoes, 906 cartoes), gerados por
+transito e guarda" (582 questoes, 910 cartoes), gerados por
 `scripts/importar_pacote.py conteudo.json`. Com eles, **122 dos 131 assuntos da trilha**
 tem conteudo. Faltam: CTB Anexo II, Estado/Governo/Administracao Publica, Invalidacao e
 anulacao de atos, Jurisdicao e competencia, Coesao e coerencia, Fonologia, Formacao de

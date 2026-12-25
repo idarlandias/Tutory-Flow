@@ -106,8 +106,17 @@ PACOTES = [a for a in ARQUIVOS if a.stem.startswith("pacote-")]
 def test_o_pacote_inteiro_foi_importado():
     assert len(PACOTES) == 58
     lidos = [ler_arquivo(a) for a in PACOTES]
-    assert sum(len(c.questoes) for c in lidos) == 580
-    assert sum(len(c.cartoes) for c in lidos) == 906
+    assert sum(len(c.questoes) for c in lidos) == 582  # 580 do pacote + 2 daqui
+    assert sum(len(c.cartoes) for c in lidos) == 910  # 906 do pacote + 4 daqui
+
+
+def test_novidades_de_2026_escritas_fora_do_pacote_continuam_la():
+    """Reimportar o pacote sobrescreve os arquivos; sem isto as duas leis sumiriam caladas."""
+    crimes = ler_arquivo(conteudo.PASTA / "pacote-gu3.yaml")
+    penha = ler_arquivo(conteudo.PASTA / "pacote-gu4.yaml")
+    for c, artigo in ((crimes, "15.517/2026"), (penha, "art. 12-D")):
+        assert any(artigo in q.base for q in c.questoes)
+        assert any(artigo in f.base for f in c.cartoes)
 
 
 @pytest.mark.parametrize("arquivo", PACOTES, ids=lambda a: a.stem)
