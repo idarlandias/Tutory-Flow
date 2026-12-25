@@ -130,7 +130,7 @@ def iniciar_mini(
         tipo=MINI, conteudo_chave=conteudo.chave, meta_id=meta_id, total=len(escolhidas)
     )
     for ordem, q in enumerate(escolhidas, start=1):
-        letras = list(LETRAS)
+        letras = list(q.letras)
         sorteio.shuffle(letras)
         prova.respostas.append(
             RespostaEstudo(ordem=ordem, questao_chave=q.chave, embaralho="".join(letras))
@@ -141,11 +141,12 @@ def iniciar_mini(
 
 
 def marcar(db: Session, prova: ProvaEstudo, ordem: int, posicao: int) -> RespostaEstudo:
-    """Marca a alternativa mostrada na `posicao` (0 a 4) da questao `ordem`."""
+    """Marca a alternativa mostrada na `posicao` da questao `ordem`: 0 a 4,
+    ou 0 a 3 quando a questao tem quatro alternativas."""
     if prova.concluida_em:
         raise ValueError("prova já entregue")
     resposta = next((r for r in prova.respostas if r.ordem == ordem), None)
-    if resposta is None or not 0 <= posicao < len(LETRAS):
+    if resposta is None or not 0 <= posicao < len(resposta.embaralho):
         raise ValueError("questão ou alternativa invalida")
     resposta.marcada = resposta.embaralho[posicao]
     db.flush()

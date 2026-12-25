@@ -45,8 +45,8 @@ questoes:
   - id: q01
     texto: t1                             # opcional: chave de `textos`
     enunciado: "..."
-    alternativas: ["...", "...", "...", "...", "..."]   # sempre 5, todas diferentes
-    correta: C                            # letra da alternativa certa, na ordem do arquivo
+    alternativas: ["...", "...", "...", "...", "..."]   # 4 ou 5, todas diferentes
+    correta: C                            # letra da alternativa certa, na ordem do arquivo (A-D se forem 4)
     base: "CTB, art. 61, § 1º, I, b"
     trecho: "citacao literal da lei"      # obrigatorio quando a base e lei
     explicacao: "por que a certa e certa"

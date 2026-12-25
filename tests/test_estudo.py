@@ -167,6 +167,25 @@ def test_mini_sorteia_10_questoes_diferentes_com_alternativas_embaralhadas(db, c
     assert [r.questao_chave for r in outra.respostas] != [r.questao_chave for r in prova.respostas]
 
 
+def test_mini_com_quatro_alternativas_embaralha_e_marca_so_as_quatro(db, ctb):
+    """Questao A-D (prova de Jaguaribe): o embaralho tem quatro letras e a
+    quinta posicao nao existe na tela, entao nao pode ser marcada."""
+    from dataclasses import replace
+
+    def quatro(q):
+        erradas = [a for a in q.alternativas if a != q.certa][:3]
+        return replace(q, alternativas=(*erradas, q.certa), correta="D")
+
+    curto = replace(ctb, questoes=tuple(quatro(q) for q in ctb.questoes))
+    prova = estudo.iniciar_mini(db, curto, sorteio=random.Random(7))
+    assert all(sorted(r.embaralho) == list("ABCD") for r in prova.respostas)
+    r = prova.respostas[0]
+    estudo.marcar(db, prova, r.ordem, 3)
+    assert r.marcada == r.embaralho[3]
+    with pytest.raises(ValueError):
+        estudo.marcar(db, prova, r.ordem, 4)
+
+
 def test_alternativa_marcada_na_tela_e_a_que_vale(db, ctb):
     """A tela mostra as alternativas na ordem sorteada; o que se grava e a
     letra original. Trocar as duas coisas daria gabarito errado em silencio."""

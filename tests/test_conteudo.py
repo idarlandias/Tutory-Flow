@@ -68,11 +68,12 @@ def test_tem_resumo_cartoes_e_questoes_para_o_mini(arquivo):
 
 @pytest.mark.parametrize("arquivo", ARQUIVOS, ids=lambda a: a.stem)
 def test_gabarito_nao_se_concentra_em_uma_letra(arquivo):
-    """No arquivo, a certa se espalha pelas cinco letras. (Na prova as
-    alternativas sao embaralhadas, mas arquivo viciado denuncia descuido.)"""
+    """No arquivo, a certa se espalha por todas as letras em uso (cinco, ou
+    quatro em arquivo so de questoes A-D). (Na prova as alternativas sao
+    embaralhadas, mas arquivo viciado denuncia descuido.)"""
     c = ler_arquivo(arquivo)
     letras = Counter(q.correta for q in c.questoes)
-    assert set(letras) == set(LETRAS)
+    assert set(letras) == set(max((q.letras for q in c.questoes), key=len))
     assert max(letras.values()) <= len(c.questoes) * 0.3
 
 
@@ -86,6 +87,23 @@ def test_alternativas_sobrevivem_ao_embaralhamento(arquivo):
             assert "alternativa" not in baixo, q.chave
 
 
+def test_questao_com_quatro_alternativas_e_aceita(tmp_path):
+    """A prova de Jaguaribe tem quatro alternativas, A a D (edital 002/2026,
+    13.1.2). O arquivo aceita quatro ou cinco, questao a questao."""
+    dados = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+    for q in dados["questoes"]:
+        certa = q["alternativas"][LETRAS.index(q["correta"])]
+        erradas = [a for a in q["alternativas"] if a != certa][:3]
+        q["alternativas"] = erradas + [certa]
+        q["correta"] = "D"
+    destino = tmp_path / f"{dados['chave']}.yaml"
+    destino.write_text(yaml.safe_dump(dados, allow_unicode=True), encoding="utf-8")
+    c = ler_arquivo(destino)
+    assert all(len(q.alternativas) == 4 and q.letras == "ABCD" for q in c.questoes)
+    original = ler_arquivo(ARQUIVOS[0])
+    assert [q.certa for q in c.questoes] == [q.certa for q in original.questoes]
+
+
 def test_arquivo_fora_do_formato_e_recusado(tmp_path):
     bom = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
 
@@ -97,7 +115,14 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
     assert ler_arquivo(grava(bom)).chave == bom["chave"]
 
     for estrago in (
-        lambda d: d["questoes"][0].update(alternativas=d["questoes"][0]["alternativas"][:4]),
+        lambda d: d["questoes"][0].update(alternativas=d["questoes"][0]["alternativas"][:3]),
+        lambda d: d["questoes"][0].update(
+            alternativas=d["questoes"][0]["alternativas"] + ["uma sexta alternativa"]
+        ),
+        # com quatro alternativas a letra E nao existe
+        lambda d: d["questoes"][0].update(
+            alternativas=d["questoes"][0]["alternativas"][:4], correta="E"
+        ),
         lambda d: d["questoes"][0].update(correta="F"),
         lambda d: d["questoes"][0].update(base=""),
         lambda d: d["questoes"][0].update(explicacao=""),

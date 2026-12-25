@@ -11,7 +11,7 @@ leva o progresso de um plano para outro: o conteudo vale para qualquer edital
 que tenha um assunto com aquele nome.
 
 Regras que `ler_arquivo` cobra, porque gabarito errado ensina errado:
-  - toda questao tem 5 alternativas, exatamente uma certa, a base (artigo,
+  - toda questao tem 4 ou 5 alternativas, exatamente uma certa, a base (artigo,
     resolucao ou regra) e a explicacao;
   - todo cartao tem frente, verso e base;
   - nenhum id se repete.
@@ -30,6 +30,9 @@ from app.config import BASE_DIR
 
 PASTA = BASE_DIR / "app" / "conteudo"
 LETRAS = "ABCDE"
+# Quatro (A-D) e o formato da prova de Jaguaribe (edital 002/2026, 13.1.2);
+# cinco e o das demais. Vale por questao, nao por arquivo.
+QUANTAS_ALTERNATIVAS = (4, 5)
 QUESTOES_DO_MINI = 10
 CHAVE_VALIDA = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -63,11 +66,16 @@ class Questao:
     chave: str  # "<conteudo>/<id>"
     enunciado: str
     alternativas: tuple[str, ...]
-    correta: str  # letra, de A a E
+    correta: str  # letra, de A a E (A a D quando ha quatro alternativas)
     base: str
     explicacao: str
     trecho: str = ""  # citacao literal da fonte, quando a base e lei
     texto: str = ""  # texto de apoio (interpretacao), ja resolvido
+
+    @property
+    def letras(self) -> str:
+        """Letras que esta questao usa: "ABCD" ou "ABCDE"."""
+        return LETRAS[: len(self.alternativas)]
 
     @property
     def certa(self) -> str:
@@ -157,13 +165,16 @@ def ler_arquivo(caminho: Path) -> Conteudo:
     for i, q in enumerate(dados.get("questoes") or []):
         onde = f"{nome}: questoes[{i}]"
         alternativas = tuple(_texto(a, f"{onde}.alternativas") for a in (q.get("alternativas") or []))
-        if len(alternativas) != len(LETRAS):
-            raise ConteudoInvalido(f"{onde}: precisa de {len(LETRAS)} alternativas, tem {len(alternativas)}")
+        if len(alternativas) not in QUANTAS_ALTERNATIVAS:
+            raise ConteudoInvalido(
+                f"{onde}: precisa de 4 ou 5 alternativas, tem {len(alternativas)}"
+            )
         if len(set(alternativas)) != len(alternativas):
             raise ConteudoInvalido(f"{onde}: alternativas repetidas")
+        letras = LETRAS[: len(alternativas)]
         correta = str(q.get("correta", "")).strip().upper()
-        if len(correta) != 1 or correta not in LETRAS:
-            raise ConteudoInvalido(f"{onde}: correta deve ser uma letra de A a E")
+        if len(correta) != 1 or correta not in letras:
+            raise ConteudoInvalido(f"{onde}: correta deve ser uma letra de A a {letras[-1]}")
         apoio = ""
         if q.get("texto"):
             if q["texto"] not in textos:
