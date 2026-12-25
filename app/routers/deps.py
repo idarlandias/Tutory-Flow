@@ -9,6 +9,7 @@ from fastapi.templating import Jinja2Templates
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.leis import vigencia
 from app.config import BASE_DIR
 from app.models import Meta, Plano, StatusMeta
 
@@ -103,6 +104,7 @@ def _estatico(nome: str) -> str:
 
 templates.env.globals["estatico"] = _estatico
 templates.env.globals["lei_seca_da"] = _lei_seca_da
+templates.env.globals["vigencia"] = vigencia
 templates.env.globals["conteudo_do"] = _conteudo_do
 templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta

@@ -279,3 +279,7 @@ html[data-tema="claro"] .tabela-lei[data-coluna="natureza"] td[data-c="natureza"
 html[data-tema="claro"] .tabela-lei[data-coluna="penalidade"] td[data-c="penalidade"]:not(.aberta),
 html[data-tema="claro"] .tabela-lei[data-coluna="medida"] td[data-c="medida"]:not(.aberta) {
   background: repeating-linear-gradient(45deg, #e2e8f0 0 6px, #f1f5f9 6px 12px); }
+
+/* Lei seca: as notas "(Redação dada pela Lei...)" so aparecem se pedir */
+body:has(#ver-historico:not(:checked)) .lei .nota,
+body:has(#ver-historico:not(:checked)) .historico { display: none; }

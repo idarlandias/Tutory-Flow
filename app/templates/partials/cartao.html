@@ -15,6 +15,8 @@
         {{ botao_ouvir('#cartao-frente') }}
       </div>
       <p id="cartao-frente" class="mt-2 text-lg font-medium leading-snug">{{ cartao.frente }}</p>
+      {% import "partials/vigencia.html" as vig with context %}
+      {{ vig.etiqueta(cartao.chave) }}
     </div>
 
     <details class="group border-t border-slate-800">
@@ -31,6 +33,7 @@
           <p class="mt-2 text-lg leading-snug">{{ cartao.verso }}</p>
           <p class="mt-2 text-xs text-slate-400">{{ cartao.base }}</p>
         </div>
+        {{ vig.resposta(cartao.chave) }}
 
         <p class="mt-5 text-xs text-slate-400">Você sabia a resposta antes de abrir?</p>
         <form method="post" action="/estudo/cartoes/responder"
