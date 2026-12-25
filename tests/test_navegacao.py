@@ -18,7 +18,7 @@ from app.models import Edital
 # O cronograma trocou de lugar com o caderno de erros: a proxima acao do
 # cronograma e so em marco de 2027, e o caderno e uso diario. A barra nao
 # comporta um sétimo item solto — ela ja vazou a largura do celular assim.
-NO_MENU = ["/cronograma", "/simulados", "/materiais", "/mapa", "/plano/novo"]
+NO_MENU = ["/cronograma", "/simulados", "/materiais", "/lei-seca", "/mapa", "/plano/novo"]
 SOLTOS = [
     "/", "/trilha", "/agenda", "/erros", "/estudo", "/cobertura", "/desempenho", "/apostas",
     "/concursos",

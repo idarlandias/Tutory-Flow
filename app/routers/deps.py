@@ -68,6 +68,25 @@ def _conteudo_do(nome: str | None):
     return conteudo.por_assunto(nome) if nome else None
 
 
+def _lei_seca_da(meta):
+    """O bloco do dia para uma meta de lei seca em aberto; None nas demais.
+    Usa a sessao da propria meta: o cartao e desenhado em varias telas."""
+    from sqlalchemy.orm import object_session
+
+    from app.models import StatusMeta, TipoMeta
+    from app.services import lei_seca
+
+    sessao = object_session(meta)
+    if meta.tipo != TipoMeta.LEI_SECA or meta.status != StatusMeta.PENDENTE or sessao is None:
+        return None
+    bloco = lei_seca.bloco_do_dia(lei_seca.situacao(sessao))
+    # lembrete do CTB vira o bloco; os outros textos ainda nao tem fonte aqui
+    coberto = lei_seca.coberto(meta.rotulo)
+    return {"bloco": bloco, "coberto": coberto, "aviso": lei_seca.aviso(meta.rotulo),
+            "rotulo": f"Lei seca: {bloco.rotulo}" if coberto else meta.rotulo}
+
+
+templates.env.globals["lei_seca_da"] = _lei_seca_da
 templates.env.globals["conteudo_do"] = _conteudo_do
 templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta

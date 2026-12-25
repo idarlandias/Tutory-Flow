@@ -12,6 +12,7 @@ from app.models import Meta, ProvaEstudo, StatusMeta
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
 from app.services import estudo as motor
+from app.services import lei_seca
 from app.services.conteudo import LETRAS
 
 router = APIRouter(prefix="/estudo", tags=["estudo"])
@@ -37,7 +38,9 @@ def _cartao_da_vez(db: Session, escopo: str) -> dict:
     """O proximo cartao do escopo e quantos faltam. Na revisao geral entram
     so os vencidos; dentro de um assunto entram tambem os novos."""
     if escopo == TODOS:
-        fila = motor.fila_de_cartoes(db, acervo.todos(), com_novos=False)
+        fila = motor.fila_de_cartoes(
+            db, [*acervo.todos(), lei_seca.cartoes_em_uso(db)], com_novos=False
+        )
     else:
         fila = motor.fila_de_cartoes(db, [_conteudo(escopo)])
     return {"cartao": fila[0] if fila else None, "faltam": len(fila), "escopo": escopo}

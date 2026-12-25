@@ -81,6 +81,7 @@
   {# ---------- o que estudar agora ---------- #}
   {% if agora %}
   {% set m = agora.meta %}
+  {% set ls = lei_seca_da(m) %}
   {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
   <section class="cartao-agora brilho relative order-2 min-w-0 overflow-hidden rounded-3xl p-[18px] text-white sm:p-5 lg:order-1 lg:col-span-2">
     <div class="relative flex items-center justify-between gap-3">
@@ -101,7 +102,7 @@
     </p>
     {% endif %}
 
-    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">{{ m.rotulo|pt }}</h2>
+    <h2 class="relative mt-2.5 text-[21px] font-extrabold leading-tight sm:text-2xl">{{ (ls.rotulo if ls else m.rotulo)|pt }}</h2>
 
     <p class="relative mt-1.5 text-[13px] font-medium text-white/90">
       {{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) }}
@@ -128,6 +129,9 @@
         {{ icone('tocar', 'h-4 w-4') }} Começar agora
       </a>
     </div>
+    {% if ls %}
+    <a href="/lei-seca/{{ ls.bloco.chave }}" class="relative mt-2 inline-flex min-h-10 items-center text-[13px] font-semibold text-white underline underline-offset-4">Abrir o treino: {{ ls.bloco.rotulo }}</a>
+    {% endif %}
     {% if estudo or (m.assunto and m.assunto.material_url) %}
     <div class="relative mt-2.5 flex flex-wrap items-center gap-x-4 gap-y-1 text-[13px] font-semibold text-white/90">
       <span class="text-white/70">Apoio:</span>
@@ -171,7 +175,7 @@
             {%- if p.feito %}&#10003;{% else %}{{ loop.index }}{% endif -%}
           </span>
           <a href="#meta-{{ p.meta.id }}" class="min-w-0 {{ 'line-through' if p.feito }} hover:underline">
-            {{ p.meta.rotulo|pt }}
+            {% set lsp = lei_seca_da(p.meta) %}{{ (lsp.rotulo if lsp else p.meta.rotulo)|pt }}
             <span class="whitespace-nowrap font-medium text-white/70">&middot; {{ p.meta.minutos | hm }}</span>
             {% if p.atual %}<span class="whitespace-nowrap font-extrabold">&larr; agora</span>{% endif %}
           </a>

@@ -314,5 +314,9 @@ def questao(chave: str) -> Questao | None:
 
 
 def cartao(chave: str) -> Cartao | None:
+    if chave.startswith("lei-seca/"):  # montado do texto da lei, nao de YAML
+        from app.services import lei_seca
+
+        return lei_seca.cartao(chave)
     conteudo = por_chave(chave.split("/", 1)[0])
     return conteudo._cartao.get(chave) if conteudo else None

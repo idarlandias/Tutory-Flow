@@ -30,6 +30,8 @@ from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, ConteudoInvalido, le
 from scripts.conferir_conteudo import conferir, texto_da_fonte
 
 FONTES = Path(BASE_DIR) / "tests" / "fontes"
+# As do CTB que o modo Lei seca mostra vao com o app; as outras so servem aqui.
+FONTES_DO_APP = Path(BASE_DIR) / "app" / "leis" / "fontes"
 ARQUIVOS = sorted(a for a in conteudo.PASTA.glob("*.yaml") if not a.name.startswith("_"))
 APONTA_OUTRA = re.compile(
     r"alternativas? (anterior|acima|abaixo|seguinte)|(todas|nenhuma) (as |das )?(anteriores|acima)"
@@ -223,10 +225,14 @@ FONTE_DE = {
 }
 
 
+def _fonte(chave: str) -> Path:
+    return next(p / FONTE_DE[chave] for p in (FONTES, FONTES_DO_APP) if (p / FONTE_DE[chave]).exists())
+
+
 @pytest.mark.parametrize("chave", sorted(FONTE_DE))
 def test_citacoes_estao_no_artigo_ou_na_base_citada(chave):
     c = conteudo.por_chave(chave)
-    fonte = texto_da_fonte(FONTES / FONTE_DE[chave])
+    fonte = texto_da_fonte(_fonte(chave))
     assert conferir(c, fonte) == []
     assert all(q.trecho for q in c.questoes), "questao de lei sem citacao literal"
 
@@ -260,7 +266,7 @@ def test_conferencia_acusa_citacao_trocada():
     from dataclasses import replace
 
     c = conteudo.por_chave("ctb-normas-de-circulacao")
-    fonte = texto_da_fonte(FONTES / "ctb-art-26-a-67.txt")
+    fonte = texto_da_fonte(FONTES_DO_APP / "ctb-art-26-a-67.txt")
     q = c.questoes[0]
     inventada = replace(c, questoes=(replace(q, trecho="texto que a lei nao tem"),))
     assert "NAO esta na fonte" in conferir(inventada, fonte)[0]
@@ -745,7 +751,7 @@ def test_infracoes_so_a_alternativa_do_gabarito_bate_com_o_artigo():
     from scripts.conferir_conteudo import artigos
 
     c = conteudo.por_chave("ctb-infracoes-de-transito")
-    por_artigo = artigos(texto_da_fonte(FONTES / FONTE_DE[c.chave]))
+    por_artigo = artigos(texto_da_fonte(_fonte(c.chave)))
     questoes = {q.chave.split("/")[1]: q for q in c.questoes}
     assert set(INFRACAO_NA_LEI) | INFRACAO_SO_TEXTO == set(questoes), "questao sem prova"
     for ident, (artigo, comeco) in INFRACAO_NA_LEI.items():
@@ -760,7 +766,7 @@ def test_infracoes_o_leitor_da_pena_acerta_casos_conhecidos():
     """O leitor acima tem de separar incisos do mesmo artigo."""
     from scripts.conferir_conteudo import artigos
 
-    por_artigo = artigos(texto_da_fonte(FONTES / "ctb-art-161-a-255.txt"))
+    por_artigo = artigos(texto_da_fonte(FONTES_DO_APP / "ctb-art-161-a-255.txt"))
     estacionar = _pena_na_lei(por_artigo["181"], "VIII - no passeio")
     parar = _pena_na_lei(por_artigo["182"], "VI - no passeio")
     assert (estacionar["gravidade"], parar["gravidade"]) == ("grave", "leve")

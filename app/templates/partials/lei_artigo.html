@@ -1,0 +1,38 @@
+{# Pecas do modo Lei seca. O texto sai sempre inteiro, trecho por trecho. #}
+{% set RECUO = {0: '', 1: 'pl-3', 2: 'pl-6', 3: 'pl-9'} %}
+
+{# Avisos do artigo: alterado, com trecho sem vigor, ou nada anotado na fonte #}
+{% macro avisos(artigo) %}
+<p class="mt-1 flex flex-wrap gap-1.5 text-xs" data-ouvir-pular>
+  {% if artigo.alteracoes %}
+  <span class="rounded bg-amber-500/15 px-1.5 py-0.5 font-medium text-amber-400">&#9888; Alterado: {{ artigo.alteracoes[:3] | join(', ') }}{% if artigo.alteracoes | length > 3 %} e mais {{ artigo.alteracoes | length - 3 }}{% endif %}</span>
+  {% endif %}
+  {% if artigo.sem_vigor %}
+  <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; Vetado ou revogado: {{ artigo.sem_vigor[:3] | join('; ') }}{% if artigo.sem_vigor | length > 3 %} e mais {{ artigo.sem_vigor | length - 3 }}{% endif %}</span>
+  {% endif %}
+  {% if not artigo.alteracoes and not artigo.sem_vigor %}
+  <span class="text-slate-500">Sem alteração anotada na fonte</span>
+  {% endif %}
+</p>
+{% endmacro %}
+
+{% macro literal(dispositivos) %}
+{% for d in dispositivos %}
+<p class="mt-1.5 {{ RECUO[d.nivel] }} {{ 'text-slate-500' if d.sem_vigor }}">
+  {%- for t in d.trechos -%}
+  {%- if t.tipo == 'nota' %}<span class="nota" data-ouvir-pular>{{ t.texto }}</span>
+  {%- elif t.tipo and not d.sem_vigor %}<mark class="m-{{ t.tipo }}">{{ t.texto }}</mark>
+  {%- else %}{{ t.texto }}{% endif -%}
+  {%- endfor -%}
+</p>
+{% endfor %}
+{% endmacro %}
+
+{% macro fonte(fontes) %}
+<p class="mt-5 text-xs text-slate-500">
+  {% for f in fontes %}
+  Texto literal conferido em {{ f.baixado_br }} na
+  <a class="text-sky-400 underline" href="{{ f.url }}" target="_blank" rel="noopener">página do Planalto</a>{{ '.' if loop.last else ';' }}
+  {% endfor %}
+</p>
+{% endmacro %}
