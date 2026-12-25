@@ -85,6 +85,14 @@ resumo:
     base: art. 157, caput e § 1º
   - texto: O roubo se consuma com a inversão da posse, mesmo por pouco tempo e com a coisa recuperada em seguida.
     base: Súmula 582 do STJ
+  - texto: 'Furto de combustível, novo em 2026: retirar petróleo, derivados, gás natural, etanol, biocombustível
+      ou óleo lubrificante de local de produção, depósito, duto ou veículo de transporte. Reclusão de 4 a 10 anos
+      e multa.'
+    base: art. 155, § 10
+  - texto: 'Nesse furto, a pena aumenta 1/3 com dano ou rompimento de obstáculo, duas ou mais pessoas, abuso de
+      confiança ou vínculo com a empresa lesada, ou se o autor ocupa função pública. Aumenta 2/3 se causar paralisação
+      do estabelecimento, desabastecimento, incêndio, poluição, lesão grave ou morte.'
+    base: art. 155, §§ 11 e 12
 - titulo: Outros crimes contra o patrimônio
   pontos:
   - texto: 'Extorsão: constranger com violência ou grave ameaça para obter vantagem econômica. A vítima é forçada
@@ -118,6 +126,9 @@ resumo:
   - texto: 'Vítima mantida em poder do agente — Aumento: 1/3 até metade'
   - texto: 'Arma branca — Aumento: 1/3 até metade'
   - texto: 'Celular, computador ou arma de fogo como coisa roubada — Aumento: 1/3 até metade'
+  - texto: 'Combustível retirado de local de produção, depósito, duto ou transporte — Aumento: 1/3 até metade'
+  - texto: 'Esse roubo de combustível com paralisação do estabelecimento, desabastecimento, incêndio ou poluição
+      — Aumento: 2/3'
   - texto: 'Ameaça ou violência com arma de fogo — Aumento: 2/3'
   - texto: 'Arma de fogo de uso restrito ou proibido — Aumento: Pena do caput em dobro'
   - texto: 'Roubo com lesão grave: 7 a 18 anos. O aumento dessa pena para 16 a 24 foi vetado, e o veto ainda não
@@ -213,6 +224,14 @@ flashcards:
   frente: Quem furta do próprio pai fica isento de pena?
   verso: Não mais. O STF derrubou a isenção em 18/11/2026, com efeito dali em diante.
   base: STF, ADPFs 1.185 e 1.241
+- id: c16
+  frente: Pena do furto de combustível retirado de duto, depósito ou caminhão-tanque?
+  verso: Reclusão de 4 a 10 anos e multa.
+  base: CP, art. 155, § 10, incluído pela Lei 15.517/2026
+- id: c17
+  frente: 'Roubo de combustível retirado de duto, depósito ou transporte: quanto aumenta?'
+  verso: De 1/3 até metade. Se causar paralisação, desabastecimento, incêndio ou poluição, 2/3.
+  base: CP, art. 157, §§ 2º, XI, e 2º-A, III
 questoes:
 - id: q01
   enunciado: 'Segundo a redação vigente do Código Penal, a pena prevista para o crime de feminicídio, sem causas
@@ -353,3 +372,18 @@ questoes:
     homicídio: 12 a 30 anos. A faixa de 20 a 40 anos é a de feminicídio, vicaricídio e homicídio por integrante
     de organização criminosa ultraviolenta no contexto dela. Dica: A vítima e o motivo do crime decidem a qualificadora.
     Leia o "por causa de quê".'
+# Acrescentado aqui em 25/12/2026 (texto do Planalto), fora do pacote: reimportar apaga.
+- id: q11
+  enunciado: 'Dois homens combinam e, de madrugada, perfuram um duto e retiram gasolina, sem violência ou ameaça
+    a ninguém. Segundo a redação atual do Código Penal, a subtração desse combustível é punida com:'
+  alternativas:
+  - reclusão de 1 a 6 anos, sem aumento pelo número de pessoas.
+  - reclusão de 2 a 8 anos, por ser furto qualificado comum.
+  - reclusão de 4 a 10 anos, com aumento de um terço.
+  - reclusão de 6 a 10 anos, com aumento de um terço até metade.
+  - reclusão de 4 a 10 anos, sem nenhum aumento.
+  correta: C
+  base: CP, art. 155, §§ 10 e 11, I e II, incluídos pela Lei 15.517/2026
+  explicacao: 'O furto de combustível retirado de duto tem pena própria, de 4 a 10 anos e multa. Há aumento de um
+    terço quando o crime é praticado com dano ou por duas ou mais pessoas, e aqui houve os dois. Não é roubo, porque
+    faltou violência ou grave ameaça. Dica: Primeiro ache a pena do objeto furtado. Depois procure o aumento.'
