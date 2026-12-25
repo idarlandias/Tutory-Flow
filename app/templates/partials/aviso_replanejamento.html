@@ -2,7 +2,12 @@
   Plano reorganizado: <strong>{{ r.movidas }}</strong> metas movidas
   ({{ r.atrasadas }} estavam atrasadas).
   {% if r.novo_fim %}Novo término: {{ r.novo_fim.strftime('%d/%m/%Y') }}.{% endif %}
-  {% if r.nao_couberam %}
+  {% if r.dispensadas %}
+  <span class="text-amber-400">
+    {{ r.dispensadas }} metas não cabem até o último dia do plano e foram marcadas como puladas.
+    Nada ficou atrasado.
+  </span>
+  {% elif r.nao_couberam %}
   <span class="text-amber-400">
     {{ r.nao_couberam }} metas não cabem até a prova
     {%- if r.fim_excedente %} e foram empilhadas depois dela, até {{ r.fim_excedente.strftime('%d/%m/%Y') }}{% endif %} —

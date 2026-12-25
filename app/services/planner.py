@@ -9,10 +9,13 @@ recebem objetos de dominio e devolvem metas ainda nao persistidas.
 """
 from __future__ import annotations
 
+import re
+from collections.abc import Callable
 from dataclasses import dataclass
 from datetime import date, timedelta
+from functools import partial
 
-from app.models import Assunto, Disciplina, Meta, Plano, StatusMeta, TipoMeta
+from app.models import Assunto, Disciplina, Meta, Plano, RegrasPlano, StatusMeta, TipoMeta
 
 BLOCO_MAX_MIN = 60  # nenhum bloco de teoria passa de 1h
 BLOCO_MIN_MIN = 25  # sobra menor que isso vira apendice do bloco anterior
@@ -64,6 +67,68 @@ def revisao_do_plano(plano: Plano) -> str | None:
     return opcoes.revisao if opcoes is not None else None
 
 
+ETIQUETA = re.compile(r"^\s*\[([A-Z](?:\+[A-Z])*)\]")
+
+
+def provas_do_assunto(assunto: Assunto | None) -> set[str]:
+    """Letras das provas a que o assunto serve ("[J+T+G] ..." na nota)."""
+    achado = ETIQUETA.match(assunto.material_nota or "") if assunto else None
+    return set(achado.group(1).split("+")) if achado else set()
+
+
+def fator_teoria(plano: Plano) -> float:
+    """Fracao da teoria do edital que o plano pretende estudar (1.0 = toda)."""
+    return plano.regras.fator_teoria if plano.regras else 1.0
+
+
+def minutos_de_teoria(assunto: Assunto, fator: float = 1.0) -> int:
+    return int(round(assunto.horas_teoria * 60 * fator))
+
+
+def _siglas_do_foco(plano: Plano, dia: date) -> set[str]:
+    regras = plano.regras
+    if not regras or not regras.foco_desde or dia < regras.foco_desde:
+        return set()
+    return set(regras.foco_siglas.split("+")) - {""}
+
+
+def dia_aceita(plano: Plano, assunto: Assunto | None, dia: date) -> bool:
+    """Se o plano deixa estudar `assunto` em `dia`. Sem regras, sempre.
+
+    Com regras: nada depois do ultimo dia, nada no dia da prova, e na reta
+    final so o que cai nas provas escolhidas.
+    """
+    if not plano.regras:
+        return True
+    if dia > horizonte(plano) or (plano.edital and dia == plano.edital.data_prova):
+        return False
+    siglas = _siglas_do_foco(plano, dia)
+    return not siglas or bool(siglas & provas_do_assunto(assunto))
+
+
+def _distancia_do_foco(assunto: Assunto | None, siglas: set[str]) -> int:
+    if provas_do_assunto(assunto) != siglas:
+        return 2
+    irmaos = assunto.disciplina.assuntos if assunto.disciplina else [assunto]
+    return 0 if all(provas_do_assunto(a) == siglas for a in irmaos) else 1
+
+
+def proximo_da_fila(plano: Plano, assuntos: list[Assunto | None], dia: date) -> int | None:
+    """Posicao do proximo item que pode ser estudado em `dia`; None = nenhum.
+
+    Na reta final, a ordem muda: primeiro a disciplina que so existe nas
+    provas do foco (Conhecimentos de Itaitinga), depois assunto que so cai
+    nelas, e por fim o que elas dividem com a prova que ja passou.
+    """
+    if not plano.regras:
+        return 0 if assuntos else None
+    aceitos = [i for i, a in enumerate(assuntos) if dia_aceita(plano, a, dia)]
+    siglas = _siglas_do_foco(plano, dia)
+    if siglas:
+        aceitos.sort(key=lambda i: _distancia_do_foco(assuntos[i], siglas))
+    return aceitos[0] if aceitos else None
+
+
 def minutos_da_revisao(minutos_do_bloco: int, ciclo: int) -> int:
     """Tamanho da revisao do `ciclo` (1, 2 ou 3) de um bloco concluido."""
     return max(MINUTOS_MINIMO_REVISAO, int(minutos_do_bloco * FRACAO_DA_REVISAO[ciclo - 1]))
@@ -84,6 +149,7 @@ def guardar_lugar_das_revisoes(
     revisao: str | None,
     capacidade: list[int],
     limite: date | None = None,
+    aceita: Callable[[date], bool] | None = None,
 ) -> None:
     """Guarda, nos dias futuros, o tempo das revisoes que este bloco vai gerar.
 
@@ -103,12 +169,14 @@ def guardar_lugar_das_revisoes(
             alvo += timedelta(days=1)
         if limite and alvo > limite:
             break
+        if aceita and not aceita(alvo):
+            continue
         guardado[alvo] = guardado.get(alvo, 0) + minutos_da_revisao(minutos, ciclo)
 
 
-def blocos_do_assunto(assunto: Assunto) -> list[Bloco]:
+def blocos_do_assunto(assunto: Assunto, fator: float = 1.0) -> list[Bloco]:
     """Quebra um assunto em blocos de teoria (<= 1h) + 1 bloco de exercicio."""
-    total = int(round(assunto.horas_teoria * 60))
+    total = minutos_de_teoria(assunto, fator)
     blocos: list[Bloco] = []
     restante = total
 
@@ -125,7 +193,7 @@ def blocos_do_assunto(assunto: Assunto) -> list[Bloco]:
     return blocos
 
 
-def fila_ponderada(disciplinas: list[Disciplina]) -> list[Bloco]:
+def fila_ponderada(disciplinas: list[Disciplina], fator: float = 1.0) -> list[Bloco]:
     """Intercala as disciplinas proporcionalmente ao peso do edital.
 
     Usa a regra do menor custo acumulado (consumo/peso): a cada rodada entra a
@@ -140,7 +208,7 @@ def fila_ponderada(disciplinas: list[Disciplina]) -> list[Bloco]:
     for idx, disc in enumerate(disciplinas):
         blocos: list[Bloco] = []
         for assunto in disc.assuntos:
-            blocos.extend(blocos_do_assunto(assunto))
+            blocos.extend(blocos_do_assunto(assunto, fator))
         if not blocos:
             continue
         pendentes[idx] = blocos
@@ -175,10 +243,20 @@ def minutos_por_semana(disciplina: Disciplina) -> int:
     return MINUTOS_MINIMO_SEMANA * max(disciplina.peso, 1)
 
 
-def _blocos_da_disciplina(disciplina: Disciplina) -> list[Bloco]:
+def cota_semanal(disciplina: Disciplina, regras: RegrasPlano | None = None) -> int:
+    """Minutos por semana da disciplina paralela; 0 = segue na fila principal.
+
+    Vale a marca do edital (`eh_minimo`) ou a escolha feita no plano.
+    """
+    if regras and regras.paralela_id == disciplina.id and regras.paralela_horas > 0:
+        return MINUTOS_MINIMO_SEMANA * regras.paralela_horas
+    return minutos_por_semana(disciplina) if eh_minimo(disciplina) else 0
+
+
+def _blocos_da_disciplina(disciplina: Disciplina, fator: float = 1.0) -> list[Bloco]:
     blocos: list[Bloco] = []
     for assunto in disciplina.assuntos:
-        blocos.extend(blocos_do_assunto(assunto))
+        blocos.extend(blocos_do_assunto(assunto, fator))
     return blocos
 
 
@@ -188,6 +266,8 @@ def fila_em_trilha(
     minimo_semanal: bool = True,
     feito: dict[tuple[int, TipoMeta], int] | None = None,
     revisao: str = REVISAO_COMPLETA,
+    fator: float = 1.0,
+    regras: RegrasPlano | None = None,
 ) -> list[Bloco]:
     """Uma disciplina por vez, na ordem do edital: fecha a 1 antes de abrir a 2.
 
@@ -203,16 +283,18 @@ def fila_em_trilha(
     `minutos_semana` e o tempo de estudo da semana; `revisao` diz quanto
     desse tempo as revisoes vao tomar (ver CARGA_DE_REVISAO).
     """
-    principais = [d for d in disciplinas if not eh_minimo(d)]
+    principais = [d for d in disciplinas if not cota_semanal(d, regras)]
     paralelas = [
-        (minutos_por_semana(d), _blocos_da_disciplina(d)) for d in disciplinas if eh_minimo(d)
+        (cota_semanal(d, regras), _blocos_da_disciplina(d, fator))
+        for d in disciplinas
+        if cota_semanal(d, regras)
     ]
     paralelas = [(cota, blocos) for cota, blocos in paralelas if blocos]
     cota_pedida = sum(cota for cota, _ in paralelas)
 
     fila: list[Bloco] = []
     for disc in principais:
-        fila.extend(_blocos_da_disciplina(disc))
+        fila.extend(_blocos_da_disciplina(disc, fator))
 
     # As paralelas se revezam entre si na proporcao das cotas: entra sempre
     # a que esta mais atrasada em relacao ao que lhe cabe.
@@ -324,8 +406,12 @@ def distribuir(
         )
         ordem = _proxima_ordem(metas, dia, ocupacao)
 
-        while fila and disponivel >= min(fila[0].minutos, BLOCO_MIN_MIN):
-            bloco = fila[0]
+        while True:
+            i = proximo_da_fila(plano, [b.assunto for b in fila], dia)
+            if i is None or disponivel < min(fila[i].minutos, BLOCO_MIN_MIN):
+                break
+            bloco = fila[i]
+            aceita = partial(dia_aceita, plano, bloco.assunto)
             if bloco.minutos > disponivel:
                 # nao fatiamos bloco de exercicio; teoria pode ser partida
                 if bloco.tipo != TipoMeta.TEORIA or disponivel < BLOCO_MIN_MIN:
@@ -333,17 +419,17 @@ def distribuir(
                 bloco.minutos -= disponivel
                 metas.append(_meta(plano, bloco, dia, disponivel, ordem))
                 guardar_lugar_das_revisoes(
-                    guardado, dia, disponivel, bloco.tipo, revisao, capacidade, limite
+                    guardado, dia, disponivel, bloco.tipo, revisao, capacidade, limite, aceita
                 )
                 ocupacao[dia] = ocupacao.get(dia, 0) + disponivel
                 disponivel = 0
                 ordem += 1
                 break
 
-            fila.pop(0)
+            fila.pop(i)
             metas.append(_meta(plano, bloco, dia, bloco.minutos, ordem))
             guardar_lugar_das_revisoes(
-                guardado, dia, bloco.minutos, bloco.tipo, revisao, capacidade, limite
+                guardado, dia, bloco.minutos, bloco.tipo, revisao, capacidade, limite, aceita
             )
             ocupacao[dia] = ocupacao.get(dia, 0) + bloco.minutos
             disponivel -= bloco.minutos
@@ -423,6 +509,8 @@ def horizonte(plano: Plano) -> date:
     (edital do ciclo anterior ainda nao atualizado), caimos num horizonte
     padrao a partir do inicio do plano — melhor que gerar um plano vazio.
     """
+    if plano.regras and plano.regras.data_fim:
+        return plano.regras.data_fim
     prova = plano.edital.data_prova if plano.edital else None
     if prova and prova > plano.data_inicio:
         return prova
@@ -459,10 +547,16 @@ def gerar_plano(
         dias_de_estudo = sum(1 for m in plano.capacidade if m > 0)
         liquido = sum(plano.capacidade) - reserva * dias_de_estudo
         fila = fila_em_trilha(
-            disciplinas, liquido, minimo_semanal, feito, revisao or REVISAO_COMPLETA
+            disciplinas,
+            liquido,
+            minimo_semanal,
+            feito,
+            revisao or REVISAO_COMPLETA,
+            fator_teoria(plano),
+            plano.regras,
         )
     else:
-        fila = fila_ponderada(disciplinas)
+        fila = fila_ponderada(disciplinas, fator_teoria(plano))
         if feito:
             fila = descontar_feito(fila, feito)
 
@@ -477,7 +571,8 @@ def gerar_plano(
     )
 
     if metas:
-        fim = max(m.data for m in metas)
+        # com ultimo dia escolhido, a leitura diaria vai ate ele
+        fim = limite if plano.regras else max(m.data for m in metas)
         metas.extend(metas_lei_seca(plano, plano.data_inicio, fim))
 
     return metas, sobra

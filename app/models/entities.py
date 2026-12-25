@@ -160,6 +160,9 @@ class Plano(Base):
     opcoes: Mapped[OpcoesPlano | None] = relationship(
         back_populates="plano", cascade="all, delete-orphan", uselist=False
     )
+    regras: Mapped[RegrasPlano | None] = relationship(
+        back_populates="plano", cascade="all, delete-orphan", uselist=False
+    )
     metas: Mapped[list[Meta]] = relationship(
         back_populates="plano", cascade="all, delete-orphan", order_by="Meta.data, Meta.ordem"
     )
@@ -586,6 +589,35 @@ class OpcoesPlano(Base):
     revisao: Mapped[str] = mapped_column(String(12), default="completa")
 
     plano: Mapped[Plano] = relationship(back_populates="opcoes")
+
+
+class RegrasPlano(Base):
+    """Regras opcionais do plano: ultimo dia, tamanho da teoria e reta final.
+
+    Tabela propria, e nao coluna em `opcoes_plano`, porque o banco da nuvem so
+    recebe tabela nova (create_all). Plano sem linha aqui segue como sempre.
+    """
+
+    __tablename__ = "regras_plano"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    plano_id: Mapped[int] = mapped_column(
+        ForeignKey("planos.id", ondelete="CASCADE"), unique=True
+    )
+    # nenhuma meta passa deste dia; None = a data da prova do edital
+    data_fim: Mapped[date | None] = mapped_column(Date, nullable=True)
+    # 1.0 = a teoria inteira do edital; 0.5 = metade
+    fator_teoria: Mapped[float] = mapped_column(Float, default=1.0)
+    # deste dia em diante, so assunto das provas em `foco_siglas` ("T+G")
+    foco_desde: Mapped[date | None] = mapped_column(Date, nullable=True)
+    foco_siglas: Mapped[str] = mapped_column(String(20), default="")
+    # disciplina que sai da fila e corre ao lado dela, com horas por semana
+    paralela_id: Mapped[int | None] = mapped_column(
+        ForeignKey("disciplinas.id", ondelete="SET NULL"), nullable=True
+    )
+    paralela_horas: Mapped[int] = mapped_column(Integer, default=0)
+
+    plano: Mapped[Plano] = relationship(back_populates="regras")
 
 
 class CartaoEstudo(Base):

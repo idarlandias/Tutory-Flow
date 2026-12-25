@@ -12,7 +12,7 @@ from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
 from app.services import concursos, estudo, stats
 from app.services import hoje as painel_hoje
-from app.services.planner import eh_minimo
+from app.services.planner import cota_semanal, eh_minimo
 from app.routers.deps import (
     metas_atrasadas,
     metas_do_dia,
@@ -131,7 +131,7 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
 
 def _andamento(db: Session, plano: Plano) -> list[dict]:
     """Avanco por disciplina, na ordem do edital, marcando a etapa da vez."""
-    minimas = {d.id for d in plano.edital.disciplinas if eh_minimo(d)}
+    minimas = {d.id for d in plano.edital.disciplinas if cota_semanal(d, plano.regras)}
     linhas = stats.por_disciplina(db, plano)
     marcada = False
     for linha in linhas:
