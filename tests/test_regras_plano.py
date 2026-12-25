@@ -117,12 +117,17 @@ def test_formulario_cria_com_regras_e_recusa_dado_errado():
     Base.metadata.create_all(engine)
     with TestClient(app) as c:
         with SessionLocal() as s:
-            ed = s.query(Edital).filter(Edital.nome.like("Trilha 2027%")).one().id
+            edital = s.query(Edital).filter(Edital.nome.like("Trilha 2027%")).one()
+            ed = edital.id
+            direito = next(d.id for d in edital.disciplinas if d.nome.startswith("2. Direito"))
+            alheia = next(d.id for e in s.query(Edital) if e.id != ed for d in e.disciplinas)
         assert 'name="data_fim"' in c.get("/plano/novo").text
         base = {"edital_id": ed, "data_inicio": "2026-12-28", "ordem": "trilha"}
         for ruim in (
             {"data_fim": "2026-12-01"}, {"data_fim": "abc"}, {"foco_desde": "2027-03-14"},
             {"foco_siglas": "T+G"}, {"foco_desde": "2027-03-14", "foco_siglas": "T-G"},
+            {"paralela_id": str(alheia)}, {"paralela_id": "x"},
+            {"paralela_id": str(direito)},  # sem marcar a cota das paralelas
         ):
             assert c.post("/planos", data=base | ruim).status_code == 422, ruim
         with SessionLocal() as s:
@@ -130,12 +135,17 @@ def test_formulario_cria_com_regras_e_recusa_dado_errado():
         r = c.post("/planos", follow_redirects=False, data=base | {
             "data_fim": "2027-03-19", "meia_teoria": "true",
             "foco_desde": "2027-03-14", "foco_siglas": "t, g",
+            "paralela_id": str(direito), "paralela_horas": "1", "minimo_semanal": "true",
+            "incluir_lei_seca": "true", "revisao": "enxuta",
         })
         assert r.status_code == 303
         with SessionLocal() as s:
             p = s.query(Plano).one()
             assert (p.regras.foco_siglas, p.regras.fator_teoria) == ("T+G", 0.5)
             assert max(m.data for m in p.metas) == date(2027, 3, 19)
+            # Direito corre ao lado do CTB: aparece ja nas primeiras semanas
+            datas = [m.data for m in p.metas if m.assunto and m.assunto.disciplina_id == direito]
+            assert datas and min(datas) < date(2027, 1, 18)
             pid = p.id
         assert c.post(f"/planos/{pid}/replanejar").status_code == 200
         for tela in ("/", "/trilha", "/agenda", "/cobertura", "/desempenho"):

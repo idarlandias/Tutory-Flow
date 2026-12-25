@@ -163,6 +163,24 @@
                class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
       </label>
     </div>
+    <div class="grid gap-3 sm:grid-cols-3">
+      <label class="block text-sm sm:col-span-2">
+        <span class="text-slate-400">Na trilha, estudar toda semana também</span>
+        <select name="paralela_id" class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
+          <option value="">nenhuma a mais</option>
+          {% for e in editais if e.id in trilhas %}
+          <optgroup label="{{ e.nome|pt }}">
+            {% for d in e.disciplinas %}<option value="{{ d.id }}">{{ d.nome|pt }}</option>{% endfor %}
+          </optgroup>
+          {% endfor %}
+        </select>
+      </label>
+      <label class="block text-sm">
+        <span class="text-slate-400">Horas por semana</span>
+        <input type="number" name="paralela_horas" value="1" min="1" max="10"
+               class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
+      </label>
+    </div>
     <p class="text-xs text-slate-500">Sem o último dia, o plano vai até a data da prova do edital.
       As letras são as que aparecem ao lado de cada assunto da trilha.</p>
   </fieldset>

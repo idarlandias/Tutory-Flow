@@ -611,6 +611,11 @@ class RegrasPlano(Base):
     # deste dia em diante, so assunto das provas em `foco_siglas` ("T+G")
     foco_desde: Mapped[date | None] = mapped_column(Date, nullable=True)
     foco_siglas: Mapped[str] = mapped_column(String(20), default="")
+    # disciplina que sai da fila e corre ao lado dela, com horas por semana
+    paralela_id: Mapped[int | None] = mapped_column(
+        ForeignKey("disciplinas.id", ondelete="SET NULL"), nullable=True
+    )
+    paralela_horas: Mapped[int] = mapped_column(Integer, default=0)
 
     plano: Mapped[Plano] = relationship(back_populates="regras")
 

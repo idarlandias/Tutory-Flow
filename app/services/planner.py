@@ -15,7 +15,7 @@ from dataclasses import dataclass
 from datetime import date, timedelta
 from functools import partial
 
-from app.models import Assunto, Disciplina, Meta, Plano, StatusMeta, TipoMeta
+from app.models import Assunto, Disciplina, Meta, Plano, RegrasPlano, StatusMeta, TipoMeta
 
 BLOCO_MAX_MIN = 60  # nenhum bloco de teoria passa de 1h
 BLOCO_MIN_MIN = 25  # sobra menor que isso vira apendice do bloco anterior
@@ -243,6 +243,16 @@ def minutos_por_semana(disciplina: Disciplina) -> int:
     return MINUTOS_MINIMO_SEMANA * max(disciplina.peso, 1)
 
 
+def cota_semanal(disciplina: Disciplina, regras: RegrasPlano | None = None) -> int:
+    """Minutos por semana da disciplina paralela; 0 = segue na fila principal.
+
+    Vale a marca do edital (`eh_minimo`) ou a escolha feita no plano.
+    """
+    if regras and regras.paralela_id == disciplina.id and regras.paralela_horas > 0:
+        return MINUTOS_MINIMO_SEMANA * regras.paralela_horas
+    return minutos_por_semana(disciplina) if eh_minimo(disciplina) else 0
+
+
 def _blocos_da_disciplina(disciplina: Disciplina, fator: float = 1.0) -> list[Bloco]:
     blocos: list[Bloco] = []
     for assunto in disciplina.assuntos:
@@ -257,6 +267,7 @@ def fila_em_trilha(
     feito: dict[tuple[int, TipoMeta], int] | None = None,
     revisao: str = REVISAO_COMPLETA,
     fator: float = 1.0,
+    regras: RegrasPlano | None = None,
 ) -> list[Bloco]:
     """Uma disciplina por vez, na ordem do edital: fecha a 1 antes de abrir a 2.
 
@@ -272,11 +283,11 @@ def fila_em_trilha(
     `minutos_semana` e o tempo de estudo da semana; `revisao` diz quanto
     desse tempo as revisoes vao tomar (ver CARGA_DE_REVISAO).
     """
-    principais = [d for d in disciplinas if not eh_minimo(d)]
+    principais = [d for d in disciplinas if not cota_semanal(d, regras)]
     paralelas = [
-        (minutos_por_semana(d), _blocos_da_disciplina(d, fator))
+        (cota_semanal(d, regras), _blocos_da_disciplina(d, fator))
         for d in disciplinas
-        if eh_minimo(d)
+        if cota_semanal(d, regras)
     ]
     paralelas = [(cota, blocos) for cota, blocos in paralelas if blocos]
     cota_pedida = sum(cota for cota, _ in paralelas)
@@ -542,6 +553,7 @@ def gerar_plano(
             feito,
             revisao or REVISAO_COMPLETA,
             fator_teoria(plano),
+            plano.regras,
         )
     else:
         fila = fila_ponderada(disciplinas, fator_teoria(plano))

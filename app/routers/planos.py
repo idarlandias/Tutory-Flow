@@ -73,6 +73,8 @@ def criar(
     meia_teoria: bool = Form(False),
     foco_desde: str = Form(""),
     foco_siglas: str = Form(""),
+    paralela_id: str = Form(""),
+    paralela_horas: int = Form(1, ge=1, le=10),
     db: Session = Depends(get_db),
 ):
     edital = db.get(Edital, edital_id)
@@ -84,6 +86,14 @@ def criar(
         raise HTTPException(422, f"Revisão invalida: {revisao}")
 
     regras = _regras(data_inicio, data_fim, meia_teoria, foco_desde, foco_siglas)
+    if paralela_id:
+        if paralela_id not in {str(d.id) for d in edital.disciplinas}:
+            raise HTTPException(422, "A disciplina da cota semanal não é deste edital")
+        if ordem != MODO_TRILHA or not minimo_semanal:
+            raise HTTPException(422, "A cota semanal pede a ordem Trilha com a cota das paralelas marcada")
+        regras = regras or RegrasPlano(fator_teoria=1.0, foco_siglas="")
+        regras.paralela_id = int(paralela_id)
+        regras.paralela_horas = paralela_horas
 
     # lido ANTES de arquivar: e do plano ativo que o estudo ja feito vem
     anterior = plano_ativo(db) if trazer_progresso else None

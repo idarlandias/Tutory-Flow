@@ -25,7 +25,7 @@ from sqlalchemy.orm import Session
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
 from app.services import concursos, estudo
 from app.services import conteudo as acervo
-from app.services.planner import eh_minimo, fator_teoria, horizonte, minutos_de_teoria
+from app.services.planner import cota_semanal, fator_teoria, horizonte, minutos_de_teoria
 
 QUESTOES_PARA_DOMINAR = 10
 TAXA_PARA_DOMINAR = 0.80
@@ -164,13 +164,15 @@ def panorama(db: Session, plano: Plano, hoje: date | None = None) -> dict:
             continue
         dominados = sum(1 for i in itens if i["estado"] == DOMINADO)
         concluida = all(i["estado"] not in (NAO_INICIADO, EM_ESTUDO) for i in itens)
-        minimo = eh_minimo(disciplina)
+        cota = cota_semanal(disciplina, plano.regras)
+        minimo = cota > 0
         atual = False
         if not minimo and not concluida and not atual_marcada:
             atual = True
             atual_marcada = True
         etapas.append(
             {
+                "horas_semana": cota // 60,
                 "disciplina": disciplina,
                 "minimo": minimo,
                 "atual": atual,
