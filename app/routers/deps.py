@@ -1,12 +1,15 @@
 """Dependencias e helpers compartilhados pelos routers."""
 from __future__ import annotations
 
+import hashlib
 from datetime import date, timedelta
+from functools import lru_cache
 
 from fastapi.templating import Jinja2Templates
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from app.leis import vigencia
 from app.config import BASE_DIR
 from app.models import Meta, Plano, StatusMeta
 
@@ -86,7 +89,22 @@ def _lei_seca_da(meta):
             "rotulo": f"Lei seca: {bloco.rotulo}" if coberto else meta.rotulo}
 
 
+
+@lru_cache(maxsize=None)
+def _estatico(nome: str) -> str:
+    """Endereco do arquivo com a impressao digital do conteudo.
+
+    Sem isso o navegador podia guardar o style.css antigo por dias e usa-lo com
+    a tela nova: no tema claro o cartao azul sumia e o texto branco ficava
+    sobre branco. Mudou o arquivo, muda o endereco, e o navegador busca de novo.
+    """
+    conteudo = (BASE_DIR / "app" / "static" / nome).read_bytes()
+    return f"/static/{nome}?v={hashlib.sha256(conteudo).hexdigest()[:10]}"
+
+
+templates.env.globals["estatico"] = _estatico
 templates.env.globals["lei_seca_da"] = _lei_seca_da
+templates.env.globals["vigencia"] = vigencia
 templates.env.globals["conteudo_do"] = _conteudo_do
 templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta

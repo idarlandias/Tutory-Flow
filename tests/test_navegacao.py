@@ -78,13 +78,14 @@ def test_todas_as_telas_da_barra_respondem(cliente):
         assert r.status_code == 200, f"{destino} devolveu {r.status_code}"
 
 
-def test_barra_de_baixo_do_celular_tem_as_telas_do_dia_a_dia(cliente):
+def test_barra_de_baixo_tem_as_telas_do_dia_a_dia(cliente):
     """A barra de cima escondeu esses links no celular (hidden sm:inline). Se
     a de baixo perder um deles, a tela some para quem esta no telefone."""
     html = cliente.get("/").text
     i = html.index('class="barra-baixo')
     bloco = html[i:html.index("</nav>", i)]
-    assert "sm:hidden" in bloco, "a barra de baixo e so do celular"
+    # pedido do dono: a mesma barra no celular e no computador
+    assert ":hidden" not in bloco and " hidden" not in bloco, "a barra de baixo sumiu em alguma largura"
     for destino in BARRA_DE_BAIXO:
         assert f'href="{destino}"' in bloco, f"{destino} sumiu da barra de baixo"
     # e link puro: funciona sem JavaScript

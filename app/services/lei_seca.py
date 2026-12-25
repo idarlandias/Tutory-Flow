@@ -18,13 +18,13 @@ import random
 import re
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta
-from functools import cached_property, lru_cache
+from functools import cached_property
 from types import SimpleNamespace
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
-from app.leis.texto import NOTA, Artigo, Dispositivo, Troca, ler_fonte, trocas
+from app.leis.texto import NOTA, Artigo, Dispositivo, Troca, ler_fonte, trocas, uma_vez
 from app.models import CartaoEstudo, Meta, StatusMeta, TentativaLeiSeca, TipoMeta
 from app.services.conteudo import Cartao
 
@@ -51,14 +51,14 @@ _PARCIAL = re.compile(r"CTB.*\(arts?\. ?256-279\)", re.I)
 
 
 # ------------------------------------------------------------- acervo
-@lru_cache(maxsize=1)
+@uma_vez
 def artigos() -> dict[str, Artigo]:
     return {
         a.chave: a for _, _, arquivo in TEMAS if arquivo for a in ler_fonte(arquivo).artigos
     }
 
 
-@lru_cache(maxsize=None)
+@uma_vez
 def partes(chave: str) -> tuple[tuple[Dispositivo, ...], ...]:
     """O artigo em telas do passo 3: ate ~14 lacunas por tela, sem quebrar
     dispositivo. Artigo sem palavra destacada nao tem passo 3."""
@@ -81,7 +81,7 @@ def partes(chave: str) -> tuple[tuple[Dispositivo, ...], ...]:
     return tuple(tuple(p) for p in saida)
 
 
-@lru_cache(maxsize=None)
+@uma_vez
 def trocas_do_artigo(chave: str) -> tuple[Troca, ...]:
     return tuple(t for d in artigos()[chave].dispositivos for t in trocas(d))
 
@@ -148,7 +148,7 @@ def _repartir(lista: list[Artigo]) -> list[list[Artigo]]:
     return grupos[::-1]
 
 
-@lru_cache(maxsize=1)
+@uma_vez
 def blocos() -> tuple[Bloco, ...]:
     saida = []
     for tema, titulo, arquivo in TEMAS:
@@ -195,7 +195,7 @@ def chave_do_cartao(artigo: Artigo, d: Dispositivo, inicio: int) -> str:
     return f"{PREFIXO}{artigo.chave}/{d.chave_de(inicio)}"
 
 
-@lru_cache(maxsize=None)
+@uma_vez
 def _cartoes_do(chave_artigo: str) -> dict[str, Cartao]:
     artigo = artigos().get(chave_artigo)
     if artigo is None:

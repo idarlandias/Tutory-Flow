@@ -85,6 +85,14 @@ html:not([data-tema="claro"]) .bg-emerald-600 { background-color: #047857; }
 html:not([data-tema="claro"]) .opacity-50,
 html:not([data-tema="claro"]) .opacity-60 { opacity: .95; }
 
+/* mouse sobre botao de cor cheia: escurece, em vez de clarear. O tom 500 com
+   texto branco dava 3.4:1. Vale nos dois temas. */
+.hover\:bg-sky-500:hover { background-color: #1b64be !important; }
+html:not([data-tema="claro"]) .hover\:bg-sky-500\/25:hover { color: #7cb5f5; }
+.hover\:bg-emerald-500:hover { background-color: #065f46 !important; }
+.hover\:bg-rose-500:hover { background-color: #be123c !important; }
+.hover\:bg-amber-500:hover { background-color: #92400e !important; }
+
 /* ===================== TEMA CLARO =====================
    O app foi escrito inteiro com a paleta slate escura cravada nas classes
    (406 ocorrencias em 25 variacoes). Reescrever tudo com variantes `dark:`
@@ -188,6 +196,17 @@ html[data-tema="claro"] .bg-amber-600 { color: #ffffff !important; }
 html[data-tema="claro"] .bg-emerald-600 { background-color: #047857 !important; }
 html[data-tema="claro"] .bg-amber-600 { background-color: #b45309 !important; }
 
+/* mouse em cima, no computador: "hover:bg-slate-800" e outra classe, e sem
+   regra propria pintava o fundo escuro com o texto ja escurecido */
+html[data-tema="claro"] .hover\:bg-slate-800:hover { background-color: #e2e8f0 !important; }
+html[data-tema="claro"] .hover\:bg-slate-700:hover { background-color: #cbd5e1 !important; }
+html[data-tema="claro"] .hover\:bg-red-900\/40:hover { background-color: #ffe4e6 !important; }
+html[data-tema="claro"] .hover\:text-slate-200:hover,
+html[data-tema="claro"] .hover\:text-slate-300:hover { color: #1e293b !important; }
+html[data-tema="claro"] .group:hover .group-hover\:border-slate-400 { border-color: #64748b !important; }
+/* palavra trocada no mapa: vermelho sobre rosa dava 4.3:1 */
+html[data-tema="claro"] .bg-rose-500\/20 { background-color: #ffe4e6 !important; }
+
 /* item concluido fica apagado, mas no claro apagar demais tira a leitura:
    o riscado ja diz que esta feito. */
 html[data-tema="claro"] .opacity-50,
@@ -260,3 +279,7 @@ html[data-tema="claro"] .tabela-lei[data-coluna="natureza"] td[data-c="natureza"
 html[data-tema="claro"] .tabela-lei[data-coluna="penalidade"] td[data-c="penalidade"]:not(.aberta),
 html[data-tema="claro"] .tabela-lei[data-coluna="medida"] td[data-c="medida"]:not(.aberta) {
   background: repeating-linear-gradient(45deg, #e2e8f0 0 6px, #f1f5f9 6px 12px); }
+
+/* Lei seca: as notas "(Redação dada pela Lei...)" so aparecem se pedir */
+body:has(#ver-historico:not(:checked)) .lei .nota,
+body:has(#ver-historico:not(:checked)) .historico { display: none; }

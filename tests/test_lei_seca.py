@@ -276,3 +276,39 @@ def test_fluxo_completo_fecha_a_meta_do_dia(cliente):
             estado.proxima = HOJE
         db.commit()
     assert "Complete o art." in cliente.get("/estudo/revisar").text
+
+
+ABRIR_JUNTO = """
+import sys, threading
+sys.setswitchinterval(1e-5)
+from app.services import lei_seca as motor
+erros, largada = [], threading.Barrier(4)
+def abrir():
+    largada.wait()
+    try:
+        b = motor.blocos()[0]
+        motor.afirmacoes(b, 0)
+        for artigo in b.cacar:
+            motor.caca(artigo, 0)
+    except BaseException as erro:
+        erros.append(repr(erro))
+telas = [threading.Thread(target=abrir) for _ in range(4)]
+[t.start() for t in telas]; [t.join() for t in telas]
+print(erros)
+sys.exit(bool(erros))
+"""
+
+
+def test_abrir_varias_telas_juntas_com_o_app_recem_ligado():
+    """Duas telas ao mesmo tempo carregavam a lei duas vezes; uma copia nao
+    achava a outra e o bloco dava erro 500 ate o app reiniciar. Processo novo,
+    porque o defeito so existe na primeira carga."""
+    import subprocess
+    import sys
+
+    from app.config import BASE_DIR
+
+    r = subprocess.run(
+        [sys.executable, "-c", ABRIR_JUNTO], cwd=BASE_DIR, capture_output=True, text=True, timeout=60
+    )
+    assert r.returncode == 0, r.stdout + r.stderr[-800:]

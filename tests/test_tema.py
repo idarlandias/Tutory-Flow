@@ -211,3 +211,40 @@ def test_legenda_do_tema_escuro_passa_de_4_5():
         for fundo in ("#0a0f1e", "#141b2d"):  # pagina e cartao (tailwind.config)
             assert _contraste(achado.group(1), fundo) >= 4.5, f"{classe} sobre {fundo}"
     assert _contraste("#ffffff", "#047857") >= 4.5 and _contraste("#ffffff", "#2370cd") >= 4.5
+
+
+# ------------------------------------------------------------ mouse e cache
+def test_mouse_em_cima_tambem_tem_par_no_claro():
+    """hover:bg-slate-800 nao e pega pela regra de .bg-slate-800: no computador
+    o item do menu "Mais" ficava com fundo escuro e texto escuro (2.2:1)."""
+    usadas: set[str] = set()
+    for arq in TEMPLATES.rglob("*.html"):
+        usadas.update(
+            re.findall(r"(?<![\w:-])hover:(?:bg|text)-slate-\d+(?:/\d+)?", arq.read_text(encoding="utf-8"))
+        )
+    assert usadas
+    for classe in usadas:
+        seletor = "." + classe.replace(":", "\\:").replace("/", "\\/") + ":hover"
+        assert seletor in CLARO, f"{classe} sem par no tema claro"
+
+
+def test_botao_cheio_continua_legivel_com_o_mouse_em_cima():
+    for cor in ("sky", "emerald", "rose", "amber"):
+        achado = re.search(rf"\.hover\\:bg-{cor}-500:hover \{{ background-color: (#[0-9a-f]{{6}})", CSS)
+        assert achado and _contraste("#ffffff", achado.group(1)) >= 4.5, cor
+
+
+def test_tela_nova_nunca_usa_estilo_antigo(cliente):
+    """O navegador guardava o style.css velho: cartao "Faca agora" sem o fundo
+    azul, letra branca sobre branco."""
+    html = cliente.get("/").text
+    enderecos = re.findall(r'(?:href|src)="(/static/[\w-]+\.(?:css|js)[^"]*)"', html)
+    assert len(enderecos) >= 3
+    for endereco in enderecos:
+        assert re.search(r"\?v=[0-9a-f]{10}$", endereco), endereco
+        r = cliente.get(endereco)
+        assert r.status_code == 200 and r.headers["cache-control"] == "no-cache"
+    # nao mudou: responde 304, sem baixar de novo
+    etiqueta = cliente.get(enderecos[0]).headers["etag"]
+    repetida = cliente.get(enderecos[0], headers={"If-None-Match": etiqueta})
+    assert repetida.status_code == 304 and repetida.headers["cache-control"] == "no-cache"

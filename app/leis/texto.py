@@ -11,8 +11,9 @@ from __future__ import annotations
 import hashlib
 import re
 from dataclasses import dataclass
-from functools import cached_property, lru_cache
+from functools import cached_property, lru_cache, wraps
 from pathlib import Path
+from threading import RLock
 
 FONTES = Path(__file__).resolve().parent / "fontes"
 
@@ -46,6 +47,27 @@ NOTA = re.compile(
 )
 LEI_DA_NOTA = re.compile(r"(Lei(?: Complementar)?|Medida Provisória) nº ([\d.]+), de (\d{4})")
 SEM_VIGOR = re.compile(r"\((?:VETADO|[Rr]evogad[oa](?: pel[^()]*)?)\)")
+
+
+_TRANCA = RLock()
+
+
+def uma_vez(funcao):
+    """lru_cache que calcula uma vez so, mesmo com duas telas abrindo juntas.
+
+    O motor do Lei seca acha o dispositivo pelo proprio objeto ("is"), porque
+    dois incisos podem ter texto igual. O lru_cache sozinho deixa duas telas
+    calcularem ao mesmo tempo: ficavam duas copias da lei na memoria, uma nao
+    achava a outra, e o bloco dava erro ate o app reiniciar.
+    """
+    guardada = lru_cache(maxsize=None)(funcao)
+
+    @wraps(funcao)
+    def chamar(*args):
+        with _TRANCA:
+            return guardada(*args)
+
+    return chamar
 
 
 @dataclass(frozen=True)
@@ -101,9 +123,12 @@ class Artigo:
     def chave(self) -> str:
         return f"ctb-{self.numero}"
 
-    @cached_property
+    @property
     def dispositivos(self) -> tuple[Dispositivo, ...]:
-        return _dividir(self.texto)
+        with _TRANCA:
+            if "_dispositivos" not in self.__dict__:
+                self.__dict__["_dispositivos"] = _dividir(self.texto)
+            return self.__dict__["_dispositivos"]
 
     @property
     def alteracoes(self) -> list[str]:
@@ -402,7 +427,7 @@ _ARTIGO_COLADO = re.compile(r"(?<=[.)]) (?=Art\.? \d+-[A-Z]\.? [A-ZÀ-Ú(])")
 _CAPITULO_NO_FIM = re.compile(r" CAPÍTULO [IVXLC]+(?:-[A-Z])? .*$")
 
 
-@lru_cache(maxsize=None)
+@uma_vez
 def ler_fonte(arquivo: str) -> Fonte:
     linhas = (FONTES / arquivo).read_text(encoding="utf-8").splitlines()
     cabecalho = [l.lstrip("# ") for l in linhas if l.startswith("#")]

@@ -37,6 +37,8 @@
   {% endif %}
 
   <p class="mt-3 text-[17px] font-medium leading-snug">{{ questao.enunciado }}</p>
+  {% import "partials/vigencia.html" as vig with context %}
+  {{ vig.etiqueta(questao.chave) }}
 
   <form method="post" action="/estudo/prova/{{ prova.id }}/responder" class="mt-4">
     <input type="hidden" name="ordem" value="{{ atual.ordem }}">

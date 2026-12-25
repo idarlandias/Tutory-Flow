@@ -39,7 +39,7 @@
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/3.14.8/cdn.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.6/Sortable.min.js"></script>
-  <link rel="stylesheet" href="/static/style.css">
+  <link rel="stylesheet" href="{{ estatico('style.css') }}">
   <script>
     // Aplicado aqui, no fim do head, e nao depois do body: trocar o tema
     // com a pagina ja pintada da um flash escuro a cada navegacao.
@@ -110,16 +110,16 @@
     </div>
   </header>
 
-  <main class="{% block largura %}max-w-5xl{% endblock %} mx-auto w-full px-4 pt-5 pb-24 sm:py-6">
+  <main class="{% block largura %}max-w-5xl{% endblock %} mx-auto w-full px-4 pt-5 pb-28 sm:pt-6">
     {% block conteudo %}{% endblock %}
   </main>
 
-  {# Barra de baixo, so no celular: as cinco telas do dia a dia. E link puro,
+  {# Barra de baixo, no celular e no computador: as cinco telas do dia a dia. E link puro,
      sem JavaScript — se o CDN cair, a navegacao continua inteira. Estudo mora
      aqui (e o que se abre toda hora); Agenda subiu para a barra de cima. #}
-  <nav class="barra-baixo fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-900/80 backdrop-blur sm:hidden"
+  <nav class="barra-baixo fixed inset-x-0 bottom-0 z-30 border-t border-slate-800 bg-slate-900/80 backdrop-blur"
        aria-label="Navegação principal">
-    <div class="mx-auto flex max-w-md">
+    <div class="mx-auto flex max-w-md sm:max-w-xl">
       {% for destino, rotulo, desenho in [
         ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
         ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
@@ -130,7 +130,7 @@
       {% set ativa = caminho == destino or (destino == '/estudo' and caminho.startswith('/estudo/')) %}
       <a href="{{ destino }}"
          class="flex flex-1 flex-col items-center gap-0.5 px-1 pb-1.5 pt-2 text-[11px] font-semibold
-                {{ 'aba-ativa text-sky-400' if ativa else 'text-slate-400' }}"
+                sm:text-xs {{ 'aba-ativa text-sky-400' if ativa else 'text-slate-400 hover:text-sky-400' }}"
          {% if ativa %}aria-current="page"{% endif %}>
         <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor"
              stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -142,8 +142,8 @@
     </div>
   </nav>
 
-  <script src="/static/app.js"></script>
-  <script src="/static/ouvir.js"></script>
+  <script src="{{ estatico('app.js') }}"></script>
+  <script src="{{ estatico('ouvir.js') }}"></script>
 <script>
   function alternarTema() {
     var raiz = document.documentElement;
