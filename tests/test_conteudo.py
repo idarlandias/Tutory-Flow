@@ -122,6 +122,7 @@ FONTE_DE = {
     "portugues-concordancia": "manual-redacao-pr-concordancia-e-regencia.txt",
     "portugues-pontuacao": "manual-redacao-pr-pontuacao.txt",
     "portugues-regencia": "manual-redacao-pr-concordancia-e-regencia.txt",
+    "portugues-termos-da-oracao": "manual-redacao-pr-construcao-de-frases.txt",
 }
 
 
@@ -1058,3 +1059,46 @@ def test_estatistica_contas_do_resumo_fecham():
     assert max([4, 7, 12, 15, 19]) - min([4, 7, 12, 15, 19]) == 15
     assert _media([2, 2, 2, 3, 21]) == 6 and _mediana([2, 2, 2, 3, 21]) == 2
     assert F(10, 40) * 100 == 25
+
+
+# --------------------- termos da oracao: a forma que a regra pede
+FORMA_DOS_TERMOS = {
+    "q04": r"^objeto direto$",                        # completa o verbo sem preposicao
+    "q05": r"^objeto indireto$",                      # completa com preposicao
+    "q06": r"^predicativo$",                          # depois de verbo de ligacao
+    "q07": r"^adjunto adverbial$",                    # informacao acessoria de tempo
+    "q08": r"^objeto direto e objeto indireto$",
+    "q09": r"^O guarda registrou a ocorrência na delegacia",   # sujeito-verbo-complemento-adjunto
+    "q11": r"hora de o candidato",                    # sujeito nao leva preposicao
+    "q12": r"^Apesar de a prova",
+    "q13": r"\. Depois de ser revisado",              # subordinada sozinha depois do ponto
+    "q14": r"chegar cedo e levar documento",          # dois infinitivos
+}
+TERMOS_SO_REGRA = {"q02", "q03", "q10", "q16"}
+
+
+def test_termos_da_oracao_forma_da_regra_so_aparece_no_gabarito():
+    c = conteudo.por_chave("portugues-termos-da-oracao")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    for ident, forma in FORMA_DOS_TERMOS.items():
+        q = questoes[ident]
+        batem = [a for a in q.alternativas if re.search(forma, a)]
+        assert batem == [q.certa], f"{ident}: {batem} x {q.certa!r}"
+    # q01: uma oracao por verbo nao auxiliar
+    frase = "O agente parou o trânsito, orientou os pedestres e liberou a via"
+    assert frase in questoes["q01"].enunciado
+    verbos = [v for v in ("parou", "orientou", "liberou") if v in frase]
+    assert questoes["q01"].certa == {1: "Uma", 2: "Duas", 3: "Três"}[len(verbos)]
+    # q15: so a certa nao usa "e que"
+    q = questoes["q15"]
+    assert [a for a in q.alternativas if "e que" not in a] == [q.certa]
+    provadas = set(FORMA_DOS_TERMOS) | TERMOS_SO_REGRA | {"q01", "q15"}
+    assert provadas == set(questoes), "questao sem prova e fora da lista de regra"
+    manual = texto_da_fonte(FONTES / "manual-redacao-pr-construcao-de-frases.txt")
+    for trecho in (
+        "É tempo de o Congresso votar a emenda.",
+        "Apesar de a Assessoria ter informado em tempo",
+        "O Brasil – precisa – de gente honesta",
+        "O novo procurador é jurista renomado e tem sólida formação acadêmica.",
+    ):
+        assert trecho in manual, trecho

@@ -1,0 +1,350 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Regras tiradas do Manual de Redacao da Presidencia da Republica (3a edicao,
+# 2018), itens 11.1 a 11.4. Cada `trecho` e citacao literal do Manual,
+# conferida contra o PDF na data de `conferido_em`. As frases das questoes
+# foram escritas para este app. Em tests/test_conteudo.py, a forma que a regra
+# pede so pode aparecer na alternativa do gabarito.
+chave: portugues-termos-da-oracao
+assunto: "Termos da oracao, coordenacao e subordinacao"
+rotulo: "Português"
+fonte:
+  nome: "Manual de Redação da Presidência da República, 3ª edição (2018), itens 11.1 a 11.4"
+  url: "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf"
+  conferido_em: "2026-12-24"
+aviso: >
+  Este resumo cobre o que o Manual de Redação da Presidência traz: os termos
+  da oração, a ordem direta, o sujeito preposicionado, a frase fragmentada e
+  o paralelismo. A classificação das orações coordenadas (aditiva,
+  adversativa...) e das subordinadas (substantivas, adjetivas, adverbiais)
+  não está no Manual e fica para o material de aula.
+
+resumo:
+  - titulo: "Frase, oração e período"
+    pontos:
+      - texto: "Frase com pelo menos um verbo é um período. Cada verbo que não é auxiliar forma uma oração."
+        base: "Manual, item 11.1"
+      - texto: "Conte os verbos para contar as orações: 'O agente parou o trânsito e liberou a via' tem dois verbos, duas orações."
+        base: "Manual, item 11.1"
+      - texto: "Verbo auxiliar não conta sozinho: em 'devem chegar' há uma oração só."
+        base: "Manual, item 11.1"
+
+  - titulo: "Os termos da oração"
+    pontos:
+      - texto: "Sujeito: de quem se diz algo. O núcleo é sempre um substantivo (nome ou pronome). Ache perguntando 'quem?' ao verbo."
+        base: "Manual, item 11.1"
+      - texto: "Predicado: o que se diz. É a parte principal da frase e sempre tem o verbo."
+        base: "Manual, item 11.1"
+      - texto: "Há oração sem sujeito (impessoal): 'Choveu ontem.'"
+        base: "Manual, item 11.1"
+      - texto: "Objeto direto: completa o verbo sem preposição. 'O chefe assinou o termo de posse.'"
+        base: "Manual, item 11.1, b"
+      - texto: "Objeto indireto: completa o verbo com preposição. 'O Brasil precisa de gente honesta.'"
+        base: "Manual, item 11.1, c"
+      - texto: "Predicativo: qualidade ou estado ligado ao sujeito por verbo de ligação (ser, estar, ficar). 'O problema será resolvido.'"
+        base: "Manual, item 11.1, f"
+      - texto: "Adjunto adverbial: informação acessória de tempo, lugar, modo. 'O Presidente regressou ontem.' Pode sair da frase sem deixá-la incompleta."
+        base: "Manual, item 11.1"
+
+  - titulo: "Ordem direta"
+    pontos:
+      - texto: "A ordem direta é: sujeito, verbo, complementos, adjunto adverbial. 'O guarda registrou a ocorrência na delegacia.'"
+        base: "Manual, item 11.1"
+      - texto: "Na prova, ponha a frase em ordem direta antes de analisar. 'Chegaram ontem as viaturas' vira 'As viaturas chegaram ontem': fica fácil ver o sujeito."
+      - texto: "Verbo com dois complementos: 'Os desempregados entregaram suas reivindicações (objeto direto) ao Deputado (objeto indireto).'"
+        base: "Manual, item 11.1, d"
+
+  - titulo: "Sujeito não leva preposição"
+    pontos:
+      - texto: "O sujeito não pode vir com preposição. Por isso não se junta 'de' com o artigo do sujeito: 'É tempo de o Congresso votar', e não 'do Congresso votar'."
+        base: "Manual, item 11.2"
+      - texto: "Outros pares: 'Apesar de a Assessoria ter informado' (não 'da Assessoria'); 'Antes de estes requisitos serem cumpridos' (não 'destes')."
+        base: "Manual, item 11.2"
+      - texto: "Teste: depois da preposição vem alguém que pratica a ação do verbo no infinitivo? Então separe: 'de o', 'de a', 'em o'."
+
+  - titulo: "Frase fragmentada"
+    pontos:
+      - texto: "Oração subordinada não fica sozinha depois de ponto. Ela depende da principal."
+        base: "Manual, item 11.3"
+      - texto: "Errado: 'O Programa recebeu a aprovação do Congresso Nacional. Depois de ser longamente debatido.' Certo: troque o ponto por vírgula ou leve a oração para o começo."
+        base: "Manual, item 11.3"
+
+  - titulo: "Paralelismo na coordenação"
+    pontos:
+      - texto: "Ideias parecidas, ligadas por 'e', pedem a mesma forma gramatical: dois infinitivos, ou duas orações com 'que', ou dois substantivos."
+        base: "Manual, item 11.4"
+      - texto: "Errado: 'recomendou-se economizar energia e que elaborassem planos'. Certo: 'economizar energia e elaborar planos' ou 'que economizassem energia e elaborassem planos'."
+        base: "Manual, item 11.4"
+      - texto: "Oração com 'que' e verbo conjugado é desenvolvida ('que elaborassem'). Oração com o verbo no infinitivo é reduzida ('economizar energia')."
+        base: "Manual, item 11.4"
+      - texto: "Não use 'e que' se não houver um 'que' antes. Errado: 'é jurista renomado, e que tem sólida formação'. Certo: 'é jurista renomado e tem sólida formação'."
+        base: "Manual, item 11.4"
+
+flashcards:
+  - id: c01
+    frente: "Como contar as orações de um período?"
+    verso: "Conte os verbos que não são auxiliares. Cada um forma uma oração."
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c02
+    frente: "O que é o sujeito?"
+    verso: "O termo de quem se diz algo. O núcleo é sempre um substantivo (nome ou pronome)."
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c03
+    frente: "Toda oração tem sujeito?"
+    verso: "Não. Há orações sem sujeito, chamadas impessoais: 'Choveu ontem.'"
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c04
+    frente: "Qual é a diferença entre objeto direto e objeto indireto?"
+    verso: "O direto completa o verbo sem preposição ('assinou o termo'). O indireto, com preposição ('precisa de gente honesta')."
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c05
+    frente: "O que é predicativo?"
+    verso: "Qualidade ou estado ligado ao sujeito por um verbo de ligação (ser, estar, ficar): 'A prova será difícil.'"
+    base: "Manual de Redação da PR, item 11.1, f"
+  - id: c06
+    frente: "O que é adjunto adverbial?"
+    verso: "Termo acessório que indica tempo, lugar, modo: 'regressou ontem'. Em geral vem no fim, mas pode ir para o começo ou para o meio."
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c07
+    frente: "Qual é a ordem direta da oração?"
+    verso: "Sujeito, verbo, complementos, adjunto adverbial."
+    base: "Manual de Redação da PR, item 11.1"
+  - id: c08
+    frente: "'É hora do candidato sair' ou 'É hora de o candidato sair'?"
+    verso: "'De o candidato sair.' 'O candidato' é sujeito de 'sair', e sujeito não leva preposição."
+    base: "Manual de Redação da PR, item 11.2"
+  - id: c09
+    frente: "'Apesar da Assessoria ter informado' ou 'Apesar de a Assessoria ter informado'?"
+    verso: "'Apesar de a Assessoria ter informado.' O sujeito não pode ser preposicionado."
+    base: "Manual de Redação da PR, item 11.2"
+  - id: c10
+    frente: "O que é uma frase fragmentada?"
+    verso: "Uma oração subordinada (ou uma locução) pontuada como se fosse frase completa: '... do Congresso. Depois de ser debatido.'"
+    base: "Manual de Redação da PR, item 11.3"
+  - id: c11
+    frente: "Como corrigir uma frase fragmentada?"
+    verso: "Troque o ponto por vírgula, ou leve a oração subordinada para o começo da frase."
+    base: "Manual de Redação da PR, item 11.3"
+  - id: c12
+    frente: "O que é paralelismo?"
+    verso: "Apresentar ideias parecidas na mesma forma gramatical: 'economizar energia e elaborar planos'."
+    base: "Manual de Redação da PR, item 11.4"
+  - id: c13
+    frente: "Qual é a diferença entre oração desenvolvida e oração reduzida?"
+    verso: "A desenvolvida tem conjunção e verbo conjugado ('que elaborassem planos'). A reduzida tem o verbo no infinitivo ('elaborar planos')."
+    base: "Manual de Redação da PR, item 11.4"
+  - id: c14
+    frente: "Quando o 'e que' está errado?"
+    verso: "Quando não existe um 'que' antes dele na frase: 'é jurista renomado, e que tem sólida formação' está errado."
+    base: "Manual de Redação da PR, item 11.4"
+  - id: c15
+    frente: "Em 'A banca entregou o gabarito aos candidatos', quais são os complementos?"
+    verso: "'O gabarito' é objeto direto (sem preposição). 'Aos candidatos' é objeto indireto (com preposição)."
+    base: "Manual de Redação da PR, item 11.1, d"
+  - id: c16
+    frente: "Em 'Os candidatos devem chegar cedo', quantas orações há?"
+    verso: "Uma. 'Devem' é auxiliar de 'chegar': os dois juntos contam como um verbo."
+    base: "Manual de Redação da PR, item 11.1"
+
+questoes:
+  - id: q01
+    enunciado: "Quantas orações há no período 'O agente parou o trânsito, orientou os pedestres e liberou a via'?"
+    alternativas: ["Uma", "Duas", "Três", "Quatro", "Cinco"]
+    correta: C
+    base: "Manual de Redação da PR, item 11.1"
+    trecho: "Sempre que a frase possuir pelo menos um verbo, recebe o nome de período, que terá tantas orações quantos forem os verbos não auxiliares que o constituem"
+    explicacao: "Conte os verbos: 'parou', 'orientou' e 'liberou'. São três verbos, nenhum deles auxiliar: três orações."
+
+  - id: q02
+    enunciado: "No período 'Os candidatos devem chegar cedo', há:"
+    alternativas:
+      - "uma oração, porque 'devem' é auxiliar de 'chegar'."
+      - "duas orações, porque há dois verbos."
+      - "nenhuma oração, porque não há sujeito."
+      - "três orações, uma para cada palavra depois do sujeito."
+      - "duas orações, porque 'cedo' também é verbo."
+    correta: A
+    base: "Manual de Redação da PR, item 11.1"
+    trecho: "Sempre que a frase possuir pelo menos um verbo, recebe o nome de período, que terá tantas orações quantos forem os verbos não auxiliares que o constituem"
+    explicacao: "O número de orações é o número de verbos não auxiliares. 'Devem' é auxiliar de 'chegar': os dois formam um só verbo ('devem chegar'), então há uma oração."
+
+  - id: q03
+    enunciado: "Qual é o sujeito da oração 'Chegaram ontem as novas viaturas da guarda'?"
+    alternativas:
+      - "ontem"
+      - "chegaram"
+      - "da guarda"
+      - "a oração não tem sujeito"
+      - "as novas viaturas da guarda"
+    correta: E
+    base: "Manual de Redação da PR, item 11.1"
+    trecho: "de quem se diz algo, cujo núcleo é sempre um substantivo"
+    explicacao: "Pergunte ao verbo: quem chegou? As novas viaturas da guarda. Em ordem direta: 'As novas viaturas da guarda chegaram ontem.' O núcleo é o substantivo 'viaturas'."
+
+  - id: q04
+    enunciado: "Em 'O agente aplicou a multa na avenida', o termo 'a multa' é:"
+    alternativas:
+      - "sujeito"
+      - "objeto direto"
+      - "objeto indireto"
+      - "adjunto adverbial"
+      - "predicativo"
+    correta: B
+    base: "Manual de Redação da PR, item 11.1, b"
+    trecho: "sujeito – verbo transitivo direto – objeto direto – (adjunto adverbial)"
+    explicacao: "'A multa' completa o verbo 'aplicou' sem preposição: é objeto direto. 'O agente' é o sujeito e 'na avenida' é adjunto adverbial de lugar."
+
+  - id: q05
+    enunciado: "Em 'O município precisa de novos agentes', o termo 'de novos agentes' é:"
+    alternativas:
+      - "sujeito"
+      - "objeto direto"
+      - "adjunto adverbial"
+      - "objeto indireto"
+      - "predicativo"
+    correta: D
+    base: "Manual de Redação da PR, item 11.1, c"
+    trecho: "sujeito – verbo transitivo indireto – objeto indireto – (adjunto adverbial)"
+    explicacao: "'De novos agentes' completa o verbo 'precisa' com a preposição 'de': é objeto indireto. O Manual dá o exemplo 'O Brasil precisa de gente honesta'."
+
+  - id: q06
+    enunciado: "Em 'A prova será difícil', o termo 'difícil' é:"
+    alternativas:
+      - "predicativo"
+      - "objeto direto"
+      - "objeto indireto"
+      - "adjunto adverbial"
+      - "sujeito"
+    correta: A
+    base: "Manual de Redação da PR, item 11.1, f"
+    trecho: "sujeito – verbo de ligação – predicativo – (adjunto adverbial)"
+    explicacao: "'Será' é verbo de ligação: liga o sujeito ('a prova') a uma qualidade ('difícil'). Essa qualidade é o predicativo."
+
+  - id: q07
+    enunciado: "Em 'O prefeito regressou ontem', o termo 'ontem' é:"
+    alternativas:
+      - "sujeito"
+      - "objeto direto"
+      - "adjunto adverbial"
+      - "objeto indireto"
+      - "predicativo"
+    correta: C
+    base: "Manual de Redação da PR, item 11.1, a"
+    trecho: "sujeito – verbo intransitivo – (adjunto adverbial)"
+    explicacao: "'Regressou' não precisa de complemento (verbo intransitivo). 'Ontem' só acrescenta a informação de tempo: é adjunto adverbial. O Manual dá o exemplo 'O Presidente regressou (ontem)'."
+
+  - id: q08
+    enunciado: "Em 'A banca entregou o gabarito aos candidatos', os termos 'o gabarito' e 'aos candidatos' são, nessa ordem:"
+    alternativas:
+      - "objeto indireto e objeto direto"
+      - "sujeito e objeto direto"
+      - "objeto direto e adjunto adverbial"
+      - "predicativo e objeto indireto"
+      - "objeto direto e objeto indireto"
+    correta: E
+    base: "Manual de Redação da PR, item 11.1, d"
+    trecho: "sujeito – verbo transitivo direto e indireto – obj. direto – obj. indireto"
+    explicacao: "'Entregar' pede dois complementos: o que se entrega, sem preposição ('o gabarito', objeto direto), e a quem se entrega, com preposição ('aos candidatos', objeto indireto)."
+
+  - id: q09
+    enunciado: "Qual frase está em ordem direta (sujeito, verbo, complemento, adjunto adverbial)?"
+    alternativas:
+      - "Na delegacia, o guarda registrou a ocorrência."
+      - "O guarda registrou a ocorrência na delegacia."
+      - "Registrou o guarda a ocorrência na delegacia."
+      - "A ocorrência, o guarda registrou na delegacia."
+      - "Registrou a ocorrência na delegacia o guarda."
+    correta: B
+    base: "Manual de Redação da PR, item 11.1"
+    trecho: "(sujeito) – verbo – (complementos) – (adjunto adverbial)"
+    explicacao: "Ordem direta: sujeito ('o guarda'), verbo ('registrou'), complemento ('a ocorrência'), adjunto adverbial ('na delegacia'). Nas outras, algum termo saiu do lugar."
+
+  - id: q10
+    enunciado: "Qual das orações abaixo não tem sujeito?"
+    alternativas:
+      - "O agente chegou cedo."
+      - "Chegaram as viaturas."
+      - "Os candidatos estudam à noite."
+      - "Choveu muito ontem em Itaitinga."
+      - "A prova começou às oito horas."
+    correta: D
+    base: "Manual de Redação da PR, item 11.1"
+    trecho: "há orações sem sujeito, ditas impessoais"
+    explicacao: "'Chover' indica fenômeno da natureza: ninguém pratica a ação. A oração é impessoal, sem sujeito. Nas outras, dá para responder 'quem?': o agente, as viaturas, os candidatos, a prova."
+
+  - id: q11
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "É hora de o candidato revisar a matéria."
+      - "É hora do candidato revisar a matéria."
+      - "É hora no candidato revisar a matéria."
+      - "É hora ao candidato revisar a matéria."
+      - "É hora pelo candidato revisar a matéria."
+    correta: A
+    base: "Manual de Redação da PR, item 11.2"
+    trecho: "o sujeito da oração não pode ser preposicionado"
+    explicacao: "'O candidato' é o sujeito de 'revisar'. Sujeito não leva preposição, então 'de' não se junta com 'o': 'de o candidato revisar'. O Manual dá o exemplo 'É tempo de o Congresso votar a emenda'."
+
+  - id: q12
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "Apesar da prova ser longa, o tempo é suficiente."
+      - "Apesar a prova ser longa, o tempo é suficiente."
+      - "Apesar de a prova ser longa, o tempo é suficiente."
+      - "Apesar na prova ser longa, o tempo é suficiente."
+      - "Apesar com a prova ser longa, o tempo é suficiente."
+    correta: C
+    base: "Manual de Redação da PR, item 11.2"
+    trecho: "o sujeito da oração não pode ser preposicionado"
+    explicacao: "'A prova' é o sujeito de 'ser longa'. A preposição 'de' fica separada do artigo: 'Apesar de a prova ser longa'. O Manual dá o exemplo 'Apesar de a Assessoria ter informado em tempo'."
+
+  - id: q13
+    enunciado: "Em qual alternativa há uma frase fragmentada (oração subordinada pontuada como frase completa)?"
+    alternativas:
+      - "O edital foi publicado ontem, depois de ser revisado pela comissão."
+      - "Depois de ser revisado pela comissão, o edital foi publicado ontem."
+      - "O edital foi revisado pela comissão. Ontem, ele foi publicado."
+      - "A comissão revisou o edital e o publicou ontem."
+      - "O edital foi publicado ontem. Depois de ser revisado pela comissão."
+    correta: E
+    base: "Manual de Redação da PR, item 11.3"
+    trecho: "pontuar uma oração subordinada ou uma simples locução como se fosse uma frase completa"
+    explicacao: "'Depois de ser revisado pela comissão' depende da oração principal e não pode ficar sozinha depois do ponto. Para corrigir, troca-se o ponto por vírgula ou leva-se a oração para o começo, como nas duas primeiras alternativas."
+
+  - id: q14
+    enunciado: "Qual frase respeita o paralelismo?"
+    alternativas:
+      - "O edital recomenda chegar cedo e que leve documento com foto."
+      - "O edital recomenda que chegue cedo e levar documento com foto."
+      - "O edital recomenda pontualidade e que leve documento com foto."
+      - "O edital recomenda chegar cedo e levar documento com foto."
+      - "O edital recomenda chegar cedo e documento com foto."
+    correta: D
+    base: "Manual de Redação da PR, item 11.4"
+    trecho: "apresentar ideias similares numa forma gramatical idêntica"
+    explicacao: "As duas recomendações estão na mesma forma: dois infinitivos ('chegar' e 'levar'). Nas outras, mistura-se infinitivo com oração com 'que', ou verbo com substantivo."
+
+  - id: q15
+    enunciado: "Assinale a frase que segue a norma padrão."
+    alternativas:
+      - "O novo agente é servidor experiente, e que tem boa formação."
+      - "O novo agente é servidor experiente e tem boa formação."
+      - "O novo agente é servidor experiente e que tem boa formação."
+      - "O novo agente é servidor experiente, e que possui boa formação."
+      - "O novo agente é servidor experiente e que boa formação tem."
+    correta: B
+    base: "Manual de Redação da PR, item 11.4"
+    trecho: "uso inadequado da expressão e que num período que não contém nenhum que anterior"
+    explicacao: "Só se usa 'e que' quando já existe um 'que' antes. Aqui não existe: basta 'e tem boa formação'. O Manual corrige do mesmo jeito: 'é jurista renomado e tem sólida formação acadêmica'."
+
+  - id: q16
+    enunciado: "Em 'A banca pediu que os candidatos aguardassem', a oração 'que os candidatos aguardassem' é:"
+    alternativas:
+      - "subordinada reduzida de infinitivo."
+      - "a oração principal."
+      - "uma oração sem verbo."
+      - "um adjunto adverbial de tempo."
+      - "subordinada desenvolvida, introduzida pela conjunção 'que'."
+    correta: E
+    base: "Manual de Redação da PR, item 11.4"
+    trecho: "é uma oração desenvolvida introduzida pela conjunção integrante"
+    explicacao: "A oração tem conjunção ('que') e verbo conjugado ('aguardassem'): é desenvolvida. Ela completa o sentido de 'pediu', por isso é subordinada. Na forma reduzida seria 'pediu aos candidatos aguardar'."

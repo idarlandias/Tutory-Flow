@@ -437,7 +437,7 @@ arquivo e refazem o gabarito:
   (duas formas certas) ficam so com a citacao conferida;
 - interpretacao: a base de cada questao existe no texto de apoio.
 
-Assuntos com conteudo hoje (13 dos 131 da trilha):
+Assuntos com conteudo hoje (14 dos 131 da trilha):
 
 | Assunto | Fonte | Cartoes | Questoes |
 |---|---|---|---|
@@ -449,6 +449,7 @@ Assuntos com conteudo hoje (13 dos 131 da trilha):
 | Portugues: pontuacao | Manual de Redacao da Presidencia da Republica, 3a ed. (2018), gov.br | 19 | 16 |
 | Portugues: concordancia nominal e verbal | Manual de Redacao da Presidencia, item 11.7 | 20 | 17 |
 | Portugues: regencia de nomes e verbos | Manual de Redacao da Presidencia, item 11.8 | 19 | 17 |
+| Portugues: termos da oracao, coordenacao e subordinacao | Manual de Redacao da Presidencia, itens 11.1 a 11.4 | 16 | 16 |
 | Logica: nocoes de logica | definicoes usuais, provadas nos testes | 14 | 16 |
 | Logica: resolucao de problemas | aritmetica, conta refeita nos testes | 15 | 16 |
 | Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
