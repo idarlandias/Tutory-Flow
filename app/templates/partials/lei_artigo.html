@@ -1,17 +1,15 @@
 {# Pecas do modo Lei seca. O texto sai sempre inteiro, trecho por trecho. #}
 {% set RECUO = {0: '', 1: 'pl-3', 2: 'pl-6', 3: 'pl-9'} %}
 
-{# Avisos do artigo: alterado, com trecho sem vigor, ou nada anotado na fonte #}
+{# Avisos do artigo: alterado, trecho sem vigor; as leis que mexeram no artigo so com o historico aberto #}
 {% macro avisos(artigo) %}
 <p class="mt-1 flex flex-wrap gap-1.5 text-xs" data-ouvir-pular>
+  <span class="rounded bg-emerald-500/10 px-1.5 py-0.5 font-medium text-emerald-400">&#10003; Texto em vigor no edital</span>
   {% if artigo.alteracoes %}
-  <span class="rounded bg-amber-500/15 px-1.5 py-0.5 font-medium text-amber-400">&#9888; Alterado: {{ artigo.alteracoes[:3] | join(', ') }}{% if artigo.alteracoes | length > 3 %} e mais {{ artigo.alteracoes | length - 3 }}{% endif %}</span>
+  <span class="historico px-1.5 py-0.5 text-slate-400">Já alterado por: {{ artigo.alteracoes | join(', ') }}</span>
   {% endif %}
   {% if artigo.sem_vigor %}
   <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; Vetado ou revogado: {{ artigo.sem_vigor[:3] | join('; ') }}{% if artigo.sem_vigor | length > 3 %} e mais {{ artigo.sem_vigor | length - 3 }}{% endif %}</span>
-  {% endif %}
-  {% if not artigo.alteracoes and not artigo.sem_vigor %}
-  <span class="text-slate-500">Sem alteração anotada na fonte</span>
   {% endif %}
 </p>
 {% endmacro %}

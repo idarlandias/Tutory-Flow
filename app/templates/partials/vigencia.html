@@ -1,0 +1,31 @@
+{# Aviso de lei posterior ao edital de Jaguaribe (app/leis/vigencia.yaml).
+   Itaitinga: a data do edital e posterior, mas a regra dele nao foi conferida. #}
+{% macro da_aula(chave) %}
+{% for a in vigencia.da_aula(chave) %}
+<section class="mb-4 rounded-xl border border-rose-500/60 bg-rose-500/10 p-3 text-sm text-slate-200">
+  <p class="font-semibold text-rose-400">&#9888; {{ a.titulo }}</p>
+  <p class="mt-1">{{ a.norma }}, publicada em {{ a.publicada_br }}. <b>Jaguaribe não cobra</b> (edital de {{ vigencia.provas().jaguaribe.edital_br }}). Itaitinga: estude o texto novo (edital de {{ vigencia.provas().itaitinga.edital_br }}).</p>
+  {% if a.antes %}
+  <p class="mt-2 font-semibold">Para Jaguaribe, vale o anterior:</p>
+  <ul class="mt-1 list-disc space-y-1 pl-5">{% for t in a.antes %}<li>{{ t }}</li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endfor %}
+{% endmacro %}
+
+{# Antes da resposta: so diz a que prova o item serve, sem entregar o gabarito #}
+{% macro etiqueta(chave) %}
+{% set a = vigencia.do_item(chave) %}
+{% if a %}<p class="mt-2 text-sm font-semibold text-rose-400" data-ouvir-pular>&#9888; Não cai em Jaguaribe: {{ a.norma }}, de {{ a.publicada_br }}, é posterior ao edital.</p>{% endif %}
+{% endmacro %}
+
+{# Junto da resposta: o texto que vale em Jaguaribe #}
+{% macro resposta(chave) %}
+{% set a = vigencia.do_item(chave) %}
+{% if a and a.antes %}
+<details class="mt-2 text-sm text-slate-300">
+  <summary class="flex min-h-10 cursor-pointer items-center font-semibold text-rose-400">O que vale para Jaguaribe</summary>
+  <ul class="list-disc space-y-1 pl-5">{% for t in a.antes %}<li>{{ t }}</li>{% endfor %}</ul>
+</details>
+{% endif %}
+{% endmacro %}

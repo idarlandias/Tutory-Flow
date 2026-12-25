@@ -1,0 +1,94 @@
+# Lei em vigor na data do edital.
+#
+# Cada prova cobra a lei como estava na publicacao do seu edital. Este arquivo
+# diz qual e essa data, que normas sairam depois dela e o que muda no estudo.
+# tests/test_vigencia.py reprova aula, cartao ou questao que cite uma norma
+# daqui sem aviso, e reprova norma de 2026 que ninguem datou.
+#
+# `antes` e copia literal do texto riscado na pagina do Planalto
+# (constituicao/constituicao.htm), lida em 25/12/2026.
+provas:
+  jaguaribe:
+    nome: Jaguaribe
+    edital: "2026-09-28"
+    regra: "Edital 002/2026, itens 14.5 e 14.6: norma que entrou em vigor depois da publicação não cai."
+  itaitinga:
+    nome: Itaitinga
+    edital: "2026-12-24"
+    regra: ""  # o PDF do edital nao esta no projeto: regra ainda nao conferida
+
+# Publicacao no DOU, lida na pagina de cada norma no Planalto em 25/12/2026.
+# So as posteriores ao edital de Jaguaribe.
+posteriores:
+  "EC 141/2026": "2026-10-16"
+  "EC 142/2026": "2026-12-03"
+  "EC 143/2026": "2026-12-13"
+  "Lei 15.587/2026": "2026-12-16"
+
+# Citadas nas aulas e publicadas antes do edital de Jaguaribe: valem nas tres provas.
+anteriores:
+  "Lei 15.352/2026": "2026-02-25"
+  "Lei 15.358/2026": "2026-03-25"
+  "Lei 15.384/2026": "2026-04-10"
+  "Lei 15.397/2026": "2026-05-04"
+  "Lei 15.428/2026": "2026-06-05"
+  "Lei 15.438/2026": "2026-06-19"
+  "Lei 15.487/2026": "2026-08-07"
+
+# Publicada antes, mas so entra em vigor depois dos dois editais.
+futuras:
+  "Lei 15.371/2026": "2027-01-01"  # licenca-paternidade (art. 14 da lei)
+
+# Conferencia do CTB inteiro (pagina compilada, 25/12/2026): as alteracoes de
+# 2026 sao as Leis 15.428 (5/6), 15.452 (1/7) e 15.503 (14/9), todas antes de
+# 28/09/2026. A MP 1.360 (art. 139-A) perdeu a vigencia.
+ctb_conferido_em: "2026-12-25"
+
+avisos:
+  - norma: "EC 142/2026"
+    conteudo: pacote-gu2
+    titulo: "O art. 144 desta aula é o de dezembro de 2026"
+    antes:
+      - 'Caput: "A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio, através dos seguintes órgãos:"'
+      - 'Inciso III, ainda na lista: "polícia ferroviária federal;". Polícia municipal (inciso VII) não existia.'
+      - '§ 2º, PRF: "patrulhamento ostensivo das rodovias federais". Sem ferrovias nem hidrovias.'
+      - '§ 5º-A: "Às polícias penais, vinculadas ao órgão administrador do sistema penal da unidade federativa a que pertencem, cabe a segurança dos estabelecimentos penais."'
+      - 'Não existiam: §§ 2º-A, 5º-B, 8º-A, 8º-B e 11 a 15, nem os arts. 144-A e 144-B.'
+    itens: [c01, c02, c04, c07, c10, c11, c12, c14, q01, q02, q06, q09]
+  - norma: "EC 141/2026"
+    conteudo: pacote-gu8
+    titulo: "Jornada e repouso mudaram depois do edital"
+    antes:
+      - 'Art. 7º, XIII: "duração do trabalho normal não superior a oito horas diárias e quarenta e quatro semanais, facultada a compensação de horários e a redução da jornada, mediante acordo ou convenção coletiva de trabalho;"'
+      - 'Art. 7º, XV: "repouso semanal remunerado, preferencialmente aos domingos;"'
+      - 'Licença-paternidade: os 10 dias da Lei 15.371/2026 só começam em 01/01/2027, depois dos dois editais.'
+    itens: [c07, q04]
+  - norma: "EC 142/2026"
+    conteudo: pacote-gu8
+    titulo: "Prisão provisória entrou no art. 15 depois do edital"
+    antes:
+      - 'O inciso III-A do art. 15 não existia: só a condenação criminal transitada em julgado (inciso III) suspendia os direitos políticos.'
+    itens: [q09]
+  - norma: "Lei 15.587/2026"
+    conteudo: pacote-gu6
+    titulo: "Crimes contra a fauna mudaram em dezembro de 2026"
+    antes: []  # materia so de Itaitinga (guarda): Jaguaribe nao cobra
+    itens: [c03, c04, q02]
+  - norma: "EC 142/2026"
+    conteudo: sim-j
+    titulo: "Questão fora do edital de Jaguaribe"
+    antes:
+      - 'A polícia municipal (art. 144, § 8º-A) não existia na data do edital. Não conte esta questão no seu resultado.'
+    itens: ["38"]
+  - norma: "EC 143/2026"
+    conteudo: pacote-di2
+    titulo: "Transparência no art. 37 entrou depois do edital"
+    antes:
+      - 'O inciso X-A (divulgar todo valor pago a agente público) e o § 19 do art. 37 não existiam. O resto da aula vale.'
+    itens: []
+  - norma: "EC 142/2026"
+    conteudo: pacote-gu1
+    titulo: "Controle do Ministério Público entrou depois do edital"
+    antes:
+      - 'O § 8º-B do art. 144 (controle externo das guardas e polícias municipais) não existia. A Lei 13.022/2014 não mudou em 2026.'
+    itens: []

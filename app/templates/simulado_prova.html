@@ -70,6 +70,8 @@
       {% endif %}
 
       <p class="mt-3 text-[17px] font-medium leading-snug whitespace-pre-line break-words">{{ questao.enunciado | textoprova }}</p>
+      {% import "partials/vigencia.html" as vig with context %}
+      {{ vig.etiqueta(simulado.chave ~ '/' ~ questao.numero) }}
 
       <form method="post" action="{{ base }}/responder" class="mt-4">
         <input type="hidden" name="numero" value="{{ atual.numero }}">
