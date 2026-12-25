@@ -174,6 +174,40 @@ def _assunto_no_plano(
     return None
 
 
+def anotar_erro(
+    db: Session,
+    plano: Plano,
+    assunto: Assunto,
+    enunciado: str,
+    anotacao: str,
+    meta: Meta | None = None,
+) -> bool:
+    """Poe uma questao errada no caderno de erros. Devolve False quando ela ja
+    esta la sem revisao: a mesma questao errada de novo nao duplica. Serve ao
+    mini-simulado e ao simulado completo."""
+    enunciado = enunciado[:300]
+    repetida = db.scalar(
+        select(func.count(Erro.id)).where(
+            Erro.plano_id == plano.id,
+            Erro.assunto_id == assunto.id,
+            Erro.questao == enunciado,
+            Erro.revisado_em.is_(None),
+        )
+    )
+    if repetida:
+        return False
+    db.add(
+        Erro(
+            plano_id=plano.id,
+            assunto_id=assunto.id,
+            meta_id=meta.id if meta and meta.plano_id == plano.id else None,
+            questao=enunciado,
+            anotacao=anotacao,
+        )
+    )
+    return True
+
+
 def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int:
     """Corrige a prova e manda os erros para o caderno. Devolve quantos erros
     entraram no caderno (0 quando o assunto nao esta no plano ativo)."""
@@ -193,36 +227,17 @@ def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int
             continue
         if questao is None or assunto is None:
             continue
-        enunciado = questao.enunciado[:300]
-        # a mesma questao errada de novo nao duplica: fica a que ainda nao foi revista
-        repetida = db.scalar(
-            select(func.count(Erro.id)).where(
-                Erro.plano_id == plano.id,
-                Erro.assunto_id == assunto.id,
-                Erro.questao == enunciado,
-                Erro.revisado_em.is_(None),
-            )
-        )
-        if repetida:
-            continue
         marcada = (
             questao.alternativas[LETRAS.index(resposta.marcada)]
             if resposta.marcada
             else "em branco"
         )
-        db.add(
-            Erro(
-                plano_id=plano.id,
-                assunto_id=assunto.id,
-                meta_id=meta.id if meta and meta.plano_id == plano.id else None,
-                questao=enunciado,
-                anotacao=(
-                    f"Certa: {questao.certa} Marquei: {marcada} "
-                    f"Base: {questao.base}. {questao.explicacao}"
-                ),
-            )
+        anotacao = (
+            f"Certa: {questao.certa} Marquei: {marcada} "
+            f"Base: {questao.base}. {questao.explicacao}"
         )
-        no_caderno += 1
+        if anotar_erro(db, plano, assunto, questao.enunciado, anotacao, meta):
+            no_caderno += 1
     prova.acertos = acertos
     prova.total = len(prova.respostas)
     prova.concluida_em = datetime.now()

@@ -77,6 +77,15 @@ As regras 1, 2 e 4 valem igual. A 3 vale pela metade: toda questao cita a `base`
 promover um assunto de pacote a conteudo conferido escreve o arquivo proprio, com `trecho`
 e fonte em `tests/fontes/`.
 
+## Simulados completos (`app/simulados/*.yaml`)
+
+O mesmo importador gera, do campo `simulados` do pacote, um arquivo por prova em
+`app/simulados/`. Tambem nao se edita a mao. La as alternativas NAO sao reordenadas (prova
+tem ordem fixa), o gabarito e a letra do pacote e cada questao traz `materia` (a da regra de
+aprovacao), `assunto` (id do pacote: `pt1` aponta para `pacote-pt1` daqui) e `conferido`.
+Quem le e valida e `app/services/simulado.py`; `tests/test_simulado.py` confere que todo
+`assunto` citado tem arquivo `pacote-*.yaml` nesta pasta.
+
 ## Conferencia
 
 ```

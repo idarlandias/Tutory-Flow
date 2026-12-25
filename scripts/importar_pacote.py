@@ -16,11 +16,21 @@ O que a conversao faz, e por que:
   - as alternativas sao reordenadas para o gabarito se espalhar pelas letras
     (no pacote ele vem como foi escrito). O app embaralha de novo a cada prova.
   - HTML simples do pacote (<b>, <br>, <mark>, <sup>...) vira texto.
-  - `aulas_estrategia` (links do Drive) e os simulados ficam de fora.
+  - `aulas_estrategia` (links do Drive) fica de fora.
 
-Rodar de novo sobrescreve os arquivos `pacote-*.yaml`. Os ids de questao e
-de cartao sao os do pacote (`q01`, `c01`...), entao o progresso do usuario
-sobrevive a uma segunda importacao.
+Os simulados completos do pacote (campo `simulados`) viram app/simulados/<id>.yaml,
+um por prova. Neles a conversao e outra, porque prova tem ordem fixa:
+
+  - as alternativas NAO sao reordenadas e o gabarito fica na letra do pacote;
+  - a quebra de linha (<br>) e o destaque (<b>) sao mantidos, como "\n" e
+    `**...**`: enunciado com itens I, II, III e "o termo destacado" dependem deles;
+  - a materia de cada questao passa a ser a da regra de aprovacao da prova
+    (`MATERIA_NA_REGRA`); a original fica em `area`;
+  - `conferido: false` acompanha a questao e vira selo no gabarito.
+
+Rodar de novo sobrescreve os arquivos `pacote-*.yaml` e os de app/simulados.
+Os ids de questao e de cartao sao os do pacote (`q01`, `c01`...), entao o
+progresso do usuario sobrevive a uma segunda importacao.
 """
 from __future__ import annotations
 
@@ -34,6 +44,7 @@ import yaml
 
 RAIZ = Path(__file__).resolve().parent.parent
 DESTINO = RAIZ / "app" / "conteudo"
+DESTINO_SIMULADOS = RAIZ / "app" / "simulados"
 LETRAS = "ABCDE"
 
 AVISO = (
@@ -41,6 +52,25 @@ AVISO = (
     "leitura e citam a fonte, mas não trazem a citação literal conferida contra o texto "
     "oficial. Na dúvida, vale o texto da lei."
 )
+
+AVISO_SIMULADO = (
+    "Simulado importado da página de estudos em {data}. As questões citam a fonte e trazem "
+    "comentário, mas não a citação literal conferida contra o texto oficial. Na dúvida, vale "
+    "o texto da lei."
+)
+
+# Quando a regra de aprovacao da prova junta materias, cada questao precisa
+# dizer em qual grupo da regra ela conta. Jaguaribe (edital 002/2026) so tem
+# dois grupos; Itaitinga usa na regra os mesmos nomes das questoes.
+MATERIA_NA_REGRA: dict[str, dict[str, str]] = {
+    "sim-j": {
+        "Português": "Conhecimentos gerais",
+        "Matemática e lógica": "Conhecimentos gerais",
+        "Informática": "Conhecimentos gerais",
+        "Direito": "Conhecimentos gerais",
+        "Específicos": "Conhecimentos específicos",
+    },
+}
 
 ROTULO = {
     "CTB, a letra da lei": "CTB",
@@ -385,6 +415,116 @@ def converter(assunto: dict, gerado_em: str) -> dict:
     return saida
 
 
+def em_linhas(texto: str) -> str:
+    """Como `limpar`, mas guarda a quebra de linha e o destaque: <br> vira
+    "\n" e <b>x</b> vira **x**. Texto de prova depende dos dois."""
+    if "**" in texto:
+        raise ValueError(f"texto ja traz '**', que aqui marca destaque: {texto[:120]!r}")
+    texto = re.sub(r"<b>(.*?)</b>", r"**\1**", texto, flags=re.S)
+    linhas = [limpar(linha) for linha in re.split(r"<br\s*/?>", texto)]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
+
+
+def converter_simulado(simulado: dict, gerado_em: str) -> dict:
+    ident = simulado["id"]
+    quantas = int(simulado["alternativas"])
+    letras = LETRAS[:quantas]
+    na_regra = {r["materia"] for r in simulado["regra"]}
+    mapa = MATERIA_NA_REGRA.get(ident, {})
+    data = f"{gerado_em[8:10]}/{gerado_em[5:7]}/{gerado_em[:4]}"
+    textos: dict[str, str] = {}
+    questoes = []
+    for q in simulado["questoes"]:
+        onde = f"{ident} questao {q['numero']}"
+        if [a["letra"] for a in q["alternativas"]] != list(letras):
+            raise ValueError(f"{onde}: esperava as letras {letras}")
+        if q["gabarito"] not in letras:
+            raise ValueError(f"{onde}: gabarito {q['gabarito']!r} fora de {letras}")
+        area = q["materia"]
+        materia = area if area in na_regra else mapa.get(area)
+        if materia not in na_regra:
+            raise ValueError(f"{onde}: materia {area!r} sem lugar na regra; veja MATERIA_NA_REGRA")
+        nova = {"numero": int(q["numero"]), "materia": materia}
+        if area != materia:
+            nova["area"] = area
+        nova["assunto"] = q["assunto"]
+        if q.get("texto_base"):
+            apoio = em_linhas(q["texto_base"])
+            chave = next((k for k, v in textos.items() if v == apoio), f"t{len(textos) + 1}")
+            textos[chave] = apoio
+            nova["texto"] = chave
+        nova.update(
+            enunciado=em_linhas(q["enunciado"]),
+            alternativas=[em_linhas(a["texto"]) for a in q["alternativas"]],
+            gabarito=q["gabarito"],
+            comentario=em_linhas(q["comentario"]),
+        )
+        if q.get("dica"):
+            nova["dica"] = em_linhas(q["dica"])
+        nova["fonte"] = em_linhas(q["fonte"])
+        nova["conferido"] = bool(q.get("conferido"))
+        questoes.append(nova)
+    saida = {
+        "chave": ident,
+        "nome": limpar(simulado["nome"]),
+        "banca": limpar(simulado["banca"]),
+        "alternativas": quantas,
+        "duracao_minutos": int(simulado["duracao_minutos"]),
+        "total_de_pontos": simulado["total_de_pontos"],
+        "minimo_total": simulado["minimo_total"],
+    }
+    if simulado.get("observacao"):
+        saida["observacao"] = limpar(simulado["observacao"])
+    saida.update(
+        conferido_em=gerado_em,
+        aviso=AVISO_SIMULADO.format(data=data),
+        regra=[
+            {
+                "materia": limpar(r["materia"]),
+                "questoes": int(r["questoes"]),
+                "pontos_cada": r["pontos_cada"],
+                "minimo_de_acertos": int(r["minimo_de_acertos"]),
+            }
+            for r in simulado["regra"]
+        ],
+    )
+    if textos:
+        saida["textos"] = textos
+    saida["questoes"] = questoes
+    return saida
+
+
+class _ComBlocos(yaml.SafeDumper):
+    """Texto com quebra de linha sai em bloco (|), legivel no arquivo e no diff."""
+
+
+def _texto_em_bloco(dumper: yaml.SafeDumper, valor: str):
+    estilo = "|" if "\n" in valor else None
+    return dumper.represent_scalar("tag:yaml.org,2002:str", valor, style=estilo)
+
+
+_ComBlocos.add_representer(str, _texto_em_bloco)
+
+
+def gravar_simulados(pacote: dict) -> int:
+    DESTINO_SIMULADOS.mkdir(exist_ok=True)
+    cabecalho = (
+        "# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.\n"
+        "# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e\n"
+        "# das alternativas e a da prova.\n"
+    )
+    simulados = pacote.get("simulados") or []
+    for simulado in simulados:
+        dados = converter_simulado(simulado, pacote["gerado_em"])
+        (DESTINO_SIMULADOS / f"{dados['chave']}.yaml").write_text(
+            cabecalho
+            + yaml.dump(dados, Dumper=_ComBlocos, allow_unicode=True, sort_keys=False, width=110),
+            encoding="utf-8",
+            newline="\n",
+        )
+    return len(simulados)
+
+
 def main() -> None:
     if len(sys.argv) != 2:
         sys.exit(__doc__)
@@ -406,6 +546,7 @@ def main() -> None:
             newline="\n",
         )
     print(f"{len(ids)} arquivos em {DESTINO}")
+    print(f"{gravar_simulados(pacote)} simulados em {DESTINO_SIMULADOS}")
 
 
 if __name__ == "__main__":

@@ -23,8 +23,12 @@ from app.models.entities import (
     TipoMeta,
     TipoRegistro,
 )
+from app.models.apoio import Anotacao, AulaConteudo
+from app.models.simulado import RespostaSimulado, SimuladoFeito
 
 __all__ = [
+    "Anotacao",
+    "AulaConteudo",
     "CONSERTO_DO_MOTIVO",
     "Assunto",
     "CartaoEstudo",
@@ -43,8 +47,10 @@ __all__ = [
     "ProvaEstudo",
     "Registro",
     "RegistroItem",
+    "RespostaSimulado",
     "RespostaEstudo",
     "Sessao",
+    "SimuladoFeito",
     "StatusMeta",
     "TipoMeta",
     "TipoRegistro",

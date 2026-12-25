@@ -66,6 +66,12 @@ h1, h2 { letter-spacing: -0.015em; }
    linha inteira, senao a lista de assuntos fica espremida em meia tela */
 .paralelas > details[open] { grid-column: 1 / -1; }
 
+/* ---------- botao Ouvir (app/static/ouvir.js) ----------
+   Navegador sem voz (speechSynthesis): o botao e o controle de velocidade
+   somem em vez de ficar na tela sem fazer nada. Lendo, o botao acende. */
+.sem-voz [data-ouvir], .sem-voz [data-ouvir-controle] { display: none !important; }
+[data-ouvir][aria-pressed="true"] { border-color: #519ced; color: #519ced; }
+
 /* ---------- contraste no tema escuro ----------
    Medido no navegador: o cinza de legenda (slate-500/600) dava 3.6:1 e 2.4:1
    sobre o cartao. Sobem um tom, so no texto: borda e fundo com esses numeros
@@ -202,6 +208,7 @@ html[data-tema="claro"] .bg-sky-950\/20,
 html[data-tema="claro"] .bg-sky-900\/30 { background-color: #eff6ff !important; }
 
 html[data-tema="claro"] .nav-ativo { color: #0f172a; }
+html[data-tema="claro"] [data-ouvir][aria-pressed="true"] { border-color: #1b5eb4 !important; color: #1b5eb4 !important; }
 html[data-tema="claro"] .trilho { stroke: #e2e8f0; }
 html[data-tema="claro"] .anel-dia { stroke: #2370cd; }
 html[data-tema="claro"] .no-atual { box-shadow: 0 0 0 5px rgba(27, 100, 190, .16); }

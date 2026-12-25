@@ -1,0 +1,8 @@
+{# Estado da anotacao: e o que o HTMX troca depois de salvar. role=status faz
+   o leitor de tela anunciar "salva" sem tirar o foco do campo. #}
+<p id="anotacao-estado" role="status" class="mt-1.5 text-xs text-slate-400">
+  {% if salvo and nota %}Anotação salva às {{ nota.atualizada_em.strftime('%H:%M') }}.
+  {% elif salvo %}Anotação apagada.
+  {% elif nota %}Última alteração em {{ nota.atualizada_em.strftime('%d/%m/%Y às %H:%M') }}.
+  {% else %}Salva sozinha enquanto você escreve.{% endif %}
+</p>

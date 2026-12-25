@@ -16,22 +16,26 @@ from fastapi.staticfiles import StaticFiles
 from app.config import BASE_DIR, settings
 from app.database import SessionLocal, init_db
 from app.routers import (
+    apoio,
     apostas,
     cobertura,
     cronograma,
     desempenho,
     erros,
     estudo,
+    mapa,
     materiais,
     metas,
     paginas,
     planos,
     registros,
+    simulado,
     tarefas,
     trilha,
 )
 from app.security import BasicAuthMiddleware
 from app.services import conteudo
+from app.services import simulado as provas
 from app.services.seed import importar_pasta
 
 log = logging.getLogger("tutory")
@@ -65,6 +69,7 @@ async def lifespan(app: FastAPI):
     # subida com a mensagem do erro, em vez de virar erro 500 na tela Hoje
     # depois que a versao nova ja esta no ar.
     log.info("Conteudo de estudo: %d assuntos", len(conteudo.todos()))
+    log.info("Simulados completos: %d provas", len(provas.todos()))
 
     hora, minuto = settings.cobranca_hora.split(":")
     scheduler.add_job(
@@ -131,3 +136,6 @@ app.include_router(erros.router)
 app.include_router(tarefas.router)
 app.include_router(trilha.router)
 app.include_router(estudo.router)
+app.include_router(simulado.router)
+app.include_router(mapa.router)
+app.include_router(apoio.router)

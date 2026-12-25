@@ -1,0 +1,32 @@
+{# Apoio ao assunto: aulas ligadas a ele e a anotacao do usuario.
+   Carregado por HTMX na tela do assunto (/apoio/<chave>). #}
+{% if aulas %}
+<section class="mb-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+  <h2 class="font-semibold leading-snug">Aulas do curso</h2>
+  <ul class="mt-2 space-y-2">
+    {% for a in aulas %}
+    <li class="text-[15px] leading-relaxed">
+      {% if a.url %}
+      <a href="{{ a.url }}" target="_blank" rel="noopener"
+         class="inline-flex min-h-10 items-center font-semibold text-sky-400 hover:underline">{{ a.aula }} &#8599;</a>
+      {% else %}
+      <span class="font-semibold">{{ a.aula }}</span>
+      {% endif %}
+      {% if a.o_que_ler %}<p class="text-sm text-slate-400">{{ a.o_que_ler }}</p>{% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}
+
+<section class="mb-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+  <label for="anotacao" class="font-semibold leading-snug">Minhas anotações</label>
+  <p class="text-xs text-slate-400">Vale para o assunto: aparece igual em todo conteúdo dele.</p>
+  <textarea id="anotacao" name="texto" rows="5" maxlength="20000"
+            class="mt-2 block w-full rounded-xl border border-slate-700 bg-slate-800 p-3 text-[15px] leading-relaxed text-slate-100 focus:border-sky-500 focus:outline-none"
+            placeholder="O que eu erro, o macete que funcionou, o artigo que confundo..."
+            hx-post="/apoio/{{ conteudo.chave }}/anotacao"
+            hx-trigger="input changed delay:900ms, blur changed"
+            hx-target="#anotacao-estado" hx-swap="outerHTML">{{ nota.texto if nota else '' }}</textarea>
+  {% include "partials/anotacao_estado.html" %}
+</section>

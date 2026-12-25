@@ -191,6 +191,44 @@ Taxa de acerto por disciplina e por assunto, cobertura do edital (assuntos com t
 concluida), minutos por tipo de estudo, serie diaria dos ultimos 30 dias e projecao de
 pontos na prova (`pontos da disciplina x taxa de acerto`) comparada com a nota minima.
 
+### 8. Botao Ouvir (`app/static/ouvir.js`)
+
+Le em voz alta com a voz do proprio navegador (`speechSynthesis`), em pt-BR:
+nao chama API e nao custa nada. O contrato e um atributo — qualquer
+`<button type="button" data-ouvir="#seletor">` le o texto do elemento
+apontado; clicar de novo para, clicar em outro troca. Hoje esta em cada bloco
+do resumo, na frente e no verso do flashcard e em cada comentario do gabarito
+do mini-simulado. As macros de `partials/ouvir.html` padronizam o botao e o
+controle de velocidade (0,8x a 1,5x, guardada no aparelho).
+
+- Antes de falar o texto e normalizado: "art. 165" vira "artigo 165", "§ 1º"
+  vira "paragrafo primeiro", "CTB" vira "Codigo de Transito Brasileiro" etc.
+  A funcao e pura (`window.TutoryOuvir.normalizar`) e `tests/test_ouvir.py` a
+  roda pelo `node`; sem `node` no PATH esses dois testes sao pulados.
+- Texto longo e falado frase a frase: o Chrome corta a fala comprida.
+- Navegador sem voz: os botoes somem (classe `sem-voz`, em `style.css`).
+- A qualidade da voz depende do aparelho. Se nao houver voz pt-BR instalada,
+  o navegador le com a que tiver.
+
+### 9. Mapa das provas (`/mapa`, menu Mais)
+
+Linha do tempo dos editais (o que passou fica apagado, o proximo destacado,
+com os dias que faltam), o minimo por materia de cada prova, como IDIB e
+Consulpam cobram, as seis trocas de palavra e os dois checklists. Os dados
+ficam em `app/dados/mapa_das_provas.yaml`, lido uma vez por
+`app/services/mapa.py`.
+
+O arquivo e gerado a partir do pacote da pagina de estudos, que nao entra no
+repositorio (tem links do Drive):
+
+```bash
+.venv/Scripts/python -m scripts.importar_mapa caminho/para/conteudo.json
+```
+
+O script so leva datas, bancas e o cabecalho das provas, e para se achar um
+link no que vai gravar. As frases de exemplo das seis trocas vem marcadas
+como nao conferidas com a lei, e a tela avisa.
+
 ## Editais disponiveis
 
 | Arquivo | Edital | Data da prova |
@@ -476,8 +514,42 @@ O que muda em relacao ao conteudo escrito aqui:
 - **pode dividir assunto** com o conteudo escrito aqui. Quando os dois existem, a meta abre o
   daqui; o de pacote fica no indice de Estudo, com o titulo proprio (`nome`);
 - os 11 assuntos de Jaguaribe (`pacote-j*`) tem **4 alternativas**; os demais, 5;
-- o `conteudo.json` nao esta no repositorio (traz links do Drive). Os simulados, as aulas e o
-  mapa das bancas do pacote ainda nao foram importados.
+- o `conteudo.json` nao esta no repositorio (traz links do Drive). Os tres simulados completos
+  do pacote viram `app/simulados/*.yaml` (secao abaixo).
+
+### Simulado completo (`/simulado`, `app/services/simulado.py`)
+
+A prova inteira feita dentro do app, com o relogio do edital. As tres provas do pacote moram
+em `app/simulados/<id>.yaml`, geradas pelo mesmo `scripts/importar_pacote.py`:
+
+| Arquivo | Prova | Questoes | Alternativas | Tempo | Para passar |
+|---|---|---|---|---|---|
+| `sim-t` | Itaitinga, agente de transito (IDIB) | 50 | 5 | 4h | 35 de 70 pontos e o minimo em cada materia |
+| `sim-g` | Itaitinga, guarda municipal (IDIB) | 50 | 5 | 4h | 35 de 70 pontos e o minimo em cada materia |
+| `sim-j` | Jaguaribe, agente de transito (Consulpam) | 40 | 4 | 3h | 50 de 100 pontos e pelo menos 1 acerto em cada grupo |
+
+- **Ordem fixa.** Diferente do mini-simulado, nada e sorteado nem embaralhado: questoes e
+  alternativas ficam na ordem da prova. A quebra de linha e o destaque do enunciado sao
+  mantidos (`**termo**` no arquivo vira negrito sublinhado na tela).
+- **Relogio do servidor.** Tempo usado = (agora - inicio) - pausas. Pausar para o relogio e
+  esconde a questao. Fechar o navegador nao para nada: a tentativa fica aberta e e retomada
+  em "Continuar a prova". Quando o tempo acaba, a prova e entregue sozinha, no proximo pedido
+  ou pelo aviso do navegador, com a hora em que o tempo acabou.
+- **Aprovacao.** Precisa do minimo de pontos no total **e** do minimo de acertos em cada
+  materia da regra. Em Jaguaribe a regra so tem dois grupos (gerais e especificos); a materia
+  original de cada questao fica em `area`.
+- **Gabarito comentado.** Alternativa certa, a marcada, comentario, dica, fonte, botao Ouvir e
+  link para o conteudo do assunto (`/estudo/pacote-<assunto>`). As questoes 17, 20, 27, 31 e
+  33 do `sim-j` levam o selo "sem segunda conferencia" (`conferido: false`).
+- **Caderno de erros.** Questao errada entra quando o assunto dela esta no plano ativo. Em
+  branco so entra quando voce mesmo entregou: prova entregue pelo relogio nao despeja no
+  caderno o que nem foi lido.
+- **Banco.** Tentativas em duas tabelas novas, `simulados_feitos` e `respostas_simulado`
+  (`app/models/simulado.py`). Nenhuma tabela existente ganhou coluna: a producao so recebe
+  `create_all`.
+
+A tela **Simulados** (`/simulados`) continua servindo para registrar prova feita fora do app;
+o resultado do simulado feito aqui ainda nao entra sozinho no painel de Desempenho.
 
 Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
 praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas

@@ -2,6 +2,7 @@
 {% block titulo %}{{ conteudo.rotulo|pt }} · Resumo · Tutory-Flow{% endblock %}
 {% block largura %}max-w-3xl{% endblock %}
 {% from "partials/icones.html" import icone %}
+{% from "partials/ouvir.html" import botao_ouvir, velocidade_ouvir %}
 
 {% block conteudo %}
 <p class="mb-2 text-xs text-slate-500"><a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a></p>
@@ -43,14 +44,25 @@
 </p>
 {% endif %}
 
+{# aulas do curso e anotacao do usuario: dado do banco, carregado a parte
+   para a tela do resumo nao depender dele #}
+<div hx-get="/apoio/{{ conteudo.chave }}" hx-trigger="load" hx-swap="innerHTML"></div>
+
 {# ---------- resumo: um cartao por bloco, a base de cada ponto ao lado ---------- #}
 <div id="resumo" class="scroll-mt-24 space-y-3">
+  {# a velocidade vale para todos os botoes Ouvir e fica guardada no aparelho #}
+  <div class="flex justify-end">{{ velocidade_ouvir() }}</div>
   {% for secao in conteudo.resumo %}
-  <section class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
-    <h2 class="flex items-center gap-2 font-semibold leading-snug">
-      <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">{{ loop.index }}</span>
-      {{ secao.titulo|pt }}
-    </h2>
+  <section id="resumo-{{ loop.index }}" class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+    {# no celular o botao fica na ponta da linha do titulo; titulo comprido
+       quebra embaixo dele sem empurrar a largura (min-w-0) #}
+    <div class="flex items-start justify-between gap-2">
+      <h2 class="flex min-w-0 items-center gap-2 font-semibold leading-snug">
+        <span data-ouvir-pular class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">{{ loop.index }}</span>
+        <span class="min-w-0">{{ secao.titulo|pt }}</span>
+      </h2>
+      {{ botao_ouvir('#resumo-' ~ loop.index) }}
+    </div>
     <ul class="mt-3 space-y-2.5">
       {% for ponto in secao.pontos %}
       <li class="flex gap-2.5 text-[15px] leading-relaxed">
