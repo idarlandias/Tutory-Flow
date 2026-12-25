@@ -779,7 +779,8 @@ conhece 9 das 18 tabelas: nao use para esta troca.
 
 ## Voltar a rodar local (plano de fuga)
 
-Se o Neon sair do ar ou a conta acabar:
+Se o banco da nuvem sair do ar ou a conta acabar (o backup leva todas as tabelas; copias
+feitas antes de 25/12/2026 por este script so tem 9 e perdem regras do plano, anotacoes e erros):
 
 1. restaure um backup do OneDrive para `data/tutory.db`
 2. comente `TUTORY_DATABASE_URL` no `.env`
