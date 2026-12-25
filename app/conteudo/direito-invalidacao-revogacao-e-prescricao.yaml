@@ -1,0 +1,253 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Citacoes conferidas contra o Planalto em 25/12/2026 (tests/fontes/direito-invalidacao-e-prescricao.txt).
+chave: direito-invalidacao-revogacao-e-prescricao
+assunto: Invalidacao, anulacao, revogacao e prescricao
+rotulo: Direito
+fonte:
+  nome: Lei 9.784/1999, LINDB, Decreto 20.910/1932 (Planalto) e Súmula 473 do STF
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9784.htm
+  conferido_em: '2026-12-25'
+aviso: A Lei 9.784/1999 é federal. Estado e Município podem ter lei própria de processo administrativo; confira
+  se o edital cita alguma.
+resumo:
+- titulo: Anular ou revogar
+  pontos:
+  - texto: 'Anulação (ou invalidação): o ato é ILEGAL. A Administração DEVE anular.'
+    base: Lei 9.784/1999, art. 53
+  - texto: 'Revogação: o ato é legal, mas deixou de ser conveniente ou oportuno. A Administração PODE revogar.'
+    base: Lei 9.784/1999, art. 53
+  - texto: 'Anulação volta no tempo (ex tunc): apaga os efeitos desde a origem. Revogação vale dali para a frente
+      (ex nunc): o que já aconteceu fica.'
+  - texto: 'Quem anula: a própria Administração, de ofício ou a pedido, e o Judiciário, se provocado. Quem revoga:
+      só a Administração. O juiz não revoga ato de outro Poder.'
+- titulo: Autotutela
+  pontos:
+  - texto: É o poder de a Administração rever os próprios atos sem precisar ir ao juiz. O Judiciário sempre pode
+      apreciar.
+    base: Súmula 473 do STF
+  - texto: Se a anulação vai tirar direito de alguém, antes é preciso dar contraditório e ampla defesa.
+  - texto: Anular, revogar, suspender ou convalidar exige motivação.
+    base: Lei 9.784/1999, art. 50, VIII
+  - texto: Quem invalida deve dizer expressamente as consequências jurídicas e administrativas.
+    base: LINDB, art. 21
+- titulo: O que não se revoga
+  pontos:
+  - texto: Ato vinculado, ato que já esgotou seus efeitos, ato que gerou direito adquirido e meros atos administrativos,
+      como certidão e atestado. Sem mérito para reavaliar, não há revogação.
+- titulo: Convalidação
+  pontos:
+  - texto: 'Corrige o defeito sanável e mantém o ato. Condições: não lesar o interesse público nem prejudicar terceiros.'
+    base: Lei 9.784/1999, art. 55
+  - texto: 'Em regra, são sanáveis os vícios de competência (se não for exclusiva) e de forma (se não for essencial).
+      Macete: FOCO, forma e competência. Efeito: ex tunc.'
+- titulo: Outras formas de extinção
+  pontos:
+  - texto: 'Cassação: o beneficiário deixou de cumprir as condições. Exemplo: perdeu o alvará por descumprir a regra
+      dele.'
+  - texto: 'Caducidade: uma lei nova tornou o ato incompatível.'
+  - texto: 'Contraposição: um ato novo, de efeito oposto, derruba o antigo. Exemplo: a exoneração derruba a nomeação.'
+- titulo: 'Prazos: os três são de cinco anos'
+  pontos:
+  - texto: 'Decadência: a Administração tem cinco anos para anular ato que favorece alguém, contados da prática
+      do ato. Com má-fé comprovada, esse prazo não protege o beneficiário.'
+    base: Lei 9.784/1999, art. 54
+  - texto: 'Prescrição contra a Fazenda: a dívida do poder público prescreve em cinco anos, contados do ato ou fato.'
+    base: Decreto 20.910/1932, art. 1º
+  - texto: 'Prescrição da punição pelo poder de polícia federal: cinco anos. Processo parado por mais de três anos
+      também prescreve.'
+    base: Lei 9.873/1999, art. 1º
+flashcards:
+- id: c01
+  frente: 'Ato ilegal: anula ou revoga?'
+  verso: Anula. É dever da Administração.
+  base: Lei 9.784/1999, art. 53
+- id: c02
+  frente: 'Ato legal, mas inconveniente: anula ou revoga?'
+  verso: Revoga. É faculdade da Administração.
+  base: Lei 9.784/1999, art. 53
+- id: c03
+  frente: 'Efeito da anulação: ex tunc ou ex nunc?'
+  verso: 'Ex tunc: retroage à origem do ato.'
+  base: Súmula 473 do STF
+- id: c04
+  frente: 'Efeito da revogação: ex tunc ou ex nunc?'
+  verso: 'Ex nunc: vale dali para a frente.'
+  base: Doutrina
+- id: c05
+  frente: O Judiciário pode revogar ato do Executivo?
+  verso: 'Não. Ele controla a legalidade: pode anular, se provocado.'
+  base: Súmula 473 do STF
+- id: c06
+  frente: Qual é o prazo para anular ato que favorece o destinatário de boa-fé?
+  verso: Cinco anos, contados da data em que foi praticado. É decadência.
+  base: Lei 9.784/1999, art. 54
+- id: c07
+  frente: E se os efeitos patrimoniais forem contínuos, como um pagamento mensal?
+  verso: Os cinco anos contam da percepção do primeiro pagamento.
+  base: Lei 9.784/1999, art. 54, § 1º
+- id: c08
+  frente: O que é convalidar?
+  verso: Corrigir o defeito sanável e manter o ato, sem lesão ao interesse público nem prejuízo a terceiros.
+  base: Lei 9.784/1999, art. 55
+- id: c09
+  frente: Quais vícios costumam ser sanáveis?
+  verso: Competência não exclusiva e forma não essencial (FOCO).
+  base: Doutrina
+- id: c10
+  frente: 'Cassação ou caducidade: o dono do alvará descumpriu as condições?'
+  verso: Cassação. Caducidade é quando uma lei nova torna o ato incompatível.
+  base: Doutrina
+- id: c11
+  frente: Em quanto tempo prescreve a dívida do Município com um particular?
+  verso: Cinco anos, contados do ato ou fato que a originou.
+  base: Decreto 20.910/1932, art. 1º
+- id: c12
+  frente: Que prazo tem a ação punitiva federal no poder de polícia? E se o processo parar?
+  verso: Cinco anos. Parado por mais de três anos, também prescreve.
+  base: Lei 9.873/1999, art. 1º
+questoes:
+- id: q01
+  enunciado: 'De acordo com a Lei 9.784/1999, a Administração, diante dos próprios atos:'
+  alternativas:
+  - pode anular os que têm vício de legalidade e deve revogar os inconvenientes ou inoportunos.
+  - deve anular tanto os ilegais quanto os inconvenientes.
+  - deve revogar os ilegais e pode anular os inoportunos.
+  - deve anular os que têm vício de legalidade e pode revogar os inconvenientes ou inoportunos.
+  correta: D
+  base: Lei 9.784/1999, art. 53
+  trecho: A Administração deve anular seus próprios atos, quando eivados de vício de legalidade, e pode revogá-los
+    por motivo de conveniência ou oportunidade
+  explicacao: 'Ilegal: deve anular. Legal, mas inconveniente: pode revogar. A banca troca o ''deve'' com o ''pode''.'
+- id: q02
+  enunciado: 'Uma autorização válida para feira em praça pública deixou de ser conveniente ao Município, que a desfez.
+    Não houve ilegalidade nem direito adquirido. O ato foi:'
+  alternativas:
+  - anulado, com efeitos retroativos.
+  - cassado, com efeitos retroativos.
+  - convalidado, com efeitos dali para a frente.
+  - revogado, com efeitos dali para a frente.
+  correta: D
+  base: Lei 9.784/1999, art. 53
+  trecho: pode revogá-los por motivo de conveniência ou oportunidade, respeitados os direitos adquiridos
+  explicacao: 'Sem ilegalidade, o caso é de conveniência: revogação, que não retroage (ex nunc).'
+- id: q03
+  enunciado: 'Conforme a Súmula 473 do STF, a administração pode anular os próprios atos ilegais porque deles:'
+  alternativas:
+  - decorrem direitos adquiridos.
+  - não cabe apreciação judicial.
+  - não se originam direitos.
+  - surgem efeitos apenas futuros.
+  correta: C
+  base: Súmula 473 do STF
+  trecho: quando eivados de vícios que os tornam ilegais, porque deles não se originam direitos
+  explicacao: Como o ato ilegal não gera direitos, a anulação alcança o ato desde a origem (ex tunc).
+- id: q04
+  enunciado: 'Um Município revogou uma permissão, e o interessado levou o caso à Justiça. Segundo a Súmula 473 do
+    STF, a apreciação judicial:'
+  alternativas:
+  - só é possível nos casos de anulação.
+  - é ressalvada em todos os casos, tanto de anulação quanto de revogação.
+  - só é possível depois de esgotados os recursos administrativos.
+  - é vedada, por se tratar de autotutela.
+  correta: B
+  base: Súmula 473 do STF
+  trecho: ressalvada, em todos os casos, a apreciação judicial
+  explicacao: A autotutela não afasta o Judiciário. O juiz não revoga pela Administração, mas pode verificar se
+    a revogação respeitou a lei.
+- id: q05
+  enunciado: 'Um servidor de boa-fé recebeu, por ato ilegal, uma vantagem única em março de 2020. Pela Lei 9.784/1999,
+    o direito de a Administração anular esse ato:'
+  alternativas:
+  - prescreve em três anos, contados da ciência da ilegalidade.
+  - decai em cinco anos, contados da data em que o ato foi praticado.
+  - decai em dez anos, contados da data em que o ato foi praticado.
+  - não se sujeita a prazo, porque o ato é ilegal.
+  correta: B
+  base: Lei 9.784/1999, art. 54
+  trecho: decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé
+  explicacao: 'Ato que favorece o destinatário de boa-fé tem prazo de decadência: cinco anos da prática do ato.'
+- id: q06
+  enunciado: 'Na Lei 9.784/1999, quando o ato ilegal gera efeitos patrimoniais contínuos, como uma gratificação
+    mensal, o prazo para anular é contado:'
+  alternativas:
+  - da percepção do último pagamento.
+  - da publicação da lei que criou a gratificação.
+  - da percepção do primeiro pagamento.
+  - da data em que a ilegalidade foi descoberta.
+  correta: C
+  base: Lei 9.784/1999, art. 54, § 1º
+  trecho: o prazo de decadência contar-se-á da percepção do primeiro pagamento
+  explicacao: 'A regra especial está no § 1º: conta do primeiro pagamento, e não do último nem da descoberta.'
+- id: q07
+  enunciado: 'O prazo de cinco anos para anular ato favorável ao destinatário, previsto na Lei 9.784/1999, não o
+    protege quando houver:'
+  alternativas:
+  - comprovada má-fé.
+  - ausência de recurso administrativo.
+  - mudança do chefe do órgão.
+  - mera dúvida sobre a legalidade.
+  correta: A
+  base: Lei 9.784/1999, art. 54
+  trecho: salvo comprovada má-fé
+  explicacao: A lei ressalva a má-fé, e ela precisa ser comprovada. Suspeita não basta.
+- id: q08
+  enunciado: 'Um ato foi assinado por autoridade incompetente, em matéria que não é de competência exclusiva. Não
+    há lesão ao interesse público nem prejuízo a terceiros. Pela Lei 9.784/1999, esse ato:'
+  alternativas:
+  - só poderá ser convalidado pelo Poder Judiciário.
+  - deverá ser revogado por inconveniência.
+  - é considerado inexistente e não admite correção.
+  - poderá ser convalidado pela própria Administração.
+  correta: D
+  base: Lei 9.784/1999, art. 55
+  trecho: os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração
+  explicacao: Vício de competência não exclusiva é, em regra, sanável. Cumpridas as condições do art. 55, cabe convalidar.
+- id: q09
+  enunciado: 'Segundo a Lei 9.784/1999, a decisão que convalida um ato administrativo:'
+  alternativas:
+  - deve ser motivada, assim como a que anula, revoga ou suspende.
+  - dispensa motivação, porque mantém o ato.
+  - deve ser motivada apenas se houver recurso.
+  - dispensa motivação, ao contrário da que anula.
+  correta: A
+  base: Lei 9.784/1999, art. 50, VIII
+  trecho: importem anulação, revogação, suspensão ou convalidação de ato administrativo
+  explicacao: 'O inciso VIII põe os quatro casos lado a lado: anulação, revogação, suspensão e convalidação.'
+- id: q10
+  enunciado: 'Uma empresa tem um crédito a receber de um Município. Pelo Decreto 20.910/1932, essa dívida do Município
+    prescreve em:'
+  alternativas:
+  - três anos, contados da data do pedido administrativo.
+  - dez anos, contados da data do ato ou fato que a originou.
+  - cinco anos, contados da data do ato ou fato que a originou.
+  - cinco anos, contados do fim do mandato do prefeito.
+  correta: C
+  base: Decreto 20.910/1932, art. 1º
+  trecho: prescrevem em cinco anos contados da data do ato ou fato do qual se originarem
+  explicacao: 'A regra vale para a Fazenda federal, estadual e municipal: cinco anos do ato ou fato.'
+- id: q11
+  enunciado: 'Conforme a LINDB, a decisão administrativa que decretar a invalidação de um contrato deverá:'
+  alternativas:
+  - indicar de modo expresso suas consequências jurídicas e administrativas.
+  - ser submetida à homologação do Poder Judiciário.
+  - produzir efeitos somente após cinco anos.
+  - basear-se apenas em princípios gerais, sem tratar dos efeitos.
+  correta: A
+  base: LINDB, art. 21
+  trecho: deverá indicar de modo expresso suas consequências jurídicas e administrativas
+  explicacao: Desde 2018, quem invalida precisa dizer o que acontece depois. A exigência vale nas esferas administrativa,
+    controladora e judicial.
+- id: q12
+  enunciado: 'Um órgão mudou sua interpretação geral sobre uma norma e quer invalidar situações já plenamente constituídas
+    sob a orientação antiga. Pela LINDB, isso é:'
+  alternativas:
+  - permitido, desde que haja motivação.
+  - vedado, pois devem ser consideradas as orientações gerais da época.
+  - permitido, desde que não tenham passado cinco anos.
+  - obrigatório, pois a nova interpretação sempre retroage.
+  correta: B
+  base: LINDB, art. 24
+  trecho: sendo vedado que, com base em mudança posterior de orientação geral, se declarem inválidas situações plenamente
+    constituídas
+  explicacao: 'É segurança jurídica: a mudança de entendimento vale para o futuro e não derruba o que já estava
+    constituído.'

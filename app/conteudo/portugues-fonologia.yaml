@@ -1,0 +1,208 @@
+# Conteudo de estudo. Formato em app/conteudo/_LEIAME.md.
+# Exemplos e questoes originais. A contagem de letras e fonemas e refeita em tests/test_conteudo.py.
+chave: portugues-fonologia
+assunto: 'Fonologia: fonemas, silabas e encontros'
+rotulo: Português
+fonte:
+  nome: Textos e questões originais, escritos para este app, com as regras da gramática normativa.
+  url: ''
+  conferido_em: '2026-12-25'
+aviso: 'A contagem de fonemas segue a análise mais usada em concurso: vogal nasal com M ou N (campo, onda) conta
+  como um fonema só.'
+resumo:
+- titulo: Letra não é som
+  pontos:
+  - texto: 'Fonema é o som que distingue palavras: Pato e Gato. Letra é o desenho desse som.'
+  - texto: 'O H no início não tem som: hora tem 4 letras e 3 fonemas.'
+  - texto: 'X com som de KS vale dois fonemas (é o dífono): táxi tem 4 letras e 5 fonemas.'
+- titulo: 'Dígrafo: duas letras, um som'
+  pontos:
+  - texto: 'Consonantais: ch, lh, nh, rr, ss, sc, sç, xc, xs, e também gu e qu quando o U não é pronunciado.'
+  - texto: 'Vocálicos: am, an, em, en, im, in, om, on, um, un, quando só deixam a vogal nasal: campo, onda.'
+  - texto: 'Se o U é pronunciado, não é dígrafo: água, tranquilo, linguiça.'
+- titulo: Encontro consonantal
+  pontos:
+  - texto: 'Duas consoantes juntas, e as duas têm som: PRato, aDVogado, riTMo.'
+  - texto: Dígrafo tem um som; encontro consonantal tem dois.
+- titulo: Encontros vocálicos
+  pontos:
+  - texto: 'Ditongo: vogal + semivogal na mesma sílaba: pai, água. Tritongo: semivogal + vogal + semivogal: Uruguai.'
+  - texto: 'Hiato: duas vogais em sílabas separadas: sa-ú-de, co-o-pe-rar.'
+  - texto: 'Decrescente: a vogal vem primeiro (pai). Crescente: a semivogal vem primeiro (sé-rie).'
+- titulo: Separação de sílabas e tonicidade
+  pontos:
+  - texto: 'Separam-se: rr, ss, sc, sç, xc e os hiatos: car-ro, nas-cer, ex-ce-to, sa-ú-de.'
+  - texto: 'Não se separam: ch, lh, nh, gu, qu, ditongos e tritongos: cha-ve, fi-lho, quei-jo.'
+  - texto: 'Tônica na última sílaba: oxítona. Na penúltima: paroxítona. Na antepenúltima: proparoxítona.'
+flashcards:
+- id: c01
+  frente: Qual é a diferença entre letra e fonema?
+  verso: Letra se escreve; fonema se ouve.
+  base: Fonema e letra
+- id: c02
+  frente: O que é dígrafo?
+  verso: Duas letras que representam um só som.
+  base: Dígrafo
+- id: c03
+  frente: 'Dígrafo ou encontro consonantal: ''chave'' e ''prato''?'
+  verso: CH em 'chave' é dígrafo. PR em 'prato' é encontro consonantal.
+  base: Dígrafo e encontro consonantal
+- id: c04
+  frente: Quantos fonemas tem 'hora'?
+  verso: Três. O H não tem som.
+  base: Letra sem som
+- id: c05
+  frente: Quantos fonemas tem 'táxi'?
+  verso: Cinco. O X vale KS.
+  base: Dífono
+- id: c06
+  frente: Há dígrafo em 'água'?
+  verso: Não. O U é pronunciado; há ditongo.
+  base: GU com U pronunciado
+- id: c07
+  frente: Há dígrafo em 'guerra'?
+  verso: 'Sim, dois: GU e RR.'
+  base: Dígrafo
+- id: c08
+  frente: O que é hiato?
+  verso: 'Duas vogais seguidas em sílabas diferentes: sa-ú-de.'
+  base: Encontros vocálicos
+- id: c09
+  frente: O que é tritongo?
+  verso: 'Semivogal, vogal e semivogal na mesma sílaba: U-ru-guai.'
+  base: Encontros vocálicos
+- id: c10
+  frente: Como se separa 'passeio'?
+  verso: Pas-sei-o. O SS se separa.
+  base: Separação silábica
+- id: c11
+  frente: Quais dígrafos nunca se separam?
+  verso: CH, LH, NH, GU e QU.
+  base: Separação silábica
+- id: c12
+  frente: Como se separa 'advogado'?
+  verso: Ad-vo-ga-do. O encontro DV fica em sílabas diferentes.
+  base: Separação silábica
+questoes:
+- id: q01
+  enunciado: Assinale a alternativa em que a palavra tem mais letras do que fonemas.
+  alternativas:
+  - chuva
+  - prato
+  - táxi
+  - livro
+  correta: A
+  base: 'Dígrafo: duas letras, um som'
+  explicacao: 'CH é dígrafo: 5 letras e 4 fonemas. ''Prato'' e ''livro'' têm números iguais, e ''táxi'' tem mais
+    fonemas, porque o X vale KS.'
+- id: q02
+  enunciado: 'A palavra ''guerra'' tem:'
+  alternativas:
+  - 6 letras e 6 fonemas.
+  - 6 letras e 5 fonemas.
+  - 6 letras e 4 fonemas.
+  - 5 letras e 4 fonemas.
+  correta: C
+  base: Contagem de fonemas
+  explicacao: GU vale um som e RR vale outro. São os fonemas G, E, R forte e A.
+- id: q03
+  enunciado: Assinale a palavra que tem mais fonemas do que letras.
+  alternativas:
+  - hoje
+  - fixo
+  - queda
+  - ninho
+  correta: B
+  base: X com som de KS (dífono)
+  explicacao: 'Em ''fixo'', o X vale KS: 4 letras e 5 fonemas. As outras têm H mudo ou dígrafo e, por isso, menos
+    fonemas.'
+- id: q04
+  enunciado: Em qual alternativa todas as palavras têm encontro consonantal?
+  alternativas:
+  - chave, prato, blusa
+  - ninho, carro, flor
+  - prato, blusa, advogado
+  - guerra, clima, osso
+  correta: C
+  base: 'Encontro consonantal: cada letra com seu som'
+  explicacao: PR, BL e DV têm dois sons cada. CH, NH, RR, GU e SS são dígrafos.
+- id: q05
+  enunciado: Assinale a palavra em que as letras 'gu' NÃO formam dígrafo.
+  alternativas:
+  - guitarra
+  - mangueira
+  - linguiça
+  - foguete
+  correta: C
+  base: GU com U pronunciado
+  explicacao: Em 'linguiça' o U é pronunciado. Nas outras três ele só serve para manter o som de G.
+- id: q06
+  enunciado: Em qual alternativa a separação silábica está correta em todas as palavras?
+  alternativas:
+  - na-scer, car-ro, ad-vo-ga-do
+  - nas-cer, car-ro, ad-vo-ga-do
+  - nas-cer, ca-rro, ad-vo-ga-do
+  - nas-cer, car-ro, a-dvo-ga-do
+  correta: B
+  base: Separação de SC, RR e DV
+  explicacao: SC e RR se separam, e no encontro DV cada consoante fica em uma sílaba.
+- id: q07
+  enunciado: Assinale a palavra que apresenta hiato.
+  alternativas:
+  - saúde
+  - água
+  - pai
+  - Uruguai
+  correta: A
+  base: 'Hiato: vogais em sílabas diferentes'
+  explicacao: 'Sa-ú-de: A e U ficam em sílabas separadas. ''Água'' e ''pai'' têm ditongo, e ''Uruguai'' tem tritongo.'
+- id: q08
+  enunciado: 'A palavra ''iguais'' apresenta:'
+  alternativas:
+  - tritongo.
+  - hiato.
+  - dígrafo.
+  - encontro consonantal.
+  correta: A
+  base: 'Tritongo: semivogal, vogal, semivogal'
+  explicacao: Em i-guais, U, A e I ficam na mesma sílaba. O U é pronunciado, então GU não é dígrafo.
+- id: q09
+  enunciado: 'Em ''campo'' e ''onda'', os grupos ''am'' e ''on'' representam:'
+  alternativas:
+  - encontros consonantais.
+  - ditongos crescentes.
+  - hiatos.
+  - dígrafos vocálicos.
+  correta: D
+  base: 'Dígrafo vocálico: vogal nasal'
+  explicacao: M e N não soam como consoantes; só deixam a vogal nasal. Duas letras, um som.
+- id: q10
+  enunciado: 'As palavras ''lâmpada'', ''motorista'' e ''capacitor'' são, nesta ordem:'
+  alternativas:
+  - paroxítona, proparoxítona e oxítona.
+  - proparoxítona, paroxítona e oxítona.
+  - proparoxítona, oxítona e paroxítona.
+  - oxítona, paroxítona e proparoxítona.
+  correta: B
+  base: Posição da sílaba tônica
+  explicacao: 'LÂM-pa-da: antepenúltima. Mo-to-RIS-ta: penúltima. Ca-pa-ci-TOR: última.'
+- id: q11
+  enunciado: 'Trocar o P de ''pato'' por G forma ''gato''. Isso mostra que o fonema:'
+  alternativas:
+  - é sempre igual a uma letra.
+  - tem sentido próprio, como o radical.
+  - só existe nas vogais.
+  - distingue uma palavra da outra.
+  correta: D
+  base: Conceito de fonema
+  explicacao: O fonema não tem sentido sozinho, mas trocar um deles muda a palavra.
+- id: q12
+  enunciado: Assinale a alternativa em que o ditongo é decrescente nas duas palavras.
+  alternativas:
+  - série, água
+  - história, quase
+  - pátria, glória
+  - pai, céu
+  correta: D
+  base: 'Ditongo decrescente: vogal + semivogal'
+  explicacao: 'Em ''pai'' e ''céu'' a vogal vem primeiro. Nas outras, a semivogal vem antes da vogal: ditongo crescente.'
