@@ -141,6 +141,32 @@
     </label>
   </fieldset>
 
+  <fieldset class="space-y-3 rounded-lg border border-slate-800 p-3">
+    <legend class="px-1 text-sm text-slate-400">Reta final (opcional)</legend>
+    <label class="flex items-start gap-2 text-sm">
+      <input type="checkbox" name="meia_teoria" value="true" class="mt-1 h-4 w-4 rounded bg-slate-800">
+      <span><strong>Meia teoria</strong> — metade do tempo de teoria em cada assunto. Entram mais
+        assuntos, cada um com menos leitura. O exercício continua inteiro.</span>
+    </label>
+    <div class="grid gap-3 sm:grid-cols-3">
+      <label class="block text-sm">
+        <span class="text-slate-400">Último dia do plano</span>
+        <input type="date" name="data_fim" class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
+      </label>
+      <label class="block text-sm">
+        <span class="text-slate-400">A partir de</span>
+        <input type="date" name="foco_desde" class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
+      </label>
+      <label class="block text-sm">
+        <span class="text-slate-400">só as provas (ex.: T+G)</span>
+        <input type="text" name="foco_siglas" maxlength="20" placeholder="T+G"
+               class="mt-1 w-full rounded bg-slate-800 px-3 py-2 text-slate-100">
+      </label>
+    </div>
+    <p class="text-xs text-slate-500">Sem o último dia, o plano vai até a data da prova do edital.
+      As letras são as que aparecem ao lado de cada assunto da trilha.</p>
+  </fieldset>
+
   {% if plano %}
   <label class="flex items-start gap-2 text-sm">
     <input type="checkbox" name="trazer_progresso" value="true" checked class="mt-1 h-4 w-4 rounded bg-slate-800">

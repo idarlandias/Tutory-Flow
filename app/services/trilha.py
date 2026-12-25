@@ -25,7 +25,7 @@ from sqlalchemy.orm import Session
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
 from app.services import concursos, estudo
 from app.services import conteudo as acervo
-from app.services.planner import eh_minimo, horizonte
+from app.services.planner import eh_minimo, fator_teoria, horizonte, minutos_de_teoria
 
 QUESTOES_PARA_DOMINAR = 10
 TAXA_PARA_DOMINAR = 0.80
@@ -123,7 +123,7 @@ def panorama(db: Session, plano: Plano, hoje: date | None = None) -> dict:
         total_min = 0
         for assunto in disciplina.assuntos:
             t = teoria.get(assunto.id, {"feito": 0, "total": 0, "proxima": None})
-            previsto = int(round(assunto.horas_teoria * 60))
+            previsto = minutos_de_teoria(assunto, fator_teoria(plano))
             # assunto que nao coube no plano nao tem meta: vale o que o
             # edital preve, senao ele sumiria da conta de "quanto falta"
             total = max(t["total"], previsto)

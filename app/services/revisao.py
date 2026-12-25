@@ -11,7 +11,7 @@ from datetime import date, timedelta
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models import Meta, Plano, StatusMeta, TipoMeta
+from app.models import Assunto, Meta, Plano, StatusMeta, TipoMeta
 from app.services.planner import (
     FRACAO_DA_REVISAO,
     INTERVALOS_PADRAO,  # sem registro de questoes ou 60-85%
@@ -19,6 +19,7 @@ from app.services.planner import (
     MINUTOS_MINIMO_REVISAO,
     REVISAO_COMPLETA,
     REVISAO_ENXUTA,
+    dia_aceita,
     gera_revisao,
     horizonte,
     minutos_da_revisao,
@@ -62,7 +63,7 @@ def minutos_ocupados(db: Session, plano_id: int, dia: date) -> int:
 
 
 def primeiro_dia_com_espaco(
-    db: Session, plano: Plano, alvo: date, minutos: int
+    db: Session, plano: Plano, alvo: date, minutos: int, assunto: Assunto | None = None
 ) -> date:
     """Procura a partir de `alvo` um dia que ainda comporte a revisao.
 
@@ -72,6 +73,8 @@ def primeiro_dia_com_espaco(
     capacidade = plano.capacidade
     for offset in range(JANELA_BUSCA_DIAS + 1):
         dia = alvo + timedelta(days=offset)
+        if not dia_aceita(plano, assunto, dia):
+            continue
         livre = capacidade[dia.weekday()] - minutos_ocupados(db, plano.id, dia)
         if livre >= minutos:
             return dia
@@ -116,9 +119,11 @@ def agendar_revisoes(db: Session, meta: Meta, hoje: date | None = None) -> list[
         alvo = hoje + timedelta(days=dias)
         if limite and alvo > limite:
             break
-        dia = primeiro_dia_com_espaco(db, plano, alvo, minutos)
+        dia = primeiro_dia_com_espaco(db, plano, alvo, minutos, meta.assunto)
         if limite and dia > limite:
             break
+        if not dia_aceita(plano, meta.assunto, dia):
+            continue  # dia de prova, ou reta final que nao e deste assunto
 
         revisao = Meta(
             plano_id=plano.id,

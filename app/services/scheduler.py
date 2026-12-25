@@ -13,15 +13,18 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from datetime import date, timedelta
+from functools import partial
 
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models import Meta, Plano, StatusMeta, TipoMeta
 from app.services.planner import (
+    dia_aceita,
     guardar_lugar_das_revisoes,
     horizonte,
     minutos_lei_seca,
+    proximo_da_fila,
     revisao_do_plano,
 )
 
@@ -34,6 +37,8 @@ class ResultadoReplanejamento:
     novo_fim: date | None
     # ultimo dia ocupado DEPOIS da prova, quando a fila nao cabeu no horizonte
     fim_excedente: date | None = None
+    # plano com ultimo dia escolhido: o que nao coube sai do plano
+    dispensadas: int = 0
 
 
 def metas_pendentes(db: Session, plano_id: int) -> list[Meta]:
@@ -89,9 +94,17 @@ def replanejar(
     dia = hoje
     ultimo_dia: date | None = None
     fim_excedente: date | None = None
-    indice = 0
+    dispensadas = 0
+    com_regras = plano.regras is not None
 
-    while indice < len(fila):
+    while fila:
+        if com_regras and dia > limite:
+            # Ultimo dia e ultimo dia: em vez de empilhar depois dele, a meta
+            # vira "pulada". Continua no historico, sem virar atraso.
+            for meta in fila:
+                meta.status = StatusMeta.PULADA
+            dispensadas = nao_couberam = len(fila)
+            break
         bruto = capacidade[dia.weekday()]
         disponivel = (
             (bruto - reserva if bruto > 0 else 0) - ocupacao.get(dia, 0) - guardado.get(dia, 0)
@@ -99,8 +112,11 @@ def replanejar(
         ordem = 0
         colocou = False
 
-        while indice < len(fila) and disponivel >= fila[indice].minutos:
-            meta = fila[indice]
+        while True:
+            i = proximo_da_fila(plano, [m.assunto for m in fila], dia)
+            if i is None or disponivel < fila[i].minutos:
+                break
+            meta = fila.pop(i)
             if meta.data != dia:
                 meta.data = dia
                 movidas += 1
@@ -108,7 +124,8 @@ def replanejar(
             disponivel -= meta.minutos
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
             guardar_lugar_das_revisoes(
-                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite
+                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite,
+                partial(dia_aceita, plano, meta.assunto),
             )
             if limite and dia > limite:
                 nao_couberam += 1
@@ -117,32 +134,31 @@ def replanejar(
                 ultimo_dia = dia
             colocou = True
             ordem += 1
-            indice += 1
 
         # Bloco maior que qualquer dia do plano: vai sozinho neste dia, mesmo
         # estourando a capacidade. Deixar no passado seria pior — o atraso
         # ficaria na tela sem nada que o usuario pudesse fazer.
-        if not colocou and indice < len(fila) and fila[indice].minutos > teto:
-            meta = fila[indice]
+        if not colocou and i is not None and fila[i].minutos > teto:
+            meta = fila.pop(i)
             if meta.data != dia:
                 meta.data = dia
                 movidas += 1
             meta.ordem = 0
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
             guardar_lugar_das_revisoes(
-                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite
+                guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite,
+                partial(dia_aceita, plano, meta.assunto),
             )
             if limite and dia > limite:
                 nao_couberam += 1
                 fim_excedente = dia
             else:
                 ultimo_dia = dia
-            indice += 1
 
         dia += timedelta(days=1)
 
     # A lei seca acompanha o plano ate a prova; depois dela nao faz sentido.
-    _reemitir_lei_seca(db, plano, hoje, ultimo_dia)
+    _reemitir_lei_seca(db, plano, hoje, limite if com_regras else ultimo_dia)
     db.flush()
 
     return ResultadoReplanejamento(
@@ -151,6 +167,7 @@ def replanejar(
         nao_couberam=nao_couberam,
         novo_fim=ultimo_dia,
         fim_excedente=fim_excedente,
+        dispensadas=dispensadas,
     )
 
 
