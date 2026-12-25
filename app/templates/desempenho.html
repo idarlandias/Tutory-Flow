@@ -22,6 +22,47 @@
   {% endfor %}
 </div>
 
+{# Simulados completos feitos no app. Tem quadro proprio porque a nota segue
+   a regra de cada prova (pontos e minimo por materia), nao a do plano. #}
+<section class="mb-6 rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+  <div class="mb-3 flex items-center justify-between gap-3">
+    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Simulados completos</h2>
+    <a href="/simulado" class="inline-flex min-h-10 items-center text-sm font-semibold text-sky-400 hover:underline">Fazer simulado</a>
+  </div>
+  {% if simulados %}
+  <ul class="space-y-3">
+    {% for s in simulados %}
+    <li class="rounded-lg border border-slate-800 p-3">
+      <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
+        <a href="/simulado/prova/{{ s.id }}" class="min-w-0 font-semibold hover:underline">{{ s.nome }}</a>
+        <span class="text-sm font-bold {{ 'text-emerald-400' if s.aprovado else 'text-amber-400' }}">
+          {{ 'passou' if s.aprovado else 'não passou' }}
+        </span>
+      </div>
+      <p class="mt-0.5 text-sm text-slate-300">
+        <span class="font-bold">{{ '%g' | format(s.pontos) | replace('.', ',') }}</span> de {{ '%g' | format(s.total_de_pontos) }} pontos
+        (mínimo {{ '%g' | format(s.minimo_total) }})
+        &middot; {{ s.acertos }} de {{ s.total }} acertos{% if s.em_branco %}, {{ s.em_branco }} em branco{% endif %}
+      </p>
+      <p class="text-xs text-slate-400">
+        {{ s.entregue_em[8:10] }}/{{ s.entregue_em[5:7] }}/{{ s.entregue_em[:4] }} &middot; {{ s.minutos_usados | hm }} de prova
+        {% if s.automatica %}&middot; entregue pelo relógio{% endif %}
+      </p>
+      <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">
+        {% for m in s.materias %}
+        <li class="{{ 'text-slate-300' if m.passou else 'font-semibold text-amber-400' }}">
+          {{ m.materia }}: {{ m.acertos }}/{{ m.questoes }}{% if not m.passou %} (mínimo {{ m.minimo }}){% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ul>
+  {% else %}
+  <p class="text-sm text-slate-400">Nenhum simulado completo entregue ainda.</p>
+  {% endif %}
+</section>
+
 <div class="mb-6 grid gap-4 lg:grid-cols-2">
   <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
     <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Minutos por dia (30d)</h2>

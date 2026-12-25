@@ -7,6 +7,7 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.routers.deps import plano_ativo, templates
+from app.services import simulado as provas
 from app.services import stats
 
 router = APIRouter(tags=["desempenho"])
@@ -27,6 +28,7 @@ def pagina(request: Request, db: Session = Depends(get_db)):
             "disciplinas": stats.por_disciplina(db, plano),
             "piores": stats.por_assunto(db, plano),
             "tipos": stats.por_tipo(db, plano),
+            "simulados": provas.historico(db),
         },
     )
 
@@ -42,4 +44,5 @@ def json_desempenho(db: Session = Depends(get_db)):
         "disciplinas": stats.por_disciplina(db, plano),
         "serie": stats.serie_diaria(db, plano),
         "tipos": stats.por_tipo(db, plano),
+        "simulados": provas.historico(db),
     }
