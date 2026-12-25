@@ -49,6 +49,14 @@ def test_datas_batem_com_o_corte_de_cada_lista():
     assert all(date.fromisoformat(x) <= corte for x in d["anteriores"].values())
 
 
+def test_norma_posterior_a_jaguaribe_ja_valia_no_edital_de_itaitinga():
+    """O aviso manda estudar o texto novo para Itaitinga: so vale se for assim."""
+    provas = vigencia.provas()
+    assert all(p.regra for p in provas.values())
+    corte = date.fromisoformat(provas["itaitinga"].edital)
+    assert all(date.fromisoformat(x) <= corte for x in vigencia.dados()["posteriores"].values())
+
+
 def test_toda_norma_de_2026_citada_tem_data_conferida():
     d = vigencia.dados()
     datadas = {*d["posteriores"], *d["anteriores"], *d["futuras"]}
