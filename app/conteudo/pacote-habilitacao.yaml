@@ -1,0 +1,290 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-habilitacao
+origem: pacote
+nome: Habilitação (CTB, arts. 140 a 160)
+assunto: 'Habilitacao: categorias, CNH e processo (art. 140-160)'
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'Aqui a banca troca número: idade, tempo de categoria, prazo do exame e lugares do veículo. Decore a
+      tabela das categorias primeiro.'
+- titulo: Quem pode se habilitar
+  pontos:
+  - texto: 'Três requisitos: ser penalmente imputável, saber ler e escrever e ter identidade ou documento equivalente.'
+    base: art. 140
+  - texto: 'Exames, nesta ordem: aptidão física e mental, prova escrita de legislação, noções de primeiros socorros
+      e direção veicular na via pública.'
+    base: art. 147
+  - texto: 'Avaliação psicológica: na primeira habilitação. Quem exerce atividade remunerada ao veículo a repete
+      nas renovações.'
+    base: art. 147, § 3º
+  - texto: Quem é aprovado recebe a Permissão para Dirigir, com validade de 1 ano.
+    base: art. 148, § 2º
+  - texto: A CNH vem ao fim desse ano, se não houve infração grave ou gravíssima nem reincidência em média. Se houve,
+      o candidato reinicia todo o processo.
+    base: art. 148, §§ 3º e 4º
+  - texto: Autorizar a condução de veículo de propulsão humana ou tração animal cabe aos Municípios.
+    base: art. 141, § 1º
+- titulo: Prazos e exames
+  pontos:
+  - texto: 'Exame de aptidão física e mental: a cada 10 anos para menores de 50; 5 anos dos 50 até antes dos 70;
+      3 anos a partir dos 70.'
+    base: art. 147, § 2º
+  - texto: O perito pode propor prazo menor quando há indício de doença ou deficiência.
+    base: art. 147, § 4º
+  - texto: 'Toxicológico: resultado negativo para obter e renovar as categorias C, D e E. Quem tem menos de 70 anos
+      repete a cada 2 anos e 6 meses.'
+    base: art. 148-A, caput e § 2º
+  - texto: Desde a Lei 15.153/2025, o texto também exige o toxicológico na primeira habilitação das categorias A
+      e B.
+    base: art. 148-A, § 10
+- titulo: O documento
+  pontos:
+  - texto: A CNH pode ser física ou digital, à escolha do condutor. Tem fé pública e vale como identidade em todo
+      o país.
+    base: art. 159, redação da Lei 15.428/2026
+  - texto: O porte é obrigatório, mas é dispensado quando a fiscalização consegue consultar o sistema.
+    base: art. 159, §§ 1º e 1º-A
+  - texto: O exame de direção é feito perante comissão de 3 membros.
+    base: art. 152
+  - texto: O condenado por delito de trânsito passa por novos exames para voltar a dirigir.
+    base: art. 160
+- titulo: Casos que fogem da regra
+  pontos:
+  - texto: Trator de roda e equipamento agrícola também podem ser conduzidos com categoria B. Trator de esteira
+      e máquinas de obra pedem C, D ou E.
+    base: art. 144
+  - texto: Categoria B conduz motor-casa de até 6.000 kg.
+    base: art. 143, § 2º
+  - texto: 'Novidade de 2026: a categoria B também conduz veículo elétrico ou híbrido, de tração predominantemente
+      elétrica, de até 4.250 kg.'
+    base: art. 143, § 2º-A
+  - texto: Ambulância exige treinamento especializado e reciclagem a cada 5 anos.
+    base: art. 145-A
+- titulo: Categorias
+  pontos:
+  - texto: 'A — O que conduz: Motorizado de 2 ou 3 rodas, com ou sem carro lateral; Para chegar nela: Primeira habilitação'
+  - texto: 'B — O que conduz: Até 3.500 kg de peso bruto total e até 8 lugares, fora o motorista; Para chegar nela:
+      Primeira habilitação'
+  - texto: 'C — O que conduz: O da B e carga acima de 3.500 kg; Para chegar nela: 1 ano na B'
+  - texto: 'D — O que conduz: O da B e da C e passageiros acima de 8 lugares, fora o motorista; Para chegar nela:
+      21 anos e 2 anos na B ou 1 ano na C'
+  - texto: 'E — O que conduz: Combinação com unidade acoplada de 6.000 kg ou mais, ou acima de 8 lugares; Para chegar
+      nela: 21 anos e 1 ano na C'
+  - texto: Para C, D e E, o condutor não pode ter cometido mais de uma infração gravíssima nos últimos 12 meses.
+      D e E também exigem curso especializado.
+    base: arts. 143 e 145
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Mais de uma gravíssima. O texto antigo falava em nenhuma grave ou gravíssima e nenhuma reincidência em
+      média. A regra mudou, em 2020 para D e E e em 2022 para C.
+    base: arts. 143, § 1º, e 145, III
+  - texto: Fora o motorista. São 8 lugares sem contar o motorista.
+    base: art. 143, II
+  - texto: Permissão e média. Uma infração média só não impede a CNH. A reincidência impede.
+    base: art. 148, § 3º
+flashcards:
+- id: c01
+  frente: Quais os três requisitos para se habilitar?
+  verso: Ser penalmente imputável, saber ler e escrever e ter identidade ou equivalente.
+  base: CTB, art. 140
+- id: c02
+  frente: Validade do exame de aptidão física e mental por idade?
+  verso: 10 anos até antes dos 50, 5 anos dos 50 até antes dos 70 e 3 anos a partir dos 70.
+  base: CTB, art. 147, § 2º
+- id: c03
+  frente: 'Categoria B: peso e lugares?'
+  verso: Até 3.500 kg de peso bruto total e até 8 lugares, fora o motorista.
+  base: CTB, art. 143, II
+- id: c04
+  frente: O que é preciso para chegar à categoria C?
+  verso: 1 ano na B e no máximo uma gravíssima nos últimos 12 meses.
+  base: CTB, art. 143, § 1º
+- id: c05
+  frente: O que é preciso para chegar à categoria D?
+  verso: Mais de 21 anos e 2 anos na B ou 1 ano na C, além do curso.
+  base: CTB, art. 145
+- id: c06
+  frente: O que é preciso para chegar à categoria E?
+  verso: Mais de 21 anos e 1 ano na C, além do curso.
+  base: CTB, art. 145, II, b
+- id: c07
+  frente: O que impede a Permissão de virar CNH?
+  verso: Infração grave ou gravíssima, ou reincidência em média, dentro de 1 ano.
+  base: CTB, art. 148, § 3º
+- id: c08
+  frente: De quanto em quanto tempo o condutor C, D ou E com menos de 70 anos repete o toxicológico?
+  verso: A cada 2 anos e 6 meses.
+  base: CTB, art. 148-A, § 2º
+- id: c09
+  frente: Quando o porte da habilitação é dispensado?
+  verso: Quando a fiscalização consegue consultar o sistema e ver que o condutor é habilitado.
+  base: CTB, art. 159, § 1º-A
+- id: c10
+  frente: Quem autoriza a conduzir carroça e bicicleta?
+  verso: O Município.
+  base: CTB, art. 141, § 1º
+- id: c11
+  frente: Quem pode conduzir trator de roda em via pública?
+  verso: Quem tem categoria B, C, D ou E.
+  base: CTB, art. 144
+- id: c12
+  frente: Quantos acompanhantes podem ir no veículo de aprendizagem, além do instrutor?
+  verso: Um.
+  base: CTB, art. 158, § 1º
+- id: d01
+  frente: Quantas gravíssimas em 12 meses impedem chegar às categorias D e E?
+  verso: Mais de uma. Com apenas uma ainda é possível.
+  base: CTB, art. 145, III
+- id: d02
+  frente: O que a categoria A permite conduzir?
+  verso: Veículo motorizado de 2 ou 3 rodas, com ou sem carro lateral.
+  base: CTB, art. 143, I
+- id: d03
+  frente: 'Categoria E: a partir de que peso da unidade acoplada?'
+  verso: 6.000 kg ou mais de peso bruto total, ou lotação acima de 8 lugares.
+  base: CTB, art. 143, V
+- id: d04
+  frente: 'Motor-casa na categoria B: até que peso?'
+  verso: 6.000 kg.
+  base: CTB, art. 143, § 2º
+questoes:
+- id: q01
+  enunciado: 'Para habilitar-se na categoria D, além de ser maior de 21 anos, o candidato deverá estar habilitado,
+    no mínimo, há:'
+  alternativas:
+  - dois anos na categoria B ou um ano na categoria C.
+  - um ano na categoria B ou dois anos na categoria C.
+  - dois anos na categoria B e um ano na categoria C.
+  - um ano na categoria C, apenas.
+  - três anos na categoria B ou dois anos na categoria C.
+  correta: A
+  base: CTB, art. 145, II, a
+  explicacao: 'São dois caminhos: 2 anos na B ou 1 ano na C. Um ano só na C é a exigência da categoria E. Dica:
+    Repare no "ou" e no "e". A banca muda só essa palavra.'
+- id: q02
+  enunciado: 'Um condutor com 50 anos completos, sem indício de doença ou deficiência, deve renovar o exame de aptidão
+    física e mental a cada:'
+  alternativas:
+  - 2 anos.
+  - 5 anos.
+  - 4 anos.
+  - 3 anos.
+  - 10 anos.
+  correta: B
+  base: CTB, art. 147, § 2º, II
+  explicacao: 'Aos 50 anos completos já vale o prazo de 5 anos. Os 10 anos são só para quem tem idade inferior a
+    50, e os 3 anos começam aos 70. Dica: Idade no limite é armadilha. "Inferior a 50" não inclui quem já fez 50.'
+- id: q03
+  enunciado: 'Ao término de um ano, a CNH será conferida ao portador da Permissão para Dirigir desde que ele não
+    tenha cometido infração de natureza:'
+  alternativas:
+  - média, grave ou gravíssima.
+  - gravíssima, nem seja reincidente em infração grave.
+  - grave ou gravíssima, nem seja reincidente em infração média.
+  - grave ou gravíssima, nem seja reincidente em infração leve.
+  - leve, média, grave ou gravíssima.
+  correta: C
+  base: CTB, art. 148, § 3º
+  explicacao: 'Uma infração média isolada não impede a CNH. A reincidência em média impede, assim como qualquer
+    grave ou gravíssima. Dica: Teste cada alternativa com um caso: uma única infração média. Ela elimina duas opções
+    na hora.'
+- id: q04
+  enunciado: 'Pela regra geral do CTB, a categoria B habilita a conduzir veículo motorizado, não abrangido pela
+    categoria A, cujo peso bruto total não exceda a:'
+  alternativas:
+  - 3.500 kg e cuja lotação não exceda a 8 lugares, incluído o do motorista.
+  - 3.500 kg e cuja lotação não exceda a 9 lugares, excluído o do motorista.
+  - 6.000 kg e cuja lotação não exceda a 8 lugares, excluído o do motorista.
+  - 3.500 kg e cuja lotação não exceda a 8 lugares, excluído o do motorista.
+  - 6.000 kg e cuja lotação não exceda a 9 lugares, incluído o do motorista.
+  correta: D
+  base: CTB, art. 143, II
+  explicacao: 'São 3.500 kg e 8 lugares sem contar o motorista. Os 6.000 kg aparecem na exceção do motor-casa e
+    na categoria E. Dica: O número 8 está em três alternativas. O que decide é incluído ou excluído.'
+- id: q05
+  enunciado: 'Segundo o art. 140 do CTB, é requisito para a habilitação de condutor de veículo automotor:'
+  alternativas:
+  - ter concluído o ensino fundamental.
+  - ter 21 anos completos.
+  - possuir título de eleitor.
+  - residir há pelo menos um ano no Município.
+  - ser penalmente imputável.
+  correta: E
+  base: CTB, art. 140, I a III
+  explicacao: 'A lista tem três itens: ser penalmente imputável, saber ler e escrever e possuir identidade ou equivalente.
+    Não há escolaridade mínima. Dica: Saber ler e escrever não é o mesmo que ter diploma. A isca usa essa confusão.'
+- id: q06
+  enunciado: 'De acordo com o CTB, a autorização para conduzir veículos de propulsão humana e de tração animal ficará
+    a cargo:'
+  alternativas:
+  - dos Municípios.
+  - da Polícia Rodoviária Federal.
+  - do órgão máximo executivo de trânsito da União.
+  - dos Estados.
+  - do Contran.
+  correta: A
+  base: CTB, art. 141, § 1º
+  explicacao: 'Bicicleta e carroça são assunto local. O Município autoriza, registra e licencia, como mostra também
+    o art. 24, XVII e XVIII. Dica: Quanto mais simples o veículo, mais perto está quem cuida dele: pense no Município.'
+- id: q07
+  enunciado: 'Além do exame exigido na obtenção e na renovação da CNH, o condutor das categorias C, D e E com idade
+    inferior a 70 anos será submetido a novo exame toxicológico a cada:'
+  alternativas:
+  - 1 ano.
+  - 2 anos e 6 meses.
+  - 2 anos.
+  - 3 anos.
+  - 5 anos.
+  correta: B
+  base: CTB, art. 148-A, § 2º
+  explicacao: 'O prazo é de 2 anos e 6 meses, contados da obtenção ou da renovação da CNH. Dica: É o único prazo
+    quebrado do assunto. Ligue o número estranho ao exame toxicológico.'
+- id: q08
+  enunciado: 'O porte do documento de habilitação será dispensado quando, no momento da fiscalização:'
+  alternativas:
+  - o condutor apresentar cópia da CNH autenticada em cartório há menos de 30 dias.
+  - o condutor apresentar outro documento oficial de identidade, com foto e número do CPF.
+  - for possível ter acesso ao sistema informatizado para verificar se o condutor está habilitado.
+  - o condutor estiver dirigindo no Município em que a sua CNH foi emitida.
+  - o veículo estiver com o licenciamento em dia.
+  correta: C
+  base: CTB, art. 159, §§ 1º-A e 5º
+  explicacao: 'O que dispensa o porte é a consulta ao sistema na hora da fiscalização. Cópia não serve: o documento
+    só vale no original. Dica: Procure a condição que depende do agente, não a que depende do condutor.'
+- id: q09
+  enunciado: 'Para habilitar-se na categoria C, o condutor deverá estar habilitado, no mínimo, há um ano na categoria
+    B e:'
+  alternativas:
+  - não ter cometido mais de uma infração gravíssima nos últimos 24 meses.
+  - não ter cometido nenhuma infração grave ou gravíssima nos últimos 12 meses.
+  - não ter cometido mais de uma infração grave nos últimos 12 meses.
+  - não ter cometido mais de uma infração gravíssima nos últimos 12 meses.
+  - ser maior de 21 anos.
+  correta: D
+  base: CTB, art. 143, § 1º
+  explicacao: 'Uma gravíssima em 12 meses ainda permite. Duas, não. A idade de 21 anos só é exigida para D, E e
+    transportes especiais. Dica: A alternativa "nenhuma grave ou gravíssima" reproduz a regra antiga. Estude pelo
+    texto atual.'
+- id: q10
+  enunciado: 'O trator de roda pode ser conduzido em via pública por condutor habilitado nas categorias C, D ou
+    E e também por condutor habilitado na categoria:'
+  alternativas:
+  - A.
+  - nenhuma outra.
+  - A ou B, indistintamente.
+  - ACC.
+  - B.
+  correta: E
+  base: CTB, art. 144, parágrafo único
+  explicacao: 'A categoria B conduz o trator de roda e os equipamentos para trabalhos agrícolas. Trator de esteira
+    e máquinas de terraplenagem continuam com C, D e E. Dica: O parágrafo único costuma trazer a exceção. Quando
+    a questão diz "também", ela está lá.'

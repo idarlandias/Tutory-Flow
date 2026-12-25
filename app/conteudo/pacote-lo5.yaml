@@ -1,0 +1,261 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-lo5
+origem: pacote
+nome: Contagem e probabilidade
+assunto: 'Contagem: principios, arranjos, combinacoes e permutacoes'
+tambem:
+- Nocoes de probabilidade
+rotulo: Lógica
+fonte:
+  nome: OBMEP, apostila Métodos de Contagem e Probabilidade, de Paulo Cezar Pinto Carvalho; UFPA, livro aberto Análise
+    Combinatória e Probabilidade, de Nazaré Bezerra
+  url: https://www.obmep.org.br/docs/apostila2.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'Antes de qualquer fórmula, responda: a ordem importa? Pode repetir? É "e" ou é "ou"? Quem erra aqui
+      quase sempre pulou uma dessas perguntas.'
+- titulo: Princípios de contagem
+  pontos:
+  - texto: 'Multiplicativo (e): se a escolha tem etapas seguidas, multiplique as opções de cada etapa.'
+  - texto: 'Aditivo (ou): se a escolha é entre grupos sem nada em comum, some as opções.'
+  - texto: Comece pela etapa com restrição. Se o número deve ser par, preencha primeiro o último algarismo.
+  - texto: 'Exemplo: com 4 camisas e 3 calças há 4 × 3 = 12 conjuntos. Para escolher uma só peça, há 4 + 3 = 7 opções.'
+- titulo: Permutação, arranjo e combinação
+  pontos:
+  - texto: 'Permutação: todos entram e a ordem importa. São n! modos. Lembre: 5! = 5 × 4 × 3 × 2 × 1 = 120.'
+  - texto: 'Com repetição: divida n! pelo fatorial de cada quantidade repetida.'
+  - texto: 'Arranjo: só alguns entram e a ordem importa. Faça casinhas: 10 × 9 × 8.'
+  - texto: 'Combinação: só alguns entram e a ordem não importa. Faça as casinhas e divida pelo fatorial do número
+      de escolhidos.'
+  - texto: 'Teste da troca: troque duas pessoas de lugar. Mudou o resultado? É arranjo. Ficou igual? É combinação.'
+  - texto: 'Exemplo: com 6 pessoas, presidente e vice: 6 × 5 = 30. Uma dupla sem cargos: 30 ÷ 2 = 15.'
+- titulo: Pelo menos um
+  pontos:
+  - texto: 'Atalho: calcule o total e tire os casos em que não aparece nenhum.'
+  - texto: 'Exemplo: 4 homens e 3 mulheres, dupla com pelo menos uma mulher: 21 duplas no total menos 6 só de homens
+      dá 15.'
+- titulo: Probabilidade
+  pontos:
+  - texto: Probabilidade é o número de casos favoráveis dividido pelo total, quando todos os casos têm a mesma chance.
+      Fica sempre entre 0 e 1.
+  - texto: 'União (ou): P(A) + P(B) - P(A e B). Só não desconta quando os dois eventos não podem ocorrer juntos.'
+  - texto: 'Complementar: a chance de não ocorrer é 1 menos a chance de ocorrer.'
+  - texto: 'Condicional ("sabendo que"): o total muda. Divida só pelos casos que cumprem a condição.'
+  - texto: 'Independentes: um não altera a chance do outro. Então P(A e B) = P(A) × P(B). Sem reposição não há independência:
+      a segunda fração muda.'
+  - texto: 'Exemplo: em um dado, par ou maior que 4: {2, 4, 6} e {5, 6}. São 3 + 2 - 1 = 4 casos. Probabilidade
+      4/6 = 2/3.'
+- titulo: Qual conta usar
+  pontos:
+  - texto: 'Fila com 5 pessoas — A ordem importa?: Sim, e todas entram; Conta: 5! = 120'
+  - texto: 'Letras de uma palavra com letra repetida — A ordem importa?: Sim, e há iguais; Conta: n! ÷ fatorial
+      das repetidas'
+  - texto: 'Pódio de 3 entre 10 — A ordem importa?: Sim; Conta: 10 × 9 × 8 = 720'
+  - texto: 'Comissão de 3 entre 10 — A ordem importa?: Não; Conta: 720 ÷ 3! = 120'
+  - texto: 'Senha de 4 algarismos que podem repetir — A ordem importa?: Sim; Conta: 10 × 10 × 10 × 10 = 10.000'
+- titulo: Palavras que indicam a conta
+  pontos:
+  - texto: '"e", etapas seguidas — O que fazer: Multiplicar'
+  - texto: '"ou" — O que fazer: Somar e descontar o que é comum'
+  - texto: '"pelo menos um" — O que fazer: Total menos nenhum, ou 1 menos a chance de nenhum'
+  - texto: '"sabendo que", "dado que" — O que fazer: Trocar o total pelo grupo informado'
+  - texto: '"sem reposição" — O que fazer: Diminuir o total na segunda retirada'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 'Arranjo e combinação. Cargo, posição e senha: a ordem importa. Comissão, equipe e dupla sem função:
+      não importa.'
+  - texto: Esquecer a divisão. Na combinação de 3, dividir por 3! = 6. Sem isso, cada equipe é contada 6 vezes.
+  - texto: União sem desconto. O caso que está nos dois eventos foi contado duas vezes.
+  - texto: Total errado na condicional. "Sabendo que é irregular" muda o denominador para o número de irregulares.
+  - texto: Com e sem reposição. Sem reposição, diminuem o total e, se saiu um favorável, também os favoráveis.
+flashcards:
+- id: c01
+  frente: Quando multiplicar as opções?
+  verso: Quando a escolha tem etapas seguidas, uma e outra.
+  base: Princípio multiplicativo
+- id: c02
+  frente: Quando somar as opções?
+  verso: Quando se escolhe um grupo ou outro, sem casos em comum.
+  base: Princípio aditivo
+- id: c03
+  frente: Quanto vale 6!?
+  verso: '720.'
+  base: 6 × 5 × 4 × 3 × 2 × 1
+- id: c04
+  frente: Quanto vale 0!?
+  verso: '1.'
+  base: Convenção que mantém as fórmulas certas
+- id: c05
+  frente: 'Arranjo ou combinação: escolher chefe e subchefe?'
+  verso: Arranjo.
+  base: Trocar as pessoas muda o resultado
+- id: c06
+  frente: 'Arranjo ou combinação: escolher uma dupla de patrulha sem funções?'
+  verso: Combinação.
+  base: Trocar as pessoas não muda a dupla
+- id: c07
+  frente: Quantas duplas dá para formar com 8 pessoas?
+  verso: '28.'
+  base: 8 × 7 ÷ 2
+- id: c08
+  frente: Quantos anagramas tem a palavra ANA?
+  verso: '3.'
+  base: '3! ÷ 2! = 3: ANA, AAN e NAA'
+- id: c09
+  frente: Quanto é P(A ou B)?
+  verso: P(A) + P(B) - P(A e B).
+  base: Desconta o que foi contado duas vezes
+- id: c10
+  frente: Quanto é P(A sabendo B)?
+  verso: P(A e B) ÷ P(B).
+  base: O total passa a ser B
+- id: c11
+  frente: Quando A e B são independentes?
+  verso: Quando P(A e B) = P(A) × P(B).
+  base: Um não muda a chance do outro
+- id: c12
+  frente: Chance de sair pelo menos uma cara em 3 lançamentos de moeda equilibrada?
+  verso: 7/8.
+  base: 1 - (1/2)³ = 1 - 1/8
+- id: c13
+  frente: Duas cartas sem reposição são eventos independentes?
+  verso: Não. A primeira retirada muda a chance da segunda.
+  base: O total cai de n para n - 1
+questoes:
+- id: q01
+  enunciado: Um código tem duas letras diferentes, escolhidas entre 26, seguidas de três algarismos que podem se
+    repetir. A ordem importa. Quantos códigos existem?
+  alternativas:
+  - '650.000'
+  - '468.000'
+  - '325.000'
+  - '676.000'
+  - '486.720'
+  correta: A
+  base: 26 × 25 × 10 × 10 × 10 = 650.000
+  explicacao: 'As letras não podem se repetir: 26 × 25. Os algarismos podem: 10 × 10 × 10. Permitir letra repetida
+    dá 676.000, e proibir algarismo repetido dá 468.000. Dica: Leia a regra de repetição de cada parte. Ela pode
+    ser diferente para letras e números.'
+- id: q02
+  enunciado: 'Para ir ao trabalho, um servidor usa um único transporte: uma das 4 linhas de ônibus, uma das 3 linhas
+    de van ou um dos 2 aplicativos. De quantos modos ele pode escolher o transporte?'
+  alternativas:
+  - '24'
+  - '9'
+  - '14'
+  - '10'
+  - '12'
+  correta: B
+  base: 4 + 3 + 2 = 9
+  explicacao: 'Ele escolhe um só, de um grupo ou de outro. As opções se somam. Multiplicar daria 24, que serviria
+    para usar os três em seguida. Dica: "Um ou outro" soma. "Um e depois outro" multiplica.'
+- id: q03
+  enunciado: 'De um grupo de 10 agentes, será formada uma equipe de 3 para uma operação, sem distinção de função.
+    O número de equipes possíveis é:'
+  alternativas:
+  - '720'
+  - '1.000'
+  - '120'
+  - '240'
+  - '30'
+  correta: C
+  base: (10 × 9 × 8) ÷ (3 × 2 × 1) = 720 ÷ 6 = 120
+  explicacao: 'Sem função, a ordem não importa. As casinhas dão 10 × 9 × 8 = 720, e cada equipe aparece 6 vezes.
+    Falta dividir por 3!. Dica: "Sem distinção de função" é o aviso de combinação.'
+- id: q04
+  enunciado: 'Entre 8 servidores serão escolhidos um chefe, um subchefe e um secretário, pessoas diferentes. O número
+    de escolhas possíveis é:'
+  alternativas:
+  - '24'
+  - '56'
+  - '512'
+  - '336'
+  - '168'
+  correta: D
+  base: 8 × 7 × 6 = 336
+  explicacao: 'Os cargos são diferentes, então a ordem importa e não se divide por 3!. Dividir levaria a 56, que
+    é o número de trios sem cargo. Dica: Trocar o chefe com o secretário muda o resultado? Muda. Então é arranjo.'
+- id: q05
+  enunciado: Quantos anagramas tem a palavra PARADA?
+  alternativas:
+  - '720'
+  - '360'
+  - '60'
+  - '240'
+  - '120'
+  correta: E
+  base: 6! ÷ 3! = 720 ÷ 6 = 120
+  explicacao: 'São 6 letras, e a vogal A aparece 3 vezes. Trocar um A por outro não cria palavra nova, por isso
+    se divide por 3!. Dividir só por 3 dá 240. Dica: Conte as letras repetidas antes de calcular. Divida pelo fatorial,
+    não pelo número.'
+- id: q06
+  enunciado: Com 5 homens e 4 mulheres, quantas comissões de 3 pessoas têm pelo menos uma mulher?
+  alternativas:
+  - '74'
+  - '84'
+  - '40'
+  - '112'
+  - '10'
+  correta: A
+  base: C(9, 3) - C(5, 3) = 84 - 10 = 74
+  explicacao: 'São 84 comissões no total e 10 só com homens. Fixar uma mulher e escolher 2 entre os 8 restantes
+    dá 112, porque conta várias vezes a comissão com mais de uma mulher. Dica: "Pelo menos um" pede o atalho: total
+    menos nenhum.'
+- id: q07
+  enunciado: 'Uma ficha é sorteada entre fichas numeradas de 1 a 30. A probabilidade de o número ser múltiplo de
+    3 ou de 5 é:'
+  alternativas:
+  - 8/15
+  - 7/15
+  - 1/15
+  - 1/3
+  - 1/5
+  correta: B
+  base: (10 + 6 - 2) ÷ 30 = 14/30 = 7/15
+  explicacao: 'Há 10 múltiplos de 3 e 6 de 5, mas 15 e 30 estão nos dois grupos. Sem descontar esses dois, a conta
+    daria 16/30 = 8/15. Dica: No "ou", pergunte: algum número está nos dois grupos? Se está, desconte.'
+- id: q08
+  enunciado: 'Em uma fiscalização foram parados 60 carros e 40 motos. Estavam irregulares 12 carros e 18 motos.
+    Sorteado um veículo e sabendo que ele está irregular, a probabilidade de ser moto é:'
+  alternativas:
+  - 9/50
+  - 9/20
+  - 3/5
+  - 2/5
+  - 3/10
+  correta: C
+  base: 18 ÷ (12 + 18) = 18/30 = 3/5
+  explicacao: '"Sabendo que está irregular" reduz o total a 30 veículos. Destes, 18 são motos. A fração 9/20 responde
+    outra pergunta: a chance de uma moto estar irregular. Dica: O que vem depois de "sabendo que" é o denominador.'
+- id: q09
+  enunciado: 'Dois semáforos funcionam de modo independente. A chance de encontrar o primeiro verde é 0,6, e o segundo,
+    0,5. A probabilidade de encontrar pelo menos um verde é:'
+  alternativas:
+  - 0,3
+  - 0,5
+  - 0,2
+  - 0,8
+  - 0,55
+  correta: D
+  base: 1 - 0,4 × 0,5 = 0,8
+  explicacao: 'A chance de não pegar nenhum verde é 0,4 × 0,5 = 0,2. Então pelo menos um tem chance 0,8. O valor
+    0,3 é a chance de os dois estarem verdes. Dica: Se a soma direta passa de 1, como 0,6 + 0,5, algo foi contado
+    duas vezes.'
+- id: q10
+  enunciado: 'Uma urna tem 5 bolas azuis e 3 vermelhas. Retiram-se duas bolas, uma após a outra, sem reposição.
+    A probabilidade de as duas serem azuis é:'
+  alternativas:
+  - 25/64
+  - 5/8
+  - 4/7
+  - 5/16
+  - 5/14
+  correta: E
+  base: 5/8 × 4/7 = 20/56 = 5/14
+  explicacao: 'Na segunda retirada restam 4 azuis em 7 bolas. Repetir 5/8 nas duas retiradas dá 25/64, que é o caso
+    com reposição. Dica: Sem reposição: diminua o total e, se saiu uma favorável, diminua também as favoráveis.'

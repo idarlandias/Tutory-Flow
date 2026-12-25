@@ -45,8 +45,8 @@ questoes:
   - id: q01
     texto: t1                             # opcional: chave de `textos`
     enunciado: "..."
-    alternativas: ["...", "...", "...", "...", "..."]   # sempre 5, todas diferentes
-    correta: C                            # letra da alternativa certa, na ordem do arquivo
+    alternativas: ["...", "...", "...", "...", "..."]   # 4 ou 5, todas diferentes
+    correta: C                            # letra da alternativa certa, na ordem do arquivo (A-D se forem 4)
     base: "CTB, art. 61, § 1º, I, b"
     trecho: "citacao literal da lei"      # obrigatorio quando a base e lei
     explicacao: "por que a certa e certa"
@@ -59,6 +59,32 @@ alternativa pode dizer "a alternativa anterior" ou "todas as anteriores".
 `id` de cartao e de questao nao muda depois de publicado: o progresso do
 usuario aponta para `<chave>/<id>`. Para retirar uma questao, apague-a; o
 historico de provas antigas simplesmente deixa de mostra-la.
+
+## Conteudo de pacote (`pacote-*.yaml`)
+
+Gerado por `scripts/importar_pacote.py` a partir do pacote da pagina de estudos; nao se
+edita a mao. Campos a mais:
+
+```yaml
+origem: pacote                 # dispensa `trecho`, exige `aviso`
+nome: "titulo que aparece na tela"
+assunto: "assunto principal do seed"
+tambem: ["outros assuntos do seed que o arquivo cobre"]
+```
+
+As regras 1, 2 e 4 valem igual. A 3 vale pela metade: toda questao cita a `base`, mas sem
+`trecho`, porque o pacote nao traz a citacao literal e ela nao se inventa. Quem quiser
+promover um assunto de pacote a conteudo conferido escreve o arquivo proprio, com `trecho`
+e fonte em `tests/fontes/`.
+
+## Simulados completos (`app/simulados/*.yaml`)
+
+O mesmo importador gera, do campo `simulados` do pacote, um arquivo por prova em
+`app/simulados/`. Tambem nao se edita a mao. La as alternativas NAO sao reordenadas (prova
+tem ordem fixa), o gabarito e a letra do pacote e cada questao traz `materia` (a da regra de
+aprovacao), `assunto` (id do pacote: `pt1` aponta para `pacote-pt1` daqui) e `conferido`.
+Quem le e valida e `app/services/simulado.py`; `tests/test_simulado.py` confere que todo
+`assunto` citado tem arquivo `pacote-*.yaml` nesta pasta.
 
 ## Conferencia
 

@@ -61,6 +61,7 @@ ficha:
   cor: "#6366f1"
   horario: "9h as 12h (portoes fecham 08h40)"
   duracao_min: 180
+  alternativas: 4   # A, B, C e D, uma so correta (13.1.2)
   regra: "Minimo de 50 pontos (50% do total) e pelo menos um acerto em cada uma das duas areas (13.4)."
   estrutura:
     - { nome: "Conhecimentos Gerais", questoes: 20, pontos: 50, minimo: 1 }

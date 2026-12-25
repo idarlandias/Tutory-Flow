@@ -1,0 +1,270 @@
+# Gerado por scripts/importar_mapa.py a partir do pacote da pagina de estudos.
+# Nao edite na mao: rode o script de novo. Sem links: o repositorio e publico.
+gerado_em: '2026-12-24'
+datas:
+- grupo: Antes da prova
+  itens:
+  - de: 2026-12-28
+    ate: 2026-12-29
+    titulo: Pedir isenção da taxa
+    detalhe: Só para quem está no CadÚnico, com renda de até meio salário mínimo por pessoa.
+    prova: Itaitinga
+  - de: 2027-01-08
+    titulo: Resultado da isenção
+    detalhe: Recurso em 11 e 12/01. Lista final em 20/01.
+    prova: Itaitinga
+  - de: 2027-01-25
+    titulo: Último dia para se inscrever e pagar
+    detalhe: 'R$ 130 por cargo, até 23h59. São duas inscrições: agente e guarda.'
+    prova: Itaitinga
+  - de: 2027-03-11
+    titulo: Sai o local da prova de Jaguaribe
+    detalhe: No cartão de identificação.
+    prova: Jaguaribe
+  - de: 2027-03-12
+    titulo: Saem os locais das provas de Itaitinga
+    detalhe: 'Confira os dois: de manhã e de tarde.'
+    prova: Itaitinga
+- grupo: As provas
+  itens:
+  - de: 2027-03-13
+    titulo: Prova de Jaguaribe
+    detalhe: Sábado, 9h às 12h. Portões das 8h às 8h40.
+    prova: Jaguaribe
+  - de: 2027-03-15
+    titulo: Gabarito preliminar de Jaguaribe
+    detalhe: Recurso em 16 e 17/03.
+    prova: Jaguaribe
+  - de: 2027-03-20
+    titulo: Provas de Itaitinga
+    detalhe: Sábado. Agente das 8h às 12h, com portão fechando às 8h. Guarda das 14h às 18h.
+    prova: Itaitinga
+  - de: 2027-03-22
+    titulo: Gabarito preliminar de Itaitinga
+    detalhe: Recurso em 23 e 24/03.
+    prova: Itaitinga
+  - de: 2027-04-12
+    titulo: Gabarito definitivo e resultado preliminar
+    detalhe: Recurso em 13 e 14/04.
+    prova: Itaitinga
+  - de: 2027-05-03
+    titulo: Resultado definitivo da prova
+    prova: Itaitinga
+- grupo: Se você for chamado
+  itens:
+  - de: 2027-04-20
+    ate: 2027-05-09
+    titulo: Documentos da investigação social
+    prova: Jaguaribe
+  - de: 2027-05-15
+    ate: 2027-05-16
+    titulo: Teste físico de Itaitinga
+    detalhe: Para os dois cargos, no mesmo fim de semana.
+    prova: Itaitinga
+  - de: 2027-05-30
+    titulo: Teste físico de Jaguaribe
+    prova: Jaguaribe
+  - de: 2027-06-12
+    ate: 2027-06-13
+    titulo: Avaliação psicológica
+    prova: Itaitinga
+  - de: 2027-07-12
+    ate: 2027-08-13
+    titulo: Curso de formação de Jaguaribe
+    detalhe: 200 horas.
+    prova: Jaguaribe
+  - de: 2027-07-19
+    ate: 2027-07-25
+    titulo: Ficha da investigação social
+    prova: Itaitinga
+  - de: 2027-08-07
+    ate: 2027-08-08
+    titulo: Exames médicos e toxicológico
+    detalhe: Pagos pelo candidato.
+    prova: Itaitinga
+provas:
+- id: sim-t
+  nome: Itaitinga, agente de trânsito
+  banca: IDIB
+  alternativas: 5
+  duracao_minutos: 240
+  regra:
+  - materia: Específicos
+    questoes: 20
+    pontos_cada: 2
+    minimo_de_acertos: 10
+  - materia: Português
+    questoes: 15
+    pontos_cada: 1
+    minimo_de_acertos: 8
+  - materia: Itaitinga
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  - materia: Lógica
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  - materia: Informática
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  total_de_pontos: 70
+  minimo_total: 35
+- id: sim-g
+  nome: Itaitinga, guarda municipal
+  banca: IDIB
+  alternativas: 5
+  duracao_minutos: 240
+  regra:
+  - materia: Específicos
+    questoes: 20
+    pontos_cada: 2
+    minimo_de_acertos: 10
+  - materia: Português
+    questoes: 15
+    pontos_cada: 1
+    minimo_de_acertos: 8
+  - materia: Itaitinga
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  - materia: Lógica
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  - materia: Informática
+    questoes: 5
+    pontos_cada: 1
+    minimo_de_acertos: 3
+  total_de_pontos: 70
+  minimo_total: 35
+- id: sim-j
+  nome: Jaguaribe, agente de trânsito
+  banca: Consulpam
+  alternativas: 4
+  duracao_minutos: 180
+  regra:
+  - materia: Conhecimentos gerais
+    questoes: 20
+    pontos_cada: 2.5
+    minimo_de_acertos: 1
+  - materia: Conhecimentos específicos
+    questoes: 20
+    pontos_cada: 2.5
+    minimo_de_acertos: 1
+  total_de_pontos: 100
+  minimo_total: 50
+  observacao: O edital dá 10 questões para português e 10 para informática, matemática e direito juntos,
+    sem dividir. A divisão 3, 4 e 3 é escolha minha.
+bancas:
+  aviso: Nove provas comparadas, cinco do IDIB e quatro da Consulpam. É costume, não regra.
+  idib:
+  - Enunciado curto e direto em trânsito, situações curtas em direito.
+  - Não pediu a incorreta em Araguaína 2026 nem em Ceará-Mirim 2024. Em Jaguaribe 2020 foi comum.
+  - 'Letras equilibradas: 17 a 18 de cada em 70 questões.'
+  - 'Prova mais parecida: Araguaína 2026, agente de trânsito, 70 questões. No ensaio, pular as questões
+    14 a 17, sobre a cidade.'
+  consulpam:
+  - Texto longo ou caso antes de uma pergunta simples.
+  - Pediu a incorreta em 13 de 40 em Guaraciaba 2024 e 13 de 50 em Olinda 2024. Nenhuma em Aquiraz 2026.
+  - 'Letras desiguais: um caderno de Aquiraz teve 19 C e 7 D.'
+  - 'Prova mais parecida: Aquiraz 2026, agente de trânsito, 50 questões. Pular as questões 21 a 25. O
+    gabarito achado é o preliminar.'
+  seis_trocas:
+  - nome: Verbo
+    o_que_a_banca_faz: A lei manda, a alternativa permite.
+    frase_com_erro:
+    - texto: 'Antes de sair, o condutor '
+    - texto: poderá
+      destaque: true
+    - texto: ' verificar os equipamentos do veículo.'
+    correcao:
+    - texto: 'O condutor '
+    - texto: deverá
+      destaque: true
+    - texto: ' verificar. É obrigação, não escolha.'
+    fonte: CTB, art. 27
+    exemplo_conferido: false
+  - nome: Número ou prazo
+    o_que_a_banca_faz: A frase está certa, menos o número.
+    frase_com_erro:
+    - texto: 'A Permissão para Dirigir vale por '
+    - texto: 2 anos
+      destaque: true
+    - texto: .
+    correcao:
+    - texto: 'A Permissão para Dirigir vale por '
+    - texto: 1 ano
+      destaque: true
+    - texto: .
+    fonte: CTB, art. 148, § 2º
+    exemplo_conferido: false
+  - nome: Órgão
+    o_que_a_banca_faz: A função é real, mas é de outro órgão.
+    frase_com_erro:
+    - texto: 'Cabe ao '
+    - texto: Cetran
+      destaque: true
+    - texto: ' estabelecer as normas regulamentares do Código.'
+    correcao:
+    - texto: 'Cabe ao '
+    - texto: Contran
+      destaque: true
+    - texto: .
+    fonte: CTB, art. 12, I
+    exemplo_conferido: false
+  - nome: Conceitos invertidos
+    o_que_a_banca_faz: A definição é de um, o nome é de outro.
+    frase_com_erro:
+    - texto: Resistência
+      destaque: true
+    - texto: ' é ofender o funcionário público no exercício da função.'
+    correcao:
+    - texto: 'Isso é '
+    - texto: desacato
+      destaque: true
+    - texto: . Resistência é se opor a ato legal com violência ou ameaça.
+    fonte: CP, arts. 329 e 331
+    exemplo_conferido: false
+  - nome: Lista cortada
+    o_que_a_banca_faz: Falta um item da lista da lei.
+    frase_com_erro:
+    - texto: 'Trânsito é o uso das vias por '
+    - texto: pessoas e veículos
+      destaque: true
+    - texto: .
+    correcao:
+    - texto: 'Pessoas, veículos '
+    - texto: e animais
+      destaque: true
+    - texto: .
+    fonte: CTB, art. 1º, § 1º
+    exemplo_conferido: false
+  - nome: Palavra que fecha
+    o_que_a_banca_faz: Apenas, somente, sempre, exclusivamente.
+    frase_com_erro:
+    - texto: 'A infração é comprovada '
+    - texto: exclusivamente
+      destaque: true
+    - texto: ' por aparelho eletrônico.'
+    correcao:
+    - texto: 'Vale também a '
+    - texto: declaração do agente
+      destaque: true
+    - texto: ' ou da autoridade, e outros meios previstos.'
+    fonte: CTB, art. 280, § 2º
+    exemplo_conferido: false
+  em_cada_questao:
+  - 'Circule o comando: certa, incorreta ou exceto.'
+  - Responda de cabeça antes de ler as alternativas.
+  - 'Confira nesta ordem: verbo, número, órgão e palavra que fecha.'
+  - Entre duas parecidas, sublinhe só o que muda.
+  - Travou? Marque uma, sinalize e siga. Volte no fim.
+  na_prova_inteira:
+  - 'Itaitinga: garanta primeiro 3 acertos em cada matéria de 5 e 8 em português.'
+  - 'Jaguaribe: leia a pergunta antes do texto longo.'
+  - Guarde 30 minutos para o cartão-resposta.
+  - 'Não deixe em branco: errar não desconta.'
+  - 'Chute final no IDIB: a letra que menos saiu nas questões de certeza. Só em último caso.'
+  - Na Consulpam, não conte letras.

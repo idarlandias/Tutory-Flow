@@ -1,0 +1,344 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-res2
+origem: pacote
+nome: Placas, veículo novo, estacionamento e formação (969, 911, 965 e 1.020)
+assunto: Res. CONTRAN 969/2022 - Placas de identificacao de veiculos
+tambem:
+- Res. CONTRAN 911/2022 - Veiculos novos antes do registro
+- Res. CONTRAN 965/2022 - Areas de estacionamento
+- Res. CONTRAN 1020/2025 - Formacao de condutores
+- Res. CONTRAN 926, 940, 948, 951, 965 e 969/2022
+rotulo: Resoluções do Contran
+fonte:
+  nome: Resolução Contran 969/2022; Anexos da Resolução Contran 969/2022; Resolução Contran 911/2022 e mais 4
+  url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9692022.pdf/@@display-file/file
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'São quatro normas de detalhe: cor de placa, prazo do veículo novo, tipo de vaga e número de prova da
+      CNH. A banca troca 15 por 30 dias, amarelo por branco e regra antiga por nova. Cuidado com a credencial, que
+      mudou em 2024.'
+- titulo: 'Placas: regra geral'
+  pontos:
+  - texto: A placa se chama PIV. Em regra, cada veículo tem uma dianteira e uma traseira.
+    base: Res. 969, art. 2º
+  - texto: 'Só a traseira: reboque, semirreboque, motocicleta, motoneta, ciclomotor, cicloelétrico, triciclo, quadriciclo
+      e guindaste.'
+    base: Res. 969, art. 2º, § 1º
+  - texto: O QR Code é o lacre eletrônico e substitui o lacre antigo. Ele permite conferir se a placa é autêntica.
+    base: Res. 969, arts. 3º e 5º
+  - texto: Se engate, bicicleta ou carga cobrir a placa de trás, no todo ou em parte, é obrigatória uma segunda
+      placa traseira.
+    base: Res. 969, art. 4º
+  - texto: A placa tem sete caracteres, no padrão três letras, um número, uma letra e dois números.
+    base: Res. 969, Anexo I
+  - texto: A fixação usa no mínimo dois pontos. O suporte não pode cobrir nada além da borda nem ter elemento refletivo
+      ou luminoso.
+    base: Res. 969, Anexo I, item 5
+- titulo: 'Placas: quando trocar'
+  pontos:
+  - texto: A placa antiga, a PNU, pode continuar no veículo. O Estado e o estampador não podem exigir a troca fora
+      dos casos previstos.
+    base: Res. 969, arts. 2º, § 3º, e 57, § 2º
+  - texto: 'A troca é exigida: mudança de categoria, de Município ou de Estado, furto, roubo, extravio ou dano da
+      placa e necessidade da segunda placa traseira.'
+    base: Res. 969, art. 56, § 1º
+  - texto: QR Code gasto, que não dá leitura, vai para o art. 221 do CTB. QR Code violado ou falsificado vai para
+      o art. 230, I.
+    base: Res. 969, art. 60, I e II
+- titulo: Veículo novo antes do registro
+  pontos:
+  - texto: O veículo novo pode rodar com o DANFe, que é o documento auxiliar da nota fiscal eletrônica, ou com o
+      documento alfandegário.
+    base: Res. 911, art. 4º
+  - texto: 'Prazo: 15 dias consecutivos, ou 30 nos Estados da Região Norte, só da origem até o Município do registro.
+      Conta da data de saída.'
+    base: Res. 911, art. 4º, §§ 1º e 2º
+  - texto: Na compra por meio eletrônico, o prazo conta da entrega efetiva do veículo ao proprietário.
+    base: Res. 911, art. 4º, § 3º
+  - texto: 'Transporte remunerado: só em veículo acabado e com a ATV, a autorização de 15 dias, prorrogável por
+      igual período por força maior.'
+    base: Res. 911, art. 6º
+  - texto: Veículo inacabado só circula de dia. Prazo vencido ou trajeto diferente leva ao art. 230, V, do CTB.
+    base: Res. 911, arts. 2º, § 1º, e 11, II e III
+- titulo: Áreas de estacionamento
+  pontos:
+  - texto: 'São nove áreas específicas: aluguel, pessoa com deficiência, idoso, carga e descarga, ambulância, rotativo,
+      curta duração, viatura policial e veículo elétrico.'
+    base: Res. 965, art. 3º
+  - texto: 'Curta duração: gratuita, com pisca-alerta ligado e por até 30 minutos. Elétrico: só durante a recarga.'
+    base: Res. 965, art. 3º, VII e IX
+  - texto: A credencial é obrigatória na vaga reservada, vale em todo o país e pode ser física ou digital. O Município
+      emite a física e a União, a digital.
+    base: Res. 965, arts. 11, 12 e 12-A
+  - texto: A credencial digital ligada a um veículo dispensa papel no painel. Sem esse vínculo, usa-se a versão
+      impressa no painel.
+    base: Res. 965, art. 12-A, §§ 4º e 5º
+  - texto: A credencial não livra do pagamento do rotativo e só vale no transporte do beneficiário.
+    base: Res. 965, arts. 14, II, e 18
+  - texto: Na área de segurança é proibido parar e estacionar. Fora dos casos da Resolução, não se cria vaga privativa
+      na via.
+    base: Res. 965, arts. 6º e 19
+- titulo: Formação de condutores
+  pontos:
+  - texto: O curso teórico não tem carga horária mínima. O certificado só prova participação.
+    base: Res. 1.020, arts. 21 e 23
+  - texto: 'Prova teórica: 30 questões, mínimo de 20 acertos e pelo menos 1 hora. O tempo dobra para quem tem dislexia,
+      TDAH ou autismo.'
+    base: Res. 1.020, arts. 33 e 34
+  - texto: 'Aulas práticas: mínimo de 2 horas, com instrutor autônomo, de autoescola, de Escola Pública de Trânsito
+      ou de órgão de trânsito. Exige a Licença de Aprendizagem.'
+    base: Res. 1.020, arts. 35 a 38
+  - texto: 'Prova de direção: começa em zero e soma pontos por erro. Passa quem fica com até 10. A avaliação é de
+      comissão de três membros.'
+    base: Res. 1.020, arts. 43, 45 e 47
+  - texto: Nas duas provas, não há limite de tentativas e a segunda pode ser feita sem nova taxa.
+    base: Res. 1.020, arts. 34, § 1º, e 47, § 2º
+- titulo: Cor dos caracteres da placa
+  pontos:
+  - texto: 'Particular — Cor: Preta'
+  - texto: 'Comercial (aluguel e aprendizagem) — Cor: Vermelha'
+  - texto: 'Oficial e representação — Cor: Azul'
+  - texto: 'Diplomático ou consular — Cor: Dourada'
+  - texto: 'Especial (experiência e fabricantes) — Cor: Verde'
+  - texto: 'Coleção, no âmbito do Mercosul — Cor: Cinza ou prata'
+  - texto: 'Coleção, só no território nacional — Cor: Branca, com fundo preto'
+  - texto: 'O fundo é branco, menos na última linha. Medidas: 130 por 400 mm nos automóveis e 170 por 200 mm nas
+      motos.'
+    base: Res. 969, Anexo I
+- titulo: 'Placa antiga para a nova: o número vira letra'
+  pontos:
+  - texto: '0 e 1 — Letra: A e B'
+  - texto: '2 e 3 — Letra: C e D'
+  - texto: '4 e 5 — Letra: E e F'
+  - texto: '6 e 7 — Letra: G e H'
+  - texto: '8 e 9 — Letra: I e J'
+  - texto: 'Só muda o segundo número da placa antiga. Exemplo da norma: ABC1234 vira ABC1C34.'
+    base: Res. 969, Anexo II
+- titulo: Pontos na prova de direção
+  pontos:
+  - texto: 'Leve — Pontos: 1'
+  - texto: 'Média — Pontos: 2'
+  - texto: 'Grave — Pontos: 4'
+  - texto: 'Gravíssima — Pontos: 6'
+  - texto: Aprovação com nota de até 10 pontos.
+    base: Res. 1.020, arts. 45 e 47
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 15 e 30 dias. O prazo do veículo novo é de 15 dias consecutivos. Os 30 dias são só da Região Norte.
+    base: Res. 911, art. 4º, § 1º
+  - texto: Validade de 5 anos da credencial. Era a regra original. A Resolução 1.012/2024 reescreveu o artigo e
+      tirou esse prazo. Hoje o Município pode fixar validade na credencial física de deficiência temporária.
+    base: Res. 965, art. 13, § 2º
+  - texto: Agente recolhendo credencial. Esse artigo foi revogado em 2024. Quem emitiu pode suspender ou cassar,
+      com devido processo.
+    base: Res. 965, art. 17; Res. 1.012, art. 7º
+  - texto: Pontos da prova e pontos da CNH. Na prova de direção são 1, 2, 4 e 6. Na CNH são 3, 4, 5 e 7.
+    base: Res. 1.020, art. 45; art. 259 do CTB
+  - texto: 2 horas e 10 horas. A prática das categorias A e B pede 2 horas. O curso prático para mudar para C, D
+      ou E pede 10 horas.
+    base: Res. 1.020, arts. 38 e 57
+  - texto: Toxicológico. A lista de etapas da Resolução não o cita na primeira habilitação, mas o CTB passou a exigi-lo
+      também para A e B.
+    base: Res. 1.020, art. 12; art. 148-A, § 10, do CTB
+flashcards:
+- id: c01
+  frente: Quais veículos usam só a placa traseira?
+  verso: Reboques, semirreboques, guindastes e veículos como moto, motoneta, ciclomotor, triciclo e quadriciclo.
+  base: Res. 969, art. 2º, § 1º
+- id: c02
+  frente: O que substituiu o lacre da placa?
+  verso: O QR Code, que é o lacre eletrônico.
+  base: Res. 969, art. 3º
+- id: c03
+  frente: 'Caracteres vermelhos na placa: que uso?'
+  verso: 'Comercial: aluguel e aprendizagem.'
+  base: Res. 969, Anexo I
+- id: c04
+  frente: Na troca da placa antiga pela nova, qual caractere muda?
+  verso: O segundo número, que vira letra. O 0 vira A e o 9 vira J.
+  base: Res. 969, Anexo II
+- id: c05
+  frente: Quando é obrigatória a segunda placa traseira?
+  verso: Quando engate ou carga cobre a traseira, no todo ou em parte.
+  base: Res. 969, art. 4º
+- id: c06
+  frente: Prazo do veículo novo para chegar ao Município do registro?
+  verso: 15 dias consecutivos, ou 30 na Região Norte.
+  base: Res. 911, art. 4º, § 1º
+- id: c07
+  frente: Que documento o veículo novo leva antes do registro?
+  verso: O DANFe ou o documento alfandegário.
+  base: Res. 911, art. 4º
+- id: c08
+  frente: O que é a ATV?
+  verso: A autorização para veículo novo acabado fazer transporte remunerado antes do registro.
+  base: Res. 911, art. 6º
+- id: c09
+  frente: Regras da vaga de curta duração?
+  verso: Gratuita, pisca-alerta ligado e até 30 minutos.
+  base: Res. 965, art. 3º, VII
+- id: c10
+  frente: Quem emite a credencial de vaga reservada?
+  verso: O Município emite a física. O órgão máximo da União emite a digital.
+  base: Res. 965, arts. 12 e 12-A
+- id: c11
+  frente: A credencial isenta do rotativo pago?
+  verso: Não.
+  base: Res. 965, art. 18
+- id: c12
+  frente: Quantas questões e quantos acertos na prova teórica da CNH?
+  verso: 30 questões e no mínimo 20 acertos.
+  base: Res. 1.020, arts. 33, § 1º, e 34
+- id: c13
+  frente: Carga mínima de aulas práticas nas categorias A e B?
+  verso: 2 horas para cada categoria.
+  base: Res. 1.020, art. 38
+- id: c14
+  frente: Nota máxima para ser aprovado na prova de direção?
+  verso: 10 pontos.
+  base: Res. 1.020, art. 47
+- id: c15
+  frente: Qual faixa identifica o carro usado só de vez em quando na aprendizagem?
+  verso: Branca e removível. A amarela é do veículo destinado à formação.
+  base: Res. 1.020, art. 128
+questoes:
+- id: q01
+  enunciado: 'Segundo a Resolução 969/2022, são identificados apenas pela placa traseira os seguintes veículos:'
+  alternativas:
+  - motocicletas, reboques e guindastes.
+  - automóveis de aluguel, motonetas e triciclos.
+  - caminhões, semirreboques e guindastes.
+  - motocicletas, micro-ônibus e reboques.
+  - caminhonetes, quadriciclos e ciclomotores.
+  correta: A
+  base: Res. 969, art. 2º, § 1º
+  explicacao: 'A lista reúne reboques, semirreboques, guindastes e veículos de duas ou três rodas e quadriciclos.
+    As outras opções misturam um veículo que usa duas placas: micro-ônibus, automóvel, caminhão ou caminhonete.
+    Dica: Procure o intruso em cada lista. Basta um veículo com placa dianteira para eliminar a opção.'
+- id: q02
+  enunciado: 'O dono de um veículo com a placa antiga XYZ-5080 decide adotar o novo modelo. Pela regra de conversão
+    da Resolução 969/2022, a nova combinação será:'
+  alternativas:
+  - XYZ5B80.
+  - XYZ5A80.
+  - XYZF080.
+  - XYZ50I0.
+  - XYZ508A.
+  correta: B
+  base: Res. 969, art. 2º, § 4º, e Anexo II
+  explicacao: 'Muda só o segundo número, que é 0. Como a tabela começa em 0 igual a A, ele vira A. Quem começa a
+    contagem no 1 marca B por engano. Dica: Escreva 0A, 1B, 2C no rascunho antes de converter.'
+- id: q03
+  enunciado: 'Durante uma fiscalização, o agente observa uma placa de fundo branco com caracteres vermelhos. Essa
+    cor indica veículo de uso:'
+  alternativas:
+  - particular.
+  - oficial ou de representação.
+  - comercial, de aluguel ou de aprendizagem.
+  - diplomático ou consular.
+  - especial, de experiência ou de fabricante.
+  correta: C
+  base: Res. 969, Anexo I, Tabela III
+  explicacao: 'Vermelho é a cor do uso comercial, que abrange aluguel e aprendizagem. O oficial é azul, o diplomático
+    é dourado, o especial é verde e o particular é preto. Dica: Pense no táxi e no carro de autoescola: os dois
+    levam caracteres vermelhos.'
+- id: q04
+  enunciado: 'Um automóvel novo foi comprado na loja e será registrado em Itaitinga, no Ceará. O DANFe traz carimbada
+    a data de saída. Antes do registro, ele pode transitar até o Município de destino por:'
+  alternativas:
+  - 15 dias úteis, contados da data de saída.
+  - 30 dias consecutivos, contados da data de saída.
+  - 30 dias consecutivos, contados da emissão da nota.
+  - 15 dias consecutivos, contados da data de saída.
+  - 15 dias consecutivos, contados da emissão da nota.
+  correta: D
+  base: Res. 911, art. 4º, §§ 1º, 2º e 7º
+  explicacao: 'Fora da Região Norte são 15 dias consecutivos, e o prazo corre da saída anotada no documento. A data
+    de emissão só é usada quando falta a data de saída. Dica: Marque dois pontos no enunciado: a região do país
+    e a data que está no documento.'
+- id: q05
+  enunciado: 'Uma transportadora comprou um caminhão novo e acabado e quer levar carga, mediante pagamento, já na
+    viagem até o Município do registro. Para isso, ela deve:'
+  alternativas:
+  - portar o DANFe, que já libera o transporte remunerado por 15 dias.
+  - aguardar o registro, pois o transporte remunerado antes dele é proibido.
+  - obter a ATV, que autoriza o trânsito em todo o país até o registro.
+  - obter a ATV, válida por 30 dias e sem possibilidade de prorrogação.
+  - obter a ATV, válida por 15 dias e prorrogável por motivo de força maior.
+  correta: E
+  base: Res. 911, art. 6º, I e III
+  explicacao: 'O veículo novo acabado pode fazer transporte remunerado antes do registro, desde que tenha a ATV.
+    Ela vale 15 dias, prorrogáveis por igual período, e só no percurso entre o Município da compra e o do registro.
+    Dica: Frete antes do registro pede documento a mais. O DANFe sozinho cobre só o deslocamento.'
+- id: q06
+  enunciado: 'A área de estacionamento de curta duração, prevista na Resolução 965/2022, é a parte da via sinalizada
+    para estacionamento:'
+  alternativas:
+  - não pago, com pisca-alerta ligado, por até 30 minutos.
+  - pago, com pisca-alerta ligado, por até 30 minutos.
+  - não pago, com pisca-alerta ligado, por até 15 minutos.
+  - não pago, com pisca-alerta desligado, por até 30 minutos.
+  - pago ou gratuito, com pisca-alerta desligado, por até 60 minutos.
+  correta: A
+  base: Res. 965, art. 3º, VI e VII
+  explicacao: 'São três marcas: gratuidade, pisca-alerta ativado e limite de 30 minutos. Estacionamento gratuito
+    ou pago é a definição do rotativo. Dica: Confira os três elementos um por um. Cada opção errada troca pelo menos
+    um deles.'
+- id: q07
+  enunciado: 'Um idoso estaciona em vaga reservada, sem nada no painel. Na consulta on-line, o agente verifica que
+    há credencial digital válida, em nome do idoso, vinculada àquele veículo. Quanto à credencial, a situação é:'
+  alternativas:
+  - irregular, pois toda credencial deve ficar visível no painel.
+  - regular, pois o vínculo com o veículo dispensa a impressão e o painel.
+  - irregular, pois falta a versão impressa em papel A4 branco.
+  - regular, pois a idade do condutor dispensa a credencial.
+  - irregular, pois a vaga de idoso só aceita a credencial física.
+  correta: B
+  base: Res. 965, art. 12-A, §§ 2º a 5º, incluído pela Res. 1.012/2024
+  explicacao: 'Desde a Resolução 1.012/2024, a credencial digital vinculada ao veículo dispensa a impressão e o
+    uso no painel. A versão impressa só é exigida quando não há esse vínculo. A idade, sozinha, não dispensa a credencial.
+    Dica: Pergunte primeiro se a credencial digital está vinculada ao veículo. Isso decide a questão.'
+- id: q08
+  enunciado: 'Um candidato requer a primeira habilitação nas categorias A e B ao mesmo tempo. Pela Resolução 1.020/2025,
+    a carga horária mínima de aulas práticas é de:'
+  alternativas:
+  - 5 horas para cada categoria.
+  - 2 horas no total, somadas as duas categorias.
+  - 2 horas para cada categoria.
+  - 10 horas para cada categoria.
+  - 20 horas para cada categoria.
+  correta: C
+  base: Res. 1.020, art. 38, § 3º
+  explicacao: 'O mínimo é de 2 horas e, no pedido conjunto, vale para cada categoria. As 10 horas são do curso prático
+    para mudança para C, D ou E. Dica: Quando o caso junta duas categorias, procure "para cada" na resposta.'
+- id: q09
+  enunciado: 'No exame de direção veicular, um candidato cometeu uma infração grave, duas médias e uma leve. De
+    acordo com a Resolução 1.020/2025, ele foi:'
+  alternativas:
+  - aprovado, com 4 pontos.
+  - reprovado, com 9 pontos.
+  - aprovado, com 10 pontos.
+  - aprovado, com 9 pontos.
+  - reprovado, com 16 pontos.
+  correta: D
+  base: Res. 1.020, arts. 45, § 1º, e 47
+  explicacao: 'A grave vale 4, cada média vale 2 e a leve vale 1: 4 + 2 + 2 + 1 = 9. Como a nota não passou de 10,
+    houve aprovação. Dica: Some no rascunho com 1, 2, 4 e 6. Não use os pontos da CNH.'
+- id: q10
+  enunciado: 'O exame teórico para a obtenção da CNH, segundo a Resolução 1.020/2025, tem:'
+  alternativas:
+  - 30 questões e exige no mínimo 21 acertos.
+  - 20 questões e exige no mínimo 15 acertos.
+  - 40 questões e exige no mínimo 28 acertos.
+  - 40 questões e exige no mínimo 20 acertos.
+  - 30 questões e exige no mínimo 20 acertos.
+  correta: E
+  base: Res. 1.020, arts. 33, § 1º, e 34
+  explicacao: 'São 30 questões do Banco Nacional de Questões e o candidato passa com 20 acertos. O 21 equivale a
+    70% de 30, conta que a Resolução não usa. Dica: Decore o par 30 e 20. A banca costuma manter um número e mexer
+    no outro.'

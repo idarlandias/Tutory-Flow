@@ -1,0 +1,287 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in3
+origem: pacote
+nome: Word, Writer, PowerPoint e Impress
+assunto: 'Aplicativos de escritorio: Microsoft Office e Google Workspace'
+tambem:
+- 'LibreOffice: Writer, Calc e Impress'
+rotulo: Informática
+fonte:
+  nome: Microsoft, atalhos do Word; LibreOffice, Guia de Introdução 24.8, atalhos; LibreOffice, teclas de atalho
+    do Writer e mais 16
+  url: https://support.microsoft.com/pt-br/accessibility/word/keyboard-shortcuts-in-word
+  conferido_em: '2026-12-24'
+aviso: 'Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Os
+  atalhos de Localizar, Substituir e Selecionar tudo no Word em português ficaram de fora: a página oficial da Microsoft
+  traz letras que se contradizem. Confira no seu Word, parando o mouse sobre o botão.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'O ponto perdido aqui é o atalho: o Word em português do Brasil usa letras diferentes das do Writer.
+      Depois vêm estilos, seções, transição e animação.'
+- titulo: 'Word e Writer: formatação'
+  pontos:
+  - texto: Estilo é um conjunto de formatação com nome, como Título 1. Mudou o estilo, mudam todos os trechos que
+      o usam.
+  - texto: Tema combina cores e fontes do documento inteiro. Modelo é um arquivo pronto, que serve de ponto de partida.
+  - texto: O sumário automático do Word fica na guia Referências e é montado a partir dos estilos de título. Se
+      o texto mudar, é preciso atualizar.
+  - texto: Alinhamento justificado encosta o texto nas duas margens. O atalho é Ctrl+J no Word e no Writer.
+- titulo: Página, cabeçalho e seção
+  pontos:
+  - texto: Orientação retrato é em pé e paisagem é deitada. No Word, fica na guia Layout e pode valer só para o
+      trecho selecionado.
+  - texto: Quebra de página começa uma página nova. No Word, o atalho é Ctrl+Enter.
+  - texto: Quebra de seção divide o documento em partes com formatação própria. Para ter cabeçalho diferente, desligue
+      também o vínculo com a seção anterior.
+  - texto: No Writer, cabeçalho e rodapé estão em Inserir, Cabeçalho e Rodapé, e dependem do estilo de página.
+- titulo: Revisar, imprimir e exportar
+  pontos:
+  - texto: F7 abre a verificação ortográfica no Word e no Writer.
+  - texto: Controlar Alterações, no Word, marca o que foi incluído, excluído ou movido, para outra pessoa conferir.
+  - texto: No Word, o PDF sai por Arquivo, Salvar como, escolhendo o tipo PDF. No PowerPoint, por Arquivo, Exportar.
+  - texto: 'No LibreOffice: Arquivo, Exportar como, Exportar como PDF. O arquivo original continua aberto e sem
+      mudança.'
+- titulo: PowerPoint e Impress
+  pontos:
+  - texto: Layout define a posição dos espaços reservados para título, texto, imagem, tabela e gráfico. Tema define
+      cores, fontes, efeitos e plano de fundo.
+  - texto: Slide mestre controla o estilo de todos os slides ligados a ele. É o lugar do logotipo que se repete.
+  - texto: Transição é o efeito na passagem de um slide para outro. Animação é o efeito em um elemento dentro do
+      slide.
+  - texto: No Modo do Apresentador, só quem apresenta vê as anotações, o próximo slide e o tempo. No Impress, o
+      nome é Console do Apresentador.
+  - texto: No PowerPoint, F5 começa do primeiro slide, Shift+F5 começa do slide atual e Esc encerra.
+- titulo: O mesmo comando, letras diferentes
+  pontos:
+  - texto: 'Salvar — Word em português do Brasil: Ctrl+B; LibreOffice Writer: Ctrl+S'
+  - texto: 'Negrito — Word em português do Brasil: Ctrl+N; LibreOffice Writer: Ctrl+B'
+  - texto: 'Sublinhado — Word em português do Brasil: Ctrl+S; LibreOffice Writer: Ctrl+U'
+  - texto: 'Itálico — Word em português do Brasil: Ctrl+I; LibreOffice Writer: Ctrl+I'
+  - texto: 'Abrir — Word em português do Brasil: Ctrl+A; LibreOffice Writer: Ctrl+O'
+  - texto: 'Novo documento — Word em português do Brasil: Ctrl+O; LibreOffice Writer: Ctrl+N'
+  - texto: 'Imprimir — Word em português do Brasil: Ctrl+P; LibreOffice Writer: Ctrl+P'
+  - texto: 'Desfazer — Word em português do Brasil: Ctrl+Z; LibreOffice Writer: Ctrl+Z'
+  - texto: Itálico, imprimir e desfazer são iguais nos dois. Salvar, negrito e sublinhado trocam de letra.
+- titulo: Modos de exibição do PowerPoint
+  pontos:
+  - texto: 'Normal — Para que serve: Criar e editar os slides'
+  - texto: 'Classificação de Slides — Para que serve: Ver miniaturas e mudar a ordem'
+  - texto: 'Anotações — Para que serve: Ver e escrever as notas do orador'
+  - texto: 'Estrutura de Tópicos — Para que serve: Ver só o texto dos slides'
+  - texto: 'Leitura — Para que serve: Ver a apresentação sozinho, com controles simples'
+  - texto: 'Apresentação de Slides — Para que serve: Mostrar ao público em tela cheia'
+  - texto: No Impress, as exibições são Normal, Tópicos, Notas e Organizador de slides.
+- titulo: O que imprimir no PowerPoint
+  pontos:
+  - texto: 'Slides — Resultado no papel: Um slide por página'
+  - texto: 'Folhetos — Resultado no papel: Vários slides por página'
+  - texto: 'Anotações — Resultado no papel: O slide e, abaixo, as notas do orador'
+  - texto: 'Estrutura de tópicos — Resultado no papel: Só o texto, sem imagens'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Ctrl+B. No Word em português do Brasil, salva. No Writer, aplica negrito.
+  - texto: Ctrl+S. No Word em português do Brasil, sublinha. No Writer, salva.
+  - texto: Transição e animação. A transição é entre slides. A animação é dentro do slide.
+  - texto: Quebra de página e quebra de seção. A de página só muda de folha. A de seção permite formatação própria.
+  - texto: .pptx e .ppsx. A .pptx abre para edição. A .ppsx abre direto na apresentação.
+  - texto: F5 e Shift+F5. No PowerPoint, o primeiro começa do início e o segundo começa do slide atual.
+flashcards:
+- id: c01
+  frente: Qual atalho salva no Word em português do Brasil?
+  verso: Ctrl+B
+  base: No Writer, Ctrl+B é negrito.
+- id: c02
+  frente: Qual atalho aplica negrito no Word em português do Brasil?
+  verso: Ctrl+N
+  base: No Writer é Ctrl+B.
+- id: c03
+  frente: Qual atalho sublinha no Word em português do Brasil?
+  verso: Ctrl+S
+  base: No Writer é Ctrl+U.
+- id: c04
+  frente: Qual atalho salva no Writer?
+  verso: Ctrl+S
+  base: No Word em português do Brasil, Ctrl+S sublinha.
+- id: c05
+  frente: Qual atalho abre Localizar e substituir no Writer?
+  verso: Ctrl+H
+  base: Ctrl+F abre só a barra Localizar.
+- id: c06
+  frente: Qual tecla abre a verificação ortográfica?
+  verso: F7
+  base: Vale no Word e no Writer.
+- id: c07
+  frente: O que o sumário automático do Word usa como base?
+  verso: Os estilos de título aplicados no texto.
+  base: Guia Referências, Sumário.
+- id: c08
+  frente: Onde fica a orientação da página no Word?
+  verso: Na guia Layout.
+  base: Retrato em pé, paisagem deitada.
+- id: c09
+  frente: O que é transição?
+  verso: O efeito na passagem de um slide para o próximo.
+  base: Entre slides.
+- id: c10
+  frente: O que é animação?
+  verso: O efeito aplicado a um elemento do slide.
+  base: Dentro do slide.
+- id: c11
+  frente: Para que serve o slide mestre?
+  verso: Para mudar de uma vez o estilo de todos os slides ligados a ele.
+  base: No PowerPoint, guia Exibir, Slide Mestre.
+- id: c12
+  frente: Qual atalho cria um slide novo no PowerPoint?
+  verso: Ctrl+M
+  base: Lista oficial de atalhos do PowerPoint.
+- id: c13
+  frente: Qual impressão põe vários slides na mesma folha?
+  verso: Folhetos.
+  base: Economiza papel.
+- id: c14
+  frente: Qual extensão abre direto no modo de apresentação?
+  verso: .ppsx
+  base: .pptx abre para edição. .potx é modelo.
+- id: c15
+  frente: O que as teclas de ponto e de vírgula fazem na apresentação?
+  verso: Ponto deixa a tela preta. Vírgula deixa a tela branca.
+  base: Vale no PowerPoint e no Impress.
+- id: d01
+  frente: 'Mala direta: em que guia do Word fica e do que ela precisa?'
+  verso: Guia Correspondências. Precisa de documento principal e fonte de dados.
+  base: Suporte Microsoft, mala direta
+questoes:
+- id: q01
+  enunciado: 'No Microsoft Word em português do Brasil, com a configuração padrão, um usuário digitou um ofício
+    e pressionou Ctrl+B. O efeito foi:'
+  alternativas:
+  - salvar o documento.
+  - abrir um documento em branco.
+  - sublinhar o texto.
+  - aplicar negrito ao texto.
+  - imprimir o documento.
+  correta: A
+  base: 'Word em português: salvar Ctrl+B, negrito Ctrl+N, sublinhado Ctrl+S.'
+  explicacao: 'No Word em português do Brasil, Ctrl+B salva. O negrito é Ctrl+N. Quem usa o Writer ou programas
+    em inglês espera negrito e cai na armadilha. Dica: Antes de responder, veja o nome do programa no enunciado.'
+- id: q02
+  enunciado: 'No LibreOffice Writer, com um trecho selecionado, o atalho Ctrl+B serve para:'
+  alternativas:
+  - salvar o documento.
+  - aplicar negrito.
+  - abrir a caixa de impressão.
+  - inserir uma quebra de página.
+  - aplicar sublinhado.
+  correta: B
+  base: 'Writer: negrito Ctrl+B, salvar Ctrl+S, sublinhado Ctrl+U.'
+  explicacao: 'No Writer, Ctrl+B é negrito, Ctrl+S salva e Ctrl+U sublinha. Salvar com Ctrl+B é do Word em português
+    do Brasil. Dica: O Writer segue as letras do inglês: B de bold, que é negrito.'
+- id: q03
+  enunciado: 'Em uma apresentação do PowerPoint, o efeito que ocorre quando se sai de um slide e se passa para o
+    próximo é chamado de:'
+  alternativas:
+  - tema.
+  - animação.
+  - transição.
+  - layout.
+  - folheto.
+  correta: C
+  base: 'Transição: entre slides. Animação: em elemento do slide.'
+  explicacao: 'Transição acontece entre dois slides. Animação age em um elemento, como um texto ou uma imagem, dentro
+    do mesmo slide. Dica: Ligue transição a trânsito: sai de um lugar e vai para outro.'
+- id: q04
+  enunciado: 'Uma servidora precisa colocar o brasão do município na mesma posição em todos os 40 slides de uma
+    apresentação, fazendo a inserção uma única vez. No PowerPoint, o recurso indicado é:'
+  alternativas:
+  - a Classificação de Slides.
+  - a Estrutura de Tópicos.
+  - o Modo de Exibição de Leitura.
+  - o Slide Mestre.
+  - a guia Transições.
+  correta: D
+  base: Slide mestre define o estilo de todos os slides baseados nele.
+  explicacao: 'O que entra no slide mestre aparece nos slides ligados a ele. A Classificação de Slides só mostra
+    miniaturas e muda a ordem. Dica: Mudança única que vale para todos aponta para o mestre.'
+- id: q05
+  enunciado: 'Para que o Word monte um sumário automático com os nomes dos capítulos de um relatório, o autor deve,
+    antes, aplicar aos nomes dos capítulos:'
+  alternativas:
+  - negrito e letras maiúsculas.
+  - bordas e sombreamento.
+  - notas de rodapé.
+  - numeração de página.
+  - estilos de título.
+  correta: E
+  base: Sumário automático lê estilos de título. Guia Referências.
+  explicacao: 'O sumário procura os estilos de título, como Título 1. Negrito e maiúsculas mudam só a aparência,
+    e o Word não reconhece o trecho como título. Dica: Aparência de título não basta. O Word lê o estilo.'
+- id: q06
+  enunciado: 'Durante o ensaio, o slide 7 está selecionado na edição do PowerPoint para Windows. Para iniciar a
+    apresentação exatamente a partir dele, o usuário deve pressionar:'
+  alternativas:
+  - Shift+F5.
+  - Esc.
+  - Ctrl+M.
+  - F5.
+  - Ctrl+P.
+  correta: A
+  base: 'F5: do início. Shift+F5: do slide atual. Esc: encerra.'
+  explicacao: 'Shift+F5 começa do slide atual. F5 sozinho volta para o primeiro slide, e é a escolha de quem lê
+    depressa. Dica: Procure no enunciado de onde a apresentação deve começar.'
+- id: q07
+  enunciado: 'Em um documento do Word, os anexos devem ter cabeçalho diferente do restante do texto. Para isso,
+    o usuário deve inserir, antes dos anexos:'
+  alternativas:
+  - uma quebra de linha e aumentar a margem superior.
+  - uma quebra de seção e desligar o vínculo com o cabeçalho anterior.
+  - uma quebra de página e trocar a fonte do primeiro parágrafo.
+  - um sumário e atualizar os seus campos.
+  - uma tabela e ocultar as suas bordas.
+  correta: B
+  base: Seção = parte do documento com formatação própria.
+  explicacao: 'Cada seção pode ter cabeçalho próprio, desde que o vínculo com a anterior seja desligado. A quebra
+    de página só leva o texto para outra folha. Dica: Formatação diferente em parte do documento pede seção.'
+- id: q08
+  enunciado: 'Para entregar ao público uma versão impressa com vários slides em cada folha, a opção de impressão
+    do PowerPoint é:'
+  alternativas:
+  - Anotações.
+  - Estrutura de tópicos.
+  - Folhetos.
+  - Slide mestre.
+  - Slides de página inteira.
+  correta: C
+  base: 'Folhetos: vários slides por página.'
+  explicacao: 'Folhetos reúnem vários slides por página. Anotações trazem um slide com as notas do orador, e a estrutura
+    de tópicos traz só o texto. Dica: Pense no papel que se entrega na porta do evento: é um folheto.'
+- id: q09
+  enunciado: 'Uma equipe quer enviar um arquivo do PowerPoint que, ao ser aberto, entre direto no modo de apresentação,
+    e não na tela de edição. O arquivo deve ser salvo com a extensão:'
+  alternativas:
+  - .docx
+  - .pptx
+  - .potx
+  - .ppsx
+  - .pptm
+  correta: D
+  base: .ppsx = apresentação de slides
+  explicacao: 'A .ppsx abre como apresentação de slides. A .pptx abre para edição, a .potx é modelo e a .pptm é
+    a apresentação com macros. Dica: O s no lugar do t lembra show, que é a exibição.'
+- id: q10
+  enunciado: 'No Word, o cursor está no fim da página 2, que ainda tem espaço livre. Para que o próximo parágrafo
+    comece no topo da página 3 e continue ali mesmo que o texto anterior mude um pouco, o procedimento adequado
+    é:'
+  alternativas:
+  - pressionar Enter até chegar à página 3.
+  - pressionar Tab até chegar à página 3.
+  - aumentar o espaço entre as linhas da página 2.
+  - pressionar F7.
+  - pressionar Ctrl+Enter.
+  correta: E
+  base: Ctrl+Enter = quebra de página no Word
+  explicacao: 'Ctrl+Enter insere a quebra de página. Encher de Enter até parece funcionar, mas qualquer mudança
+    no texto anterior desloca o parágrafo. Dica: Entre o jeito improvisado e o recurso próprio do programa, fique
+    com o recurso.'

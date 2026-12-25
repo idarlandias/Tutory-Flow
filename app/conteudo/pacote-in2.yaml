@@ -1,0 +1,278 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in2
+origem: pacote
+nome: Windows 11 e Linux Ubuntu
+assunto: 'Sistemas operacionais: Windows 11 e Ubuntu Linux'
+rotulo: Informática
+fonte:
+  nome: Microsoft, atalhos de teclado no Windows; Microsoft, Explorador de Arquivos; Microsoft, barra de tarefas
+    e mais 15
+  url: https://support.microsoft.com/pt-br/windows/atalhos-do-teclado-no-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Parte
+  da ajuda do Ubuntu não abriu para leitura. Os itens de arquivos e contas vêm da ajuda do GNOME, o ambiente gráfico
+  que o Ubuntu usa. Um ou outro nome de menu pode aparecer diferente na sua versão.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A prova cobra atalho, Lixeira e a diferença entre copiar e mover. No Ubuntu, pergunta o que muda em relação
+      ao Windows.
+- titulo: Área de trabalho do Windows 11
+  pontos:
+  - texto: A barra de tarefas fica na parte de baixo da tela e reúne Iniciar, Pesquisar, Visão de Tarefas, aplicativos
+      e bandeja do sistema.
+  - texto: Os ícones vêm centralizados por padrão. Dá para alinhar à esquerda nas Configurações da barra de tarefas.
+  - texto: Ajustar encaixa janelas lado a lado. Arraste a janela até a borda, ou use a tecla Windows com as setas
+      ou com Z.
+- titulo: Arquivos e pastas no Windows
+  pontos:
+  - texto: O Explorador de Arquivos abre com Windows+E. Nele se criam, copiam, movem, renomeiam, excluem e pesquisam
+      arquivos.
+  - texto: Copiar (Ctrl+C) e colar (Ctrl+V) mantém o original. Recortar (Ctrl+X) e colar tira o item da origem.
+  - texto: Delete manda o item para a Lixeira. Shift+Delete exclui sem passar por ela.
+  - texto: A área de transferência guarda o que foi copiado ou recortado. Com o histórico ligado, Windows+V mostra
+      os itens anteriores.
+  - texto: Reiniciar o computador limpa o histórico da área de transferência, menos os itens fixados.
+- titulo: Contas, aplicativos e impressão
+  pontos:
+  - texto: O administrador altera configurações, instala programas e acessa todos os arquivos. Para o dia a dia,
+      a Microsoft indica a conta padrão.
+  - texto: 'Para desinstalar: Configurações, Aplicativos, Aplicativos instalados. Também dá pelo menu Iniciar e
+      pelo Painel de Controle.'
+  - texto: A fila de impressão lista os trabalhos que aguardam a impressora.
+  - texto: 'Acessibilidade: a Lupa amplia a tela com Windows e sinal de mais. Windows+Esc desliga a Lupa. Windows+U
+      abre as opções de acessibilidade.'
+- titulo: Ubuntu
+  pontos:
+  - texto: A tecla Super é a do logotipo do Windows. Ela abre o panorama de Atividades, onde ficam as janelas e
+      a pesquisa. Super+A mostra os aplicativos.
+  - texto: O gerenciador se chama Arquivos. Delete manda para a Lixeira e Shift+Delete exclui de vez.
+  - texto: Arrastar no mesmo dispositivo move. Arrastar para outro dispositivo, como um pen drive, copia.
+  - texto: Arquivo com nome iniciado por ponto fica oculto. Ctrl+H mostra e esconde esses arquivos.
+  - texto: Instalar programa pede a senha de administrador. No terminal, o comando sudo dá esse poder só para aquela
+      tarefa.
+- titulo: Atalhos do Windows
+  pontos:
+  - texto: 'Windows+E — O que faz: Abre o Explorador de Arquivos'
+  - texto: 'Windows+D — O que faz: Mostra ou oculta a área de trabalho'
+  - texto: 'Windows+L — O que faz: Bloqueia o computador'
+  - texto: 'Windows+I — O que faz: Abre as Configurações'
+  - texto: 'Windows+R — O que faz: Abre a caixa Executar'
+  - texto: 'Alt+Tab — O que faz: Alterna entre janelas abertas'
+  - texto: 'Alt+F4 — O que faz: Fecha a janela ativa'
+  - texto: 'Ctrl+Shift+Esc — O que faz: Abre o Gerenciador de Tarefas'
+  - texto: 'F2 — O que faz: Renomeia o item selecionado'
+- titulo: Comandos de programas no Ubuntu
+  pontos:
+  - texto: 'sudo apt update — O que faz: Atualiza a lista de pacotes. Não instala nada'
+  - texto: 'sudo apt upgrade — O que faz: Atualiza os pacotes já instalados'
+  - texto: 'sudo apt install nome — O que faz: Instala o pacote'
+  - texto: 'sudo apt remove nome — O que faz: Remove o pacote e mantém os arquivos de configuração'
+  - texto: Pacote é o arquivo que reúne o programa e o que ele precisa para funcionar.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Delete e Shift+Delete. O primeiro permite restaurar da Lixeira. O segundo não passa por ela.
+  - texto: update e upgrade. Update renova a lista. Upgrade atualiza os programas.
+  - texto: Copiar e recortar. Copiar deixa o original. Recortar move.
+  - texto: Windows+D e Windows+E. D é de desktop, a área de trabalho. E é do Explorador.
+  - texto: Mover e copiar ao arrastar no Ubuntu. O mesmo dispositivo move. Dispositivos diferentes copiam.
+flashcards:
+- id: c01
+  frente: Qual atalho bloqueia o computador no Windows?
+  verso: Windows+L
+  base: No Ubuntu, a tecla Super com L também bloqueia a tela.
+- id: c02
+  frente: Qual atalho abre o Explorador de Arquivos?
+  verso: Windows+E
+  base: E de Explorador.
+- id: c03
+  frente: O que Shift+Delete faz?
+  verso: Exclui o item sem mandar para a Lixeira.
+  base: Vale no Windows e no gerenciador do Ubuntu.
+- id: c04
+  frente: Qual tecla renomeia o item selecionado?
+  verso: F2
+  base: Funciona no Windows e no Ubuntu.
+- id: c05
+  frente: Qual atalho abre o histórico da área de transferência?
+  verso: Windows+V
+  base: O histórico precisa estar ligado.
+- id: c06
+  frente: Qual atalho abre o Gerenciador de Tarefas direto?
+  verso: Ctrl+Shift+Esc
+  base: Atalho do Windows.
+- id: c07
+  frente: Qual atalho cria uma pasta nova no Explorador?
+  verso: Ctrl+Shift+N
+  base: Atalho do Windows.
+- id: c08
+  frente: Que conta usar no dia a dia do Windows?
+  verso: A padrão. A de administrador fica para tarefas que precisam dela.
+  base: Menos poder, menos risco.
+- id: c09
+  frente: Como ligar a Lupa pelo teclado?
+  verso: Tecla Windows e sinal de mais.
+  base: Windows+Esc desliga.
+- id: c10
+  frente: O que sudo apt update faz?
+  verso: Atualiza a lista de pacotes disponíveis, sem instalar nada.
+  base: Rode antes do upgrade.
+- id: c11
+  frente: Qual comando remove um programa no Ubuntu?
+  verso: sudo apt remove, seguido do nome do pacote.
+  base: Os arquivos de configuração ficam.
+- id: c12
+  frente: Como ocultar um arquivo no Ubuntu?
+  verso: Colocar um ponto no começo do nome.
+  base: 'Exemplo: .notas.txt'
+- id: c13
+  frente: Qual caractere não pode aparecer em nome de arquivo no gerenciador do Ubuntu?
+  verso: A barra /.
+  base: Os demais são aceitos, mas alguns atrapalham em outros sistemas.
+- id: c14
+  frente: O que a tecla Super faz sozinha no Ubuntu?
+  verso: Abre e fecha o panorama de Atividades.
+  base: É a tecla com o logotipo do Windows.
+- id: d01
+  frente: No Linux, A.txt e a.txt são o mesmo arquivo?
+  verso: Não. O Linux diferencia maiúsculas de minúsculas.
+  base: Documentação do Ubuntu
+- id: d02
+  frente: Qual símbolo representa o diretório raiz no Linux?
+  verso: 'A barra: /. Não há letras de unidade como C:.'
+  base: Documentação do Ubuntu
+questoes:
+- id: q01
+  enunciado: 'No Explorador de Arquivos do Windows 11, um usuário selecionou um documento do disco do computador
+    e pressionou Shift+Delete, confirmando a ação. O documento:'
+  alternativas:
+  - foi excluído sem passar pela Lixeira.
+  - foi copiado para a área de transferência.
+  - foi para a Lixeira e pode ser restaurado por ela.
+  - ficou oculto na mesma pasta.
+  - foi recortado e aguarda ser colado.
+  correta: A
+  base: 'Delete: Lixeira. Shift+Delete: exclusão direta.'
+  explicacao: 'Shift+Delete pula a Lixeira. Quem manda o arquivo para ela é a tecla Delete sozinha. Dica: O Shift
+    muda o resultado. Leia o atalho inteiro.'
+- id: q02
+  enunciado: 'Um agente vai se afastar da mesa por alguns minutos e quer bloquear o computador com Windows 11, sem
+    fechar os programas. O atalho correto é:'
+  alternativas:
+  - Windows+D
+  - Windows+L
+  - Windows+E
+  - Alt+F4
+  - Windows+M
+  correta: B
+  base: Windows+L = bloquear
+  explicacao: 'Windows+L bloqueia e mantém tudo aberto. Windows+D só mostra a área de trabalho e Windows+M só minimiza
+    as janelas, sem proteger o acesso. Dica: Associe ao inglês lock, que quer dizer trancar.'
+- id: q03
+  enunciado: 'No gerenciador de arquivos do Ubuntu, um usuário arrastou, sem segurar outra tecla, um arquivo da
+    pasta pessoal do computador para um pen drive. O resultado padrão é que o arquivo:'
+  alternativas:
+  - foi movido e saiu da pasta pessoal.
+  - foi enviado para a Lixeira do pen drive.
+  - foi copiado e continua na pasta pessoal.
+  - virou apenas um atalho no pen drive.
+  - foi compactado e gravado no pen drive.
+  correta: C
+  base: 'Mesmo dispositivo: move. Dispositivos diferentes: copia.'
+  explicacao: 'Entre dispositivos diferentes, arrastar copia. A movimentação só é o padrão quando origem e destino
+    estão no mesmo dispositivo. Dica: Segurar Ctrl força a cópia e segurar Shift força a mudança de lugar.'
+- id: q04
+  enunciado: 'No terminal do Ubuntu, o comando que atualiza a lista de pacotes disponíveis, sem instalar nem atualizar
+    programas, é:'
+  alternativas:
+  - sudo apt upgrade
+  - sudo apt remove
+  - sudo apt install
+  - sudo apt update
+  - sudo apt --purge
+  correta: D
+  base: update = lista; upgrade = programas
+  explicacao: 'Update renova só a lista. Upgrade é que aplica as atualizações nos programas já instalados. Os nomes
+    parecidos são a armadilha. Dica: Primeiro se consulta a lista (update). Depois se melhora o que existe (upgrade).'
+- id: q05
+  enunciado: Assinale a associação correta entre o atalho do Windows 11 e a sua função.
+  alternativas:
+  - 'Windows+R: reiniciar o computador.'
+  - 'Alt+Tab: fechar a janela ativa.'
+  - 'Windows+I: abrir o navegador de internet.'
+  - 'F5: renomear o arquivo selecionado.'
+  - 'Ctrl+Shift+Esc: abrir o Gerenciador de Tarefas.'
+  correta: E
+  base: Lista oficial de atalhos do Windows
+  explicacao: 'Windows+R abre a caixa Executar, Alt+Tab alterna janelas, Windows+I abre as Configurações e F5 atualiza
+    a janela. Só o Gerenciador de Tarefas está certo. Dica: Em questão de associação, elimine primeiro os atalhos
+    que você usa todo dia.'
+- id: q06
+  enunciado: 'No Windows 11, um funcionário usa uma conta do tipo padrão. Em comparação com a conta de administrador,
+    a conta padrão:'
+  alternativas:
+  - é a mais indicada para o uso diário.
+  - impede o uso de programas já instalados.
+  - pode acessar os arquivos de todos os usuários.
+  - é a única que permite criar outras contas.
+  - dispensa o uso de senha para entrar.
+  correta: A
+  base: 'Administrador: configura, instala e acessa tudo. Padrão: uso diário.'
+  explicacao: 'O administrador tem mais poder, inclusive sobre arquivos de outros usuários. Por isso a recomendação
+    é usar a conta padrão no dia a dia e ter poucos administradores. Dica: Desconfie de alternativa que dá mais
+    poder à conta padrão.'
+- id: q07
+  enunciado: 'Um arquivo está selecionado no Explorador de Arquivos do Windows 11. A tecla que permite mudar o seu
+    nome é:'
+  alternativas:
+  - F1.
+  - F2.
+  - F4.
+  - F5.
+  - F11.
+  correta: B
+  base: F2 = renomear
+  explicacao: 'F2 abre o nome para edição. F5 apenas atualiza a janela. Dica: Não confunda F2 com F5. Uma renomeia,
+    a outra atualiza.'
+- id: q08
+  enunciado: 'No gerenciador de arquivos do Ubuntu, o arquivo "dados.txt" deve ficar oculto na exibição normal da
+    pasta. Para isso, basta:'
+  alternativas:
+  - mudar a extensão para .hid.
+  - escrever o nome todo em maiúsculas.
+  - renomear o arquivo para ".dados.txt".
+  - colocar um asterisco no fim do nome.
+  - trocar o ponto do nome por uma barra.
+  correta: C
+  base: Ponto no início do nome = arquivo oculto. Ctrl+H mostra.
+  explicacao: 'Nome iniciado por ponto fica oculto. A barra nem é aceita em nome de arquivo, e a extensão não esconde
+    nada. Dica: O ponto que esconde é o do começo do nome, não o da extensão.'
+- id: q09
+  enunciado: 'No Windows 11, para tirar um arquivo da pasta Downloads e deixá-lo somente na pasta Documentos, usando
+    o teclado, o usuário deve selecionar o arquivo e pressionar:'
+  alternativas:
+  - Ctrl+C na origem e Ctrl+V no destino.
+  - Ctrl+V na origem e Ctrl+X no destino.
+  - Ctrl+Z na origem e Ctrl+V no destino.
+  - Ctrl+X na origem e Ctrl+V no destino.
+  - Ctrl+A na origem e Ctrl+C no destino.
+  correta: D
+  base: 'Ctrl+X: recortar. Ctrl+C: copiar. Ctrl+V: colar.'
+  explicacao: 'Recortar e colar move o arquivo. Com Ctrl+C ele ficaria nas duas pastas, e o enunciado pede que fique
+    só no destino. Dica: Sublinhe a palavra "somente". Ela separa mover de copiar.'
+- id: q10
+  enunciado: 'Um cidadão com baixa visão precisa ampliar o conteúdo da tela no Windows 11. O recurso adequado e
+    o atalho para ligá-lo são, respectivamente:'
+  alternativas:
+  - Narrador e tecla Windows com sinal de menos.
+  - Lupa e tecla Windows com V.
+  - Lupa e tecla Windows com Esc.
+  - Narrador e tecla Windows com P.
+  - Lupa e tecla Windows com sinal de mais.
+  correta: E
+  base: 'Lupa: Windows e mais liga e amplia; menos reduz; Esc desliga.'
+  explicacao: 'A Lupa amplia a tela e liga com a tecla Windows e o sinal de mais. Windows com Esc faz o contrário:
+    desliga a Lupa. O Narrador lê a tela em voz alta. Dica: São duas perguntas em uma. Acerte o recurso e depois
+    o atalho.'

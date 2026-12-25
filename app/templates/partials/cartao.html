@@ -2,6 +2,7 @@
    formulario envia normalmente e a pagina recarrega com o proximo cartao.
    A resposta abre com <details> nativo: funciona mesmo se o CDN cair. #}
 {% from "partials/icones.html" import icone %}
+{% from "partials/ouvir.html" import botao_ouvir %}
 <div id="cartao-da-vez">
   {% if cartao %}
   <p class="mb-2 text-xs text-slate-400">
@@ -9,8 +10,11 @@
   </p>
   <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60">
     <div class="p-5">
-      <p class="text-[11px] font-bold uppercase tracking-widest text-slate-500">Pergunta</p>
-      <p class="mt-2 text-lg font-medium leading-snug">{{ cartao.frente }}</p>
+      <div class="flex items-center justify-between gap-2">
+        <p class="text-[11px] font-bold uppercase tracking-widest text-slate-500">Pergunta</p>
+        {{ botao_ouvir('#cartao-frente') }}
+      </div>
+      <p id="cartao-frente" class="mt-2 text-lg font-medium leading-snug">{{ cartao.frente }}</p>
     </div>
 
     <details class="group border-t border-slate-800">
@@ -18,9 +22,15 @@
         Mostrar resposta
       </summary>
       <div class="p-5">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">Resposta</p>
-        <p class="mt-2 text-lg leading-snug">{{ cartao.verso }}</p>
-        <p class="mt-2 text-xs text-slate-400">{{ cartao.base }}</p>
+        <div class="flex items-center justify-between gap-2">
+          <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">Resposta</p>
+          {{ botao_ouvir('#cartao-verso') }}
+        </div>
+        {# a base entra na leitura: "artigo 29, III" e parte da resposta #}
+        <div id="cartao-verso">
+          <p class="mt-2 text-lg leading-snug">{{ cartao.verso }}</p>
+          <p class="mt-2 text-xs text-slate-400">{{ cartao.base }}</p>
+        </div>
 
         <p class="mt-5 text-xs text-slate-400">Você sabia a resposta antes de abrir?</p>
         <form method="post" action="/estudo/cartoes/responder"

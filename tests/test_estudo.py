@@ -167,6 +167,25 @@ def test_mini_sorteia_10_questoes_diferentes_com_alternativas_embaralhadas(db, c
     assert [r.questao_chave for r in outra.respostas] != [r.questao_chave for r in prova.respostas]
 
 
+def test_mini_com_quatro_alternativas_embaralha_e_marca_so_as_quatro(db, ctb):
+    """Questao A-D (prova de Jaguaribe): o embaralho tem quatro letras e a
+    quinta posicao nao existe na tela, entao nao pode ser marcada."""
+    from dataclasses import replace
+
+    def quatro(q):
+        erradas = [a for a in q.alternativas if a != q.certa][:3]
+        return replace(q, alternativas=(*erradas, q.certa), correta="D")
+
+    curto = replace(ctb, questoes=tuple(quatro(q) for q in ctb.questoes))
+    prova = estudo.iniciar_mini(db, curto, sorteio=random.Random(7))
+    assert all(sorted(r.embaralho) == list("ABCD") for r in prova.respostas)
+    r = prova.respostas[0]
+    estudo.marcar(db, prova, r.ordem, 3)
+    assert r.marcada == r.embaralho[3]
+    with pytest.raises(ValueError):
+        estudo.marcar(db, prova, r.ordem, 4)
+
+
 def test_alternativa_marcada_na_tela_e_a_que_vale(db, ctb):
     """A tela mostra as alternativas na ordem sorteada; o que se grava e a
     letra original. Trocar as duas coisas daria gabarito errado em silencio."""
@@ -509,3 +528,24 @@ def test_hoje_e_cartao_da_meta_levam_ao_estudo(cliente, ctb):
     r = cliente.post(f"/estudo/{chave}/mini", data={"meta": meta_id}, follow_redirects=False)
     with SessionLocal() as db:
         assert db.get(ProvaEstudo, int(r.headers["location"].rsplit("/", 1)[1])).meta_id == meta_id
+
+
+# ------------------------------------------------- conteudo de pacote (varios assuntos)
+def test_erro_de_pacote_vai_para_o_assunto_que_o_plano_tem(db):
+    """O pacote "infracoes" cobre tres assuntos do edital. Num plano que so
+    tem o segundo deles, o erro cai nele — nao se perde por o principal faltar."""
+    pacote = acervo.por_chave("pacote-infracoes")
+    assert pacote.tambem, "o teste precisa de um conteudo com mais de um assunto"
+    ed = Edital(nome="Edital Pacote", banca="B", data_prova=date(2027, 3, 20))
+    disciplina = Disciplina(edital=ed, nome="CTB", peso=1, ordem=0)
+    assunto = Assunto(disciplina=disciplina, nome=pacote.tambem[0], ordem=0, horas_teoria=1)
+    plano = Plano(edital=ed, nome="Plano Pacote", data_inicio=HOJE, ativo=True,
+                  minutos_seg=120, minutos_ter=120, minutos_qua=120, minutos_qui=120,
+                  minutos_sex=120, minutos_sab=120, minutos_dom=0)
+    db.add_all([ed, disciplina, assunto, plano])
+    db.commit()
+    prova = estudo.iniciar_mini(db, pacote, sorteio=random.Random(1))
+    _responder_tudo(db, prova, erradas=2)
+    assert estudo.entregar(db, prova, plano) == 2
+    erros = db.scalars(select(Erro).where(Erro.plano_id == plano.id)).all()
+    assert {e.assunto_id for e in erros} == {assunto.id}

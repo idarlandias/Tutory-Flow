@@ -106,11 +106,13 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
     """O bloco do topo: o que estudar agora, o anel do dia e o atraso."""
     total = sum(m.minutos for m in metas)
     feito = sum(m.minutos for m in metas if m.status == StatusMeta.CONCLUIDA)
+    agora = painel_hoje.estudar_agora(db, metas, atrasadas)
     return {
         "plano": plano,
         "dia": alvo,
         "hoje": date.today(),
-        "agora": painel_hoje.estudar_agora(db, metas, atrasadas),
+        "agora": agora,
+        "passos": painel_hoje.passos_do_dia(metas, agora["meta"] if agora else None),
         "atraso": painel_hoje.atraso(atrasadas, alvo),
         "cartoes_hoje": estudo.cartoes_para_hoje(db),
         # a contagem das provas e a sequencia moram no cartao do anel, que o

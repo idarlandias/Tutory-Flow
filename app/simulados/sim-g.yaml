@@ -1,0 +1,1029 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-g
+nome: Itaitinga, guarda municipal
+banca: IDIB
+alternativas: 5
+duracao_minutos: 240
+total_de_pontos: 70
+minimo_total: 35
+conferido_em: '2026-12-24'
+aviso: Simulado importado da página de estudos em 24/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Específicos
+  questoes: 20
+  pontos_cada: 2
+  minimo_de_acertos: 10
+- materia: Português
+  questoes: 15
+  pontos_cada: 1
+  minimo_de_acertos: 8
+- materia: Itaitinga
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+- materia: Lógica
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+- materia: Informática
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+textos:
+  t1: |-
+    O TABULEIRO
+
+    Havia uma praça que todos evitavam depois das seis da tarde. Não constava, nos registros, nenhum crime grave naquele lugar; constava, isso sim, uma lâmpada queimada havia meses, um banco quebrado e um mato que crescia sem pedir licença. O medo, que adora um vazio, instalou-se ali.
+
+    A mudança começou por onde ninguém esperava. Duas vizinhas pediram a troca da lâmpada e, enquanto aguardavam a resposta, levaram para lá um tabuleiro de damas. Na semana seguinte, o serviço foi feito. Em um mês, já eram quatro mesas, um carrinho de pipoca e uma roda de conversa. Os guardas municipais, que antes só passavam de viatura, começaram a descer e a conversar com os frequentadores.
+
+    Alguém dirá que a guarda espantou o perigo. Outro jurará que foi a luz. É provável que ambos tenham um pouco de razão, contanto que não se esqueçam do tabuleiro. Uma praça iluminada e vazia continua sendo um lugar onde se anda depressa; uma praça cheia ensina a andar devagar. A segurança, nesse caso, não chegou de sirene ligada: veio com as pessoas que resolveram ficar e com o poder público que, finalmente, sentou ao lado delas.
+  t2: |-
+    AVISO AOS FREQUENTADORES DO PARQUE
+
+    A partir de segunda-feira, o portão dos fundos ficará fechado para reforma. A entrada e a saída serão feitas apenas pelo portão principal, das 5h às 21h.
+
+    Animais são bem-vindos, desde que estejam presos à guia. Bicicletas só podem circular na pista externa; na trilha, devem ser empurradas.
+
+    Quem encontrar objeto perdido deve entregá-lo na sala da Guarda Municipal, ao lado do portão principal. Os objetos não procurados em trinta dias serão doados.
+
+    A administração
+questoes:
+- numero: 1
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'A ideia central do texto é que a segurança da praça:'
+  alternativas:
+  - foi garantida apenas pela troca da lâmpada queimada.
+  - nasceu da presença das pessoas e do poder público.
+  - piorou depois que os guardas deixaram de usar a viatura.
+  - dependia da prisão dos criminosos que ocupavam o lugar.
+  - só interessava às duas vizinhas que jogavam damas.
+  gabarito: B
+  comentario: 'O último período junta os dois lados: as pessoas que resolveram ficar e o poder público que sentou
+    ao lado delas. A lâmpada ajudou, mas o texto avisa que praça iluminada e vazia continua sendo lugar de andar
+    depressa.'
+  dica: Quando o texto dá razão a dois lados, desconfie da opção que escolhe um só.
+  fonte: 'Ideia central: resume o texto inteiro, não um detalhe'
+  conferido: true
+- numero: 2
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'Do primeiro parágrafo, infere-se que o medo dos moradores era causado, sobretudo:'
+  alternativas:
+  - pelos crimes graves já registrados.
+  - pela falta de árvores na praça.
+  - pela presença constante da viatura.
+  - pelas mesas montadas à noite.
+  - pelo abandono visível do lugar.
+  gabarito: E
+  comentario: O texto diz que não havia registro de crime grave e, em seguida, lista a lâmpada queimada, o banco
+    quebrado e o mato. É o abandono que explica o medo. As mesas só aparecem depois, quando a situação melhora.
+  dica: A expressão "isso sim" corrige o que veio antes. A resposta costuma estar no que vem depois dela.
+  fonte: 'Inferência: conclusão tirada da oposição entre "não constava" e "constava, isso sim"'
+  conferido: true
+- numero: 3
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'Com a expressão "contanto que não se esqueçam do tabuleiro", o autor:'
+  alternativas:
+  - lembra que os frequentadores também tiveram papel na mudança.
+  - afirma que a luz e a guarda não tiveram efeito nenhum.
+  - critica as vizinhas por levarem um jogo para a praça.
+  - informa que o tabuleiro foi perdido por um dos guardas.
+  - defende que a prefeitura compre jogos para as praças.
+  gabarito: A
+  comentario: 'O tabuleiro representa as pessoas que ocuparam a praça. O autor aceita as explicações da guarda e
+    da luz, mas com essa condição. Ele não nega o efeito delas: diz que ambos têm "um pouco de razão".'
+  dica: Se um objeto simples volta no fim do texto, ou está no título, ele costuma representar a ideia principal.
+  fonte: Condição (contanto que) e uso de um objeto para representar as pessoas
+  conferido: true
+- numero: 4
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: |-
+    Considere os trechos do texto.
+
+    I. "um mato que crescia sem pedir licença"
+    II. "Duas vizinhas pediram a troca da lâmpada"
+    III. "O medo, que adora um vazio, instalou-se ali"
+    IV. "levaram para lá um tabuleiro de damas"
+
+    Há sentido figurado:
+  alternativas:
+  - em I e II, apenas.
+  - em II e IV, apenas.
+  - em I e III, apenas.
+  - em III e IV, apenas.
+  - em I, III e IV, apenas.
+  gabarito: C
+  comentario: 'Mato não pede licença e medo não adora nada nem se instala: são ações de gente atribuídas a coisas.
+    Já pedir a troca da lâmpada e levar um tabuleiro são fatos que acontecem ao pé da letra.'
+  dica: Pergunte se dá para filmar a cena exatamente como está escrita. Se não dá, o sentido é figurado.
+  fonte: 'Sentido figurado: palavra usada fora do valor literal, aqui por personificação'
+  conferido: true
+- numero: 5
+  materia: Português
+  assunto: pt1
+  texto: t2
+  enunciado: 'Com o aviso já em vigor, agiu de acordo com as regras o frequentador que:'
+  alternativas:
+  - saiu pelo portão dos fundos antes das 21h.
+  - soltou o cachorro da guia na pista externa.
+  - pedalou devagar na trilha porque ela estava vazia.
+  - entrou na trilha às 20h, empurrando a bicicleta.
+  - guardou em casa um boné achado, à espera do dono.
+  gabarito: D
+  comentario: Às 20h o parque ainda está aberto e, na trilha, a bicicleta deve ser empurrada. O portão dos fundos
+    está fechado, o animal precisa estar preso à guia em qualquer lugar e o objeto achado vai para a sala da Guarda.
+  dica: 'Em aviso, confira cada parte da opção: lugar, horário e modo. Basta uma falhar para a opção cair.'
+  fonte: 'Informação explícita: regra do aviso aplicada a um caso'
+  conferido: true
+- numero: 6
+  materia: Português
+  assunto: pt4
+  texto: t2
+  enunciado: No aviso, a expressão "desde que" indica condição. Assinale a frase em que ela indica tempo.
+  alternativas:
+  - O visitante pode entrar desde que apresente o documento.
+  - A praça está mais limpa desde que a nova equipe chegou.
+  - A festa será na quadra, desde que não chova.
+  - O som é permitido, desde que termine às dez da noite.
+  - Aceito trocar o plantão desde que haja folga no domingo.
+  gabarito: B
+  comentario: '"Desde que a nova equipe chegou" marca o momento em que a limpeza começou. Nas demais, a expressão
+    equivale a "contanto que": uma coisa só vale se a outra acontecer.'
+  dica: 'Olhe o verbo: "chegou", fato certo, indica tempo; "apresente", hipótese, indica condição.'
+  fonte: 'Desde que: tempo com verbo no indicativo; condição com verbo no subjuntivo'
+  conferido: true
+- numero: 7
+  materia: Português
+  assunto: pt1
+  enunciado: 'Assinale a opção que completa a frase: "O guarda agiu com ______ ao acompanhar o cumprimento do ______
+    judicial e registrou que o suspeito foi preso em ______."'
+  alternativas:
+  - descrição / mandado / flagrante
+  - discrição / mandato / flagrante
+  - discrição / mandado / fragrante
+  - descrição / mandato / fragrante
+  - discrição / mandado / flagrante
+  gabarito: E
+  comentario: Discrição é a qualidade de quem é reservado; descrição é o ato de descrever. Mandado é a ordem do
+    juiz; mandato é o período de um cargo eletivo. Flagrante é o que se vê na hora; fragrante é perfumado.
+  dica: Mandado vem de mandar, e juiz manda. Mandato é o de prefeito e vereador.
+  fonte: 'Parônimos: discrição e descrição, mandado e mandato, flagrante e fragrante'
+  conferido: true
+- numero: 8
+  materia: Português
+  assunto: pt2
+  enunciado: 'Assinale a opção que completa a frase: "A ______ da quadra foi aprovada na ______ de ontem da Câmara,
+    e o termo está na ______ de eventos da prefeitura."'
+  alternativas:
+  - seção / sessão / cessão
+  - sessão / seção / cessão
+  - cessão / sessão / seção
+  - cessão / seção / sessão
+  - seção / cessão / sessão
+  gabarito: C
+  comentario: Cessão é o ato de ceder. Sessão é a reunião com começo e fim. Seção é a parte ou o setor de um órgão.
+    A pronúncia é a mesma, e por isso só o sentido resolve.
+  dica: 'Comece pela mais fácil: cessão tem c de ceder. Depois separe reunião (sessão, com ss) de setor (seção,
+    com ç).'
+  fonte: 'Homônimos: cessão (ceder), sessão (reunião), seção (divisão, setor)'
+  conferido: true
+- numero: 9
+  materia: Português
+  assunto: pt2
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Os guardas ______ rádio, mas o posto
+    do centro só ______ um, que ontem ninguém ______ usar por falta de bateria."'
+  alternativas:
+  - têm / tem / pôde
+  - tem / têm / pôde
+  - têm / tem / pode
+  - têm / têm / pôde
+  - tem / tem / pode
+  gabarito: A
+  comentario: 'No plural, o verbo ter leva acento: os guardas têm. No singular, não: o posto tem. A palavra "ontem"
+    pede o passado, pôde, com acento. "Pode", sem acento, é presente.'
+  dica: Antes de escolher, ache o sujeito de cada lacuna e a palavra de tempo da frase.
+  fonte: Acento que distingue têm (plural) de tem (singular) e pôde (passado) de pode (presente)
+  conferido: true
+- numero: 10
+  materia: Português
+  assunto: pt2
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "O parque fica ______ duas quadras
+    do posto. A equipe começa o serviço ______ noite e só volta ______ casa de manhã."'
+  alternativas:
+  - à / à / a
+  - há / à / à
+  - a / a / à
+  - a / à / a
+  - há / a / a
+  gabarito: D
+  comentario: 'Distância pede "a" sem acento, e "duas quadras" não tem artigo. "À noite" é locução feminina, com
+    crase. "Casa", no sentido de lar e sem nada que a determine, dispensa artigo: volta a casa. "Há" serve para
+    tempo passado ou existência.'
+  dica: 'Casa sozinha não leva crase; casa de alguém leva: voltou a casa, mas voltou à casa dos pais.'
+  fonte: A em distância; crase em locução feminina; sem crase antes de casa (lar) sem determinante
+  conferido: true
+- numero: 11
+  materia: Português
+  assunto: pt2
+  enunciado: Assinale a frase pontuada corretamente, segundo a norma-padrão.
+  alternativas:
+  - O guarda ao ver a fumaça, chamou os bombeiros.
+  - O guarda, ao ver a fumaça, chamou os bombeiros.
+  - O guarda, ao ver a fumaça chamou os bombeiros.
+  - O guarda ao ver a fumaça chamou, os bombeiros.
+  - Ao ver a fumaça o guarda, chamou os bombeiros.
+  gabarito: B
+  comentario: '"Ao ver a fumaça" está no meio, entre o sujeito e o verbo, e por isso fica entre duas vírgulas. Com
+    uma vírgula só, ela separa o sujeito do verbo. Também não cabe vírgula entre "chamou" e "os bombeiros", que
+    é o complemento.'
+  dica: Tire o trecho que está entre as vírgulas. Se a frase continuar inteira, as duas estão no lugar certo.
+  fonte: 'Oração intercalada: uma vírgula de cada lado; proibido separar sujeito, verbo e complemento'
+  conferido: true
+- numero: 12
+  materia: Português
+  assunto: pt3
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Era meio-dia e ______ quando as guardas,
+    elas ______, buscaram ______ cadeiras para acomodar o público."'
+  alternativas:
+  - meio / mesmas / bastantes
+  - meia / mesmas / bastante
+  - meio / mesmo / bastante
+  - meia / mesmo / bastante
+  - meia / mesmas / bastantes
+  gabarito: E
+  comentario: Meio-dia e meia, porque a palavra escondida é hora. "Mesmas" acompanha "elas". "Bastantes", ligado
+    ao substantivo "cadeiras", vai ao plural. A tentação é deixar "bastante" no singular, como quando ele acompanha
+    verbo ou adjetivo.
+  dica: Troque bastante por muito. Deu "muitas cadeiras"? Então é bastantes. Deu "muito cansadas"? Então é bastante.
+  fonte: 'Concordância nominal: meia (hora), mesmas (elas), bastantes (cadeiras)'
+  conferido: true
+- numero: 13
+  materia: Português
+  assunto: pt3
+  enunciado: Assinale a frase em que a preposição antes do pronome relativo está de acordo com a regência, segundo
+    a norma-padrão.
+  alternativas:
+  - A colega em quem mais confio está de férias.
+  - O relatório de que me referi está na gaveta.
+  - O parque em que os guardas cuidam fica no centro.
+  - A reunião com que participei durou pouco.
+  - A regra em que ele discorda é antiga.
+  gabarito: A
+  comentario: 'Quem confia, confia em alguém: em quem confio. Nas outras, o verbo pede outra preposição: referir-se
+    a (a que me referi), cuidar de (de que cuidam), participar de (de que participei) e discordar de (de que discorda).'
+  dica: 'Desmonte a frase e ponha na ordem direta: confio em alguém, cuidam de algo. A preposição que aparecer é
+    a que vai antes do relativo.'
+  fonte: A preposição exigida pelo verbo vem antes do pronome relativo
+  conferido: true
+- numero: 14
+  materia: Português
+  assunto: pt4
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Quando você ______ o coordenador,
+    avise-me. Se ele ______ outra escala, conversaremos."'
+  alternativas:
+  - ver / propor
+  - ver / propuser
+  - vir / propor
+  - vir / propuser
+  - viu / propusesse
+  gabarito: D
+  comentario: 'As duas lacunas pedem o futuro do subjuntivo. O de ver é vir: quando você vir. O de propor segue
+    o de pôr: se ele puser, se ele propuser. "Ver" e "propor" são infinitivos, e a troca é o erro mais comum.'
+  dica: 'Parta de "eles viram" e "eles propuseram" e corte o final -am: vir, propuser.'
+  fonte: 'Futuro do subjuntivo: ver faz vir; propor faz propuser'
+  conferido: true
+- numero: 15
+  materia: Português
+  assunto: pt5
+  enunciado: |-
+    Quanto à colocação do pronome, segundo a norma-padrão, analise as frases.
+
+    I. Quem lhe contou sobre a mudança?
+    II. Tudo resolveu-se no mesmo dia.
+    III. Em se tratando de segurança, toda informação ajuda.
+    IV. Convidaria-te para a festa do bairro.
+
+    Estão corretas:
+  alternativas:
+  - I e IV, apenas.
+  - II e III, apenas.
+  - I e III, apenas.
+  - II e IV, apenas.
+  - I, II e III, apenas.
+  gabarito: C
+  comentario: '"Quem", em pergunta, puxa o pronome para antes. "Em" seguido de verbo no gerúndio também: em se tratando.
+    "Tudo" é indefinido e atrai: tudo se resolveu. Com "convidaria", o pronome não pode vir no fim: convidar-te-ia.'
+  dica: 'Dois erros fáceis de achar: pronome colado no fim de verbo terminado em -rá ou -ria, e pronome depois de
+    tudo, nada, alguém.'
+  fonte: Próclise com interrogativo, indefinido e em + gerúndio; pronome não vem depois de verbo no futuro
+  conferido: true
+- numero: 16
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'Duas viaturas da Guarda saíram do território de Itaitinga: uma cruzou o limite leste e a outra, o
+    limite oeste. Segundo o perfil municipal do IPECE, elas entraram, respectivamente, em:'
+  alternativas:
+  - Pacatuba e Aquiraz.
+  - Eusébio e Horizonte.
+  - Guaiúba e Fortaleza.
+  - Horizonte e Eusébio.
+  - Aquiraz e Pacatuba.
+  gabarito: E
+  comentario: Aquiraz fica a leste e Pacatuba, a oeste. A troca da ordem é a isca principal. Fortaleza e Eusébio
+    ficam ao norte, e Horizonte e Guaiúba, ao sul.
+  dica: '"Respectivamente" manda seguir a ordem do enunciado: primeiro leste, depois oeste.'
+  fonte: IPECE, perfil municipal de Itaitinga, limites
+  conferido: true
+- numero: 17
+  materia: Itaitinga
+  assunto: it1
+  enunciado: |-
+    Sobre a economia e o clima de Itaitinga, conforme a página da Prefeitura e o perfil municipal do IPECE, analise as assertivas.
+
+    I. Brita, rochas ornamentais, areia e argila fazem parte da atividade mineral do Município.
+    II. No PIB de 2013, a indústria teve participação maior que a dos serviços.
+    III. No PIB de 2013, a agropecuária teve a menor participação entre os três setores.
+    IV. As chuvas se concentram de agosto a dezembro.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - I e III, apenas.
+  - II e IV, apenas.
+  - I, III e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: B
+  comentario: A mineração é a marca da cidade, mas os serviços lideraram o PIB de 2013, com 72,47%, contra 26,28%
+    da indústria e 1,26% da agropecuária. As chuvas vêm de janeiro a maio.
+  dica: Atividade mais conhecida não é o mesmo que maior fatia do PIB.
+  fonte: Site da Prefeitura, economia; IPECE, perfil municipal 2016
+  conferido: true
+- numero: 18
+  materia: Itaitinga
+  assunto: it2
+  enunciado: |-
+    Conforme a Lei Orgânica de Itaitinga, associe a decisão ou o pedido ao número de vereadores exigido.
+
+    1. Um terço dos membros
+    2. Maioria absoluta dos membros
+    3. Dois terços dos membros
+
+    ( ) Rejeitar o veto do Prefeito.
+    ( ) Requerer comissão parlamentar de inquérito.
+    ( ) Conceder o título de Cidadão Honorário.
+    ( ) Aprovar lei complementar.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 1, 2 e 2.
+  - 2, 3, 3 e 1.
+  - 3, 2, 1 e 3.
+  - 2, 1, 3 e 2.
+  - 2, 1, 2 e 3.
+  gabarito: D
+  comentario: Veto e lei complementar pedem maioria absoluta. A CPI é requerida por um terço. O título de Cidadão
+    Honorário exige dois terços. Quem acha o veto mais grave que o título costuma trocar os dois.
+  dica: Comece pela CPI, que é um terço, e corte as sequências sem o 1 na segunda posição.
+  fonte: LOM, arts. 29, 32, XIV, 54 e 55, § 3º
+  conferido: true
+- numero: 19
+  materia: Itaitinga
+  assunto: it3
+  enunciado: 'O edital de um concurso da Prefeitura de Itaitinga fixou a validade em 1 ano. Antes do fim desse prazo,
+    a administração decidiu prorrogá-la. Pela Lei Orgânica, a prorrogação poderá ocorrer:'
+  alternativas:
+  - uma única vez, por mais 1 ano.
+  - uma única vez, por mais 2 anos.
+  - duas vezes, por 1 ano em cada uma.
+  - quantas vezes for preciso, até somar 4 anos.
+  - uma única vez, por mais 6 meses, no máximo.
+  gabarito: A
+  comentario: A validade é de até 2 anos, e a prorrogação é única e por igual período. Se o edital fixou 1 ano,
+    o período igual é de 1 ano. Os 2 anos são o teto da validade inicial, não a medida da prorrogação.
+  dica: Igual período quer dizer igual ao que o edital fixou. Leia o prazo do caso.
+  fonte: LOM, art. 97, III
+  conferido: true
+- numero: 20
+  materia: Itaitinga
+  assunto: it4
+  enunciado: |-
+    Com base na Lei Municipal 386/2010, o Estatuto dos Servidores de Itaitinga, analise as assertivas.
+
+    I. O servidor afastado para tratar de interesses particulares pode desistir a qualquer tempo e reassumir o cargo.
+    II. O tempo de afastamento para estágio probatório em outro cargo conta, no cargo antigo, para todos os efeitos.
+    III. O afastamento integral para mestrado ou doutorado é concedido sem remuneração.
+    IV. A conduta escandalosa na repartição está entre os motivos de demissão.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - I e IV, apenas.
+  - I, III e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: C
+  comentario: O tempo no estágio de outro cargo não conta no antigo para nenhum efeito, e isso derruba a assertiva
+    II. A III também cai, porque o afastamento para estudo é o único remunerado dos três.
+  dica: Pergunte a quem interessa o afastamento. Só o estudo, feito no interesse da administração, mantém o pagamento.
+  fonte: Lei 386/2010, arts. 56, § 1º, 112, § 2º, 117, § 1º, e 171, V
+  conferido: true
+- numero: 21
+  materia: Lógica
+  assunto: lo1
+  enunciado: |-
+    Considere verdadeiras as premissas:
+
+    I. A viatura está em ronda ou está na base.
+    II. Se a viatura está na base, então o portão está fechado.
+    III. O portão não está fechado.
+
+    É correto concluir que:
+  alternativas:
+  - a viatura está na base e não está em ronda.
+  - a viatura está em ronda e não está na base.
+  - a viatura não está em ronda nem na base.
+  - a viatura está na base ou o portão está fechado.
+  - a viatura não está em ronda ou o portão está fechado.
+  gabarito: B
+  comentario: O portão não está fechado, então a viatura não está na base. Como ela está em ronda ou na base, só
+    resta a ronda. As duas opções com "ou" são falsas porque as duas partes de cada uma são falsas.
+  dica: Comece pela premissa simples, a que não tem conectivo, e volte para as outras.
+  fonte: De q → r com ~r, conclui-se ~q; de p ∨ q com ~q, conclui-se p
+  conferido: true
+- numero: 22
+  materia: Lógica
+  assunto: lo2
+  enunciado: 'De um grupo de 80 guardas, 45 fizeram o curso de primeiros socorros, 38 fizeram o de defesa pessoal
+    e 12 fizeram os dois. O número de guardas que fizeram exatamente um dos cursos é:'
+  alternativas:
+  - '9'
+  - '12'
+  - '71'
+  - '83'
+  - '59'
+  gabarito: E
+  comentario: Só primeiros socorros são 33 e só defesa pessoal são 26, num total de 59. O número 71 conta quem fez
+    pelo menos um curso, e inclui os 12 que fizeram os dois.
+  dica: '"Exatamente um" exclui quem fez os dois. "Pelo menos um" inclui.'
+  fonte: '(45 - 12) + (38 - 12) = 33 + 26 = 59; conferência: 71 - 12 = 59'
+  conferido: true
+- numero: 23
+  materia: Lógica
+  assunto: lo3
+  enunciado: 'Uma guarda municipal tem 60 integrantes, e 40% são mulheres. Ninguém vai sair, e só mulheres serão
+    admitidas, até que elas sejam 50% do total. O número de mulheres admitidas será:'
+  alternativas:
+  - '12'
+  - '6'
+  - '10'
+  - '18'
+  - '30'
+  gabarito: A
+  comentario: Hoje são 24 mulheres e 36 homens. Para chegar à metade, elas também precisam ser 36, então entram
+    12. A resposta 6 vem de calcular 10% de 60, mas o total aumenta com as admissões.
+  dica: Ache o que não muda. Aqui é o número de homens, e a conta parte dele.
+  fonte: '40% de 60 = 24; 60 - 24 = 36; 36 - 24 = 12; conferência: 36 ÷ 72 = 50%'
+  conferido: true
+- numero: 24
+  materia: Lógica
+  assunto: lo4
+  enunciado: Postes foram instalados em linha reta, com a mesma distância entre vizinhos. O 3º poste está a 14 m
+    do portão e o 8º, a 39 m, no mesmo sentido. O 15º poste está a que distância do portão?
+  alternativas:
+  - 69 m
+  - 75 m
+  - 74 m
+  - 79 m
+  - 70 m
+  gabarito: C
+  comentario: Do 3º ao 8º poste são 5 intervalos e 25 m, então cada um mede 5 m. Do 8º ao 15º são 7 intervalos,
+    ou 35 m, e 39 + 35 = 74. O 75 vem de multiplicar 15 por 5 e ignorar onde está o 1º poste.
+  dica: Conte intervalos, não postes. Dá para partir de qualquer termo conhecido.
+  fonte: 'r = (39 - 14) ÷ (8 - 3) = 5; a₁₅ = 39 + 7 × 5 = 74; conferência: a₁ = 4 e 4 + 14 × 5 = 74'
+  conferido: true
+- numero: 25
+  materia: Lógica
+  assunto: lo5
+  enunciado: Com os algarismos 1, 2, 3, 4, 5, 6 e 7, quantos números pares de três algarismos diferentes podem ser
+    formados?
+  alternativas:
+  - '210'
+  - '147'
+  - '120'
+  - '90'
+  - '105'
+  gabarito: D
+  comentario: 'O último algarismo tem 3 opções: 2, 4 ou 6. Sobram 6 para uma casa e 5 para a outra, o que dá 90.
+    O 210 conta também os ímpares, e o 147 permite repetir algarismo.'
+  dica: Comece pela casa que tem restrição. Em número par, é a última.
+  fonte: '3 × 6 × 5 = 90; conferência: total 7 × 6 × 5 = 210, menos ímpares 4 × 6 × 5 = 120'
+  conferido: true
+- numero: 26
+  materia: Informática
+  assunto: in2
+  enunciado: |-
+    Analise as assertivas sobre o Windows 11 e o Ubuntu.
+
+    I. No Windows, a tecla Windows com E abre o Explorador de Arquivos.
+    II. No Windows, a tecla Windows com D bloqueia o computador.
+    III. No gerenciador de arquivos do Ubuntu, arrastar um arquivo para outra pasta do mesmo dispositivo, sem segurar outra tecla, move o arquivo.
+    IV. No Ubuntu, sudo apt upgrade só renova a lista de pacotes, sem atualizar os programas.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e IV, apenas.
+  - I e III, apenas.
+  - I, III e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: C
+  comentario: Windows+D mostra ou oculta a área de trabalho, e quem bloqueia é Windows+L. Renovar a lista é tarefa
+    do update. O upgrade atualiza os pacotes já instalados.
+  dica: Assertiva que descreve a função certa com o nome do vizinho é a troca mais comum.
+  fonte: Atalhos oficiais do Windows; ajuda do GNOME sobre copiar e mover; documentação do Ubuntu sobre apt
+  conferido: true
+- numero: 27
+  materia: Informática
+  assunto: in3
+  enunciado: 'Uma minuta de ofício no Word vai passar por três revisores. O autor quer que cada trecho incluído
+    ou excluído fique marcado, para depois aceitar ou rejeitar cada mudança. Antes de enviar o arquivo, ele deve
+    ativar:'
+  alternativas:
+  - Controlar Alterações, na guia Revisão.
+  - Localizar e Substituir, na guia Página Inicial.
+  - Sumário, na guia Referências.
+  - Quebras, na guia Layout.
+  - Ortografia e Gramática, na guia Revisão.
+  gabarito: A
+  comentario: Controlar Alterações marca o que entra e o que sai, e o autor decide depois sobre cada mudança. A
+    verificação ortográfica também fica em Revisão, mas só aponta erros de escrita e não registra o que os revisores
+    mudaram.
+  dica: Aceitar e rejeitar são as palavras que identificam esse recurso.
+  fonte: 'Word: guia Revisão, Controlar Alterações'
+  conferido: true
+- numero: 28
+  materia: Informática
+  assunto: in4
+  enunciado: 'No Excel, B2 = 8, B3 está vazia, B4 = 4, B5 = 0 e B6 contém o texto "faltou". As fórmulas =MÉDIA(B2:B6)
+    e =SOMA(B2:B6)/CONT.VALORES(B2:B6) retornam, respectivamente:'
+  alternativas:
+  - 4 e 4.
+  - 3 e 3.
+  - 3 e 4.
+  - 6 e 3.
+  - 4 e 3.
+  gabarito: E
+  comentario: 'A soma é 12 nas duas. MÉDIA divide pelas 3 células com número, e o zero entra: dá 4. CONT.VALORES
+    conta também o texto, então a segunda divide por 4 e dá 3. O 6 aparece quando se deixa o zero fora da média.'
+  dica: Pergunte por quanto cada fórmula divide. Só a célula vazia fica fora das duas.
+  fonte: 'MÉDIA: 12 ÷ 3 = 4; CONT.VALORES = 4 células não vazias, e 12 ÷ 4 = 3'
+  conferido: true
+- numero: 29
+  materia: Informática
+  assunto: in5
+  enunciado: 'Um relatório com dados de cidadãos está no Google Drive. Três colegas, já adicionados pelo e-mail,
+    devem apenas ler o arquivo. Se um deles repassar o link a outra pessoa, ela não deve conseguir abrir. A configuração
+    adequada é:'
+  alternativas:
+  - acesso geral "Qualquer pessoa com o link" e papel de Leitor.
+  - acesso geral "Qualquer pessoa com o link" e colegas como Editores.
+  - acesso geral "Restrito" e colegas como Editores.
+  - acesso geral "Restrito" e colegas como Leitores.
+  - acesso geral "Qualquer pessoa com o link" e papel de Comentador.
+  gabarito: D
+  comentario: No modo Restrito, só abre quem recebeu acesso, e o link repassado não basta. O papel de Leitor impede
+    mudanças. Com "Qualquer pessoa com o link", mesmo como Leitor, um estranho abriria o relatório.
+  dica: 'São duas decisões: quem abre e o que pode fazer. Confira as duas em cada opção.'
+  fonte: 'Google Drive: Restrito abre só para quem tem acesso; Leitor vê, mas não comenta nem edita'
+  conferido: true
+- numero: 30
+  materia: Informática
+  assunto: in6
+  enunciado: |-
+    De acordo com a Lei nº 13.709/2018 (LGPD), analise as assertivas.
+
+    I. Guardar um cadastro de cidadãos já é uma forma de tratamento de dados.
+    II. A impressão digital usada para liberar a entrada de uma pessoa é dado pessoal sensível.
+    III. O consentimento do titular é a única base que autoriza o tratamento de dados pessoais.
+    IV. O controlador deve comunicar à ANPD e ao titular o incidente de segurança que possa causar risco ou dano relevante.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - I, II e IV, apenas.
+  - III e IV, apenas.
+  - I, II e III, apenas.
+  - I, II, III e IV.
+  gabarito: B
+  comentario: A palavra "única" derruba a assertiva III. O consentimento é uma entre várias bases, e a administração
+    pública pode tratar dados, por exemplo, para executar políticas públicas. Armazenar é tratar, e a biometria
+    está na lista dos sensíveis.
+  dica: '"Única", "sempre" e "somente" pedem cuidado. Procure a exceção na lei.'
+  fonte: Lei 13.709, arts. 5º, II e X, 7º e 48
+  conferido: true
+- numero: 31
+  materia: Específicos
+  assunto: gu1
+  enunciado: |-
+    Sobre as competências específicas das guardas municipais, previstas na Lei 13.022/2014, analise as assertivas.
+
+    I. Proteger o patrimônio ecológico, histórico e cultural do Município, inclusive com medidas educativas e preventivas.
+    II. Exercer as competências de trânsito que lhes forem conferidas nas vias municipais, nos termos do CTB ou por convênio.
+    III. Instaurar inquérito para apurar infrações penais contra bens municipais.
+    IV. Contribuir no estudo de impacto na segurança local quando se constrói empreendimento de grande porte.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, III e IV, apenas.
+  - I, II e IV, apenas.
+  - I, II, III e IV.
+  gabarito: D
+  comentario: 'Patrimônio cultural, trânsito e estudo de impacto estão na lista do art. 5º. O inquérito é da polícia
+    judiciária: diante de flagrante, a guarda encaminha o autor ao delegado.'
+  dica: Ache primeiro a assertiva que põe a guarda para investigar. Ela derruba três opções de uma vez.
+  fonte: Lei 13.022, art. 5º, VI, VII, XIV e XV
+  conferido: true
+- numero: 32
+  materia: Específicos
+  assunto: gu1
+  enunciado: 'Uma equipe da guarda municipal se depara com um motociclista ferido e inicia o atendimento da emergência.
+    Minutos depois, chega ao local o corpo de bombeiros militar. Conforme a Lei 13.022/2014, a guarda deve:'
+  alternativas:
+  - manter o comando da ocorrência, por ter chegado primeiro.
+  - prestar todo o apoio à continuidade do atendimento.
+  - retirar-se de imediato, pois cessa a sua competência.
+  - seguir no local apenas se houver convênio com o Estado.
+  - suspender o atendimento até receber ordem do prefeito.
+  gabarito: B
+  comentario: A lei manda a guarda atender a emergência que encontra e, com a chegada de órgão do caput do art.
+    144 da Constituição, apoiar a continuidade. Ela não disputa o comando nem abandona a ocorrência, e não depende
+    de convênio para isso.
+  dica: 'Entre mandar e ir embora existe o meio-termo da lei: apoiar.'
+  fonte: Lei 13.022, art. 5º, XIII e parágrafo único; CF, art. 144, V
+  conferido: true
+- numero: 33
+  materia: Específicos
+  assunto: gu1
+  enunciado: Assinale a alternativa que está de acordo com as prerrogativas e as vedações da Lei 13.022/2014.
+  alternativas:
+  - O porte de arma do guarda só pode ser suspenso por decisão judicial.
+  - Os postos e distintivos podem ser idênticos aos da polícia militar, se lei municipal permitir.
+  - Antes de condenação definitiva, o guarda preso é recolhido à cela isolado dos demais presos.
+  - O uniforme das guardas deve ser, obrigatoriamente, na cor azul-marinho.
+  - O centro de formação mantido pelo Estado pode ser o mesmo que forma as forças militares.
+  gabarito: C
+  comentario: O isolamento na cela é prerrogativa do art. 18. O porte também pode ser suspenso por restrição médica
+    ou por justificativa do dirigente. A denominação idêntica à militar é proibida, a cor azul-marinho é só preferência
+    e o centro de formação não pode ser o das forças militares.
+  dica: 'Teste cada frase pela palavra forte: "só", "idênticos", "obrigatoriamente", "o mesmo".'
+  fonte: Lei 13.022, arts. 12, § 3º, 16, 18, 19 e 21
+  conferido: true
+- numero: 34
+  materia: Específicos
+  assunto: gu2
+  enunciado: |-
+    Considerando a redação vigente do art. 144 da Constituição, associe o órgão à atribuição.
+
+    1. Polícia federal
+    2. Polícia rodoviária federal
+    3. Polícia civil
+    4. Polícia militar
+
+    ( ) Apurar infrações penais, exceto as militares e as que cabem à União.
+    ( ) Exercer a polícia ostensiva e preservar a ordem pública.
+    ( ) Policiar ostensivamente ferrovias e hidrovias federais.
+    ( ) Exercer as funções de polícia marítima e aeroportuária.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 4, 2 e 1.
+  - 3, 4, 1 e 2.
+  - 4, 3, 2 e 1.
+  - 1, 4, 2 e 3.
+  - 3, 2, 4 e 1.
+  gabarito: A
+  comentario: Quem apura crime comum é a polícia civil, e quem faz a polícia ostensiva é a militar. Desde a Emenda
+    142/2026, ferrovias e hidrovias federais são da polícia rodoviária federal. A polícia marítima continua com
+    a federal, e é essa a troca mais tentadora.
+  dica: Hidrovia e polícia marítima parecem a mesma coisa. Resolva esse par por último, já com o resto certo.
+  fonte: CF, art. 144, §§ 1º, III, 2º, 4º e 5º
+  conferido: true
+- numero: 35
+  materia: Específicos
+  assunto: gu3
+  enunciado: 'Por telefone, um homem ameaça de morte a dona de uma loja e exige uma transferência de R$ 2.000,00.
+    Com medo, ela mesma faz a transferência para ele. Segundo o Código Penal, o caso é de:'
+  alternativas:
+  - furto mediante fraude.
+  - estelionato.
+  - apenas ameaça.
+  - roubo.
+  - extorsão.
+  gabarito: E
+  comentario: 'Ele usou grave ameaça para obrigar a vítima a fazer algo e obter vantagem econômica indevida: extorsão.
+    No roubo, o agente subtrai a coisa. No estelionato, a vítima é enganada, não ameaçada.'
+  dica: 'Pergunte por que a vítima entregou: por medo ou por engano?'
+  fonte: CP, art. 158
+  conferido: true
+- numero: 36
+  materia: Específicos
+  assunto: gu3
+  enunciado: |-
+    Sobre os crimes contra a vida, conforme a redação vigente do Código Penal, analise as assertivas.
+
+    I. O feminicídio é crime previsto em artigo próprio, com pena de reclusão de 20 a 40 anos.
+    II. O homicídio qualificado por motivo fútil é punido com reclusão de 6 a 20 anos.
+    III. O homicídio culposo é punido com reclusão de 1 a 3 anos.
+    IV. Matar o filho da mulher, no contexto de violência doméstica e familiar, com o fim específico de causar sofrimento a ela, é vicaricídio.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - I e IV, apenas.
+  - II e IV, apenas.
+  - I, II e III, apenas.
+  - II, III e IV, apenas.
+  gabarito: B
+  comentario: O feminicídio saiu da lista das qualificadoras e foi para o art. 121-A. O vicaricídio entrou em 2026,
+    no art. 121-B. A faixa de 6 a 20 anos é do homicídio simples, pois o qualificado tem 12 a 30. No culposo, a
+    pena é de detenção.
+  dica: No Código Penal, homicídio culposo e lesão culposa são punidos com detenção. Desconfie da palavra "reclusão".
+  fonte: CP, arts. 121, caput e §§ 2º e 3º, 121-A e 121-B
+  conferido: true
+- numero: 37
+  materia: Específicos
+  assunto: gu4
+  enunciado: 'Um homem está proibido, por medida protetiva de urgência, de se aproximar da ex-esposa. Mesmo assim,
+    é preso em flagrante no portão da casa dela. Sobre a fiança nesse caso, a Lei Maria da Penha estabelece que:'
+  alternativas:
+  - o delegado poderá concedê-la, se a vítima concordar.
+  - o delegado deverá concedê-la, se o preso for primário.
+  - o Ministério Público decidirá se ela é cabível.
+  - apenas a autoridade judicial poderá concedê-la.
+  - ela é proibida, ainda que o juiz a considere cabível.
+  gabarito: D
+  comentario: Descumprir medida protetiva é crime e, no flagrante, só o juiz pode conceder fiança. A lei tirou essa
+    decisão do delegado, mas não proibiu a fiança.
+  dica: 'Duas perguntas separadas: cabe fiança? Quem concede? A lei responde a segunda.'
+  fonte: Lei 11.340, art. 24-A, § 2º
+  conferido: true
+- numero: 38
+  materia: Específicos
+  assunto: gu4
+  enunciado: Guardas municipais apreendem um adolescente de 15 anos em flagrante de ato infracional. Assinale a
+    conduta que CONTRARIA o Estatuto da Criança e do Adolescente.
+  alternativas:
+  - Conduzi-lo no compartimento fechado da viatura, em condição que ofende a sua dignidade.
+  - Encaminhá-lo, desde logo, à autoridade policial competente.
+  - Providenciar que a apreensão seja comunicada de imediato ao juiz.
+  - Providenciar que a família dele, ou pessoa que ele indicar, seja avisada.
+  - Tratar como ato infracional também a conduta descrita como contravenção.
+  gabarito: A
+  comentario: 'O transporte em compartimento fechado, em condição que atente contra a dignidade ou traga risco,
+    é proibido. As demais condutas seguem o Estatuto: flagrante vai à autoridade policial, juiz e família são avisados
+    na hora, e a contravenção também conta como ato infracional.'
+  dica: O comando pede a errada. Escreva "errada" ao lado da questão antes de ler as opções.
+  fonte: Lei 8.069, arts. 103, 107, 172 e 178
+  conferido: true
+- numero: 39
+  materia: Específicos
+  assunto: gu5
+  enunciado: 'Com o fim específico de prejudicar um homem que acabara de prender, um guarda municipal se negou a
+    dizer quem era, embora o preso perguntasse o seu nome. De acordo com a Lei 13.869/2019, a conduta é:'
+  alternativas:
+  - falta disciplinar, sem repercussão penal.
+  - crime de abuso de autoridade, punido com reclusão e multa.
+  - crime de abuso de autoridade, punido com detenção e multa.
+  - fato lícito, pois só o delegado precisa se identificar ao preso.
+  - crime de abuso de autoridade, que só se apura se o preso representar.
+  gabarito: C
+  comentario: Deixar de se identificar ao preso na captura é abuso de autoridade quando há a finalidade específica,
+    aqui a de prejudicar. A pena é detenção de 6 meses a 2 anos e multa. A ação é pública incondicionada, então
+    não depende do preso.
+  dica: Na Lei de Abuso de Autoridade, as penas de prisão são de detenção.
+  fonte: Lei 13.869, arts. 1º, § 1º, 3º e 16
+  conferido: true
+- numero: 40
+  materia: Específicos
+  assunto: gu5
+  enunciado: 'Em serviço em uma festa de rua, um guarda municipal com porte regular comemorou um gol atirando para
+    o alto, em via pública habitada, sem visar a outro crime. Pelo Estatuto do Desarmamento, ele responde por:'
+  alternativas:
+  - nenhum crime, pois tinha porte de arma regular.
+  - porte ilegal de arma de fogo, com aumento de metade.
+  - disparo de arma de fogo, sem aumento, pois estava em serviço.
+  - disparo de arma de fogo, com pena aumentada de dois terços.
+  - disparo de arma de fogo, com pena aumentada da metade.
+  gabarito: E
+  comentario: Atirar em lugar habitado ou via pública é disparo de arma de fogo, mesmo para quem tem porte. Por
+    ser integrante de órgão autorizado a portar arma, a pena sobe da metade. Dois terços é o aumento ligado ao tráfico
+    de drogas.
+  dica: O porte autoriza carregar a arma, não atirar. Depois, confira a fração do aumento.
+  fonte: Lei 10.826, arts. 6º, III, 15, 20, I, e 21-A
+  conferido: true
+- numero: 41
+  materia: Específicos
+  assunto: gu5
+  enunciado: |-
+    Com base na Lei 11.343/2006, analise as assertivas.
+
+    I. Fornecer droga gratuitamente pode configurar tráfico.
+    II. A pena do tráfico aumenta de um sexto a dois terços se o crime é cometido nas imediações de escola.
+    III. Quem traz droga para consumo pessoal fica preso em flagrante até a audiência de custódia.
+    IV. O inquérito deve ser concluído em 10 dias, se o indiciado estiver preso, e em 30 dias, se estiver solto.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - I e II, apenas.
+  - II e IV, apenas.
+  - I, II e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: B
+  comentario: 'O art. 33 pune mesmo sem cobrança, e a proximidade de escola é causa de aumento. Na posse para consumo
+    não se impõe prisão em flagrante: lavra-se termo circunstanciado. Os prazos de 10 e 30 dias são do CPP. Na Lei
+    de Drogas, são 30 e 90.'
+  dica: A assertiva dos prazos traz números verdadeiros, mas de outra lei. Confira sempre de onde vem o número.
+  fonte: Lei 11.343, arts. 33, 40, III, 48, § 2º, e 51
+  conferido: true
+- numero: 42
+  materia: Específicos
+  assunto: gu6
+  enunciado: 'No balcão de atendimento, um servidor municipal em serviço ofende a dignidade de uma cidadã em razão
+    da cor da pele dela. Condenado por injúria racial, ele pode perder o cargo. Segundo a Lei 7.716/1989:'
+  alternativas:
+  - a pena não aumenta, e a perda do cargo é automática.
+  - a pena é aumentada de metade, e a perda do cargo é automática.
+  - a pena aumenta de um terço até a metade, e a perda do cargo é automática.
+  - a pena aumenta de um terço até a metade, e a perda do cargo exige declaração motivada na sentença.
+  - a pena não aumenta, e a perda do cargo cabe só ao prefeito, em processo disciplinar.
+  gabarito: D
+  comentario: O crime cometido por funcionário público no exercício da função tem aumento de um terço até a metade.
+    A perda do cargo é efeito possível da condenação, mas o juiz precisa declará-la com motivos. O aumento fixo
+    de metade é o da injúria cometida por duas ou mais pessoas.
+  dica: 'São duas checagens: a fração do aumento e a palavra "automática".'
+  fonte: Lei 7.716, arts. 2º-A, 16, 18 e 20-B
+  conferido: true
+- numero: 43
+  materia: Específicos
+  assunto: gu7
+  enunciado: |-
+    Sobre os crimes contra a fé pública, analise as assertivas.
+
+    I. Quem recebe nota falsa de boa-fé e, depois de descobrir a falsidade, a repassa é punido com detenção, em pena menor que a de quem a fabricou.
+    II. Para fins penais, o cartão de crédito é equiparado a documento público.
+    III. Quem conduz, em proveito próprio, veículo com placa que devesse saber adulterada incorre nas mesmas penas de quem a adulterou.
+    IV. O uso de documento falso tem pena única, qualquer que seja o documento usado.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - I e II, apenas.
+  - II e IV, apenas.
+  - III e IV, apenas.
+  - I, II e III, apenas.
+  gabarito: A
+  comentario: Repassar a nota recebida de boa-fé dá detenção de 6 meses a 2 anos e multa, contra 3 a 12 anos de
+    reclusão de quem falsifica. Conduzir veículo com placa adulterada entrou no art. 311 em 2023. O cartão é equiparado
+    a documento particular, e o uso de documento falso segue a pena da falsificação respectiva.
+  dica: Cartão de crédito é do banco e do cliente, por isso lembra documento particular.
+  fonte: CP, arts. 289, § 2º, 298, parágrafo único, 304 e 311, § 2º, III
+  conferido: true
+- numero: 44
+  materia: Específicos
+  assunto: gu8
+  enunciado: Quanto aos direitos políticos na Constituição, com a redação vigente em dezembro de 2026, assinale
+    a alternativa correta.
+  alternativas:
+  - O voto é facultativo para os maiores de sessenta anos.
+  - Os analfabetos não podem votar, mas podem ser eleitos.
+  - A idade mínima para ser Prefeito é de dezoito anos.
+  - A condenação criminal suspende os direitos políticos antes do trânsito em julgado.
+  - A prisão provisória, enquanto durar o recolhimento, está entre os casos de perda ou suspensão.
+  gabarito: E
+  comentario: A Emenda 142/2026 incluiu a prisão provisória, durante o período de recolhimento, no art. 15. Já a
+    condenação criminal continua a exigir trânsito em julgado. O voto é facultativo para maiores de setenta anos
+    e para analfabetos, que são inelegíveis. Prefeito precisa de 21 anos.
+  dica: Quem estudou por material anterior a dezembro de 2026 elimina justamente a certa.
+  fonte: CF, arts. 14, §§ 1º, 3º, VI, e 4º, e 15, III e III-A
+  conferido: true
+- numero: 45
+  materia: Específicos
+  assunto: di1
+  enunciado: 'Um órgão federal reexaminou dois atos seus. O primeiro tinha vício de legalidade. O segundo era válido,
+    mas deixou de ser conveniente ao interesse público. Segundo a Lei 9.784/1999, a Administração:'
+  alternativas:
+  - deve revogar o primeiro e pode anular o segundo.
+  - deve pedir ao Judiciário que desfaça os dois.
+  - deve anular o primeiro e pode revogar o segundo.
+  - pode revogar os dois, por conveniência.
+  - deve anular os dois, com efeito para o futuro.
+  gabarito: C
+  comentario: Vício de legalidade leva à anulação, que é dever. Falta de conveniência ou oportunidade leva à revogação,
+    que é faculdade e respeita os direitos adquiridos. A própria Administração faz as duas coisas, sem precisar
+    do Judiciário.
+  dica: 'Ilegal se anula, inconveniente se revoga. Depois confira o verbo: deve ou pode.'
+  fonte: Lei 9.784, art. 53
+  conferido: true
+- numero: 46
+  materia: Específicos
+  assunto: di2
+  enunciado: 'Um servidor estável foi demitido, e a vaga passou a ser ocupada por outro servidor, também estável.
+    Depois, uma sentença judicial invalidou a demissão. Pelo art. 41 da Constituição, o demitido volta ao cargo
+    por reintegração, e o ocupante da vaga poderá ser:'
+  alternativas:
+  - exonerado, com direito a indenização.
+  - reconduzido ao cargo de origem, sem direito a indenização.
+  - mantido na vaga, e o reintegrado vai para outro cargo.
+  - reconduzido ao cargo de origem, com direito a indenização.
+  - posto em disponibilidade, com remuneração integral.
+  gabarito: B
+  comentario: O ocupante estável é reconduzido ao cargo de origem, sem indenização, aproveitado em outro cargo ou
+    posto em disponibilidade. Nesse último caso, a remuneração é proporcional ao tempo de serviço, e não integral.
+  dica: 'Guarde os pares: quem foi demitido reintegra, quem ocupava a vaga reconduz.'
+  fonte: CF, art. 41, § 2º
+  conferido: true
+- numero: 47
+  materia: Específicos
+  assunto: di3
+  enunciado: 'Um servidor autorizado a operar o sistema de multas do Município excluiu, de forma indevida, registros
+    corretos do banco de dados, para dar vantagem indevida a um primo. A conduta corresponde ao crime de:'
+  alternativas:
+  - modificação ou alteração não autorizada de sistema de informações.
+  - condescendência criminosa.
+  - violação de sigilo funcional.
+  - inserção de dados falsos em sistema de informações.
+  - advocacia administrativa.
+  gabarito: D
+  comentario: 'O art. 313-A pune o funcionário autorizado que insere dados falsos e também o que altera ou exclui,
+    indevidamente, dados corretos, com o fim de vantagem indevida ou de causar dano. O art. 313-B é a isca: nele,
+    o servidor mexe no próprio sistema ou programa, sem autorização.'
+  dica: 'Mexeu nos dados, com fim de vantagem ou dano: 313-A. Mexeu no programa ou no sistema: 313-B.'
+  fonte: CP, arts. 313-A e 313-B
+  conferido: true
+- numero: 48
+  materia: Específicos
+  assunto: di4
+  enunciado: 'Guardas municipais encontram um homem que mantém uma pessoa em cárcere privado há três dias, sem interrupção.
+    A vítima ainda está trancada. Quanto à prisão em flagrante, o CPP permite concluir que:'
+  alternativas:
+  - ela é cabível, pois há flagrante enquanto a permanência não cessar.
+  - ela não é cabível, pois já passaram 24 horas do início do crime.
+  - ela só seria cabível se o homem tivesse sido perseguido.
+  - ela depende de ordem escrita do juiz, por causa do tempo decorrido.
+  - ela só pode ser feita pela polícia civil, após instaurar inquérito.
+  gabarito: A
+  comentario: 'O cárcere privado é infração permanente: a consumação se prolonga enquanto a vítima está presa, e
+    o flagrante dura o mesmo tempo. O Código não fixa limite de 24 horas para prender em flagrante. Esse número
+    é do envio do auto ao juiz e da nota de culpa.'
+  dica: Pergunte se o crime ainda está acontecendo. Se está, há flagrante, seja qual for o dia.
+  fonte: CPP, arts. 301, 303 e 306, §§ 1º e 2º
+  conferido: true
+- numero: 49
+  materia: Específicos
+  assunto: di5
+  enunciado: 'Um homem furtou uma bicicleta, sem violência nem ameaça. Dias depois, antes do recebimento da denúncia,
+    devolveu-a intacta à dona, por vontade própria. De acordo com o Código Penal, a devolução:'
+  alternativas:
+  - caracteriza desistência voluntária, e ele não responde pelo furto.
+  - caracteriza arrependimento eficaz, e ele só responde pelos atos já praticados.
+  - extingue a punibilidade, pois o dano foi reparado.
+  - não produz efeito na pena, pois o crime já estava consumado.
+  - caracteriza arrependimento posterior, com redução da pena de um a dois terços.
+  gabarito: E
+  comentario: O furto já estava consumado, então não cabe desistência nem arrependimento eficaz, que evitam a consumação.
+    A restituição voluntária até o recebimento da denúncia, em crime sem violência ou grave ameaça à pessoa, reduz
+    a pena. A extinção da punibilidade pela reparação é regra do peculato culposo.
+  dica: 'Ponha os fatos em linha do tempo: consumou antes ou depois do arrependimento?'
+  fonte: CP, arts. 15, 16 e 312, § 3º
+  conferido: true
+- numero: 50
+  materia: Específicos
+  assunto: di6
+  enunciado: Na cadeia de custódia prevista no CPP, o vestígio passa por etapas em ordem definida. Assinale a alternativa
+    que apresenta quatro delas na ordem correta.
+  alternativas:
+  - Coleta, isolamento, fixação e acondicionamento.
+  - Isolamento, coleta, fixação e acondicionamento.
+  - Isolamento, fixação, coleta e acondicionamento.
+  - Fixação, isolamento, acondicionamento e coleta.
+  - Isolamento, acondicionamento, coleta e fixação.
+  gabarito: C
+  comentario: Primeiro se isola o local, depois se descreve o vestígio como ele está, o que é a fixação. Só então
+    ele é recolhido e embalado. Coletar antes de fixar parece natural, mas apagaria a posição original do vestígio.
+  dica: 'Pense na cena: fecha a área, fotografa, recolhe, embala.'
+  fonte: CPP, art. 158-B, II a V
+  conferido: true

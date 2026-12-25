@@ -1,0 +1,327 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-it3
+origem: pacote
+nome: 'Lei Orgânica: Prefeito e administração (Lei Orgânica, arts. 63 a 168)'
+assunto: Lei Organica do Municipio de Itaitinga
+rotulo: Itaitinga
+fonte:
+  nome: Lei Orgânica do Município de Itaitinga (texto de 2005, republicado em 29/05/2015); Diário Oficial, Lei 971/2025
+    (estrutura administrativa); Câmara Municipal, lista de leis (Leis 646 e 652/2020) e mais 1
+  url: https://camaraitaitinga.ce.gov.br/doc/LeiOrganica.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. O texto
+  da Lei Orgânica lido é o de 2005 e vai só até o art. 168. O que vem depois ficou de fora. As emendas de 2020,
+  2021 e 2025 mexeram na previdência, por isso não há nada sobre aposentadoria e pensão. O teto salarial e os adicionais
+  do texto de 2005 também ficaram de fora, porque podem estar superados.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: Aqui o ponto está nos prazos do Prefeito e em saber quem julga o quê. A banca troca 10 por 15 dias, Tribunal
+      de Justiça por Câmara e decreto por portaria.
+- titulo: Prefeito e Vice
+  pontos:
+  - texto: O Executivo é exercido pelo Prefeito, com a ajuda dos secretários.
+    base: LOM, art. 69
+  - texto: 'Posse: 1º de janeiro do ano seguinte à eleição, em sessão solene da Câmara. Passados 10 dias sem posse
+      e sem força maior, o cargo é declarado vago.'
+    base: LOM, art. 70
+  - texto: O Vice substitui o Prefeito no impedimento e o sucede na vacância.
+    base: LOM, art. 71
+  - texto: Enquanto o Prefeito não toma posse, assume o Vice. Na falta dele, o Presidente da Câmara.
+    base: LOM, art. 70, § 3º
+  - texto: 'Viagem: mais de 10 dias fora do Município exige licença prévia da Câmara, sob pena de perda do cargo.'
+    base: LOM, art. 72
+- titulo: O que o Prefeito faz
+  pontos:
+  - texto: Nomeia e exonera secretários, sanciona e veta projetos, expede decretos e portarias, decreta desapropriação
+      e calamidade pública.
+    base: LOM, art. 80
+  - texto: Só contrai empréstimo com autorização prévia da Câmara.
+    base: LOM, art. 80, XVI
+  - texto: Responde aos pedidos de informação da Câmara em 15 dias, salvo prorrogação justificada.
+    base: LOM, art. 80, XXVII
+  - texto: Envia as contas do ano anterior em até 60 dias depois da abertura da sessão legislativa.
+    base: LOM, art. 80, XXIII
+  - texto: Pode delegar aos secretários, por decreto, funções administrativas que não sejam exclusivas dele.
+    base: LOM, art. 80, parágrafo único
+- titulo: Responsabilidade
+  pontos:
+  - texto: 'Crime de responsabilidade: julga o Tribunal de Justiça do Estado. Infração político-administrativa:
+      julga a Câmara.'
+    base: LOM, art. 75
+  - texto: 'São infrações, por exemplo: obstruir a Câmara, ignorar convocação sem motivo justo, atrasar a proposta
+      de orçamento e deixar de publicar leis.'
+    base: LOM, art. 76
+  - texto: A acusação é admitida por dois terços da Câmara, e o Prefeito fica suspenso. Sem julgamento em 180 dias,
+      o afastamento acaba e o processo segue.
+    base: LOM, art. 77
+- titulo: Administração municipal
+  pontos:
+  - texto: 'Princípios: legalidade, finalidade, razoabilidade, motivação, impessoalidade, moralidade, publicidade,
+      transparência e participação popular.'
+    base: LOM, art. 94
+  - texto: 'Direta: órgãos da Prefeitura e da Câmara. Indireta: autarquia, empresa pública, sociedade de economia
+      mista e fundação pública.'
+    base: LOM, art. 95
+  - texto: 'Decreto regulamenta lei e traz normas de efeito externo que não dependam de lei. Portaria cuida de pessoal:
+      provimento, lotação, sindicância e penalidade.'
+    base: LOM, art. 90
+  - texto: A Secretaria de Segurança e Trânsito coordena a Guarda Municipal, a Guarda Patrimonial, a Defesa Civil
+      e o Demutran.
+    base: Lei 971/2025, art. 53
+  - texto: A Lei 652/2020 instituiu o Demutran, departamento de trânsito da cidade, e a Jari, junta que julga recursos
+      de infração. A Lei 1.003/2025 alterou essa lei.
+    base: Lei 652/2020, ementa
+- titulo: Servidores
+  pontos:
+  - texto: O concurso vale até 2 anos e pode ser prorrogado uma única vez, por igual período.
+    base: LOM, art. 97, III
+  - texto: 'Estabilidade: 3 anos de efetivo exercício e avaliação especial de desempenho por comissão.'
+    base: LOM, art. 115, caput e § 1º
+  - texto: 'O estável perde o cargo por: sentença transitada em julgado, processo administrativo com ampla defesa
+      ou avaliação periódica, também com ampla defesa.'
+    base: LOM, art. 115, § 4º
+- titulo: Tributos e orçamento
+  pontos:
+  - texto: 'Impostos municipais: IPTU, ISS e ITBI. O Município também cobra taxas e contribuição de melhoria.'
+    base: LOM, art. 148
+  - texto: Isenção, anistia e subsídio exigem lei específica, aprovada por dois terços da Câmara.
+    base: LOM, art. 154, § 5º
+  - texto: 'Três leis, todas de iniciativa do Executivo: plano plurianual, diretrizes orçamentárias e orçamento
+      anual.'
+    base: LOM, art. 166
+- titulo: Prazos do Prefeito
+  pontos:
+  - texto: 'Tomar posse antes de o cargo ficar vago — Prazo: 10 dias; LOM: Art. 70, § 2º'
+  - texto: 'Ficar fora sem licença da Câmara — Prazo: Até 10 dias; LOM: Art. 72'
+  - texto: 'Responder a pedido da Câmara — Prazo: 15 dias; LOM: Art. 80, XXVII'
+  - texto: 'Enviar as contas do ano anterior — Prazo: 60 dias da abertura da sessão legislativa; LOM: Art. 80, XXIII'
+  - texto: 'Enviar a proposta de orçamento — Prazo: Até 1º de novembro; LOM: Art. 163'
+  - texto: 'Duração máxima do afastamento no processo — Prazo: 180 dias; LOM: Art. 77, § 1º'
+- titulo: Decreto ou portaria?
+  pontos:
+  - texto: 'Regulamentar lei — Portaria: Prover e declarar vago cargo'
+  - texto: 'Declarar utilidade pública — Portaria: Lotar e relotar pessoal'
+  - texto: 'Abrir crédito dentro do limite da lei — Portaria: Abrir sindicância e processo'
+  - texto: 'Fixar e alterar preços — Portaria: Aplicar penalidade a servidor'
+  - texto: 'Regra prática: efeito para fora da Prefeitura costuma ir por decreto; assunto de pessoal vai por portaria.'
+    base: LOM, art. 90
+- titulo: As três leis do orçamento
+  pontos:
+  - texto: 'PPA, plano plurianual — Para que serve: Diretrizes, objetivos e metas, por região; Data na LOM: A LOM
+      não fixa data no trecho lido'
+  - texto: 'LDO, diretrizes orçamentárias — Para que serve: Orienta o orçamento do ano seguinte; Data na LOM: Aprovada
+      até junho'
+  - texto: 'LOA, orçamento anual — Para que serve: Prevê receita e fixa despesa; Data na LOM: Proposta enviada até
+      1º de novembro'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 10 e 15 dias. Dez dias valem para posse e viagem do Prefeito. Quinze valem para a posse do vereador e
+      para responder à Câmara.
+    base: LOM, arts. 19, 70, 72 e 80
+  - texto: Tribunal e Câmara. Crime de responsabilidade vai ao Tribunal de Justiça. Infração político-administrativa
+      fica na Câmara.
+    base: LOM, art. 75
+  - texto: Substituir e suceder. O Vice substitui por um tempo e sucede de vez.
+    base: LOM, art. 71
+  - texto: IPVA e ICMS são estaduais. Os impostos do Município são IPTU, ISS e ITBI.
+    base: LOM, art. 148, I
+  - texto: LDO em junho, orçamento em novembro. A LDO é aprovada até junho. A proposta de orçamento chega à Câmara
+      até 1º de novembro.
+    base: LOM, arts. 163 e 166, § 2º
+flashcards:
+- id: c01
+  frente: Quando o Prefeito toma posse?
+  verso: Em 1º de janeiro do ano seguinte à eleição.
+  base: LOM, art. 70
+- id: c02
+  frente: Prefeito e Vice não assumiram. Quem assume?
+  verso: O Presidente da Câmara.
+  base: LOM, art. 70, § 3º
+- id: c03
+  frente: A partir de quantos dias de ausência o Prefeito precisa de licença?
+  verso: Quando passar de 10 dias.
+  base: LOM, art. 72
+- id: c04
+  frente: Quem julga o Prefeito por crime de responsabilidade?
+  verso: O Tribunal de Justiça do Estado.
+  base: LOM, art. 75
+- id: c05
+  frente: Quem julga infração político-administrativa do Prefeito?
+  verso: A Câmara Municipal.
+  base: LOM, art. 75
+- id: c06
+  frente: Qual quórum admite a acusação contra o Prefeito?
+  verso: Dois terços da Câmara.
+  base: LOM, art. 77
+- id: c07
+  frente: Qual o limite do subsídio do Vice?
+  verso: Dois terços do subsídio do Prefeito.
+  base: LOM, art. 87
+- id: c08
+  frente: Quando o Vice recebe o subsídio integral de Prefeito?
+  verso: Quando exerce o cargo por mais de 15 dias.
+  base: LOM, art. 87
+- id: c09
+  frente: Quais entidades formam a administração indireta?
+  verso: Autarquia, empresa pública, sociedade de economia mista e fundação pública.
+  base: LOM, art. 95, § 2º
+- id: c10
+  frente: Qual o prazo para o Município fornecer certidão?
+  verso: No máximo 15 dias.
+  base: LOM, art. 91
+- id: c11
+  frente: Quando o servidor concursado fica estável?
+  verso: Após 3 anos de efetivo exercício, com avaliação especial.
+  base: LOM, art. 115
+- id: c12
+  frente: Quais são os impostos municipais?
+  verso: IPTU, ISS e ITBI.
+  base: LOM, art. 148, I
+- id: c13
+  frente: Até quando o Prefeito envia a proposta de orçamento?
+  verso: Até 1º de novembro.
+  base: LOM, art. 163
+- id: c14
+  frente: Quais órgãos a Secretaria de Segurança e Trânsito coordena?
+  verso: Guarda Municipal, Guarda Patrimonial, Defesa Civil e Demutran.
+  base: Lei 971/2025, art. 53
+- id: c15
+  frente: O que é a Jari?
+  verso: A junta que julga recursos contra infrações de trânsito.
+  base: Lei 652/2020, ementa
+questoes:
+- id: q01
+  enunciado: 'O Prefeito de Itaitinga pretende viajar e ficar 12 dias seguidos fora do Município, no exercício do
+    cargo. Conforme a Lei Orgânica, ele:'
+  alternativas:
+  - precisa de licença prévia da Câmara.
+  - pode viajar, bastando avisar o Vice-Prefeito.
+  - precisa de licença do Tribunal de Justiça.
+  - pode viajar, porque a licença só é exigida acima de 15 dias.
+  - pode viajar, desde que publique decreto.
+  correta: A
+  base: LOM, arts. 32, VI, 72 e 80, XXIX
+  explicacao: 'Ausência acima de 10 dias depende de licença prévia da Câmara, sob pena de perda do cargo. O prazo
+    de 15 dias existe na lei, mas para outros casos. Dica: Compare o número do caso com o limite. Doze é maior que
+    dez, e isso resolve.'
+- id: q02
+  enunciado: 'Segundo a Lei Orgânica de Itaitinga, o Prefeito será julgado:'
+  alternativas:
+  - pela Câmara, nos crimes de responsabilidade, e pelo Tribunal de Justiça, nas infrações político-administrativas.
+  - pelo Tribunal de Justiça, nos crimes de responsabilidade, e pela Câmara, nas infrações político-administrativas.
+  - pelo Tribunal de Justiça, nos dois casos.
+  - pela Câmara, nos dois casos.
+  - pelo Tribunal de Contas, nos crimes de responsabilidade, e pela Câmara, nas infrações político-administrativas.
+  correta: B
+  base: LOM, art. 75
+  explicacao: 'Crime vai para o Tribunal de Justiça do Estado e infração político-administrativa fica com a Câmara.
+    A primeira isca só inverte os dois. Dica: Palavra-chave: crime chama juiz, político chama Câmara.'
+- id: q03
+  enunciado: 'No dia 1º de janeiro, o Prefeito eleito não compareceu à posse, e o Vice-Prefeito eleito também não
+    assumiu. Até que a situação se resolva, assume a chefia do Executivo de Itaitinga:'
+  alternativas:
+  - o Secretário de Administração.
+  - o Procurador-Geral do Município.
+  - o Presidente da Câmara.
+  - o juiz da comarca.
+  - o vereador mais votado.
+  correta: C
+  base: LOM, arts. 25 e 70, § 3º
+  explicacao: 'Enquanto não há posse do Prefeito, assume o Vice e, na falta dele, o Presidente da Câmara. O vereador
+    mais votado só preside a reunião que elege a Mesa. Dica: A ordem é curta: Vice e, depois, Presidente da Câmara.'
+- id: q04
+  enunciado: 'A Câmara de Itaitinga aprovou pedido de informações sobre um contrato e o enviou ao Prefeito. Sem
+    prorrogação justificada, ele deverá responder em:'
+  alternativas:
+  - 48 horas.
+  - 10 dias.
+  - 30 dias.
+  - 15 dias.
+  - 60 dias.
+  correta: D
+  base: LOM, art. 80, XXVII
+  explicacao: 'O prazo é de 15 dias. Os 60 dias são o prazo das contas do ano anterior, e os 10 dias valem para
+    viagem e posse. Dica: Resposta à Câmara e certidão ao cidadão têm o mesmo prazo: 15 dias.'
+- id: q05
+  enunciado: 'O Município precisa abrir sindicância contra um servidor e, ao final, aplicar penalidade. Pela Lei
+    Orgânica de Itaitinga, o ato adequado é:'
+  alternativas:
+  - o decreto.
+  - a resolução.
+  - o decreto legislativo.
+  - a lei complementar.
+  - a portaria.
+  correta: E
+  base: LOM, art. 90, II, d
+  explicacao: 'Atos sobre pessoal, como abrir sindicância e aplicar penalidade, saem por portaria. O decreto serve
+    para regulamentar lei e para atos de efeito externo. Dica: Pergunte se o assunto é de pessoal. Se sim, pense
+    em portaria.'
+- id: q06
+  enunciado: 'Pela Lei Orgânica de Itaitinga, a administração pública municipal é direta quando realizada por:'
+  alternativas:
+  - órgãos da Prefeitura ou da Câmara.
+  - autarquias e fundações públicas.
+  - empresas públicas municipais.
+  - sociedades de economia mista.
+  - concessionárias de serviço público.
+  correta: A
+  base: LOM, art. 95, §§ 1º e 2º
+  explicacao: 'Direta é a feita pelos próprios órgãos da Prefeitura ou da Câmara. Autarquia, fundação pública, empresa
+    pública e sociedade de economia mista formam a indireta. Dica: Se a entidade tem personalidade jurídica própria,
+    ela não é da direta.'
+- id: q07
+  enunciado: 'Servidor efetivo e estável do Município de Itaitinga pode perder o cargo em virtude de:'
+  alternativas:
+  - decisão do secretário da pasta, sem necessidade de processo.
+  - processo administrativo em que lhe seja assegurada ampla defesa.
+  - avaliação negativa feita apenas pelo chefe imediato, sem defesa.
+  - sentença judicial ainda sujeita a recurso.
+  - término do mandato do Prefeito que o nomeou.
+  correta: B
+  base: LOM, art. 115, § 4º
+  explicacao: 'São três caminhos: sentença transitada em julgado, processo administrativo com ampla defesa e avaliação
+    periódica, também com ampla defesa. Sentença sujeita a recurso ainda não transitou em julgado. Dica: Procure
+    a ampla defesa. Opção que tira o cargo sem defesa quase sempre está errada.'
+- id: q08
+  enunciado: 'Assinale o tributo que NÃO é de competência do Município de Itaitinga, conforme a Lei Orgânica:'
+  alternativas:
+  - ITBI.
+  - ISS.
+  - IPVA.
+  - IPTU.
+  - Contribuição de melhoria.
+  correta: C
+  base: LOM, art. 148, I a III
+  explicacao: 'O art. 148 dá ao Município o IPTU, o ISS, o ITBI, as taxas e a contribuição de melhoria. O IPVA não
+    está na lista: é imposto estadual. Dica: Ligue cada sigla ao objeto. Imposto de imóvel e de serviço é do Município.
+    Imposto de carro é do Estado.'
+- id: q09
+  enunciado: 'A proposta de orçamento do Município para o ano seguinte deve ser enviada pelo Prefeito à Câmara de
+    Itaitinga até:'
+  alternativas:
+  - 30 de junho.
+  - 1º de agosto.
+  - 30 de setembro.
+  - 1º de novembro.
+  - 15 de dezembro.
+  correta: D
+  base: LOM, arts. 163 e 166, § 2º
+  explicacao: 'A data é 1º de novembro. Em setembro e outubro a Prefeitura ainda levanta necessidades e junta as
+    propostas. Junho é o mês da aprovação da LDO. Dica: Siga a escada: setembro levanta, outubro consolida, novembro
+    envia.'
+- id: q10
+  enunciado: 'Recebida a acusação contra o Prefeito por infração político-administrativa, a Lei Orgânica de Itaitinga
+    exige, para admiti-la e iniciar o processo, o voto de:'
+  alternativas:
+  - um terço da Câmara.
+  - maioria simples dos presentes.
+  - todos os vereadores.
+  - três quintos da Câmara.
+  - dois terços da Câmara.
+  correta: E
+  base: LOM, art. 77
+  explicacao: 'A admissão pede dois terços da Câmara e já suspende o Prefeito do cargo. Um terço é o número para
+    pedir CPI. Dica: Quanto mais grave o efeito, maior o quórum. Afastar o Prefeito pede dois terços.'

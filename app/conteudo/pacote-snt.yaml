@@ -1,0 +1,300 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-snt
+origem: pacote
+nome: Sistema Nacional de Trânsito (CTB, arts. 5º a 25)
+assunto: Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A pergunta é quase sempre "a quem compete". Aprenda a função de cada órgão e a competência aparece sozinha.
+- titulo: Quem é quem
+  pontos:
+  - texto: 'Contran: coordena o Sistema e é o órgão máximo normativo e consultivo.'
+    base: art. 7º, I
+  - texto: 'Cetran, no estado, e Contrandife, no DF: normativos, consultivos e coordenadores.'
+    base: art. 7º, II
+  - texto: 'Executivos de trânsito e rodoviários da União, estados, DF e Municípios: fazem acontecer.'
+    base: art. 7º, III e IV
+  - texto: Completam a lista a PRF, as Polícias Militares e as Jari.
+    base: art. 7º, V a VII
+- titulo: Contran
+  pontos:
+  - texto: Estabelece as normas regulamentares do CTB e as diretrizes da Política Nacional de Trânsito.
+    base: art. 12, I
+  - texto: 'Cria as Câmaras Temáticas, que são órgãos técnicos: estudam e sugerem, não decidem.'
+    base: arts. 12, IV, e 13
+  - texto: Dirime conflitos de competência no âmbito da União, dos estados e do DF.
+    base: art. 12, XIV
+  - texto: É composto por ministros de Estado e decide por maioria absoluta.
+    base: art. 10, caput e § 6º
+  - texto: Em urgência, o presidente pode editar deliberação. Se o Plenário não a aprovar em 120 dias, ela perde
+      a eficácia.
+    base: art. 12, §§ 3º e 4º
+- titulo: Cetran e Jari
+  pontos:
+  - texto: Cetran julga recurso contra decisão da Jari. Dessa decisão não cabe mais recurso administrativo.
+    base: art. 14, V e parágrafo único
+  - texto: Cetran dirime conflitos de competência entre Municípios.
+    base: art. 14, IX
+  - texto: Os membros são nomeados pelo Governador, com mandato de 2 anos, admitida a recondução.
+    base: art. 15
+  - texto: Jari é colegiado que julga recurso contra penalidade. Funciona junto a cada órgão executivo.
+    base: arts. 16 e 17
+- titulo: Município, estado e PM
+  pontos:
+  - texto: 'Entre Município e estado, é privativo do Município, na sua circunscrição: estacionamento, parada, excesso
+      de velocidade, velocidade abaixo da metade da máxima e obstáculo na via, entre outras.'
+    base: art. 24, § 4º
+  - texto: 'É privativo do estado: registro fora do prazo de 30 dias, baixa e cadastro do veículo, falsa declaração
+      de domicílio e a falta do toxicológico periódico.'
+    base: art. 22, § 2º
+  - texto: O resto é concorrente entre os dois, como conduzir veículo não licenciado. As privativas podem ser delegadas
+      por convênio.
+    base: art. 24-A
+  - texto: Nas rodovias, a PRF e os órgãos rodoviários também fiscalizam e multam, cada um na sua circunscrição.
+    base: arts. 20, III, e 21, VI
+  - texto: Em prédio privado de uso coletivo, o Município só autua o uso indevido de vaga reservada.
+    base: art. 24, § 3º
+  - texto: Para exercer a competência, o Município precisa integrar-se ao Sistema Nacional de Trânsito.
+    base: art. 24, § 2º
+  - texto: A PM fiscaliza o trânsito quando e conforme convênio firmado.
+    base: art. 23, III
+- titulo: A quem compete
+  pontos:
+  - texto: 'Coordenar o Sistema e editar normas — Órgão: Contran; CTB: arts. 7º, I, e 12'
+  - texto: 'Julgar recurso contra penalidade — Órgão: Jari; CTB: art. 17, I'
+  - texto: 'Julgar recurso contra decisão da Jari — Órgão: Cetran; CTB: art. 14, V'
+  - texto: 'Conflito entre União, estados e DF — Órgão: Contran; CTB: art. 12, XIV'
+  - texto: 'Conflito entre Municípios — Órgão: Cetran; CTB: art. 14, IX'
+  - texto: 'Manter Renach, Renavam e Renainf — Órgão: Órgão máximo executivo da União; CTB: art. 19, VIII, IX e
+      XXX'
+  - texto: 'Expedir e cassar a CNH — Órgão: Órgão executivo do estado, por delegação da União; CTB: art. 22, II'
+  - texto: 'Registrar, emplacar e licenciar veículo automotor — Órgão: Órgão executivo do estado, por delegação
+      da União; CTB: art. 22, III'
+  - texto: 'Registrar e licenciar bicicleta e carroça — Órgão: Município; CTB: art. 24, XVII'
+  - texto: 'Estacionamento rotativo pago — Órgão: Município; CTB: art. 24, X'
+  - texto: 'Patrulhamento ostensivo nas rodovias federais — Órgão: Polícia Rodoviária Federal; CTB: art. 20, II'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Contran cria norma, Cetran julga recurso. O Contran não julga multa de Município.
+  - texto: Conflito entre Municípios é do Cetran. Se envolver estados ou União, sobe para o Contran.
+    base: arts. 12, XIV, e 14, IX
+  - texto: Vaga reservada em shopping. É a única infração que o Município autua dentro de prédio privado de uso
+      coletivo.
+    base: art. 24, § 3º
+flashcards:
+- id: c01
+  frente: Quem é o órgão máximo normativo e consultivo do Sistema Nacional de Trânsito?
+  verso: O Contran, que também coordena o Sistema.
+  base: CTB, art. 7º, I
+- id: c02
+  frente: O que é o Cetran?
+  verso: Órgão normativo, consultivo e coordenador no estado.
+  base: CTB, art. 7º, II
+- id: c03
+  frente: Quem resolve conflito de competência entre dois Municípios?
+  verso: O Cetran.
+  base: CTB, art. 14, IX
+- id: c04
+  frente: Quem resolve conflito de competência entre estados?
+  verso: O Contran.
+  base: CTB, art. 12, XIV
+- id: c05
+  frente: Quem julga o recurso contra decisão da Jari municipal?
+  verso: O Cetran. Depois dele não há recurso administrativo.
+  base: CTB, arts. 14, V e parágrafo único, e 289, II
+- id: c06
+  frente: Câmara Temática decide?
+  verso: Não. É órgão técnico que estuda e oferece sugestões ao Contran.
+  base: CTB, art. 13
+- id: c07
+  frente: Mandato dos membros do Cetran?
+  verso: 2 anos, admitida a recondução. O Governador nomeia.
+  base: CTB, art. 15
+- id: c08
+  frente: Quando a Polícia Militar pode fiscalizar o trânsito?
+  verso: Quando e conforme convênio firmado.
+  base: CTB, art. 23, III
+- id: c09
+  frente: Quem mantém o Renach e o Renavam?
+  verso: O órgão máximo executivo de trânsito da União.
+  base: CTB, art. 19, VIII e IX
+- id: c10
+  frente: Quem registra e licencia carroça?
+  verso: O Município.
+  base: CTB, art. 24, XVII
+- id: c11
+  frente: Entre Município e estado, quem fiscaliza estacionamento irregular na cidade?
+  verso: É privativo do órgão executivo de trânsito do Município, que pode delegar por convênio.
+  base: CTB, arts. 24, § 4º, e 24-A, parágrafo único
+- id: c12
+  frente: 'Deliberação do presidente do Contran: prazo para o Plenário aprovar?'
+  verso: 120 dias, ou ela perde a eficácia.
+  base: CTB, art. 12, § 4º, I
+- id: c13
+  frente: 'Órgão de trânsito causou dano por falha no serviço: é preciso provar culpa?'
+  verso: Não. A responsabilidade é objetiva.
+  base: CTB, art. 1º, § 3º
+- id: d01
+  frente: O que o CTB considera trânsito?
+  verso: O uso das vias por pessoas, veículos e animais para circulação, parada, estacionamento e carga ou descarga.
+  base: CTB, art. 1º, § 1º
+- id: d02
+  frente: 'Trânsito seguro: de quem é o direito e de quem é o dever?'
+  verso: Direito de todos. Dever dos órgãos do Sistema Nacional de Trânsito.
+  base: CTB, art. 1º, § 2º
+- id: d03
+  frente: Qual é a prioridade das ações dos órgãos de trânsito?
+  verso: A defesa da vida, incluídas a saúde e o meio ambiente.
+  base: CTB, art. 1º, § 5º
+- id: d04
+  frente: Rua interna de condomínio e estacionamento de shopping são vias terrestres para o CTB?
+  verso: Sim. As praias abertas à circulação também.
+  base: CTB, art. 2º, parágrafo único
+- id: d05
+  frente: O CTB vale para condutor estrangeiro?
+  verso: Sim, e para qualquer veículo.
+  base: CTB, art. 3º
+- id: d06
+  frente: Quem organiza e mantém o Renainf?
+  verso: O órgão máximo executivo de trânsito da União.
+  base: CTB, art. 19, XXX
+- id: d07
+  frente: O que faz a Jari?
+  verso: Julga os recursos dos infratores contra as penalidades.
+  base: CTB, arts. 16 e 17, I
+questoes:
+- id: q01
+  enunciado: 'No Sistema Nacional de Trânsito, o coordenador do Sistema e órgão máximo normativo e consultivo é:'
+  alternativas:
+  - o Contran.
+  - o Cetran.
+  - a Jari.
+  - a Polícia Rodoviária Federal.
+  - o órgão máximo executivo de trânsito da União.
+  correta: A
+  base: CTB, art. 7º, I
+  explicacao: 'O Contran coordena e normatiza. O órgão máximo executivo da União executa. O Cetran é normativo e
+    consultivo só no âmbito do estado. Dica: Normativo aponta para conselho. Executivo aponta para órgão. A palavra
+    do enunciado já separa.'
+- id: q02
+  enunciado: 'Dirimir conflitos sobre circunscrição e competência de trânsito no âmbito dos Municípios compete:'
+  alternativas:
+  - ao Contran.
+  - ao Cetran.
+  - à Jari.
+  - às Câmaras Temáticas.
+  - à Polícia Militar.
+  correta: B
+  base: CTB, art. 14, IX
+  explicacao: 'Entre Municípios, quem resolve é o conselho do estado. O Contran resolve quando envolve União, estados
+    ou DF. Dica: O árbitro fica um degrau acima de quem briga: Municípios, conselho estadual.'
+- id: q03
+  enunciado: 'Segundo o CTB, não cabe recurso na esfera administrativa contra a decisão:'
+  alternativas:
+  - da Jari que dá provimento ao recurso.
+  - da Jari que nega provimento ao recurso.
+  - do Cetran que julga recurso contra decisão da Jari.
+  - da autoridade municipal que aplica a suspensão do direito de dirigir.
+  - da autoridade que aplica a multa.
+  correta: C
+  base: CTB, arts. 14, V e parágrafo único, 285 e 288, § 1º
+  explicacao: 'O Cetran é a última instância administrativa nesse caminho. Contra a penalidade cabe recurso à Jari.
+    Contra a decisão da Jari, o infrator recorre se perde, e a autoridade recorre se perde. Dica: Desenhe a escada:
+    autoridade, Jari, Cetran. A última não tem degrau acima.'
+- id: q04
+  enunciado: 'Compete às Polícias Militares dos Estados e do Distrito Federal executar a fiscalização de trânsito:'
+  alternativas:
+  - em qualquer via, independentemente de ajuste com outro órgão.
+  - apenas nas rodovias federais.
+  - apenas nos sinistros com vítima.
+  - quando e conforme convênio firmado, como agente do órgão executivo de trânsito.
+  - somente por determinação do Contran.
+  correta: D
+  base: CTB, art. 23, III
+  explicacao: 'A PM atua como agente do órgão de trânsito, e só dentro do convênio. Rodovia federal é da PRF. Dica:
+    PM e trânsito na mesma questão pedem uma palavra: convênio.'
+- id: q05
+  enunciado: 'No âmbito de sua circunscrição, compete privativamente ao órgão executivo de trânsito do Município
+    fiscalizar e autuar a infração de:'
+  alternativas:
+  - deixar de registrar o veículo no prazo de trinta dias.
+  - fazer falsa declaração de domicílio para fins de habilitação.
+  - deixar de dar baixa no registro de veículo irrecuperável.
+  - deixar de realizar o exame toxicológico periódico.
+  - estacionar o veículo em fila dupla.
+  correta: E
+  base: CTB, arts. 22, § 2º, e 24, § 4º
+  explicacao: 'Estacionamento é privativo do Município. As outras quatro estão na lista privativa do órgão estadual.
+    Dica: O que acontece na rua tende a ser do Município. O que acontece no cadastro é do estado.'
+- id: q06
+  enunciado: 'Registrar e licenciar, na forma da legislação, veículos de propulsão humana e de tração animal compete:'
+  alternativas:
+  - aos órgãos executivos de trânsito dos Municípios.
+  - aos órgãos executivos de trânsito dos Estados.
+  - ao órgão máximo executivo de trânsito da União.
+  - ao Contran.
+  - à Polícia Rodoviária Federal.
+  correta: A
+  base: CTB, art. 24, XVII
+  explicacao: 'Veículo automotor é registrado pelo estado. Bicicleta, carroça e charrete ficam com o Município.
+    Dica: Antes de responder "estado", veja se o veículo tem motor.'
+- id: q07
+  enunciado: 'O mandato dos membros do Cetran é de:'
+  alternativas:
+  - um ano, vedada a recondução.
+  - dois anos, admitida a recondução.
+  - dois anos, vedada a recondução.
+  - três anos, admitida a recondução.
+  - quatro anos, vedada a recondução.
+  correta: B
+  base: CTB, art. 15, § 3º
+  explicacao: 'São 2 anos, com recondução admitida. A nomeação é do Governador. Dica: São duas informações na mesma
+    alternativa. Elimine pelo prazo e decida pela recondução.'
+- id: q08
+  enunciado: 'As Câmaras Temáticas, previstas no CTB, são:'
+  alternativas:
+  - juntas que julgam recursos contra penalidades.
+  - órgãos normativos dos Estados e do Distrito Federal.
+  - órgãos técnicos vinculados ao Contran, que estudam e oferecem sugestões.
+  - órgãos executivos rodoviários dos Municípios.
+  - comissões examinadoras de candidatos à habilitação.
+  correta: C
+  base: CTB, art. 13
+  explicacao: 'Elas são integradas por especialistas e dão base técnica às decisões do Contran. Não julgam nem editam
+    normas. Dica: "Temática" lembra estudo de tema. Quem estuda sugere, e quem decide é o conselho.'
+- id: q09
+  enunciado: 'Organizar e manter o Registro Nacional de Carteiras de Habilitação, Renach, compete:'
+  alternativas:
+  - ao Contran.
+  - ao Cetran.
+  - aos órgãos executivos de trânsito dos Estados.
+  - ao órgão máximo executivo de trânsito da União.
+  - à Polícia Rodoviária Federal.
+  correta: D
+  base: CTB, art. 19, VIII
+  explicacao: 'Os registros nacionais ficam com o órgão executivo da União: Renach, Renavam, Renainf e outros. O
+    estado expede a CNH por delegação. Dica: Registro "Nacional" que se mantém no dia a dia é tarefa de executivo
+    da União, não de conselho.'
+- id: q10
+  enunciado: 'Em caso de urgência e de relevante interesse público, o presidente do Contran poderá editar deliberação
+    ad referendum do Plenário, que perderá sua eficácia se não for aprovada no prazo de:'
+  alternativas:
+  - 30 dias.
+  - 60 dias.
+  - 90 dias.
+  - 180 dias.
+  - 120 dias.
+  correta: E
+  base: CTB, art. 12, §§ 3º e 4º, I
+  explicacao: 'O Plenário tem 120 dias. Passado o prazo sem aprovação, a deliberação perde a eficácia, e os efeitos
+    já produzidos ficam mantidos. Dica: O mesmo artigo tem 30 dias, o mínimo da consulta pública. Não troque um
+    pelo outro.'

@@ -1,0 +1,321 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in6
+origem: pacote
+nome: Segurança e dados pessoais
+assunto: 'Seguranca da informacao: malware, antivirus e firewall'
+tambem:
+- Protecao de dados pessoais e de documentos
+rotulo: Informática
+fonte:
+  nome: Planalto, Lei 13.709/2018 (LGPD) compilada; Planalto, Lei 15.352/2026, que alterou a LGPD; CERT.br, fascículo
+    Códigos Maliciosos e mais 10
+  url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A prova descreve uma situação e pede o nome: qual princípio falhou, qual golpe é, qual malware é. Da
+      LGPD, cobra a lista fechada do dado sensível.'
+- titulo: Princípios da segurança
+  pontos:
+  - texto: 'Confidencialidade: só quem tem autorização vê a informação.'
+  - texto: 'Integridade: a informação não foi mudada nem destruída sem autorização ou por acidente.'
+  - texto: 'Disponibilidade: a informação está acessível quando a pessoa autorizada precisa.'
+- titulo: Controle de acesso e senhas
+  pontos:
+  - texto: Autenticação confirma quem é a pessoa. Autorização define o que ela pode fazer. Auditoria registra o
+      que ela fez.
+  - texto: Dê a cada um só o acesso de que precisa. É o menor privilégio.
+  - texto: A autenticação em múltiplos fatores pede outra prova além da senha. Chave física e aplicativo de códigos
+      são mais seguros que SMS.
+  - texto: Boa senha é longa, sem dado pessoal nem sequência do teclado, e diferente em cada conta. Vazou ou há
+      suspeita, troque na hora.
+  - texto: Bloqueie a tela sempre que sair da mesa.
+- titulo: Golpes
+  pontos:
+  - texto: Engenharia social engana a pessoa em vez de atacar a máquina. Usa medo, urgência, ganância ou obediência.
+  - texto: Phishing é a mensagem falsa que leva a vítima a um site falso ou a instalar algo. Na dúvida, não clique
+      e confirme por outro canal.
+- titulo: Cópia de segurança e descarte
+  pontos:
+  - texto: Tenha pelo menos duas cópias, em locais diferentes, e teste a restauração de tempos em tempos.
+  - texto: Conecte o disco externo só durante o backup. Alguns ransomwares também apagam ou cifram as cópias que
+      encontram ligadas.
+  - texto: Papel com dado pessoal fica guardado em gaveta, não sobre a mesa. No descarte, papel, CD e DVD devem
+      ser destruídos fisicamente.
+- titulo: 'LGPD: conceitos'
+  pontos:
+  - texto: 'Dado pessoal: informação relacionada a pessoa natural identificada ou identificável. Pessoa natural
+      é gente, não empresa.'
+    base: Lei 13.709, art. 5º, I
+  - texto: 'Dado sensível: origem racial ou étnica, religião, opinião política, filiação a sindicato ou a organização
+      religiosa, filosófica ou política, saúde, vida sexual, genética e biometria.'
+    base: Lei 13.709, art. 5º, II
+  - texto: Tratamento é toda operação com o dado, da coleta à eliminação. Só guardar já é tratar.
+    base: Lei 13.709, art. 5º, X
+  - texto: Controlador decide sobre o tratamento. Operador trata em nome dele. Encarregado é o canal com os titulares
+      e a ANPD.
+    base: Lei 13.709, art. 5º, VI a VIII
+- titulo: 'LGPD: regras do dia a dia'
+  pontos:
+  - texto: 'Necessidade: colete só o mínimo para a finalidade informada.'
+    base: Lei 13.709, art. 6º, III
+  - texto: O consentimento é uma das bases, não a única. A administração pública também trata dados para políticas
+      públicas e para cumprir a lei.
+    base: Lei 13.709, art. 7º
+  - texto: Terminado o tratamento, o dado deve ser eliminado, salvo nas exceções da lei, como cumprir obrigação
+      legal.
+    base: Lei 13.709, art. 16
+  - texto: Incidente com risco ou dano relevante deve ser comunicado à ANPD e ao titular pelo controlador.
+    base: Lei 13.709, art. 48
+- titulo: 'Malware: a palavra que identifica'
+  pontos:
+  - texto: 'Vírus — O que faz: Embute cópias de si em programas e arquivos e depende da execução deles; Palavra-chave:
+      Hospedeiro'
+  - texto: 'Worm — O que faz: Espalha-se sozinho pela rede, explorando falhas; Palavra-chave: Sozinho, rede'
+  - texto: 'Trojan (cavalo de Troia) — O que faz: Parece útil, mas faz outra coisa escondido; Palavra-chave: Disfarce'
+  - texto: 'Spyware — O que faz: Monitora a atividade e envia os dados a terceiros; Palavra-chave: Espião'
+  - texto: 'Keylogger — O que faz: Tipo de spyware que grava o que é digitado; Palavra-chave: Teclado'
+  - texto: 'Ransomware — O que faz: Bloqueia os dados, em geral com criptografia, e cobra resgate; Palavra-chave:
+      Resgate'
+  - texto: 'Bot — O que faz: Programa que permite ao invasor controlar o aparelho à distância; Palavra-chave: Controle
+      remoto'
+  - texto: Zumbi é o aparelho infectado por bot. Botnet é a rede de zumbis.
+- titulo: Variações de phishing
+  pontos:
+  - texto: 'Phishing comum — Canal ou alvo: Mensagem genérica enviada a muita gente'
+  - texto: 'Spear phishing — Canal ou alvo: Mensagem feita sob medida para uma pessoa ou organização'
+  - texto: 'Smishing — Canal ou alvo: Mensagem de texto SMS'
+  - texto: 'Vishing — Canal ou alvo: Voz, em ligação telefônica'
+  - texto: 'Para decorar: s de SMS em smishing e v de voz em vishing.'
+- titulo: Pessoal ou sensível?
+  pontos:
+  - texto: 'Nome, CPF, endereço e telefone — Classificação: Pessoal, não sensível'
+  - texto: 'Salário e placa do carro ligada ao dono — Classificação: Pessoal, não sensível'
+  - texto: 'Laudo médico — Classificação: Sensível: saúde'
+  - texto: 'Impressão digital para liberar a entrada — Classificação: Sensível: biometria'
+  - texto: 'Filiação a sindicato — Classificação: Sensível'
+  - texto: O critério é a lista do art. 5º, II, e não o quanto o dado parece íntimo.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Autenticação e autorização. Autenticar é provar quem é. Autorizar é liberar o que pode fazer.
+  - texto: Vírus e worm. O vírus precisa de um arquivo hospedeiro executado. O worm anda sozinho pela rede.
+  - texto: Smishing e vishing. O primeiro é por SMS. O segundo é por voz.
+  - texto: Controlador e operador. O controlador decide. O operador executa em nome dele.
+  - texto: CPF e dado sensível. CPF é dado pessoal, mas não está na lista dos sensíveis.
+  - texto: Sincronizar e fazer backup. Na sincronização, o erro ou a exclusão também se espalha.
+flashcards:
+- id: c01
+  frente: Vazou uma lista de senhas. Qual princípio foi violado?
+  verso: Confidencialidade.
+  base: Alguém sem autorização viu.
+- id: c02
+  frente: Alguém alterou uma nota no sistema sem permissão. Qual princípio foi violado?
+  verso: Integridade.
+  base: A informação foi modificada.
+- id: c03
+  frente: O sistema ficou fora do ar. Qual princípio foi afetado?
+  verso: Disponibilidade.
+  base: Quem podia acessar não conseguiu.
+- id: c04
+  frente: Qual malware sequestra os dados e cobra resgate?
+  verso: Ransomware.
+  base: Ransom quer dizer resgate.
+- id: c05
+  frente: Qual a diferença entre vírus e worm?
+  verso: O vírus precisa de programa ou arquivo hospedeiro. O worm se espalha sozinho pela rede.
+  base: CERT.br, Cartilha de Segurança
+- id: c06
+  frente: O que é trojan?
+  verso: Programa que parece legítimo, mas executa ações maliciosas escondido.
+  base: Lembra o cavalo de Troia da lenda.
+- id: c07
+  frente: O que é spear phishing?
+  verso: Phishing personalizado para um alvo certo.
+  base: Spear quer dizer lança.
+- id: c08
+  frente: Qual golpe usa ligação telefônica?
+  verso: Vishing.
+  base: V de voz.
+- id: c09
+  frente: 'Autenticação, autorização e auditoria: o que faz cada uma?'
+  verso: Confirma quem é, define o que pode e registra o que fez.
+  base: Guia de segurança da ANPD
+- id: c10
+  frente: Quantas cópias de segurança ter, no mínimo?
+  verso: Duas, em locais diferentes.
+  base: 'CERT.br: quem tem uma não tem nenhuma.'
+- id: c11
+  frente: O que é dado pessoal na LGPD?
+  verso: Informação relacionada a pessoa natural identificada ou identificável.
+  base: Lei 13.709/2018, art. 5º, I
+- id: c12
+  frente: Biometria é dado sensível?
+  verso: Sim, quando ligada a uma pessoa natural.
+  base: Lei 13.709/2018, art. 5º, II
+- id: c13
+  frente: Quem decide sobre o tratamento dos dados?
+  verso: O controlador.
+  base: Lei 13.709/2018, art. 5º, VI
+- id: c14
+  frente: Como deve ser o consentimento?
+  verso: Livre, informado e inequívoco, para finalidade determinada.
+  base: Lei 13.709/2018, art. 5º, XII
+- id: c15
+  frente: Guardar um dado, sem usar, já é tratamento?
+  verso: Sim. O armazenamento está na definição.
+  base: Lei 13.709/2018, art. 5º, X
+- id: d01
+  frente: O cavalo de troia se propaga sozinho?
+  verso: Não. Ele parece um programa legítimo, mas executa ações maliciosas escondidas.
+  base: Cartilha CERT.br
+- id: d02
+  frente: Firewall remove vírus do computador?
+  verso: Não. Ele bloqueia conexões não autorizadas. Quem detecta e remove é o antivírus.
+  base: Cartilha CERT.br
+- id: d03
+  frente: 'Backup incremental e diferencial: cada um copia o que mudou desde quando?'
+  verso: Incremental, desde o backup anterior. Diferencial, desde o último completo.
+  base: Microsoft Learn, tipos de backup
+- id: d04
+  frente: Senha mais PIN é autenticação multifator?
+  verso: Não. Os dois são algo que você sabe. É preciso juntar tipos diferentes, como senha e celular.
+  base: Glossário NIST, MFA
+questoes:
+- id: q01
+  enunciado: 'O sistema de consulta de um órgão ficou fora do ar por seis horas. Nenhum dado foi alterado nem visto
+    por estranhos, mas os servidores autorizados não conseguiram trabalhar. O princípio da segurança da informação
+    atingido foi:'
+  alternativas:
+  - a disponibilidade.
+  - a confidencialidade.
+  - a integridade.
+  - a autenticidade.
+  - a privacidade.
+  correta: A
+  base: Disponível = acessível e utilizável sob demanda
+  explicacao: 'Disponibilidade é a informação acessível quando a pessoa autorizada precisa. O enunciado já descarta
+    alteração, que seria integridade, e acesso indevido, que seria confidencialidade. Dica: Três perguntas: alguém
+    viu? Alguém mudou? Alguém ficou sem acesso?'
+- id: q02
+  enunciado: 'De acordo com o art. 5º, II, da Lei nº 13.709/2018, é dado pessoal sensível:'
+  alternativas:
+  - o número do CPF.
+  - a filiação a sindicato.
+  - o valor do salário.
+  - o número do telefone celular.
+  - o endereço residencial.
+  correta: B
+  base: Lei 13.709/2018, art. 5º, II
+  explicacao: 'A lista da lei traz a filiação a sindicato. CPF, endereço, salário e telefone são dados pessoais,
+    mas não aparecem no inciso dos sensíveis. Dica: Não julgue pelo que parece íntimo. Julgue pela lista da lei.'
+- id: q03
+  enunciado: 'Um cidadão recebeu um SMS que dizia haver uma multa em atraso e trazia um link para pagamento imediato.
+    O link levava a um site falso. Essa variação de phishing, feita por mensagem de texto, é chamada de:'
+  alternativas:
+  - vishing.
+  - spear phishing.
+  - smishing.
+  - spyware.
+  - ransomware.
+  correta: C
+  base: Smishing = SMS + phishing
+  explicacao: 'Smishing usa SMS. Vishing usa ligação de voz. Spear phishing se define pelo alvo escolhido, e o caso
+    só descreve o canal. Spyware e ransomware são programas. Dica: Leia por onde o golpe chegou. O canal dá o nome.'
+- id: q04
+  enunciado: 'O código malicioso que se propaga automaticamente pelas redes, enviando cópias de si mesmo de um computador
+    a outro, sem precisar se anexar a outros programas, é o:'
+  alternativas:
+  - spyware.
+  - vírus.
+  - cavalo de Troia.
+  - worm.
+  - keylogger.
+  correta: D
+  base: 'CERT.br, Cartilha de Segurança: worm e vírus'
+  explicacao: 'O worm anda sozinho pela rede. O vírus também se copia, mas depende de um programa ou arquivo hospedeiro
+    que seja executado. Dica: "Automaticamente" e "sem se anexar" separam o worm do vírus.'
+- id: q05
+  enunciado: 'Ao ligar o computador, um servidor viu que os seus arquivos estavam cifrados e que uma mensagem cobrava
+    pagamento para liberá-los. O ataque descrito é típico de:'
+  alternativas:
+  - spyware.
+  - worm.
+  - bot.
+  - phishing.
+  - ransomware.
+  correta: E
+  base: 'Ransomware: dados inacessíveis e cobrança de resgate'
+  explicacao: 'Bloquear os dados e pedir resgate é a marca do ransomware. O spyware agiria em silêncio, só coletando
+    informações. Dica: Arquivo cifrado com pedido de pagamento só combina com um nome da lista.'
+- id: q06
+  enunciado: 'Um servidor entrou no sistema com usuário e senha corretos, mas, ao tentar excluir um registro, recebeu
+    o aviso de que o seu perfil não permite essa operação. O controle que impediu a exclusão foi:'
+  alternativas:
+  - a autorização.
+  - a autenticação.
+  - a criptografia.
+  - a cópia de segurança.
+  - a auditoria.
+  correta: A
+  base: Autenticar = quem é. Autorizar = o que pode. Auditar = o que fez.
+  explicacao: 'A autenticação já tinha dado certo, porque o sistema reconheceu a pessoa. O que faltou foi autorização
+    para aquela ação. A auditoria apenas registra o que foi feito. Dica: Entrou no sistema? Então o problema não
+    é de autenticação.'
+- id: q07
+  enunciado: Assinale a situação que representa o uso de autenticação em múltiplos fatores.
+  alternativas:
+  - Digitar a mesma senha duas vezes.
+  - Informar a senha e depois um código gerado por aplicativo.
+  - Trocar a senha sempre que houver suspeita de vazamento.
+  - Informar o nome de usuário e depois a senha.
+  - Usar uma senha com letras, números e símbolos.
+  correta: B
+  base: Dois fatores = duas provas de tipos diferentes
+  explicacao: 'O segundo fator é uma prova diferente da senha, como o código gerado no celular. Usuário e senha
+    são só identificação e um fator. Senha forte continua sendo um fator só. Dica: Pergunte: se roubarem só a senha,
+    o ladrão entra? Se entrar, há um fator só.'
+- id: q08
+  enunciado: 'Para que um disco externo usado como cópia de segurança resista melhor a um ataque de ransomware no
+    computador, a conduta mais adequada é:'
+  alternativas:
+  - deixar o disco sempre conectado, com cópia em tempo real.
+  - guardar a única cópia no próprio computador.
+  - conectar o disco só durante a cópia e guardá-lo em local seguro.
+  - manter no disco apenas atalhos para os arquivos.
+  - renomear os arquivos do disco com nomes difíceis.
+  correta: C
+  base: 'CERT.br: conecte a mídia só para o backup. ANPD: evite cópia sincronizada em tempo real.'
+  explicacao: 'Disco desligado do computador fica fora do alcance do ataque. O disco sempre conectado parece mais
+    prático, mas pode ser cifrado junto com o resto. Dica: Cópia que o ransomware alcança não serve como cópia de
+    segurança.'
+- id: q09
+  enunciado: 'Um Município contratou uma empresa para processar a sua folha de pagamento. O Município decide quais
+    dados são usados e para quê, e a empresa trata os dados em nome dele. Nos termos da LGPD, a empresa atua como:'
+  alternativas:
+  - encarregada.
+  - controladora.
+  - titular.
+  - operadora.
+  - autoridade nacional.
+  correta: D
+  base: Lei 13.709/2018, art. 5º, V a VII
+  explicacao: 'Quem trata dados em nome de outro é o operador. O controlador é quem toma as decisões, aqui o Município.
+    O titular é a pessoa a quem os dados se referem. Dica: Quem decide controla. Quem executa em nome de outro opera.'
+- id: q10
+  enunciado: 'Um setor vai descartar CDs com cadastros de cidadãos. Segundo a orientação da ANPD para mídias que
+    não permitem apagar e regravar os dados, o procedimento adequado é:'
+  alternativas:
+  - doar os CDs a outro órgão público.
+  - riscar a etiqueta e pôr os CDs no lixo comum.
+  - guardar os CDs em uma caixa sem identificação.
+  - trocar os nomes dos arquivos em outro computador.
+  - destruir fisicamente os CDs.
+  correta: E
+  base: 'ANPD, guia de segurança para agentes de pequeno porte: descarte de mídias'
+  explicacao: 'Quando não dá para apagar os dados, a mídia deve ser destruída. Riscar a etiqueta ou esconder a caixa
+    deixa o conteúdo legível para quem achar. Dica: Pergunte se alguém ainda consegue ler o dado. Se consegue, não
+    houve descarte seguro.'

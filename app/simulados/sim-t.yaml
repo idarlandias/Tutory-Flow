@@ -1,0 +1,1062 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-t
+nome: Itaitinga, agente de trânsito
+banca: IDIB
+alternativas: 5
+duracao_minutos: 240
+total_de_pontos: 70
+minimo_total: 35
+conferido_em: '2026-12-24'
+aviso: Simulado importado da página de estudos em 24/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Específicos
+  questoes: 20
+  pontos_cada: 2
+  minimo_de_acertos: 10
+- materia: Português
+  questoes: 15
+  pontos_cada: 1
+  minimo_de_acertos: 8
+- materia: Itaitinga
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+- materia: Lógica
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+- materia: Informática
+  questoes: 5
+  pontos_cada: 1
+  minimo_de_acertos: 3
+textos:
+  t1: |-
+    A CONTA DA PRESSA
+
+    Quase todo motorista apressado acredita que acelerar economiza tempo. A conta, porém, raramente confirma essa crença. Num trajeto de dez quilômetros, passar de 50 para 60 km/h, sem nenhuma parada, encurta a viagem em dois minutos. Com semáforos, cruzamentos e filas no caminho, até esse ganho miúdo costuma evaporar na esquina seguinte.
+
+    Se a vantagem é tão pequena, por que a pressa nos governa? Parte da resposta está na sensação, não no relógio. Quem ultrapassa três carros sente que venceu uma disputa, ainda que reencontre os três no próximo sinal vermelho. Já quem espera tem a impressão de que a cidade inteira conspira contra ele.
+
+    Há, contudo, um preço que a sensação esconde. A distância percorrida até o carro parar cresce mais depressa do que a velocidade, e o pedestre que surge entre dois veículos estacionados não sabe que alguém está atrasado. O motorista apressado aposta, sem perceber, uma ficha que não é dele.
+
+    Não se trata de defender a lentidão. Quem anda devagar demais também atrapalha. Trata-se de sair de casa dez minutos antes e devolver ao relógio um problema que nunca foi do acelerador.
+  t2: |-
+    TIRINHA (descrição dos quadros)
+
+    Quadro 1: parado no sinal vermelho, o pai digita no celular e diz à filha, sentada no banco de trás: "É só uma mensagem, não atrapalho ninguém."
+
+    Quadro 2: o sinal abre, mas o pai continua digitando. Atrás dele, forma-se uma fila de carros, e o som das buzinas aparece em letras enormes.
+
+    Quadro 3: a filha olha pelo vidro traseiro e comenta: "Pai, o ninguém está bem zangado hoje."
+questoes:
+- numero: 1
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: |-
+    De acordo com o texto, analise as assertivas.
+
+    I. Em dez quilômetros sem paradas, passar de 50 para 60 km/h poupa dois minutos.
+    II. As paradas do caminho costumam anular o pequeno ganho de tempo.
+    III. O autor recomenda dirigir o mais devagar possível.
+    IV. A sensação de vitória de quem ultrapassa pode não corresponder a uma vantagem real no trajeto.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, II e IV, apenas.
+  - III e IV, apenas.
+  - I, III e IV, apenas.
+  gabarito: C
+  comentario: 'As assertivas I e II repetem o primeiro parágrafo com outras palavras. A IV se apoia no motorista
+    que ultrapassa três carros e reencontra os três no sinal seguinte. A III contradiz o fim do texto: quem anda
+    devagar demais também atrapalha.'
+  dica: Em assertivas, procure primeiro a que contradiz o texto. Ao cortar a III, três opções caem de uma vez.
+  fonte: 'Informação explícita e inferência: cada assertiva precisa de um trecho que a sustente'
+  conferido: true
+- numero: 2
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'No terceiro parágrafo, a frase "O motorista apressado aposta, sem perceber, uma ficha que não é dele"
+    significa que ele:'
+  alternativas:
+  - põe em risco a segurança de outras pessoas.
+  - gasta dinheiro emprestado para pagar multas.
+  - desperdiça o tempo dos seus passageiros.
+  - assume sozinho as consequências do que faz.
+  - disputa corridas com motoristas conhecidos.
+  gabarito: A
+  comentario: 'A frase vem logo depois do pedestre que surge entre os carros. A ficha apostada é a segurança de
+    quem não escolheu correr o risco. Dizer que ele assume tudo sozinho é o contrário: o que ele arrisca pertence
+    aos outros.'
+  dica: Para entender uma imagem, leia a frase que vem antes dela. Quase sempre a explicação está ali.
+  fonte: 'Sentido figurado: a imagem do jogo representa o risco imposto a terceiros'
+  conferido: true
+- numero: 3
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'No trecho "até esse ganho miúdo costuma evaporar na esquina seguinte", as palavras "miúdo" e "evaporar"
+    podem ser trocadas, sem mudar o sentido, por:'
+  alternativas:
+  - detalhado e aquecer.
+  - pequeno e acumular.
+  - demorado e desaparecer.
+  - pequeno e desaparecer.
+  - infantil e secar.
+  gabarito: D
+  comentario: O ganho é de só dois minutos, portanto pequeno, e some nas paradas, portanto desaparece. "Secar" e
+    "aquecer" lembram o sentido literal de evaporar, que não cabe para tempo. "Acumular" diz o oposto.
+  dica: Troque uma palavra de cada vez. Se a primeira do par já não serve, nem leia a segunda.
+  fonte: 'Sinônimo contextual: vale o sentido que a palavra tem naquele trecho'
+  conferido: true
+- numero: 4
+  materia: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'A pergunta "por que a pressa nos governa?", no segundo parágrafo, tem a função de:'
+  alternativas:
+  - mostrar que o autor não conhece nenhuma causa para a pressa.
+  - negar o cálculo de tempo feito no primeiro parágrafo.
+  - encerrar o assunto da pressa e abrir o tema das multas.
+  - cobrar das autoridades uma resposta sobre os semáforos.
+  - introduzir a explicação de um comportamento que rende pouco.
+  gabarito: E
+  comentario: 'O autor pergunta e ele mesmo responde em seguida: parte da resposta está na sensação. É um recurso
+    para puxar a explicação. O cálculo não é negado, pois a pergunta parte dele: "Se a vantagem é tão pequena".'
+  dica: Viu pergunta no meio do texto? Leia a frase seguinte. Se o autor responde, ela serve para introduzir a explicação.
+  fonte: 'Pergunta retórica: o autor a faz para organizar o texto e a responde em seguida'
+  conferido: true
+- numero: 5
+  materia: Português
+  assunto: pt2
+  enunciado: 'Em "Com semáforos, cruzamentos e filas no caminho, até esse ganho miúdo costuma evaporar", a primeira
+    e a segunda vírgula servem, nessa ordem, para:'
+  alternativas:
+  - separar itens de uma lista e separar o sujeito do verbo.
+  - separar itens de lista e isolar o adjunto adverbial antecipado.
+  - isolar um vocativo e isolar o adjunto adverbial antecipado.
+  - isolar uma explicação e separar o verbo do seu complemento.
+  - separar duas orações e isolar um vocativo.
+  gabarito: B
+  comentario: '"Semáforos" e "cruzamentos" são itens de uma lista. Depois de "caminho" termina o adjunto que foi
+    para o começo da frase. O sujeito é "até esse ganho miúdo", e entre ele e o verbo não há vírgula: se houvesse,
+    seria erro.'
+  dica: Ache o verbo e pergunte quem faz a ação. O que sobra antes do sujeito costuma ser o adjunto antecipado.
+  fonte: Vírgula em enumeração e em adjunto adverbial longo deslocado para o início
+  conferido: true
+- numero: 6
+  materia: Português
+  assunto: pt1
+  texto: t2
+  enunciado: 'O humor da tirinha nasce do fato de que:'
+  alternativas:
+  - o pai percebe o erro e pede desculpas aos outros motoristas da fila.
+  - os motoristas buzinam embora o sinal continue vermelho para todos.
+  - a filha trata "ninguém" como alguém real e, com isso, desmente o pai.
+  - a filha defende o pai das reclamações feitas pelos motoristas da fila.
+  - o pai escreve a mensagem para os motoristas que estão atrás dele.
+  gabarito: C
+  comentario: O pai diz que não atrapalha ninguém, e a fila prova o contrário. A filha aproveita a palavra dele
+    e fala do "ninguém" zangado. O sinal já abriu no segundo quadro, e o pai não pede desculpas em nenhum momento.
+  dica: Em tirinha, o humor quase sempre está no último quadro. Compare a fala final com a primeira.
+  fonte: 'Efeito de humor: quebra de expectativa e jogo com o sentido de uma palavra'
+  conferido: true
+- numero: 7
+  materia: Português
+  assunto: pt4
+  texto: t2
+  enunciado: 'Na fala da filha, "o ninguém está bem zangado hoje", a palavra "ninguém" tem valor de:'
+  alternativas:
+  - substantivo, porque está acompanhada do artigo "o".
+  - pronome indefinido, porque indica ausência de pessoas.
+  - adjetivo, porque atribui uma qualidade ao pai.
+  - advérbio, porque modifica a forma verbal "está".
+  - conjunção, porque liga a fala da filha à do pai.
+  gabarito: A
+  comentario: 'O artigo transforma a palavra em substantivo, e ela passa a ser o núcleo do sujeito. Na fala do pai,
+    sim, "ninguém" é pronome indefinido. A filha muda o uso: o "ninguém" dela existe e está zangado.'
+  dica: 'Não decore a classe da palavra solta. Olhe o que vem antes dela na frase: um artigo muda tudo.'
+  fonte: 'Substantivação: o artigo faz de outra classe de palavra um substantivo'
+  conferido: true
+- numero: 8
+  materia: Português
+  assunto: pt1
+  enunciado: 'Assinale a opção que completa a frase: "O ______ de caminhões foi suspenso porque havia risco ______
+    de queda da ponte, e a prefeitura ______ o horário que saiu errado no aviso."'
+  alternativas:
+  - tráfico / iminente / ratificou
+  - tráfego / eminente / retificou
+  - tráfego / iminente / ratificou
+  - tráfico / eminente / retificou
+  - tráfego / iminente / retificou
+  gabarito: E
+  comentario: Tráfego é a circulação de veículos; tráfico é o comércio ilegal. Iminente é o que está para acontecer;
+    eminente é ilustre. Retificar é corrigir; ratificar é confirmar, e ninguém confirma um horário errado.
+  dica: 'Retificar lembra reto: deixar certo. Iminente começa com i, de imediato.'
+  fonte: 'Parônimos: tráfego e tráfico, iminente e eminente, retificar e ratificar'
+  conferido: true
+- numero: 9
+  materia: Português
+  assunto: pt2
+  enunciado: Assinale a frase em que todas as palavras estão grafadas corretamente.
+  alternativas:
+  - A paralização do trânsito durou a manhã inteira.
+  - O carro quebrado virou um impecilho para a ambulância.
+  - A obstrussão da calçada foi comunicada aos moradores.
+  - A extensão da obra depende da rescisão do contrato.
+  - A fiscalisação começou cedo na entrada da cidade.
+  gabarito: D
+  comentario: Extensão e rescisão se escrevem com s. Nas outras, o certo é paralisação (de paralisar, com s), empecilho
+    (com e), obstrução (com ç) e fiscalização (de fiscalizar, com z).
+  dica: 'Volte ao verbo: paralisar tem s, então paralisação tem s; fiscalizar tem z, então fiscalização tem z.'
+  fonte: 'Ortografia: extensão, rescisão, paralisação, empecilho, obstrução, fiscalização'
+  conferido: true
+- numero: 10
+  materia: Português
+  assunto: pt2
+  enunciado: Assinale o grupo em que as três palavras recebem acento pela mesma regra.
+  alternativas:
+  - saída, baú, café
+  - semáforo, ônibus, lâmpada
+  - fácil, móvel, também
+  - você, até, táxi
+  - chapéu, herói, vírus
+  gabarito: B
+  comentario: 'Semáforo, ônibus e lâmpada são proparoxítonas: a sílaba forte é a antepenúltima, e todas levam acento.
+    Nos outros grupos, a terceira palavra segue regra diferente das duas primeiras, como vírus, paroxítona, ao lado
+    de chapéu e herói.'
+  dica: Conte a sílaba forte de trás para a frente. Se as três caírem na antepenúltima, a regra é uma só.
+  fonte: Todas as proparoxítonas são acentuadas
+  conferido: true
+- numero: 11
+  materia: Português
+  assunto: pt2
+  enunciado: |-
+    Quanto ao uso do acento grave, segundo a norma-padrão, analise as frases.
+
+    I. O ciclista virou à direita depois da ponte.
+    II. O aviso se referia à motoristas de outra cidade.
+    III. A campanha vai de segunda à sexta-feira.
+    IV. A operação terminou às vinte horas.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - III e IV, apenas.
+  - I, III e IV, apenas.
+  - I e IV, apenas.
+  gabarito: E
+  comentario: '"À direita" é locução feminina e "às vinte horas" é hora marcada: as duas pedem crase. Motoristas
+    está no plural e o "a" está no singular: é só preposição, sem artigo, e não leva crase. Em "de segunda a sexta-feira"
+    não há artigo em "de", e por isso também não há no "a".'
+  dica: 'Em intervalo, compare os dois lados: "de segunda a sexta", mas "da segunda à sexta". Sem artigo de um lado,
+    sem crase do outro.'
+  fonte: Crase em locução feminina e em hora; não há crase no "a" singular antes de plural nem em "de segunda a
+    sexta"
+  conferido: true
+- numero: 12
+  materia: Português
+  assunto: pt3
+  enunciado: Assinale a frase correta quanto à concordância verbal, segundo a norma-padrão.
+  alternativas:
+  - Mais de um motorista reclamou da demora.
+  - Faltou à reunião dois representantes do bairro.
+  - Cada um dos condutores receberam um folheto.
+  - A redução dos acidentes animaram a equipe.
+  - Basta dois cones para isolar a vaga.
+  gabarito: A
+  comentario: 'Com "mais de um", o verbo acompanha o número um e fica no singular. Nas outras: faltaram dois representantes,
+    cada um recebeu, a redução animou e bastam dois cones. O sujeito depois do verbo também manda na concordância.'
+  dica: '"Mais de um" dá ideia de plural, mas o verbo olha para o número escrito: um. Com "mais de dois", vai ao
+    plural.'
+  fonte: '"Mais de um": verbo no singular; sujeito posposto e núcleo do sujeito comandam o verbo'
+  conferido: true
+- numero: 13
+  materia: Português
+  assunto: pt3
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "O agente informou ______ condutor
+    ______ a ponte estava interditada."'
+  alternativas:
+  - o / a que
+  - ao / de que
+  - ao / que
+  - do / que
+  - o / em que
+  gabarito: C
+  comentario: 'Informar pede uma coisa e uma pessoa, e só uma delas leva preposição: informou ao condutor que...
+    ou informou o condutor de que... "O condutor a que" usa a preposição errada, e "ao condutor de que" põe preposição
+    nos dois.'
+  dica: 'Com informar e avisar em lacuna dupla, só um dos dois leva preposição: a alguém ou de algo. Comunicar só
+    aceita um modelo: comunicar algo a alguém.'
+  fonte: Informar algo a alguém ou informar alguém de algo
+  conferido: true
+- numero: 14
+  materia: Português
+  assunto: pt4
+  enunciado: 'Passando para a voz passiva a frase "A equipe está pintando as vagas da rua", sem mudar o tempo verbal,
+    obtém-se:'
+  alternativas:
+  - As vagas da rua foram pintadas pela equipe.
+  - As vagas da rua estavam sendo pintadas pela equipe.
+  - As vagas da rua serão pintadas pela equipe.
+  - As vagas da rua estão sendo pintadas pela equipe.
+  - A equipe está sendo pintada pelas vagas da rua.
+  gabarito: D
+  comentario: 'O verbo ser entra na forma do verbo principal: "pintando" vira "sendo pintadas", e "está" vai ao
+    plural para concordar com as vagas. "Estavam sendo" joga a ação para o passado, e "foram" a dá por terminada.'
+  dica: 'Conte os verbos: a passiva com ser tem sempre um verbo a mais do que a ativa. Está pintando (dois) vira
+    estão sendo pintadas (três).'
+  fonte: 'Passiva de locução com gerúndio: estar + sendo + particípio'
+  conferido: true
+- numero: 15
+  materia: Português
+  assunto: pt5
+  enunciado: 'Em "Os agentes retiraram **os cones** e ouviram **a moradora**", os termos destacados podem ser trocados
+    por pronomes em:'
+  alternativas:
+  - retiraram-os e ouviram-a.
+  - retiraram-nos e ouviram-na.
+  - retiraram-los e ouviram-la.
+  - retiraram-lhes e ouviram-lhe.
+  - retiraram-nos e ouviram-lhe.
+  gabarito: B
+  comentario: Os dois termos completam o verbo sem preposição, então pedem os e a. Como os verbos terminam em som
+    nasal (-am), as formas viram nos e na. Lo e la só aparecem depois de r, s ou z, e lhe troca "a ele" ou "a ela".
+  dica: 'Olhe o fim do verbo: r, s, z chamam lo; m, ão, õe chamam no. Depois confira se há preposição.'
+  fonte: Depois de som nasal, o, a, os, as viram no, na, nos, nas
+  conferido: true
+- numero: 16
+  materia: Itaitinga
+  assunto: it1
+  enunciado: |-
+    Com base nos registros do IBGE e nas páginas oficiais do Município, analise as assertivas sobre a formação de Itaitinga.
+
+    I. O novo Município foi formado pelos distritos de Itapó e Gereraú.
+    II. A Câmara Municipal foi instalada em 1º de janeiro de 1993.
+    III. Pedreiras era o nome do antigo distrito nos anos imediatamente anteriores à emancipação.
+    IV. A Prefeitura cita os Pitaguary e os Jenipapo-Kanindé entre os povos indígenas da região.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - III e IV, apenas.
+  - I, II e IV, apenas.
+  - II, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: C
+  comentario: Só a assertiva III erra. O distrito foi Pedreiras entre 1938 e 1943 e depois passou a se chamar Itapó,
+    nome que veio antes de Itaitinga. A economia de pedra faz muita gente marcar Pedreiras como o último nome.
+  dica: Ache primeiro a assertiva falsa. Ela elimina de uma vez várias combinações.
+  fonte: IBGE, formação administrativa de Pacatuba; história do Município nos sites da Prefeitura e da Câmara
+  conferido: true
+- numero: 17
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'A Lei Municipal 694/2021 fixou o Dia Municipal da Cavalgada de Itaitinga no último domingo de novembro.
+    Sabendo que 1º de novembro de 2027 será uma segunda-feira, a comemoração cairá, nesse ano, em:'
+  alternativas:
+  - 28 de novembro.
+  - 21 de novembro.
+  - 25 de novembro.
+  - 29 de novembro.
+  - 30 de novembro.
+  gabarito: A
+  comentario: Se o dia 1º é segunda, o primeiro domingo é o dia 7. Os outros são 14, 21 e 28. O dia 21 também é
+    domingo, mas não é o último. O dia 29 já é segunda.
+  dica: Ache o primeiro domingo e some de 7 em 7 até o mês acabar.
+  fonte: 'Lei 694/2021, art. 1º; cálculo: 7 + 7 + 7 + 7 = 28'
+  conferido: true
+- numero: 18
+  materia: Itaitinga
+  assunto: it2
+  enunciado: 'Suponha que o eleitorado do Município de Itaitinga seja de 42.000 eleitores. Um grupo de moradores
+    quer apresentar proposta popular de emenda à Lei Orgânica. O número mínimo de assinaturas será:'
+  alternativas:
+  - '420.'
+  - 1.260.
+  - 4.200.
+  - 14.000.
+  - 2.100.
+  gabarito: E
+  comentario: A proposta popular precisa de 5% do eleitorado do Município, e 5% de 42.000 são 2.100. O resultado
+    14.000 vem de aplicar um terço, fração que vale para os vereadores, não para os eleitores.
+  dica: Calcule 10% e divida por 2. Um terço é para vereador e 5% é para eleitor.
+  fonte: 'LOM, art. 59, III; cálculo: 42.000 × 0,05 = 2.100'
+  conferido: true
+- numero: 19
+  materia: Itaitinga
+  assunto: it3
+  enunciado: 'Um condutor foi autuado em Itaitinga e quer recorrer da penalidade aplicada pelo órgão municipal de
+    trânsito. Na estrutura instituída pela Lei Municipal 652/2020, o julgamento desse recurso cabe:'
+  alternativas:
+  - à Guarda Municipal.
+  - à Jari.
+  - à Câmara Municipal.
+  - à Defesa Civil.
+  - à Guarda Patrimonial.
+  gabarito: B
+  comentario: A Lei 652/2020 instituiu o Demutran, que é o departamento de trânsito, e a Jari, que é a junta que
+    julga recursos de infração. Guarda Municipal, Guarda Patrimonial e Defesa Civil fazem parte da mesma secretaria,
+    mas não julgam multa.
+  dica: Na sigla Jari, o R é de recursos. Quem autua não é quem julga o recurso.
+  fonte: Lei 652/2020, ementa; Lei 971/2025, art. 53
+  conferido: true
+- numero: 20
+  materia: Itaitinga
+  assunto: it4
+  enunciado: 'Um servidor de Itaitinga, com 2 anos de efetivo exercício em cargo efetivo, pediu afastamento de 1
+    ano, sem remuneração, para tratar de interesses particulares. De acordo com a Lei Municipal 386/2010, o pedido:'
+  alternativas:
+  - pode ser autorizado, porque 1 ano é menos que o limite de duração.
+  - pode ser autorizado, porque o servidor abriu mão da remuneração.
+  - não pode ser autorizado, porque esse afastamento só serve para estudo.
+  - não pode ser autorizado, porque faltam os 3 anos de exercício e a estabilidade.
+  - não pode ser autorizado, porque a lei exige 5 anos de exercício.
+  gabarito: D
+  comentario: 'O art. 112 exige 3 anos de efetivo exercício e estabilidade já declarada. O tempo pedido cabe no
+    limite de 2 anos, e é isso que engana: a duração está certa, mas falta o requisito de entrada.'
+  dica: Confira primeiro quem pode pedir. Só depois veja por quanto tempo.
+  fonte: Lei 386/2010, art. 112, caput
+  conferido: true
+- numero: 21
+  materia: Lógica
+  assunto: lo1
+  enunciado: 'A negação da proposição "Se chove ou há neblina, então a ponte é fechada" é:'
+  alternativas:
+  - Chove ou há neblina, e a ponte não é fechada.
+  - Não chove e não há neblina, e a ponte é fechada.
+  - Se não chove e não há neblina, então a ponte não é fechada.
+  - Se chove ou há neblina, então a ponte não é fechada.
+  - Não chove e não há neblina, ou a ponte é fechada.
+  gabarito: A
+  comentario: Para negar a condicional, mantenha a primeira parte inteira, troque por "e" e negue a segunda. A frase
+    "não chove e não há neblina, ou a ponte é fechada" é uma equivalente da original, não a negação.
+  dica: A primeira parte é composta, mas fica como está. Só a segunda parte é negada.
+  fonte: ~[(p ∨ q) → r] equivale a (p ∨ q) ∧ ~r
+  conferido: true
+- numero: 22
+  materia: Lógica
+  assunto: lo2
+  enunciado: 'Um mês de 31 dias teve cinco sextas-feiras, cinco sábados e cinco domingos. O dia 20 desse mês caiu
+    em:'
+  alternativas:
+  - uma segunda-feira.
+  - uma terça-feira.
+  - uma quinta-feira.
+  - uma quarta-feira.
+  - um sábado.
+  gabarito: D
+  comentario: 'São 4 semanas e 3 dias, então só os dias da semana de 1, 2 e 3 aparecem cinco vezes. Logo, o dia
+    1º foi sexta. As sextas foram 1, 8, 15, 22 e 29, e o dia 20 ficou dois dias antes da sexta 22: quarta-feira.'
+  dica: Em mês de 31 dias, os três primeiros dias da semana são os que se repetem cinco vezes.
+  fonte: 31 = 4 × 7 + 3; do dia 1º ao dia 20 são 19 dias, e 19 dividido por 7 dá resto 5; sexta mais 5 dias é quarta
+  conferido: true
+- numero: 23
+  materia: Lógica
+  assunto: lo3
+  enunciado: 'Em uma operação, 6 agentes fiscalizam 240 veículos em 5 horas. No mesmo ritmo, 8 agentes, em 4 horas,
+    fiscalizarão:'
+  alternativas:
+  - 192 veículos.
+  - 256 veículos.
+  - 225 veículos.
+  - 320 veículos.
+  - 400 veículos.
+  gabarito: B
+  comentario: Cada agente fiscaliza 8 veículos por hora, e 8 agentes por 4 horas dão 256. O valor 320 aparece quando
+    se esquece de reduzir as horas, e 192, quando se esquece de aumentar os agentes.
+  dica: Ache quanto um agente faz em uma hora. Depois é só multiplicar.
+  fonte: 240 ÷ (6 × 5) = 8; 8 × 8 × 4 = 256
+  conferido: true
+- numero: 24
+  materia: Lógica
+  assunto: lo5
+  enunciado: 'Uma comissão de 4 pessoas será formada com exatamente 2 agentes de trânsito e 2 guardas municipais,
+    sem distinção de função. Há 5 agentes e 4 guardas disponíveis. O número de comissões possíveis é:'
+  alternativas:
+  - '16.'
+  - '126.'
+  - '240.'
+  - '120.'
+  - '60.'
+  gabarito: E
+  comentario: 'São 10 duplas de agentes e 6 duplas de guardas. Cada dupla de um grupo combina com cada dupla do
+    outro, então se multiplica: 60. Somar dá 16, e escolher 4 entre os 9 sem separar os grupos dá 126.'
+  dica: 'Agentes "e" guardas: conte cada grupo sozinho e multiplique.'
+  fonte: (5 × 4 ÷ 2) × (4 × 3 ÷ 2) = 10 × 6 = 60
+  conferido: true
+- numero: 25
+  materia: Lógica
+  assunto: lo6
+  enunciado: 'Uma praça retangular mede 30 m por 20 m. Em volta dela, pelo lado de fora, será feita uma calçada
+    com 2 m de largura em todos os lados, também com contorno retangular. A área da calçada será de:'
+  alternativas:
+  - 104 m²
+  - 200 m²
+  - 216 m²
+  - 816 m²
+  - 100 m²
+  gabarito: C
+  comentario: O retângulo maior mede 34 m por 24 m, porque a calçada aumenta 2 m de cada lado. A área é 816 menos
+    600, ou 216 m². Quem acha 200 esqueceu os quatro cantos, e quem acha 104 somou só 2 m em cada medida.
+  dica: 'Faixa em volta: some a largura duas vezes em cada medida e subtraia as áreas.'
+  fonte: '34 × 24 - 30 × 20 = 816 - 600 = 216; conferência: 2 × (30 × 2) + 2 × (20 × 2) + 4 × (2 × 2) = 216'
+  conferido: true
+- numero: 26
+  materia: Informática
+  assunto: in1
+  enunciado: |-
+    Analise as assertivas sobre fundamentos de informática.
+
+    I. O SSD mantém os arquivos gravados mesmo com o computador desligado.
+    II. Todo programa gratuito é software livre, pois dá acesso ao código-fonte.
+    III. A unidade lógica e aritmética faz parte do processador.
+    IV. A extensão .ods identifica uma planilha no formato aberto usado pelo LibreOffice Calc.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - II e IV, apenas.
+  - I, II e III, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: D
+  comentario: 'A assertiva II mistura preço com liberdade. O freeware é gratuito e pode manter o código-fonte fechado.
+    As outras três estão certas: o SSD não depende de energia para guardar dados, a ULA fica na CPU e .ods é planilha
+    OpenDocument.'
+  dica: Desconfie da palavra "todo". Uma exceção basta para derrubar a assertiva.
+  fonte: Software livre se define pelas liberdades de executar, estudar, modificar e redistribuir, não pelo preço
+  conferido: true
+- numero: 27
+  materia: Informática
+  assunto: in2
+  enunciado: 'No Windows 11, com o histórico da área de transferência ativado, uma servidora copiou três trechos
+    de texto, um depois do outro. Agora ela quer colar o primeiro deles, sem copiá-lo de novo. Para abrir a lista
+    e escolher o trecho, ela deve pressionar:'
+  alternativas:
+  - Windows+D.
+  - Windows+V.
+  - Windows+E.
+  - Windows+R.
+  - Ctrl+V.
+  gabarito: B
+  comentario: Windows+V abre o histórico, com os itens copiados antes. Ctrl+V cola direto só o último item copiado,
+    sem mostrar a lista.
+  dica: A letra é a mesma do colar. Com Ctrl cola o último, com Windows mostra a lista.
+  fonte: 'Lista oficial de atalhos do Windows: Windows+V abre o histórico da área de transferência'
+  conferido: true
+- numero: 28
+  materia: Informática
+  assunto: in4
+  enunciado: 'Em uma planilha do Excel, a célula B2 contém a fórmula =B$1*$A2. A célula B2 foi copiada e colada
+    em D4. A fórmula em D4 será:'
+  alternativas:
+  - =D$1*$A4
+  - =B$1*$A2
+  - =D$3*$A4
+  - =D$1*$C4
+  - =B$1*$A4
+  gabarito: A
+  comentario: De B2 para D4 são duas colunas para a direita e duas linhas para baixo. Em B$1 só a coluna muda e
+    vira D$1. Em $A2 só a linha muda e vira $A4.
+  dica: 'Olhe um pedaço por vez: o que tem cifrão na frente fica igual.'
+  fonte: 'Referência mista: o cifrão trava a parte que vem logo depois dele'
+  conferido: true
+- numero: 29
+  materia: Informática
+  assunto: in5
+  enunciado: 'Um coordenador enviou um e-mail com um agente no campo Para, uma secretária no campo Cc e um estagiário
+    no campo Cco. O agente usou a opção Responder a todos, sem mexer nos endereços. A resposta será enviada:'
+  alternativas:
+  - apenas ao coordenador.
+  - ao coordenador, à secretária e ao estagiário.
+  - ao coordenador e à secretária.
+  - à secretária e ao estagiário.
+  - ao coordenador e ao estagiário.
+  gabarito: C
+  comentario: Responder a todos alcança o remetente e quem está nos campos Para e Cc. O estagiário estava em cópia
+    oculta, e o agente nem sabe que ele recebeu a mensagem. Só o coordenador receberia se a opção fosse Responder.
+  dica: '"Todos" quer dizer todos os que aparecem. Quem está em Cco não aparece.'
+  fonte: 'Responder a todos: remetente original e destinatários de Para e Cc; Cco fica oculto'
+  conferido: true
+- numero: 30
+  materia: Informática
+  assunto: in6
+  enunciado: |-
+    Associe cada incidente ao princípio da segurança da informação atingido de forma direta.
+
+    1. Confidencialidade
+    2. Integridade
+    3. Disponibilidade
+
+    ( ) Alguém sem autorização mudou as notas gravadas em uma planilha.
+    ( ) Um estranho leu fichas de saúde, sem alterar nada.
+    ( ) Uma pane impediu os servidores autorizados de abrir o sistema.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 1, 2 e 3.
+  - 1, 3 e 2.
+  - 2, 3 e 1.
+  - 3, 1 e 2.
+  - 2, 1 e 3.
+  gabarito: E
+  comentario: Mudar dado sem autorização fere a integridade. Ver sem autorização fere a confidencialidade. Não conseguir
+    usar quando precisa fere a disponibilidade. A isca é seguir a ordem em que os princípios aparecem no enunciado.
+  dica: 'Três verbos resolvem: ver, mudar e usar.'
+  fonte: 'Confidencialidade: só o autorizado vê; integridade: o dado não é alterado indevidamente; disponibilidade:
+    o dado está acessível'
+  conferido: true
+- numero: 31
+  materia: Específicos
+  assunto: normas
+  enunciado: |-
+    Sobre a circulação de pedestres, segundo o CTB, analise as assertivas.
+
+    I. O ciclista desmontado, empurrando a bicicleta, equipara-se ao pedestre em direitos e deveres.
+    II. Em via rural sem acostamento, o pedestre anda pelo bordo da pista, em fila única, no mesmo sentido dos veículos.
+    III. Em travessia com semáforo, o pedestre que ainda não terminou de atravessar tem preferência, mesmo que o sinal já tenha aberto para os veículos.
+    IV. O pedestre deve usar a faixa de travessia sempre que houver uma a até cem metros dele.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e IV, apenas.
+  - I e III, apenas.
+  - III e IV, apenas.
+  - I, III e IV, apenas.
+  gabarito: C
+  comentario: Na via rural sem acostamento, o pedestre anda em sentido contrário ao dos veículos, para ver quem
+    vem de frente. E a distância que obriga a usar a faixa é de até cinquenta metros, não cem. As outras duas assertivas
+    repetem a lei.
+  dica: Nas assertivas, circule o número e o sentido. É onde a banca mexe.
+  fonte: CTB, arts. 68, §§ 1º e 3º, 69 e 70, parágrafo único
+  conferido: true
+- numero: 32
+  materia: Específicos
+  assunto: normas
+  enunciado: 'Um motorista trafega em rodovia de mão dupla, com acostamento, e quer entrar em uma via à sua esquerda.
+    No trecho não há local apropriado para a conversão. De acordo com o CTB, ele deverá:'
+  alternativas:
+  - aguardar no acostamento, à direita, para cruzar a pista com segurança.
+  - aproximar-se da linha divisória da pista e aguardar ali a passagem.
+  - parar na faixa de rolamento, com o pisca-alerta ligado, até poder virar.
+  - cruzar a pista de imediato, pois quem converte tem a preferência.
+  - aguardar no acostamento do lado esquerdo, de frente para o fluxo.
+  gabarito: A
+  comentario: Em via com acostamento e sem local próprio, a lei manda esperar no acostamento da direita. Aproximar-se
+    da linha divisória é a regra geral da conversão à esquerda em pista de mão dupla, mas aqui existe a regra especial
+    do acostamento.
+  dica: A palavra que decide é "acostamento". Sem ela, a resposta seria outra.
+  fonte: CTB, arts. 37 e 38, II
+  conferido: true
+- numero: 33
+  materia: Específicos
+  assunto: infracoes
+  enunciado: 'Em 12 meses, um condutor que não exerce atividade remunerada ao veículo recebeu multas, já definitivas,
+    por avançar o sinal vermelho uma vez, estacionar em fila dupla três vezes e exceder a velocidade em até 20%
+    duas vezes. Para a suspensão por pontos, ele soma:'
+  alternativas:
+  - 26 pontos, abaixo do limite de 30 aplicável ao caso.
+  - 30 pontos, abaixo do limite de 40 aplicável ao caso.
+  - 33 pontos, acima do limite de 30 aplicável ao caso.
+  - 30 pontos e atinge o limite de 30 aplicável ao caso.
+  - 30 pontos, acima do limite de 20 aplicável ao caso.
+  gabarito: D
+  comentario: 'O sinal vermelho é gravíssima, 7 pontos. Fila dupla é grave: 3 x 5 = 15. Excesso de até 20% é média:
+    2 x 4 = 8. Total: 30. Como há uma única gravíssima, o limite é 30, e a lei suspende quem atinge o número, sem
+    precisar passar dele.'
+  dica: 'Faça em dois passos: some os pontos e depois conte as gravíssimas para achar o limite.'
+  fonte: 'CTB, arts. 181, XI, 208, 218, I, 259 e 261, I. Cálculo: 7 + 15 + 8 = 30'
+  conferido: true
+- numero: 34
+  materia: Específicos
+  assunto: infracoes
+  enunciado: 'Em uma via com limite de 80 km/h, um automóvel foi flagrado por medidor regular. Já descontado o erro
+    máximo admitido, a velocidade considerada foi de 120 km/h. A infração é:'
+  alternativas:
+  - média, com multa.
+  - grave, com multa.
+  - gravíssima, com multa.
+  - grave, com multa e suspensão do direito de dirigir.
+  - gravíssima, com multa multiplicada por três e suspensão do direito de dirigir.
+  gabarito: B
+  comentario: O excesso foi de 40 km/h, exatamente 50% de 80. A faixa da infração grave vai de mais de 20% até 50%,
+    e o 50% está dentro dela. A gravíssima, com suspensão, só começa quando o excesso passa de 50%.
+  dica: Quando o valor cai em cima do limite, procure as palavras "até" e "mais de".
+  fonte: 'CTB, art. 218, II e III. Cálculo: 40 / 80 = 50%'
+  conferido: true
+- numero: 35
+  materia: Específicos
+  assunto: infracoes
+  enunciado: |-
+    Associe a infração a quem responde por ela, segundo o art. 257 do CTB.
+
+    1. Proprietário
+    2. Condutor
+    3. Embarcador
+    4. Transportador
+
+    ( ) Ultrapassagem em local proibido.
+    ( ) Carga de três embarcadores que, somada, ultrapassa o peso bruto total.
+    ( ) Veículo sem o licenciamento anual.
+    ( ) Excesso no peso bruto total, sendo um só o remetente e o peso declarado na nota fiscal inferior ao aferido.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 1, 3, 2, 4.
+  - 2, 3, 1, 4.
+  - 1, 4, 2, 3.
+  - 2, 1, 4, 3.
+  - 2, 4, 1, 3.
+  gabarito: E
+  comentario: Ato ao volante é do condutor, e regularização do veículo é do proprietário. No excesso de peso, o
+    remetente único que declarou peso menor responde como embarcador. Quando a carga vem de mais de um embarcador
+    e passa do peso bruto total, responde o transportador.
+  dica: Comece pelos dois itens fáceis, condutor e proprietário. Depois conte quantos embarcadores há no caso.
+  fonte: CTB, art. 257, §§ 2º a 5º
+  conferido: true
+- numero: 36
+  materia: Específicos
+  assunto: habilitacao
+  enunciado: 'Uma condutora de 22 anos tem a categoria B há 1 ano e 6 meses e cometeu uma única infração gravíssima
+    nos últimos 12 meses. Ela já fez os cursos e exames exigidos para mudar de categoria. Quanto à idade, ao tempo
+    de habilitação e às infrações, ela pode passar para a categoria:'
+  alternativas:
+  - C, apenas.
+  - D, apenas.
+  - C ou D, à sua escolha.
+  - C, D ou E, à sua escolha.
+  - nenhuma delas, por causa da infração gravíssima.
+  gabarito: A
+  comentario: A categoria C pede 1 ano na B, e ela tem 1 ano e 6 meses. A D pede 2 anos na B ou 1 ano na C, e a
+    E pede 1 ano na C. A infração não impede, porque a lei só barra quem cometeu mais de uma gravíssima em 12 meses.
+  dica: Confira os três requisitos em separado. Aqui a idade serve para as três categorias, e quem decide é o tempo.
+  fonte: CTB, arts. 143, § 1º, e 145
+  conferido: true
+- numero: 37
+  materia: Específicos
+  assunto: sinalizacao
+  enunciado: 'De acordo com as regras do CTB sobre sinalização de trânsito, é correto afirmar que:'
+  alternativas:
+  - luzes e vegetação em imóvel particular escapam às proibições do Código, mesmo que atrapalhem a visão das placas.
+  - as entradas e saídas de oficinas e de garagens de uso coletivo dispensam identificação.
+  - os locais de travessia de pedestres são marcados só com placas, sem pintura no leito da via.
+  - as vagas de estacionamento regulamentado devem ter placa de destinação e placa com os dados da infração por
+    uso indevido.
+  - o trecho de via em obras pode ficar sem sinalização específica, se o serviço for de curta duração.
+  gabarito: D
+  comentario: O art. 86-A exige as duas placas nas vagas de estacionamento regulamentado. A proibição de luzes e
+    vegetação que atrapalhem a sinalização vale também nos imóveis. Garagens e oficinas precisam de entrada e saída
+    identificadas, a travessia tem faixa no leito da via, e obra sempre pede sinalização própria.
+  dica: Desconfie da alternativa que dispensa a sinalização. O Código quase sempre exige.
+  fonte: CTB, arts. 81, 85, 86, 86-A e 88, parágrafo único
+  conferido: true
+- numero: 38
+  materia: Específicos
+  assunto: crimes
+  enunciado: 'Condenado de forma definitiva por crime de trânsito, um motorista foi intimado a entregar a CNH à
+    autoridade judiciária em 48 horas. O prazo acabou, e ele não entregou o documento, embora não tenha voltado
+    a dirigir. Segundo o CTB, a conduta é:'
+  alternativas:
+  - infração administrativa média, apenas.
+  - fato sem punição, porque ele não voltou a dirigir.
+  - crime, com as mesmas penas de quem viola a suspensão.
+  - crime, punido somente com multa.
+  - infração administrativa gravíssima, com cassação da CNH.
+  gabarito: C
+  comentario: 'O parágrafo único do art. 307 pune o condenado que não entrega a habilitação no prazo com as mesmas
+    penas de quem viola a suspensão: detenção de seis meses a um ano e multa, com novo prazo igual de suspensão.
+    Não é preciso que ele dirija.'
+  dica: 'O mesmo artigo pune duas condutas: dirigir suspenso pela Justiça e não entregar o documento.'
+  fonte: CTB, arts. 293, § 1º, e 307, parágrafo único
+  conferido: true
+- numero: 39
+  materia: Específicos
+  assunto: crimes
+  enunciado: |-
+    Quanto às disposições do CTB sobre os crimes de trânsito, analise as assertivas.
+
+    I. A suspensão cautelar da habilitação só pode ser decretada pelo juiz depois de iniciada a ação penal.
+    II. A multa reparatória é paga em favor da vítima ou de seus sucessores e não pode superar o prejuízo demonstrado no processo.
+    III. Alterar o local do sinistro com vítima, para enganar o perito, só é crime se o inquérito já tiver sido aberto.
+    IV. Cometer o crime com habilitação de categoria diferente da do veículo é circunstância que sempre agrava a penalidade.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - II e IV, apenas.
+  - I, II e IV, apenas.
+  - II, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: B
+  comentario: A suspensão cautelar cabe em qualquer fase da investigação ou da ação penal. A alteração do local
+    é crime mesmo que o inquérito ainda não tenha começado. A multa reparatória e a agravante da categoria diferente
+    estão como na lei.
+  dica: Grife "só" nas assertivas. As duas falsas criam uma condição que o Código não traz.
+  fonte: CTB, arts. 294, 297, caput e § 1º, 298, IV, e 312, parágrafo único
+  conferido: true
+- numero: 40
+  materia: Específicos
+  assunto: snt
+  enunciado: 'Em uma avenida municipal, o órgão executivo de trânsito do Município autuou um motorista por trafegar
+    mais de 50% acima da velocidade máxima, infração que prevê, de forma específica, a suspensão do direito de dirigir.
+    Conforme o CTB, a aplicação dessa suspensão cabe:'
+  alternativas:
+  - ao órgão executivo de trânsito do Estado, em qualquer caso de suspensão.
+  - à Jari do Município, no julgamento do auto de infração.
+  - ao Cetran, por provocação do órgão que autuou.
+  - ao órgão máximo executivo de trânsito da União, por meio do Renach.
+  - ao próprio órgão do Município, que comunica a penalidade ao órgão máximo executivo da União.
+  gabarito: E
+  comentario: Quando a suspensão está prevista na própria infração, o órgão municipal aplica a penalidade e avisa
+    o órgão máximo da União. O órgão do Estado cuida da suspensão por pontos e da específica quando foi ele que
+    autuou. Jari e Cetran só julgam recursos nesse caminho.
+  dica: 'Pergunte de onde vem a suspensão: da soma de pontos ou da própria infração?'
+  fonte: CTB, arts. 22, § 1º, 24, XXII, 218, III, e 261, II e § 10
+  conferido: true
+- numero: 41
+  materia: Específicos
+  assunto: anexo1
+  enunciado: |-
+    Associe os termos às definições do Anexo I do CTB.
+
+    1. Refúgio
+    2. Ilha
+    3. Canteiro central
+    4. Bordo da pista
+
+    ( ) Obstáculo físico colocado na pista para ordenar os fluxos de trânsito em uma interseção.
+    ( ) Parte da via, sinalizada e protegida, destinada aos pedestres durante a travessia.
+    ( ) Margem da pista, que pode ser demarcada por linhas longitudinais.
+    ( ) Obstáculo físico construído para separar duas pistas de rolamento.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 1, 4, 2.
+  - 2, 1, 4, 3.
+  - 2, 4, 1, 3.
+  - 1, 2, 4, 3.
+  - 3, 2, 1, 4.
+  gabarito: B
+  comentario: Ilha e canteiro central são obstáculos físicos, e por isso se confundem. A ilha ordena os fluxos na
+    interseção. O canteiro central separa duas pistas. O refúgio protege o pedestre no meio da travessia, e o bordo
+    é a margem da pista.
+  dica: Resolva primeiro refúgio e bordo. Sobra decidir entre ilha e canteiro, e "interseção" aponta para a ilha.
+  fonte: CTB, Anexo I
+  conferido: true
+- numero: 42
+  materia: Específicos
+  assunto: res1
+  enunciado: 'Em uma fiscalização, o etilômetro marcou 0,33 mg/L de ar alveolar, o que corresponde ao valor considerado
+    de 0,29 mg/L. O condutor não apresentava nenhum sinal de alteração e não havia outro exame. Pela Resolução Contran
+    1.031/2026, ficou caracterizada:'
+  alternativas:
+  - a infração do art. 165 do CTB, sem o crime do art. 306.
+  - a infração do art. 165 do CTB, junto com o crime do art. 306.
+  - a infração do art. 165-A do CTB, por falta de sinais de alteração.
+  - somente o crime do art. 306 do CTB, que absorve a infração.
+  - nenhuma infração, porque o valor considerado não chegou a 0,30 mg/L.
+  gabarito: A
+  comentario: A infração começa com medição de 0,05 mg/L, e o crime, com medição de 0,34 mg/L. O 0,33 fica entre
+    as duas marcas. O 0,30 é o valor considerado do crime, não o piso da infração. O art. 165-A trata da recusa,
+    e aqui ele fez o teste.
+  dica: 'Use sempre o par certo: medição com 0,34 ou valor considerado com 0,30.'
+  fonte: Res. 1.031, arts. 8º, I, e 9º, I, e Anexo I
+  conferido: true
+- numero: 43
+  materia: Específicos
+  assunto: res1
+  enunciado: |-
+    Sobre o transporte de crianças em automóvel, com base na Resolução Contran 819/2021, analise as assertivas.
+
+    I. Uma criança de 9 anos com 1,48 m de altura pode viajar no banco da frente, com o cinto do veículo.
+    II. A cadeirinha é o dispositivo indicado para crianças com mais de 4 e até 7 anos e meio.
+    III. Se o número de crianças passar da lotação do banco traseiro, admite-se o transporte no banco da frente.
+    IV. No táxi, durante o serviço, a falta de cadeirinha para uma criança de 3 anos não descumpre a exigência.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - III e IV, apenas.
+  - I, II e III, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: D
+  comentario: Entre 4 e 7 anos e meio o dispositivo é o assento de elevação. A cadeirinha é para mais de 1 até 4
+    anos. A criança que já passou de 1,45 m pode ir na frente, o excesso de crianças atrás também autoriza, e o
+    veículo de aluguel em serviço está fora da exigência.
+  dica: Ache a assertiva que troca o dispositivo pela idade. Ela elimina três combinações de uma vez.
+  fonte: Res. 819, arts. 2º, §§ 2º e 3º, e 3º, e Anexo
+  conferido: true
+- numero: 44
+  materia: Específicos
+  assunto: res2
+  enunciado: 'Um homem de 35 anos, sozinho no carro, estacionou em vaga de idoso dentro da área de estacionamento
+    rotativo pago. Usou a credencial válida do pai, que ficou em casa, e não pagou o rotativo. De acordo com a Resolução
+    Contran 965/2022, ele:'
+  alternativas:
+  - agiu certo, pois a credencial vale para o carro da família.
+  - errou só ao não pagar, pois a credencial podia ser usada por ele.
+  - errou só ao usar a vaga, pois a credencial isenta do rotativo.
+  - agiu certo, desde que a credencial estivesse visível no painel.
+  - errou ao usar a vaga sem o pai e ao deixar de pagar o rotativo.
+  gabarito: E
+  comentario: A credencial só vale quando o veículo transporta o beneficiário, e o pai não estava no carro. Além
+    disso, ela dá direito a usar a vaga, mas não livra do pagamento do rotativo. Deixá-la visível no painel não
+    corrige nenhum dos dois erros.
+  dica: O caso traz duas condutas. Julgue uma de cada vez e só depois procure a alternativa que junta as duas respostas.
+  fonte: Res. 965, arts. 14, II, e 18
+  conferido: true
+- numero: 45
+  materia: Específicos
+  assunto: res3
+  enunciado: 'Um motociclista percorreu 3 km sem capacete, sem interrupção, e no mesmo trajeto avançou o sinal vermelho
+    em dois cruzamentos diferentes. Um agente acompanhou tudo e o abordou no fim. Pelo Manual Brasileiro de Fiscalização
+    de Trânsito, o total de autos de infração será de:'
+  alternativas:
+  - um, porque tudo ocorreu no mesmo percurso.
+  - dois, sendo um para cada tipo de conduta.
+  - três, sendo um pelo capacete e dois pelos sinais.
+  - três, sendo um para cada quilômetro percorrido.
+  - quatro, sendo dois pelo capacete e dois pelos sinais.
+  gabarito: C
+  comentario: 'Andar sem capacete, sem interrupção, é infração continuada e gera um só auto. Os dois avanços são
+    infrações sucessivas: condutas iguais repetidas no percurso, com um auto para cada. A soma é 1 + 2 = 3.'
+  dica: Separe as condutas em contínua e repetida. A contínua conta uma vez. A repetida conta cada vez.
+  fonte: 'Res. 985, Manual, item 7. Cálculo: 1 + 2 = 3'
+  conferido: true
+- numero: 46
+  materia: Específicos
+  assunto: res4
+  enunciado: 'Na mesma oficina, o proprietário de um automóvel substituiu o motor e o câmbio. Quanto às providências
+    junto ao órgão de trânsito do Estado, a Resolução Contran 968/2022 determina que ele:'
+  alternativas:
+  - apresente o veículo em até 30 dias, pelo motor, e envie a nota fiscal em até 60 dias, pelo câmbio.
+  - apresente o veículo em até 60 dias, pelo motor, e envie a nota fiscal em até 30 dias, pelo câmbio.
+  - envie a nota fiscal em até 60 dias, pelo motor, e apresente o veículo em até 30 dias, pelo câmbio.
+  - apresente o veículo em até 30 dias, pelo motor e pelo câmbio, dispensada a nota fiscal.
+  - apresente o veículo em até 60 dias, pelo motor, dispensada qualquer providência pelo câmbio.
+  gabarito: B
+  comentario: Motor trocado exige levar o veículo ao Detran, com prazo de 60 dias. Para câmbio, eixo, cabine ou
+    carroceria, basta enviar a nota fiscal, em até 30 dias. As alternativas erradas invertem prazos ou providências.
+  dica: 'Monte dois pares antes de ler as opções: motor, veículo e 60; câmbio, nota e 30.'
+  fonte: Res. 968, arts. 16 e 27
+  conferido: true
+- numero: 47
+  materia: Específicos
+  assunto: di1
+  enunciado: |-
+    Considerando as formas de provimento de cargo público da Lei 8.112/1990, associe cada uma à situação correspondente.
+
+    1. Readaptação
+    2. Reversão
+    3. Recondução
+    4. Aproveitamento
+
+    ( ) Servidor estável volta ao cargo antigo por não ter sido aprovado no estágio probatório de outro cargo.
+    ( ) Servidor em disponibilidade retorna à atividade em cargo compatível.
+    ( ) Servidor com limitação física, constatada em inspeção médica, passa a cargo compatível com ela.
+    ( ) Aposentado por invalidez volta à atividade, porque a junta médica oficial declarou que os motivos deixaram de existir.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 2, 4, 1, 3.
+  - 3, 2, 1, 4.
+  - 4, 3, 2, 1.
+  - 3, 4, 1, 2.
+  - 3, 4, 2, 1.
+  gabarito: D
+  comentario: Recondução é a volta do estável ao cargo anterior. Aproveitamento é para quem está em disponibilidade.
+    Readaptação ajusta o cargo a uma limitação de saúde. Reversão é a volta do aposentado. A troca mais comum é
+    entre readaptação e reversão, porque as duas podem depender de avaliação médica.
+  dica: 'Olhe de onde a pessoa vem: aposentado, em disponibilidade, limitado ou reprovado no estágio.'
+  fonte: Lei 8.112/1990, arts. 8º, 24, 25, I, 29, I, e 30
+  conferido: true
+- numero: 48
+  materia: Específicos
+  assunto: di2
+  enunciado: |-
+    Com base no art. 5º da Constituição Federal, analise as assertivas.
+
+    I. O preso tem direito à identificação dos responsáveis por sua prisão.
+    II. Em caso de iminente perigo público, a autoridade pode usar propriedade particular, desde que pague antes a indenização.
+    III. A suspensão das atividades de uma associação exige decisão judicial com trânsito em julgado.
+    IV. O direito de petição aos Poderes Públicos contra ilegalidade ou abuso de poder independe do pagamento de taxas.
+
+    Estão corretas:
+  alternativas:
+  - I e IV, apenas.
+  - II e III, apenas.
+  - I, II e IV, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: A
+  comentario: No perigo público iminente, a indenização vem depois e só se houver dano. Para suspender uma associação
+    basta decisão judicial. O trânsito em julgado, que é a decisão sem mais recurso, só é exigido para a dissolução
+    compulsória.
+  dica: Separe suspender de dissolver e indenização prévia de ulterior. São as trocas preferidas nesses incisos.
+  fonte: CF, art. 5º, XIX, XXV, XXXIV, a, e LXIV
+  conferido: true
+- numero: 49
+  materia: Específicos
+  assunto: di5
+  enunciado: |-
+    Associe cada causa que exclui a ilicitude à situação que a representa.
+
+    1. Estado de necessidade
+    2. Legítima defesa
+    3. Estrito cumprimento de dever legal
+    4. Exercício regular de direito
+
+    ( ) O agente remove ao depósito, contra a vontade do dono, um veículo que a lei manda remover.
+    ( ) Um lutador atinge o adversário em luta oficial, dentro das regras do esporte.
+    ( ) Para não atropelar uma criança que surgiu de repente, o motorista, que dirigia com cuidado, desvia e danifica um muro.
+    ( ) Um homem segura com força moderada o braço de quem tentava esfaqueá-lo.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 4, 3, 1, 2.
+  - 3, 4, 2, 1.
+  - 3, 1, 4, 2.
+  - 4, 3, 2, 1.
+  - 3, 4, 1, 2.
+  gabarito: E
+  comentario: O agente cumpre um dever imposto pela lei. O lutador exerce um direito que o esporte regulamentado
+    lhe dá. O motorista sacrifica um bem menor diante de perigo que não provocou, sem agressão de ninguém. No último
+    caso há agressão injusta e atual, o que só cabe na legítima defesa.
+  dica: Pergunte se houve agressão de uma pessoa. Se houve, legítima defesa. Se foi só um perigo, estado de necessidade.
+  fonte: CP, arts. 23, 24 e 25
+  conferido: true
+- numero: 50
+  materia: Específicos
+  assunto: di7
+  enunciado: |-
+    Tomando como referência o Código de Ética Profissional do Servidor Público Civil Federal (Decreto 1.171/1994), analise as assertivas.
+
+    I. O respeito à hierarquia impede o servidor de representar contra irregularidade praticada por seu chefe.
+    II. O espírito de solidariedade entre colegas não autoriza o servidor a ser conivente com infração ética.
+    III. A cortesia com o usuário deve ser mantida sem distinção de raça, sexo, idade, religião ou posição social.
+    IV. A pena que a Comissão de Ética pode aplicar é a suspensão do servidor.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - I e IV, apenas.
+  - II e III, apenas.
+  - III e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: C
+  comentario: O Código manda respeitar a hierarquia, mas sem temor de representar contra o que comprometa indevidamente
+    a estrutura do Estado. A pena aplicada pela Comissão de Ética é a censura. Suspensão é punição disciplinar,
+    de outro processo.
+  dica: Hierarquia pede respeito, não silêncio. Assertiva que manda calar diante de irregularidade costuma ser falsa.
+  fonte: Decreto 1.171/1994, Anexo, XIV, g e h, XV, c, e XXII
+  conferido: true

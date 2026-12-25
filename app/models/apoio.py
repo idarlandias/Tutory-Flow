@@ -1,0 +1,48 @@
+"""O que e do usuario em volta do conteudo de estudo: anotacoes e aulas.
+
+Tabelas novas, de proposito: o banco da nuvem so recebe `create_all`, que
+cria tabela que falta mas nao altera a que existe. Coluna nova em tabela
+antiga exigiria ALTER na mao.
+"""
+from __future__ import annotations
+
+from datetime import datetime
+
+from sqlalchemy import DateTime, Integer, String, Text
+from sqlalchemy.orm import Mapped, mapped_column
+
+from app.database import Base
+
+
+class Anotacao(Base):
+    """A anotacao livre de um assunto.
+
+    A chave e o NOME do assunto (o mesmo elo do conteudo com o plano), nao o id
+    da linha em `assuntos`: reimportar um edital apaga e recria os assuntos, e
+    a anotacao tem de sobreviver a isso. Dois conteudos do mesmo assunto (o
+    escrito aqui e o de pacote) mostram a mesma anotacao.
+    """
+
+    __tablename__ = "anotacoes"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    assunto: Mapped[str] = mapped_column(String(200), unique=True, index=True)
+    texto: Mapped[str] = mapped_column(Text, default="")
+    atualizada_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+
+class AulaConteudo(Base):
+    """Uma aula do curso do usuario ligada a um conteudo de estudo.
+
+    Mora no banco e nao em app/conteudo porque o link e do Drive pessoal e o
+    repositorio e publico. Quem carrega e scripts/importar_aulas.py.
+    """
+
+    __tablename__ = "aulas_conteudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    conteudo_chave: Mapped[str] = mapped_column(String(120), index=True)
+    ordem: Mapped[int] = mapped_column(Integer, default=0)
+    aula: Mapped[str] = mapped_column(String(200))
+    o_que_ler: Mapped[str] = mapped_column(Text, default="")
+    url: Mapped[str] = mapped_column(String(600), default="")

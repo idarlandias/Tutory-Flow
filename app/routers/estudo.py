@@ -72,7 +72,12 @@ def indice(request: Request, db: Session = Depends(get_db)):
         else {}
     )
     fora_do_plano = (len(posicao), 0)
-    itens.sort(key=lambda i: (posicao.get(i["conteudo"].assunto, fora_do_plano), i["conteudo"].assunto))
+    # conteudo de pacote cobre varios assuntos: vale o que o plano manda estudar antes
+    def ordem(item):
+        c = item["conteudo"]
+        return (min(posicao.get(n, fora_do_plano) for n in c.assuntos), c.pacote, c.titulo)
+
+    itens.sort(key=ordem)
     grupos: dict[str, dict] = {}
     for item in itens:
         grupo = grupos.setdefault(item["conteudo"].rotulo, {"rotulo": item["conteudo"].rotulo, "itens": []})
@@ -91,7 +96,7 @@ def indice(request: Request, db: Session = Depends(get_db)):
             "cartoes_total": sum(i["cartoes"]["total"] for i in itens),
             "para_hoje": motor.cartoes_para_hoje(db),
             "assuntos_do_plano": len(nomes),
-            "com_conteudo": sum(1 for c in acervo.todos() if c.assunto in nomes),
+            "com_conteudo": len(nomes & {n for c in acervo.todos() for n in c.assuntos}),
         },
     )
 

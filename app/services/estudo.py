@@ -130,7 +130,7 @@ def iniciar_mini(
         tipo=MINI, conteudo_chave=conteudo.chave, meta_id=meta_id, total=len(escolhidas)
     )
     for ordem, q in enumerate(escolhidas, start=1):
-        letras = list(LETRAS)
+        letras = list(q.letras)
         sorteio.shuffle(letras)
         prova.respostas.append(
             RespostaEstudo(ordem=ordem, questao_chave=q.chave, embaralho="".join(letras))
@@ -141,25 +141,71 @@ def iniciar_mini(
 
 
 def marcar(db: Session, prova: ProvaEstudo, ordem: int, posicao: int) -> RespostaEstudo:
-    """Marca a alternativa mostrada na `posicao` (0 a 4) da questao `ordem`."""
+    """Marca a alternativa mostrada na `posicao` da questao `ordem`: 0 a 4,
+    ou 0 a 3 quando a questao tem quatro alternativas."""
     if prova.concluida_em:
         raise ValueError("prova já entregue")
     resposta = next((r for r in prova.respostas if r.ordem == ordem), None)
-    if resposta is None or not 0 <= posicao < len(LETRAS):
+    if resposta is None or not 0 <= posicao < len(resposta.embaralho):
         raise ValueError("questão ou alternativa invalida")
     resposta.marcada = resposta.embaralho[posicao]
     db.flush()
     return resposta
 
 
-def _assunto_no_plano(db: Session, plano: Plano | None, nome: str) -> Assunto | None:
+def _assunto_no_plano(
+    db: Session, plano: Plano | None, nomes: tuple[str, ...], meta: Meta | None = None
+) -> Assunto | None:
+    """O assunto do plano a que a prova pertence. Conteudo que cobre varios
+    assuntos (pacote) fica com o da meta de onde a prova saiu; sem meta, com o
+    primeiro dos seus assuntos que o plano tiver."""
     if plano is None:
         return None
-    return db.scalar(
-        select(Assunto)
-        .join(Disciplina, Assunto.disciplina_id == Disciplina.id)
-        .where(Disciplina.edital_id == plano.edital_id, Assunto.nome == nome)
+    if meta is not None and meta.plano_id == plano.id and meta.assunto and meta.assunto.nome in nomes:
+        return meta.assunto
+    for nome in nomes:
+        achado = db.scalar(
+            select(Assunto)
+            .join(Disciplina, Assunto.disciplina_id == Disciplina.id)
+            .where(Disciplina.edital_id == plano.edital_id, Assunto.nome == nome)
+        )
+        if achado is not None:
+            return achado
+    return None
+
+
+def anotar_erro(
+    db: Session,
+    plano: Plano,
+    assunto: Assunto,
+    enunciado: str,
+    anotacao: str,
+    meta: Meta | None = None,
+) -> bool:
+    """Poe uma questao errada no caderno de erros. Devolve False quando ela ja
+    esta la sem revisao: a mesma questao errada de novo nao duplica. Serve ao
+    mini-simulado e ao simulado completo."""
+    enunciado = enunciado[:300]
+    repetida = db.scalar(
+        select(func.count(Erro.id)).where(
+            Erro.plano_id == plano.id,
+            Erro.assunto_id == assunto.id,
+            Erro.questao == enunciado,
+            Erro.revisado_em.is_(None),
+        )
     )
+    if repetida:
+        return False
+    db.add(
+        Erro(
+            plano_id=plano.id,
+            assunto_id=assunto.id,
+            meta_id=meta.id if meta and meta.plano_id == plano.id else None,
+            questao=enunciado,
+            anotacao=anotacao,
+        )
+    )
+    return True
 
 
 def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int:
@@ -168,9 +214,9 @@ def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int
     if prova.concluida_em:
         return 0
     conteudo = acervo.por_chave(prova.conteudo_chave)
-    assunto = _assunto_no_plano(db, plano, conteudo.assunto) if conteudo else None
     # a meta pode ter sido apagada por um replanejamento: so liga se existir
     meta = db.get(Meta, prova.meta_id) if prova.meta_id else None
+    assunto = _assunto_no_plano(db, plano, conteudo.assuntos, meta) if conteudo else None
     acertos = 0
     no_caderno = 0
     for resposta in prova.respostas:
@@ -181,36 +227,17 @@ def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int
             continue
         if questao is None or assunto is None:
             continue
-        enunciado = questao.enunciado[:300]
-        # a mesma questao errada de novo nao duplica: fica a que ainda nao foi revista
-        repetida = db.scalar(
-            select(func.count(Erro.id)).where(
-                Erro.plano_id == plano.id,
-                Erro.assunto_id == assunto.id,
-                Erro.questao == enunciado,
-                Erro.revisado_em.is_(None),
-            )
-        )
-        if repetida:
-            continue
         marcada = (
             questao.alternativas[LETRAS.index(resposta.marcada)]
             if resposta.marcada
             else "em branco"
         )
-        db.add(
-            Erro(
-                plano_id=plano.id,
-                assunto_id=assunto.id,
-                meta_id=meta.id if meta and meta.plano_id == plano.id else None,
-                questao=enunciado,
-                anotacao=(
-                    f"Certa: {questao.certa} Marquei: {marcada} "
-                    f"Base: {questao.base}. {questao.explicacao}"
-                ),
-            )
+        anotacao = (
+            f"Certa: {questao.certa} Marquei: {marcada} "
+            f"Base: {questao.base}. {questao.explicacao}"
         )
-        no_caderno += 1
+        if anotar_erro(db, plano, assunto, questao.enunciado, anotacao, meta):
+            no_caderno += 1
     prova.acertos = acertos
     prova.total = len(prova.respostas)
     prova.concluida_em = datetime.now()

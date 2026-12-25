@@ -1,0 +1,301 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-it1
+origem: pacote
+nome: História, geografia, datas e economia
+assunto: Historia, emancipacao e fundacao de Itaitinga
+tambem:
+- Geografia, municipios vizinhos e economia de Itaitinga
+- Administracao municipal e datas comemorativas de Itaitinga
+rotulo: Itaitinga
+fonte:
+  nome: Prefeitura de Itaitinga, dados e história do Município; IBGE, formação administrativa de Pacatuba; IPECE,
+    Perfil Básico Municipal de Itaitinga 2016 e mais 6
+  url: https://www.itaitinga.ce.gov.br/omunicipio.php
+  conferido_em: '2026-12-24'
+aviso: 'Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. As
+  fontes não batem em três pontos, e por isso não há questão sobre eles: o número da lei de criação (11.927 ou 3.338),
+  a distância até Fortaleza (27 km em linha reta no IPECE, outro valor em outras fontes) e o limite com Maracanaú.
+  Também não achei lei municipal que declare o padroeiro nem a lista completa de feriados municipais.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca cobra data, nome e vizinho: 27 de março de 1992, Pacatuba, BR-116, pedreiras. Perde ponto quem
+      troca a cidade de origem ou confunde uma festa com outra.'
+- titulo: Como nasceu a cidade
+  pontos:
+  - texto: As terras às margens do rio Coaçu eram habitadas por povos indígenas. A Prefeitura cita os Pitaguary
+      e os Jenipapo-Kanindé.
+  - texto: 'Nomes do antigo distrito de Pacatuba, em ordem: Cajazeiras, criado em 1917; Pedreiras, desde 1938; Itapó,
+      desde 1943. É o registro do IBGE.'
+  - texto: Nos anos 1930, a obra da BR-116 mudou a região. O DNER, órgão federal de estradas da época, montou ali
+      uma residência de engenheiros e abriu uma pedreira para tirar brita.
+  - texto: Nos anos 1960 e 1970 vieram os açudes Gavião e Pacoti/Riachão, feitos para abastecer Fortaleza.
+- titulo: Emancipação
+  pontos:
+  - texto: 27 de março de 1992 é a data da emancipação e o aniversário do Município.
+    base: Lei Estadual 11.927/1992
+  - texto: O território saiu de Pacatuba. O IBGE registra que o novo Município foi formado pelos distritos de Itapó
+      e Gereraú.
+    base: Lei Estadual 11.927/1992
+  - texto: A Câmara Municipal foi instalada em 1º de janeiro de 1993, no começo da primeira legislatura.
+  - texto: 'Divergência entre fontes: o IBGE e a Prefeitura citam a Lei 11.927. O perfil do IPECE e uma página da
+      Câmara trazem o número 3.338. A data, 27/03/1992, é a do IBGE e a da Prefeitura. Para 1917, o IBGE põe Cajazeiras
+      em Pacatuba e a Prefeitura, em União.'
+- titulo: Lugar e vizinhos
+  pontos:
+  - texto: Fica na Região Metropolitana de Fortaleza, às margens da BR-116, com altitude média de 67 m.
+  - texto: 'Vizinhos: Fortaleza e Eusébio ao norte, Aquiraz a leste, Horizonte e Guaiúba ao sul, Pacatuba a oeste.
+      O IPECE inclui também Maracanaú, ao norte.'
+  - texto: A área é de cerca de 151 km². O clima é tropical quente, com chuvas concentradas de janeiro a maio, segundo
+      o IPECE.
+  - texto: 'População: o Censo de 2010 contou 35.817 moradores. O de 2022 contou cerca de 64,6 mil, um dos maiores
+      crescimentos do Ceará.'
+- titulo: Nome e símbolos
+  pontos:
+  - texto: O nome vem do tupi. A Prefeitura traduz como "riacho das pedras brancas" e o IPECE como "pedra de cor
+      branca". A ideia comum é pedra branca.
+  - texto: São símbolos oficiais a bandeira, o hino e o brasão.
+    base: LOM, art. 7º
+  - texto: 'Bandeira: três colunas verticais, verde, branca e azul, com o brasão no centro da branca.'
+    base: Lei 961/2025, art. 4º
+  - texto: 'Brasão: sol, colinas verdes, curso de água com homem em canoa, carnaúba e um marrão sobre pedra. As
+      19 estrelas são os bairros.'
+    base: Lei 961/2025, art. 2º
+- titulo: Economia
+  pontos:
+  - texto: 'Mineração é a marca da cidade: brita, rochas ornamentais, areia e argila para telha e tijolo.'
+  - texto: Comércio e serviços também empregam. No campo aparecem feijão, milho, mandioca, algodão e criação de
+      animais.
+  - texto: No PIB de 2013, os serviços somavam 72,47%, a indústria 26,28% e a agropecuária 1,26%, segundo o IPECE.
+- titulo: Datas do Município
+  pontos:
+  - texto: '27 de março: aniversário. 1º a 13 de junho: festejos de Santo Antônio e Festa do Pau da Bandeira, conforme
+      a Prefeitura.'
+  - texto: 'Dia Municipal da Cavalgada: último domingo de novembro.'
+    base: Lei 694/2021
+  - texto: 'Dia Municipal do Forró: 13 de dezembro, aniversário de Luiz Gonzaga.'
+    base: Lei 696/2021
+  - texto: Corpus Christi é feriado municipal, instituído pela Lei 1.025, de 26/09/2025. A data muda a cada ano.
+    base: Lei 1.025/2025
+- titulo: Linha do tempo
+  pontos:
+  - texto: '1917 — O que aconteceu: Criado o distrito de Cajazeiras, em Pacatuba'
+  - texto: 'Anos 1930 — O que aconteceu: Obra da BR-116 e pedreira do DNER'
+  - texto: '1938 — O que aconteceu: Cajazeiras passa a se chamar Pedreiras'
+  - texto: '1943 — O que aconteceu: Pedreiras passa a se chamar Itapó'
+  - texto: 'Anos 1960 e 1970 — O que aconteceu: Açudes Gavião e Pacoti/Riachão'
+  - texto: '27/03/1992 — O que aconteceu: Emancipação, por lei estadual'
+  - texto: '01/01/1993 — O que aconteceu: Instalação da Câmara Municipal'
+  - texto: As três primeiras linhas e a emancipação seguem o registro do IBGE.
+- titulo: Calendário da cidade
+  pontos:
+  - texto: '19 de março — Comemoração: São José, padroeiro do Estado; Base: Site da Prefeitura'
+  - texto: '27 de março — Comemoração: Aniversário do Município; Base: Lei Estadual 11.927/1992'
+  - texto: '1º a 13 de junho — Comemoração: Santo Antônio e Pau da Bandeira; Base: Site da Prefeitura'
+  - texto: 'Data móvel — Comemoração: Corpus Christi, feriado municipal; Base: Lei 1.025/2025'
+  - texto: 'Último domingo de novembro — Comemoração: Dia da Cavalgada; Base: Lei 694/2021'
+  - texto: '13 de dezembro — Comemoração: Dia do Forró; Base: Lei 696/2021'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Pacatuba, não Maranguape nem Aquiraz. Itaitinga saiu do território de Pacatuba.
+  - texto: 1992 e 1993. A emancipação é de 1992. A Câmara foi instalada em 1º de janeiro de 1993.
+  - texto: Pedreiras e Itapó. Pedreiras veio primeiro, em 1938. Itapó é o último nome antes de Itaitinga.
+  - texto: São José e Santo Antônio. São José, em 19 de março, é o padroeiro do Estado. Os festejos locais de junho
+      são de Santo Antônio.
+  - texto: 13 de junho e 13 de dezembro. Em junho terminam os festejos de Santo Antônio. Em dezembro é o Dia do
+      Forró.
+flashcards:
+- id: c01
+  frente: Quando Itaitinga se emancipou?
+  verso: Em 27 de março de 1992.
+  base: Lei Estadual 11.927/1992, conforme IBGE e Prefeitura
+- id: c02
+  frente: De qual Município Itaitinga foi desmembrada?
+  verso: Pacatuba.
+  base: IBGE, formação administrativa
+- id: c03
+  frente: Quais distritos formaram o novo Município?
+  verso: Itapó e Gereraú.
+  base: IBGE, formação administrativa
+- id: c04
+  frente: Quais foram os três nomes antigos do distrito, em ordem?
+  verso: Cajazeiras, Pedreiras e Itapó.
+  base: IBGE, formação administrativa
+- id: c05
+  frente: Qual rodovia federal marcou a formação da cidade?
+  verso: A BR-116, construída nos anos 1930.
+  base: Site da Prefeitura
+- id: c06
+  frente: Quais açudes foram feitos ali para abastecer Fortaleza?
+  verso: Gavião e Pacoti/Riachão.
+  base: Site da Prefeitura
+- id: c07
+  frente: O que significa Itaitinga?
+  verso: Riacho das pedras brancas, na tradução da Prefeitura.
+  base: 'Do tupi: itá é pedra e tinga é branco'
+- id: c08
+  frente: Quais Municípios ficam ao sul de Itaitinga?
+  verso: Horizonte e Guaiúba.
+  base: IPECE, perfil municipal
+- id: c09
+  frente: Qual atividade econômica marca a cidade?
+  verso: A mineração, com destaque para a brita.
+  base: Site da Prefeitura
+- id: c10
+  frente: Quais as cores da bandeira?
+  verso: Verde, branca e azul, em colunas verticais, com o brasão no centro.
+  base: Lei 961/2025, art. 4º
+- id: c11
+  frente: O que representam as 19 estrelas do brasão?
+  verso: Os bairros do Município.
+  base: Lei 961/2025, art. 2º
+- id: c12
+  frente: Quando é o Dia Municipal da Cavalgada?
+  verso: No último domingo de novembro.
+  base: Lei 694/2021, art. 1º
+- id: c13
+  frente: Quando é o Dia Municipal do Forró?
+  verso: Em 13 de dezembro.
+  base: Lei 696/2021, art. 1º
+- id: c14
+  frente: Qual feriado municipal foi instituído em 2025?
+  verso: Corpus Christi.
+  base: Lei 1.025/2025
+questoes:
+- id: q01
+  enunciado: 'O Município de Itaitinga foi criado por lei estadual em 27 de março de 1992, com território desmembrado
+    de:'
+  alternativas:
+  - Pacatuba.
+  - Maracanaú.
+  - Aquiraz.
+  - Fortaleza.
+  - Horizonte.
+  correta: A
+  base: IBGE, formação administrativa de Pacatuba; Lei Estadual 11.927/1992
+  explicacao: 'O distrito que deu origem à cidade pertencia a Pacatuba. As outras opções são cidades da mesma região,
+    e por isso tentam quem só lembra o mapa. Dica: Guarde o par: Itaitinga saiu de Pacatuba. Vizinho não é o mesmo
+    que origem.'
+- id: q02
+  enunciado: 'Uma escola municipal vai preparar uma atividade para o dia do aniversário de Itaitinga. A data correta
+    é:'
+  alternativas:
+  - 1º de janeiro.
+  - 27 de março.
+  - 13 de junho.
+  - 13 de dezembro.
+  - 19 de março.
+  correta: B
+  base: Lei Estadual 11.927/1992; site da Prefeitura
+  explicacao: 'O aniversário é 27 de março, dia da lei de 1992. O dia 19 de março é de São José, e 1º de janeiro
+    lembra a instalação da Câmara, em 1993. Dica: Há duas datas em março. A do Município é a do fim do mês.'
+- id: q03
+  enunciado: 'Assinale o Município que NÃO faz limite com Itaitinga:'
+  alternativas:
+  - Guaiúba.
+  - Eusébio.
+  - Caucaia.
+  - Pacatuba.
+  - Horizonte.
+  correta: C
+  base: IPECE, perfil municipal de Itaitinga, limites
+  explicacao: 'Caucaia é da Região Metropolitana, mas não encosta em Itaitinga. Eusébio fica ao norte, Horizonte
+    e Guaiúba ao sul e Pacatuba a oeste. Dica: Marque o NÃO do enunciado antes de ler as opções. Estar na Região
+    Metropolitana não faz ser vizinho.'
+- id: q04
+  enunciado: 'Antes da emancipação, o distrito que daria origem a Itaitinga teve três nomes. Segundo o IBGE, a ordem
+    correta, do mais antigo para o mais recente, é:'
+  alternativas:
+  - Pedreiras, Cajazeiras e Itapó.
+  - Cajazeiras, Itapó e Pedreiras.
+  - Itapó, Pedreiras e Cajazeiras.
+  - Cajazeiras, Pedreiras e Itapó.
+  - Itapó, Cajazeiras e Pedreiras.
+  correta: D
+  base: IBGE, formação administrativa de Pacatuba
+  explicacao: 'Cajazeiras vem de 1917, Pedreiras de 1938 e Itapó de 1943. A isca é pôr Pedreiras em primeiro, por
+    lembrar a economia local. Dica: Ache o último nome primeiro. O IBGE escreve "Itaitinga (ex-Itapó)", e isso já
+    elimina quase tudo.'
+- id: q05
+  enunciado: 'Segundo a história oficial do Município, a formação de Itaitinga está ligada à residência de engenheiros
+    e à pedreira instaladas pelo DNER durante a construção:'
+  alternativas:
+  - da estrada de ferro de Baturité.
+  - do Porto do Mucuripe.
+  - da rodovia BR-222.
+  - do Aeroporto de Fortaleza.
+  - da rodovia BR-116.
+  correta: E
+  base: Site da Prefeitura, história do Município
+  explicacao: 'O DNER cuidava de estradas federais, e a obra foi a da BR-116, nos anos 1930. A brita da pedreira
+    ia para a base da estrada. Dica: DNER é sigla de estradas de rodagem. Isso elimina trem, porto e aeroporto.'
+- id: q06
+  enunciado: 'Os açudes Gavião e Pacoti/Riachão, construídos entre as décadas de 1960 e 1970 e ligados à história
+    de Itaitinga, tinham como finalidade:'
+  alternativas:
+  - abastecer Fortaleza.
+  - irrigar plantações de algodão.
+  - gerar energia para as pedreiras.
+  - criar uma área de turismo náutico.
+  - servir de limite com Pacatuba.
+  correta: A
+  base: Site da Prefeitura, história do Município
+  explicacao: 'A página da Prefeitura diz que os açudes serviriam ao abastecimento de Fortaleza. As águas cobriram
+    parte do trajeto antigo da estrada entre Itaitinga e Carapió. Dica: Pense no tamanho da cidade ao lado. Açude
+    grande perto da capital costuma ser abastecimento.'
+- id: q07
+  enunciado: 'Um professor quer levar a turma para conhecer a atividade econômica mais característica de Itaitinga,
+    segundo a página oficial do Município. Ele deve escolher:'
+  alternativas:
+  - um estaleiro de barcos de pesca.
+  - uma pedreira de extração de brita.
+  - uma salina.
+  - um polo de produção de rendas.
+  - uma usina de cana-de-açúcar.
+  correta: B
+  base: Site da Prefeitura, economia
+  explicacao: 'A economia local se apoia na mineração, com brita, rochas ornamentais, areia e argila. As outras
+    atividades não aparecem na descrição oficial da cidade. Dica: O próprio nome da cidade fala em pedra. Use isso
+    como lembrete.'
+- id: q08
+  enunciado: 'De acordo com a Lei Municipal 961/2025, a bandeira de Itaitinga tem três colunas verticais, com o
+    brasão no centro. As cores dessas colunas são:'
+  alternativas:
+  - vermelha, branca e verde.
+  - azul, amarela e verde.
+  - verde, branca e azul.
+  - verde, amarela e branca.
+  - branca, azul e vermelha.
+  correta: C
+  base: Lei 961/2025, art. 4º
+  explicacao: 'As colunas laterais são verde e azul, e a do meio é branca, onde fica o brasão. Amarelo e vermelho
+    não são cores das colunas. Dica: Ligue as cores à paisagem: verde da serra, azul da água e branco da pedra.'
+- id: q09
+  enunciado: 'No brasão de Itaitinga, instituído pela Lei Municipal 961/2025, o marrão sobre a pedra lapidada destaca:'
+  alternativas:
+  - a construção de açudes.
+  - a autonomia administrativa.
+  - a quantidade de bairros.
+  - a extração mineral.
+  - a árvore símbolo do Ceará.
+  correta: D
+  base: Lei 961/2025, art. 2º
+  explicacao: 'O marrão, que é o martelo do quebrador de pedra, lembra a extração mineral. A autonomia é a coroa,
+    os bairros são as 19 estrelas e a árvore é a carnaúba. Dica: A banca troca o elemento pelo significado do vizinho.
+    Monte pares: coroa e autonomia, estrelas e bairros.'
+- id: q10
+  enunciado: 'A lei que instituiu o Dia Municipal do Forró em Itaitinga fixou a comemoração na data de aniversário
+    de Luiz Gonzaga, que é:'
+  alternativas:
+  - 24 de junho.
+  - 13 de junho.
+  - o último domingo de novembro.
+  - 27 de março.
+  - 13 de dezembro.
+  correta: E
+  base: Lei 696/2021, art. 1º
+  explicacao: 'A Lei 696/2021 marca 13 de dezembro. O último domingo de novembro é o Dia da Cavalgada, e 13 de junho
+    encerra os festejos de Santo Antônio. Dica: São duas leis de 2021, uma logo depois da outra. Cavalgada é em
+    novembro e forró é em dezembro.'

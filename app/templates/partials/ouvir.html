@@ -1,0 +1,32 @@
+{# Botao "Ouvir" e controle de velocidade (app/static/ouvir.js).
+   O contrato e o atributo: qualquer <button type="button" data-ouvir="#alvo">
+   le o texto do elemento apontado. Estas macros so padronizam o desenho.
+   min-h-10 = 40px: alvo de toque no celular. #}
+
+{% macro botao_ouvir(alvo, rotulo='Ouvir', extra='') %}
+<button type="button" data-ouvir="{{ alvo }}" aria-pressed="false"
+        class="inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-lg border border-slate-700 px-3 text-xs font-semibold text-slate-300 hover:text-sky-400 {{ extra }}">
+  <svg viewBox="0 0 24 24" class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="1.8"
+       stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>
+  </svg>
+  <span data-ouvir-rotulo>{{ rotulo }}</span>
+</button>
+{% endmacro %}
+
+{# Um por tela. O valor escolhido fica no aparelho (localStorage) e vale
+   para todos os botoes Ouvir. #}
+{% macro velocidade_ouvir(extra='') %}
+<label data-ouvir-controle class="inline-flex min-h-10 items-center gap-2 text-xs text-slate-400 {{ extra }}">
+  Velocidade da voz
+  <select data-ouvir-velocidade
+          class="min-h-10 rounded-lg border border-slate-700 bg-slate-900 px-2 text-sm text-slate-200">
+    <option value="0.8">0,8x</option>
+    <option value="0.9">0,9x</option>
+    <option value="1" selected>1x</option>
+    <option value="1.1">1,1x</option>
+    <option value="1.25">1,25x</option>
+    <option value="1.5">1,5x</option>
+  </select>
+</label>
+{% endmacro %}

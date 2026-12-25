@@ -1,0 +1,799 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-j
+nome: Jaguaribe, agente de trânsito
+banca: Consulpam
+alternativas: 4
+duracao_minutos: 180
+total_de_pontos: 100
+minimo_total: 50
+observacao: O edital dá 10 questões para português e 10 para informática, matemática e direito juntos, sem dividir.
+  A divisão 3, 4 e 3 é escolha minha.
+conferido_em: '2026-12-24'
+aviso: Simulado importado da página de estudos em 24/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Conhecimentos gerais
+  questoes: 20
+  pontos_cada: 2.5
+  minimo_de_acertos: 1
+- materia: Conhecimentos específicos
+  questoes: 20
+  pontos_cada: 2.5
+  minimo_de_acertos: 1
+textos:
+  t1: |-
+    O CADERNO DE DONA LURDES
+
+    Dona Lurdes vende verdura na feira há trinta anos e nunca usou calculadora. Anota o fiado em um caderno de capa mole, com a letra miúda de quem economiza papel. Quando o neto instalou um aplicativo de vendas no celular dela, a família comemorou: agora, sim, a banca seria moderna.
+
+    O entusiasmo durou duas semanas. O aplicativo sabia quanto cada freguês devia, mas não sabia que seu Nonato só paga depois do dia dez, nem que a moça da costura anda preocupada com o filho doente. O caderno sabia. Ao lado de cada nome, Dona Lurdes rabiscava uma palavra: "espera", "viajou", "conversar".
+
+    Não se trata de falar mal da tecnologia. O neto, aliás, tinha razão em um ponto: quando a chuva molhou a banca, três páginas viraram borrão, e nenhuma cópia existia. Hoje os dois registros convivem. O celular guarda os números; o caderno guarda as pessoas.
+
+    Talvez a lição sirva para além da feira. Toda ferramenta que substitui outra deixa alguma coisa pelo caminho. Convém olhar para trás antes de jogar fora o que ficou, porque às vezes o que parecia atraso era apenas cuidado com outro nome.
+questoes:
+- numero: 1
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'A ideia central do texto é que:'
+  alternativas:
+  - a tecnologia atrapalha mais do que ajuda quem trabalha na feira.
+  - o fiado só pode ser bem controlado quando é anotado em papel.
+  - as pessoas mais velhas costumam rejeitar os aplicativos de celular.
+  - o recurso novo pode ter falhas que o costume antigo ajuda a suprir.
+  gabarito: D
+  comentario: O texto mostra que o aplicativo controla os números, mas não registra a situação de cada freguês,
+    e que os dois registros passaram a conviver. Dizer que a tecnologia atrapalha contraria a frase "Não se trata
+    de falar mal da tecnologia".
+  dica: 'Corte as frases que generalizam: "só", "mais do que" e "costumam rejeitar" vão além do que o autor escreveu.'
+  fonte: 'Ideia central é a que se apoia no texto inteiro, sobretudo na conclusão: olhar para trás antes de jogar
+    fora o que ficou.'
+  conferido: true
+- numero: 2
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt1
+  texto: t1
+  enunciado: De acordo com o texto, assinale a afirmação INCORRETA.
+  alternativas:
+  - Depois da chuva, Dona Lurdes trocou o caderno pelo aplicativo.
+  - As palavras ao lado dos nomes tratavam da situação dos fregueses.
+  - O neto estava certo quanto ao risco de perder as anotações.
+  - O aplicativo informava o valor da dívida de cada freguês.
+  gabarito: A
+  comentario: O texto diz que "hoje os dois registros convivem"; portanto, o caderno não foi trocado. As outras
+    afirmações aparecem no segundo e no terceiro parágrafos, com outras palavras.
+  dica: Quando o comando pede a INCORRETA, volte ao texto e confirme as três verdadeiras uma por uma.
+  fonte: 'Terceiro parágrafo: "Hoje os dois registros convivem."'
+  conferido: true
+- numero: 3
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt1
+  texto: t1
+  enunciado: 'Na frase "O celular guarda os números; o caderno guarda as pessoas", o trecho "guarda as pessoas"
+    significa, no texto, que o caderno:'
+  alternativas:
+  - protege os fregueses contra cobranças indevidas do aplicativo.
+  - contém o nome dos fregueses, informação que falta no celular.
+  - traz o retrato dos fregueses desenhado por Dona Lurdes.
+  - registra o que se passa na vida de quem compra fiado.
+  gabarito: D
+  comentario: As palavras "espera", "viajou" e "conversar" mostram que o caderno registra a situação de cada pessoa.
+    O nome não é a diferença, porque o aplicativo também sabia quanto cada freguês devia.
+  dica: O sentido da frase figurada costuma estar explicado um ou dois períodos antes. Procure o exemplo concreto.
+  fonte: 'Sentido figurado (conotativo): o verbo "guardar" não indica posse nem proteção física, e sim o registro
+    das circunstâncias de cada um.'
+  conferido: true
+- numero: 4
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt1
+  texto: t1
+  enunciado: Assinale a troca que MUDA o sentido do trecho no texto.
+  alternativas:
+  - '"a família comemorou" por "a família festejou".'
+  - '"anda preocupada" por "caminha preocupada".'
+  - '"viraram borrão" por "ficaram ilegíveis".'
+  - '"os dois registros convivem" por "os dois registros coexistem".'
+  gabarito: B
+  comentario: No texto, "anda preocupada" quer dizer "está preocupada nos últimos tempos". O verbo indica estado,
+    e não o ato de caminhar. As demais trocas mantêm a ideia do original.
+  dica: Coloque a palavra nova dentro da frase e leia inteira. O sinônimo de dicionário pode não servir naquele
+    contexto.
+  fonte: 'O sinônimo depende do contexto: "andar" pode ser verbo de movimento ou, seguido de característica, verbo
+    de ligação com valor de "estar".'
+  conferido: true
+- numero: 5
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt4
+  texto: t1
+  enunciado: 'Em "antes de jogar fora **o** que ficou", no último parágrafo, a palavra destacada é:'
+  alternativas:
+  - artigo definido, pois determina a palavra "que".
+  - pronome demonstrativo, pois equivale a "aquilo".
+  - pronome pessoal oblíquo, pois equivale a "ele".
+  - preposição, pois liga o verbo ao seu complemento.
+  gabarito: B
+  comentario: É possível dizer "jogar fora aquilo que ficou"; logo, "o" é pronome demonstrativo, seguido do pronome
+    relativo "que". O artigo definido acompanharia um substantivo, que não existe ali.
+  dica: Viu "o que" no meio da frase? Teste "aquilo que". Se couber, o "o" é demonstrativo.
+  fonte: '"O", "a", "os" e "as" são pronomes demonstrativos quando equivalem a "aquele(s)", "aquela(s)" ou "aquilo".'
+  conferido: true
+- numero: 6
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt4
+  enunciado: Assinale a frase em que a palavra destacada é pronome indefinido.
+  alternativas:
+  - O fiscal falou **bastante** durante a reunião.
+  - A fila do banco estava **bastante** longa.
+  - O feirante chegou **bastante** cedo hoje.
+  - Havia **bastante** barulho na praça.
+  gabarito: D
+  comentario: Em "bastante barulho", a palavra acompanha um substantivo e indica quantidade vaga; por isso, é pronome
+    indefinido. Nas outras frases, ela modifica um verbo, um adjetivo e um advérbio, o que é papel de advérbio de
+    intensidade.
+  dica: 'Troque por "muito" e ponha a palavra seguinte no plural. Se couber "muitos", é pronome: "muitos barulhos".'
+  fonte: Pronome indefinido acompanha ou substitui substantivo; advérbio modifica verbo, adjetivo ou outro advérbio.
+  conferido: true
+- numero: 7
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: jp1
+  enunciado: Assinale a opção em que a análise do sujeito está INCORRETA.
+  alternativas:
+  - '"Choveu muito durante a feira": oração sem sujeito.'
+  - '"Precisa-se de vendedores": sujeito indeterminado.'
+  - '"Faltaram três páginas": sujeito indeterminado.'
+  - '"Vendem-se verduras frescas": o sujeito é "verduras frescas".'
+  gabarito: C
+  comentario: 'Em "Faltaram três páginas", o sujeito existe e está depois do verbo: três páginas faltaram. O verbo
+    "faltar" é intransitivo ali, e o termo não é objeto. As outras análises estão certas.'
+  dica: Verbos como faltar, sobrar, existir, chegar e ocorrer gostam de vir antes do sujeito. Coloque a frase na
+    ordem direta.
+  fonte: Sujeito posposto continua sendo sujeito, e o verbo concorda com ele. Com verbo transitivo direto mais "se",
+    o termo no plural é sujeito paciente; com "precisar de" mais "se", o sujeito é indeterminado.
+  conferido: true
+- numero: 8
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: jp1
+  enunciado: 'No período "A feira estava tão cheia **que faltou espaço**", a oração destacada classifica-se como
+    subordinada:'
+  alternativas:
+  - adverbial consecutiva.
+  - adverbial causal.
+  - substantiva subjetiva.
+  - adjetiva restritiva.
+  gabarito: A
+  comentario: A falta de espaço é o resultado de a feira estar tão cheia; a oração exprime consequência. A causa
+    é a primeira parte do período, e é essa inversão que confunde. Não é adjetiva, porque "que" não retoma um substantivo
+    nem pode ser trocado por "a qual".
+  dica: Pergunte o que aconteceu primeiro. O fato que vem depois é a consequência.
+  fonte: '"Tão", "tanto", "tal" ou "tamanho" na oração principal, seguidos de "que", indicam oração subordinada
+    adverbial consecutiva.'
+  conferido: true
+- numero: 9
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: pt2
+  enunciado: Segundo a norma-padrão, assinale a frase em que o acento grave foi usado de forma INCORRETA.
+  alternativas:
+  - A feirante só vende à vista.
+  - As entregas começam à partir das seis horas.
+  - Os pedidos foram feitos às pressas.
+  - O neto fez referência àquela anotação.
+  gabarito: B
+  comentario: 'Não há crase antes de verbo, e "partir" é verbo: o certo é "a partir das seis horas". "À vista" e
+    "às pressas" são locuções adverbiais femininas, e "àquela" junta a preposição pedida por "referência" com o
+    "a" inicial do pronome.'
+  dica: '"A partir de" nunca leva acento grave. É uma das trocas preferidas das bancas.'
+  fonte: Crase é a fusão da preposição "a" com o artigo "a" ou com o "a" de "aquele, aquela, aquilo". Verbo no infinitivo
+    não recebe esse artigo.
+  conferido: true
+- numero: 10
+  materia: Conhecimentos gerais
+  area: Português
+  assunto: jp2
+  enunciado: |-
+    Associe cada figura de linguagem ao seu exemplo.
+
+    1. Eufemismo
+    2. Personificação
+    3. Hipérbole
+
+    ( ) Esperei uma eternidade na fila do cartório.
+    ( ) O vento cochichava na janela da escola.
+    ( ) A testemunha faltou com a verdade no depoimento.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 1, 2 e 3.
+  - 2, 3 e 1.
+  - 3, 1 e 2.
+  - 3, 2 e 1.
+  gabarito: D
+  comentario: '"Uma eternidade" é exagero (hipérbole). O vento que cochicha recebe ação humana (personificação).
+    "Faltou com a verdade" suaviza a ideia de mentir (eufemismo).'
+  dica: Comece pela linha mais fácil e elimine as sequências que não batem com ela.
+  fonte: Hipérbole exagera; personificação dá ação ou sentimento humano a coisa ou bicho; eufemismo suaviza uma
+    ideia desagradável.
+  conferido: true
+- numero: 11
+  materia: Conhecimentos gerais
+  area: Informática
+  assunto: in6
+  enunciado: |-
+    Sobre códigos maliciosos, analise as afirmativas.
+
+    I. O keylogger captura as teclas digitadas pelo usuário.
+    II. O cavalo de Troia parece ter uma função legítima, mas executa ações maliciosas sem o usuário saber.
+    III. O rootkit criptografa os arquivos da vítima e cobra resgate para liberá-los.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, II e III.
+  gabarito: B
+  comentario: As duas primeiras afirmativas trazem a definição certa. A terceira descreve o ransomware. O rootkit
+    é o conjunto de programas e técnicas que esconde e mantém um invasor ou outro código malicioso no dispositivo.
+  dica: 'Ligue o nome à ação: key é tecla, ransom é resgate, rootkit esconde.'
+  fonte: Conceitos do fascículo Códigos Maliciosos, da Cartilha de Segurança para Internet do CERT.br.
+  conferido: true
+- numero: 12
+  materia: Conhecimentos gerais
+  area: Informática
+  assunto: in2
+  enunciado: Sobre o Windows 11 e o terminal do Linux Ubuntu, assinale a afirmação INCORRETA.
+  alternativas:
+  - No Ubuntu, o comando pwd troca a senha do usuário.
+  - No Ubuntu, o comando mv move ou renomeia arquivos.
+  - No Windows, Windows+D mostra ou oculta a área de trabalho.
+  - No Windows, Windows+Shift+S captura uma região da tela.
+  gabarito: A
+  comentario: O comando pwd mostra o caminho da pasta em que o usuário está. A sigla lembra a palavra "password",
+    e daí vem a confusão com senha. As demais funções estão descritas corretamente.
+  dica: Pense em pwd como "onde estou?", ls como "o que há aqui?" e cd como "ir para".
+  fonte: pwd exibe o diretório atual; mv move e também renomeia; Windows+D alterna a exibição da área de trabalho;
+    Windows+Shift+S abre a captura de parte da tela.
+  conferido: true
+- numero: 13
+  materia: Conhecimentos gerais
+  area: Informática
+  assunto: ji1
+  enunciado: 'Uma planilha do Google Planilhas é editada por quatro servidores. Um deles percebeu que dados corretos
+    foram alterados na semana passada. Ele tem permissão de editor e quer ver como o arquivo estava antes, quem
+    fez a mudança e, se for o caso, voltar àquele estado. O recurso indicado é:'
+  alternativas:
+  - a lixeira do Google Drive.
+  - a criação de um filtro na planilha.
+  - o histórico de versões.
+  - a proteção de intervalos.
+  gabarito: C
+  comentario: O histórico de versões mostra os estados anteriores do arquivo e quem fez cada alteração, e permite
+    restaurar um deles. A lixeira guarda arquivos excluídos, e não os estados antigos de um arquivo que continua
+    em uso.
+  dica: 'Arquivo apagado: lixeira. Conteúdo mudado dentro do arquivo: histórico de versões.'
+  fonte: 'Google Planilhas: quem é editor pode abrir as versões anteriores e usar "Restaurar esta versão".'
+  conferido: true
+- numero: 14
+  materia: Conhecimentos gerais
+  area: Matemática e lógica
+  assunto: lo3
+  enunciado: 'Uma equipe gastou 18 litros de tinta para pintar 240 metros de faixa. Para pintar 600 metros do mesmo
+    tipo de faixa, com o mesmo consumo, a prefeitura vai comprar 10% de tinta a mais, por segurança. A quantidade
+    comprada será de:'
+  alternativas:
+  - 45,0 litros.
+  - 47,5 litros.
+  - 49,5 litros.
+  - 55,0 litros.
+  gabarito: C
+  comentario: Para 600 metros são necessários 45 litros; com mais 10%, são 49,5 litros. Quem para em 45 esquece
+    a margem de segurança.
+  dica: 'Releia o final do enunciado antes de marcar: o resultado da primeira conta quase sempre está entre as opções.'
+  fonte: '18 × 600 ÷ 240 = 45; 45 × 1,10 = 49,5. Conferindo por metro: 18 ÷ 240 = 0,075 litro; 660 × 0,075 = 49,5.'
+  conferido: true
+- numero: 15
+  materia: Conhecimentos gerais
+  area: Matemática e lógica
+  assunto: jx1
+  enunciado: 'Um estacionamento cobra R$ 6,00 pela primeira hora e R$ 3,50 por hora adicional, inteira ou apenas
+    começada. Um motorista entrou às 8h20, saiu às 12h05 e pagou com uma nota de R$ 50,00. O troco foi de:'
+  alternativas:
+  - R$ 30,00
+  - R$ 33,50
+  - R$ 36,00
+  - R$ 37,00
+  gabarito: B
+  comentario: O carro ficou 3h45. Tirando a primeira hora, sobram 2h45, cobradas como três horas adicionais. A conta
+    deu R$ 16,50. O troco de R$ 37,00 aparece para quem despreza a hora começada.
+  dica: Em cobrança por hora começada, escreva o horário em que cada hora se inicia. Evita o erro no arredondamento.
+  fonte: '6,00 + 3 × 3,50 = 16,50; 50,00 - 16,50 = 33,50. Conferindo: a primeira hora vai até 9h20, e as adicionais
+    começam às 9h20, 10h20 e 11h20, ou seja, três.'
+  conferido: true
+- numero: 16
+  materia: Conhecimentos gerais
+  area: Matemática e lógica
+  assunto: lo1
+  enunciado: 'Sabe-se que é FALSA a proposição "Se Rita trabalha no sábado, então Caio folga" e que é VERDADEIRA
+    a proposição "Caio folga ou Davi viaja". É correto concluir que:'
+  alternativas:
+  - Rita trabalha no sábado e Davi viaja.
+  - Rita não trabalha no sábado e Caio folga.
+  - Caio folga e Davi viaja.
+  - Rita trabalha no sábado e Davi não viaja.
+  gabarito: A
+  comentario: 'O "se, então" só é falso quando a primeira parte é verdadeira e a segunda é falsa: Rita trabalha
+    e Caio não folga. Como Caio não folga, o "ou" só fica verdadeiro se Davi viaja.'
+  dica: 'Comece sempre pela condicional falsa: ela entrega duas informações de uma vez.'
+  fonte: 'p → q falsa: p = V e q = F. Depois, q ∨ r verdadeira com q = F obriga r = V.'
+  conferido: true
+- numero: 17
+  materia: Conhecimentos gerais
+  area: Matemática e lógica
+  assunto: jx1
+  enunciado: 'Em quatro dias de uma operação, uma equipe fez, em média, 12 vistorias por dia. No quinto dia, fez
+    22 vistorias. A média diária dos cinco dias passou a ser de:'
+  alternativas:
+  - 12 vistorias.
+  - 13 vistorias.
+  - 14 vistorias.
+  - 17 vistorias.
+  gabarito: C
+  comentario: Nos quatro primeiros dias foram 48 vistorias; com as 22 do quinto dia, são 70, que divididas por 5
+    dão 14. O 17 aparece para quem tira a média entre 12 e 22, sem levar em conta que o 12 vale por quatro dias.
+  dica: 'Da média, volte para a soma: média vezes quantidade. Só depois junte o valor novo.'
+  fonte: '4 × 12 = 48; 48 + 22 = 70; 70 ÷ 5 = 14. Conferindo: o quinto dia ficou 10 acima da média antiga, e 10
+    ÷ 5 = 2, logo 12 + 2 = 14.'
+  conferido: false
+- numero: 18
+  materia: Conhecimentos gerais
+  area: Direito
+  assunto: ja1
+  enunciado: Sobre as modalidades definidas na Lei nº 14.133/2021, assinale a afirmação INCORRETA.
+  alternativas:
+  - O leilão pode ser usado para vender bens móveis inservíveis.
+  - O pregão tem como critério de julgamento técnica e preço.
+  - O concurso prevê prêmio ou remuneração ao vencedor.
+  - No diálogo competitivo, a proposta final vem depois dos diálogos.
+  gabarito: B
+  comentario: No pregão, que se destina a bens e serviços comuns, o critério só pode ser o menor preço ou o maior
+    desconto. O critério de técnica e preço é admitido na concorrência. As outras afirmações seguem as definições
+    da lei.
+  dica: 'Pregão é compra comum: olhe só para o preço, em valor ou em desconto.'
+  fonte: Lei 14.133/2021, art. 6º, XLI (pregão), XXXVIII, c (concorrência), XXXIX (concurso), XL (leilão) e XLII
+    (diálogo competitivo).
+  conferido: true
+- numero: 19
+  materia: Conhecimentos gerais
+  area: Direito
+  assunto: di1
+  enunciado: Sobre o servidor público estável, conforme a Constituição Federal, assinale a afirmação INCORRETA.
+  alternativas:
+  - Pode perder o cargo por sentença judicial transitada em julgado.
+  - Pode perder o cargo em avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa.
+  - Será reintegrado se a sua demissão for invalidada por sentença judicial.
+  - Extinto o seu cargo, ficará em disponibilidade com remuneração integral até ser aproveitado em outro.
+  gabarito: D
+  comentario: Na disponibilidade, a remuneração é proporcional ao tempo de serviço, e não integral. O restante da
+    frase segue o texto constitucional, e por isso a troca de uma só palavra passa despercebida. As outras afirmações
+    estão no art. 41.
+  dica: Disponibilidade combina com "proporcional ao tempo de serviço". Desconfie de "integral".
+  fonte: CF, art. 41, § 1º, incisos I e III, § 2º e § 3º.
+  conferido: true
+- numero: 20
+  materia: Conhecimentos gerais
+  area: Direito
+  assunto: di2
+  enunciado: |-
+    Com base no art. 5º da Constituição Federal, analise as afirmativas.
+
+    I. Quem se associou precisa de autorização da entidade para deixar de ser associado.
+    II. O acesso à informação é assegurado a todos, resguardado o sigilo da fonte quando necessário ao exercício profissional.
+    III. Não será concedida extradição de estrangeiro por crime político ou de opinião.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I e II, apenas.
+  - I e III, apenas.
+  - II e III, apenas.
+  - I, II e III.
+  gabarito: C
+  comentario: Ninguém pode ser obrigado a associar-se nem a permanecer associado, o que derruba a primeira afirmativa.
+    O sigilo da fonte protege, por exemplo, o jornalista, sem retirar o direito de todos à informação. A Constituição
+    também proíbe extraditar estrangeiro por crime político ou de opinião.
+  dica: 'Liberdade de associação tem duas portas: entrar e sair. Nenhuma depende da vontade da entidade.'
+  fonte: CF, art. 5º, XIV, XX e LII
+  conferido: false
+- numero: 21
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: normas
+  enunciado: Sobre as normas gerais de circulação e conduta do CTB, assinale a alternativa INCORRETA.
+  alternativas:
+  - Quem entra em uma via vindo de um lote lindeiro deve dar preferência aos veículos e aos pedestres que transitam
+    por ela.
+  - Os veículos que se deslocam sobre trilhos têm preferência de passagem sobre os demais, respeitadas as normas
+    de circulação.
+  - O deslocamento lateral deve ser indicado com antecedência, regra que não alcança a operação de retorno.
+  - O condutor não deve frear bruscamente o veículo, salvo por razões de segurança.
+  gabarito: C
+  comentario: 'O retorno também é deslocamento lateral para o CTB, junto com a troca de faixa e as conversões. Por
+    isso exige indicação prévia, com a luz de direção ou o gesto de braço. As outras três frases reproduzem regras
+    do Código: preferência de quem já está na via, preferência dos trilhos e proibição de frear bruscamente sem
+    motivo de segurança.'
+  dica: Quando a banca pede a incorreta, desconfie da frase que cria uma exceção.
+  fonte: CTB, arts. 35, parágrafo único, 36, 29, XII, e 42
+  conferido: true
+- numero: 22
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: normas
+  enunciado: 'O semáforo está verde para um motorista, mas a fila à frente parou logo depois do cruzamento. Se ele
+    avançar, poderá ficar parado no meio da interseção. Conforme o CTB, o motorista deve:'
+  alternativas:
+  - esperar antes do cruzamento, para não bloquear o trânsito transversal.
+  - avançar, porque a luz verde garante a ele o direito de passagem.
+  - avançar com o pisca-alerta ligado, para avisar os demais condutores.
+  - avançar devagar, desde que o cruzamento não tenha agente de trânsito.
+  gabarito: A
+  comentario: Mesmo com o semáforo favorável, o condutor não pode entrar na interseção se houver possibilidade de
+    ser obrigado a parar nela e impedir a passagem do trânsito transversal. A luz verde autoriza seguir, mas não
+    permite fechar o cruzamento. Pisca-alerta e ausência de agente não mudam a regra.
+  dica: Verde libera a passagem só se houver espaço do outro lado.
+  fonte: CTB, art. 45
+  conferido: true
+- numero: 23
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: normas
+  enunciado: |-
+    Considerando as regras do CTB sobre o uso de luzes, analise as afirmativas.
+
+    I. O pisca-alerta é usado em imobilizações ou situações de emergência e quando a regulamentação da via assim o determinar.
+    II. A troca intermitente e breve de luz baixa e alta pode indicar a intenção de ultrapassar o veículo que segue à frente.
+    III. À noite, o veículo parado para embarque ou desembarque de passageiros deve manter acesas as luzes de posição.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, II e III.
+  gabarito: D
+  comentario: As três afirmativas estão no art. 40. O pisca-alerta serve para emergência, imobilização e casos previstos
+    na regulamentação da via. O lampejo de farol avisa da ultrapassagem ou de risco a quem vem no sentido contrário.
+    E a luz de posição fica acesa à noite na parada para embarque, desembarque, carga ou descarga.
+  dica: Antes de cortar uma afirmativa, ache a palavra errada. Se não achar, ela pode estar certa.
+  fonte: CTB, art. 40, III, V e VII
+  conferido: true
+- numero: 24
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: snt
+  enunciado: Quanto às Juntas Administrativas de Recursos de Infrações (Jari), assinale a alternativa INCORRETA.
+  alternativas:
+  - São órgãos colegiados que julgam recursos contra penalidades.
+  - Recebem apoio administrativo e financeiro do Cetran.
+  - Têm regimento próprio, conforme as diretrizes do Contran.
+  - Podem pedir informações complementares ao órgão executivo de trânsito.
+  gabarito: B
+  comentario: 'O apoio administrativo e financeiro vem do órgão ou entidade junto ao qual a Jari funciona, e não
+    do Cetran. O Cetran entra depois: julga o recurso contra a decisão da Jari. As demais frases estão certas: colegiado,
+    regimento próprio com diretrizes do Contran e poder de pedir informações.'
+  dica: A Jari funciona junto ao órgão que multou, e é ele que a sustenta.
+  fonte: CTB, arts. 16 e 17, I e II; art. 12, VI; art. 14, V
+  conferido: true
+- numero: 25
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: snt
+  enunciado: 'Fora dos casos de deliberação urgente, as propostas de normas regulamentares do CTB passam por consulta
+    pública, pela internet, antes de o Contran examinar a matéria. O período mínimo dessa consulta é de:'
+  alternativas:
+  - 10 dias.
+  - 15 dias.
+  - 30 dias.
+  - 120 dias.
+  gabarito: C
+  comentario: 'A consulta pública dura no mínimo 30 dias. O número 120 confunde porque está no mesmo artigo, mas
+    trata de outra coisa: é o prazo para o Plenário aprovar a deliberação urgente do presidente do Contran, que
+    não passa por consulta.'
+  dica: No art. 12, 30 dias é consulta pública e 120 dias é deliberação urgente.
+  fonte: CTB, art. 12, §§ 1º, 3º e 4º
+  conferido: true
+- numero: 26
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: infracoes
+  enunciado: A respeito do auto de infração previsto no CTB, assinale a alternativa INCORRETA.
+  alternativas:
+  - Dele constam a tipificação da infração e o local, a data e a hora em que foi cometida.
+  - A assinatura do infrator, colhida sempre que possível, vale como notificação do cometimento da infração.
+  - A infração pode ser comprovada por declaração do agente da autoridade de trânsito.
+  - O agente competente para lavrá-lo deve ser servidor estatutário, vedada a atuação de celetista.
+  gabarito: D
+  comentario: 'O CTB admite como agente o servidor civil estatutário ou celetista e também o policial militar designado
+    pela autoridade de trânsito. Não há, portanto, proibição ao celetista. As outras frases estão no mesmo artigo:
+    dados do auto, valor da assinatura e comprovação por declaração do agente.'
+  dica: Palavras como vedado e somente pedem conferência na letra da lei.
+  fonte: CTB, art. 280, I, II e VI, §§ 2º e 4º
+  conferido: true
+- numero: 27
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: infracoes
+  enunciado: 'Um veículo sujeito a remoção foi liberado no local, porque oferecia segurança para circular, e o condutor
+    recebeu prazo para regularizar a situação. O prazo acabou, e nada foi feito. Conforme o art. 271 do CTB, a consequência
+    é:'
+  alternativas:
+  - restrição administrativa no Renavam e recolhimento do veículo ao depósito.
+  - cancelamento do registro do veículo e baixa definitiva no Renavam.
+  - suspensão do direito de dirigir do condutor até a regularização.
+  - novo prazo de 30 dias, com multa em dobro se for descumprido.
+  gabarito: A
+  comentario: Quem não regulariza no prazo tem a restrição administrativa registrada no Renavam e o veículo recolhido
+    ao depósito. A restrição é retirada depois de comprovada a regularização. O Código não prevê, nesse caso, baixa
+    do registro, suspensão da habilitação nem novo prazo.
+  dica: 'Liberação no local é um voto de confiança com prazo. Descumpriu: Renavam e depósito.'
+  fonte: CTB, art. 271, §§ 9º-A, 9º-C e 9º-D
+  conferido: false
+- numero: 28
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: sinalizacao
+  enunciado: 'Segundo o CTB, os locais que o órgão de trânsito com circunscrição sobre a via destina à travessia
+    de pedestres deverão ser sinalizados com:'
+  alternativas:
+  - placas luminosas nos dois lados da via.
+  - faixas pintadas ou demarcadas no leito da via.
+  - semáforo de pedestres ou placa de advertência.
+  - identificação de entrada e saída regulamentada pelo Contran.
+  gabarito: B
+  comentario: 'O Código exige faixas pintadas ou demarcadas no leito da via, ou seja, no próprio chão. A identificação
+    de entradas e saídas é exigida em outros lugares: postos de gasolina, oficinas, estacionamentos e garagens de
+    uso coletivo. Placa luminosa e semáforo podem existir, mas não são a exigência desse artigo.'
+  dica: 'Travessia de pedestre: faixa no chão. Posto e garagem: entrada e saída identificadas.'
+  fonte: CTB, arts. 85 e 86
+  conferido: true
+- numero: 29
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: habilitacao
+  enunciado: 'Marta tem CNH válida só na categoria B. Ela quer dirigir, em uma viagem, uma motor-casa de 5.500 kg
+    com lotação de 6 lugares, fora o do motorista. De acordo com o CTB, quanto à categoria, Marta:'
+  alternativas:
+  - pode dirigir o veículo com a categoria que já possui.
+  - precisa da categoria C, porque o peso passa de 3.500 kg.
+  - precisa da categoria D, porque o veículo aloja passageiros.
+  - precisa da categoria E, exigida para toda motor-casa.
+  gabarito: A
+  comentario: 'Há uma regra especial: a categoria B autoriza conduzir motor-casa de até 6.000 kg, com até 8 lugares,
+    fora o do motorista. O veículo do caso cumpre os dois limites. A tentação é aplicar o limite geral de 3.500
+    kg da categoria B, que não vale para esse tipo de veículo.'
+  dica: 'Motor-casa foge da regra geral da categoria B: o limite de peso sobe para 6.000 kg.'
+  fonte: CTB, art. 143, § 2º
+  conferido: true
+- numero: 30
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: crimes
+  enunciado: 'O art. 298 do CTB lista as circunstâncias que sempre agravam as penalidades dos crimes de trânsito.
+    NÃO faz parte dessa lista ter o condutor cometido a infração:'
+  alternativas:
+  - com dano potencial para duas ou mais pessoas.
+  - utilizando o veículo com placas adulteradas.
+  - em velocidade até 20% superior à máxima da via.
+  - sobre faixa de trânsito destinada a pedestres.
+  gabarito: C
+  comentario: A lista não fala em porcentagem de velocidade. Exceder a máxima em até 20% é infração administrativa
+    média, tratada no art. 218. Dano potencial para duas ou mais pessoas, placa falsa ou adulterada e faixa destinada
+    a pedestres são agravantes expressas do art. 298.
+  dica: Porcentagem de velocidade é assunto de infração, não de agravante de crime.
+  fonte: CTB, arts. 298, I, II e VII, e 218, I
+  conferido: true
+- numero: 31
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: res1
+  enunciado: Com base na Resolução Contran 940/2022, que trata do capacete motociclístico, assinale a alternativa
+    INCORRETA.
+  alternativas:
+  - O passageiro, assim como o condutor, deve usar capacete preso pela cinta jugular e pelo engate.
+  - A resolução não se aplica ao triciclo com cabine fechada.
+  - A fiscalização deve observar também o estado geral do capacete.
+  - O dispositivo retrorrefletivo é exigido somente na parte traseira do capacete.
+  gabarito: D
+  comentario: 'O dispositivo retrorrefletivo, que devolve a luz dos faróis, deve estar nas laterais e na traseira.
+    As demais frases estão certas: a obrigação alcança condutor e passageiro, o triciclo com cabine fechada fica
+    fora da resolução e o agente observa se há avarias que tornem o capacete impróprio.'
+  dica: 'Retrorrefletivo: lados e trás. A palavra "somente" é o sinal de alerta.'
+  fonte: Res. Contran 940/2022, arts. 1º, parágrafo único, 2º e 3º, III e V
+  conferido: false
+- numero: 32
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: jr1
+  enunciado: 'Uma infração foi cometida em 1º de março. No dia 27 do mesmo mês, o órgão autuador entregou a notificação
+    da autuação à empresa de correios, e o proprietário a recebeu em 9 de abril. Quanto ao prazo de expedição da
+    Resolução Contran 918/2022, a notificação está:'
+  alternativas:
+  - fora do prazo, pois o proprietário a recebeu depois de 30 dias da infração.
+  - no prazo, pois a entrega aos correios já caracteriza a expedição.
+  - fora do prazo, pois a expedição deve ocorrer em até 15 dias.
+  - no prazo, pois o limite para expedi-la é de 180 dias.
+  gabarito: B
+  comentario: O órgão tem 30 dias, contados da infração, para expedir a notificação da autuação. Na remessa postal,
+    a expedição se caracteriza pela entrega à empresa responsável pelo envio. Isso ocorreu em 27 de março, dentro
+    do limite. A data em que o proprietário recebe não conta para esse prazo. Os 180 dias tratam da notificação
+    da penalidade.
+  dica: Expedir não é receber. O prazo olha a data em que o órgão entregou para envio.
+  fonte: Res. Contran 918/2022, arts. 4º, 9º, § 2º, e 30, I; CTB, art. 281, § 1º, II
+  conferido: true
+- numero: 33
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: jm1
+  enunciado: |-
+    Conforme o Manual Brasileiro de Sinalização de Trânsito, volumes I e IV, analise as afirmativas.
+
+    I. A linha branca seccionada, entre faixas de mesmo sentido, permite a mudança de faixa.
+    II. A placa R-9 proíbe o trânsito de caminhões.
+    III. A linha de retenção é amarela e indica o limite onde o veículo deve parar.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - III, apenas.
+  - I e II, apenas.
+  - I, II e III.
+  gabarito: C
+  comentario: 'A linha de retenção mostra mesmo onde parar, mas é branca, não amarela. As duas primeiras frases
+    estão certas: a linha branca tracejada ordena o fluxo de mesmo sentido e deixa mudar de faixa, e a R-9 se dirige
+    só aos caminhões.'
+  dica: Em afirmativa sobre pintura no chão, confira a função e também a cor. A banca costuma trocar só uma delas.
+  fonte: Manual Brasileiro de Sinalização de Trânsito, volume I (sinal R-9) e volume IV (linhas LMS-2 e LRE), edição
+    de 2022
+  conferido: false
+- numero: 34
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: di1
+  enunciado: |-
+    Sobre os atributos do ato administrativo, analise as afirmativas.
+
+    I. Pela presunção de legitimidade, o ato vale até prova em contrário.
+    II. Pela imperatividade, o ato só obriga o particular que concordar com ele.
+    III. Pela autoexecutoriedade, toda decisão da administração depende de ordem judicial prévia.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - II, apenas.
+  - I e III, apenas.
+  - II e III, apenas.
+  gabarito: A
+  comentario: 'Só a primeira está certa: a presunção de legitimidade é relativa, porque admite prova em contrário.
+    A imperatividade é o oposto do que diz a segunda frase, pois o ato se impõe sem pedir concordância. E a autoexecutoriedade,
+    quando cabível, dispensa a ordem judicial prévia, em vez de exigi-la.'
+  dica: Imperatividade impõe. Autoexecutoriedade executa sem pedir licença ao juiz.
+  fonte: 'Doutrina sobre os atributos do ato administrativo: presunção de legitimidade, imperatividade e autoexecutoriedade'
+  conferido: true
+- numero: 35
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: di1
+  enunciado: 'A autoridade de trânsito aplicou uma multa a um motorista. No mesmo dia, uma secretaria suspendeu
+    um servidor por falta funcional, após processo regular. As duas sanções decorrem, respectivamente, dos poderes:'
+  alternativas:
+  - disciplinar e hierárquico.
+  - de polícia e regulamentar.
+  - hierárquico e disciplinar.
+  - de polícia e disciplinar.
+  gabarito: D
+  comentario: A multa de trânsito limita a conduta de um particular em nome do interesse público, o que é poder
+    de polícia. A suspensão pune quem tem vínculo com a administração, o que é poder disciplinar. O poder hierárquico
+    serve para dar ordens, fiscalizar e rever atos, e o regulamentar, para detalhar a lei por decreto.
+  dica: 'Pergunte quem foi punido: particular em geral, polícia; quem tem vínculo com a administração, disciplinar.'
+  fonte: Poderes administrativos; art. 78 do Código Tributário Nacional, para o poder de polícia
+  conferido: true
+- numero: 36
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: gu8
+  enunciado: 'A Constituição reserva alguns cargos ao brasileiro nato. Entre os cargos abaixo, aquele que pode ser
+    ocupado por brasileiro naturalizado é o de:'
+  alternativas:
+  - Presidente da Câmara dos Deputados.
+  - Deputado Federal.
+  - Ministro do Supremo Tribunal Federal.
+  - oficial das Forças Armadas.
+  gabarito: B
+  comentario: O cargo de Deputado Federal não está na lista dos privativos de brasileiro nato, e a lei não pode
+    criar outras distinções entre natos e naturalizados. O que a Constituição reserva ao nato é a presidência da
+    Câmara, assim como a do Senado. Ministro do STF e oficial das Forças Armadas também estão na lista.
+  dica: Ser deputado, sim. Presidir a Câmara, só o brasileiro nato.
+  fonte: CF, art. 12, §§ 2º e 3º
+  conferido: true
+- numero: 37
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: di2
+  enunciado: Quanto à organização dos Municípios na Constituição Federal, assinale a alternativa INCORRETA.
+  alternativas:
+  - A lei orgânica é votada em dois turnos, com intervalo mínimo de dez dias.
+  - O Prefeito é eleito para mandato de quatro anos, em pleito direto.
+  - O transporte coletivo, de caráter essencial, é serviço de interesse local.
+  - A Câmara Municipal fiscaliza o Município mediante controle interno.
+  gabarito: D
+  comentario: A frase trocou os controles. O Legislativo municipal fiscaliza mediante controle externo, com auxílio
+    do Tribunal ou Conselho de Contas. O controle interno é do próprio Poder Executivo municipal. As demais frases
+    correspondem ao texto constitucional sobre lei orgânica, mandato do Prefeito e transporte coletivo.
+  dica: Quem fiscaliza de fora, como a Câmara, faz controle externo.
+  fonte: CF, arts. 29, caput e I, 30, V, e 31, caput e § 1º
+  conferido: true
+- numero: 38
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: gu2
+  enunciado: Acerca da polícia municipal, prevista no art. 144, § 8º-A, da Constituição desde a Emenda Constitucional
+    142/2026, assinale a alternativa INCORRETA.
+  alternativas:
+  - Tem natureza civil e é organizada em carreira.
+  - Realiza ações de policiamento ostensivo e comunitário.
+  - Pode existir junto com a guarda municipal, com atribuições sobrepostas.
+  - Passa por acreditação periódica pelo conselho estadual da área.
+  gabarito: C
+  comentario: 'A Constituição veda, no mesmo Município, a coexistência de órgãos municipais de segurança pública
+    com atribuições sobrepostas. As outras frases estão certas: natureza civil, organização em carreira, policiamento
+    ostensivo e comunitário e acreditação periódica pelo conselho estadual de segurança pública e defesa social.'
+  dica: 'Guarde a proibição: dois órgãos municipais fazendo a mesma coisa, não.'
+  fonte: CF, art. 144, § 8º-A, caput e I e III, incluído pela EC 142/2026
+  conferido: true
+- numero: 39
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: di3
+  enunciado: 'Um particular disse a uma comerciante que conhecia o fiscal responsável pelo processo dela e cobrou
+    R$ 800,00 para influir na decisão desse servidor. O fiscal de nada sabia. Segundo o Código Penal, o particular
+    praticou:'
+  alternativas:
+  - tráfico de influência.
+  - corrupção passiva.
+  - corrupção ativa.
+  - advocacia administrativa.
+  gabarito: A
+  comentario: Cobrar vantagem a pretexto de influir em ato de funcionário público é tráfico de influência, crime
+    de particular. Não é corrupção ativa, porque ele nada ofereceu ao fiscal. Corrupção passiva e advocacia administrativa
+    são crimes de funcionário público, condição que ele não tinha.
+  dica: Vender prestígio, real ou inventado, junto a servidor é tráfico de influência.
+  fonte: Código Penal, art. 332; comparar com os arts. 317, 321 e 333
+  conferido: true
+- numero: 40
+  materia: Conhecimentos específicos
+  area: Específicos
+  assunto: gu3
+  enunciado: 'Um homem recebeu emprestada a furadeira de um vizinho e, no início, pretendia devolvê-la. Semanas
+    depois, decidiu ficar com ela e se recusou a devolvê-la, dizendo a todos que a ferramenta era sua. A conduta
+    corresponde ao crime de:'
+  alternativas:
+  - furto simples.
+  - apropriação indébita.
+  - estelionato.
+  - receptação.
+  gabarito: B
+  comentario: Ele já tinha a posse da coisa, recebida de forma lícita, e só depois passou a agir como dono. Isso
+    é apropriação indébita. No furto, o agente tira a coisa sem ter a posse dela. No estelionato, a fraude vem antes
+    e faz a vítima entregar o bem. Na receptação, a coisa já é produto de crime anterior.
+  dica: Veja quando nasceu a má intenção. Se foi depois de receber a coisa, pense em apropriação indébita.
+  fonte: Código Penal, art. 168; comparar com os arts. 155, 171 e 180
+  conferido: true

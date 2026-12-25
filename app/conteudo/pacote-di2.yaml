@@ -1,0 +1,369 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-di2
+origem: pacote
+nome: Direito constitucional (CF, arts. 5º, 18 a 31 e 37 a 41)
+assunto: Direitos e garantias fundamentais (art. 5)
+tambem:
+- Organizacao politico-administrativa e Municipios (art. 18-31)
+- Administracao Publica na CF/88 (art. 37 ao 41)
+rotulo: Direito
+fonte:
+  nome: ADI 2.135, página da norma no Senado; Lei Complementar 152/2015, Planalto; Constituição Federal compilada,
+    Planalto (arts. 5º, 18 a 31 e 37 a 41) e mais 5
+  url: https://legis.senado.leg.br/norma/43740516
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. A Constituição
+  ainda cita a prisão do depositário infiel (art. 5º, LXVII), mas o STF a considera ilícita, na Súmula Vinculante
+  25. As páginas do STF não abriram na consulta, então confira o texto da súmula e veja se a questão pede a letra
+  da Constituição ou a posição do tribunal.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A prova copia a letra da Constituição e troca uma palavra: aviso por autorização, comum por privativa,
+      dois anos por três. Várias regras mudaram em 2025 e 2026, então desconfie de material antigo.'
+- titulo: 'Art. 5º: liberdades'
+  pontos:
+  - texto: 'Casa: sem consentimento do morador, só se entra em flagrante, desastre ou para prestar socorro, a qualquer
+      hora. Por ordem judicial, só durante o dia.'
+    base: CF, art. 5º, XI
+  - texto: 'Reunião: pacífica, sem armas e em local aberto ao público. Não depende de autorização. Exige aviso prévio
+      e não pode frustrar outra já convocada para o mesmo local.'
+    base: CF, art. 5º, XVI
+  - texto: 'Associação: é livre para fins lícitos, proibida a paramilitar. A suspensão das atividades exige decisão
+      judicial. A dissolução forçada exige também o trânsito em julgado.'
+    base: CF, art. 5º, XVII e XIX
+  - texto: O pensamento é livre, mas o anonimato é proibido. Quem sofre ofensa tem direito de resposta e indenização.
+    base: CF, art. 5º, IV e V
+  - texto: 'Perigo público iminente: a autoridade pode usar propriedade particular. A indenização vem depois, e
+      só se houver dano.'
+    base: CF, art. 5º, XXV
+- titulo: 'Art. 5º: garantias penais'
+  pontos:
+  - texto: 'Prisão: só em flagrante ou por ordem escrita e fundamentada do juiz, salvo transgressão militar ou crime
+      propriamente militar. O preso pode ficar calado e saber quem o prendeu.'
+    base: CF, art. 5º, LXI, LXIII e LXIV
+  - texto: A prisão e o local são comunicados imediatamente ao juiz e à família ou à pessoa indicada.
+    base: CF, art. 5º, LXII
+  - texto: 'Inafiançáveis e imprescritíveis: racismo e ação de grupos armados contra a ordem constitucional e o
+      Estado Democrático.'
+    base: CF, art. 5º, XLII e XLIV
+  - texto: 'Inafiançáveis, sem graça nem anistia: tortura, tráfico, terrorismo e crimes hediondos.'
+    base: CF, art. 5º, XLIII
+  - texto: 'Novo em 2026: a lei terá regime mais severo para facções, milícias e outras organizações criminosas
+      de alta periculosidade. A vítima ganhou direito expresso a proteção, informação e assistência.'
+    base: CF, art. 5º, XLVI-A e LXXX
+- titulo: Organização do Estado
+  pontos:
+  - texto: União, Estados, Distrito Federal e Municípios são autônomos. Os Territórios integram a União.
+    base: CF, art. 18, caput e § 2º
+  - texto: Criar, incorporar, fundir ou desmembrar Município pede lei estadual, período definido em lei complementar
+      federal, estudo de viabilidade e plebiscito nos Municípios envolvidos.
+    base: CF, art. 18, § 4º
+  - texto: A Lei Complementar 230/2026 só regula a passagem de parte de um Município para outro vizinho. Ela não
+      permite criar Município novo.
+    base: Lei Complementar 230, art. 1º
+  - texto: 'É proibido a todos os entes: manter culto ou igreja, recusar fé a documento público e criar distinção
+      entre brasileiros. A colaboração de interesse público com igrejas é possível, na forma da lei.'
+    base: CF, art. 19
+- titulo: O Município
+  pontos:
+  - texto: Rege-se por lei orgânica, votada em dois turnos, com intervalo mínimo de dez dias e aprovação de dois
+      terços da Câmara.
+    base: CF, art. 29
+  - texto: Legisla sobre assunto de interesse local, suplementa a lei federal e a estadual no que couber e presta
+      o transporte coletivo, que tem caráter essencial.
+    base: CF, art. 30, I, II e V
+  - texto: A Câmara faz o controle externo com auxílio do Tribunal de Contas. O parecer sobre as contas do Prefeito
+      só cai por dois terços dos Vereadores.
+    base: CF, art. 31, §§ 1º e 2º
+- titulo: Administração pública
+  pontos:
+  - texto: 'Princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência. Valem para a
+      administração direta e indireta de todos os entes.'
+    base: CF, art. 37
+  - texto: 'Concurso: validade de até dois anos, prorrogável uma vez por igual período. Cargo em comissão dispensa
+      concurso.'
+    base: CF, art. 37, II e III
+  - texto: Função de confiança é só para servidor efetivo. Ela e o cargo em comissão servem apenas para direção,
+      chefia e assessoramento.
+    base: CF, art. 37, V
+  - texto: 'Improbidade: suspensão dos direitos políticos, perda da função pública, indisponibilidade dos bens e
+      ressarcimento ao erário, sem prejuízo da ação penal.'
+    base: CF, art. 37, § 4º
+  - texto: 'Transparência, desde 2026: todo valor pago a agente público, seja qual for o nome da parcela, deve ser
+      divulgado de forma individualizada.'
+    base: CF, art. 37, X-A
+  - texto: 'Teto no Município: ninguém da administração municipal ganha mais que o subsídio do Prefeito.'
+    base: CF, art. 37, XI
+- titulo: Servidores
+  pontos:
+  - texto: 'Aposentadoria compulsória: aos 75 anos, com proventos proporcionais ao tempo de contribuição. A Constituição
+      fala em 70 ou 75, e a lei complementar fixou 75.'
+    base: CF, art. 40, § 1º, II; Lei Complementar 152, art. 2º
+  - texto: 'Estabilidade: três anos de efetivo exercício em cargo efetivo e avaliação especial de desempenho por
+      comissão.'
+    base: CF, art. 41, caput e § 4º
+  - texto: O estável só perde o cargo por sentença transitada em julgado, processo administrativo com ampla defesa
+      ou avaliação periódica de desempenho, na forma de lei complementar, com ampla defesa.
+    base: CF, art. 41, § 1º
+  - texto: Demissão anulada pelo juiz gera reintegração. Cargo extinto deixa o estável em disponibilidade, com remuneração
+      proporcional ao tempo de serviço.
+    base: CF, art. 41, §§ 2º e 3º
+- titulo: Remédios constitucionais
+  pontos:
+  - texto: 'Habeas corpus — Para que serve: Proteger a liberdade de locomoção contra ilegalidade ou abuso de poder;
+      Detalhe que cai: É gratuito'
+  - texto: 'Habeas data — Para que serve: Conhecer ou corrigir dados da própria pessoa em registro público; Detalhe
+      que cai: É gratuito'
+  - texto: 'Mandado de segurança — Para que serve: Proteger direito líquido e certo contra ato ilegal ou abusivo
+      de autoridade; Detalhe que cai: Só se não couber habeas corpus nem habeas data'
+  - texto: 'Mandado de injunção — Para que serve: Suprir a falta de norma que impede o exercício de direito; Detalhe
+      que cai: Direitos, liberdades, nacionalidade, soberania e cidadania'
+  - texto: 'Ação popular — Para que serve: Anular ato lesivo ao patrimônio público, à moralidade, ao ambiente ou
+      ao patrimônio histórico; Detalhe que cai: O autor é o cidadão, isento de custas, salvo má-fé'
+  - texto: 'Mandado de segurança coletivo: partido com representação no Congresso, sindicato, entidade de classe
+      ou associação que funcione há pelo menos um ano.'
+    base: CF, art. 5º, LXVIII a LXXIII e LXXVII
+- titulo: Quem cuida do quê
+  pontos:
+  - texto: 'Privativa para legislar — De quem é: União; Exemplos: Direito penal, processual e civil; trânsito e
+      transporte; desapropriação'
+  - texto: 'Comum para executar — De quem é: União, Estados, DF e Municípios; Exemplos: Educação para a segurança
+      do trânsito; saúde; ambiente; meios para a segurança pública (2026)'
+  - texto: 'Concorrente para legislar — De quem é: União, Estados e DF; Exemplos: Direito tributário e urbanístico;
+      segurança pública, polícias e guardas municipais (2026)'
+  - texto: 'Reservada — De quem é: Estados; Exemplos: O que a Constituição não lhes proíbe'
+  - texto: 'Interesse local — De quem é: Municípios; Exemplos: Transporte coletivo e ordenamento do solo urbano'
+  - texto: Na concorrente, a União faz as normas gerais e o Estado complementa. Sem lei federal, o Estado legisla
+      por inteiro.
+    base: CF, arts. 22 a 25 e 30
+- titulo: Servidor eleito
+  pontos:
+  - texto: 'Federal, estadual ou distrital — Cargo: Fica afastado; Remuneração: O inciso I não dá opção de escolha'
+  - texto: 'Prefeito — Cargo: Fica afastado; Remuneração: Pode escolher uma das duas'
+  - texto: 'Vereador, com horário compatível — Cargo: Continua no cargo; Remuneração: Recebe as duas'
+  - texto: 'Vereador, sem horário compatível — Cargo: Fica afastado; Remuneração: Pode escolher uma das duas'
+  - texto: O tempo do afastamento conta para tudo, menos para promoção por merecimento.
+    base: CF, art. 38
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Professor e outro cargo. Antes, o segundo cargo tinha de ser técnico ou científico. Desde a EC 138/2025,
+      pode ser de qualquer natureza, com horário compatível e respeito ao teto.
+    base: CF, art. 37, XVI, b
+  - texto: Aviso x autorização. Para reunião pacífica em local aberto ao público basta o aviso prévio. A banca escreve
+      autorização.
+    base: CF, art. 5º, XVI
+  - texto: Trânsito. Legislar é privativo da União. A educação para a segurança do trânsito é competência comum
+      dos quatro entes.
+    base: CF, arts. 22, XI, e 23, XII
+  - texto: Estado x agente. A pessoa jurídica responde pelo dano que seu agente causa a terceiro. A prova de dolo
+      ou culpa é exigida no regresso contra o agente.
+    base: CF, art. 37, § 6º
+  - texto: Regime jurídico. O texto atual do art. 39 manda instituir conselho de política de administração e remuneração
+      de pessoal. A expressão regime jurídico único não está mais nele, e em 2024 o STF manteve essa mudança, sem
+      trocar o regime de quem já era servidor.
+    base: CF, art. 39; STF, ADI 2.135
+  - texto: Tortura x racismo. A tortura é inafiançável e sem graça ou anistia, mas a palavra imprescritível só acompanha
+      racismo e grupos armados.
+    base: CF, art. 5º, XLII a XLIV
+flashcards:
+- id: c01
+  frente: Ordem judicial permite entrar na casa à noite, sem consentimento?
+  verso: Não. Por ordem judicial, só durante o dia.
+  base: CF, art. 5º, XI
+- id: c02
+  frente: O que a reunião pacífica em praça exige?
+  verso: Aviso prévio à autoridade competente. Não precisa de autorização.
+  base: CF, art. 5º, XVI
+- id: c03
+  frente: Quais crimes são inafiançáveis e imprescritíveis?
+  verso: Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático.
+  base: CF, art. 5º, XLII e XLIV
+- id: c04
+  frente: A quem se comunica a prisão, e quando?
+  verso: Imediatamente, ao juiz e à família ou à pessoa indicada pelo preso.
+  base: CF, art. 5º, LXII
+- id: c05
+  frente: Quem pode propor ação popular?
+  verso: Qualquer cidadão.
+  base: CF, art. 5º, LXXIII
+- id: c06
+  frente: Quando o tratado de direitos humanos equivale a emenda?
+  verso: Quando aprovado nas duas Casas, em dois turnos, por três quintos dos votos.
+  base: CF, art. 5º, § 3º
+- id: c07
+  frente: Quem legisla sobre trânsito e transporte?
+  verso: A União, de forma privativa.
+  base: CF, art. 22, XI
+- id: c08
+  frente: Como se aprova a lei orgânica do Município?
+  verso: Em dois turnos, com intervalo mínimo de dez dias e dois terços da Câmara.
+  base: CF, art. 29
+- id: c09
+  frente: Por quanto tempo as contas do Município ficam à disposição do contribuinte?
+  verso: Sessenta dias por ano.
+  base: CF, art. 31, § 3º
+- id: c10
+  frente: Qual a validade do concurso público?
+  verso: Até dois anos, prorrogável uma vez por igual período.
+  base: CF, art. 37, III
+- id: c11
+  frente: Quais acumulações de cargos são permitidas?
+  verso: 'Com horário compatível: dois de professor, um de professor com outro de qualquer natureza, ou dois privativos
+    de profissionais de saúde com profissão regulamentada.'
+  base: CF, art. 37, XVI
+- id: c12
+  frente: Servidor eleito Prefeito recebe o quê?
+  verso: Fica afastado do cargo e escolhe uma das remunerações.
+  base: CF, art. 38, II
+- id: c13
+  frente: Em quanto tempo o servidor efetivo fica estável?
+  verso: Três anos de efetivo exercício, com avaliação especial de desempenho.
+  base: CF, art. 41, caput e § 4º
+- id: c14
+  frente: O cargo do servidor estável foi extinto. E agora?
+  verso: Ele fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até ser aproveitado em outro
+    cargo.
+  base: CF, art. 41, § 3º
+- id: c15
+  frente: O que a publicidade oficial não pode trazer?
+  verso: Nome, símbolo ou imagem que promova autoridade ou servidor.
+  base: CF, art. 37, § 1º
+questoes:
+- id: q01
+  enunciado: 'Agentes públicos vão a uma casa, às 22 horas, cumprir uma ordem judicial de busca. O morador não autoriza
+    a entrada. Não há flagrante, desastre nem necessidade de socorro. Pela Constituição, os agentes devem:'
+  alternativas:
+  - esperar o dia para entrar com base na ordem judicial.
+  - entrar, desde que acompanhados de duas testemunhas.
+  - entrar, porque a ordem judicial vale a qualquer hora.
+  - entrar, se o morador já tiver condenação criminal.
+  - pedir ao Prefeito que supra a falta de consentimento.
+  correta: A
+  base: CF, art. 5º, XI
+  explicacao: 'A ordem judicial só permite a entrada durante o dia. À noite, sem consentimento, só flagrante, desastre
+    ou socorro autorizam entrar. Dica: Sublinhe a hora do caso. A expressão "durante o dia" acompanha só a ordem
+    judicial.'
+- id: q02
+  enunciado: 'Um grupo quer fazer reunião pacífica e sem armas em uma praça, sem atrapalhar outra marcada para o
+    local. A Constituição exige:'
+  alternativas:
+  - autorização escrita do Prefeito.
+  - prévio aviso à autoridade competente.
+  - alvará expedido por juiz.
+  - autorização da polícia militar.
+  - registro do grupo em cartório.
+  correta: B
+  base: CF, art. 5º, XVI
+  explicacao: 'A reunião independe de autorização. O aviso serve para o poder público se organizar e para evitar
+    duas reuniões no mesmo local. Dica: Se a opção traz alguém permitindo a reunião, está errada. Avisar não é pedir.'
+- id: q03
+  enunciado: 'O art. 5º da Constituição qualifica expressamente como crime inafiançável e imprescritível:'
+  alternativas:
+  - a prática da tortura.
+  - o tráfico ilícito de entorpecentes.
+  - a prática do racismo.
+  - o crime definido como hediondo.
+  - o terrorismo.
+  correta: C
+  base: CF, art. 5º, XLII, XLIII e XLIV
+  explicacao: 'Tortura, tráfico, terrorismo e hediondos são inafiançáveis e não admitem graça nem anistia. O texto
+    só chama de imprescritíveis o racismo e a ação de grupos armados contra a ordem constitucional. Dica: Guarde
+    a dupla que nunca prescreve: racismo e grupos armados.'
+- id: q04
+  enunciado: 'Um cidadão pediu a um órgão público as informações sobre ele mesmo que constam do banco de dados do
+    órgão. O pedido foi negado sem motivo. O remédio constitucional próprio é:'
+  alternativas:
+  - o habeas corpus.
+  - a ação popular.
+  - o mandado de injunção.
+  - o habeas data.
+  - o mandado de segurança.
+  correta: D
+  base: CF, art. 5º, LXIX e LXXII
+  explicacao: 'O habeas data garante conhecer ou corrigir informações da própria pessoa. O mandado de segurança
+    só protege direito que não seja amparado por habeas corpus ou habeas data. Dica: Dado sobre a própria pessoa
+    em registro público aponta para o habeas data.'
+- id: q05
+  enunciado: 'Uma professora concursada do Município foi aprovada em concurso para agente administrativo, de nível
+    médio, no mesmo Município. Os horários são compatíveis. Pelo texto atual da Constituição, ela:'
+  alternativas:
+  - não pode acumular, porque o segundo cargo teria de ser técnico ou científico.
+  - não pode acumular, porque professor só acumula com outro cargo de professor.
+  - pode acumular, e a compatibilidade de horários nem precisaria ser verificada.
+  - pode acumular, desde que abra mão da remuneração de um dos cargos.
+  - pode acumular, observado também o teto de remuneração.
+  correta: E
+  base: CF, art. 37, XVI, b, redação da EC 138/2025
+  explicacao: 'Desde a Emenda 138/2025, o cargo de professor pode ser somado a outro de qualquer natureza. Continuam
+    valendo o horário compatível e o teto. A exigência de cargo técnico ou científico é do texto antigo. Dica: Material
+    anterior a dezembro de 2025 ensina a regra velha. Leia a data do que você estuda.'
+- id: q06
+  enunciado: 'De acordo com a Constituição, legislar sobre trânsito e transporte compete:'
+  alternativas:
+  - privativamente à União.
+  - aos Municípios, por ser assunto local.
+  - aos Estados, como competência reservada.
+  - à União, aos Estados e ao Distrito Federal, de forma concorrente.
+  - à União, aos Estados, ao Distrito Federal e aos Municípios, em comum.
+  correta: A
+  base: CF, arts. 22, XI, e 23, XII
+  explicacao: 'O tema está na lista das competências privativas da União. O que é comum aos quatro entes é a política
+    de educação para a segurança do trânsito. Dica: Separe o verbo: legislar sobre trânsito é uma coisa, educar
+    para o trânsito é outra.'
+- id: q07
+  enunciado: 'Um agente de trânsito, servidor efetivo do Município, foi eleito Vereador. O horário da Câmara é compatível
+    com o do cargo. Nesse caso, ele:'
+  alternativas:
+  - será afastado do cargo e receberá só o subsídio de Vereador.
+  - poderá exercer as duas atividades e receber por ambas.
+  - será afastado do cargo e escolherá uma das remunerações.
+  - perderá o cargo efetivo no dia da posse.
+  - poderá exercer as duas atividades, mas receberá só pelo cargo efetivo.
+  correta: B
+  base: CF, art. 38, III
+  explicacao: 'Havendo compatibilidade, o Vereador mantém o cargo e soma as remunerações. Afastar-se e escolher
+    uma delas é a regra do Prefeito e do Vereador sem horário compatível. Dica: Primeiro veja o mandato, depois
+    o horário. Vereador é o único que pode ficar com os dois.'
+- id: q08
+  enunciado: 'A Constituição condiciona a estabilidade do servidor nomeado para cargo efetivo, em virtude de concurso,
+    a:'
+  alternativas:
+  - dois anos de efetivo exercício, sem avaliação de desempenho.
+  - dois anos de efetivo exercício e avaliação especial de desempenho.
+  - três anos de efetivo exercício e avaliação especial de desempenho.
+  - três anos de efetivo exercício, sem avaliação de desempenho.
+  - cinco anos de efetivo exercício e avaliação especial de desempenho.
+  correta: C
+  base: CF, art. 41, caput e § 4º
+  explicacao: 'São três anos de efetivo exercício, e a avaliação especial por comissão é condição obrigatória. Dois
+    anos é o prazo máximo inicial de validade do concurso. Dica: Dois é do concurso. Três é da estabilidade.'
+- id: q09
+  enunciado: 'O parecer prévio do órgão competente sobre as contas anuais do Prefeito só deixará de prevalecer por
+    decisão:'
+  alternativas:
+  - da maioria simples dos membros da Câmara Municipal.
+  - de três quintos dos membros da Câmara Municipal.
+  - da maioria absoluta dos membros da Câmara Municipal.
+  - de dois terços dos membros da Câmara Municipal.
+  - da unanimidade dos membros da Câmara Municipal.
+  correta: D
+  base: CF, art. 31, § 2º
+  explicacao: 'O quórum é de dois terços, o mesmo exigido para aprovar a lei orgânica. Três quintos aparece na aprovação
+    de tratado de direitos humanos com força de emenda. Dica: No Município, ligue os dois terços da Câmara a duas
+    coisas: lei orgânica e contas do Prefeito.'
+- id: q10
+  enunciado: 'Segundo o art. 37, V, da Constituição, as funções de confiança são exercidas exclusivamente por:'
+  alternativas:
+  - pessoas de livre escolha da autoridade, com ou sem vínculo com o serviço público.
+  - contratados por tempo determinado.
+  - empregados de empresas públicas.
+  - aprovados em concurso, ainda que não nomeados.
+  - servidores ocupantes de cargo efetivo.
+  correta: E
+  base: CF, art. 37, V
+  explicacao: 'A função de confiança é só de servidor efetivo. Quem pode vir de fora do serviço público é o ocupante
+    de cargo em comissão, respeitado o percentual mínimo reservado aos servidores de carreira. Dica: Função de confiança
+    pede cargo efetivo. Cargo em comissão pode ser ocupado por quem não tem.'

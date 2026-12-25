@@ -16,6 +16,7 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
+from functools import lru_cache
 from fractions import Fraction
 from itertools import combinations, product
 from pathlib import Path
@@ -29,9 +30,13 @@ from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, ConteudoInvalido, le
 from scripts.conferir_conteudo import conferir, texto_da_fonte
 
 FONTES = Path(BASE_DIR) / "tests" / "fontes"
-ARQUIVOS = sorted(conteudo.PASTA.glob("*.yaml"))
+ARQUIVOS = sorted(a for a in conteudo.PASTA.glob("*.yaml") if not a.name.startswith("_"))
+APONTA_OUTRA = re.compile(
+    r"alternativas? (anterior|acima|abaixo|seguinte)|(todas|nenhuma) (as |das )?(anteriores|acima)"
+)
 
 
+@lru_cache(maxsize=1)  # 73 arquivos x 9 seeds: sem isto a suite leva minutos
 def _assuntos_dos_seeds() -> set[str]:
     nomes: set[str] = set()
     for seed in (Path(BASE_DIR) / "seeds").glob("*.yaml"):
@@ -68,11 +73,12 @@ def test_tem_resumo_cartoes_e_questoes_para_o_mini(arquivo):
 
 @pytest.mark.parametrize("arquivo", ARQUIVOS, ids=lambda a: a.stem)
 def test_gabarito_nao_se_concentra_em_uma_letra(arquivo):
-    """No arquivo, a certa se espalha pelas cinco letras. (Na prova as
-    alternativas sao embaralhadas, mas arquivo viciado denuncia descuido.)"""
+    """No arquivo, a certa se espalha por todas as letras em uso (cinco, ou
+    quatro em arquivo so de questoes A-D). (Na prova as alternativas sao
+    embaralhadas, mas arquivo viciado denuncia descuido.)"""
     c = ler_arquivo(arquivo)
     letras = Counter(q.correta for q in c.questoes)
-    assert set(letras) == set(LETRAS)
+    assert set(letras) == set(max((q.letras for q in c.questoes), key=len))
     assert max(letras.values()) <= len(c.questoes) * 0.3
 
 
@@ -82,8 +88,92 @@ def test_alternativas_sobrevivem_ao_embaralhamento(arquivo):
     for q in c.questoes:
         for alternativa in q.alternativas:
             baixo = alternativa.lower()
+            if c.pacote:
+                # no pacote "anterior" e "acima" aparecem como palavra comum
+                # ("acima de 50 t"); o que nao pode e apontar para outra alternativa
+                assert not APONTA_OUTRA.search(baixo), q.chave
+                continue
             assert "anterior" not in baixo and "acima" not in baixo, q.chave
             assert "alternativa" not in baixo, q.chave
+
+
+# -------------------------------------------------------- conteudo de pacote
+PACOTES = [a for a in ARQUIVOS if a.stem.startswith("pacote-")]
+
+
+def test_o_pacote_inteiro_foi_importado():
+    assert len(PACOTES) == 58
+    lidos = [ler_arquivo(a) for a in PACOTES]
+    assert sum(len(c.questoes) for c in lidos) == 580
+    assert sum(len(c.cartoes) for c in lidos) == 906
+
+
+@pytest.mark.parametrize("arquivo", PACOTES, ids=lambda a: a.stem)
+def test_pacote_avisa_que_nao_tem_citacao_e_nao_inventa_trecho(arquivo):
+    c = ler_arquivo(arquivo)
+    assert c.pacote and "citação literal" in c.aviso
+    assert not any(q.trecho for q in c.questoes), "trecho em conteudo de pacote: de onde veio?"
+    assert c.nome, "pacote sem titulo proprio"
+
+
+@pytest.mark.parametrize("arquivo", PACOTES, ids=lambda a: a.stem)
+def test_pacote_so_aponta_para_assunto_que_existe_nos_seeds(arquivo):
+    c = ler_arquivo(arquivo)
+    fora = [n for n in c.assuntos if n not in _assuntos_dos_seeds()]
+    assert not fora, f"nao existe em seeds/: {fora}"
+
+
+def test_pacote_nao_leva_link_do_drive_nem_html():
+    for arquivo in PACOTES:
+        texto = arquivo.read_text(encoding="utf-8")
+        assert "drive.google" not in texto and "docs.google" not in texto, arquivo.name
+        assert not re.search(r"</?(b|br|mark|i|sub|sup)>", texto), arquivo.name
+
+
+def test_conteudo_escrito_aqui_vem_antes_do_pacote():
+    """Onde os dois existem, a meta abre o conteudo com citacao conferida; o
+    de pacote continua no indice de estudo."""
+    conteudo.recarregar()
+    nome = "Normas gerais de circulacao e conduta (art. 26-67)"
+    achados = conteudo.do_assunto(nome)
+    assert [c.chave for c in achados] == ["ctb-normas-de-circulacao", "pacote-normas"]
+    assert conteudo.por_assunto(nome).chave == "ctb-normas-de-circulacao"
+    # assunto que so o pacote cobre, e nao como principal
+    so_pacote = conteudo.por_assunto("Penalidades (art. 256-268)")
+    assert so_pacote.chave == "pacote-infracoes"
+
+
+def test_dois_conteudos_escritos_aqui_nao_dividem_assunto(tmp_path, monkeypatch):
+    bom = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+    for chave in ("um", "dois"):
+        (tmp_path / f"{chave}.yaml").write_text(
+            yaml.safe_dump({**bom, "chave": chave}, allow_unicode=True), encoding="utf-8"
+        )
+    monkeypatch.setattr(conteudo, "PASTA", tmp_path)
+    conteudo.recarregar()
+    try:
+        with pytest.raises(ConteudoInvalido):
+            conteudo.todos()
+    finally:
+        monkeypatch.undo()
+        conteudo.recarregar()
+
+
+def test_questao_com_quatro_alternativas_e_aceita(tmp_path):
+    """A prova de Jaguaribe tem quatro alternativas, A a D (edital 002/2026,
+    13.1.2). O arquivo aceita quatro ou cinco, questao a questao."""
+    dados = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+    for q in dados["questoes"]:
+        certa = q["alternativas"][LETRAS.index(q["correta"])]
+        erradas = [a for a in q["alternativas"] if a != certa][:3]
+        q["alternativas"] = erradas + [certa]
+        q["correta"] = "D"
+    destino = tmp_path / f"{dados['chave']}.yaml"
+    destino.write_text(yaml.safe_dump(dados, allow_unicode=True), encoding="utf-8")
+    c = ler_arquivo(destino)
+    assert all(len(q.alternativas) == 4 and q.letras == "ABCD" for q in c.questoes)
+    original = ler_arquivo(ARQUIVOS[0])
+    assert [q.certa for q in c.questoes] == [q.certa for q in original.questoes]
 
 
 def test_arquivo_fora_do_formato_e_recusado(tmp_path):
@@ -97,7 +187,14 @@ def test_arquivo_fora_do_formato_e_recusado(tmp_path):
     assert ler_arquivo(grava(bom)).chave == bom["chave"]
 
     for estrago in (
-        lambda d: d["questoes"][0].update(alternativas=d["questoes"][0]["alternativas"][:4]),
+        lambda d: d["questoes"][0].update(alternativas=d["questoes"][0]["alternativas"][:3]),
+        lambda d: d["questoes"][0].update(
+            alternativas=d["questoes"][0]["alternativas"] + ["uma sexta alternativa"]
+        ),
+        # com quatro alternativas a letra E nao existe
+        lambda d: d["questoes"][0].update(
+            alternativas=d["questoes"][0]["alternativas"][:4], correta="E"
+        ),
         lambda d: d["questoes"][0].update(correta="F"),
         lambda d: d["questoes"][0].update(base=""),
         lambda d: d["questoes"][0].update(explicacao=""),
@@ -122,6 +219,7 @@ FONTE_DE = {
     "portugues-concordancia": "manual-redacao-pr-concordancia-e-regencia.txt",
     "portugues-pontuacao": "manual-redacao-pr-pontuacao.txt",
     "portugues-regencia": "manual-redacao-pr-concordancia-e-regencia.txt",
+    "portugues-termos-da-oracao": "manual-redacao-pr-construcao-de-frases.txt",
 }
 
 
@@ -135,7 +233,8 @@ def test_citacoes_estao_no_artigo_ou_na_base_citada(chave):
 
 def test_todo_conteudo_de_lei_tem_fonte_guardada():
     """Conteudo de CTB novo nao entra sem a conferencia contra a lei."""
-    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB"}
+    # o de pacote entra sem citacao literal, com aviso na tela (teste proprio)
+    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB" and not c.pacote}
     assert de_lei <= set(FONTE_DE), f"sem fonte em tests/fontes: {de_lei - set(FONTE_DE)}"
 
 
@@ -1058,3 +1157,46 @@ def test_estatistica_contas_do_resumo_fecham():
     assert max([4, 7, 12, 15, 19]) - min([4, 7, 12, 15, 19]) == 15
     assert _media([2, 2, 2, 3, 21]) == 6 and _mediana([2, 2, 2, 3, 21]) == 2
     assert F(10, 40) * 100 == 25
+
+
+# --------------------- termos da oracao: a forma que a regra pede
+FORMA_DOS_TERMOS = {
+    "q04": r"^objeto direto$",                        # completa o verbo sem preposicao
+    "q05": r"^objeto indireto$",                      # completa com preposicao
+    "q06": r"^predicativo$",                          # depois de verbo de ligacao
+    "q07": r"^adjunto adverbial$",                    # informacao acessoria de tempo
+    "q08": r"^objeto direto e objeto indireto$",
+    "q09": r"^O guarda registrou a ocorrência na delegacia",   # sujeito-verbo-complemento-adjunto
+    "q11": r"hora de o candidato",                    # sujeito nao leva preposicao
+    "q12": r"^Apesar de a prova",
+    "q13": r"\. Depois de ser revisado",              # subordinada sozinha depois do ponto
+    "q14": r"chegar cedo e levar documento",          # dois infinitivos
+}
+TERMOS_SO_REGRA = {"q02", "q03", "q10", "q16"}
+
+
+def test_termos_da_oracao_forma_da_regra_so_aparece_no_gabarito():
+    c = conteudo.por_chave("portugues-termos-da-oracao")
+    questoes = {q.chave.split("/")[1]: q for q in c.questoes}
+    for ident, forma in FORMA_DOS_TERMOS.items():
+        q = questoes[ident]
+        batem = [a for a in q.alternativas if re.search(forma, a)]
+        assert batem == [q.certa], f"{ident}: {batem} x {q.certa!r}"
+    # q01: uma oracao por verbo nao auxiliar
+    frase = "O agente parou o trânsito, orientou os pedestres e liberou a via"
+    assert frase in questoes["q01"].enunciado
+    verbos = [v for v in ("parou", "orientou", "liberou") if v in frase]
+    assert questoes["q01"].certa == {1: "Uma", 2: "Duas", 3: "Três"}[len(verbos)]
+    # q15: so a certa nao usa "e que"
+    q = questoes["q15"]
+    assert [a for a in q.alternativas if "e que" not in a] == [q.certa]
+    provadas = set(FORMA_DOS_TERMOS) | TERMOS_SO_REGRA | {"q01", "q15"}
+    assert provadas == set(questoes), "questao sem prova e fora da lista de regra"
+    manual = texto_da_fonte(FONTES / "manual-redacao-pr-construcao-de-frases.txt")
+    for trecho in (
+        "É tempo de o Congresso votar a emenda.",
+        "Apesar de a Assessoria ter informado em tempo",
+        "O Brasil – precisa – de gente honesta",
+        "O novo procurador é jurista renomado e tem sólida formação acadêmica.",
+    ):
+        assert trecho in manual, trecho

@@ -2,6 +2,7 @@
 {% block titulo %}Resultado · Tutory-Flow{% endblock %}
 {% block largura %}max-w-2xl{% endblock %}
 {% from "partials/icones.html" import icone %}
+{% from "partials/ouvir.html" import botao_ouvir, velocidade_ouvir %}
 
 {% block conteudo %}
 {% set pct = prova.taxa * 100 %}
@@ -75,7 +76,10 @@
 </div>
 
 {# ---------- gabarito comentado ---------- #}
-<h2 class="mb-2 font-semibold">Gabarito comentado</h2>
+<div class="mb-2 flex flex-wrap items-center justify-between gap-2">
+  <h2 class="font-semibold">Gabarito comentado</h2>
+  {{ velocidade_ouvir() }}
+</div>
 <div class="space-y-3">
   {% for l in linhas %}
   {% set certo = l.resposta.correta %}
@@ -108,11 +112,14 @@
       {% endfor %}
     </ul>
     <div class="mt-3 border-t border-slate-800 pt-3 text-sm leading-relaxed">
-      <p class="text-xs text-slate-400"><span class="font-semibold text-slate-300">Base:</span> {{ l.questao.base }}</p>
-      {% if l.questao.trecho %}
-      <blockquote class="mt-2 border-l-2 border-slate-600 pl-3 italic text-slate-300">"{{ l.questao.trecho }}"</blockquote>
-      {% endif %}
-      <p class="mt-2 text-slate-300">{{ l.questao.explicacao }}</p>
+      <div id="comentario-{{ loop.index }}">
+        <p class="text-xs text-slate-400"><span class="font-semibold text-slate-300">Base:</span> {{ l.questao.base }}</p>
+        {% if l.questao.trecho %}
+        <blockquote class="mt-2 border-l-2 border-slate-600 pl-3 italic text-slate-300">"{{ l.questao.trecho }}"</blockquote>
+        {% endif %}
+        <p class="mt-2 text-slate-300">{{ l.questao.explicacao }}</p>
+      </div>
+      <div class="mt-2">{{ botao_ouvir('#comentario-' ~ loop.index, 'Ouvir o comentário') }}</div>
     </div>
   </article>
   {% endfor %}

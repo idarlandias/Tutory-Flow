@@ -1,0 +1,341 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-di4
+origem: pacote
+nome: Inquérito, ação penal e prisão em flagrante (CPP, arts. 4º a 62 e 282 a 310)
+assunto: Inquerito policial (CPP art. 4 ao 23)
+tambem:
+- 'Acao penal: especies'
+- Prisao, medidas cautelares e flagrante (CPP art. 282 ao 310)
+rotulo: Direito
+fonte:
+  nome: Código de Processo Penal, texto compilado, arts. 1º a 91 e 282 a 316 (Planalto); Decisão do STF na ADI 6.298,
+    juiz das garantias (Senado, base de legislação); Lei 15.358/2026, publicação original (Câmara dos Deputados)
+    e mais 7
+  url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
+  conferido_em: '2026-12-24'
+aviso: 'Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. O
+  site do STF recusou a leitura, então as súmulas do tribunal sobre inquérito e flagrante ficaram de fora. Também
+  não há confirmação de decisão final do STF sobre a audiência de custódia por videoconferência da Lei 15.358/2026:
+  vale conferir perto da prova.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'É matéria de prazo e de quem faz o quê: delegado, Ministério Público, juiz e vítima. A redação mudou
+      em 2019, 2025 e 2026, então desconfie de material antigo sobre arquivamento e audiência de custódia.'
+- titulo: Inquérito policial
+  pontos:
+  - texto: Serve para apurar a infração penal e a autoria. É tarefa da polícia judiciária.
+    base: CPP, art. 4º
+  - texto: 'Ação pública: o inquérito começa de ofício, por requisição do juiz ou do Ministério Público, ou a requerimento
+      do ofendido.'
+    base: CPP, art. 5º, I e II
+  - texto: Notitia criminis é a notícia do crime que chega à autoridade. Qualquer pessoa do povo pode comunicar
+      crime de ação pública, por escrito ou verbalmente.
+    base: CPP, art. 5º, § 3º
+  - texto: Se o crime depende de representação, o inquérito não começa sem ela. Na ação privada, só começa a requerimento
+      de quem pode dar a queixa.
+    base: CPP, art. 5º, §§ 4º e 5º
+  - texto: 'Prazo geral: 10 dias com indiciado preso e 30 dias com indiciado solto.'
+    base: CPP, art. 10
+  - texto: O delegado não pode mandar arquivar o inquérito. Depois do arquivamento por falta de base, pode fazer
+      novas pesquisas se tiver notícia de outras provas.
+    base: CPP, arts. 17 e 18
+  - texto: O inquérito é escrito, tem o sigilo necessário e pode ser dispensado pelo Ministério Público se já houver
+      elementos para a denúncia.
+    base: CPP, arts. 9º, 20 e 39, § 5º
+- titulo: Juiz das garantias e arquivamento
+  pontos:
+  - texto: O juiz das garantias controla a legalidade da investigação. Com investigado preso, a lei permite prorrogar
+      o inquérito por até 15 dias, uma vez. O STF admite novas prorrogações justificadas.
+    base: CPP, art. 3º-B, § 2º; STF, ADI 6.298
+  - texto: Pelo art. 28, o Ministério Público comunica o arquivamento à vítima, ao investigado e ao delegado. A
+      vítima tem 30 dias para pedir revisão. Para o STF, o pedido também é submetido ao juiz.
+    base: CPP, art. 28, caput e § 1º; STF, ADI 6.298
+- titulo: Ação penal
+  pontos:
+  - texto: 'Pública incondicionada: é a regra. O Ministério Público denuncia sem depender de ninguém. Condicionada:
+      depende de representação da vítima ou de requisição do Ministro da Justiça.'
+    base: CPP, art. 24
+  - texto: A representação não pode ser retirada depois de oferecida a denúncia. O Ministério Público não pode desistir
+      da ação penal.
+    base: CPP, arts. 25 e 42
+  - texto: 'Privada: a vítima propõe a queixa. Subsidiária da pública: a vítima pode agir se o Ministério Público
+      perder o prazo da denúncia.'
+    base: CPP, arts. 29 e 30
+  - texto: 'Decadência: 6 meses, contados do dia em que se sabe quem é o autor. Na violência doméstica e familiar
+      contra a mulher, são 12 meses.'
+    base: CPP, art. 38, caput e § 2º
+  - texto: 'Denúncia: 5 dias com réu preso e 15 dias com réu solto ou afiançado.'
+    base: CPP, art. 46
+- titulo: Competência
+  pontos:
+  - texto: A regra é o lugar onde a infração se consuma. Na tentativa, vale o lugar do último ato de execução.
+    base: CPP, art. 70
+  - texto: Se o lugar da infração é desconhecido, vale o domicílio ou a residência do réu.
+    base: CPP, art. 72
+  - texto: Crime continuado ou permanente em mais de uma jurisdição é decidido pela prevenção, isto é, pelo juiz
+      que agiu primeiro no caso.
+    base: CPP, arts. 71 e 83
+- titulo: Prisão em flagrante e audiência de custódia
+  pontos:
+  - texto: Qualquer do povo poderá prender em flagrante. Autoridades policiais e seus agentes deverão prender.
+    base: CPP, art. 301
+  - texto: Na prisão, a força só é permitida se for indispensável, por resistência ou tentativa de fuga. É proibido
+      algemar mulher grávida nos atos médicos do parto, durante o parto e no puerpério imediato.
+    base: CPP, arts. 284 e 292, parágrafo único
+  - texto: Se o perseguido passa para outro município ou comarca, o executor pode prendê-lo onde o alcançar e o
+      apresenta logo à autoridade local.
+    base: CPP, art. 290
+  - texto: Em até 24 horas da prisão, o auto vai ao juiz e o preso recebe a nota de culpa, com o motivo, o condutor
+      e as testemunhas. Sem advogado indicado, a Defensoria recebe cópia.
+    base: CPP, art. 306, §§ 1º e 2º
+  - texto: A comunicação da prisão ao juiz, ao Ministério Público e à família é imediata.
+    base: CPP, art. 306
+  - texto: Na audiência de custódia, em até 24 horas da prisão, o juiz relaxa a prisão ilegal, converte em preventiva
+      ou concede liberdade provisória.
+    base: CPP, art. 310
+  - texto: Desde 2025, a lei lista situações que recomendam a preventiva, como violência ou grave ameaça, fuga e
+      já ter sido solto em custódia anterior.
+    base: CPP, art. 310, § 5º
+- titulo: Prazos
+  pontos:
+  - texto: 'Fim do inquérito, regra geral do CPP — Preso: 10 dias; Solto: 30 dias'
+  - texto: 'Oferecimento da denúncia — Preso: 5 dias; Solto: 15 dias'
+  - texto: 'Auto de flagrante ao juiz e nota de culpa — Preso: Até 24 horas da prisão; Solto: Não se aplica'
+  - texto: 'Audiência de custódia — Preso: Até 24 horas da prisão; Solto: Não se aplica'
+  - texto: Leis especiais podem fixar outros prazos para o inquérito. Aqui está a regra do Código.
+    base: CPP, arts. 10, 46, 306 e 310
+- titulo: Espécies de flagrante
+  pontos:
+  - texto: 'Próprio — Situação: Está cometendo a infração ou acaba de cometê-la; Artigo: CPP, art. 302, I e II'
+  - texto: 'Impróprio — Situação: É perseguido, logo após, em situação que faça presumir a autoria; Artigo: CPP,
+      art. 302, III'
+  - texto: 'Presumido — Situação: É encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam
+      presumir a autoria; Artigo: CPP, art. 302, IV'
+  - texto: 'Infração permanente — Situação: Há flagrante enquanto não cessar a permanência; Artigo: CPP, art. 303'
+- titulo: O que o juiz faz na audiência de custódia
+  pontos:
+  - texto: 'Prisão ilegal — Decisão: Relaxar a prisão'
+  - texto: 'Requisitos da preventiva presentes e cautelares insuficientes — Decisão: Converter em prisão preventiva'
+  - texto: 'Prisão legal, sem necessidade da preventiva — Decisão: Conceder liberdade provisória, com ou sem fiança'
+  - texto: A decisão precisa de fundamento.
+    base: CPP, art. 310, I a III e § 6º
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 'Videoconferência. Em 2023, o STF tratou a audiência de custódia por vídeo como exceção. A Lei 15.358/2026
+      escreveu o contrário: vídeo é a regra e o presencial só cabe por força maior. Há ações no STF contra partes
+      dessa lei. Estude o texto em vigor.'
+    base: CPP, art. 310, caput e § 13
+  - texto: 6 meses x 12 meses. O prazo de queixa ou representação continua em 6 meses. Desde a Lei 15.438/2026,
+      é de 12 meses na violência doméstica e familiar contra a mulher.
+    base: CPP, art. 38, § 2º
+  - texto: 10 e 30 x 5 e 15. O primeiro par é do inquérito. O segundo é da denúncia.
+    base: CPP, arts. 10 e 46
+  - texto: Poderá x deverá. O cidadão pode prender em flagrante. A autoridade policial e seus agentes devem.
+    base: CPP, art. 301
+  - texto: Relaxar x conceder liberdade provisória. Relaxa-se a prisão ilegal. A liberdade provisória vem de prisão
+      legal que não precisa continuar.
+    base: CPP, art. 310, I e III
+  - texto: Logo após x logo depois. Logo após vai com perseguição. Logo depois vai com encontrar o suspeito com
+      objetos.
+    base: CPP, art. 302, III e IV
+flashcards:
+- id: c01
+  frente: Prazo geral do inquérito pelo CPP?
+  verso: 10 dias com indiciado preso e 30 dias com indiciado solto.
+  base: CPP, art. 10
+- id: c02
+  frente: O delegado pode arquivar o inquérito?
+  verso: Não.
+  base: CPP, art. 17
+- id: c03
+  frente: O que é notitia criminis?
+  verso: É a notícia de uma infração penal que chega à autoridade.
+  base: CPP, art. 5º, e Enciclopédia Jurídica da PUC-SP
+- id: c04
+  frente: O inquérito pode começar sem representação, se o crime depende dela?
+  verso: Não pode.
+  base: CPP, art. 5º, § 4º
+- id: c05
+  frente: Até quando a vítima pode retirar a representação?
+  verso: Pela regra do CPP, até o oferecimento da denúncia. Na Lei Maria da Penha, só perante o juiz e antes do
+    recebimento da denúncia.
+  base: CPP, art. 25; Lei 11.340, art. 16
+- id: c06
+  frente: Prazo da denúncia?
+  verso: 5 dias com réu preso e 15 dias com réu solto ou afiançado.
+  base: CPP, art. 46
+- id: c07
+  frente: Prazo de queixa ou representação na violência doméstica e familiar contra a mulher?
+  verso: 12 meses, contados do dia em que souber quem é o autor.
+  base: CPP, art. 38, § 2º
+- id: c08
+  frente: O que é ação privada subsidiária da pública?
+  verso: A vítima propõe a ação porque o Ministério Público não o fez no prazo legal.
+  base: CPP, art. 29
+- id: c09
+  frente: Qual juízo é competente, em regra?
+  verso: O do lugar em que a infração se consuma.
+  base: CPP, art. 70
+- id: c10
+  frente: E se o lugar da infração não for conhecido?
+  verso: Vale o domicílio ou a residência do réu.
+  base: CPP, art. 72
+- id: c11
+  frente: O que é a nota de culpa?
+  verso: Documento entregue ao preso em até 24 horas, com o motivo da prisão, o condutor e as testemunhas.
+  base: CPP, art. 306, § 2º
+- id: c12
+  frente: Quem deve ser avisado de imediato da prisão?
+  verso: O juiz competente, o Ministério Público e a família do preso ou pessoa que ele indicar.
+  base: CPP, art. 306
+- id: c13
+  frente: Falta de testemunha da infração impede o auto de flagrante?
+  verso: Não. Assinam com o condutor pelo menos duas pessoas que viram a apresentação do preso.
+  base: CPP, art. 304, § 2º
+- id: c14
+  frente: Quais são as três decisões da audiência de custódia?
+  verso: Relaxar a prisão, converter em preventiva ou conceder liberdade provisória.
+  base: CPP, art. 310, I a III
+- id: c15
+  frente: O que o art. 283 exige para prender sem flagrante?
+  verso: Ordem escrita e fundamentada da autoridade judiciária competente.
+  base: CPP, art. 283
+questoes:
+- id: q01
+  enunciado: 'Pela regra geral do Código de Processo Penal, o inquérito policial deverá terminar no prazo de:'
+  alternativas:
+  - 10 dias, se o indiciado estiver preso, e 30 dias, se estiver solto.
+  - 5 dias, se o indiciado estiver preso, e 15 dias, se estiver solto.
+  - 10 dias, se o indiciado estiver preso, e 60 dias, se estiver solto.
+  - 15 dias, se o indiciado estiver preso, e 30 dias, se estiver solto.
+  - 30 dias, se o indiciado estiver preso, e 90 dias, se estiver solto.
+  correta: A
+  base: CPP, arts. 10 e 46
+  explicacao: 'O par do inquérito é 10 e 30. O par 5 e 15 também existe no Código, mas é do oferecimento da denúncia
+    pelo Ministério Público. Dica: Escreva na margem: inquérito 10 e 30, denúncia 5 e 15.'
+- id: q02
+  enunciado: 'Ao fim da investigação, o delegado concluiu que não havia crime e quis encerrar o caso por conta própria.
+    De acordo com o CPP, a autoridade policial:'
+  alternativas:
+  - pode arquivar os autos, desde que o investigado esteja solto.
+  - não pode mandar arquivar os autos de inquérito.
+  - deve arquivar os autos e comunicar a decisão ao Ministério Público.
+  - pode arquivar os autos, se a vítima concordar por escrito.
+  - só pode arquivar os autos depois do prazo de 30 dias.
+  correta: B
+  base: CPP, art. 17
+  explicacao: 'O art. 17 proíbe a autoridade policial de mandar arquivar autos de inquérito, sem exceção por concordância
+    da vítima, por prazo ou por situação do investigado. Dica: Toda opção que deixa o delegado arquivar, com qualquer
+    condição, está errada.'
+- id: q03
+  enunciado: 'Em um crime de ação pública que depende de representação, um vizinho comunicou o fato à delegacia.
+    A vítima, maior e capaz, foi ouvida e não quis representar. Nessa situação, o inquérito:'
+  alternativas:
+  - poderá ser iniciado com base na comunicação do vizinho.
+  - poderá ser iniciado de ofício, porque a ação é pública.
+  - não poderá ser iniciado sem a representação.
+  - deverá ser iniciado, e a representação será exigida só na sentença.
+  - poderá ser iniciado, se o fato ocorreu em via pública.
+  correta: C
+  base: CPP, art. 5º, §§ 3º e 4º
+  explicacao: 'Quando a ação pública depende de representação, o inquérito não começa sem ela. A comunicação de
+    qualquer do povo serve para os crimes em que a autoridade pode agir sem essa condição. Dica: A palavra "condicionada",
+    ou "depende de representação", trava também o inquérito, não só a denúncia.'
+- id: q04
+  enunciado: 'Pouco depois de um furto, uma equipe encontrou um homem com os objetos levados da vítima e com a ferramenta
+    usada para abrir a porta. Ninguém o perseguia. A situação faz presumir que ele é o autor. Trata-se de:'
+  alternativas:
+  - situação sem flagrante, porque não houve perseguição.
+  - flagrante próprio, porque ele acabava de cometer a infração.
+  - flagrante impróprio, porque ele foi perseguido logo após.
+  - flagrante presumido, porque ele foi encontrado logo depois com os objetos.
+  - situação em que só cabe prisão com ordem judicial.
+  correta: D
+  base: CPP, art. 302, III e IV
+  explicacao: 'Ser encontrado, logo depois, com instrumentos ou objetos que façam presumir a autoria é a hipótese
+    do inciso IV, o flagrante presumido. A perseguição é exigida apenas no impróprio. Dica: Perseguido leva ao inciso
+    III. Encontrado com coisas leva ao inciso IV.'
+- id: q05
+  enunciado: 'Sobre a prisão de quem é encontrado em flagrante delito, o CPP estabelece que:'
+  alternativas:
+  - somente a autoridade policial poderá efetuá-la.
+  - qualquer do povo deverá efetuá-la, e as autoridades policiais poderão.
+  - ela depende de ordem escrita, quando feita por qualquer do povo.
+  - qualquer do povo e as autoridades policiais deverão efetuá-la.
+  - qualquer do povo poderá efetuá-la, e as autoridades policiais e seus agentes deverão.
+  correta: E
+  base: CPP, art. 301
+  explicacao: 'Para o cidadão é faculdade, por isso poderá. Para autoridades policiais e seus agentes é dever, por
+    isso deverão. A isca clássica inverte os dois verbos. Dica: Leia só os verbos das opções. Um deles invertido
+    já derruba a frase inteira.'
+- id: q06
+  enunciado: 'Na audiência de custódia, o juiz constatou que a prisão em flagrante foi ilegal. Pelo art. 310 do
+    CPP, a decisão adequada quanto a essa prisão é:'
+  alternativas:
+  - relaxar a prisão.
+  - converter a prisão em prisão domiciliar.
+  - manter a prisão até o fim do inquérito.
+  - conceder liberdade provisória com fiança.
+  - devolver o auto ao delegado para nova prisão.
+  correta: A
+  base: CPP, art. 310, I e III
+  explicacao: 'Prisão ilegal é relaxada. A liberdade provisória, com ou sem fiança, é para a prisão legal que não
+    precisa continuar. Dica: Ligue as palavras: ilegal com relaxar, legal e desnecessária com liberdade provisória.'
+- id: q07
+  enunciado: 'Uma mulher foi vítima, em contexto de violência doméstica e familiar, de um crime que depende de representação.
+    O fato e a descoberta do autor ocorreram em setembro de 2026. O direito de representação decai em:'
+  alternativas:
+  - 6 meses, contados do dia do crime.
+  - 12 meses, contados do dia em que ela soube quem é o autor.
+  - 6 meses, contados do dia em que ela soube quem é o autor.
+  - 12 meses, contados do registro da ocorrência.
+  - 24 meses, contados do dia em que ela soube quem é o autor.
+  correta: B
+  base: CPP, art. 38, caput e § 2º
+  explicacao: 'A Lei 15.438/2026 fixou 12 meses para a violência doméstica e familiar contra a mulher. O início
+    da contagem continua sendo o dia em que se sabe quem é o autor. Os 6 meses valem para os demais casos. Dica:
+    Confira o prazo e o começo da contagem. A banca costuma acertar um e errar o outro.'
+- id: q08
+  enunciado: 'Em uma tentativa de crime, o agente praticou os primeiros atos de execução em Pacatuba e o último
+    em Itaitinga, onde foi impedido por terceiros. Pela regra do CPP, a competência será determinada pelo lugar:'
+  alternativas:
+  - em que o réu tem domicílio.
+  - em que foi praticado o primeiro ato de execução.
+  - em que foi praticado o último ato de execução.
+  - escolhido pelo Ministério Público, entre os dois.
+  - em que a vítima reside.
+  correta: C
+  base: CPP, arts. 70 e 72
+  explicacao: 'Na tentativa não há consumação, por isso vale o lugar do último ato de execução. O domicílio do réu
+    só entra quando o lugar da infração não é conhecido. Dica: Consumou, olhe onde consumou. Não consumou, olhe
+    onde parou.'
+- id: q09
+  enunciado: 'O Ministério Público recebeu os autos do inquérito de um réu solto. Pelo art. 46 do CPP, o prazo para
+    oferecer a denúncia é de:'
+  alternativas:
+  - 30 dias.
+  - 10 dias.
+  - 5 dias.
+  - 15 dias.
+  - 3 dias.
+  correta: D
+  base: CPP, art. 46, caput e § 2º
+  explicacao: 'São 15 dias para réu solto ou afiançado e 5 dias para réu preso. Dez e 30 dias são prazos do inquérito,
+    e 3 dias é o prazo para aditar a queixa. Dica: Réu preso tem sempre o prazo menor do par.'
+- id: q10
+  enunciado: 'Terminou o prazo legal, e o Ministério Público ficou inerte: não ofereceu denúncia nem tomou outra
+    providência no inquérito sobre um crime de ação pública. Nesse caso, a vítima:'
+  alternativas:
+  - nada pode fazer, porque a ação pública é exclusiva do Ministério Público.
+  - pode pedir ao delegado que ofereça a denúncia.
+  - só pode pedir reparação de danos no juízo cível.
+  - pode exigir que o juiz inicie a ação de ofício.
+  - pode propor ação privada subsidiária da pública.
+  correta: E
+  base: CPP, art. 29; CF, art. 5º, LIX
+  explicacao: 'Se a ação pública não é intentada no prazo legal, admite-se a ação privada subsidiária. O Ministério
+    Público continua no processo e pode retomar a ação se o querelante for negligente. Dica: Inércia do Ministério
+    Público no prazo é a senha da ação subsidiária.'

@@ -1,0 +1,282 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-jx1
+origem: pacote
+nome: Matemática básica e estatística
+assunto: Conjuntos numericos e operacoes fundamentais
+tambem:
+- Fundamentos de estatistica
+rotulo: Lógica
+fonte:
+  nome: 'Toda Matéria, Conjuntos numéricos; Portal da OBMEP, Material Teórico: racionais e dízimas periódicas; Toda
+    Matéria, Operações com números inteiros e mais 8'
+  url: https://www.todamateria.com.br/conjuntos-numericos/
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A conta é simples e o enunciado é do dia a dia. O ponto se perde no sinal negativo, na hora que passa
+      da meia-noite e na mediana calculada sem pôr os números em ordem.
+- titulo: Conjuntos numéricos
+  pontos:
+  - texto: 'Naturais (N): 0, 1, 2, 3 e assim por diante. Inteiros (Z): os naturais e os negativos. Racionais (Q):
+      tudo o que se escreve como fração de inteiros, com denominador diferente de zero.'
+  - texto: 'Um conjunto está dentro do outro: todo natural é inteiro e todo inteiro é racional. O 5 é racional porque
+      é 5/1.'
+  - texto: 'Decimal exato e dízima periódica são racionais: 0,25 = 1/4 e 0,777... = 7/9. Decimal infinito sem repetição,
+      como π, é irracional.'
+  - texto: 'Fração da dízima simples: o período vai em cima e, embaixo, um 9 para cada algarismo do período. 0,1212...
+      = 12/99 = 4/33.'
+- titulo: Quatro operações
+  pontos:
+  - texto: 'Soma de inteiros: sinais iguais, some e repita o sinal: -9 - 7 = -16. Sinais diferentes, subtraia e
+      use o sinal do maior em módulo: -9 + 7 = -2.'
+  - texto: 'Vezes e dividir: sinais iguais dão mais; sinais diferentes dão menos. (-3) × (-2) = 6 e 10 ÷ (-2) =
+      -5.'
+  - texto: 'Ordem: parênteses, potência, vezes e dividir, soma e subtração. Exemplo: 48 ÷ 6 + 2 × (7 - 10) - 4 =
+      8 - 6 - 4 = -2.'
+  - texto: 'Frações: para somar, iguale os denominadores: 1/2 + 1/3 = 3/6 + 2/6 = 5/6. Para dividir, multiplique
+      pelo inverso: 3/4 ÷ 1/2 = 3/4 × 2 = 3/2.'
+  - texto: 'Divisão com resto: dividendo = divisor × quociente + resto. 432 ÷ 5 dá 86 e sobram 2.'
+- titulo: Resolver problemas
+  pontos:
+  - texto: 'Escreva o que se pede, com a unidade. Traduza: "ao todo" costuma ser soma, "restou" é subtração, "cada
+      um recebe" é divisão.'
+  - texto: 'Fração do que sobrou: calcule o resto antes de aplicar a segunda fração. 1/2 de 40 gasta 20; depois,
+      1/4 do resto são 5, não 10.'
+  - texto: 'Dois tipos de coisa: suponha que todos são do tipo menor e distribua a diferença. É o caso de carros
+      e motos.'
+- titulo: Dinheiro
+  pontos:
+  - texto: 'Cédulas do real: 2, 5, 10, 20, 50, 100 e 200 reais. Moedas da segunda família: 1, 5, 10, 25 e 50 centavos
+      e 1 real.'
+  - texto: 'Troco: valor pago menos valor da compra. Alinhe as vírgulas. 50,00 - 32,05 = 17,95.'
+  - texto: 'Menor número de peças: comece pela maior que couber. 17,95 = 10 + 5 + 2 + 0,50 + 0,25 + 0,10 + 0,10.'
+  - texto: 'O que compensa: divida o preço pela quantidade. 1,5 L por R$ 7,80 sai a R$ 5,20 o litro; 500 mL por
+      R$ 2,50 sai a R$ 5,00.'
+- titulo: Medidas e tempo
+  pontos:
+  - texto: 'Ponha tudo na mesma unidade antes da conta: 16,5 L são 16.500 mL.'
+  - texto: 'Somar horas: some horas com horas e minutos com minutos. Chegou a 60 minutos, vira 1 hora. Chegou a
+      24 horas, tire 24.'
+  - texto: 'Subtrair horas: se faltam minutos, empreste 1 hora, que vale 60 minutos. 10h15 - 8h40 = 9h75 - 8h40
+      = 1h35.'
+- titulo: Estatística básica
+  pontos:
+  - texto: 'Média: soma dividida pela quantidade. Moda: o valor que mais aparece; pode haver mais de uma.'
+  - texto: 'Mediana: o valor do meio, com os dados em ordem. Se a quantidade é par, é a média dos dois do meio.'
+  - texto: 'Amplitude: maior menos menor. Um valor muito alto puxa a média e quase não mexe na mediana.'
+- titulo: 'A mesma lista, quatro medidas: 5, 2, 8, 2, 3'
+  pontos:
+  - texto: 'Em ordem — Conta: 2, 2, 3, 5, 8; Resultado: 5 valores'
+  - texto: 'Média — Conta: 20 ÷ 5; Resultado: 4'
+  - texto: 'Mediana — Conta: valor do meio; Resultado: 3'
+  - texto: 'Moda — Conta: o que mais aparece; Resultado: 2'
+  - texto: 'Amplitude — Conta: 8 - 2; Resultado: 6'
+- titulo: Menor conjunto em que o número cabe
+  pontos:
+  - texto: '7 — Conjunto: Naturais; Por quê: Serve para contar'
+  - texto: '-4 — Conjunto: Inteiros; Por quê: É negativo e sem parte decimal'
+  - texto: '0,25 — Conjunto: Racionais; Por quê: É 1/4'
+  - texto: '0,333... — Conjunto: Racionais; Por quê: É 1/3'
+  - texto: '-6/3 — Conjunto: Inteiros; Por quê: A conta dá -2'
+  - texto: 'π — Conjunto: Irracionais; Por quê: Não vira fração de inteiros'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Mediana sem ordenar. Primeiro ponha em ordem crescente. O número do meio da lista original quase sempre
+      é a isca.
+  - texto: Metade e metade do resto. A segunda fração incide sobre o que sobrou, não sobre o total.
+  - texto: Hora não é decimal. 2h50 + 0h20 são 3h10, não 2h70.
+  - texto: Resto e quociente. "Quantos cada um recebe" é o quociente. "Quantos sobram" é o resto.
+  - texto: Dízima é racional. Infinita e com repetição vira fração. Infinita e sem repetição não vira.
+flashcards:
+- id: c01
+  frente: Todo inteiro é racional?
+  verso: 'Sim. Basta pôr denominador 1: -4 = -4/1.'
+  base: N está em Z, e Z está em Q
+- id: c02
+  frente: A dízima 0,444... é racional?
+  verso: Sim. Vale 4/9.
+  base: Período sobre 9
+- id: c03
+  frente: Quanto é -12 + 5?
+  verso: '-7.'
+  base: 'Sinais diferentes: subtrai e fica o sinal do maior em módulo'
+- id: c04
+  frente: Quanto é (-6) × (-4)?
+  verso: '24.'
+  base: Sinais iguais dão mais
+- id: c05
+  frente: Quanto é 20 - 4 × 3?
+  verso: '8.'
+  base: 'Vezes antes de menos: 20 - 12'
+- id: c06
+  frente: Quanto é 1/4 + 1/6?
+  verso: 5/12.
+  base: 3/12 + 2/12
+- id: c07
+  frente: Quanto é 2/3 de 90?
+  verso: '60.'
+  base: 90 ÷ 3 × 2
+- id: c08
+  frente: Uma divisão tem divisor 7, quociente 9 e resto 4. Qual é o dividendo?
+  verso: '67.'
+  base: 7 × 9 + 4
+- id: c09
+  frente: 'Compra de R$ 36,40 paga com R$ 50,00: qual é o troco?'
+  verso: R$ 13,60.
+  base: 50,00 - 36,40
+- id: c10
+  frente: Um plantão começa às 22h30 e dura 6 horas. A que horas acaba?
+  verso: Às 4h30.
+  base: 28h30 - 24h
+- id: c11
+  frente: De 7h50 a 11h20, quanto tempo passou?
+  verso: 3 horas e 30 minutos.
+  base: 10h80 - 7h50
+- id: c12
+  frente: Qual é a mediana de 8, 1, 6?
+  verso: '6.'
+  base: 'Em ordem: 1, 6, 8'
+- id: c13
+  frente: Qual é a mediana de 2, 3, 7, 8?
+  verso: '5.'
+  base: (3 + 7) ÷ 2
+- id: c14
+  frente: O que é moda?
+  verso: O valor que mais se repete.
+  base: Em 4, 4, 9, a moda é 4
+- id: c15
+  frente: A média de 4 notas é 6. A quinta nota é 11. Qual é a nova média?
+  verso: '7.'
+  base: (6 × 4 + 11) ÷ 5 = 35 ÷ 5
+questoes:
+- id: q01
+  enunciado: Sobre os conjuntos numéricos, assinale a alternativa INCORRETA.
+  alternativas:
+  - A divisão de dois inteiros sempre dá um número inteiro.
+  - O número -8 é inteiro e também é racional.
+  - A dízima periódica 0,555... é um número racional.
+  - Todo número natural é também um número inteiro.
+  correta: A
+  base: 3 ÷ 2 = 1,5, que é racional e não é inteiro
+  explicacao: '3 ÷ 2 = 1,5 mostra que a divisão de inteiros pode sair do conjunto dos inteiros. O resultado é racional
+    quando o divisor não é zero. A dízima 0,555... vale 5/9, por isso é racional. Dica: Para derrubar uma frase
+    com "sempre", basta um exemplo contrário.'
+- id: q02
+  enunciado: 'Uma conta bancária estava com saldo negativo de R$ 85,00. Caiu um depósito de R$ 240,00 e, depois,
+    foram debitados três boletos de R$ 62,00 cada. O saldo final da conta ficou:'
+  alternativas:
+  - positivo em R$ 31,00.
+  - negativo em R$ 31,00.
+  - positivo em R$ 93,00.
+  - positivo em R$ 139,00.
+  correta: B
+  base: -85 + 240 = 155; 3 × 62 = 186; 155 - 186 = -31
+  explicacao: 'Depois do depósito, o saldo foi a 155. Os boletos somam 186, mais do que havia. Quem desconta um
+    boleto só acha 93, e quem trata os 85 como saldo positivo acha 139. Dica: Escreva o sinal na frente de cada
+    valor antes de começar a somar.'
+- id: q03
+  enunciado: 'O tanque de uma viatura tinha 60 litros de combustível. Pela manhã foram gastos 2/5 do total. À tarde,
+    foi gasto 1/3 do que havia restado. Sobraram no tanque:'
+  alternativas:
+  - 12 litros.
+  - 16 litros.
+  - 24 litros.
+  - 36 litros.
+  correta: C
+  base: '60 × 2/5 = 24; 60 - 24 = 36; 36 ÷ 3 = 12; 36 - 12 = 24. Outro caminho: 60 × 3/5 × 2/3 = 24'
+  explicacao: 'De manhã foram 24 litros e restaram 36. À tarde foram 12, um terço de 36. Quem tira 1/3 dos 60 litros
+    iniciais chega a 16, porque não leu "do que havia restado". Dica: Sublinhe a palavra que diz sobre qual valor
+    a fração incide.'
+- id: q04
+  enunciado: Um depósito recebeu 18 caixas com 24 cones cada. Os cones foram divididos igualmente entre 5 equipes,
+    e cada uma recebeu o maior número possível. Quantos cones sobraram?
+  alternativas:
+  - '4'
+  - '3'
+  - '86'
+  - '2'
+  correta: D
+  base: 18 × 24 = 432; 432 = 5 × 86 + 2
+  explicacao: 'São 432 cones. Cada equipe recebe 86, e sobram 2. O 86 é o que cada equipe recebeu, não a sobra.
+    O 4 é o resto de uma caixa só, 24 ÷ 5. Dica: Múltiplo de 5 termina em 0 ou 5. O maior até 432 é 430, e sobram
+    2.'
+- id: q05
+  enunciado: 'Um cliente comprou 3 garrafas de água a R$ 4,75 cada e 2 lanches a R$ 8,90 cada, e pagou com uma cédula
+    de R$ 50,00. Com cédulas de 2, 5, 10 e 20 reais e moedas de 5, 10, 25 e 50 centavos e de 1 real, o menor número
+    de peças, entre cédulas e moedas, para dar o troco é:'
+  alternativas:
+  - '7'
+  - '6'
+  - '8'
+  - '9'
+  correta: A
+  base: 3 × 4,75 + 2 × 8,90 = 32,05; 50,00 - 32,05 = 17,95; 3 cédulas + 4 moedas = 7
+  explicacao: 'A compra deu R$ 32,05 e o troco, R$ 17,95. São três cédulas (10, 5 e 2) e quatro moedas (50, 25,
+    10 e 10 centavos). Quem marca 6 usou só uma moeda de 10 centavos e deu R$ 17,85. Dica: Some as peças no fim
+    e confira se dão o valor exato do troco.'
+- id: q06
+  enunciado: 'Uma ronda começou às 21h40. O percurso levou 3 horas e 35 minutos, e a equipe ainda fez uma pausa
+    de 25 minutos. O horário de término da ronda foi:'
+  alternativas:
+  - 1h15.
+  - 1h40.
+  - 0h40.
+  - 2h05.
+  correta: B
+  base: 3h35 + 0h25 = 4h; 21h40 + 4h = 25h40; 25h40 - 24h = 1h40
+  explicacao: 'Percurso e pausa somam 4 horas exatas. De 21h40, quatro horas levam a 25h40, ou seja, 1h40 do dia
+    seguinte. Quem esquece a pausa marca 1h15. Dica: Junte primeiro os tempos que se completam. 35 e 25 fecham uma
+    hora.'
+- id: q07
+  enunciado: Um garrafão com 20 litros de água já perdeu 3,5 litros. Com o que restou, quantos copos de 300 mL podem
+    ser enchidos por completo?
+  alternativas:
+  - '165'
+  - '66'
+  - '55'
+  - '5'
+  correta: C
+  base: 20 - 3,5 = 16,5 L = 16.500 mL; 16.500 ÷ 300 = 55
+  explicacao: 'Restam 16,5 litros, que são 16.500 mL. Dividindo por 300, dá 55. O 66 aparece para quem usa os 20
+    litros, sem descontar o que saiu. Dica: Confira pela volta: 55 × 300 = 16.500 mL.'
+- id: q08
+  enunciado: 'Em um estacionamento há 36 veículos, entre carros e motos, somando 114 rodas. Considerando 4 rodas
+    por carro e 2 por moto, o número de motos é:'
+  alternativas:
+  - '12'
+  - '21'
+  - '18'
+  - '15'
+  correta: D
+  base: '36 × 2 = 72; 114 - 72 = 42; 42 ÷ 2 = 21 carros; 36 - 21 = 15 motos. Prova: 21 × 4 + 15 × 2 = 114'
+  explicacao: 'Se todos fossem motos, haveria 72 rodas. As 42 que faltam vêm dos carros, 2 a mais em cada: 21 carros.
+    Restam 15 motos. O 21 é o número de carros, a isca da questão. Dica: Releia a pergunta no fim: carros ou motos?'
+- id: q09
+  enunciado: 'O número de atendimentos de um posto em oito dias foi: 7, 3, 9, 3, 12, 5, 8 e 4. A mediana desses
+    valores é:'
+  alternativas:
+  - '6'
+  - '3'
+  - '9'
+  - 7,5
+  correta: A
+  base: (5 + 7) ÷ 2 = 6
+  explicacao: 'Em ordem: 3, 3, 4, 5, 7, 8, 9, 12. Os dois do meio são 5 e 7, e a média deles é 6. Sem ordenar, os
+    do meio seriam 3 e 12, e a conta daria 7,5. O 3 é a moda e o 9 é a amplitude. Dica: Oito valores: a mediana
+    fica entre o quarto e o quinto da lista em ordem.'
+- id: q10
+  enunciado: 'Em cinco dias, um agente registrou estas quantidades de ocorrências: segunda, 4; terça, 6; quarta,
+    6; quinta, 2; sexta, 12. Sobre esses dados, assinale a alternativa INCORRETA.'
+  alternativas:
+  - A média diária é 6.
+  - A amplitude é 8.
+  - A mediana é 6.
+  - A moda é 6.
+  correta: B
+  base: '30 ÷ 5 = 6; em ordem 2, 4, 6, 6, 12: mediana 6 e moda 6; amplitude 12 - 2 = 10'
+  explicacao: 'A amplitude é o maior menos o menor: 12 - 2 = 10. O 8 sai de 12 - 4, sexta menos segunda, que não
+    é a regra. Média, mediana e moda dão 6. Dica: Amplitude não olha a ordem dos dias, só o maior e o menor valor.'

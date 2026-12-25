@@ -1,0 +1,289 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in4
+origem: pacote
+nome: Excel e Calc
+assunto: 'LibreOffice: Writer, Calc e Impress'
+tambem:
+- 'Aplicativos de escritorio: Microsoft Office e Google Workspace'
+rotulo: Informática
+fonte:
+  nome: Microsoft, tarefas básicas no Excel; Microsoft, operadores e precedência; Microsoft, tipos de referência
+    e mais 16
+  url: https://support.microsoft.com/pt-br/excel/basic-tasks-in-excel
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: Treine com planilha pequena e uma fórmula por vez. O erro costuma vir do cifrão, do dois-pontos trocado
+      por ponto e vírgula e da célula vazia.
+- titulo: Estrutura
+  pontos:
+  - texto: Pasta de trabalho é o arquivo do Excel. Planilha é cada aba dentro dele. Célula é o encontro da coluna
+      com a linha, como B3.
+  - texto: Toda fórmula começa com o sinal de igual. Texto dentro de fórmula vai entre aspas.
+  - texto: 'Para usar célula de outra planilha, o Excel escreve o nome da aba, o ponto de exclamação e a célula:
+      =Planilha2!B2. No Calc, no lugar da exclamação vai um ponto: =Planilha2.B2.'
+- titulo: Operadores
+  pontos:
+  - texto: 'Contas: + soma, - subtrai, * multiplica, / divide, ^ eleva à potência e % é porcentagem.'
+  - texto: 'Comparações: =, >, <, >=, <= e <>, que quer dizer diferente. O resultado é VERDADEIRO ou FALSO.'
+  - texto: 'Ordem: porcentagem, potência, multiplicação e divisão, soma e subtração. Os parênteses vêm antes. Empate
+      se resolve da esquerda para a direita.'
+  - texto: O sinal & junta textos.
+- titulo: Referências
+  pontos:
+  - texto: 'Relativa (A1): muda quando a fórmula é copiada. Absoluta ($A$1): não muda.'
+  - texto: 'Mista: $A1 trava a coluna. A$1 trava a linha. O cifrão protege o que vem logo depois dele.'
+  - texto: F4 alterna entre os tipos de referência durante a edição da fórmula, no Excel e no Calc.
+- titulo: Funções básicas
+  pontos:
+  - texto: SOMA, MÉDIA, MÁXIMO e MÍNIMO trabalham com os números do intervalo e ignoram texto e célula vazia. O
+      zero entra na conta.
+  - texto: CONT.NÚM conta só células com número. CONT.VALORES conta as que não estão vazias. CONTAR.VAZIO conta
+      as vazias.
+  - texto: 'CONT.SE conta as que atendem a um critério: =CONT.SE(B2:B9;">=7").'
+  - texto: 'SE escolhe entre dois resultados: =SE(teste;valor se verdadeiro;valor se falso).'
+- titulo: Organizar, destacar e imprimir
+  pontos:
+  - texto: Classificar muda a ordem das linhas. Filtrar esconde as linhas que não atendem ao critério, sem apagar.
+  - texto: Formatação condicional muda a aparência da célula conforme uma regra. O valor continua o mesmo.
+  - texto: 'Gráficos: colunas comparam categorias, linhas mostram a evolução no tempo e pizza mostra a parte de
+      cada item no total.'
+  - texto: 'Área de impressão: guia Layout da Página, Área de Impressão, Definir. Só o trecho escolhido vai para
+      o papel.'
+- titulo: Funções com um mesmo exemplo
+  pontos:
+  - texto: '=SOMA(A1:A5) — O que faz: Soma os números; Resultado: 18'
+  - texto: '=MÉDIA(A1:A5) — O que faz: Soma e divide pela quantidade de números; Resultado: 6'
+  - texto: '=MÁXIMO(A1:A5) — O que faz: Maior número; Resultado: 10'
+  - texto: '=MÍNIMO(A1:A5) — O que faz: Menor número; Resultado: 0'
+  - texto: '=CONT.NÚM(A1:A5) — O que faz: Conta as células com número; Resultado: 3'
+  - texto: '=CONT.VALORES(A1:A5) — O que faz: Conta as células não vazias; Resultado: 4'
+  - texto: '=CONT.SE(A1:A5;">5") — O que faz: Conta os números maiores que 5; Resultado: 2'
+  - texto: '=CONTAR.VAZIO(A1:A5) — O que faz: Conta as células vazias; Resultado: 1'
+  - texto: 'Dados: A1 = 10, A2 = 8, A3 = vazia, A4 = 0 e A5 = "falta".'
+- titulo: Copiar a fórmula 2 linhas para baixo e 2 colunas para a direita
+  pontos:
+  - texto: 'A1 — Vira: C3; Tipo: Relativa'
+  - texto: '$A$1 — Vira: $A$1; Tipo: Absoluta'
+  - texto: 'A$1 — Vira: C$1; Tipo: Mista, linha travada'
+  - texto: '$A1 — Vira: $A3; Tipo: Mista, coluna travada'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Dois-pontos e ponto e vírgula. A1:A4 pega de A1 até A4. A1;A4 pega só A1 e A4.
+  - texto: CONT.NÚM e CONT.VALORES. A primeira só vê números. A segunda vê tudo que não está vazio.
+  - texto: Vazia e zero na média. Célula vazia fica fora. Zero entra e puxa a média para baixo.
+  - texto: '> e >=. O sinal de igual inclui o valor do limite.'
+  - texto: Filtrar e classificar. Filtrar esconde linhas. Classificar só troca a ordem.
+  - texto: Pasta de trabalho e planilha. A pasta é o arquivo. A planilha é a aba.
+flashcards:
+- id: c01
+  frente: Com que sinal começa uma fórmula?
+  verso: Com o sinal de igual.
+  base: =A1+B1
+- id: c02
+  frente: O que A1:A5 significa?
+  verso: O intervalo de A1 até A5, com 5 células.
+  base: 'Dois-pontos: até.'
+- id: c03
+  frente: O que A1;A5 significa em =SOMA(A1;A5)?
+  verso: Só as células A1 e A5.
+  base: 'Ponto e vírgula: e.'
+- id: c04
+  frente: O que o cifrão faz em $B$2?
+  verso: Trava a coluna e a linha na cópia da fórmula.
+  base: Referência absoluta.
+- id: c05
+  frente: Em B$2, o que fica travado?
+  verso: A linha 2.
+  base: O cifrão protege o que vem depois dele.
+- id: c06
+  frente: Que tecla alterna A1, $A$1, A$1 e $A1?
+  verso: F4
+  base: Funciona no Excel e no Calc.
+- id: c07
+  frente: MÉDIA conta a célula vazia?
+  verso: Não. Conta o zero, mas ignora vazia e texto.
+  base: Soma dos números ÷ quantidade de números.
+- id: c08
+  frente: Qual função conta só números?
+  verso: CONT.NÚM
+  base: CONT.VALORES conta tudo que não está vazio.
+- id: c09
+  frente: Como contar notas maiores ou iguais a 6 em B2:B20?
+  verso: =CONT.SE(B2:B20;">=6")
+  base: Critério com sinal vai entre aspas.
+- id: c10
+  frente: Quantas partes tem a função SE?
+  verso: 'Três: teste, valor se verdadeiro e valor se falso.'
+  base: =SE(A1>10;"Sim";"Não")
+- id: c11
+  frente: Quanto dá =2+3*4?
+  verso: '14'
+  base: 'Multiplicação antes da soma: 2 + 12.'
+- id: c12
+  frente: O filtro apaga as linhas?
+  verso: Não. Só esconde. Ao limpar o filtro, elas voltam.
+  base: Dados, Filtro.
+- id: c13
+  frente: A formatação condicional muda o valor da célula?
+  verso: Não. Muda só a aparência.
+  base: Cor, barra ou ícone conforme a regra.
+- id: c14
+  frente: Que gráfico mostra a evolução mês a mês?
+  verso: Linhas.
+  base: Pizza mostra partes de um total.
+- id: c15
+  frente: Qual atalho insere a data atual no Excel?
+  verso: Ctrl+; (ponto e vírgula)
+  base: Lista oficial de atalhos do Excel.
+- id: d01
+  frente: 'Excel em português: qual atalho salva a pasta de trabalho?'
+  verso: Ctrl+B. Não confunda com negrito.
+  base: Suporte Microsoft, atalhos do Excel
+- id: d02
+  frente: 'Fórmula com $A1, copiada 2 linhas abaixo e 2 colunas à direita: como fica?'
+  verso: '$A3. A coluna está travada e a linha muda: é referência mista.'
+  base: Suporte Microsoft, referências
+- id: d03
+  frente: O que faz a função CONT.SE?
+  verso: Conta as células que atendem a um critério.
+  base: Suporte Microsoft, contar células
+- id: d04
+  frente: Quantas linhas e colunas tem uma planilha do Excel?
+  verso: 1.048.576 linhas e 16.384 colunas.
+  base: Suporte Microsoft, limites do Excel
+questoes:
+- id: q01
+  enunciado: 'Em uma planilha do Excel, a célula E2 contém a fórmula =C2*$F$1. Ao copiar E2 e colar em E5, a fórmula
+    em E5 será:'
+  alternativas:
+  - =C5*$F$1
+  - =C2*$F$1
+  - =C5*$F$4
+  - =F2*$F$1
+  - =C5*F4
+  correta: A
+  base: 'De E2 para E5: 3 linhas a mais. C2 vira C5; $F$1 fica igual.'
+  explicacao: 'A cópia desceu 3 linhas. A parte relativa C2 vira C5, e a parte com dois cifrões não muda. Quem escreve
+    $F$4 moveu o que estava travado. Dica: Conte quantas linhas a fórmula andou e mexa só no que não tem cifrão.'
+- id: q02
+  enunciado: 'No Excel, A1 = 10, A2 = 20, A3 = 30 e A4 = 40. O resultado de =SOMA(A1;A4) é:'
+  alternativas:
+  - '100.'
+  - '50.'
+  - '70.'
+  - '90.'
+  - '400.'
+  correta: B
+  base: 10 + 40 = 50
+  explicacao: 'O ponto e vírgula separa células: soma só A1 e A4, que dá 50. O valor 100 seria de =SOMA(A1:A4),
+    com dois-pontos. Dica: Olhe o sinal entre as células antes de olhar os números.'
+- id: q03
+  enunciado: 'As células B2 a B7 contêm, nesta ordem, 4, 7, 6, 9, 6 e 3. O resultado da fórmula =CONT.SE(B2:B7;">=6")
+    é:'
+  alternativas:
+  - '2.'
+  - '28.'
+  - '4.'
+  - '3.'
+  - '6.'
+  correta: C
+  base: '7, 6, 9 e 6 são maiores ou iguais a 6: 4 células'
+  explicacao: 'Atendem ao critério 7, 6, 9 e 6, ou seja, 4 células. O 2 sai para quem esquece o sinal de igual,
+    e o 28 sai para quem soma em vez de contar. Dica: CONT quer dizer contar. O resultado é quantidade, não soma.'
+- id: q04
+  enunciado: 'No intervalo C1:C6 estão, nesta ordem: 7, célula vazia, o texto "falta", 5, 0 e 9. As fórmulas =CONT.NÚM(C1:C6)
+    e =CONT.VALORES(C1:C6) retornam, respectivamente:'
+  alternativas:
+  - 3 e 5.
+  - 5 e 4.
+  - 4 e 6.
+  - 4 e 5.
+  - 3 e 4.
+  correta: D
+  base: 'Números: 7, 5, 0, 9 = 4. Não vazias: 7, "falta", 5, 0, 9 = 5'
+  explicacao: 'Há 4 números: 7, 5, 0 e 9. As células não vazias são 5, porque o texto entra. O zero é número e conta
+    nas duas funções. Dica: O zero é a isca. Zero é valor, célula vazia não é.'
+- id: q05
+  enunciado: 'No Excel, D1 = 8, D2 está vazia, D3 = 0, D4 = 4 e D5 = 12. O resultado de =MÉDIA(D1:D5) é:'
+  alternativas:
+  - 4,8.
+  - '8.'
+  - '12.'
+  - '24.'
+  - '6.'
+  correta: E
+  base: (8 + 0 + 4 + 12) ÷ 4 = 6
+  explicacao: 'A soma é 24 e há 4 números, contando o zero: 24 ÷ 4 = 6. O 4,8 divide por 5, como se a vazia contasse.
+    O 8 divide por 3, como se o zero não contasse. Dica: Conte primeiro quantas células têm número. Esse é o divisor.'
+- id: q06
+  enunciado: 'Um candidato tem B2 = 4 e C2 = 6. A célula D2 contém =SE(SOMA(B2:C2)>=10;"Apto";"Inapto"). O conteúdo
+    exibido em D2 será:'
+  alternativas:
+  - Apto
+  - VERDADEIRO
+  - Inapto
+  - '10'
+  - FALSO
+  correta: A
+  base: 4 + 6 = 10; 10 >= 10 é verdadeiro; retorna "Apto"
+  explicacao: 'A soma é 10, e 10 é maior ou igual a 10. O teste é verdadeiro e a função mostra o segundo argumento.
+    A palavra VERDADEIRO só apareceria se a fórmula fosse apenas o teste. Dica: Quando a conta cai em cima do limite,
+    o que decide é o sinal de igual.'
+- id: q07
+  enunciado: 'No Excel, A1 = 2, B1 = 3 e C1 = 4. O resultado da fórmula =A1+B1*C1^2 é:'
+  alternativas:
+  - '80.'
+  - '50.'
+  - '400.'
+  - '26.'
+  - '146.'
+  correta: B
+  base: 4² = 16; 3 x 16 = 48; 2 + 48 = 50
+  explicacao: 'Primeiro a potência: 4 ao quadrado é 16. Depois a multiplicação: 3 x 16 = 48. Por fim a soma: 2 +
+    48 = 50. O 80 vem de somar antes, sem haver parênteses. Dica: Potência, depois vezes e dividir, depois mais
+    e menos.'
+- id: q08
+  enunciado: 'Uma planilha tem 500 multas de vários bairros. O usuário quer ver na tela somente as linhas do bairro
+    Centro, sem apagar as outras. O recurso indicado é:'
+  alternativas:
+  - Formatação condicional.
+  - Classificação.
+  - Filtro.
+  - Área de impressão.
+  - AutoSoma.
+  correta: C
+  base: Filtrar oculta linhas. Classificar ordena.
+  explicacao: 'O filtro esconde o que não atende ao critério e devolve tudo quando é limpo. A classificação só muda
+    a ordem, e a formatação condicional só destaca. Dica: "Somente" e "sem apagar" juntos descrevem o filtro.'
+- id: q09
+  enunciado: 'Para mostrar a participação percentual de cada tipo de infração no total registrado em um único mês,
+    o gráfico mais adequado, entre os abaixo, é o de:'
+  alternativas:
+  - linhas.
+  - dispersão.
+  - radar.
+  - pizza.
+  - ações.
+  correta: D
+  base: 'Pizza: partes de um todo. Linhas: tendência no tempo.'
+  explicacao: 'A pizza mostra a parte de cada item no total, com uma única série de dados. O de linhas serve para
+    a evolução ao longo do tempo. Dica: Procure no enunciado: "do total" pede pizza e "ao longo dos meses" pede
+    linhas.'
+- id: q10
+  enunciado: 'Durante a edição de uma fórmula no Excel ou no LibreOffice Calc, com o cursor em uma referência como
+    A1, a tecla que alterna entre referência relativa, absoluta e mista é:'
+  alternativas:
+  - F2.
+  - F9.
+  - F5.
+  - F7.
+  - F4.
+  correta: E
+  base: 'F4: A1, $A$1, A$1, $A1'
+  explicacao: 'F4 passa por $A$1, A$1, $A1 e volta a A1. No Excel, F2 só coloca a célula em edição, e F9 recalcula
+    as planilhas. Dica: Lembre dos 4 formatos possíveis: são quatro, e a tecla é F4.'

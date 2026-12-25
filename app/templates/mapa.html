@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% block titulo %}Mapa das provas · Tutory-Flow{% endblock %}
+{% block largura %}max-w-3xl{% endblock %}
+
+{# Tela de leitura: uma coluna, na largura de texto. Os dados vem de
+   app/dados/mapa_das_provas.yaml (scripts/importar_mapa.py). #}
+
+{% macro selo_prova(nome) %}
+<span class="shrink-0 rounded-full border border-slate-700 px-2 py-0.5 text-[11px] font-semibold
+             {{ 'text-violet-400' if nome == 'Jaguaribe' else 'text-sky-400' }}">{{ nome }}</span>
+{% endmacro %}
+
+{# Frase guardada em trechos ({texto, destaque}): o destaque e montado aqui,
+   com o texto escapado. Nada do arquivo e impresso como HTML. #}
+{% macro frase(trechos, classe) -%}
+{%- for t in trechos -%}
+{%- if t.destaque -%}<strong class="{{ classe }}">{{ t.texto }}</strong>{%- else -%}{{ t.texto }}{%- endif -%}
+{%- endfor -%}
+{%- endmacro %}
+
+{% block conteudo %}
+<div class="mb-4">
+  <h1 class="text-xl font-semibold leading-snug">Mapa das provas</h1>
+  <p class="text-sm text-slate-400">Datas dos editais, o mínimo de cada prova e as pegadinhas de cada banca.</p>
+</div>
+
+<nav class="mb-5 flex flex-wrap gap-2 text-sm" aria-label="Seções do mapa">
+  {% for alvo, rotulo in [('datas', 'Datas'), ('provas', 'Mínimos'), ('bancas', 'Bancas'), ('trocas', 'Seis trocas'), ('checklists', 'Checklists')] %}
+  <a href="#{{ alvo }}" class="inline-flex min-h-10 items-center rounded-xl border border-slate-700 px-3 font-semibold text-slate-200 hover:text-sky-400">{{ rotulo }}</a>
+  {% endfor %}
+</nav>
+
+{# ---------- linha do tempo ---------- #}
+<section id="datas" class="scroll-mt-24">
+  <h2 class="mb-1 font-semibold">Datas dos editais</h2>
+  <p class="mb-3 text-xs text-slate-500">Hoje é {{ hoje.strftime('%d/%m/%Y') }}. Edital muda: confira a data no site da banca antes de se programar.</p>
+  <div class="space-y-4">
+    {% for grupo in grupos %}
+    <div>
+      <h3 class="mb-2 text-[11px] font-bold uppercase tracking-widest text-slate-500">{{ grupo.grupo }}</h3>
+      <ol class="space-y-2">
+        {% for item in grupo.itens %}
+        <li class="rounded-2xl border p-3
+                   {{ 'data-proxima border-sky-500 bg-sky-500/10' if item.proximo else 'border-slate-800 bg-slate-900/60' }}
+                   {{ 'data-passada' if item.passou }}">
+          <div class="flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span class="text-sm font-bold tabular-nums {{ 'text-slate-500' if item.passou else 'text-slate-100' }}">{{ item.quando }}</span>
+            {{ selo_prova(item.prova) }}
+            {% if item.proximo %}<span class="rounded-full bg-sky-600 px-2 py-0.5 text-[11px] font-bold text-white">Próximo</span>{% endif %}
+            <span class="ml-auto text-xs {{ 'text-slate-500' if item.passou else ('font-semibold text-sky-400' if item.proximo or item.em_curso else 'text-slate-400') }}">{{ item.falta }}</span>
+          </div>
+          <p class="mt-1 font-medium leading-snug {{ 'text-slate-500 line-through' if item.passou }}">{{ item.titulo }}</p>
+          {% if item.detalhe %}<p class="mt-0.5 text-sm leading-relaxed {{ 'text-slate-500' if item.passou else 'text-slate-400' }}">{{ item.detalhe }}</p>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------- o minimo de cada prova ---------- #}
+<section id="provas" class="mt-8 scroll-mt-24">
+  <h2 class="mb-1 font-semibold">O mínimo de cada prova</h2>
+  <p class="mb-3 text-xs text-slate-500">Ficar abaixo do mínimo em uma matéria elimina, mesmo com o total alto.</p>
+  <div class="space-y-3">
+    {% for prova in provas %}
+    <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+      <div class="flex flex-wrap items-center gap-2">
+        <h3 class="font-semibold leading-snug">{{ prova.nome }}</h3>
+        <span class="rounded-full bg-sky-500/15 px-2 py-0.5 text-[11px] font-semibold text-sky-400">{{ prova.banca }}</span>
+      </div>
+      <dl class="mt-3 grid grid-cols-2 gap-2 text-center sm:grid-cols-4">
+        {% for rotulo, valor in [
+          ('Questões', prova.questoes),
+          ('Alternativas', prova.alternativas ~ ' (A a ' ~ 'ABCDE'[prova.alternativas - 1] ~ ')'),
+          ('Duração', prova.duracao_minutos | hm),
+          ('Mínimo total', prova.minimo_total_br ~ ' de ' ~ prova.total_de_pontos_br ~ ' pontos')] %}
+        <div class="rounded-xl border border-slate-800 p-2">
+          <dt class="text-[10px] font-bold uppercase tracking-widest text-slate-500">{{ rotulo }}</dt>
+          <dd class="mt-0.5 text-sm font-semibold">{{ valor }}</dd>
+        </div>
+        {% endfor %}
+      </dl>
+      <table class="mt-3 w-full text-left text-sm">
+        <thead class="text-[10px] uppercase tracking-widest text-slate-500">
+          <tr>
+            <th scope="col" class="py-1.5 pr-2 font-bold">Matéria</th>
+            <th scope="col" class="px-1 py-1.5 text-right font-bold">Questões</th>
+            <th scope="col" class="px-1 py-1.5 text-right font-bold">Pontos</th>
+            <th scope="col" class="py-1.5 pl-1 text-right font-bold">Mínimo</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in prova.regra %}
+          <tr class="border-t border-slate-800">
+            <th scope="row" class="py-2 pr-2 font-medium leading-snug">{{ r.materia }}</th>
+            <td class="px-1 py-2 text-right tabular-nums text-slate-300">{{ r.questoes }}</td>
+            <td class="px-1 py-2 text-right tabular-nums text-slate-300">{{ r.pontos }}<span class="block text-[11px] text-slate-500">{{ r.pontos_cada_br }} cada</span></td>
+            <td class="py-2 pl-1 text-right font-semibold tabular-nums text-amber-400">{{ r.minimo_de_acertos }} {{ 'acerto' if r.minimo_de_acertos == 1 else 'acertos' }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+      {% if prova.observacao %}
+      <p class="mt-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm leading-relaxed text-slate-200">
+        <span class="font-semibold text-amber-400">Observação:</span> {{ prova.observacao }}
+      </p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------- como cada banca cobra ---------- #}
+<section id="bancas" class="mt-8 scroll-mt-24">
+  <h2 class="mb-1 font-semibold">Como cada banca cobra</h2>
+  <p class="mb-3 text-xs text-slate-500">{{ bancas.aviso }}</p>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+    {% for nome, pontos in [('IDIB', bancas.idib), ('Consulpam', bancas.consulpam)] %}
+    <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+      <h3 class="font-semibold">{{ nome }}</h3>
+      <p class="text-xs text-slate-500">{{ 'Itaitinga' if nome == 'IDIB' else 'Jaguaribe' }}</p>
+      <ul class="mt-3 space-y-2.5">
+        {% for ponto in pontos %}
+        <li class="flex gap-2.5 text-sm leading-relaxed">
+          <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-sky-400" aria-hidden="true"></span>
+          <span class="min-w-0">{{ ponto }}</span>
+        </li>
+        {% endfor %}
+      </ul>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+{# ---------- as seis trocas ---------- #}
+<section id="trocas" class="mt-8 scroll-mt-24">
+  <h2 class="mb-1 font-semibold">As seis trocas</h2>
+  <p class="mb-3 text-xs text-slate-500">A alternativa errada quase sempre é a lei com uma palavra trocada. São seis jeitos de trocar.</p>
+  {% if bancas.seis_trocas | rejectattr('exemplo_conferido') | list %}
+  <p class="mb-3 rounded-xl border border-amber-500/40 bg-amber-500/10 p-3 text-sm leading-relaxed text-slate-200">
+    <span class="font-semibold text-amber-400">&#9888; Atenção:</span>
+    as frases de exemplo abaixo ainda não foram conferidas com o texto da lei. Servem para mostrar o tipo de troca; antes de decorar um número ou prazo, confira na fonte citada.
+  </p>
+  {% endif %}
+  <ol class="space-y-3">
+    {% for troca in bancas.seis_trocas %}
+    <li class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+      <h3 class="flex items-center gap-2 font-semibold leading-snug">
+        <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-sky-600 text-xs font-bold text-white">{{ loop.index }}</span>
+        {{ troca.nome }}
+      </h3>
+      <p class="mt-1 text-sm text-slate-400">{{ troca.o_que_a_banca_faz }}</p>
+      <div class="mt-3 space-y-2 text-[15px] leading-relaxed">
+        <p class="rounded-xl border border-rose-500/50 bg-rose-500/10 p-3">
+          <span class="block text-[11px] font-bold uppercase tracking-widest text-rose-400">Como a banca escreve</span>
+          {{ frase(troca.frase_com_erro, 'rounded bg-rose-500/20 px-1 font-bold text-rose-400') }}
+        </p>
+        <p class="rounded-xl border border-emerald-500/50 bg-emerald-500/10 p-3">
+          <span class="block text-[11px] font-bold uppercase tracking-widest text-emerald-400">O certo</span>
+          {{ frase(troca.correcao, 'font-bold text-emerald-400') }}
+        </p>
+      </div>
+      <p class="mt-2 text-xs text-slate-400">
+        <span class="font-semibold text-slate-300">Fonte:</span> {{ troca.fonte }}
+        {% if not troca.exemplo_conferido %}&middot; <span class="text-amber-400">exemplo não conferido</span>{% endif %}
+      </p>
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+
+{# ---------- checklists ---------- #}
+<section id="checklists" class="mt-8 scroll-mt-24">
+  <h2 class="mb-3 font-semibold">Checklists</h2>
+  <div class="grid grid-cols-1 gap-3 sm:grid-cols-2">
+    {% for titulo, itens in [('Em cada questão', bancas.em_cada_questao), ('Na prova inteira', bancas.na_prova_inteira)] %}
+    <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
+      <h3 class="font-semibold">{{ titulo }}</h3>
+      <ol class="mt-3 space-y-2.5">
+        {% for item in itens %}
+        <li class="flex gap-2.5 text-sm leading-relaxed">
+          <span class="flex h-5 w-5 shrink-0 items-center justify-center rounded-full border border-slate-700 text-[11px] font-bold text-slate-400" aria-hidden="true">{{ loop.index }}</span>
+          <span class="min-w-0">{{ item }}</span>
+        </li>
+        {% endfor %}
+      </ol>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

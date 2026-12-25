@@ -1,0 +1,262 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-pt5
+origem: pacote
+nome: Pronomes e colocação
+assunto: Colocacao pronominal
+rotulo: Português
+fonte:
+  nome: STJ, Manual de Padronização de Textos, 2ª edição (colocação pronominal); TSE, Manual de Revisão e Padronização
+    de Publicações, 2ª edição; Assembleia Legislativa de Goiás, Manual de Redação e mais 4
+  url: https://scon.stj.jus.br/docs_intranet/comunicacao/interna/Manual_atualizado.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca pede o lugar do pronome (antes, no meio ou depois do verbo) e a escolha entre eu e mim, o e
+      lhe, cujo e que. O erro clássico é aceitar o jeito da fala: "me avisaram" no começo da frase.'
+- titulo: Onde fica o pronome átono
+  pontos:
+  - texto: 'São átonos: me, te, se, nos, vos, o, a, os, as, lhe, lhes. Eles podem ficar em três lugares do verbo.'
+  - texto: 'Próclise: antes do verbo. Não me avisaram. Ênclise: depois do verbo, com hífen. Avisaram-me.'
+  - texto: 'Mesóclise: no meio do verbo, só com futuro. Avisar-me-ão, avisar-me-iam.'
+- titulo: O que puxa o pronome para antes
+  pontos:
+  - texto: 'Palavra negativa: não, nunca, jamais, ninguém, nada. Ninguém me avisou.'
+  - texto: 'Advérbio sem vírgula: já, sempre, talvez, ontem. Já me avisaram. Se houver vírgula depois dele, o pronome
+      vai para depois: Hoje, avisaram-me.'
+  - texto: 'Conjunção subordinativa: quando, se, porque, embora, que. Quando me avisaram, saí.'
+  - texto: 'Pronome relativo ou indefinido: que, quem, cujo, alguém, tudo. O documento que me entregaram.'
+  - texto: 'Pergunta com palavra interrogativa, exclamação e desejo: Quem te contou? Deus o acompanhe!'
+- titulo: Proibido na norma-padrão
+  pontos:
+  - texto: 'Começar a frase com pronome átono. Escreva: Avisaram-me.'
+  - texto: 'Pôr o pronome depois do particípio. Escreva: tinham-me avisado ou, com palavra negativa, "não me tinham
+      avisado".'
+  - texto: 'Pôr o pronome depois de verbo no futuro. Escreva: divulgar-se-á, ou não se divulgará.'
+- titulo: Formas o, lo, no e lhe
+  pontos:
+  - texto: O, a, os, as trocam o complemento sem preposição. Lhe, lhes trocam "a ele", "a ela", "a você".
+  - texto: 'Depois de r, s, z, a letra cai e o pronome vira lo, la: vistoriar mais os vira vistoriá-los.'
+  - texto: 'Depois de som nasal, vira no, na: impediram-no, põe-na.'
+- titulo: Eu ou mim, e os demonstrativos
+  pontos:
+  - texto: 'Eu quando faz a ação do verbo: é para eu assinar. Mim depois de preposição, sem verbo para ele: é para
+      mim, entre mim e você.'
+  - texto: Este aponta o que está perto de quem fala, o tempo atual ou o que ainda vai ser dito. Esse, o que está
+      perto de quem ouve ou o que já foi dito. Aquele, o que está longe.
+- titulo: Pronomes relativos
+  pontos:
+  - texto: 'Cujo indica posse, concorda com a coisa possuída e nunca vem com artigo: o motorista cuja licença venceu.'
+  - texto: 'Onde só para lugar: a rua onde moro. Para lei, reunião ou época, use em que ou na qual.'
+  - texto: 'Aonde é onde com movimento: aonde ele vai? Quem só para pessoa e com preposição: o agente a quem falei.'
+- titulo: Decisão em três passos
+  pontos:
+  - texto: 'Há palavra que atrai? — Se sim: Antes do verbo; Exemplo: Não me avisaram'
+  - texto: 'O verbo está no futuro, sem palavra que atrai? — Se sim: No meio do verbo; Exemplo: Avisar-me-ão'
+  - texto: 'Começa a frase ou é ordem afirmativa? — Se sim: Depois do verbo; Exemplo: Avise-me'
+  - texto: 'No meio da frase, sem palavra que atrai, o futuro também aceita o pronome antes: os colegas me avisarão.'
+- titulo: O, lo, no ou lhe
+  pontos:
+  - texto: 'Encontrou o motorista — Com pronome: Encontrou-o'
+  - texto: 'Entregou ao motorista o aviso — Com pronome: Entregou-lhe o aviso'
+  - texto: 'Vai vistoriar os veículos — Com pronome: Vai vistoriá-los'
+  - texto: 'Multaram o condutor — Com pronome: Multaram-no'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Advérbio com e sem vírgula. Hoje me avisaram. Hoje, avisaram-me.
+  - texto: Para eu e para mim. Tem verbo que ele faz? Eu. Não tem? Mim.
+  - texto: Cuja a. Nunca existe artigo depois de cujo.
+  - texto: 'O e lhe. Encontrar alguém: encontrou-o. Entregar a alguém: entregou-lhe.'
+  - texto: Onde para tudo. "A lei onde" está errado; "a lei em que" está certo.
+flashcards:
+- id: c01
+  frente: '"Me avisaram ontem" está na norma-padrão?'
+  verso: 'Não. A frase não começa com pronome átono: avisaram-me ontem.'
+  base: Ênclise no início
+- id: c02
+  frente: 'Qual a forma certa: não avisaram-me ou não me avisaram?'
+  verso: Não me avisaram. Palavra negativa atrai o pronome.
+  base: Próclise
+- id: c03
+  frente: Quando se usa mesóclise?
+  verso: 'Com verbo no futuro e sem palavra que atraia: dir-lhe-ei.'
+  base: Mesóclise
+- id: c04
+  frente: O pronome pode vir depois do particípio?
+  verso: Nunca. Tinham-me avisado, e não tinham avisado-me.
+  base: Pronome e particípio
+- id: c05
+  frente: 'Vistoriar mais os: como fica?'
+  verso: Vistoriá-los. O r cai e o pronome vira los.
+  base: Formas lo e la
+- id: c06
+  frente: 'Multaram mais o: como fica?'
+  verso: Multaram-no. Depois de som nasal, vira no.
+  base: Formas no e na
+- id: c07
+  frente: 'Entregou a ela o auto: troque "a ela".'
+  verso: Entregou-lhe o auto.
+  base: Lhe equivale a "a ele, a ela"
+- id: c08
+  frente: 'É para ___ preencher: eu ou mim?'
+  verso: Eu. É ele quem faz a ação de preencher.
+  base: Eu é sujeito
+- id: c09
+  frente: 'Entre ___ e você: eu ou mim?'
+  verso: Mim. Vem depois da preposição entre.
+  base: Mim é complemento
+- id: c10
+  frente: O que cujo indica?
+  verso: Posse. Concorda com o que vem depois e não aceita artigo.
+  base: Pronome relativo cujo
+- id: c11
+  frente: 'Onde ou aonde: "___ você vai"?'
+  verso: Aonde. Ir pede a preposição a.
+  base: Onde e aonde
+- id: c12
+  frente: Onde pode retomar lei ou reunião?
+  verso: Não. Use em que ou na qual. Onde é só para lugar.
+  base: Pronome relativo onde
+- id: c13
+  frente: 'O recado é ___: pare. Este ou esse?'
+  verso: Este. Anuncia o que ainda vai ser dito.
+  base: Demonstrativos no texto
+- id: c14
+  frente: '"Talvez ___": me avisem ou avisem-me?'
+  verso: Me avisem. Talvez é advérbio e atrai o pronome.
+  base: Próclise
+questoes:
+- id: q01
+  enunciado: Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.
+  alternativas:
+  - Não me avisaram da mudança de rota.
+  - Me avisaram da mudança de rota.
+  - Quando avisaram-me, já era tarde.
+  - Ninguém avisou-me da mudança.
+  - Talvez avisem-me da mudança.
+  correta: A
+  base: Próclise com palavra negativa, conjunção subordinativa, indefinido e advérbio
+  explicacao: 'A palavra "não" atrai o pronome para antes do verbo. "Quando", "ninguém" e "talvez" também atraem,
+    e nessas frases o pronome ficou depois. E frase não começa com "me". Dica: Procure a palavra que atrai. Se ela
+    existe, o pronome tem de vir antes do verbo.'
+- id: q02
+  enunciado: 'Em "O documento que me entregaram estava rasurado", o pronome "me" vem antes do verbo por causa:'
+  alternativas:
+  - do substantivo "documento".
+  - do pronome relativo "que".
+  - do adjetivo "rasurado".
+  - do verbo no passado.
+  - do artigo no começo da frase.
+  correta: B
+  base: Próclise com pronome relativo
+  explicacao: 'O "que" retoma "documento" e atrai o pronome. Substantivo, tempo passado e artigo não atraem: a frase
+    "O chefe entregou-me o documento" está correta. Dica: A palavra que atrai costuma vir logo antes do pronome.
+    Olhe para o lado esquerdo.'
+- id: q03
+  enunciado: 'Segundo a norma-padrão, assinale a forma que completa a frase: "______ amanhã o resultado do curso."'
+  alternativas:
+  - Se divulgará
+  - Divulgará-se
+  - Divulgar-se-á
+  - Divulga-se-á
+  - Se divulgar-á
+  correta: C
+  base: 'Mesóclise: futuro sem palavra que atraia o pronome'
+  explicacao: 'Verbo no futuro, no começo da frase: o pronome vai para o meio. "Se" no início da frase é proibido,
+    e pronome depois do futuro também. Dica: Separe o infinitivo da terminação: divulgar + á. O pronome entra entre
+    os dois.'
+- id: q04
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Este formulário é para ______ preencher,
+    e o assunto fica entre ______ e você."'
+  alternativas:
+  - mim / eu
+  - eu / eu
+  - mim / mim
+  - eu / mim
+  - eu / comigo
+  correta: D
+  base: Eu é sujeito; mim é complemento, depois de preposição
+  explicacao: 'Na primeira lacuna, o pronome faz a ação de preencher: eu. Na segunda, vem depois da preposição entre
+    e não faz ação nenhuma: mim. Dica: Verbo no infinitivo logo depois da lacuna é sinal de eu, se for o pronome
+    quem faz a ação.'
+- id: q05
+  enunciado: 'Em "O agente encontrou o motorista e entregou ao motorista o documento", os termos destacados podem
+    ser trocados por pronomes em:'
+  alternativas:
+  - encontrou-lhe e entregou-o o documento.
+  - encontrou-lhe e entregou-lhe o documento.
+  - encontrou ele e entregou-lhe o documento.
+  - encontrou-o e entregou-o o documento.
+  - encontrou-o e entregou-lhe o documento.
+  correta: E
+  base: O troca complemento sem preposição; lhe troca "a ele"
+  explicacao: 'Quem encontra, encontra alguém, sem preposição: o. Quem entrega, entrega a alguém: lhe. "Encontrou
+    ele" é da fala, não da norma-padrão. Dica: Procure a preposição no termo trocado. "Ao motorista" tem a: use
+    lhe.'
+- id: q06
+  enunciado: 'Em "Os fiscais vão vistoriar os veículos", a troca do termo "os veículos" por um pronome resulta em:'
+  alternativas:
+  - vistoriá-los.
+  - vistoriar-lhes.
+  - vistoriá-lhes.
+  - vistoriar-los.
+  - vistoria-los.
+  correta: A
+  base: 'Verbo terminado em r, s ou z: lo, la, los, las. Acordo, Base VIII'
+  explicacao: 'Depois de r, a letra cai, o pronome vira los e a vogal final tônica recebe acento: vistoriá-los.
+    Lhes não serve, porque vistoriar não pede preposição. Dica: São três mudanças: cai o r, entra o acento, aparece
+    o l.'
+- id: q07
+  enunciado: Assinale a frase em que o pronome relativo foi empregado corretamente, segundo a norma-padrão.
+  alternativas:
+  - O motorista cuja a licença venceu foi orientado.
+  - O motorista cuja licença venceu foi orientado.
+  - O motorista cujo licença venceu foi orientado.
+  - O motorista que a licença venceu foi orientado.
+  - O motorista onde a licença venceu foi orientado.
+  correta: B
+  base: 'Cujo: posse, concorda com o termo seguinte, sem artigo'
+  explicacao: 'Cujo indica posse e concorda com licença: cuja, sem artigo depois. Que não mostra posse, e onde só
+    vale para lugar. Dica: Viu "cuja a" ou "cujo o"? Elimine na hora.'
+- id: q08
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "______ o agente vai agora? Ele vai
+    à rua ______ fica a escola."'
+  alternativas:
+  - Onde / aonde
+  - Onde / onde
+  - Aonde / onde
+  - Aonde / cuja
+  - Aonde / aonde
+  correta: C
+  base: Aonde com verbo de movimento; onde para lugar fixo
+  explicacao: 'Ir pede a preposição a: aonde. A escola fica em um lugar, sem movimento: onde. Cuja exigiria ideia
+    de posse. Dica: Troque por "para onde". Se couber, use aonde.'
+- id: q09
+  enunciado: 'Segundo a norma-padrão, assinale o pronome que completa a frase: "O recado da campanha é ______: não
+    estacione na calçada."'
+  alternativas:
+  - esse
+  - lhe
+  - aquele
+  - este
+  - cujo
+  correta: D
+  base: Este anuncia o que vem a seguir; esse retoma o que já foi dito
+  explicacao: 'O recado ainda vai ser dito, depois dos dois-pontos: use este. Esse retomaria algo já dito. Aquele
+    aponta o que está longe. Dica: Dois-pontos logo depois da lacuna são sinal de este ou isto.'
+- id: q10
+  enunciado: Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.
+  alternativas:
+  - Me entregue os documentos, por favor.
+  - Jamais entregue-me documentos rasurados.
+  - Espero que entreguem-me os documentos.
+  - Eles tinham entregado-me os documentos.
+  - Entregue-me os documentos, por favor.
+  correta: E
+  base: Ênclise com imperativo afirmativo e no início da frase
+  explicacao: 'Ordem afirmativa no começo da frase pede o pronome depois do verbo. Jamais e que atraem o pronome
+    para antes. Depois de particípio, ele nunca aparece. Dica: A ordem negativa inverte: entregue-me, mas não me
+    entregue.'

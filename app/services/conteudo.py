@@ -10,8 +10,15 @@ O elo com o plano e o NOME do assunto, igual ao do seed. E o mesmo elo que
 leva o progresso de um plano para outro: o conteudo vale para qualquer edital
 que tenha um assunto com aquele nome.
 
+Um arquivo pode servir a mais de um assunto do seed (`tambem:`), porque o
+pacote importado da pagina de estudos junta varios assuntos do edital num so
+(`origem: pacote`). Conteudo de pacote traz fonte e comentario, mas nao a
+citacao literal conferida: por isso leva `aviso` obrigatorio, pode dividir um
+assunto com o conteudo escrito aqui e, quando os dois existem, o daqui vem
+primeiro.
+
 Regras que `ler_arquivo` cobra, porque gabarito errado ensina errado:
-  - toda questao tem 5 alternativas, exatamente uma certa, a base (artigo,
+  - toda questao tem 4 ou 5 alternativas, exatamente uma certa, a base (artigo,
     resolucao ou regra) e a explicacao;
   - todo cartao tem frente, verso e base;
   - nenhum id se repete.
@@ -30,6 +37,10 @@ from app.config import BASE_DIR
 
 PASTA = BASE_DIR / "app" / "conteudo"
 LETRAS = "ABCDE"
+# Quatro (A-D) e o formato da prova de Jaguaribe (edital 002/2026, 13.1.2);
+# cinco e o das demais. Vale por questao, nao por arquivo.
+QUANTAS_ALTERNATIVAS = (4, 5)
+ORIGEM_PACOTE = "pacote"
 QUESTOES_DO_MINI = 10
 CHAVE_VALIDA = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
@@ -63,11 +74,16 @@ class Questao:
     chave: str  # "<conteudo>/<id>"
     enunciado: str
     alternativas: tuple[str, ...]
-    correta: str  # letra, de A a E
+    correta: str  # letra, de A a E (A a D quando ha quatro alternativas)
     base: str
     explicacao: str
     trecho: str = ""  # citacao literal da fonte, quando a base e lei
     texto: str = ""  # texto de apoio (interpretacao), ja resolvido
+
+    @property
+    def letras(self) -> str:
+        """Letras que esta questao usa: "ABCD" ou "ABCDE"."""
+        return LETRAS[: len(self.alternativas)]
 
     @property
     def certa(self) -> str:
@@ -86,8 +102,24 @@ class Conteudo:
     cartoes: tuple[Cartao, ...]
     questoes: tuple[Questao, ...]
     aviso: str = ""
+    nome: str = ""  # titulo na tela; vazio = o proprio nome do assunto
+    tambem: tuple[str, ...] = ()  # outros assuntos do seed que este conteudo cobre
+    origem: str = ""  # "pacote" = importado, sem citacao literal conferida
     _questao: dict[str, Questao] = field(default_factory=dict, compare=False, repr=False)
     _cartao: dict[str, Cartao] = field(default_factory=dict, compare=False, repr=False)
+
+    @property
+    def titulo(self) -> str:
+        return self.nome or self.assunto
+
+    @property
+    def assuntos(self) -> tuple[str, ...]:
+        """Todos os assuntos do seed que este conteudo cobre, o principal primeiro."""
+        return (self.assunto, *self.tambem)
+
+    @property
+    def pacote(self) -> bool:
+        return self.origem == ORIGEM_PACOTE
 
     @property
     def tem_mini(self) -> bool:
@@ -157,13 +189,16 @@ def ler_arquivo(caminho: Path) -> Conteudo:
     for i, q in enumerate(dados.get("questoes") or []):
         onde = f"{nome}: questoes[{i}]"
         alternativas = tuple(_texto(a, f"{onde}.alternativas") for a in (q.get("alternativas") or []))
-        if len(alternativas) != len(LETRAS):
-            raise ConteudoInvalido(f"{onde}: precisa de {len(LETRAS)} alternativas, tem {len(alternativas)}")
+        if len(alternativas) not in QUANTAS_ALTERNATIVAS:
+            raise ConteudoInvalido(
+                f"{onde}: precisa de 4 ou 5 alternativas, tem {len(alternativas)}"
+            )
         if len(set(alternativas)) != len(alternativas):
             raise ConteudoInvalido(f"{onde}: alternativas repetidas")
+        letras = LETRAS[: len(alternativas)]
         correta = str(q.get("correta", "")).strip().upper()
-        if len(correta) != 1 or correta not in LETRAS:
-            raise ConteudoInvalido(f"{onde}: correta deve ser uma letra de A a E")
+        if len(correta) != 1 or correta not in letras:
+            raise ConteudoInvalido(f"{onde}: correta deve ser uma letra de A a {letras[-1]}")
         apoio = ""
         if q.get("texto"):
             if q["texto"] not in textos:
@@ -192,9 +227,24 @@ def ler_arquivo(caminho: Path) -> Conteudo:
     if not str(fonte.get("nome", "")).strip():
         raise ConteudoInvalido(f"{nome}: fonte.nome vazio")
 
+    tambem = tuple(
+        _texto(t, f"{nome}: tambem[{i}]") for i, t in enumerate(dados.get("tambem") or [])
+    )
+    if len({assunto, *tambem}) != len(tambem) + 1:
+        raise ConteudoInvalido(f"{nome}: assunto repetido em `tambem`")
+    origem = str(dados.get("origem", "")).strip()
+    if origem not in ("", ORIGEM_PACOTE):
+        raise ConteudoInvalido(f"{nome}: origem desconhecida ({origem!r})")
+    aviso = " ".join(str(dados.get("aviso", "")).split())
+    if origem == ORIGEM_PACOTE and not aviso:
+        raise ConteudoInvalido(f"{nome}: conteudo de pacote precisa de `aviso`")
+
     return Conteudo(
         chave=chave,
         assunto=assunto,
+        nome=" ".join(str(dados.get("nome", "")).split()),
+        tambem=tambem,
+        origem=origem,
         rotulo=str(dados.get("rotulo", "")).strip(),
         fonte_nome=str(fonte.get("nome", "")).strip(),
         fonte_url=str(fonte.get("url", "")).strip(),
@@ -202,7 +252,7 @@ def ler_arquivo(caminho: Path) -> Conteudo:
         resumo=resumo,
         cartoes=tuple(cartoes),
         questoes=tuple(questoes),
-        aviso=" ".join(str(dados.get("aviso", "")).split()),
+        aviso=aviso,
         _questao={q.chave: q for q in questoes},
         _cartao={c.chave: c for c in cartoes},
     )
@@ -218,12 +268,16 @@ def _tudo() -> dict[str, Conteudo]:
         conteudo = ler_arquivo(caminho)
         if conteudo.chave in achados:
             raise ConteudoInvalido(f"{caminho.name}: chave {conteudo.chave} repetida em outro arquivo")
-        if conteudo.assunto in assuntos:
-            raise ConteudoInvalido(
-                f"{caminho.name}: o assunto ja tem conteudo em {assuntos[conteudo.assunto]}"
-            )
+        # um assunto, um conteudo escrito aqui. O de pacote e complemento:
+        # pode repetir assunto, inclusive com outro pacote.
+        if not conteudo.pacote:
+            for assunto in conteudo.assuntos:
+                if assunto in assuntos:
+                    raise ConteudoInvalido(
+                        f"{caminho.name}: o assunto ja tem conteudo em {assuntos[assunto]}"
+                    )
+                assuntos[assunto] = caminho.name
         achados[conteudo.chave] = conteudo
-        assuntos[conteudo.assunto] = caminho.name
     return achados
 
 
@@ -239,13 +293,19 @@ def por_chave(chave: str) -> Conteudo | None:
     return _tudo().get(chave)
 
 
-def por_assunto(nome: str | None) -> Conteudo | None:
+def do_assunto(nome: str | None) -> list[Conteudo]:
+    """Todo conteudo que cobre o assunto. Vem primeiro o escrito aqui (com
+    citacao conferida), depois o de pacote; em cada grupo, primeiro aquele em
+    que o assunto e o principal."""
     if not nome:
-        return None
-    for conteudo in _tudo().values():
-        if conteudo.assunto == nome:
-            return conteudo
-    return None
+        return []
+    achados = [c for c in _tudo().values() if nome in c.assuntos]
+    return sorted(achados, key=lambda c: (c.pacote, c.assunto != nome, c.chave))
+
+
+def por_assunto(nome: str | None) -> Conteudo | None:
+    achados = do_assunto(nome)
+    return achados[0] if achados else None
 
 
 def questao(chave: str) -> Questao | None:

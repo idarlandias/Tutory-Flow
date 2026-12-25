@@ -1,0 +1,347 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-res3
+origem: pacote
+nome: Fiscalização, equipamentos, vidros e ciclomotores (985, 993, 960 e 996)
+assunto: Res. CONTRAN 985/2022 - Manual de Fiscalizacao (parte geral, sem fichas)
+tambem:
+- Res. CONTRAN 993/2023 - Equipamentos obrigatorios
+- 'Res. CONTRAN 960/2022 - Vidros: transmitancia luminosa e peliculas'
+- Res. CONTRAN 996/2023 - Ciclomotores, bicicletas eletricas e autopropelidos
+rotulo: Resoluções do Contran
+fonte:
+  nome: Resolução Contran 985/2022; Manual Brasileiro de Fiscalização de Trânsito, 2022, parte geral; Resolução
+    Contran 993/2023 e mais 7
+  url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9852022.pdf/@@display-file/file
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. O Manual
+  foi alterado por resoluções de 2023 a 2026, e os anexos dessas mudanças não abriram para leitura. O que está aqui
+  é a parte geral do Manual de 2022. Se a questão citar mudança recente do Manual, confira no site da Senatran.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: São quatro resoluções com muito número parecido. A banca troca prazo (30 por 15 dias), potência (1000
+      W por 4 kW) e a regra dos vidros, que mudou em 2023.
+- titulo: 'Manual de Fiscalização: agente e auto'
+  pontos:
+  - texto: 'Agente da autoridade: agente de trânsito do órgão, policial rodoviário federal, guarda municipal e,
+      com convênio, o PM da ativa e o policial da Câmara e do Senado. Só uma portaria de designação não basta.'
+    base: Res. 985, Manual, item 4
+  - texto: O agente trabalha uniformizado e em veículo caracterizado. A prioridade é evitar a infração, tratando
+      todos com urbanidade, sem deixar de autuar.
+    base: Res. 985, Manual, item 4
+  - texto: 'Autuar é ato vinculado: constatada a infração, o agente lavra o auto. O auto de papel não pode ter rasura
+      nem emenda.'
+    base: Res. 985, Manual, item 7
+  - texto: 'É proibido lavrar auto a pedido de terceiros. Exceção: operação em que um agente vê a infração e avisa
+      outro agente dela, com registro no campo Observações.'
+    base: Res. 985, Manual, item 7
+  - texto: Se a infração depende de sinalização e ela é insuficiente ou errada, não se autua. O agente comunica
+      o problema à autoridade da via.
+    base: Res. 985, Manual, item 7
+  - texto: 'Abordagem: deve ocorrer sempre que possível. A ficha de cada infração diz se dá para autuar sem abordar.'
+    base: Res. 985, Manual, item 7
+- titulo: 'Manual: medidas administrativas'
+  pontos:
+  - texto: Medida administrativa não é penalidade. Ela serve para impedir que a infração continue, e a falta dela
+      no auto não invalida a autuação.
+    base: Res. 985, Manual, item 8
+  - texto: 'Retenção: sanou no local, libera. Não sanou, mas o veículo está seguro e licenciado: sai com condutor
+      habilitado e prazo de até 30 dias.'
+    base: Res. 985, Manual, item 8.1
+  - texto: 'Remoção: vai ao depósito. Se o veículo tem condição de circular, pode sair com condutor habilitado e
+      prazo de até 15 dias. Isso não vale para veículo sem registro ou licenciamento.'
+    base: Res. 985, Manual, item 8.2
+  - texto: 'No estacionamento irregular, não se remove se o condutor retirar o veículo antes de a operação começar:
+      guincho no local e procedimento mecânico iniciado.'
+    base: Res. 985, Manual, item 8.2
+- titulo: Equipamentos obrigatórios
+  pontos:
+  - texto: O veículo precisa ter os equipamentos do Anexo I. A fiscalização verifica se eles funcionam, não só se
+      existem.
+    base: Res. 993, art. 3º
+  - texto: Veículo estrangeiro em circulação no Brasil também cumpre a norma, menos nos itens dispensados por acordo
+      internacional ratificado. A norma não vale para veículo destinado à exportação.
+    base: Res. 993, arts. 6º e 7º
+  - texto: Estepe, macaco e chave de roda são dispensados quando os pneus rodam sem ar ou têm enchimento automático
+      de emergência.
+    base: Res. 993, Anexo I, nota 31
+  - texto: Também há dispensa para elétrico puro de até 3,5 t com kit de reparo ou tecnologia alternativa, e para
+      modelo de até 3,5 t com dispensa do órgão da União.
+    base: Res. 993, Anexo I, notas 33 e 34
+  - texto: 'Extintor: facultativo em automóvel, utilitário, camioneta, caminhonete e triciclo de cabine fechada.
+      Obrigatório em caminhão, caminhão-trator, micro-ônibus, ônibus e em todo veículo de transporte coletivo de
+      passageiros.'
+    base: Res. 919, art. 2º
+- titulo: Vidros e películas
+  pontos:
+  - texto: O para-brisa é sempre de vidro laminado. O para-brisa e os vidros laterais dianteiros precisam deixar
+      passar no mínimo 70% da luz.
+    base: Res. 960, arts. 3º e 4º
+  - texto: 'Mudou em 2023: os demais vidros podem ficar abaixo de 70%, sem piso fixado, se o veículo tem retrovisor
+      externo dos dois lados. Os 28% são texto antigo.'
+    base: Res. 960, art. 4º, II, redação da Res. 989
+  - texto: Película refletiva é proibida em qualquer vidro. A não refletiva é permitida, com o índice respeitado
+      e a chancela legível do lado de fora.
+    base: Res. 960, arts. 8º e 10
+  - texto: 'O medidor dá uma folga: valor considerado = medição + 7%. O auto traz a medição, o valor considerado
+      e o limite.'
+    base: Res. 960, art. 19
+- titulo: Ciclomotor, bicicleta elétrica e autopropelido
+  pontos:
+  - texto: 'Bicicleta elétrica: o motor só ajuda quando o condutor pedala. Se tem acelerador, não é bicicleta elétrica.'
+    base: Res. 996, art. 2º, III
+  - texto: Bicicleta elétrica e autopropelido não têm registro, licenciamento nem placa. O ciclomotor tem os três.
+    base: Res. 996, arts. 12 a 14
+  - texto: O órgão da via pode autorizar o autopropelido em área de pedestre (até 6 km/h), em ciclovia, ciclofaixa
+      e ciclorrota (limite local) e em via de até 40 km/h.
+    base: Res. 996, art. 9º
+  - texto: O dono de ciclomotor antigo, sem CAT, tinha de 1º/11/2023 a 31/12/2025 para incluí-lo no Renavam. Sem
+      isso, o veículo não pode circular.
+    base: Res. 996, art. 14, § 1º
+  - texto: Ultrapassou os limites do autopropelido, vira ciclomotor, motoneta, motocicleta ou triciclo.
+    base: Res. 996, art. 2º, §§ 6º e 7º
+- titulo: Quem é quem nos elétricos
+  pontos:
+  - texto: 'Motor — Autopropelido: Até 1000 W (monociclo autoequilibrado: até 4000 W); Bicicleta elétrica: Até 1000
+      W, só com pedalada'
+  - texto: 'Velocidade — Autopropelido: Até 32 km/h de fabricação; Bicicleta elétrica: Motor ajuda até 32 km/h (esportiva
+      autorizada: até 45)'
+  - texto: 'Acelerador — Autopropelido: Pode ter; Bicicleta elétrica: Não pode ter'
+  - texto: 'Retrovisor — Autopropelido: A lista não exige; Bicicleta elétrica: Exige o do lado esquerdo'
+  - texto: 'Placa — Autopropelido: Não; Bicicleta elétrica: Não'
+  - texto: O ciclomotor tem 2 ou 3 rodas, até 50 cm³ ou 4 kW e até 50 km/h de fabricação, com registro e placa.
+    base: Res. 996, arts. 2º a 5º, 12 e 13
+- titulo: Um auto ou vários?
+  pontos:
+  - texto: 'Concorrentes — O que são: Uma leva necessariamente à outra (ultrapassar pelo acostamento já é andar
+      nele); Quantos autos: Um só'
+  - texto: 'Concomitantes — O que são: Independentes, no mesmo momento (sem cinto e segurando o celular); Quantos
+      autos: Um para cada'
+  - texto: 'Continuadas — O que são: Conduta única, sem interrupção (motociclista sem capacete); Quantos autos:
+      Um só'
+  - texto: 'Sucessivas — O que são: Condutas iguais repetidas no percurso (vários avanços de sinal); Quantos autos:
+      Um para cada'
+  - texto: '[Res. 985, Manual, item 7]'
+- titulo: Dano no para-brisa
+  pontos:
+  - texto: 'Quantidade de danos — Ônibus, micro-ônibus e caminhão: Até 3; Demais automotores: Até 2'
+  - texto: 'Trinca — Ônibus, micro-ônibus e caminhão: Até 20 cm; Demais automotores: Até 10 cm'
+  - texto: 'Fratura circular — Ônibus, micro-ônibus e caminhão: Até 4 cm de diâmetro; Demais automotores: Até 4
+      cm de diâmetro'
+  - texto: Na área crítica de visão do condutor e na faixa de 2,5 cm da borda, nenhum dano é aceito.
+    base: Res. 960, arts. 14 a 16
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 30 ou 15 dias. Retenção tem prazo de até 30 dias. Remoção, de até 15.
+    base: Res. 985, Manual, itens 8.1 e 8.2
+  - texto: Concorrente ou concomitante. A concorrente gera um auto. A concomitante gera um auto para cada infração.
+    base: Res. 985, Manual, item 7
+  - texto: 70% e 28%. Hoje só existe o piso de 70%, para o para-brisa e as laterais dianteiras.
+    base: Res. 960, art. 4º, com a Res. 989
+  - texto: 1000 W ou 4 kW. São 1000 W para autopropelido e bicicleta elétrica, e 4 kW para ciclomotor.
+    base: Res. 996, art. 2º
+  - texto: 32, 45 ou 50 km/h. 32 é o limite comum, 45 é o da bicicleta elétrica esportiva autorizada e 50 é o do
+      ciclomotor.
+    base: Res. 996, art. 2º
+flashcards:
+- id: c01
+  frente: Prazo máximo para regularizar veículo retido e liberado?
+  verso: Até 30 dias.
+  base: Res. 985, Manual, item 8.1
+- id: c02
+  frente: Prazo máximo para regularizar veículo que seria removido, mas foi liberado?
+  verso: Até 15 dias.
+  base: Res. 985, Manual, item 8.2
+- id: c03
+  frente: A falta da medida administrativa no auto anula a autuação?
+  verso: Não. A autuação continua válida.
+  base: Res. 985, Manual, item 8
+- id: c04
+  frente: Quando um agente pode autuar pelo que outro agente viu?
+  verso: Em operação de fiscalização, com registro no campo Observações.
+  base: Res. 985, Manual, item 7
+- id: c05
+  frente: O que são infrações sucessivas?
+  verso: Condutas idênticas repetidas ao longo do percurso. Um auto para cada.
+  base: Res. 985, Manual, item 7
+- id: c06
+  frente: Quando se considera iniciada a remoção do veículo estacionado?
+  verso: Com o guincho no local e o procedimento mecânico começado.
+  base: Res. 985, Manual, item 8.2
+- id: c07
+  frente: O extintor é obrigatório em automóvel?
+  verso: Não, é facultativo. É obrigatório em caminhão, caminhão-trator, micro-ônibus, ônibus e transporte coletivo
+    de passageiros.
+  base: Res. 919, art. 2º
+- id: c08
+  frente: Quais vidros precisam de no mínimo 70% de transmitância?
+  verso: Para-brisa e laterais dianteiras.
+  base: Res. 960, art. 4º, I e § 1º
+- id: c09
+  frente: Qual a condição para o vidro traseiro ficar abaixo de 70%?
+  verso: Retrovisor externo dos dois lados.
+  base: Res. 960, art. 4º, II e § 2º
+- id: c10
+  frente: Como se calcula o valor considerado na medição do vidro?
+  verso: Medição realizada + 7%.
+  base: Res. 960, art. 19, § 1º
+- id: c11
+  frente: Quais os limites do ciclomotor?
+  verso: 50 cm³ ou 4 kW, e 50 km/h de fabricação.
+  base: Res. 996, art. 2º, IV
+- id: c12
+  frente: O que separa a bicicleta elétrica do autopropelido parecido com bicicleta?
+  verso: O acelerador. A bicicleta elétrica não pode ter e só ajuda com a pedalada.
+  base: Res. 996, art. 2º, III
+- id: c13
+  frente: Velocidade do autopropelido autorizado em área de pedestre?
+  verso: Até 6 km/h.
+  base: Res. 996, art. 9º, I
+- id: c14
+  frente: Quais as medidas máximas do autopropelido?
+  verso: 70 cm de largura e 130 cm entre eixos.
+  base: Res. 996, art. 2º, II
+questoes:
+- id: q01
+  enunciado: 'Um veículo é retido por uma irregularidade que não pode ser corrigida no local, mas oferece condições
+    de segurança e está licenciado. Segundo o Manual Brasileiro de Fiscalização de Trânsito, ele pode ser entregue
+    a condutor habilitado, com prazo para regularização não superior a:'
+  alternativas:
+  - 30 dias.
+  - 15 dias.
+  - 10 dias.
+  - 60 dias.
+  - 90 dias.
+  correta: A
+  base: Res. 985, Manual, item 8.1; CTB, art. 270, § 2º
+  explicacao: 'Na retenção, o prazo é de até 30 dias. Os 15 dias são o prazo da remoção, a outra medida que a banca
+    coloca ao lado. Dica: Leia primeiro o nome da medida. Reter e remover têm prazos diferentes.'
+- id: q02
+  enunciado: 'Na mesma abordagem, o agente constata que o motorista dirigia sem o cinto de segurança e segurando
+    o telefone celular. De acordo com o Manual Brasileiro de Fiscalização de Trânsito, essas infrações são:'
+  alternativas:
+  - concorrentes, e cabe um único auto.
+  - concomitantes, e cabe um auto para cada uma.
+  - continuadas, e cabe um único auto.
+  - sucessivas, e cabe um único auto.
+  - concorrentes, e cabe um auto para cada uma.
+  correta: B
+  base: Res. 985, Manual, item 7
+  explicacao: 'Uma infração não depende da outra, por isso são concomitantes e cada uma tem seu auto. Na concorrente,
+    uma infração leva necessariamente à outra. Dica: Pergunte: dá para cometer uma sem a outra? Se dá, são dois
+    autos.'
+- id: q03
+  enunciado: 'Durante o patrulhamento, um comerciante conta ao agente que viu um carro avançar o sinal minutos antes
+    e pede a autuação. O agente não viu o fato. Conforme o Manual Brasileiro de Fiscalização de Trânsito, ele deve:'
+  alternativas:
+  - lavrar o auto e anotar o nome do comerciante como testemunha.
+  - lavrar o auto, se o comerciante informar a placa e o horário.
+  - deixar de autuar, pois é proibido lavrar auto a pedido de terceiros.
+  - pedir a outro agente que lavre o auto com base no relato.
+  - lavrar o auto e deixar a decisão para a autoridade de trânsito.
+  correta: C
+  base: Res. 985, Manual, item 7
+  explicacao: 'O auto não pode nascer do pedido de terceiro. A exceção só alcança o fato visto por outro agente
+    da mesma operação, e aqui nenhum agente viu. Dica: A exceção é de agente para agente, dentro da operação. Cidadão
+    fica de fora.'
+- id: q04
+  enunciado: 'Um turista circula no Brasil com automóvel registrado em outro país. Quanto aos equipamentos obrigatórios,
+    a Resolução Contran 993/2023 determina que esse veículo:'
+  alternativas:
+  - fica livre da norma, por ter registro no exterior.
+  - cumpre apenas a legislação do país em que foi registrado.
+  - cumpre a norma somente se permanecer no país por mais de 30 dias.
+  - cumpre a norma, exceto nos itens dispensados por acordo internacional ratificado.
+  - cumpre a norma por inteiro, sem nenhuma exceção possível.
+  correta: D
+  base: Res. 993, arts. 6º e 7º
+  explicacao: 'O veículo estrangeiro segue a resolução, com a ressalva das convenções e dos acordos internacionais
+    ratificados pelo Brasil. Quem fica fora da norma é o veículo destinado à exportação. Dica: Desconfie dos extremos.
+    "Livre da norma" e "sem nenhuma exceção" costumam estar errados.'
+- id: q05
+  enunciado: 'Em uma fiscalização, o agente nota que um automóvel não tem roda sobressalente, macaco nem chave de
+    roda. Pela Resolução Contran 993/2023, a falta desses itens é aceita se o veículo:'
+  alternativas:
+  - circular somente dentro do Município de registro.
+  - tiver mais de 20 anos de fabricação.
+  - estiver com quatro pneus novos e calibrados.
+  - tiver seguro com assistência 24 horas.
+  - for equipado com pneus capazes de rodar sem ar.
+  correta: E
+  base: Res. 993, Anexo I, nota 31
+  explicacao: 'O Anexo I isenta os veículos com pneus que rodam sem ar ou com enchimento automático de emergência.
+    Pneu novo e seguro não dispensam o equipamento. Dica: A dispensa vem da tecnologia do veículo, não do cuidado
+    do dono.'
+- id: q06
+  enunciado: 'Na fiscalização da película do vidro lateral dianteiro, o medidor de transmitância luminosa marcou
+    65%. Aplicada a regra da Resolução Contran 960/2022, o valor considerado é de:'
+  alternativas:
+  - 72%, e o vidro está regular.
+  - 65%, e o vidro está irregular.
+  - 70%, e o vidro está no limite.
+  - 58%, e o vidro está irregular.
+  - 72%, e o vidro está irregular.
+  correta: A
+  base: 'Res. 960, arts. 4º, I, e 19, § 1º. Cálculo: 65% + 7% = 72%'
+  explicacao: 'Soma-se 7 à medição: 65 + 7 = 72. Como o mínimo para a lateral dianteira é 70%, o vidro está regular.
+    Quem compara os 65% direto com o limite erra. Dica: A folga é a favor do condutor, por isso soma. Só depois
+    compare com 70%.'
+- id: q07
+  enunciado: 'Sobre os vidros que não interferem nas áreas indispensáveis à dirigibilidade, como o vidro traseiro,
+    a redação em vigor da Resolução Contran 960/2022 estabelece que a transmitância luminosa:'
+  alternativas:
+  - não pode ser inferior a 28%, em nenhum caso.
+  - pode ser inferior a 70%, se houver retrovisor externo dos dois lados.
+  - não pode ser inferior a 70%, como no para-brisa.
+  - pode ser inferior a 70%, se houver retrovisor interno.
+  - não pode ser inferior a 50%, se houver película.
+  correta: B
+  base: Res. 960, art. 4º, II e § 2º, com a redação da Res. 989
+  explicacao: 'A Resolução 989/2022 retirou o piso de 28% a partir de 2 de janeiro de 2023. Ficou a condição dos
+    espelhos externos em ambos os lados. Dica: Viu 28%? É a redação antiga, a isca mais comum desse assunto.'
+- id: q08
+  enunciado: 'Um equipamento de duas rodas tem motor elétrico de 800 W, acelerador no guidão, 60 cm de largura,
+    110 cm entre eixos e velocidade máxima de fabricação de 30 km/h. Pela Resolução Contran 996/2023, ele se classifica
+    como:'
+  alternativas:
+  - ciclomotor, pois tem acelerador.
+  - bicicleta elétrica, pois a potência é menor que 1000 W.
+  - equipamento de mobilidade individual autopropelido.
+  - motoneta, pois tem duas rodas e motor.
+  - bicicleta elétrica esportiva, pois passa de 25 km/h.
+  correta: C
+  base: Res. 996, art. 2º, II e III
+  explicacao: 'Ele cabe em todos os limites do autopropelido: até 1000 W, 32 km/h, 70 cm e 130 cm. O acelerador
+    impede que seja bicicleta elétrica, mas não o transforma em ciclomotor. Dica: Comece pelo acelerador: ele já
+    elimina a bicicleta elétrica. Depois confira os números.'
+- id: q09
+  enunciado: 'Conforme a Resolução Contran 996/2023, a circulação de equipamento de mobilidade individual autopropelido
+    em área de circulação de pedestres pode ser autorizada pelo órgão com circunscrição sobre a via, limitada à
+    velocidade máxima de:'
+  alternativas:
+  - 4 km/h.
+  - 20 km/h.
+  - 10 km/h.
+  - 6 km/h.
+  - 32 km/h.
+  correta: D
+  base: Res. 996, art. 9º, I
+  explicacao: 'Entre pedestres, o limite é 6 km/h. Os 32 km/h são a velocidade máxima de fabricação do equipamento,
+    não a de circulação entre pedestres. Dica: Velocidade de fabricação é uma coisa, velocidade de circulação é
+    outra.'
+- id: q10
+  enunciado: 'Comparando os equipamentos exigidos pela Resolução Contran 996/2023, a bicicleta elétrica precisa
+    ter um item que não consta na lista do equipamento autopropelido. Esse item é:'
+  alternativas:
+  - a campainha.
+  - o indicador ou limitador eletrônico de velocidade.
+  - a sinalização noturna dianteira.
+  - a sinalização noturna traseira.
+  - o espelho retrovisor do lado esquerdo.
+  correta: E
+  base: Res. 996, arts. 3º e 4º
+  explicacao: 'Campainha, controle de velocidade e sinalização noturna aparecem nas duas listas. O retrovisor esquerdo
+    aparece só na lista da bicicleta elétrica. Dica: Grave a lista do autopropelido, que é a menor. A bicicleta
+    elétrica soma retrovisor, pneus em condição segura e sinalização nos pedais.'

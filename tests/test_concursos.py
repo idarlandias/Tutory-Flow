@@ -339,7 +339,8 @@ def test_opcao_invalida_e_recusada_sem_mexer_no_plano_ativo(cliente):
 # ----------------------------------------------------------------- telas
 def test_hoje_mostra_o_que_estudar_agora_e_as_tres_provas(cliente):
     html = cliente.get("/").text
-    assert "Estude agora" in html and "Começar agora" in html
+    assert "Faça agora" in html and "Começar agora" in html
+    assert "Passos do dia" in html
     for apelido in ("Jaguaribe - Trânsito", "Itaitinga - Trânsito", "Itaitinga - Guarda"):
         assert apelido in html
     assert "Esta semana" in html and "Onde você está na trilha" in html
@@ -385,7 +386,7 @@ def test_atraso_aparece_com_tamanho_e_botao_de_replanejar(cliente):
     assert "(3 dias)" in html
     # ordem da tela no celular: anel do dia, o que estudar agora, o atraso
     # logo abaixo, depois a lista de atrasadas e as metas do dia
-    ordem = ["do dia</span>", "Estude agora", "Em atraso", 'id="atrasadas"', "Metas do dia",
+    ordem = ["do dia</span>", "Faça agora", "Em atraso", 'id="atrasadas"', "Metas do dia",
              "Onde você está na trilha"]
     posicoes = [html.index(trecho) for trecho in ordem]
     assert posicoes == sorted(posicoes), dict(zip(ordem, posicoes))

@@ -1,0 +1,271 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in1
+origem: pacote
+nome: Hardware, software e arquivos
+assunto: Arquitetura de computadores e fundamentos de hardware
+tambem:
+- Arquivos, pastas, backup e recuperacao contra desastres
+rotulo: Informática
+fonte:
+  nome: IFB, Informática Básica; UFSM, Introdução à Informática; UFRGS, Software Livre na Educação, GPL e mais 4
+  url: https://www.ifb.edu.br/attachments/6243_inform%C3%A1tica%20b%C3%A1sica%20final.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A banca troca memória por armazenamento, bit por byte e livre por gratuito. Leia a unidade e a base (1.000
+      ou 1.024) antes de fazer a conta.
+- titulo: Hardware e software
+  pontos:
+  - texto: Hardware é a parte física, que se pode tocar. Software é o conjunto de instruções que diz ao hardware
+      o que fazer.
+  - texto: 'Sistema operacional: gerencia o hardware e serve de base para os outros programas. Exemplos: Windows
+      e Linux.'
+  - texto: 'Aplicativo: ajuda o usuário em uma tarefa específica. Exemplos: Word e Writer.'
+  - texto: 'Utilitário: programa de apoio, como o compactador, que agrupa e comprime arquivos.'
+- titulo: Peças principais
+  pontos:
+  - texto: 'CPU ou processador: faz os cálculos e controla as operações. Dentro dela ficam a unidade lógica e aritmética
+      (ULA) e a unidade de controle (UC).'
+  - texto: 'RAM: guarda por pouco tempo os programas e dados em uso. É volátil: perde o conteúdo quando o computador
+      é desligado.'
+  - texto: 'ROM: memória de leitura que não se apaga sem energia. Guarda as instruções de inicialização.'
+  - texto: 'Armazenamento: HD, SSD e pen drive mantêm os arquivos mesmo sem energia.'
+  - texto: 'Placa-mãe: interliga processador, memória, armazenamento e demais componentes.'
+- titulo: Entrada e saída
+  pontos:
+  - texto: 'Entrada: leva dados do usuário ao computador. Teclado, mouse e scanner.'
+  - texto: 'Saída: mostra o resultado ao usuário. Monitor comum e impressora.'
+  - texto: 'Entrada e saída: faz as duas coisas. Multifuncional, pen drive e modem.'
+- titulo: Software livre e proprietário
+  pontos:
+  - texto: 'O software livre garante quatro liberdades: executar para qualquer fim, estudar e modificar, redistribuir
+      cópias e publicar melhorias.'
+  - texto: Estudar e melhorar o programa exigem acesso ao código-fonte, que é o texto escrito pelo programador.
+  - texto: O proprietário depende de licença de uso. O freeware é gratuito, mas isso não dá o direito de modificar.
+      O shareware é liberado para teste, com limite de tempo ou de função.
+- titulo: Bits, bytes e bases
+  pontos:
+  - texto: Bit é a menor unidade e vale 0 ou 1. Byte é o conjunto de 8 bits.
+  - texto: No Sistema Internacional, kilo vale 1.000, mega vale 1.000² e giga vale 1.000³. Os prefixos binários
+      kibi, mebi e gibi valem 1.024, 1.024² e 1.024³.
+  - texto: Apostilas como as do IFB e da UFSM usam KB, MB e GB com fator 1.024. Se a questão disser a base, siga
+      a base dela. Se não disser, veja qual resultado aparece nas alternativas.
+  - texto: Velocidade de internet costuma vir em megabits. Para achar megabytes, divida por 8.
+- titulo: Extensões mais comuns
+  pontos:
+  - texto: '.docx e .odt — Tipo: Documento de texto; Programa ligado a ela: Word e Writer'
+  - texto: '.xlsx e .ods — Tipo: Planilha; Programa ligado a ela: Excel e Calc'
+  - texto: '.pptx e .odp — Tipo: Apresentação; Programa ligado a ela: PowerPoint e Impress'
+  - texto: '.txt — Tipo: Texto sem formatação; Programa ligado a ela: Editor de texto simples'
+  - texto: '.jpg, .png, .gif e .bmp — Tipo: Imagem; Programa ligado a ela: Visualizador de imagens'
+  - texto: '.mp3 e .wav — Tipo: Áudio; Programa ligado a ela: Reprodutor de áudio'
+  - texto: '.mp4 e .avi — Tipo: Vídeo; Programa ligado a ela: Reprodutor de vídeo'
+  - texto: '.exe — Tipo: Programa executável; Programa ligado a ela: O próprio Windows'
+  - texto: As extensões .odt, .ods e .odp são do formato aberto OpenDocument, usado pelo LibreOffice.
+- titulo: Kilo ou kibi
+  pontos:
+  - texto: 'kilobyte (kB) no SI — Quantos bytes: 1.000; Base: Decimal'
+  - texto: 'kibibyte (KiB) — Quantos bytes: 1.024; Base: Binária'
+  - texto: 'megabyte (MB) no SI — Quantos bytes: 1.000.000; Base: Decimal'
+  - texto: 'mebibyte (MiB) — Quantos bytes: 1.048.576; Base: Binária'
+  - texto: Algumas apostilas chamam 1.024 bytes de 1 KB. Por isso a base precisa estar clara no enunciado.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Memória e armazenamento. A RAM se apaga ao desligar. O SSD guarda os arquivos. Aumentar um não aumenta
+      o outro.
+  - texto: Livre e gratuito. Livre trata de direitos sobre o programa. Gratuito trata só do preço.
+  - texto: Bit e byte. São 8 bits em 1 byte. O b minúsculo indica bit e o B maiúsculo indica byte.
+  - texto: Trocar a extensão e converter. Renomear foto.png para foto.pdf não transforma a imagem em PDF.
+  - texto: RAM e ROM. A RAM é temporária. A ROM mantém o conteúdo sem energia.
+flashcards:
+- id: c01
+  frente: Qual memória perde o conteúdo ao desligar o computador?
+  verso: A RAM.
+  base: Memória volátil depende de energia para manter os dados.
+- id: c02
+  frente: O que a ROM guarda?
+  verso: As instruções de inicialização do computador.
+  base: Memória não volátil, só de leitura para o usuário.
+- id: c03
+  frente: Quais são as duas unidades principais dentro da CPU?
+  verso: Unidade lógica e aritmética (ULA) e unidade de controle (UC).
+  base: A ULA calcula. A UC controla o fluxo.
+- id: c04
+  frente: Quantos bits há em 1 byte?
+  verso: 8 bits.
+  base: 1 B = 8 b
+- id: c05
+  frente: Quantos bytes tem 1 KiB?
+  verso: 1.024 bytes.
+  base: kibi = 2¹⁰
+- id: c06
+  frente: Quantos bytes tem 1 kB no Sistema Internacional?
+  verso: 1.000 bytes.
+  base: kilo = 10³
+- id: c07
+  frente: Scanner é entrada ou saída?
+  verso: Entrada, porque leva a imagem do papel para o computador.
+  base: 'Entrada: do usuário para o computador.'
+- id: c08
+  frente: Dê um exemplo de dispositivo de entrada e saída.
+  verso: 'Multifuncional: digitaliza (entrada) e imprime (saída).'
+  base: Faz as duas funções.
+- id: c09
+  frente: Quais são as quatro liberdades do software livre?
+  verso: Executar, estudar e modificar, redistribuir, e publicar melhorias.
+  base: Liberdades 0, 1, 2 e 3.
+- id: c10
+  frente: Qual a diferença entre freeware e shareware?
+  verso: O freeware é gratuito. O shareware é para teste, com limite de tempo ou função.
+  base: Nenhum dos dois é sinônimo de software livre.
+- id: c11
+  frente: Qual a extensão de texto do LibreOffice Writer?
+  verso: .odt
+  base: OpenDocument Text
+- id: c12
+  frente: Qual a extensão de planilha do Excel?
+  verso: .xlsx
+  base: .ods é a planilha do LibreOffice Calc.
+- id: c13
+  frente: Mudar a extensão converte o arquivo?
+  verso: Não. Só muda o nome e pode impedir o Windows de abrir com o programa certo.
+  base: A extensão indica o tipo, não cria o tipo.
+- id: c14
+  frente: Uma internet de 80 megabits por segundo baixa quantos megabytes por segundo, no máximo?
+  verso: 10 megabytes por segundo.
+  base: 80 ÷ 8 = 10
+questoes:
+- id: q01
+  enunciado: 'Durante a digitação de um relatório ainda não salvo, faltou energia e o computador de mesa desligou.
+    O texto se perdeu porque estava apenas na:'
+  alternativas:
+  - memória RAM, que depende de energia para manter os dados.
+  - memória ROM, que é apagada a cada inicialização.
+  - unidade SSD, que guarda dados só enquanto há energia.
+  - placa-mãe, que funciona como memória permanente.
+  - unidade de controle, que arquiva os documentos abertos.
+  correta: A
+  base: RAM é memória volátil. SSD e ROM são não voláteis.
+  explicacao: 'O que está em uso fica na RAM, que é volátil. O SSD mantém os dados sem energia, e a ROM também não
+    se apaga ao desligar. Dica: Faltou energia e o dado sumiu? Procure a memória volátil.'
+- id: q02
+  enunciado: Considere 1 GB = 1.024 MB. Quantos vídeos de 8 MB cada cabem, no máximo, em um espaço livre de 4 GB?
+  alternativas:
+  - '128.'
+  - '512.'
+  - '500.'
+  - '256.'
+  - 4.096.
+  correta: B
+  base: 4 x 1.024 = 4.096; 4.096 ÷ 8 = 512
+  explicacao: 'O espaço é de 4 x 1.024 = 4.096 MB. Dividido por 8 MB, dá 512. O valor 500 aparece para quem usa
+    1.000 em vez da base dada. Dica: Passe tudo para a mesma unidade antes de dividir.'
+- id: q03
+  enunciado: 'Um programa é considerado software livre quando:'
+  alternativas:
+  - funciona por um período de teste e depois exige a compra da licença.
+  - pode ser baixado sem pagamento, com o código-fonte mantido em segredo.
+  - garante ao usuário executar, estudar, modificar e redistribuir o programa.
+  - é distribuído sem custo em troca da exibição de propagandas.
+  - pertence a uma empresa que cobra uma taxa mensal de uso.
+  correta: C
+  base: 'Quatro liberdades: executar, estudar e modificar, redistribuir, melhorar.'
+  explicacao: 'O que define o software livre são as liberdades do usuário. Preço zero, sozinho, descreve o freeware.
+    O período de teste descreve o shareware. Dica: Risque as alternativas que só falam de preço.'
+- id: q04
+  enunciado: Assinale o equipamento que funciona, ao mesmo tempo, como dispositivo de entrada e de saída de dados.
+  alternativas:
+  - Teclado.
+  - Mouse.
+  - Scanner de mesa.
+  - Impressora multifuncional com scanner.
+  - Impressora que apenas imprime.
+  correta: D
+  base: 'Entrada: usuário para computador. Saída: computador para usuário.'
+  explicacao: 'A multifuncional digitaliza, que é entrada, e imprime, que é saída. A impressora comum só faz saída.
+    Teclado, mouse e scanner só fazem entrada. Dica: Pergunte para que lado o dado anda. Se anda para os dois, é
+    misto.'
+- id: q05
+  enunciado: 'Um servidor recebeu cinco arquivos e precisa abrir a planilha criada no Microsoft Excel. Ele deve
+    procurar o arquivo:'
+  alternativas:
+  - controle.docx
+  - controle.pptx
+  - controle.txt
+  - controle.odp
+  - controle.xlsx
+  correta: E
+  base: .xlsx = planilha do Excel
+  explicacao: 'A extensão .xlsx é da pasta de trabalho do Excel. A .docx é do Word, a .pptx é do PowerPoint, a .odp
+    é apresentação do LibreOffice e a .txt é texto simples. Dica: As letras xls lembram Excel. O x final aparece
+    também em .docx e .pptx.'
+- id: q06
+  enunciado: 'O programa responsável por gerenciar o hardware e servir de base para a execução dos demais programas
+    é o:'
+  alternativas:
+  - sistema operacional.
+  - editor de texto.
+  - navegador de internet.
+  - compactador de arquivos.
+  - gerenciador de planilhas.
+  correta: A
+  base: Sistema operacional é software de sistema. Os demais são de uso específico.
+  explicacao: 'O sistema operacional, como Windows ou Linux, fica entre o hardware e os aplicativos. Os outros são
+    aplicativos ou utilitários e dependem dele. Dica: Verbo gerenciar com objeto hardware aponta para o sistema
+    operacional.'
+- id: q07
+  enunciado: 'Com as extensões visíveis no Windows, um usuário renomeou o arquivo "escala.png" para "escala.pdf".
+    Sobre essa ação, é correto afirmar que:'
+  alternativas:
+  - a imagem foi convertida em documento PDF.
+  - só o nome mudou, e o conteúdo continua sendo de imagem PNG.
+  - o arquivo passou a ser um programa executável.
+  - o arquivo foi compactado e ocupa menos espaço.
+  - o Windows apagou a imagem e criou um PDF em branco.
+  correta: B
+  base: Alterar a extensão não converte o arquivo.
+  explicacao: 'A extensão só informa ao Windows qual programa usar. Mudar o nome não converte o conteúdo. Para gerar
+    um PDF é preciso exportar ou salvar nesse formato. Dica: Renomear mexe no rótulo. Converter mexe no conteúdo.'
+- id: q08
+  enunciado: 'Uma conexão transfere 40 megabits por segundo, sem perdas. Considerando 1 byte = 8 bits e o mesmo
+    valor de "mega" nas duas medidas, um arquivo de 80 megabytes será transferido em:'
+  alternativas:
+  - 5 segundos.
+  - 2 segundos.
+  - 16 segundos.
+  - 10 segundos.
+  - 32 segundos.
+  correta: C
+  base: 80 x 8 = 640; 640 ÷ 40 = 16
+  explicacao: 'O arquivo tem 80 x 8 = 640 megabits. Dividido por 40, dá 16 segundos. Quem divide 80 por 40 e responde
+    2 esqueceu de trocar byte por bit. Dica: Arquivo costuma vir em byte e conexão em bit. Iguale antes da conta.'
+- id: q09
+  enunciado: 'O componente que executa cálculos e controla as operações do computador, formado, entre outras partes,
+    pela unidade lógica e aritmética e pela unidade de controle, é:'
+  alternativas:
+  - a memória ROM.
+  - o disco rígido.
+  - a memória RAM.
+  - o processador.
+  - a placa de rede.
+  correta: D
+  base: CPU = ULA + UC + registradores
+  explicacao: 'ULA e UC são partes do processador, também chamado de CPU. RAM e ROM guardam dados, e o disco rígido
+    armazena arquivos. Dica: Viu ULA no enunciado, pense em processador.'
+- id: q10
+  enunciado: 'Pelos prefixos do Sistema Internacional e pelos prefixos binários, 1 kilobyte (kB) e 1 kibibyte (KiB)
+    correspondem, respectivamente, a:'
+  alternativas:
+  - 1.024 bytes e 1.000 bytes.
+  - 8 bytes e 1.024 bytes.
+  - 1.024 bytes e 8.192 bytes.
+  - 1.000 bits e 1.024 bits.
+  - 1.000 bytes e 1.024 bytes.
+  correta: E
+  base: kilo = 10³; kibi = 2¹⁰
+  explicacao: 'Kilo é prefixo decimal e vale 1.000. Kibi é prefixo binário e vale 1.024. Trocar um pelo outro é
+    o erro que a questão testa. Dica: O "bi" de kibi lembra binário, e binário leva a 1.024.'

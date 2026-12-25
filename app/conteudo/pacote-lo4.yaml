@@ -1,0 +1,260 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-lo4
+origem: pacote
+nome: Equações, sistemas, PA e PG
+assunto: Equacoes e sistemas do 1 e 2 graus
+tambem:
+- Sequencias, padroes e progressoes (PA e PG)
+rotulo: Lógica
+fonte:
+  nome: 'Portal da OBMEP, Material Teórico: Relações entre Coeficientes e Raízes (equação do 2º grau); Portal da
+    OBMEP, Material Teórico: Progressões Aritméticas; Portal da OBMEP, Material Teórico: Soma dos Termos de uma
+    PG Finita'
+  url: https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/4zs9olz7ab4sw.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A conta costuma ser curta. O ponto se perde ao montar a equação e ao responder o que a questão não pediu,
+      como a outra incógnita.
+- titulo: Números reais e numeração
+  pontos:
+  - texto: 'Racional pode virar fração de inteiros: 0,25, -3 e 0,333... entram. Irracional não pode: √2 e π. Os
+      dois juntos formam os números reais.'
+  - texto: Para comparar frações e raízes, passe tudo para decimal com três casas.
+  - texto: 'Ordem das operações: parênteses; potências e raízes; multiplicação e divisão; soma e subtração. No mesmo
+      nível, da esquerda para a direita.'
+  - texto: 'Quantidade de inteiros de A até B, contando os dois: B - A + 1.'
+  - texto: 'Exemplo: de 25 a 60 há 60 - 25 + 1 = 36 números. Todos têm dois algarismos, então são 72 algarismos
+      escritos.'
+- titulo: Equação e sistema do 1º grau
+  pontos:
+  - texto: 1. Chame de x o que a questão pede. 2. Traduza a frase em igualdade. 3. Isole x. 4. Teste no enunciado.
+  - texto: Com fração, multiplique todos os termos pelo MMC dos denominadores.
+  - texto: 'Sistema: isole uma incógnita e substitua na outra equação, ou some as equações para uma delas sumir.'
+  - texto: 'Exemplo: x + y = 12 e x - y = 4. Somando: 2x = 16, x = 8 e y = 4.'
+- titulo: Equação do 2º grau
+  pontos:
+  - texto: Na forma ax² + bx + c = 0, calcule Δ = b² - 4ac. As raízes são x = (-b ± √Δ) ÷ 2a.
+  - texto: 'Δ > 0: duas raízes reais diferentes. Δ = 0: duas iguais. Δ < 0: nenhuma raiz real.'
+  - texto: 'Atalho: a soma das raízes é -b/a e o produto é c/a. Com a = 1, procure dois números com essa soma e
+      esse produto.'
+  - texto: 'Exemplo: x² - 8x + 15 = 0. Soma 8 e produto 15: raízes 3 e 5.'
+  - texto: 'Sistema do 2º grau: se x + y = S e x × y = P, os números são as raízes de t² - St + P = 0.'
+- titulo: Progressão aritmética (PA)
+  pontos:
+  - texto: 'Cada termo é o anterior mais a razão r. Termo geral: an = a₁ + (n - 1) × r.'
+  - texto: 'Soma: primeiro mais último, vezes a quantidade de termos, dividido por 2.'
+  - texto: 'Exemplo: 4, 7, 10, ... O 10º termo é 4 + 9 × 3 = 31. A soma dos dez é (4 + 31) × 10 ÷ 2 = 175.'
+- titulo: Progressão geométrica (PG)
+  pontos:
+  - texto: 'Cada termo é o anterior vezes a razão q. Termo geral: an = a₁ × qⁿ ⁻ ¹.'
+  - texto: 'Soma, com q diferente de 1: a₁ × (qⁿ - 1) ÷ (q - 1).'
+  - texto: 'Exemplo: 5, 10, 20, ... O 6º termo é 5 × 2⁵ = 160. A soma dos seis é 5 × (64 - 1) ÷ 1 = 315.'
+- titulo: PA e PG lado a lado
+  pontos:
+  - texto: 'Como anda — PA: soma r; PG: multiplica por q'
+  - texto: 'Como achar a razão — PA: segundo termo menos o primeiro; PG: segundo termo dividido pelo primeiro'
+  - texto: 'Termo geral — PA: a₁ + (n - 1) × r; PG: a₁ × qⁿ ⁻ ¹'
+  - texto: 'Soma de n termos — PA: (a₁ + an) × n ÷ 2; PG: a₁ × (qⁿ - 1) ÷ (q - 1)'
+  - texto: 'Termo do meio — PA: média dos vizinhos; PG: o quadrado dele é o produto dos vizinhos'
+  - texto: A fórmula da soma da PG não serve para q = 1. Nesse caso, a soma é n vezes o primeiro termo.
+- titulo: Da frase para a conta
+  pontos:
+  - texto: 'O dobro de um número, menos 5 — Conta: 2x - 5'
+  - texto: 'O dobro da diferença entre um número e 5 — Conta: 2(x - 5)'
+  - texto: 'Um terço do salário — Conta: x/3'
+  - texto: 'Dois números consecutivos — Conta: x e x + 1'
+  - texto: 'A soma dos quadrados — Conta: x² + y²'
+  - texto: 'O quadrado da soma — Conta: (x + y)²'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: n - 1, não n. Do 1º ao 20º termo há 19 passos.
+  - texto: Do salário ou do que sobrou. "1/4 do salário" e "1/4 do restante" dão equações diferentes.
+  - texto: Soma com sinal trocado. Em x² - 5x + 6 = 0, a soma das raízes é 5, não -5.
+  - texto: Quadrado da soma e soma dos quadrados. (x + y)² tem um 2xy a mais que x² + y².
+  - texto: Qual incógnita? A resposta da outra incógnita quase sempre está entre as erradas.
+flashcards:
+- id: c01
+  frente: O que é número irracional?
+  verso: Número real que não pode ser escrito como fração de inteiros.
+  base: 'Exemplos: √2 e π'
+- id: c02
+  frente: 0,333... é racional ou irracional?
+  verso: Racional.
+  base: É igual a 1/3
+- id: c03
+  frente: Quantos inteiros há de 15 a 40, contando os dois?
+  verso: '26.'
+  base: 40 - 15 + 1 = 26
+- id: c04
+  frente: Qual é a fórmula do Δ?
+  verso: b² - 4ac.
+  base: Equação ax² + bx + c = 0
+- id: c05
+  frente: O que indica Δ negativo?
+  verso: Que a equação não tem raiz real.
+  base: Não existe raiz quadrada real de número negativo
+- id: c06
+  frente: Soma e produto das raízes?
+  verso: Soma -b/a e produto c/a.
+  base: 'x² - 8x + 15: soma 8, produto 15'
+- id: c07
+  frente: Termo geral da PA?
+  verso: Primeiro termo mais (n - 1) vezes a razão.
+  base: '4, 7, 10...: o 10º é 4 + 9 × 3 = 31'
+- id: c08
+  frente: Soma dos termos da PA?
+  verso: (Primeiro + último) × quantidade ÷ 2.
+  base: 'De 1 a 100: 101 × 100 ÷ 2 = 5.050'
+- id: c09
+  frente: Termo geral da PG?
+  verso: Primeiro termo vezes a razão elevada a n - 1.
+  base: '5, 10, 20...: o 6º é 5 × 32 = 160'
+- id: c10
+  frente: Soma dos termos da PG, com q diferente de 1?
+  verso: a₁ × (qⁿ - 1) ÷ (q - 1).
+  base: '5, 10, 20, 40: 5 × 15 = 75'
+- id: c11
+  frente: Qual é a razão da PG 81, 27, 9?
+  verso: 1/3.
+  base: 27 ÷ 81 = 1/3
+- id: c12
+  frente: Se x + y = S e xy = P, qual equação dá x e y?
+  verso: t² - St + P = 0.
+  base: 'Soma 7 e produto 12: 3 e 4'
+- id: c13
+  frente: Quanto vale x² + y² em função da soma e do produto?
+  verso: (x + y)² - 2xy.
+  base: 'Soma 7 e produto 12: 49 - 24 = 25 = 3² + 4²'
+questoes:
+- id: q01
+  enunciado: 'Um servidor gastou 1/3 do salário com moradia e 1/4 do salário com alimentação. Sobraram R$ 1.500,00.
+    O salário é de:'
+  alternativas:
+  - R$ 3.600,00
+  - R$ 3.000,00
+  - R$ 3.500,00
+  - R$ 4.200,00
+  - R$ 2.100,00
+  correta: A
+  base: x - x/3 - x/4 = 1.500; 5x/12 = 1.500; x = 3.600
+  explicacao: 'As duas frações são do salário inteiro. Juntas somam 7/12, e sobram 5/12. Quem calcula 1/4 do que
+    restou da moradia chega a R$ 3.000,00. Dica: Teste: 1.200 + 900 + 1.500 = 3.600.'
+- id: q02
+  enunciado: 'Em um estacionamento há 40 veículos, entre carros (4 rodas) e motos (2 rodas), num total de 130 rodas.
+    O número de motos é:'
+  alternativas:
+  - '25'
+  - '15'
+  - '20'
+  - '10'
+  - '30'
+  correta: B
+  base: 'Se todos fossem carros: 160 rodas. Sobram 30 rodas, 2 por moto: 30 ÷ 2 = 15 motos'
+  explicacao: 'Com c carros e m motos: c + m = 40 e 4c + 2m = 130. Daí vêm 25 carros e 15 motos. O 25 é a resposta
+    de outra pergunta. Dica: Atalho: suponha que todos são carros e veja quantas rodas sobram.'
+- id: q03
+  enunciado: 'As raízes da equação x² - 5x - 14 = 0 são:'
+  alternativas:
+  - -7 e 2
+  - -7 e -2
+  - -2 e 7
+  - 2 e 7
+  - 1 e 14
+  correta: C
+  base: Δ = 25 + 56 = 81; x = (5 ± 9) ÷ 2 = 7 ou -2
+  explicacao: 'A soma das raízes é 5 e o produto é -14. Só -2 e 7 atendem. O par -7 e 2 tem o produto certo, mas
+    a soma é -5. Dica: Produto negativo pede raízes de sinais opostos. Depois use a soma para acertar os sinais.'
+- id: q04
+  enunciado: 'Para que a equação x² - 6x + k = 0 tenha duas raízes reais iguais, o valor de k deve ser:'
+  alternativas:
+  - '36'
+  - '6'
+  - '3'
+  - '9'
+  - '-9'
+  correta: D
+  base: Δ = (-6)² - 4 × 1 × k = 0; k = 9; x² - 6x + 9 = (x - 3)²
+  explicacao: 'Raízes iguais pedem Δ = 0, isto é, 36 - 4k = 0. O 3 é a raiz repetida, não o valor de k. Dica: Com
+    a = 1, k é o quadrado da metade do coeficiente de x: metade de 6 é 3, e 3² = 9.'
+- id: q05
+  enunciado: 'Um terreno retangular tem 84 m² de área, e o comprimento tem 5 m a mais que a largura. A largura mede:'
+  alternativas:
+  - 12 m
+  - 6 m
+  - 5 m
+  - 14 m
+  - 7 m
+  correta: E
+  base: x² + 5x - 84 = 0; Δ = 25 + 336 = 361; x = (-5 + 19) ÷ 2 = 7
+  explicacao: 'Largura x e comprimento x + 5: x(x + 5) = 84. As raízes são 7 e -12, e medida não pode ser negativa.
+    Os 12 m são o comprimento. Dica: Teste as respostas: procure dois números com diferença 5 e produto 84.'
+- id: q06
+  enunciado: 'Em uma rodovia, a primeira câmera está no km 12 e as demais seguem a cada 7 km. A 20ª câmera está
+    no km:'
+  alternativas:
+  - '145'
+  - '152'
+  - '140'
+  - '138'
+  - '133'
+  correta: A
+  base: a₂₀ = 12 + 19 × 7 = 145
+  explicacao: 'Da 1ª à 20ª câmera há 19 intervalos. Usar 20 intervalos leva ao km 152. Esquecer o km inicial dá
+    133. Dica: Conte intervalos, não câmeras: sempre um a menos.'
+- id: q07
+  enunciado: 'Um candidato resolveu 20 questões no primeiro dia e, em cada dia seguinte, 5 a mais que no anterior.
+    Em 15 dias, ele resolveu ao todo:'
+  alternativas:
+  - 1.650 questões.
+  - 825 questões.
+  - 1.350 questões.
+  - 750 questões.
+  - 900 questões.
+  correta: B
+  base: a₁₅ = 20 + 14 × 5 = 90; S = 110 × 15 ÷ 2 = 825
+  explicacao: 'No 15º dia ele resolveu 90. A soma é (20 + 90) × 15 ÷ 2. Quem esquece de dividir por 2 encontra 1.650.
+    Dica: A média entre o primeiro e o último é 55. Multiplique por 15 dias.'
+- id: q08
+  enunciado: 'Um aviso foi enviado a 3 pessoas no primeiro dia. Em cada dia seguinte, o número de novos envios foi
+    o dobro do anterior. No 8º dia, foram enviados:'
+  alternativas:
+  - 768 avisos.
+  - 192 avisos.
+  - 384 avisos.
+  - 48 avisos.
+  - 765 avisos.
+  correta: C
+  base: a₈ = 3 × 2⁷ = 3 × 128 = 384
+  explicacao: 'Do 1º ao 8º dia o número dobra 7 vezes. Dobrar 8 vezes dá 768. O total somado dos oito dias seria
+    765, mas a pergunta é só sobre o 8º dia. Dica: Veja se a questão pede o termo ou a soma. As duas respostas costumam
+    aparecer.'
+- id: q09
+  enunciado: 'Dois números reais têm soma 13 e produto 40. A soma dos quadrados desses números é:'
+  alternativas:
+  - '169'
+  - '129'
+  - '209'
+  - '89'
+  - '249'
+  correta: D
+  base: 'x² + y² = 13² - 2 × 40 = 89. Os números são 5 e 8: 25 + 64 = 89'
+  explicacao: 'O quadrado da soma tem um 2xy a mais. Por isso se desconta o dobro do produto, 80. Descontar 40 uma
+    vez só dá 129. Dica: Se os números são fáceis de achar, ache-os e confira: 5 + 8 = 13 e 5 × 8 = 40.'
+- id: q10
+  enunciado: As folhas de um livro de ocorrências foram numeradas de 1 a 150, sem zeros à esquerda. Quantos algarismos
+    foram escritos?
+  alternativas:
+  - '339'
+  - '450'
+  - '363'
+  - '333'
+  - '342'
+  correta: E
+  base: 9 × 1 + 90 × 2 + 51 × 3 = 9 + 180 + 153 = 342
+  explicacao: 'São 9 números de um algarismo, 90 de dois e 51 de três. De 100 a 150 há 51 números, não 50. Quem
+    conta 50 chega a 339. Dica: Para contar de A até B com os dois incluídos: B - A + 1.'

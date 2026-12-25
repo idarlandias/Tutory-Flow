@@ -1,0 +1,344 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-di5
+origem: pacote
+nome: Teoria do crime (CP, arts. 13 a 31)
+assunto: Tipicidade, ilicitude, culpabilidade e punibilidade
+tambem:
+- 'Infracao penal: elementos, especies e sujeitos'
+- Erro de tipo, erro de proibicao e imputabilidade penal
+- Concurso de pessoas
+- 'Dos crimes: teoria do crime (CP art. 13 ao 25)'
+rotulo: Direito
+fonte:
+  nome: 'Código Penal, texto compilado, arts. 13 a 31 e 107 (Planalto); Lei de Introdução ao Código Penal, Decreto-Lei
+    3.914/1941 (Planalto); TJDFT, Direito Fácil: dolo eventual x culpa consciente e mais 6'
+  url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A prova dá um caso e pede o instituto: tentativa ou desistência, dolo ou culpa, erro de tipo ou de proibição.
+      As frações de pena também caem, e quase todas ficam entre um sexto e dois terços.'
+- titulo: 'Infração penal: espécies e sujeitos'
+  pontos:
+  - texto: Crime tem pena de reclusão ou detenção, com ou sem multa. Contravenção tem prisão simples ou multa, ou
+      as duas.
+    base: Lei de Introdução ao CP, art. 1º
+  - texto: Sujeito ativo é quem pratica a conduta. Sujeito passivo é o titular do bem atingido. O Estado também
+      é visto como sujeito passivo constante, porque todo crime viola a sua ordem.
+  - texto: Crime comum pode ser praticado por qualquer pessoa. Crime próprio exige uma qualidade do autor, como
+      ser funcionário público no peculato. De mão própria exige atuação pessoal, como no falso testemunho.
+- titulo: Elementos do crime
+  pontos:
+  - texto: 'Na visão mais usada em concurso, crime é fato típico, ilícito e culpável. A punibilidade é a consequência:
+      o direito de o Estado punir.'
+  - texto: 'Fato típico: conduta, resultado, nexo causal e tipicidade, que é o encaixe do fato na lei. Causa é a
+      ação ou omissão sem a qual o resultado não teria ocorrido.'
+    base: CP, art. 13
+  - texto: 'Omissão relevante: responde quem devia e podia agir, por ter dever legal de cuidado, por ter assumido
+      a responsabilidade ou por ter criado o risco.'
+    base: CP, art. 13, § 2º
+  - texto: 'Culpabilidade: imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.
+      Sem um deles, não há reprovação do autor.'
+  - texto: A punibilidade se extingue, entre outros casos, pela morte do agente, por anistia, graça ou indulto,
+      pela prescrição e pela decadência.
+    base: CP, art. 107
+- titulo: Consumação, tentativa, dolo e culpa
+  pontos:
+  - texto: 'Tentativa: a execução começa e o crime não se consuma por motivo alheio à vontade do agente. Em regra,
+      vale a pena do crime consumado, diminuída de um a dois terços.'
+    base: CP, art. 14, II e parágrafo único
+  - texto: Desistência voluntária é parar a execução. Arrependimento eficaz é impedir o resultado. Nos dois, o agente
+      só responde pelo que já praticou.
+    base: CP, art. 15
+  - texto: 'Arrependimento posterior: sem violência ou grave ameaça à pessoa, quem por vontade própria repara o
+      dano ou devolve a coisa até o recebimento da denúncia ou queixa tem a pena reduzida de um a dois terços.'
+    base: CP, art. 16
+  - texto: 'Crime impossível: não se pune a tentativa se o meio é absolutamente ineficaz ou o objeto é absolutamente
+      impróprio.'
+    base: CP, art. 17
+  - texto: 'Dolo: querer o resultado ou assumir o risco. Culpa: imprudência, negligência ou imperícia. Só se pune
+      a culpa quando a lei prevê.'
+    base: CP, art. 18
+- titulo: Erro, coação e ordem
+  pontos:
+  - texto: 'Erro de tipo: a pessoa se engana sobre um elemento do fato. Exclui o dolo, mas permite punir por culpa,
+      se a lei prevê a forma culposa.'
+    base: CP, art. 20
+  - texto: 'Erro de proibição: a pessoa sabe o que faz, mas não sabe que é proibido. Inevitável, isenta de pena.
+      Evitável, pode diminuir a pena de um sexto a um terço.'
+    base: CP, art. 21
+  - texto: Na coação irresistível e na ordem não manifestamente ilegal de superior hierárquico, só responde o autor
+      da coação ou da ordem.
+    base: CP, art. 22
+- titulo: O que afasta a ilicitude e a imputabilidade
+  pontos:
+  - texto: Não há crime em estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício
+      regular de direito. O excesso, doloso ou culposo, é punível.
+    base: CP, art. 23
+  - texto: 'Legítima defesa: uso moderado dos meios necessários contra agressão injusta, atual ou iminente, a direito
+      próprio ou de outra pessoa. Inclui o agente de segurança que protege vítima refém.'
+    base: CP, art. 25
+  - texto: 'Estado de necessidade: salvar direito de perigo atual que a pessoa não provocou por vontade. Quem tem
+      dever legal de enfrentar o perigo não pode alegar.'
+    base: CP, art. 24
+  - texto: Menor de 18 anos é inimputável. Emoção, paixão e embriaguez voluntária ou culposa não afastam a imputabilidade.
+    base: CP, arts. 27 e 28
+- titulo: Concurso de pessoas
+  pontos:
+  - texto: Quem concorre para o crime responde na medida da sua culpabilidade. Participação de menor importância
+      pode reduzir a pena de um sexto a um terço.
+    base: CP, art. 29, caput e § 1º
+  - texto: Condição pessoal não passa de um para outro, salvo se for elementar do crime. Por isso o particular que
+      sabe da condição do servidor responde com ele por peculato.
+    base: CP, art. 30
+  - texto: Ajuste, instigação e auxílio, em regra, não são puníveis se o crime nem chega a ser tentado.
+    base: CP, art. 31
+- titulo: O que cada causa afasta
+  pontos:
+  - texto: 'Erro de tipo inevitável — O que ela afasta: Dolo e culpa, e com eles o fato típico; Base: CP, art. 20'
+  - texto: 'Coação física irresistível — O que ela afasta: A conduta, e com ela o fato típico; Base: Doutrina, TJDFT'
+  - texto: 'Legítima defesa e demais causas do art. 23 — O que ela afasta: A ilicitude; Base: CP, art. 23'
+  - texto: 'Coação moral irresistível — O que ela afasta: A culpabilidade; Base: CP, art. 22'
+  - texto: 'Obediência a ordem não manifestamente ilegal — O que ela afasta: A culpabilidade; Base: CP, art. 22'
+  - texto: 'Erro de proibição inevitável — O que ela afasta: A culpabilidade; Base: CP, art. 21'
+  - texto: 'Doença mental com incapacidade inteira — O que ela afasta: A culpabilidade, por inimputabilidade; Base:
+      CP, art. 26'
+- titulo: Frações de pena
+  pontos:
+  - texto: 'Tentativa — Efeito na pena: Diminui de um a dois terços'
+  - texto: 'Arrependimento posterior — Efeito na pena: Reduz de um a dois terços'
+  - texto: 'Semi-imputável, art. 26, parágrafo único — Efeito na pena: Pode reduzir de um a dois terços'
+  - texto: 'Embriaguez acidental que só diminui a capacidade — Efeito na pena: Pode reduzir de um a dois terços'
+  - texto: 'Erro de proibição evitável — Efeito na pena: Pode diminuir de um sexto a um terço'
+  - texto: 'Participação de menor importância — Efeito na pena: Pode diminuir de um sexto a um terço'
+  - texto: 'Estado de necessidade em que era razoável exigir o sacrifício, art. 24, § 2º — Efeito na pena: Pode
+      reduzir de um a dois terços'
+  - texto: Quem quis participar de crime menos grave recebe a pena deste, aumentada até metade se o resultado mais
+      grave era previsível.
+    base: CP, art. 29, § 2º
+- titulo: Dolo eventual e culpa consciente
+  pontos:
+  - texto: 'Prevê o resultado? — Dolo eventual: Sim; Culpa consciente: Sim'
+  - texto: 'Atitude — Dolo eventual: Aceita o risco: se acontecer, aconteceu; Culpa consciente: Confia que vai evitar'
+  - texto: 'Base — Dolo eventual: Assumir o risco, CP, art. 18, I; Culpa consciente: Imprudência, negligência ou
+      imperícia, CP, art. 18, II'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Não quis continuar x não pôde continuar. Parou porque quis, desistência voluntária. Parou porque foi
+      impedido, tentativa.
+    base: CP, arts. 14, II, e 15
+  - texto: Impedir o resultado x reparar o dano. Arrependimento eficaz vem antes da consumação. Arrependimento posterior
+      vem depois dela e só reduz a pena.
+    base: CP, arts. 15 e 16
+  - texto: Atual x atual ou iminente. No estado de necessidade, o texto fala em perigo atual. Na legítima defesa,
+      em agressão atual ou iminente.
+    base: CP, arts. 24 e 25
+  - texto: Erro sobre o fato x erro sobre a proibição. Pegar mala alheia achando que é a sua é erro de tipo. Achar
+      que a conduta é permitida é erro de proibição.
+    base: CP, arts. 20 e 21
+  - texto: Embriaguez. Só isenta de pena a completa, por caso fortuito ou força maior, com incapacidade inteira.
+      Beber por vontade não isenta.
+    base: CP, art. 28
+flashcards:
+- id: c01
+  frente: Quais os três elementos do crime na visão mais usada em concurso?
+  verso: Fato típico, ilicitude e culpabilidade.
+  base: Doutrina majoritária
+- id: c02
+  frente: O que diferencia crime de contravenção?
+  verso: 'A pena: crime tem reclusão ou detenção; contravenção tem prisão simples ou multa.'
+  base: Decreto-Lei 3.914/1941, art. 1º
+- id: c03
+  frente: Quais os elementos do fato típico?
+  verso: Conduta, resultado, nexo causal e tipicidade.
+  base: Doutrina; CP, art. 13
+- id: c04
+  frente: Quais os elementos da culpabilidade?
+  verso: Imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa.
+  base: Doutrina; CP, arts. 21, 22 e 26
+- id: c05
+  frente: O que é crime próprio?
+  verso: O que exige uma qualidade especial do autor, como o peculato.
+  base: Doutrina, TJDFT
+- id: c06
+  frente: Quem é o sujeito passivo constante?
+  verso: O Estado.
+  base: Doutrina
+- id: c07
+  frente: Pena da tentativa?
+  verso: A do crime consumado, diminuída de um a dois terços, salvo disposição em contrário.
+  base: CP, art. 14, parágrafo único
+- id: c08
+  frente: Até quando vale o arrependimento posterior?
+  verso: Até o recebimento da denúncia ou da queixa.
+  base: CP, art. 16
+- id: c09
+  frente: O que o erro de tipo sempre exclui?
+  verso: O dolo.
+  base: CP, art. 20
+- id: c10
+  frente: Efeito do erro de proibição inevitável?
+  verso: Isenta de pena.
+  base: CP, art. 21
+- id: c11
+  frente: Quais são as causas do art. 23?
+  verso: Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.
+  base: CP, art. 23
+- id: c12
+  frente: Quem não pode alegar estado de necessidade?
+  verso: Quem tinha o dever legal de enfrentar o perigo.
+  base: CP, art. 24, § 1º
+- id: c13
+  frente: Emoção e paixão excluem a imputabilidade?
+  verso: Não.
+  base: CP, art. 28, I
+- id: c14
+  frente: Quando a condição pessoal se comunica ao outro agente?
+  verso: Quando é elementar do crime.
+  base: CP, art. 30
+- id: c15
+  frente: Instigar alguém é punível se o crime nem foi tentado?
+  verso: Em regra, não.
+  base: CP, art. 31
+questoes:
+- id: q01
+  enunciado: 'Salvo disposição em contrário, pune-se a tentativa com:'
+  alternativas:
+  - a pena do crime consumado, diminuída de um a dois terços.
+  - a pena do crime consumado, diminuída de um sexto a um terço.
+  - metade da pena do crime consumado.
+  - a pena do crime consumado, substituída por multa.
+  - a pena do crime consumado, sem redução.
+  correta: A
+  base: CP, art. 14, parágrafo único
+  explicacao: 'A redução é de um a dois terços. A fração de um sexto a um terço existe, mas é do erro de proibição
+    evitável e da participação de menor importância. Dica: As frações do assunto formam dois grupos: um a dois terços
+    e um sexto a um terço. Estude por grupo.'
+- id: q02
+  enunciado: 'Um homem entrou em uma casa vazia para furtar, separou alguns objetos e, sem que ninguém aparecesse
+    e podendo continuar, mudou de ideia e foi embora sem levar nada. Quanto ao furto, a situação é de:'
+  alternativas:
+  - tentativa.
+  - desistência voluntária.
+  - crime impossível.
+  - arrependimento posterior.
+  - arrependimento eficaz com redução de um a dois terços.
+  correta: B
+  base: CP, arts. 14, II, 15 e 16
+  explicacao: 'Ele podia seguir e parou por vontade própria, então responde só pelos atos já praticados. Na tentativa,
+    algo de fora impede a consumação. O arrependimento posterior vem depois do crime consumado. Dica: Faça o teste:
+    ele parou porque quis ou porque foi impedido?'
+- id: q03
+  enunciado: 'Na saída de um ônibus, uma passageira pegou a mala de outra pessoa, idêntica à sua, certa de que era
+    a própria. O engano era inevitável nas circunstâncias. Quanto ao furto, houve:'
+  alternativas:
+  - erro de proibição, que só diminui a pena.
+  - estado de necessidade, que exclui a ilicitude.
+  - erro de tipo, que exclui o dolo.
+  - crime tentado, porque a mala será devolvida.
+  - furto consumado, porque a mala era alheia.
+  correta: C
+  base: CP, art. 20
+  explicacao: 'Ela errou sobre um elemento do furto, o de a coisa ser alheia. Isso é erro de tipo e afasta o dolo.
+    No erro de proibição ela saberia que a mala é de outra pessoa e pensaria que pegar é permitido. Dica: Engano
+    sobre a coisa ou a situação é erro de tipo. Engano sobre a regra é erro de proibição.'
+- id: q04
+  enunciado: 'Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele:'
+  alternativas:
+  - perigo atual que não provocou, a direito próprio ou alheio.
+  - agressão injusta, somente atual, a direito seu.
+  - agressão injusta, já encerrada, a direito seu ou de outrem.
+  - injusta agressão, atual ou iminente, a direito seu ou de outrem.
+  - agressão justa ou injusta, atual ou iminente, a direito seu.
+  correta: D
+  base: CP, arts. 24 e 25
+  explicacao: 'A agressão precisa ser injusta e pode ser atual ou iminente. O direito pode ser do próprio agente
+    ou de outra pessoa. Falar em perigo atual é descrever o estado de necessidade. Dica: Confira quatro peças: injusta,
+    atual ou iminente, meios moderados, próprio ou de outrem.'
+- id: q05
+  enunciado: 'Um servidor cumpriu, nos estritos limites recebidos, ordem do superior hierárquico que não era manifestamente
+    ilegal, mas o fato constituía crime. De acordo com o Código Penal:'
+  alternativas:
+  - ninguém é punível, porque havia hierarquia.
+  - os dois respondem com a mesma pena.
+  - só é punível quem cumpriu a ordem.
+  - os dois respondem, com pena reduzida para o subordinado.
+  - só é punível o autor da ordem.
+  correta: E
+  base: CP, art. 22
+  explicacao: 'Se a ordem não é manifestamente ilegal e foi cumprida de forma estrita, responde apenas o superior.
+    Se a ilegalidade fosse evidente, a proteção do subordinado cairia. Dica: Procure a palavra "manifestamente".
+    Ela decide se o subordinado está protegido.'
+- id: q06
+  enunciado: 'O erro sobre a ilicitude do fato, quando evitável:'
+  alternativas:
+  - poderá diminuir a pena de um sexto a um terço.
+  - exclui o dolo e a culpa.
+  - isenta o agente de pena.
+  - poderá diminuir a pena de um a dois terços.
+  - não produz efeito, porque a lei é conhecida por todos.
+  correta: A
+  base: CP, art. 21
+  explicacao: 'Evitável, o erro de proibição pode diminuir a pena de um sexto a um terço. Se for inevitável, isenta
+    de pena. O desconhecimento da lei é inescusável, mas isso não elimina o erro sobre a ilicitude. Dica: Inevitável
+    isenta, evitável diminui. Não troque os pares.'
+- id: q07
+  enunciado: 'Sobre a embriaguez e a imputabilidade penal, é isento de pena o agente que, ao tempo da ação, era
+    inteiramente incapaz de entender o caráter ilícito do fato por embriaguez:'
+  alternativas:
+  - voluntária e completa.
+  - completa, proveniente de caso fortuito ou força maior.
+  - completa, qualquer que seja a sua causa.
+  - voluntária, se comprovada por exame.
+  - culposa e completa.
+  correta: B
+  base: CP, art. 28, II e § 1º
+  explicacao: 'A isenção pede embriaguez completa e acidental, isto é, por caso fortuito ou força maior. A voluntária
+    e a culposa não excluem a imputabilidade, mesmo quando completas. Dica: Só a palavra "completa" não basta. Procure
+    a origem da embriaguez.'
+- id: q08
+  enunciado: 'Um particular ajudou um servidor público a subtrair um computador da repartição, usando a facilidade
+    que o cargo do servidor oferecia. O particular sabia dessa condição. Em relação ao peculato, o particular:'
+  alternativas:
+  - não responde, porque condições pessoais nunca se comunicam.
+  - não responde, porque peculato é crime próprio de funcionário.
+  - responde com o servidor, porque a condição de funcionário é elementar do crime.
+  - só responde se também trabalhar para o poder público.
+  - responde apenas como testemunha do fato.
+  correta: C
+  base: CP, arts. 30 e 312, § 1º
+  explicacao: 'As condições pessoais, em regra, não se comunicam, mas a lei abre exceção para as elementares do
+    crime. Ser funcionário é elementar do peculato e alcança o particular que sabia disso. Dica: O art. 30 tem regra
+    e exceção. A palavra "nunca" costuma esconder a exceção.'
+- id: q09
+  enunciado: 'Um motorista dirigia acima do limite. Previu que poderia atropelar alguém, mas acreditou, com sinceridade,
+    que sua habilidade evitaria o acidente. Atropelou um pedestre. Quanto ao resultado, a atitude dele caracteriza:'
+  alternativas:
+  - dolo direto.
+  - dolo eventual.
+  - erro de tipo inevitável.
+  - culpa consciente.
+  - caso fortuito.
+  correta: D
+  base: CP, art. 18; TJDFT, Direito Fácil
+  explicacao: 'Ele previu o resultado e confiou que iria evitá-lo, o que é culpa consciente. No dolo eventual ele
+    aceitaria o resultado, como quem pensa que, se acontecer, tanto faz. Dica: Nos dois casos há previsão. A diferença
+    está em confiar ou em aceitar.'
+- id: q10
+  enunciado: 'Um salva-vidas contratado por um clube viu uma criança se afogar durante o seu turno. Podia socorrê-la
+    sem risco, mas nada fez, e ela morreu. Sobre a omissão dele, é correto afirmar que:'
+  alternativas:
+  - não tem relevância penal, porque só a ação pode ser causa de um resultado.
+  - é irrelevante, porque a causa da morte foi a água.
+  - só teria relevância se ele tivesse provocado o afogamento.
+  - só teria relevância se ele fosse parente da criança.
+  - é penalmente relevante, porque ele devia e podia agir para evitar o resultado.
+  correta: E
+  base: CP, art. 13, caput e § 2º, b
+  explicacao: 'A omissão conta quando a pessoa devia e podia agir. O salva-vidas assumiu a responsabilidade de impedir
+    esse resultado. Ter criado o risco é outra hipótese de dever, não a única. Dica: Cheque os dois verbos do parágrafo:
+    devia e podia. Faltando um, a omissão não é relevante.'

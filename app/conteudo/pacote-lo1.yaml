@@ -1,0 +1,266 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-lo1
+origem: pacote
+nome: Proposições, negação e equivalência
+assunto: Raciocinio logico e nocoes de logica
+rotulo: Lógica
+fonte:
+  nome: 'Portal da OBMEP, Material Teórico: A Linguagem dos Teoremas, Parte I (lógica proposicional); Unicamp, Matemática
+    Discreta, módulo 4: equivalências lógicas'
+  url: https://portaldaobmep.impa.br/uploads/material_teorico/cag55n75xyko.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A banca cobra negação e equivalência com frases do dia a dia. O ponto se perde ao negar só uma parte
+      da frase ou ao trocar a ordem da condicional.
+- titulo: Proposição e valor lógico
+  pontos:
+  - texto: Proposição é uma frase declarativa que só pode ser verdadeira (V) ou falsa (F). "O número 15 é primo"
+      é proposição, mesmo sendo falsa.
+  - texto: 'Não são proposições: pergunta, ordem, exclamação e sentença aberta, que é a frase com variável solta,
+      como x + 3 = 10.'
+  - texto: Simples tem uma ideia só. Composta junta duas ou mais ideias com conectivos.
+  - texto: 'Exemplo: "Pare no sinal" é ordem, então não entra. "O sinal está vermelho" é proposição, porque dá para
+      dizer se é V ou F.'
+- titulo: Conectivos
+  pontos:
+  - texto: 'E (p ∧ q): só é V quando as duas partes são V. Ou (p ∨ q): só é F quando as duas partes são F.'
+  - texto: 'Se..., então (p → q): só é F em um caso, quando a primeira parte é V e a segunda é F.'
+  - texto: 'Se e somente se (p ↔ q): é V quando as duas partes têm o mesmo valor. Ou..., ou...: é V quando só uma
+      delas é V.'
+  - texto: 'Exemplo: com p falsa e q falsa, p → q é V. Se a primeira parte é falsa, a condicional inteira já é verdadeira.'
+- titulo: Tabela-verdade em 3 passos
+  pontos:
+  - texto: 1. Conte as proposições simples diferentes. Com n delas, a tabela tem 2ⁿ linhas.
+  - texto: 2. Resolva primeiro as negações e os parênteses. 3. Feche com o conectivo principal.
+  - texto: Tudo V na última coluna é tautologia. Tudo F é contradição. Se mistura V e F, é contingência.
+  - texto: 'Exemplo: p ∨ ~p. Se p é V, dá V. Se p é F, então ~p é V e o resultado também dá V. É tautologia.'
+- titulo: Negação
+  pontos:
+  - texto: 'Negar o "e": negue as duas partes e troque "e" por "ou". Negar o "ou": negue as duas e troque "ou" por
+      "e".'
+  - texto: 'Negar o "se..., então": mantenha a primeira parte, troque por "e" e negue a segunda. A resposta não
+      começa com "se".'
+  - texto: 'Exemplo: a negação de "Estudo e trabalho" é "Não estudo ou não trabalho". A de "Se estudo, então passo"
+      é "Estudo e não passo".'
+- titulo: Equivalência e implicação
+  pontos:
+  - texto: Equivalentes têm a mesma tabela-verdade. A condicional tem duas formas que caem muito.
+  - texto: 'Volta negando: p → q equivale a ~q → ~p. Inverta a ordem e negue as duas. Nega ou mantém: p → q equivale
+      a ~p ∨ q.'
+  - texto: 'Implicação: em p → q sempre verdadeira, p é condição suficiente para q, e q é condição necessária para
+      p.'
+  - texto: 'Em argumento: suponha as premissas verdadeiras. De p → q com p, conclua q. De p → q com ~q, conclua
+      ~p.'
+  - texto: 'Exemplo: "Se chove, então alaga" e "Não alagou". Conclusão: não choveu. Só saber que alagou não permite
+      concluir que choveu.'
+- titulo: Tabela-verdade dos conectivos
+  pontos:
+  - texto: 'V e V — Resultado V: e, ou, se então, se e somente se; Resultado F: ou exclusivo'
+  - texto: 'V e F — Resultado V: ou, ou exclusivo; Resultado F: e, se então, se e somente se'
+  - texto: 'F e V — Resultado V: ou, se então, ou exclusivo; Resultado F: e, se e somente se'
+  - texto: 'F e F — Resultado V: se então, se e somente se; Resultado F: e, ou, ou exclusivo'
+  - texto: O "se então" só aparece na coluna do F na linha V e F.
+- titulo: Negação e equivalência
+  pontos:
+  - texto: 'p ∧ q — Negação: ~p ∨ ~q; Equivalente: q ∧ p'
+  - texto: 'p ∨ q — Negação: ~p ∧ ~q; Equivalente: ~p → q'
+  - texto: 'p → q — Negação: p ∧ ~q; Equivalente: ~q → ~p e também ~p ∨ q'
+  - texto: 'p ↔ q — Negação: ou p, ou q; Equivalente: (p → q) ∧ (q → p)'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Negar não é equivaler. A negação de p → q é p ∧ ~q. A equivalente é ~q → ~p. Leia o comando duas vezes.
+  - texto: Volta sem negar. De p → q não se conclui q → p, nem ~p → ~q.
+  - texto: Trocar só o conectivo. Na negação do "e" e do "ou", troca o conectivo e nega as duas partes.
+  - texto: Suficiente e necessária. A parte do "se" é a suficiente. A parte do "então" é a necessária.
+  - texto: Primeira parte falsa. A condicional com a primeira parte falsa é verdadeira, mesmo que a frase pareça
+      estranha.
+flashcards:
+- id: c01
+  frente: O que é uma proposição?
+  verso: Frase declarativa que só pode ser verdadeira ou falsa.
+  base: Pergunta, ordem, exclamação e frase com variável solta ficam de fora
+- id: c02
+  frente: Quando p ∧ q é verdadeira?
+  verso: Só quando p e q são verdadeiras.
+  base: Tabela do "e"
+- id: c03
+  frente: Quando p ∨ q é falsa?
+  verso: Só quando p e q são falsas.
+  base: Tabela do "ou"
+- id: c04
+  frente: Quando p → q é falsa?
+  verso: Só quando p é verdadeira e q é falsa.
+  base: Tabela do "se então"
+- id: c05
+  frente: Quando p ↔ q é verdadeira?
+  verso: Quando p e q têm o mesmo valor lógico.
+  base: Tabela do "se e somente se"
+- id: c06
+  frente: Quantas linhas tem a tabela com 3 proposições simples?
+  verso: 8 linhas.
+  base: 2 elevado a 3 = 8
+- id: c07
+  frente: Como negar p ∧ q?
+  verso: ~p ∨ ~q.
+  base: 'Lei de De Morgan: nega as duas e troca o conectivo'
+- id: c08
+  frente: Como negar p ∨ q?
+  verso: ~p ∧ ~q.
+  base: 'Lei de De Morgan: nega as duas e troca o conectivo'
+- id: c09
+  frente: Como negar p → q?
+  verso: p ∧ ~q.
+  base: Mantém a primeira e nega a segunda
+- id: c10
+  frente: Qual é a contrapositiva de p → q?
+  verso: ~q → ~p. Ela é equivalente a p → q.
+  base: Inverte a ordem e nega as duas
+- id: c11
+  frente: Como escrever p → q com "ou"?
+  verso: ~p ∨ q.
+  base: Nega a primeira ou mantém a segunda
+- id: c12
+  frente: O que é tautologia?
+  verso: Proposição composta verdadeira em todas as linhas da tabela.
+  base: 'Exemplo: p ∨ ~p'
+- id: c13
+  frente: Em p → q, qual é a condição suficiente?
+  verso: p é suficiente para q. E q é necessária para p.
+  base: A parte do "se" basta para a do "então"
+- id: c14
+  frente: De p → q e q, dá para concluir p?
+  verso: Não. Só se conclui q a partir de p, ou ~p a partir de ~q.
+  base: q → p não equivale a p → q
+questoes:
+- id: q01
+  enunciado: Assinale a frase que é uma proposição lógica.
+  alternativas:
+  - O número 15 é primo.
+  - Que trânsito difícil hoje!
+  - Reduza a velocidade perto da escola.
+  - x + 3 = 10.
+  - A que horas começa o plantão?
+  correta: A
+  base: '15 = 3 × 5, logo a frase tem valor definido: F. As outras são ordem, exclamação, sentença aberta e pergunta.'
+  explicacao: 'Proposição é frase declarativa que pode ser V ou F. "O número 15 é primo" é falsa, mas é proposição.
+    A igualdade com x depende do valor de x, por isso é sentença aberta. Dica: Frase falsa também é proposição.
+    O teste é: dá para dizer V ou F?'
+- id: q02
+  enunciado: 'Sabe-se que p é verdadeira, q é falsa e r é verdadeira. Nessas condições, é verdadeira a proposição:'
+  alternativas:
+  - p ∧ q
+  - q → ~r
+  - ~p ∨ q
+  - p → q
+  - p ↔ q
+  correta: B
+  base: q → ~r = F → F = V; p ∧ q = F; p → q = F; ~p ∨ q = F ∨ F = F; p ↔ q = F
+  explicacao: 'Em q → ~r, a primeira parte é falsa, então a condicional é verdadeira. Já p → q é o único caso falso
+    da condicional: V seguido de F. Dica: Procure condicional com a primeira parte falsa: ela é V sem olhar o resto.'
+- id: q03
+  enunciado: 'A negação de "O semáforo está com defeito e o agente está no cruzamento" é:'
+  alternativas:
+  - O semáforo não está com defeito ou o agente está no cruzamento.
+  - O semáforo não está com defeito e o agente não está no cruzamento.
+  - O semáforo não está com defeito ou o agente não está no cruzamento.
+  - O semáforo está com defeito ou o agente está no cruzamento.
+  - O semáforo está com defeito e o agente não está no cruzamento.
+  correta: C
+  base: ~(p ∧ q) equivale a ~p ∨ ~q
+  explicacao: 'Para negar o "e", nega-se cada parte e o conectivo vira "ou". Manter o "e" com as duas partes negadas
+    é a negação do "ou". Dica: Corte primeiro as respostas que mantiveram o "e".'
+- id: q04
+  enunciado: Qual é a negação de "Se o condutor avança o sinal vermelho, então ele é autuado"?
+  alternativas:
+  - Se o condutor não avança o sinal vermelho, então ele não é autuado.
+  - Se o condutor avança o sinal vermelho, então ele não é autuado.
+  - O condutor não avança o sinal vermelho e é autuado.
+  - O condutor avança o sinal vermelho e não é autuado.
+  - O condutor não avança o sinal vermelho ou é autuado.
+  correta: D
+  base: ~(p → q) equivale a p ∧ ~q
+  explicacao: 'A condicional só é falsa quando a primeira parte acontece e a segunda não. Essa situação é a negação.
+    A frase com "não avança ou é autuado" é equivalente à original, não a negação dela. Dica: Negação de "se então"
+    não começa com "se". Duas respostas saem na hora.'
+- id: q05
+  enunciado: 'A proposição "Se chove, então a pista fica molhada" é logicamente equivalente a:'
+  alternativas:
+  - Se não chove, então a pista não fica molhada.
+  - Chove ou a pista fica molhada.
+  - Se a pista fica molhada, então chove.
+  - Chove e a pista não fica molhada.
+  - Se a pista não fica molhada, então não chove.
+  correta: E
+  base: p → q equivale a ~q → ~p
+  explicacao: 'A forma equivalente inverte a ordem e nega as duas partes. Só negar, ou só inverter, muda o sentido:
+    a pista pode ficar molhada por outro motivo. Dica: Volta negando. Se só voltou ou só negou, está errada.'
+- id: q06
+  enunciado: 'Considere: "Se o veículo está sobre a calçada, então ele está irregular". Uma proposição equivalente
+    é:'
+  alternativas:
+  - O veículo não está sobre a calçada ou está irregular.
+  - O veículo está sobre a calçada ou não está irregular.
+  - O veículo não está sobre a calçada ou não está irregular.
+  - O veículo está sobre a calçada e está irregular.
+  - O veículo não está sobre a calçada e está irregular.
+  correta: A
+  base: p → q equivale a ~p ∨ q
+  explicacao: 'Para trocar "se então" por "ou", nega-se a primeira parte e mantém-se a segunda. Negar a segunda,
+    ou usar "e", produz outra tabela-verdade. Dica: Guarde a regra curta: nega a primeira OU mantém a segunda.'
+- id: q07
+  enunciado: 'A proposição composta (p → q) ∨ (p ∧ ~q) é:'
+  alternativas:
+  - falsa em todas as linhas, ou seja, uma contradição.
+  - verdadeira em todas as linhas, ou seja, uma tautologia.
+  - falsa apenas quando p e q são falsas.
+  - verdadeira apenas quando p e q são verdadeiras.
+  - falsa apenas quando p é verdadeira e q é falsa.
+  correta: B
+  base: 'Linhas VV, VF, FV, FF: V ∨ F, F ∨ V, V ∨ F, V ∨ F = V, V, V, V'
+  explicacao: 'A segunda parte é a negação da primeira. Uma proposição "ou" a sua negação é sempre verdadeira. Quando
+    p é V e q é F, a primeira parte é F, mas a segunda é V. Dica: Repare se uma parte é a negação da outra. Com
+    "ou" dá tautologia; com "e" dá contradição.'
+- id: q08
+  enunciado: 'Considere verdadeiras as premissas: se Ana está de plantão, então Bruno está de folga; se Bruno está
+    de folga, então Carla dirige a viatura; Carla não dirige a viatura. É correto concluir que:'
+  alternativas:
+  - Ana está de plantão e Bruno não está de folga.
+  - Ana não está de plantão e Bruno está de folga.
+  - Ana não está de plantão e Bruno não está de folga.
+  - Ana está de plantão e Bruno está de folga.
+  - Ana está de plantão ou Bruno está de folga.
+  correta: C
+  base: De q → r e ~r vem ~q. De p → q e ~q vem ~p.
+  explicacao: 'Comece pelo fato certo: Carla não dirige. Então Bruno não está de folga e, voltando mais um passo,
+    Ana não está de plantão. Dica: Comece pela premissa simples e volte negando, uma condicional por vez.'
+- id: q09
+  enunciado: 'Sobre a proposição verdadeira "Se um número inteiro é múltiplo de 10, então ele é múltiplo de 5",
+    é correto afirmar que ser múltiplo de:'
+  alternativas:
+  - 10 é condição necessária para ser múltiplo de 5.
+  - 5 é condição suficiente para ser múltiplo de 10.
+  - 10 é condição necessária e suficiente para ser múltiplo de 5.
+  - 10 é condição suficiente para ser múltiplo de 5.
+  - 5 é condição necessária e suficiente para ser múltiplo de 10.
+  correta: D
+  base: 'Em p → q, p é suficiente para q e q é necessária para p. Contraexemplo: 15.'
+  explicacao: 'A parte do "se" é suficiente: ser múltiplo de 10 já garante ser múltiplo de 5. Não é necessária,
+    porque 15 é múltiplo de 5 sem ser de 10. Dica: Teste com um número. O 15 derruba quatro respostas.'
+- id: q10
+  enunciado: Quantas linhas tem a tabela-verdade da proposição [(p → q) ∧ (r ∨ ~s)] → (p ∨ s)?
+  alternativas:
+  - 4 linhas.
+  - 8 linhas.
+  - 64 linhas.
+  - 32 linhas.
+  - 16 linhas.
+  correta: E
+  base: 2⁴ = 16
+  explicacao: 'São quatro proposições simples diferentes: p, q, r e s. As que se repetem contam uma vez só. Quem
+    conta seis letras chega a 64, e quem faz 2 vezes 4 chega a 8. Dica: Conte letras diferentes, não aparições.
+    A negação também não acrescenta linha.'
