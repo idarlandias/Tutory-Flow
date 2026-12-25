@@ -8,9 +8,8 @@ from __future__ import annotations
 
 import re
 from dataclasses import dataclass, field
-from functools import lru_cache
 
-from app.leis.texto import ARTIGO, ROTULO, Artigo, Dispositivo, ler_fonte
+from app.leis.texto import ARTIGO, ROTULO, Artigo, Dispositivo, ler_fonte, uma_vez
 
 CAMPOS = {"Infração": "natureza", "Penalidade": "penalidade", "Medida administrativa": "medida"}
 NATUREZAS = ("gravíssima", "grave", "média", "leve")
@@ -84,7 +83,7 @@ def linhas_do_artigo(artigo: Artigo) -> list[Linha]:
     return linhas
 
 
-@lru_cache(maxsize=1)
+@uma_vez
 def tabela() -> tuple[Linha, ...]:
     fonte = ler_fonte("ctb-art-161-a-255.txt")
     return tuple(
