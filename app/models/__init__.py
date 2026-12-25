@@ -24,6 +24,7 @@ from app.models.entities import (
     TipoRegistro,
 )
 from app.models.apoio import Anotacao, AulaConteudo
+from app.models.lei_seca import TentativaLeiSeca
 from app.models.simulado import RespostaSimulado, SimuladoFeito
 
 __all__ = [
@@ -52,6 +53,7 @@ __all__ = [
     "Sessao",
     "SimuladoFeito",
     "StatusMeta",
+    "TentativaLeiSeca",
     "TipoMeta",
     "TipoRegistro",
 ]

@@ -23,6 +23,7 @@ from app.routers import (
     desempenho,
     erros,
     estudo,
+    lei_seca,
     mapa,
     materiais,
     metas,
@@ -131,6 +132,7 @@ app.include_router(materiais.router)
 app.include_router(registros.router)
 app.include_router(apostas.router)
 app.include_router(cronograma.router)
+app.include_router(lei_seca.router)
 app.include_router(cobertura.router)
 app.include_router(erros.router)
 app.include_router(tarefas.router)

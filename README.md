@@ -459,7 +459,7 @@ PDF passa antes por `pdftotext -layout`). Os testes (`tests/test_conteudo.py`) n
 arquivo e refazem o gabarito:
 
 - lei (CTB), Acordo Ortografico e Manual de Redacao: repetem a conferencia contra o trecho
-  guardado em `tests/fontes/`;
+  guardado em `tests/fontes/` ou `app/leis/fontes/`;
 - infracoes (CTB, arts. 161 a 255): a gravidade, a multa, a suspensao e a medida
   administrativa de cada alternativa sao relidas no artigo guardado; so a do gabarito pode
   bater com a lei;
@@ -574,6 +574,22 @@ artigo citado e o aviso do assunto diz isso.
 pega enunciado ambiguo. E a lei muda: se a data de conferencia de um assunto estiver
 antiga, rode o script de novo contra a pagina atual. O resumo tambem nao substitui a
 leitura da lei nem o seu material; ele e o roteiro e o treino.
+
+### Lei seca (`/lei-seca`, `app/services/lei_seca.py`)
+
+Bloco do dia com 5 a 10 artigos do CTB, em quatro passos: certo ou errado antes de ler, texto
+literal com destaques e Ouvir, o mesmo texto com as palavras escondidas, e a caca a um detalhe
+trocado. A meta de lei seca da tela Hoje abre o bloco.
+
+- **Fonte**: `app/leis/fontes/`, tirada da pagina compilada do Planalto (arts. 26 a 67, 161 a 255 e
+  269 a 279-A). Nada e resumido: juntar os dispositivos devolve o artigo inteiro, e o teste cobra.
+  Texto novo entra ali; o que nao esta ali aparece como "nao conferido".
+- **Versao alterada** (passos 1 e 4) nasce so de `trocas()`, em `app/leis/texto.py`, e vem rotulada.
+- **Nota do artigo**: media dos passos 3 e 4 na ultima rodada; dominado com 80% ou mais.
+- **Erro** vira cartao na fila de `/estudo/revisar`: 1, 3, 7, 14 e 30 dias. O cartao e montado do
+  texto; se a lei mudar na fonte, o cartao antigo some.
+- **Tabela de infracoes** (`/lei-seca/infracoes`): arts. 162 a 255, com coluna para esconder.
+- Tabela nova no banco: `lei_seca_tentativas`.
 
 ## Estrutura
 

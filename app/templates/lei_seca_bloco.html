@@ -1,0 +1,161 @@
+{% extends "base.html" %}
+{% block titulo %}{{ b.rotulo }} · Lei seca{% endblock %}
+{% from "partials/lei_artigo.html" import avisos, literal, fonte, RECUO %}
+{% from "partials/ouvir.html" import botao_ouvir, velocidade_ouvir %}
+{% set BOTAO = 'flex min-h-12 w-full items-center justify-center rounded-xl bg-sky-600 px-5 text-base font-bold text-white hover:bg-sky-500 sm:w-auto' %}
+{% set CARTAO = 'mt-3 rounded-2xl border border-slate-800 bg-slate-900 p-4' %}
+{% block largura %}max-w-2xl{% endblock %}
+{% block conteudo %}
+<a href="/lei-seca" class="inline-flex min-h-10 items-center text-sm text-sky-400">&larr; Lei seca</a>
+<h1 class="text-xl font-extrabold tracking-tight">{{ b.rotulo }}</h1>
+<p class="text-sm text-slate-400">{{ b.titulo_do_tema }} &middot; {{ b.artigos | length }} artigos &middot; cerca de {{ b.minutos }} min</p>
+
+<nav class="mt-3 grid grid-cols-4 gap-1 text-center text-xs font-semibold" aria-label="Passos do bloco">
+  {% for n, nome in [(1, 'Tentar'), (2, 'Ler'), (3, 'Lembrar'), (4, 'Caçar')] %}
+  <a href="/lei-seca/{{ b.chave }}?passo={{ n }}" {% if passo == n %}aria-current="step"{% endif %}
+     class="flex min-h-10 items-center justify-center rounded-lg {{ 'bg-sky-600 text-white' if passo == n else 'bg-slate-800 text-slate-300' }}">{{ n }}. {{ nome }}</a>
+  {% endfor %}
+</nav>
+
+{% if passo == 1 %}
+  {% if correcao is defined %}
+  <h2 class="mt-5 font-bold">Você acertou {{ correcao | selectattr('acertou') | list | length }} de {{ correcao | length }}</h2>
+  <p class="text-sm text-slate-400">Não entra na nota: serviu para você ler procurando a resposta.</p>
+  {% for c in correcao %}
+  {% set a = c.afirmacao %}
+  <article class="{{ CARTAO }}">
+    <p class="text-sm font-bold {{ 'text-emerald-400' if c.acertou else 'text-rose-400' }}">{{ '✓ Acertou' if c.acertou else '✗ Errou, virou flashcard' }}: a afirmação está {{ 'certa' if a.certa else 'errada' }}</p>
+    {% if a.troca %}<p class="mt-1 text-sm">Trocaram <b>{{ a.troca.certo }}</b> por <b>{{ a.troca.errado }}</b>.</p>{% endif %}
+    <p class="mt-2 text-xs text-slate-500">Texto da lei &middot; {{ a.base }}</p>
+    <div class="lei">{{ literal(a.contexto + (a.dispositivo,)) }}</div>
+  </article>
+  {% endfor %}
+  <a href="/lei-seca/{{ b.chave }}?passo=2" class="mt-4 {{ BOTAO }}">Ler os artigos</a>
+  {% else %}
+  <h2 class="mt-5 font-bold">Certo ou errado, antes de ler</h2>
+  <p class="text-sm text-slate-400">Chute se precisar. Algumas afirmações têm um detalhe trocado de propósito.</p>
+  <form method="post" action="/lei-seca/{{ b.chave }}/tentar">
+    <input type="hidden" name="rodada" value="{{ rodada }}">
+    {% for a in afirmacoes %}
+    {% set q = loop.index0 %}
+    <fieldset class="{{ CARTAO }}">
+      <legend class="sr-only">Afirmação {{ loop.index }}</legend>
+      <p class="text-xs font-semibold text-slate-500">{{ loop.index }} de {{ afirmacoes | length }} &middot; segundo o art. {{ a.artigo.numero }} do CTB</p>
+      {% for x in a.contexto %}<p class="mt-1 text-sm text-slate-400">{{ x.sem_notas }}</p>{% endfor %}
+      <p class="mt-1 leading-relaxed">{{ a.texto }}</p>
+      <div class="mt-3 grid grid-cols-2 gap-2">
+        {% for valor, nome in [('certo', 'Certo'), ('errado', 'Errado')] %}
+        <label class="flex min-h-12 cursor-pointer items-center justify-center gap-2 rounded-xl border border-slate-700 font-semibold">
+          <input type="radio" name="q{{ q }}" value="{{ valor }}" required class="h-5 w-5"> {{ nome }}</label>
+        {% endfor %}
+      </div>
+    </fieldset>
+    {% endfor %}
+    <button class="mt-4 {{ BOTAO }}">Conferir</button>
+  </form>
+  {% endif %}
+
+{% elif passo == 2 %}
+  <h2 class="mt-5 font-bold">Leia ou ouça o texto da lei</h2>
+  <p class="lei text-sm text-slate-400">Em destaque: <mark class="m-verbo">verbo</mark>, <mark class="m-numero">número</mark>, <mark class="m-prazo">prazo</mark>, <mark class="m-orgao">órgão</mark>, <mark class="m-chave">salvo, vedado, sempre, somente</mark>, <mark class="m-natureza">natureza, medida ou via</mark>.</p>
+  <div class="mt-2 flex flex-wrap items-center gap-2">{{ botao_ouvir('#bloco-inteiro', 'Ouvir tudo') }}{{ velocidade_ouvir() }}</div>
+  <div id="bloco-inteiro">
+  {% for a in b.artigos %}
+  <article class="{{ CARTAO }}">
+    <div class="flex items-center justify-between gap-2" data-ouvir-pular>
+      <h3 class="font-bold">Art. {{ a.numero }}</h3>{{ botao_ouvir('#art-' ~ a.numero) }}
+    </div>
+    {{ avisos(a) }}
+    <div id="art-{{ a.numero }}" class="lei">{{ literal(a.dispositivos) }}</div>
+  </article>
+  {% endfor %}
+  </div>
+  <a href="/lei-seca/{{ b.chave }}?passo=3" class="mt-4 {{ BOTAO }}">Agora lembrar de cabeça</a>
+
+{% elif passo == 3 %}
+  <h2 class="mt-5 font-bold">Complete de cabeça</h2>
+  <p class="text-sm text-slate-400">Diga a palavra e toque para conferir. Se errou, toque de novo: ela fica vermelha e vira flashcard.</p>
+  <article class="{{ CARTAO }}">
+    <p class="text-xs font-semibold text-slate-500">Tela {{ i + 1 }} de {{ telas }}</p>
+    <h3 class="font-bold">Art. {{ artigo.numero }}{% if partes > 1 %} <span class="text-sm font-semibold text-slate-400">(parte {{ parte }} de {{ partes }})</span>{% endif %}</h3>
+    {% if parte > 1 %}<p class="mt-1 text-sm text-slate-400">{{ artigo.dispositivos[0].sem_notas }}</p>{% endif %}
+    <div class="lei">
+      {% for d in dispositivos %}
+      <p class="mt-1.5 {{ RECUO[d.nivel] }} {{ 'text-slate-500' if d.sem_vigor }}">
+        {%- for t in d.trechos -%}
+        {%- if t.tipo == 'nota' %}<span class="nota">{{ t.texto }}</span>
+        {%- elif t.tipo and not d.sem_vigor %}<button type="button" class="lacuna" data-lacuna="{{ chave_do_cartao(artigo, d, t.inicio) }}" data-palavra="{{ t.texto }}" aria-label="palavra escondida">?</button>
+        {%- else %}{{ t.texto }}{% endif -%}
+        {%- endfor -%}
+      </p>
+      {% endfor %}
+    </div>
+  </article>
+  <form method="post" action="/lei-seca/{{ b.chave }}/lembrar" data-lembrar class="mt-4">
+    <input type="hidden" name="i" value="{{ i }}">
+    <p data-placar class="mb-2 text-sm font-semibold text-slate-300" aria-live="polite"></p>
+    <div class="flex flex-col gap-2 sm:flex-row">
+      <button data-enviar disabled class="{{ BOTAO }} disabled:opacity-40">{{ 'Próximo' if i + 1 < telas else 'Ir para a caça' }}</button>
+      <button type="button" data-nao-sei class="min-h-12 rounded-xl border border-slate-700 px-5 font-semibold text-slate-300">Não sei as que faltam</button>
+    </div>
+  </form>
+
+{% elif passo == 4 %}
+  {% if respondida is defined %}
+  <h2 class="mt-5 font-bold {{ 'text-emerald-400' if acertou else 'text-rose-400' }}">{{ '✓ Achou a troca' if acertou else '✗ Não era essa. Virou flashcard' }}</h2>
+  <article class="{{ CARTAO }}">
+    <p class="text-sm">Trocaram <b>{{ caca.troca.certo }}</b> por <b>{{ caca.troca.errado }}</b>.</p>
+    <p class="mt-2 text-xs text-slate-500">Texto da lei &middot; art. {{ artigo.numero }}{% if caca.troca.dispositivo.endereco != 'caput' %}, {{ caca.troca.dispositivo.endereco }}{% endif %}</p>
+    <div class="lei">{{ literal(acima(artigo, caca.troca.dispositivo) + [caca.troca.dispositivo]) }}</div>
+    {% set nota = s.nota(artigo.chave) %}
+    {% if nota is not none %}
+    <p class="mt-3 text-sm font-semibold {{ 'text-emerald-400' if nota >= 0.8 else 'text-amber-400' }}">Nota do art. {{ artigo.numero }}: {{ (nota * 100) | int }}%{{ ', dominado' if nota >= 0.8 else ', precisa de 80%' }}</p>
+    {% else %}<p class="mt-3 text-sm text-slate-400">A nota do artigo sai quando você fizer também o passo 3.</p>{% endif %}
+  </article>
+  <a href="/lei-seca/{{ b.chave }}?{{ 'passo=4&i=' ~ (i + 1) if i + 1 < telas else 'passo=5' }}" class="mt-4 {{ BOTAO }}">{{ 'Próximo artigo' if i + 1 < telas else 'Ver o resultado' }}</a>
+  {% else %}
+  <h2 class="mt-5 font-bold">Ache a palavra trocada</h2>
+  <p class="text-sm text-slate-400">Um detalhe foi alterado de propósito. Toque nele.</p>
+  <form method="post" action="/lei-seca/{{ b.chave }}/cacar" class="{{ CARTAO }}">
+    <input type="hidden" name="artigo" value="{{ artigo.chave }}">
+    <input type="hidden" name="rodada" value="{{ rodada }}">
+    <p class="text-xs font-semibold text-amber-400">Versão alterada para treino, não é o texto da lei</p>
+    <p class="mt-1 text-xs text-slate-500">Artigo {{ i + 1 }} de {{ telas }}{% if caca.recorte %} &middot; trecho do art. {{ artigo.numero }}{% endif %}</p>
+    <div class="caca">
+      {% for l in caca.linhas %}
+      <p class="{{ RECUO[l.dispositivo.nivel] }}">
+        {% for p in l.palavras %}<label><input type="radio" name="posicao" value="{{ p.posicao }}" required class="sr-only"><span>{{ p.texto }}</span></label> {% endfor %}
+      </p>
+      {% endfor %}
+    </div>
+    <button class="mt-4 {{ BOTAO }}">É esta a troca</button>
+  </form>
+  {% endif %}
+
+{% else %}
+  <section class="{{ CARTAO }}">
+    <h2 class="text-lg font-bold">{{ resumo.dominados }} de {{ resumo.total }} artigos dominados</h2>
+    <p class="text-sm text-slate-400">Dominado é 80% ou mais na média entre lembrar e caçar. O que você errou volta em 1, 3, 7, 14 e 30 dias.</p>
+    <ul class="mt-3 text-sm">
+      {% for a in b.artigos %}
+      {% set nota = s.nota(a.chave) %}
+      <li class="flex items-center justify-between border-t border-slate-800 py-2">
+        <span class="font-semibold">Art. {{ a.numero }}</span>
+        <span class="{{ 'text-slate-500' if nota is none else ('text-emerald-400' if nota >= 0.8 else 'text-amber-400') }}">
+          {%- if nota is none %}{{ 'incompleto' if a in b.cacar or a in (b.lembrar | map(attribute=0) | list) else 'só leitura' }}{% else %}{{ (nota * 100) | int }}%{{ ', dominado' if nota >= 0.8 else ', refazer' }}{% endif -%}
+        </span>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% if meta %}
+  <form method="post" action="/lei-seca/{{ b.chave }}/concluir" class="mt-4"><button class="{{ BOTAO }}">Concluir a meta de hoje ({{ meta.minutos | hm }})</button></form>
+  {% endif %}
+  <div class="mt-2 flex flex-wrap gap-4 text-sm font-semibold text-sky-400">
+    <a href="/lei-seca/{{ b.chave }}?passo=3" class="inline-flex min-h-10 items-center">Refazer o bloco</a>
+    {% if proximo %}<a href="/lei-seca/{{ proximo.chave }}" class="inline-flex min-h-10 items-center">Próximo: {{ proximo.rotulo }}</a>{% endif %}
+  </div>
+{% endif %}
+{{ fonte(fontes) }}
+{% if passo == 3 %}<script src="/static/lei-seca.js?v=1" defer></script>{% endif %}
+{% endblock %}

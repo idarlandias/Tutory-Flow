@@ -212,3 +212,51 @@ html[data-tema="claro"] [data-ouvir][aria-pressed="true"] { border-color: #1b5eb
 html[data-tema="claro"] .trilho { stroke: #e2e8f0; }
 html[data-tema="claro"] .anel-dia { stroke: #2370cd; }
 html[data-tema="claro"] .no-atual { box-shadow: 0 0 0 5px rgba(27, 100, 190, .16); }
+
+/* ------------------------------------------------------------ Lei seca
+   Cada tipo de palavra tem cor E traco proprios: quem nao distingue a cor
+   ainda distingue o sublinhado. O texto em si nunca muda. */
+.lei { line-height: 1.75; overflow-wrap: anywhere; }
+.lei mark { background: none; color: inherit; font-weight: 700; padding: 0 1px;
+            text-decoration-line: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.lei .m-verbo    { color: #7dd3fc; text-decoration-style: solid; }
+.lei .m-numero   { color: #fcd34d; text-decoration-style: double; }
+.lei .m-prazo    { color: #fcd34d; text-decoration-style: dashed; }
+.lei .m-orgao    { color: #c4b5fd; text-decoration-style: dotted; }
+.lei .m-chave    { color: #fda4af; text-decoration-style: wavy; text-decoration-thickness: 1px; }
+.lei .m-natureza, .lei .m-via { color: #6ee7b7; text-decoration-style: solid; }
+.lei .nota { font-size: .72em; opacity: .65; }
+.lacuna { display: inline-block; min-width: 4.5rem; min-height: 40px; padding: 4px 10px; margin: 2px 0;
+          border: 1.5px dashed #64748b; border-radius: 8px; font-weight: 700; line-height: 1.5; text-align: center; }
+.lacuna[data-estado="sabia"] { border: 1.5px solid #10b981; color: #6ee7b7; }
+.lacuna[data-estado="errei"] { border: 1.5px solid #f43f5e; color: #fda4af; text-decoration: underline wavy; }
+.caca { line-height: 2.5; }
+.caca label { cursor: pointer; }
+.caca label span { padding: 8px 2px; border-radius: 6px; }
+.caca input:checked + span { background: #0369a1; color: #fff; }
+.caca input:focus-visible + span { outline: 2px solid #38bdf8; }
+.tabela-lei { border-collapse: separate; border-spacing: 0; min-width: 760px; width: 100%; }
+.tabela-lei th, .tabela-lei td { padding: 10px; text-align: left; vertical-align: top; border-bottom: 1px solid #1e293b; }
+.tabela-lei th:first-child, .tabela-lei td:first-child { position: sticky; left: 0; background: #0f172a; z-index: 1; }
+.tabela-lei[data-coluna="conduta"] td[data-c="conduta"]:not(.aberta),
+.tabela-lei[data-coluna="natureza"] td[data-c="natureza"]:not(.aberta),
+.tabela-lei[data-coluna="penalidade"] td[data-c="penalidade"]:not(.aberta),
+.tabela-lei[data-coluna="medida"] td[data-c="medida"]:not(.aberta) {
+  color: transparent; cursor: pointer; user-select: none;
+  background: repeating-linear-gradient(45deg, #1e293b 0 6px, #273449 6px 12px); }
+[data-esconder][aria-pressed="true"] { background: #0284c7 !important; color: #fff !important; }
+html[data-tema="claro"] .lei .m-verbo { color: #075985; }
+html[data-tema="claro"] .lei .m-numero, html[data-tema="claro"] .lei .m-prazo { color: #92400e; }
+html[data-tema="claro"] .lei .m-orgao { color: #5b21b6; }
+html[data-tema="claro"] .lei .m-chave { color: #9f1239; }
+html[data-tema="claro"] .lei .m-natureza, html[data-tema="claro"] .lei .m-via { color: #065f46; }
+html[data-tema="claro"] .lei .nota { opacity: .8; }
+html[data-tema="claro"] .lacuna[data-estado="sabia"] { color: #065f46; }
+html[data-tema="claro"] .lacuna[data-estado="errei"] { color: #9f1239; }
+html[data-tema="claro"] .tabela-lei th, html[data-tema="claro"] .tabela-lei td { border-color: #e2e8f0; }
+html[data-tema="claro"] .tabela-lei th:first-child, html[data-tema="claro"] .tabela-lei td:first-child { background: #fff; }
+html[data-tema="claro"] .tabela-lei[data-coluna="conduta"] td[data-c="conduta"]:not(.aberta),
+html[data-tema="claro"] .tabela-lei[data-coluna="natureza"] td[data-c="natureza"]:not(.aberta),
+html[data-tema="claro"] .tabela-lei[data-coluna="penalidade"] td[data-c="penalidade"]:not(.aberta),
+html[data-tema="claro"] .tabela-lei[data-coluna="medida"] td[data-c="medida"]:not(.aberta) {
+  background: repeating-linear-gradient(45deg, #e2e8f0 0 6px, #f1f5f9 6px 12px); }

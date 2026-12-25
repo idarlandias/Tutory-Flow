@@ -2,6 +2,7 @@
 {# import aqui e nao no dashboard: este partial tambem e renderizado sozinho
    pelo router de metas, em resposta a HTMX. #}
 {% from "partials/selo_incidencia.html" import selo_incidencia %}
+{% set ls = lei_seca_da(meta) %}
 {% set concluida = meta.status.value == 'concluida' %}
 {% set pulada = meta.status.value == 'pulada' %}
 {% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
@@ -41,7 +42,19 @@
       </div>
       {% endif %}
 
-      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ meta.rotulo|pt }}</p>
+      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ (ls.rotulo if ls else meta.rotulo)|pt }}</p>
+      {% if ls %}
+      <div class="mt-1.5 flex flex-wrap items-center gap-2 text-xs">
+        <a href="/lei-seca/{{ ls.bloco.chave }}"
+           class="inline-flex min-h-10 items-center rounded-full bg-sky-600 px-4 font-semibold text-white hover:bg-sky-500">
+          {{ 'Abrir o bloco do dia' if ls.coberto else 'Treinar ' ~ ls.bloco.rotulo }}
+        </a>
+        <span class="text-slate-400">{{ ls.bloco.artigos | length }} artigos, 4 passos</span>
+      </div>
+      {% if not ls.coberto %}
+      <p class="mt-1 text-xs text-amber-400">{{ ls.aviso }}</p>
+      {% endif %}
+      {% endif %}
 
       {% if meta.assunto and meta.assunto.material_nota %}
       {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs de
