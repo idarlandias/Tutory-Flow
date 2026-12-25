@@ -622,6 +622,43 @@ depois de um tempo parado leva ~3-5s para acordar. Na nuvem a URL e publica, ent
 `tests/test_postgres_compat.py` compila o SQL para os dois dialetos sem precisar de um
 servidor Postgres de pe.
 
+## Trocar o Neon pelo Supabase (preparado, ainda nao feito)
+
+O app nao muda: Supabase e Postgres, e a conexao continua vindo da
+`TUTORY_DATABASE_URL`. O que muda e de onde ela vem. O projeto `tutory-flow` ja
+existe no Supabase (sa-east-1), vazio.
+
+1. No painel do Supabase, **Connect > Session pooler**, copie a URL e troque a senha.
+   Tem de ser a do *Session pooler* (`postgres.<ref>@aws-N-sa-east-1.pooler.supabase.com:5432`):
+   a conexao direta (`db.<ref>.supabase.co`) so responde por IPv6 e o Cloud Run sai
+   por IPv4; a porta 6543 (modo transacao) nao aceita prepared statements.
+2. Guarde no `.env.deploy`, **sem tirar a do Neon**:
+
+   ```
+   TUTORY_SUPABASE_URL=postgresql://postgres.<ref>:<senha>@aws-N-sa-east-1.pooler.supabase.com:5432/postgres
+   ```
+
+3. Copie e confira (a origem so e lida):
+
+   ```bash
+   .venv/Scripts/python scripts/migrar_para_supabase.py
+   .venv/Scripts/python scripts/migrar_para_supabase.py --conferir
+   ```
+
+   Copia as 18 tabelas, acerta as sequencias de id, compara as contagens e liga
+   Row Level Security em todas. O RLS importa: o Supabase publica o schema `public`
+   numa API REST que aceita a chave publica do projeto, e tabela sem RLS fica aberta
+   por ela. O app entra como dono das tabelas e nao e afetado.
+4. Para virar: troque o valor de `TUTORY_DATABASE_URL` pelo do Supabase, publique com
+   `scripts/deploy-cloudrun.ps1` e confira o plano na tela. Nao use o app entre a
+   copia e a virada, senao o que for registrado fica so no Neon (rode a copia de novo
+   com `--substituir`).
+5. Para voltar atras: devolva a URL do Neon ao `.env.deploy` e publique de novo. O Neon
+   fica intacto ate voce apagar o projeto de la.
+
+`scripts/migrar_para_postgres.py` (SQLite local para Postgres) e mais antigo e so
+conhece 9 das 18 tabelas: nao use para esta troca.
+
 ## Voltar a rodar local (plano de fuga)
 
 Se o Neon sair do ar ou a conta acabar:
