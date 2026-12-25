@@ -10,7 +10,7 @@
 # servidor nenhum.
 #
 # Este script existe para o plano de fuga: se o Neon sair do ar ou a conta
-# acabar, restaure um backup do OneDrive para data/tutory.db, comente
+# acabar, restaure um backup do Google Drive para data/tutory.db, comente
 # TUTORY_DATABASE_URL no .env, rode este script e aponte a $url do
 # abrir-tutory.ps1 para http://127.0.0.1:8601/.
 #

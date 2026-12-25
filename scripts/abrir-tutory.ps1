@@ -8,7 +8,7 @@
 # local ainda custava um processo Python ligado o tempo todo.
 #
 # Se um dia precisar rodar local de novo (Neon fora do ar, conta encerrada):
-#   1. restaure um backup do OneDrive para data/tutory.db
+#   1. restaure um backup do Google Drive para data/tutory.db
 #   2. comente TUTORY_DATABASE_URL no .env
 #   3. rode scripts/instalar-servicos.ps1 e troque $url abaixo por
 #      http://127.0.0.1:8601/
