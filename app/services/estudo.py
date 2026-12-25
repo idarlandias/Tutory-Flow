@@ -153,14 +153,25 @@ def marcar(db: Session, prova: ProvaEstudo, ordem: int, posicao: int) -> Respost
     return resposta
 
 
-def _assunto_no_plano(db: Session, plano: Plano | None, nome: str) -> Assunto | None:
+def _assunto_no_plano(
+    db: Session, plano: Plano | None, nomes: tuple[str, ...], meta: Meta | None = None
+) -> Assunto | None:
+    """O assunto do plano a que a prova pertence. Conteudo que cobre varios
+    assuntos (pacote) fica com o da meta de onde a prova saiu; sem meta, com o
+    primeiro dos seus assuntos que o plano tiver."""
     if plano is None:
         return None
-    return db.scalar(
-        select(Assunto)
-        .join(Disciplina, Assunto.disciplina_id == Disciplina.id)
-        .where(Disciplina.edital_id == plano.edital_id, Assunto.nome == nome)
-    )
+    if meta is not None and meta.plano_id == plano.id and meta.assunto and meta.assunto.nome in nomes:
+        return meta.assunto
+    for nome in nomes:
+        achado = db.scalar(
+            select(Assunto)
+            .join(Disciplina, Assunto.disciplina_id == Disciplina.id)
+            .where(Disciplina.edital_id == plano.edital_id, Assunto.nome == nome)
+        )
+        if achado is not None:
+            return achado
+    return None
 
 
 def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int:
@@ -169,9 +180,9 @@ def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int
     if prova.concluida_em:
         return 0
     conteudo = acervo.por_chave(prova.conteudo_chave)
-    assunto = _assunto_no_plano(db, plano, conteudo.assunto) if conteudo else None
     # a meta pode ter sido apagada por um replanejamento: so liga se existir
     meta = db.get(Meta, prova.meta_id) if prova.meta_id else None
+    assunto = _assunto_no_plano(db, plano, conteudo.assuntos, meta) if conteudo else None
     acertos = 0
     no_caderno = 0
     for resposta in prova.respostas:

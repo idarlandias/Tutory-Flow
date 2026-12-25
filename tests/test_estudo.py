@@ -528,3 +528,24 @@ def test_hoje_e_cartao_da_meta_levam_ao_estudo(cliente, ctb):
     r = cliente.post(f"/estudo/{chave}/mini", data={"meta": meta_id}, follow_redirects=False)
     with SessionLocal() as db:
         assert db.get(ProvaEstudo, int(r.headers["location"].rsplit("/", 1)[1])).meta_id == meta_id
+
+
+# ------------------------------------------------- conteudo de pacote (varios assuntos)
+def test_erro_de_pacote_vai_para_o_assunto_que_o_plano_tem(db):
+    """O pacote "infracoes" cobre tres assuntos do edital. Num plano que so
+    tem o segundo deles, o erro cai nele — nao se perde por o principal faltar."""
+    pacote = acervo.por_chave("pacote-infracoes")
+    assert pacote.tambem, "o teste precisa de um conteudo com mais de um assunto"
+    ed = Edital(nome="Edital Pacote", banca="B", data_prova=date(2027, 3, 20))
+    disciplina = Disciplina(edital=ed, nome="CTB", peso=1, ordem=0)
+    assunto = Assunto(disciplina=disciplina, nome=pacote.tambem[0], ordem=0, horas_teoria=1)
+    plano = Plano(edital=ed, nome="Plano Pacote", data_inicio=HOJE, ativo=True,
+                  minutos_seg=120, minutos_ter=120, minutos_qua=120, minutos_qui=120,
+                  minutos_sex=120, minutos_sab=120, minutos_dom=0)
+    db.add_all([ed, disciplina, assunto, plano])
+    db.commit()
+    prova = estudo.iniciar_mini(db, pacote, sorteio=random.Random(1))
+    _responder_tudo(db, prova, erradas=2)
+    assert estudo.entregar(db, prova, plano) == 2
+    erros = db.scalars(select(Erro).where(Erro.plano_id == plano.id)).all()
+    assert {e.assunto_id for e in erros} == {assunto.id}

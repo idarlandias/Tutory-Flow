@@ -16,6 +16,7 @@ from __future__ import annotations
 import math
 import re
 from collections import Counter
+from functools import lru_cache
 from fractions import Fraction
 from itertools import combinations, product
 from pathlib import Path
@@ -29,9 +30,13 @@ from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, ConteudoInvalido, le
 from scripts.conferir_conteudo import conferir, texto_da_fonte
 
 FONTES = Path(BASE_DIR) / "tests" / "fontes"
-ARQUIVOS = sorted(conteudo.PASTA.glob("*.yaml"))
+ARQUIVOS = sorted(a for a in conteudo.PASTA.glob("*.yaml") if not a.name.startswith("_"))
+APONTA_OUTRA = re.compile(
+    r"alternativas? (anterior|acima|abaixo|seguinte)|(todas|nenhuma) (as |das )?(anteriores|acima)"
+)
 
 
+@lru_cache(maxsize=1)  # 73 arquivos x 9 seeds: sem isto a suite leva minutos
 def _assuntos_dos_seeds() -> set[str]:
     nomes: set[str] = set()
     for seed in (Path(BASE_DIR) / "seeds").glob("*.yaml"):
@@ -83,8 +88,75 @@ def test_alternativas_sobrevivem_ao_embaralhamento(arquivo):
     for q in c.questoes:
         for alternativa in q.alternativas:
             baixo = alternativa.lower()
+            if c.pacote:
+                # no pacote "anterior" e "acima" aparecem como palavra comum
+                # ("acima de 50 t"); o que nao pode e apontar para outra alternativa
+                assert not APONTA_OUTRA.search(baixo), q.chave
+                continue
             assert "anterior" not in baixo and "acima" not in baixo, q.chave
             assert "alternativa" not in baixo, q.chave
+
+
+# -------------------------------------------------------- conteudo de pacote
+PACOTES = [a for a in ARQUIVOS if a.stem.startswith("pacote-")]
+
+
+def test_o_pacote_inteiro_foi_importado():
+    assert len(PACOTES) == 58
+    lidos = [ler_arquivo(a) for a in PACOTES]
+    assert sum(len(c.questoes) for c in lidos) == 580
+    assert sum(len(c.cartoes) for c in lidos) == 906
+
+
+@pytest.mark.parametrize("arquivo", PACOTES, ids=lambda a: a.stem)
+def test_pacote_avisa_que_nao_tem_citacao_e_nao_inventa_trecho(arquivo):
+    c = ler_arquivo(arquivo)
+    assert c.pacote and "citação literal" in c.aviso
+    assert not any(q.trecho for q in c.questoes), "trecho em conteudo de pacote: de onde veio?"
+    assert c.nome, "pacote sem titulo proprio"
+
+
+@pytest.mark.parametrize("arquivo", PACOTES, ids=lambda a: a.stem)
+def test_pacote_so_aponta_para_assunto_que_existe_nos_seeds(arquivo):
+    c = ler_arquivo(arquivo)
+    fora = [n for n in c.assuntos if n not in _assuntos_dos_seeds()]
+    assert not fora, f"nao existe em seeds/: {fora}"
+
+
+def test_pacote_nao_leva_link_do_drive_nem_html():
+    for arquivo in PACOTES:
+        texto = arquivo.read_text(encoding="utf-8")
+        assert "drive.google" not in texto and "docs.google" not in texto, arquivo.name
+        assert not re.search(r"</?(b|br|mark|i|sub|sup)>", texto), arquivo.name
+
+
+def test_conteudo_escrito_aqui_vem_antes_do_pacote():
+    """Onde os dois existem, a meta abre o conteudo com citacao conferida; o
+    de pacote continua no indice de estudo."""
+    conteudo.recarregar()
+    nome = "Normas gerais de circulacao e conduta (art. 26-67)"
+    achados = conteudo.do_assunto(nome)
+    assert [c.chave for c in achados] == ["ctb-normas-de-circulacao", "pacote-normas"]
+    assert conteudo.por_assunto(nome).chave == "ctb-normas-de-circulacao"
+    # assunto que so o pacote cobre, e nao como principal
+    so_pacote = conteudo.por_assunto("Penalidades (art. 256-268)")
+    assert so_pacote.chave == "pacote-infracoes"
+
+
+def test_dois_conteudos_escritos_aqui_nao_dividem_assunto(tmp_path, monkeypatch):
+    bom = yaml.safe_load(ARQUIVOS[0].read_text(encoding="utf-8"))
+    for chave in ("um", "dois"):
+        (tmp_path / f"{chave}.yaml").write_text(
+            yaml.safe_dump({**bom, "chave": chave}, allow_unicode=True), encoding="utf-8"
+        )
+    monkeypatch.setattr(conteudo, "PASTA", tmp_path)
+    conteudo.recarregar()
+    try:
+        with pytest.raises(ConteudoInvalido):
+            conteudo.todos()
+    finally:
+        monkeypatch.undo()
+        conteudo.recarregar()
 
 
 def test_questao_com_quatro_alternativas_e_aceita(tmp_path):
@@ -161,7 +233,8 @@ def test_citacoes_estao_no_artigo_ou_na_base_citada(chave):
 
 def test_todo_conteudo_de_lei_tem_fonte_guardada():
     """Conteudo de CTB novo nao entra sem a conferencia contra a lei."""
-    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB"}
+    # o de pacote entra sem citacao literal, com aviso na tela (teste proprio)
+    de_lei = {c.chave for c in conteudo.todos() if c.rotulo == "CTB" and not c.pacote}
     assert de_lei <= set(FONTE_DE), f"sem fonte em tests/fontes: {de_lei - set(FONTE_DE)}"
 
 
