@@ -1,0 +1,312 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-ji1
+origem: pacote
+nome: Google Workspace, nuvem e aplicativos
+assunto: 'Aplicativos de escritorio: Microsoft Office e Google Workspace'
+tambem:
+- 'Computacao em nuvem: IaaS, PaaS e SaaS'
+rotulo: Informática
+fonte:
+  nome: Google, o que é o Google Workspace; Google, migrar do Word para o Documentos; Google, sugerir edições e
+    mais 26
+  url: https://workspace.google.com/resources/what-is-workspace/
+  conferido_em: '2026-12-24'
+aviso: 'Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Os
+  limites do WhatsApp (tamanho de grupo, prazo para apagar mensagem e número de aparelhos conectados) ficaram de
+  fora: a central de ajuda não abriu para leitura. Se a prova cobrar esses números, confira no próprio aplicativo.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'Aqui a banca pede a definição: qual objeto do banco de dados, qual modelo de nuvem, qual protocolo de
+      e-mail. O edital ainda abre espaço para programa encerrado, como o Skype.'
+- titulo: Google Workspace
+  pontos:
+  - texto: 'É o pacote do Google para trabalhar na nuvem: Gmail, Agenda, Drive, Documentos, Planilhas, Apresentações,
+      Formulários, Meet, Chat, Keep e outros.'
+  - texto: O arquivo é salvo sozinho no Drive enquanto se trabalha. O histórico de versões mostra quem editou e
+      restaura uma versão anterior, mas só para quem tem permissão de editor.
+  - texto: 'Sugestões: no Documentos, a mudança proposta aparece marcada, e o texto original só muda se ela for
+      aceita. É o parente do Controlar Alterações do Word.'
+  - texto: 'Off-line: funciona no Chrome e no Edge, com a extensão própria e com o recurso ligado antes, enquanto
+      há internet.'
+  - texto: Arquivo do Word, Excel ou PowerPoint pode ser editado no formato original ou convertido. A conversão
+      cria uma cópia.
+  - texto: A conta gratuita tem até 15 GB, divididos entre Gmail, Drive e Fotos. No drive compartilhado, o arquivo
+      é da organização, não de quem criou.
+  - texto: Formulários cria pesquisas e pode mandar as respostas para uma planilha.
+- titulo: 'Banco de dados: noções'
+  pontos:
+  - texto: Tabela guarda os dados. Registro é a linha, com tudo sobre um item. Campo é a coluna, com um tipo de
+      informação.
+  - texto: 'Chave primária identifica cada registro: não se repete e não fica vazia. Chave estrangeira é a chave
+      primária de uma tabela usada em outra, para ligar as duas.'
+  - texto: 'SGBD é o sistema que gerencia o banco. Exemplos: MySQL, PostgreSQL, Oracle e SQL Server. SQL é a linguagem
+      para criar, consultar e alterar os dados.'
+  - texto: 'Dado repetido sem necessidade é redundância: gasta espaço e abre porta para erro.'
+- titulo: Access e Base
+  pontos:
+  - texto: O Access é da Microsoft e grava em .accdb desde a versão 2007. Antes era .mdb. O Base é do LibreOffice
+      e grava em .odb.
+  - texto: 'Os dois têm os mesmos quatro objetos principais: tabela, consulta, formulário e relatório.'
+  - texto: 'Integridade referencial: regra que evita registro órfão, como um pedido ligado a um cliente que não
+      existe mais.'
+- titulo: Nuvem
+  pontos:
+  - texto: IaaS entrega máquina, armazenamento e rede. PaaS entrega o ambiente para publicar programas próprios.
+      SaaS entrega o programa pronto.
+  - texto: 'Cinco características: autoatendimento sob demanda, amplo acesso pela rede, recursos agrupados, elasticidade
+      rápida e serviço medido.'
+  - texto: Elasticidade é aumentar e reduzir os recursos conforme a demanda. Serviço medido é o uso acompanhado
+      e, em geral, cobrado pelo consumo.
+- titulo: Mensagens
+  pontos:
+  - texto: 'WhatsApp: conversas pessoais, individuais e em grupo, têm criptografia de ponta a ponta por padrão.
+      Só quem conversa lê.'
+  - texto: 'Telegram: as conversas comuns ficam na nuvem, sem ponta a ponta. Só o chat secreto tem. Grupo vai até
+      200.000 membros, e canal não tem limite de inscritos.'
+  - texto: 'Discord: organiza as pessoas em servidores, com canais de texto e de voz. Skype: encerrado em 5 de maio
+      de 2025. A Microsoft indica o Teams gratuito.'
+  - texto: 'Google Grupos é serviço de grupo de discussão: um só endereço de e-mail alcança todos os membros.'
+- titulo: E-mail no computador
+  pontos:
+  - texto: SMTP envia. IMAP e POP3 recebem. O IMAP sincroniza com o servidor; o POP3 baixa para um computador e
+      não sincroniza.
+  - texto: O Thunderbird, da Mozilla, aceita IMAP e POP. O Email do Windows perdeu o suporte em 31 de dezembro de
+      2024 e já não envia nem recebe. O sucessor é o novo Outlook.
+- titulo: 'Arquitetura: o que faltava'
+  pontos:
+  - texto: Registradores ficam dentro do processador e são a memória mais rápida e menor. A cache fica entre o processador
+      e a RAM e guarda o que é mais usado.
+  - texto: Barramento é o caminho entre as peças. O de dados leva dados e instruções, o de endereços diz onde, e
+      o de controle leva os comandos.
+  - texto: Clock marca o ritmo do processador. O ciclo da instrução é buscar, decodificar e executar.
+  - texto: O Windows 11 só existe em 64 bits. Pede, no mínimo, 4 GB de RAM, 64 GB de armazenamento e TPM 2.0.
+- titulo: Objetos do Access e do Base
+  pontos:
+  - texto: 'Tabela — Para que serve: Guardar os dados; Pista no enunciado: Armazenar'
+  - texto: 'Consulta — Para que serve: Buscar o que atende a uma condição, até em várias tabelas; Pista no enunciado:
+      Filtrar, selecionar'
+  - texto: 'Formulário — Para que serve: Digitar e ver os dados em uma tela; Pista no enunciado: Inserir, cadastrar'
+  - texto: 'Relatório — Para que serve: Organizar os dados para imprimir; Pista no enunciado: Imprimir, apresentar'
+- titulo: 'Nuvem: modelos de implantação'
+  pontos:
+  - texto: 'Pública — Quem usa: Público em geral; Exemplo de situação: Serviço aberto a qualquer cliente'
+  - texto: 'Privada — Quem usa: Uma só organização; Exemplo de situação: Nuvem só do órgão, própria ou de terceiro'
+  - texto: 'Comunitária — Quem usa: Organizações com interesse comum; Exemplo de situação: Nuvem dividida por um
+      grupo de prefeituras'
+  - texto: 'Híbrida — Quem usa: Junta duas ou mais nuvens; Exemplo de situação: Privada para dado sigiloso e pública
+      para o site'
+- titulo: 'Google e Microsoft: quem equivale a quem'
+  pontos:
+  - texto: 'Documentos — Microsoft: Word; Uso: Texto'
+  - texto: 'Planilhas — Microsoft: Excel; Uso: Planilha'
+  - texto: 'Apresentações — Microsoft: PowerPoint; Uso: Slides'
+  - texto: 'Drive — Microsoft: OneDrive; Uso: Arquivos na nuvem'
+  - texto: 'Meet — Microsoft: Teams; Uso: Reunião por vídeo'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Skype no estudo antigo. Apostila antiga trata o Skype como ativo. O serviço ao público acabou em maio
+      de 2025. O Skype for Business é outro produto e não entrou nesse aviso.
+  - texto: Email do Windows e Outlook. O aplicativo que vinha no Windows foi encerrado. O novo Outlook ficou no
+      lugar.
+  - texto: Consulta e relatório. Consulta busca. Relatório apresenta no papel.
+  - texto: Modelo de serviço e modelo de implantação. IaaS, PaaS e SaaS dizem o que se contrata. Pública, privada,
+      comunitária e híbrida dizem para quem é a nuvem.
+  - texto: Nuvem privada e nuvem comunitária. Privada é de uma organização. Comunitária é de um grupo com interesse
+      comum.
+  - texto: WhatsApp e Telegram. No WhatsApp, a ponta a ponta vem ligada. No Telegram, só no chat secreto.
+flashcards:
+- id: c01
+  frente: Quais são os quatro objetos principais do Access?
+  verso: Tabela, consulta, formulário e relatório.
+  base: Os do Base são os mesmos
+- id: c02
+  frente: O que é um registro?
+  verso: A linha da tabela, com os dados de um item.
+  base: Campo é a coluna
+- id: c03
+  frente: A chave primária pode se repetir ou ficar vazia?
+  verso: Não. Ela identifica cada registro.
+  base: Microsoft, noções de banco de dados
+- id: c04
+  frente: O que é chave estrangeira?
+  verso: O campo que repete a chave primária de outra tabela, para ligar as duas.
+  base: Relações entre tabelas
+- id: c05
+  frente: Qual comando SQL faz consulta?
+  verso: SELECT. INSERT insere, UPDATE altera e DELETE apaga.
+  base: Linguagem SQL
+- id: c06
+  frente: Qual a extensão do Access e a do Base?
+  verso: .accdb e .odb.
+  base: .mdb é o formato antigo do Access
+- id: c07
+  frente: Na IaaS, quem cuida do sistema operacional?
+  verso: O cliente. O provedor cuida da infraestrutura.
+  base: NIST SP 800-145
+- id: c08
+  frente: Na PaaS, o que o cliente controla?
+  verso: Os programas que publicou.
+  base: O provedor cuida de servidor e sistema
+- id: c09
+  frente: O que é nuvem híbrida?
+  verso: A união de duas ou mais nuvens, que continuam distintas e trocam dados.
+  base: NIST SP 800-145
+- id: c10
+  frente: Qual protocolo envia e-mail?
+  verso: SMTP.
+  base: IMAP e POP3 recebem
+- id: c11
+  frente: 'IMAP ou POP3: qual sincroniza vários aparelhos?'
+  verso: IMAP. As mensagens e pastas ficam no servidor.
+  base: Ajuda do Thunderbird
+- id: c12
+  frente: O Skype ainda funciona para o público?
+  verso: Não. Acabou em 5 de maio de 2025. O indicado é o Teams gratuito.
+  base: Suporte da Microsoft
+- id: c13
+  frente: Qual conversa do Telegram tem criptografia de ponta a ponta?
+  verso: O chat secreto.
+  base: Perguntas frequentes do Telegram
+- id: c14
+  frente: Onde fica a memória cache?
+  verso: Entre o processador e a RAM. É pequena, cara e muito rápida.
+  base: Hierarquia de memória
+- id: c15
+  frente: Quem é dono do arquivo em um drive compartilhado do Google?
+  verso: A organização. Se a pessoa sai, o arquivo fica.
+  base: Ajuda do Google Workspace
+questoes:
+- id: q01
+  enunciado: 'Em um banco de dados do Microsoft Access, um servidor precisa localizar apenas os condutores de Jaguaribe
+    com exame vencido, reunindo dados de duas tabelas. O objeto próprio para isso é:'
+  alternativas:
+  - a consulta.
+  - a tabela.
+  - o formulário.
+  - o relatório.
+  correta: A
+  base: 'Consulta: busca por condição, em uma ou mais tabelas'
+  explicacao: 'A consulta recupera só o que atende às condições, inclusive de mais de uma tabela. O relatório serviria
+    para imprimir o resultado, e o formulário, para digitar dados. Dica: Procure o verbo do enunciado. Localizar
+    e selecionar apontam para consulta.'
+- id: q02
+  enunciado: Sobre a chave primária em um banco de dados relacional, assinale a alternativa INCORRETA.
+  alternativas:
+  - Identifica cada registro de forma única.
+  - Pode ficar vazia quando o dado é desconhecido.
+  - Não admite valores repetidos na mesma tabela.
+  - Pode aparecer em outra tabela como chave estrangeira.
+  correta: B
+  base: 'Chave primária: única e sempre preenchida'
+  explicacao: 'A chave primária sempre deve ter um valor. Sem ele, não há como identificar o registro. Como chave
+    estrangeira, ela liga uma tabela à outra. Dica: Pense na matrícula do servidor: todo mundo tem uma, e ninguém
+    divide a sua.'
+- id: q03
+  enunciado: 'Em um banco de dados, um curso tem vários alunos, e cada aluno pode fazer vários cursos. Para representar
+    essa relação de muitos para muitos no Access, deve-se criar:'
+  alternativas:
+  - um relatório que mostre os alunos agrupados por curso.
+  - uma só tabela, com os dados do curso repetidos a cada aluno.
+  - uma tabela de junção, ligada às tabelas de cursos e de alunos.
+  - um formulário com um botão para cada curso.
+  correta: C
+  base: 'Muitos para muitos: tabela de junção'
+  explicacao: 'A tabela de junção recebe as chaves das duas tabelas e forma duas relações de um para muitos. Juntar
+    tudo em uma tabela repete dados. Relatório e formulário não criam relação. Dica: Relação se faz entre tabelas.
+    Descarte formulário e relatório.'
+- id: q04
+  enunciado: 'Uma prefeitura contratou servidores virtuais, armazenamento e rede de um provedor de nuvem. A equipe
+    da própria prefeitura instala e atualiza o sistema operacional e os programas. O modelo de serviço contratado
+    é:'
+  alternativas:
+  - SaaS.
+  - PaaS.
+  - nuvem comunitária.
+  - IaaS.
+  correta: D
+  base: 'NIST SP 800-145: na IaaS, o cliente controla sistema operacional e programas'
+  explicacao: 'Quem recebe só a infraestrutura e cuida do sistema operacional usa IaaS. Na PaaS, o provedor já cuida
+    do sistema. Nuvem comunitária é modelo de implantação, não de serviço. Dica: Pergunte quem atualiza o sistema
+    operacional. Se é o cliente, é IaaS.'
+- id: q05
+  enunciado: 'Associe os modelos de implantação de nuvem às descrições. 1. Pública 2. Privada 3. Comunitária 4.
+    Híbrida ( ) uso exclusivo de uma única organização ( ) combinação de duas ou mais nuvens distintas ( ) uso aberto
+    ao público em geral ( ) uso de organizações com interesses em comum A sequência correta, de cima para baixo,
+    é:'
+  alternativas:
+  - 2, 4, 1, 3.
+  - 1, 4, 2, 3.
+  - 3, 4, 1, 2.
+  - 2, 3, 1, 4.
+  correta: A
+  base: 'NIST SP 800-145: quatro modelos de implantação'
+  explicacao: 'Uma organização só: privada. Combinação de nuvens: híbrida. Aberta a todos: pública. Grupo com interesse
+    comum: comunitária. A troca mais comum é entre híbrida e comunitária. Dica: Híbrida mistura nuvens. Comunitária
+    reúne organizações.'
+- id: q06
+  enunciado: 'No Documentos Google, um servidor quer propor mudanças em um texto de modo que o original só seja
+    alterado se o dono do arquivo aprovar cada uma. O recurso adequado é:'
+  alternativas:
+  - o histórico de versões.
+  - o modo de sugestões.
+  - a edição off-line.
+  - a conversão para o Word.
+  correta: B
+  base: 'Sugestões: propõe. Histórico: recupera'
+  explicacao: 'No modo de sugestões, a mudança aparece marcada e espera ser aceita ou rejeitada. O histórico de
+    versões serve para ver e restaurar o que já foi alterado. Dica: Antes ou depois da mudança? Proposta vem antes;
+    histórico vem depois.'
+- id: q07
+  enunciado: Sobre o Google Workspace, assinale a alternativa INCORRETA.
+  alternativas:
+  - O Documentos salva o arquivo automaticamente no Drive.
+  - O Apresentações tem uso equivalente ao do PowerPoint.
+  - O Formulários não permite enviar as respostas a uma planilha.
+  - O Planilhas pode editar um arquivo do Excel sem convertê-lo.
+  correta: C
+  base: 'Formulários: respostas podem ser vinculadas a uma planilha'
+  explicacao: 'O Formulários permite escolher uma planilha, nova ou já existente, como destino das respostas. As
+    outras três descrevem recursos reais do pacote. Dica: Desconfie da frase que nega um recurso. Uma negação errada
+    é fácil de plantar.'
+- id: q08
+  enunciado: Sobre aplicativos de mensagens e comunicação, em dezembro de 2026, assinale a alternativa INCORRETA.
+  alternativas:
+  - No WhatsApp, as conversas pessoais em grupo têm criptografia de ponta a ponta.
+  - No Telegram, a criptografia de ponta a ponta é própria do chat secreto.
+  - No Discord, os servidores podem ter canais de texto e canais de voz.
+  - O Skype segue ativo como o aplicativo gratuito da Microsoft para o público.
+  correta: D
+  base: 'Suporte da Microsoft: fim do Skype em 5 de maio de 2025'
+  explicacao: 'O Skype para o público foi encerrado em 5 de maio de 2025, e a Microsoft passou a indicar o Teams
+    gratuito. As conversas comuns do Telegram usam criptografia entre o aparelho e o servidor, não de ponta a ponta.
+    Dica: Se a banca citar o Skype, veja se ela o trata como ativo ou como encerrado.'
+- id: q09
+  enunciado: 'Uma servidora lê e-mails no computador, pelo Thunderbird, e também no celular. Ela quer que a mensagem
+    lida ou movida em um aparelho apareça assim no outro. A conta deve ser configurada para receber mensagens pelo
+    protocolo:'
+  alternativas:
+  - IMAP.
+  - SMTP.
+  - POP3.
+  - HTTPS.
+  correta: A
+  base: 'IMAP: sincroniza. POP3: baixa. SMTP: envia'
+  explicacao: 'O IMAP mantém mensagens e pastas no servidor e reflete as mudanças em todos os aparelhos. O POP3
+    baixa e não sincroniza. O SMTP só envia, e o HTTPS protege o acesso a sites. Dica: Vários aparelhos com a mesma
+    caixa: IMAP.'
+- id: q10
+  enunciado: 'A memória de pequena capacidade e alta velocidade que fica entre o processador e a memória principal
+    e guarda cópias dos dados mais usados é a:'
+  alternativas:
+  - ROM.
+  - cache.
+  - SSD.
+  - RAM.
+  correta: B
+  base: 'Do mais rápido ao mais lento: registradores, cache, RAM, armazenamento'
+  explicacao: 'A cache reduz a espera do processador pela RAM. A RAM é a própria memória principal. A ROM guarda
+    as instruções de inicialização, e o SSD é armazenamento. Dica: Memória principal é outro nome da RAM. Isso já
+    elimina uma opção.'

@@ -1,0 +1,327 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-crimes
+origem: pacote
+nome: Crimes de trânsito (CTB, arts. 291 a 312-B)
+assunto: Crimes de transito (art. 291-312)
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'São onze crimes. A maioria tem a mesma pena: detenção de 6 meses a 1 ano, ou multa. Decore os que fogem
+      disso.'
+- titulo: Regras gerais
+  pontos:
+  - texto: Aplicam-se o Código Penal, o Código de Processo Penal e, no que couber, a Lei 9.099/1995.
+    base: art. 291
+  - texto: Lesão corporal culposa admite acordo civil, transação penal e exige representação. Perde esses benefícios
+      quem estava sob efeito de álcool ou droga, em corrida ou exibição não autorizada, ou mais de 50 km/h acima
+      da máxima.
+    base: art. 291, § 1º
+  - texto: A suspensão ou proibição de dirigir imposta pelo juiz dura de 2 meses a 5 anos.
+    base: art. 293
+  - texto: Ela não começa a contar enquanto o condenado estiver preso. O documento deve ser entregue em 48 horas.
+    base: art. 293, §§ 1º e 2º
+  - texto: Quem presta pronto e integral socorro à vítima não é preso em flagrante nem paga fiança.
+    base: art. 301
+- titulo: Quando a pena aumenta
+  pontos:
+  - texto: 'No homicídio e na lesão culposos, aumento de 1/3 à metade em quatro casos: sem Permissão ou CNH; em
+      faixa de pedestres ou calçada; sem prestar socorro, podendo fazê-lo sem risco pessoal; e no exercício da profissão,
+      em transporte de passageiros.'
+    base: arts. 302, § 1º, e 303, § 1º
+  - texto: 'Homicídio culposo sob efeito de álcool ou droga: reclusão de 5 a 8 anos.'
+    base: art. 302, § 3º
+  - texto: 'Lesão grave ou gravíssima sob efeito de álcool ou droga: reclusão de 2 a 5 anos.'
+    base: art. 303, § 2º
+  - texto: Nesses dois casos de álcool, a pena de prisão não é trocada por restritiva de direitos com base no art.
+      44, I, do Código Penal.
+    base: art. 312-B
+- titulo: Álcool ao volante
+  pontos:
+  - texto: É crime dirigir com a capacidade psicomotora alterada. A lei fala em 6 decigramas por litro de sangue,
+      0,3 miligrama por litro de ar ou sinais de alteração.
+    base: art. 306, § 1º
+  - texto: No etilômetro, o crime começa com medição realizada de 0,34 mg/L. Descontado o erro máximo, o valor considerado
+      é 0,30 mg/L.
+    base: Res. Contran 1.031/2026, art. 9º, I, e Anexo I
+  - texto: Abaixo disso ainda há infração administrativa. No etilômetro, ela começa com medição de 0,05 mg/L.
+    base: art. 276; Res. Contran 1.031/2026, art. 8º, I
+- titulo: Perigo de dano
+  pontos:
+  - texto: Dirigir sem habilitação ou com o direito de dirigir cassado só é o crime do art. 309 se gerar perigo
+      de dano. Sem perigo, é infração.
+    base: art. 309
+  - texto: Velocidade incompatível perto de escola, hospital ou aglomeração também exige perigo de dano.
+    base: art. 311
+  - texto: Entregar a direção a quem não pode dirigir é crime sem que o artigo exija perigo de dano.
+    base: art. 310
+- titulo: Penas
+  pontos:
+  - texto: 'Homicídio culposo — Pena de prisão: Detenção, 2 a 4 anos; Multa e suspensão: Suspensão ou proibição;
+      CTB: art. 302'
+  - texto: 'Homicídio culposo sob álcool ou droga — Pena de prisão: Reclusão, 5 a 8 anos; Multa e suspensão: Suspensão
+      ou proibição; CTB: art. 302, § 3º'
+  - texto: 'Lesão corporal culposa — Pena de prisão: Detenção, 6 meses a 2 anos; Multa e suspensão: Suspensão ou
+      proibição; CTB: art. 303'
+  - texto: 'Omissão de socorro — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão: Ou multa; CTB: art.
+      304'
+  - texto: 'Fugir do local do sinistro — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão: Ou multa;
+      CTB: art. 305'
+  - texto: 'Dirigir sob álcool ou droga — Pena de prisão: Detenção, 6 meses a 3 anos; Multa e suspensão: Multa e
+      suspensão ou proibição; CTB: art. 306'
+  - texto: 'Violar a suspensão — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão: Multa e novo prazo
+      igual de suspensão; CTB: art. 307'
+  - texto: 'Corrida ou exibição com risco — Pena de prisão: Detenção, 6 meses a 3 anos; Multa e suspensão: Multa
+      e suspensão ou proibição; CTB: art. 308'
+  - texto: 'Corrida com lesão grave — Pena de prisão: Reclusão, 3 a 6 anos; Multa e suspensão: Multa e suspensão
+      ou proibição; CTB: art. 308, § 1º'
+  - texto: 'Corrida com morte — Pena de prisão: Reclusão, 5 a 10 anos; Multa e suspensão: Multa e suspensão ou proibição;
+      CTB: art. 308, § 2º'
+  - texto: 'Sem habilitação, com perigo de dano — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão:
+      Ou multa; CTB: art. 309'
+  - texto: 'Entregar a direção a quem não pode — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão: Ou
+      multa; CTB: art. 310'
+  - texto: 'Velocidade incompatível, com perigo de dano — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão:
+      Ou multa; CTB: art. 311'
+  - texto: 'Alterar o local do sinistro com vítima — Pena de prisão: Detenção, 6 meses a 1 ano; Multa e suspensão:
+      Ou multa; CTB: art. 312'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: '"Ou multa" e "e multa". Nos arts. 304, 305 e 309 a 312 é "ou". Nos arts. 306, 307 e 308 a multa soma.'
+  - texto: 5 a 8 e 5 a 10. Morte sob álcool vai de 5 a 8. Morte em corrida, de 5 a 10.
+    base: arts. 302, § 3º, e 308, § 2º
+  - texto: Mais de 50% e mais de 50 km/h. A infração usa porcentagem. O crime de lesão usa quilômetros por hora.
+    base: arts. 218, III, e 291, § 1º, III
+flashcards:
+- id: c01
+  frente: Pena do homicídio culposo na direção, sem álcool?
+  verso: Detenção de 2 a 4 anos e suspensão ou proibição de dirigir.
+  base: CTB, art. 302
+- id: c02
+  frente: Pena do homicídio culposo sob efeito de álcool?
+  verso: Reclusão de 5 a 8 anos e suspensão ou proibição.
+  base: CTB, art. 302, § 3º
+- id: c03
+  frente: Pena de dirigir sob efeito de álcool?
+  verso: Detenção de 6 meses a 3 anos, multa e suspensão ou proibição.
+  base: CTB, art. 306
+- id: c04
+  frente: Quais as concentrações do art. 306?
+  verso: 6 decigramas ou mais por litro de sangue, ou 0,3 miligrama ou mais por litro de ar alveolar.
+  base: CTB, art. 306, § 1º, I
+- id: c05
+  frente: 'Etilômetro: a partir de quanto é infração e a partir de quanto é crime?'
+  verso: Infração a partir de 0,05 mg/L. Crime a partir de 0,34 mg/L. São medições realizadas, antes do desconto
+    do erro máximo.
+  base: Res. Contran 1.031/2026, arts. 8º, I, e 9º, I
+- id: c06
+  frente: Dirigir sem habilitação é sempre crime?
+  verso: Não. É crime se gerar perigo de dano. Sem perigo, é infração.
+  base: CTB, arts. 162, I, e 309
+- id: c07
+  frente: Qual a pena do art. 309, dirigir sem habilitação com perigo de dano?
+  verso: Detenção de 6 meses a 1 ano, ou multa. Uma ou outra.
+  base: CTB, art. 309
+- id: c08
+  frente: Quem presta socorro à vítima pode ser preso em flagrante?
+  verso: Não, se o socorro for pronto e integral. Também não se exige fiança.
+  base: CTB, art. 301
+- id: c09
+  frente: Quanto dura a suspensão de dirigir imposta pelo juiz?
+  verso: De 2 meses a 5 anos.
+  base: CTB, art. 293
+- id: c10
+  frente: Quais as quatro causas de aumento do homicídio culposo?
+  verso: Sem habilitação, em faixa ou calçada, sem prestar socorro e no trabalho com transporte de passageiros.
+  base: CTB, art. 302, § 1º
+- id: c11
+  frente: Omissão de socorro existe se a vítima morreu na hora?
+  verso: Sim. A lei pune mesmo com morte instantânea ou se terceiros socorreram.
+  base: CTB, art. 304, parágrafo único
+- id: c12
+  frente: Entregar o carro a pessoa embriagada é crime mesmo sem perigo de dano?
+  verso: Sim. O artigo não exige perigo de dano.
+  base: CTB, art. 310
+- id: d01
+  frente: O CTB prevê homicídio doloso?
+  verso: Não. O CTB traz só o homicídio culposo na direção de veículo.
+  base: CTB, art. 302
+- id: d02
+  frente: Pena da lesão corporal culposa na direção?
+  verso: Detenção de 6 meses a 2 anos e suspensão ou proibição de dirigir.
+  base: CTB, art. 303
+- id: d03
+  frente: 'Lesão culposa com álcool e resultado grave ou gravíssimo: qual a pena?'
+  verso: Reclusão de 2 a 5 anos, sem prejuízo das outras penas do artigo.
+  base: CTB, art. 303, § 2º
+- id: d04
+  frente: 'Fugir do local do sinistro para escapar da responsabilidade: qual a pena?'
+  verso: Detenção de 6 meses a 1 ano, ou multa.
+  base: CTB, art. 305
+- id: d05
+  frente: O crime de embriaguez ao volante exige perigo de dano?
+  verso: Não. Basta dirigir com a capacidade psicomotora alterada. Quem exige perigo de dano é o art. 309.
+  base: CTB, arts. 306 e 309
+- id: d06
+  frente: Pena do racha que gera risco, sem vítima?
+  verso: Detenção de 6 meses a 3 anos, multa e suspensão ou proibição de dirigir.
+  base: CTB, art. 308
+- id: d07
+  frente: 'Racha com lesão grave e com morte, sem intenção: quais as penas?'
+  verso: Lesão grave, reclusão de 3 a 6 anos. Morte, reclusão de 5 a 10 anos.
+  base: CTB, art. 308, §§ 1º e 2º
+- id: d08
+  frente: 'Entregar a direção a pessoa não habilitada: qual a pena?'
+  verso: Detenção de 6 meses a 1 ano, ou multa. Uma ou outra.
+  base: CTB, art. 310
+- id: d09
+  frente: 'Crime cometido sobre a faixa de pedestres ou com placa falsa: qual o efeito geral na pena?'
+  verso: São circunstâncias que sempre agravam a pena.
+  base: CTB, art. 298, II e VII
+- id: d10
+  frente: O exame de álcool é obrigatório quando há morte no sinistro?
+  verso: Sim, nos óbitos, por exame de sangue ou outro exame laboratorial.
+  base: Res. Contran 1.031/2026, art. 13
+questoes:
+- id: q01
+  enunciado: 'O homicídio culposo na direção de veículo automotor, sem causas de aumento e sem influência de álcool
+    ou droga, é punido com suspensão ou proibição de dirigir e:'
+  alternativas:
+  - detenção, de dois a quatro anos.
+  - detenção, de um a três anos.
+  - detenção, de seis meses a dois anos.
+  - reclusão, de dois a quatro anos.
+  - reclusão, de cinco a oito anos.
+  correta: A
+  base: CTB, art. 302
+  explicacao: 'O tipo básico é detenção de 2 a 4 anos. A reclusão de 5 a 8 anos é para quem estava sob efeito de
+    álcool ou droga. Dica: O enunciado avisou "sem álcool". Isso já elimina a reclusão de 5 a 8.'
+- id: q02
+  enunciado: 'Se o homicídio culposo na direção de veículo for praticado por quem conduz sob a influência de álcool,
+    a pena privativa de liberdade será de:'
+  alternativas:
+  - detenção, de dois a quatro anos.
+  - reclusão, de cinco a oito anos.
+  - reclusão, de dois a cinco anos.
+  - detenção, de quatro a oito anos.
+  - reclusão, de cinco a dez anos.
+  correta: B
+  base: CTB, art. 302, § 3º
+  explicacao: 'Morte sob álcool: reclusão de 5 a 8. Lesão grave ou gravíssima sob álcool: reclusão de 2 a 5. Morte
+    em corrida não autorizada: 5 a 10. Dica: As três reclusões da lista existem no CTB. Ligue cada uma à sua cena
+    antes da prova.'
+- id: q03
+  enunciado: 'Segundo o texto do art. 306 do CTB, a alteração da capacidade psicomotora será constatada por concentração
+    igual ou superior a:'
+  alternativas:
+  - 2 decigramas de álcool por litro de sangue ou 0,1 miligrama por litro de ar alveolar.
+  - 6 decigramas de álcool por litro de sangue ou 0,5 miligrama por litro de ar alveolar.
+  - 6 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar.
+  - 8 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar.
+  - 3 decigramas de álcool por litro de sangue ou 0,6 miligrama por litro de ar alveolar.
+  correta: C
+  base: CTB, art. 306, § 1º, I
+  explicacao: 'São 6 decigramas no sangue ou 0,3 miligrama no ar. O 0,34 do etilômetro vem da resolução: é a medição
+    no aparelho, antes de descontar o erro máximo. Dica: O enunciado pede o texto do CTB. Se pedisse a resolução,
+    a resposta seria outra.'
+- id: q04
+  enunciado: 'Dirigir veículo automotor, em via pública, sem a devida Permissão para Dirigir ou Habilitação configura
+    o crime do art. 309 do CTB quando o condutor:'
+  alternativas:
+  - estiver sob influência de álcool.
+  - causar lesão corporal.
+  - for reincidente.
+  - gerar perigo de dano.
+  - recusar-se a parar na fiscalização.
+  correta: D
+  base: CTB, art. 309
+  explicacao: 'O perigo de dano transforma a infração em crime. Não é preciso haver vítima. Dica: Os arts. 309 e
+    311 terminam com "gerando perigo de dano". Grave o final da frase.'
+- id: q05
+  enunciado: 'Ao condutor de veículo, nos casos de sinistro de trânsito que resulte em vítima, não se imporá a prisão
+    em flagrante nem se exigirá fiança, se ele:'
+  alternativas:
+  - confessar a culpa à autoridade policial.
+  - apresentar habilitação válida.
+  - não estiver sob influência de álcool.
+  - comparecer à delegacia em até 24 horas.
+  - prestar pronto e integral socorro à vítima.
+  correta: E
+  base: CTB, art. 301
+  explicacao: 'A lei quer incentivar o socorro. O requisito é um só: socorro pronto e integral. Dica: Não acrescente
+    condição que o artigo não tem. As outras alternativas parecem justas, mas não estão no texto.'
+- id: q06
+  enunciado: 'A penalidade de suspensão ou de proibição de se obter a permissão ou a habilitação para dirigir veículo
+    automotor, imposta em razão de crime de trânsito, tem a duração de:'
+  alternativas:
+  - dois meses a cinco anos.
+  - dois meses a dois anos.
+  - um mês a um ano.
+  - seis meses a um ano.
+  - seis meses a cinco anos.
+  correta: A
+  base: CTB, art. 293
+  explicacao: 'Na esfera penal, vai de 2 meses a 5 anos. Os 6 meses a 1 ano são da suspensão administrativa por
+    pontos. Dica: Veja se a questão fala em crime ou em pontos. São duas suspensões, com prazos diferentes.'
+- id: q07
+  enunciado: 'Após um sinistro, o condutor deixa de prestar imediato socorro à vítima, podendo fazê-lo. Apura-se
+    depois que ele não teve culpa pelo sinistro e que a morte foi instantânea. Quanto ao crime de omissão de socorro
+    previsto no CTB, ele:'
+  alternativas:
+  - não responde, pois o socorro seria inútil.
+  - responde, ainda que a vítima tenha tido morte instantânea.
+  - responde apenas se tiver sido o culpado pelo sinistro.
+  - não responde, se terceiros tiverem socorrido a vítima.
+  - responde apenas por infração administrativa.
+  correta: B
+  base: CTB, art. 304, parágrafo único
+  explicacao: 'O parágrafo único afasta as desculpas mais comuns: vale mesmo com morte instantânea, ferimento leve
+    ou socorro feito por terceiros. Dica: Quando o caso parece dar uma saída ao condutor, procure o parágrafo único
+    que a fecha.'
+- id: q08
+  enunciado: 'Na lesão corporal culposa de trânsito, os benefícios dos arts. 74, 76 e 88 da Lei 9.099/1995 não se
+    aplicam ao agente que transitar em velocidade superior à máxima permitida para a via em:'
+  alternativas:
+  - 10 km/h.
+  - 20 km/h.
+  - 50 km/h.
+  - 40 km/h.
+  - 30 km/h.
+  correta: C
+  base: CTB, art. 291, § 1º, III
+  explicacao: 'O limite é de 50 km/h acima da máxima. Álcool ou droga e corrida não autorizada também afastam os
+    benefícios. Dica: Não confunda com os 50% da infração gravíssima de velocidade. Aqui são quilômetros por hora.'
+- id: q09
+  enunciado: 'No homicídio culposo cometido na direção de veículo automotor, a pena é aumentada de um terço à metade
+    se o agente:'
+  alternativas:
+  - trafegar em rodovia federal.
+  - estiver com o licenciamento do veículo vencido.
+  - tiver mais de 20 pontos no prontuário.
+  - não possuir Permissão para Dirigir ou Carteira de Habilitação.
+  - estiver sem o cinto de segurança.
+  correta: D
+  base: CTB, art. 302, § 1º, I
+  explicacao: 'São quatro causas: sem habilitação; faixa ou calçada; omissão de socorro; e transporte de passageiros
+    no exercício da profissão. Dica: As erradas são infrações administrativas. Aumento de pena só vale se estiver
+    escrito no artigo do crime.'
+- id: q10
+  enunciado: 'Entregar a direção de veículo automotor a pessoa não habilitada é crime punido, segundo o art. 310
+    do CTB, com:'
+  alternativas:
+  - detenção, de seis meses a um ano, e multa.
+  - reclusão, de um a três anos, e multa.
+  - detenção, de seis meses a um ano, e suspensão da habilitação.
+  - detenção, de seis meses a três anos, multa e suspensão da habilitação.
+  - detenção, de seis meses a um ano, ou multa.
+  correta: E
+  base: CTB, art. 310
+  explicacao: 'É uma pena ou outra: detenção ou multa. A soma de detenção, multa e suspensão aparece nos arts. 306
+    e 308. Dica: A troca de "ou" por "e" é a mais comum em pena. Confira o conectivo antes de marcar.'

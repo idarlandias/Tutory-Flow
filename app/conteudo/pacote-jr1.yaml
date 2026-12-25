@@ -1,0 +1,343 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-jr1
+origem: pacote
+nome: 'Resoluções: autuação, carga, remoção e registro (918, 926, 1.025, 810, 882, 906 e 110)'
+assunto: Res. CONTRAN 882/2021 e 906, 912 e 918/2022
+tambem:
+- Res. CONTRAN 882/2021 e 906, 911, 912 e 918/2022
+- Res. CONTRAN 810/2020 (exceto art. 14)
+- Res. CONTRAN 1025/2026
+rotulo: Resoluções do Contran
+fonte:
+  nome: Lista oficial das resoluções do Contran; Resolução Contran 918/2022, texto compilado; Resolução Contran
+    926/2022 e mais 11
+  url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. O edital
+  exclui o art. 14 da Resolução 810, que trata da transferência para seguradoras, e ele ficou de fora.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'Aqui a banca troca prazo: 30 por 60 dias, 180 por 360, 5% por 12,5%. São sete resoluções do edital de
+      Jaguaribe, e a da remoção é de 2026. Comece pela tabela dos temas.'
+- titulo: Do auto à notificação
+  pontos:
+  - texto: O processo começa com o AIT (auto de infração). Depois vem a NA (notificação da autuação) e, por fim,
+      a NP (notificação da penalidade), que traz o valor da multa.
+    base: Res. 918, art. 2º
+  - texto: 'NA: o órgão expede em até 30 dias do cometimento da infração. Passou o prazo, o auto é arquivado.'
+    base: Res. 918, art. 4º, caput e § 1º
+  - texto: A NA marca a data final da defesa e da indicação do condutor. Esse prazo não pode ser menor que 30 dias,
+      contados da expedição.
+    base: Res. 918, arts. 4º, § 2º, e 5º, VI
+  - texto: O auto assinado vale como NA se quem assinou é condutor e também proprietário ou principal condutor,
+      e se o auto traz a data final da defesa.
+    base: Res. 918, art. 3º, § 5º
+  - texto: Expedir não é receber. Pelo correio, a NA está expedida quando o órgão a entrega à empresa que faz o
+      envio. No meio eletrônico, quando a envia.
+    base: Res. 918, art. 30
+- titulo: Penalidade, desconto e pagamento
+  pontos:
+  - texto: 'NP: até 180 dias da infração. Se houve defesa no prazo, o limite sobe para 360 dias.'
+    base: Res. 918, art. 9º, §§ 2º e 3º; art. 282, § 6º, do CTB
+  - texto: 'Advertência por escrito: é obrigatória na infração leve ou média de quem não cometeu outra nos últimos
+      12 meses. Não gera pontos, e a multa aplicada no lugar dela é nula.'
+    base: Res. 918, art. 10; art. 267 do CTB
+  - texto: 'Paga 80%: quem quita até o vencimento. Paga 60%: quem usa a notificação eletrônica, reconhece a infração
+      e abre mão de defesa e recurso.'
+    base: Res. 918, arts. 20 e 21
+  - texto: Até o vencimento da multa, ou enquanto houver efeito suspensivo, não há restrição para licenciar ou transferir
+      o veículo.
+    base: Res. 918, art. 13
+- titulo: Infração sem veículo
+  pontos:
+  - texto: A Resolução 926 cuida da infração cometida por pessoa física ou jurídica sem usar veículo, como a obra
+      sem permissão do art. 95 e o obstáculo na via do art. 246 do CTB.
+    base: Res. 926, art. 1º
+  - texto: O infrator é identificado na hora ou por diligência posterior. A NA sai em até 30 dias da constatação,
+      com pelo menos 30 dias para a defesa.
+    base: Res. 926, arts. 2º, § 4º, e 4º
+  - texto: O auto assinado pelo infrator vale como NA, se trouxer o prazo de defesa.
+    base: Res. 926, art. 5º
+- titulo: Remoção, guarda e leilão
+  pontos:
+  - texto: 'Dono ou condutor ausente na remoção: notificação em até 10 dias, de preferência pelo Sistema de Notificação
+      Eletrônica (SNE). A partir de 1º/01/2027, só pelo SNE.'
+    base: Res. 1.025, art. 15
+  - texto: A diária é de 24 horas, conta da entrada no pátio e só pode ser cobrada por até 6 meses. Paga quem retira
+      o veículo, dono ou não.
+    base: Res. 1.025, art. 21, §§ 1º e 2º
+  - texto: 'Guarda monitorada: novidade de 2026. O órgão pode deixar o veículo sob a responsabilidade do dono, com
+      monitoramento, se os requisitos forem cumpridos.'
+    base: Res. 1.025, art. 17
+  - texto: Veículo não reclamado em 60 dias do recolhimento vai a leilão eletrônico. O conservado que passa por
+      dois leilões sem comprador vira sucata.
+    base: Res. 1.025, arts. 25, 30 e 32
+- titulo: Danos em sinistro
+  pontos:
+  - texto: 'São três categorias: pequena monta, média monta (DMM) e grande monta (DGM). O dano entra no BAT, o boletim
+      do acidente.'
+    base: Res. 810, arts. 2º e 3º
+  - texto: 'Média monta: o veículo fica bloqueado. Só o Detran do registro desbloqueia, com prova do conserto, CSV
+      e vistoria.'
+    base: Res. 810, arts. 5º e 7º
+  - texto: 'Grande monta: o veículo é irrecuperável e o registro é baixado.'
+    base: Res. 810, art. 8º
+  - texto: O dono pode recorrer em até 90 dias do BAT para baixar uma categoria, com laudo de engenheiro. Sem resposta
+      em 60 dias, o pedido é aceito.
+    base: Res. 810, art. 9º
+- titulo: Pesos e dimensões
+  pontos:
+  - texto: 'Sem autorização especial: largura de até 2,60 m, altura de até 4,40 m e comprimento de até 14 m no veículo
+      não articulado.'
+    base: Res. 882, art. 4º
+  - texto: 'Tolerância na balança: 5% sobre o peso bruto total e 12,5% sobre o peso por eixo. A multa incide só
+      sobre o que passar da tolerância.'
+    base: Res. 882, arts. 50, 52 e 53
+  - texto: Veículo com limite de até 50 t é fiscalizado só pelo peso total. Se ele passar da tolerância, também
+      se verifica o peso por eixo.
+    base: Res. 882, art. 50, §§ 1º e 2º
+- titulo: As resoluções e a regra que mais cai
+  pontos:
+  - texto: '918/2022, em vigor, alterada pela 991/2023 — Tema: Notificação e multa; Guarde: NA em 30 dias. NP em
+      180 ou 360'
+  - texto: '926/2022, em vigor — Tema: Infração sem uso de veículo; Guarde: Vale para pessoa física e jurídica'
+  - texto: '1.025/2026, em vigor — Tema: Remoção, guarda e leilão; Guarde: 60 dias para reclamar o veículo'
+  - texto: '810/2020, em vigor, alterada pela 851/2021 — Tema: Danos em sinistro; Guarde: Média monta bloqueia.
+      Grande monta baixa'
+  - texto: '882/2021, em vigor, com alterações até 2024 — Tema: Pesos e dimensões; Guarde: 5% no total e 12,5% por
+      eixo'
+  - texto: '906/2022, em vigor — Tema: Só revoga normas antigas; Guarde: Não cria regra de conduta'
+  - texto: '110/2000, em vigor — Tema: Calendário do licenciamento anual; Guarde: O Estado fixa o prazo, dentro
+      do limite por final de placa'
+  - texto: Situação conferida na lista oficial da Senatran.
+- titulo: Prazos lado a lado
+  pontos:
+  - texto: 'Expedir a NA — Prazo: 30 dias; Onde está: Res. 918, art. 4º'
+  - texto: 'Expedir a NP — Prazo: 180 dias, ou 360 com defesa; Onde está: Res. 918, art. 9º'
+  - texto: 'Notificar o dono ausente na remoção — Prazo: 10 dias; Onde está: Res. 1.025, art. 15'
+  - texto: 'Reclamar o veículo antes do leilão — Prazo: 60 dias; Onde está: Res. 1.025, art. 25'
+  - texto: 'Publicar o edital do leilão — Prazo: 15 dias úteis antes; Onde está: Res. 1.025, art. 31'
+  - texto: 'Enviar ao Detran os dados do dano — Prazo: 60 dias do acidente; Onde está: Res. 810, art. 4º'
+  - texto: 'Detran lançar o bloqueio — Prazo: 10 dias úteis; Onde está: Res. 810, art. 5º'
+  - texto: 'Recorrer da classificação do dano — Prazo: 90 dias do BAT; Onde está: Res. 810, art. 9º, VI'
+- titulo: Limite do licenciamento por final de placa
+  pontos:
+  - texto: '1 e 2 — Até o fim de: Setembro'
+  - texto: '3, 4 e 5 — Até o fim de: Outubro'
+  - texto: '6, 7 e 8 — Até o fim de: Novembro'
+  - texto: '9 e 0 — Até o fim de: Dezembro'
+  - texto: Vale na fiscalização do veículo fora do Estado de registro.
+    base: Res. 110, arts. 1º e 2º
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 623 virou 1.025. A Resolução 623/2016, da remoção e do leilão, foi revogada em 30/06/2026. Material que
+      cita a 623 está vencido.
+    base: Res. 1.025, art. 45
+  - texto: 60 e 80 são o que se paga. Pagar 60% é ter desconto de 40%. Pagar 80% é ter desconto de 20%.
+    base: Res. 918, arts. 20 e 21
+  - texto: Adesão antes da NA. O CTB, desde 2023, só dá os 60% a quem aderiu ao sistema eletrônico antes do envio
+      da NA.
+    base: art. 284, § 1º, do CTB
+  - texto: 18,60 e 19,30 m. O caminhão-trator com semirreboque podia ter 18,60 m. O limite atual é 19,30 m.
+    base: Res. 882, art. 4º, III, e, com a Res. 1.005
+  - texto: Trator é exceção na largura. Desde 2023, tratores podem ter 2,80 m. Os demais continuam em 2,60 m.
+    base: Res. 882, art. 4º, I, com a Res. 994
+  - texto: 918 ou 926. Usou veículo, é 918. Não usou, é 926.
+    base: Res. 918, art. 2º; Res. 926, art. 1º
+flashcards:
+- id: c01
+  frente: Prazo para expedir a notificação da autuação?
+  verso: 30 dias do cometimento da infração. Depois disso, o auto é arquivado.
+  base: Res. 918, art. 4º
+- id: c02
+  frente: Prazo mínimo de defesa indicado na NA?
+  verso: 30 dias, contados da expedição.
+  base: Res. 918, art. 4º, § 2º
+- id: c03
+  frente: Prazo para expedir a notificação da penalidade?
+  verso: 180 dias da infração, ou 360 se houve defesa no prazo.
+  base: Res. 918, art. 9º
+- id: c04
+  frente: A advertência por escrito gera pontos?
+  verso: Não.
+  base: Res. 918, art. 10, § 4º
+- id: c05
+  frente: Quanto paga quem quita até o vencimento, sem outra condição?
+  verso: 80% do valor da multa.
+  base: Res. 918, art. 20
+- id: c06
+  frente: Como se contam os prazos de defesa e recurso?
+  verso: Em dias consecutivos, sem o dia da notificação e com o do vencimento. Se cair em dia sem expediente, vai
+    para o próximo dia útil.
+  base: Res. 918, art. 29
+- id: c07
+  frente: Quando se notifica por edital?
+  verso: Depois de esgotadas as tentativas pelo correio ou pessoais. A notificação eletrônica dispensa o edital.
+  base: Res. 918, art. 14
+- id: c08
+  frente: De que trata a Resolução 926/2022?
+  verso: Da autuação e das notificações por infração cometida sem o uso de veículo.
+  base: Res. 926, art. 1º
+- id: c09
+  frente: Por quanto tempo se pode cobrar diária do pátio?
+  verso: No máximo 6 meses.
+  base: Res. 1.025, art. 21, § 2º
+- id: c10
+  frente: Com quanto tempo o veículo não reclamado vai a leilão?
+  verso: 60 dias do recolhimento.
+  base: Res. 1.025, art. 25
+- id: c11
+  frente: Sobrou dinheiro do leilão. O que acontece?
+  verso: Fica 5 anos à disposição do antigo dono. Depois vai para o Funset.
+  base: Res. 1.025, art. 39
+- id: c12
+  frente: Quem desbloqueia o veículo com dano de média monta?
+  verso: O órgão de trânsito do Estado em que ele está registrado.
+  base: Res. 810, art. 7º
+- id: c13
+  frente: Qual o destino do veículo com dano de grande monta?
+  verso: É classificado como irrecuperável e o registro é baixado.
+  base: Res. 810, art. 8º
+- id: c14
+  frente: Tolerâncias de peso na balança?
+  verso: 5% no peso bruto total e 12,5% no peso por eixo.
+  base: Res. 882, art. 50
+- id: c15
+  frente: O que fez a Resolução 906/2022?
+  verso: Apenas revogou resoluções antigas do Contran.
+  base: Res. 906, arts. 1º e 2º
+questoes:
+- id: q01
+  enunciado: 'Sobre a notificação da autuação (NA), nos termos da Resolução Contran 918/2022, assinale a alternativa
+    INCORRETA:'
+  alternativas:
+  - Se não for expedida no prazo, o auto fica suspenso até nova notificação.
+  - Deve indicar a data final para a apresentação da defesa da autuação.
+  - Deve ser expedida em até 30 dias, contados do cometimento da infração.
+  - O prazo de defesa que ela indica não pode ser inferior a 30 dias.
+  correta: A
+  base: Res. 918, art. 4º, caput e §§ 1º e 2º
+  explicacao: 'Sem expedição no prazo, o auto é arquivado. Não existe suspensão à espera de outra notificação. As
+    demais frases repetem o art. 4º. Dica: O enunciado pede a INCORRETA. Marque V ou F ao lado de cada frase antes
+    de escolher.'
+- id: q02
+  enunciado: 'Um motorista foi autuado e apresentou defesa dentro do prazo. A defesa foi indeferida. Segundo a Resolução
+    Contran 918/2022, a notificação da penalidade deve ser expedida em até:'
+  alternativas:
+  - 30 dias, contados do indeferimento da defesa.
+  - 360 dias, contados do cometimento da infração.
+  - 360 dias, contados do indeferimento da defesa.
+  - 180 dias, contados do cometimento da infração.
+  correta: B
+  base: Res. 918, art. 9º, §§ 2º e 3º
+  explicacao: 'A defesa apresentada no prazo leva o limite de 180 para 360 dias. Os dois prazos partem da data da
+    infração, e não da decisão sobre a defesa. Dica: São duas perguntas: houve defesa? E de onde o prazo começa
+    a contar?'
+- id: q03
+  enunciado: 'Uma motorista aderiu à notificação eletrônica antes da infração e recebeu a multa por esse sistema.
+    Ela apresentou recurso, mas resolveu pagar antes do vencimento. Pela Resolução Contran 918/2022, ela pagará:'
+  alternativas:
+  - 60% do valor, porque recebeu a notificação pelo sistema eletrônico.
+  - 40% do valor, porque soma a adesão ao sistema com o pagamento no prazo.
+  - 80% do valor, porque pagou no prazo, mas não abriu mão do recurso.
+  - 100% do valor, porque o recurso afasta qualquer desconto.
+  correta: C
+  base: Res. 918, arts. 20 e 21
+  explicacao: 'Para pagar 60%, é preciso reconhecer a infração e não apresentar defesa nem recurso. Como ela recorreu,
+    resta a regra geral: 80% até o vencimento. Dica: O desconto maior tem preço: abrir mão de discutir. Procure
+    no caso se houve defesa ou recurso.'
+- id: q04
+  enunciado: 'A Resolução Contran 926/2022 padroniza a autuação por infrações cometidas sem o uso de veículo. Ela
+    se aplica ao caso:'
+  alternativas:
+  - da transportadora cujo caminhão roda com excesso de peso.
+  - do motociclista que transita sem o capacete de segurança.
+  - do condutor que se recusa a fazer o teste do etilômetro.
+  - da loja que deixa material na calçada e obstaculiza a passagem.
+  correta: D
+  base: Res. 926, art. 1º, parágrafo único; art. 246 do CTB
+  explicacao: 'Obstaculizar a via ou a calçada é a infração do art. 246 do CTB, que está na lista da Resolução 926.
+    Nos outros casos há um veículo em uso, e a norma é a 918. Dica: Pessoa jurídica também comete infração com veículo.
+    O que decide é o uso do veículo, não quem é o infrator.'
+- id: q05
+  enunciado: 'Quanto à guarda e ao leilão de veículos recolhidos, conforme a Resolução Contran 1.025/2026, assinale
+    a alternativa INCORRETA:'
+  alternativas:
+  - As diárias são cobradas só do proprietário, mesmo que outro retire o veículo.
+  - As diárias correspondem a períodos de 24 horas, contados da entrada.
+  - O veículo não reclamado em 60 dias do recolhimento é levado a leilão.
+  - A cobrança das diárias fica limitada ao período máximo de seis meses.
+  correta: A
+  base: Res. 1.025, arts. 21, §§ 1º e 2º, e 25
+  explicacao: 'Paga a diária quem retira o veículo, seja ou não o dono. As outras três frases trazem regras dos
+    arts. 21 e 25. Dica: Palavras que fecham a regra, como "só" e "sempre", merecem uma segunda leitura.'
+- id: q06
+  enunciado: 'Em 10 de agosto de 2026, um carro estacionado em local proibido foi removido sem que o dono ou o condutor
+    estivesse presente. Conforme a Resolução Contran 1.025/2026, a autoridade deve notificar o proprietário no prazo
+    de:'
+  alternativas:
+  - 15 dias úteis, contados da entrada no pátio.
+  - 10 dias, contados da data da remoção.
+  - 30 dias, contados da data da remoção.
+  - 60 dias, contados da entrada no pátio.
+  correta: B
+  base: Res. 1.025, arts. 15, 25, 26 e 31
+  explicacao: 'O prazo é de 10 dias da remoção. Os 15 dias úteis são do edital do leilão, os 30 dias abrem a notificação
+    complementar por edital e os 60 dias levam ao leilão. Dica: Na remoção, o prazo de avisar o dono é o menor de
+    todos.'
+- id: q07
+  enunciado: 'Um automóvel sofreu dano de média monta e foi consertado. Para voltar a circular, a restrição administrativa
+    deve ser retirada:'
+  alternativas:
+  - pela seguradora, depois de quitar a indenização do sinistro.
+  - pelo órgão que atendeu o acidente, à vista da nota da oficina.
+  - pelo órgão de trânsito do Estado de registro, com CSV e vistoria.
+  - pelo órgão máximo da União, com laudo de engenheiro mecânico.
+  correta: C
+  base: Res. 810, arts. 7º, § 2º, e 9º
+  explicacao: 'Só o órgão que registrou o veículo desbloqueia. O dono comprova o conserto e as peças, apresenta
+    o CSV e passa pela vistoria. O laudo de engenheiro serve para o recurso contra a classificação. Dica: Quem lança
+    a restrição é quem a retira: o Detran do registro.'
+- id: q08
+  enunciado: 'Sobre a classificação de danos em veículos, segundo a Resolução Contran 810/2020, analise: I. Na média
+    ou na grande monta, o órgão fiscalizador envia os dados ao órgão de registro em até 60 dias do acidente. II.
+    O órgão de registro lança a restrição em até 10 dias úteis após receber a documentação. III. O recurso para
+    mudar a classificação deve ser apresentado em até 180 dias da lavratura do BAT. Está correto o que se afirma
+    em:'
+  alternativas:
+  - I, II e III.
+  - I e III, apenas.
+  - II e III, apenas.
+  - I e II, apenas.
+  correta: D
+  base: Res. 810, arts. 4º, 5º e 9º, VI
+  explicacao: 'O recurso tem prazo de 90 dias da lavratura do BAT, e não 180. As afirmativas I e II trazem os prazos
+    dos arts. 4º e 5º. Dica: Decida primeiro a afirmativa de que você tem certeza. Ela elimina opções.'
+- id: q09
+  enunciado: 'Na fiscalização por balança, a Resolução Contran 882/2021 admite tolerâncias de:'
+  alternativas:
+  - 5% sobre o peso bruto total e 12,5% sobre o peso por eixo.
+  - 12,5% sobre o peso bruto total e 5% sobre o peso por eixo.
+  - 5% sobre o peso bruto total e 7,5% sobre o peso por eixo.
+  - 7,5% sobre o peso bruto total e 12,5% sobre o peso por eixo.
+  correta: A
+  base: Res. 882, arts. 50, I e II, e 62
+  explicacao: 'São 5% para o peso bruto total, ou total combinado, e 12,5% para o eixo. Os 7,5% são regra especial
+    para o peso total de veículos que transportam biodiesel B-100. Dica: O conjunto tem a tolerância menor. O eixo,
+    que varia com a arrumação da carga, tem a maior.'
+- id: q10
+  enunciado: 'Um caminhão não articulado, com limite de peso bruto total de 29 t, marcou 30 t na balança. Pela Resolução
+    Contran 882/2021, quanto ao peso:'
+  alternativas:
+  - cabe multa sobre 1 t, pois o limite legal foi ultrapassado.
+  - não cabe multa, pois 30 t está dentro da tolerância de 5%.
+  - cabe multa por excesso em eixo, com tolerância de 12,5%.
+  - não cabe multa, pois só se pesa o veículo acima de 50 t.
+  correta: B
+  base: 'Res. 882, arts. 6º, I, a, 50 e 53. Cálculo: 29 x 1,05 = 30,45'
+  explicacao: 'O limite com tolerância é 29 x 1,05 = 30,45 t, e a balança marcou 30 t. Como o limite do veículo
+    é de até 50 t, verifica-se só o peso total. O peso por eixo entraria se a tolerância fosse ultrapassada. Dica:
+    Para achar 5%, tire 10% e divida por dois: 2,9 vira 1,45. Some aos 29.'

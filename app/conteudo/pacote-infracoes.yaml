@@ -1,0 +1,445 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-infracoes
+origem: pacote
+nome: Infrações, penalidades e medidas (CTB, arts. 161 a 290)
+assunto: 'Infracoes de transito: classificacao (art. 161-255)'
+tambem:
+- Penalidades (art. 256-268)
+- Medidas administrativas e processo de autuacao (art. 269-290)
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A questão dá a conduta e troca um detalhe: a natureza, a multa multiplicada ou a medida. Decore a linha
+      inteira, não só a natureza.'
+- titulo: Penalidade ou medida administrativa
+  pontos:
+  - texto: 'Penalidades: advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação
+      da Permissão e curso de reciclagem. Quem aplica é a autoridade de trânsito.'
+    base: art. 256
+  - texto: 'Medidas: retenção, remoção, recolhimento da habilitação ou dos documentos do veículo, transbordo, teste
+      de alcoolemia, recolhimento de animais e exames. Quem adota é a autoridade ou seus agentes.'
+    base: art. 269
+  - texto: A apreensão do veículo saiu da lista de penalidades em 2016, mas a palavra continua escrita em artigos
+      como o 173 e o 210. Veja se a questão pede a lista ou o artigo.
+    base: art. 256, IV
+  - texto: Penalidade de advertência por escrito deve ser aplicada em infração leve ou média, se o infrator não
+      cometeu nenhuma outra infração nos últimos 12 meses.
+    base: art. 267
+- titulo: Suspensão e cassação
+  pontos:
+  - texto: 'Pontos em 12 meses: 20, com duas ou mais gravíssimas; 30, com uma; 40, sem nenhuma.'
+    base: art. 261, I
+  - texto: Por pontos, quem exerce atividade remunerada ao veículo só é suspenso ao atingir 40, qualquer que seja
+      a natureza das infrações, e pode fazer curso preventivo ao atingir 30.
+    base: art. 261, § 5º
+  - texto: 'Prazo por pontos: 6 meses a 1 ano. Prazo por infração que já prevê suspensão: 2 a 8 meses, se o artigo
+      não trouxer prazo próprio. Reincidente em 12 meses: 8 meses a 2 anos por pontos e 8 a 18 meses por infração
+      específica.'
+    base: art. 261, § 1º
+  - texto: 'Cassação: dirigir com o direito suspenso, repetir em 12 meses infrações como dirigir sob efeito de álcool,
+      disputar corrida ou entregar o veículo a quem não é habilitado, ou condenação por delito de trânsito. A reabilitação
+      pode ser pedida depois de 2 anos.'
+    base: art. 263
+- titulo: Do auto ao recurso
+  pontos:
+  - texto: Notificação da autuação em até 30 dias, ou o auto é arquivado.
+    base: art. 281, § 1º, II
+  - texto: 'Defesa prévia: prazo não inferior a 30 dias, contado da expedição da notificação.'
+    base: art. 281-A
+  - texto: 'Indicação do condutor infrator: 30 dias da notificação da autuação.'
+    base: art. 257, § 7º
+  - texto: 'Recurso contra a penalidade: entregue à autoridade que a aplicou, com efeito suspensivo. Ela remete
+      à Jari em 10 dias, e o julgamento tem 24 meses.'
+    base: art. 285
+  - texto: Da Jari cabe recurso em 30 dias. Se a multa é municipal ou estadual, quem julga é o Cetran.
+    base: arts. 288 e 289
+  - texto: 'Pagamento até o vencimento: 80% do valor. Cai para 60% para quem usa a notificação eletrônica, reconhece
+      a infração e abre mão de defesa e recurso.'
+    base: art. 284
+- titulo: Valor e pontos
+  pontos:
+  - texto: 'Gravíssima — Multa: R$ 293,47; Pontos: 7'
+  - texto: 'Grave — Multa: R$ 195,23; Pontos: 5'
+  - texto: 'Média — Multa: R$ 130,16; Pontos: 4'
+  - texto: 'Leve — Multa: R$ 88,38; Pontos: 3'
+  - texto: 'Não soma pontos a infração que já prevê suspensão, como as dos [arts. 165, 173, 210, 218, III, e 244,
+      I], nem conduzir sem documento de porte, do [art. 232]. Fonte:'
+    base: arts. 258 e 259, § 4º
+- titulo: As condutas que mais rendem questão
+  pontos:
+  - texto: 'Velocidade até 20% acima — Natureza: Média; Penalidade: Multa; Medida: Não há; CTB: art. 218, I'
+  - texto: 'Velocidade de mais de 20% até 50% acima — Natureza: Grave; Penalidade: Multa; Medida: Não há; CTB: art.
+      218, II'
+  - texto: 'Velocidade mais de 50% acima — Natureza: Gravíssima; Penalidade: Multa 3 vezes e suspensão; Medida:
+      Não há; CTB: art. 218, III'
+  - texto: 'Dirigir sem habilitação — Natureza: Gravíssima; Penalidade: Multa 3 vezes; Medida: Retenção até condutor
+      habilitado; CTB: art. 162, I'
+  - texto: 'CNH de categoria diferente — Natureza: Gravíssima; Penalidade: Multa 2 vezes; Medida: Retenção até condutor
+      habilitado; CTB: art. 162, III'
+  - texto: 'CNH vencida há mais de 30 dias — Natureza: Gravíssima; Penalidade: Multa; Medida: Retenção até condutor
+      habilitado; CTB: art. 162, V'
+  - texto: 'Dirigir sob efeito de álcool ou recusar o teste — Natureza: Gravíssima; Penalidade: Multa 10 vezes e
+      suspensão por 12 meses; Medida: Recolhimento da habilitação e retenção; CTB: arts. 165 e 165-A'
+  - texto: 'Sem cinto, condutor ou passageiro — Natureza: Grave; Penalidade: Multa; Medida: Retenção até colocar
+      o cinto; CTB: art. 167'
+  - texto: 'Criança sem as normas de segurança — Natureza: Gravíssima; Penalidade: Multa; Medida: Retenção até sanar;
+      CTB: art. 168'
+  - texto: 'Disputar corrida — Natureza: Gravíssima; Penalidade: Multa 10 vezes, suspensão e apreensão; Medida:
+      Recolhimento da habilitação e remoção; CTB: art. 173'
+  - texto: 'Segurar ou manusear o celular — Natureza: Gravíssima; Penalidade: Multa; Medida: Não há; CTB: art. 252,
+      parágrafo único'
+  - texto: 'Avançar o sinal vermelho — Natureza: Gravíssima; Penalidade: Multa; Medida: Não há; CTB: art. 208'
+  - texto: 'Transitar em calçada, ciclovia ou acostamento — Natureza: Gravíssima; Penalidade: Multa 3 vezes; Medida:
+      Não há; CTB: art. 193'
+  - texto: 'Furar bloqueio viário policial — Natureza: Gravíssima; Penalidade: Multa, apreensão e suspensão; Medida:
+      Remoção e recolhimento da habilitação; CTB: art. 210'
+  - texto: 'Moto sem capacete — Natureza: Gravíssima; Penalidade: Multa e suspensão; Medida: Retenção até regularizar
+      e recolhimento da habilitação; CTB: art. 244, I'
+  - texto: 'Veículo não registrado ou não licenciado — Natureza: Gravíssima; Penalidade: Multa e apreensão; Medida:
+      Remoção; CTB: art. 230, V'
+  - texto: 'Sem documento de porte obrigatório — Natureza: Leve; Penalidade: Multa; Medida: Retenção até apresentar;
+      CTB: art. 232'
+- titulo: Mesmo lugar, estacionar ou parar
+  pontos:
+  - texto: 'Esquina, a menos de 5 m — Estacionar (art. 181): Média; Parar (art. 182): Média'
+  - texto: 'Afastado mais de 1 m da guia — Estacionar (art. 181): Grave; Parar (art. 182): Média'
+  - texto: 'Passeio ou faixa de pedestres — Estacionar (art. 181): Grave; Parar (art. 182): Leve'
+  - texto: 'Ciclovia ou ciclofaixa — Estacionar (art. 181): Grave; Parar (art. 182): Grave'
+  - texto: 'Pista de rodovia — Estacionar (art. 181): Gravíssima; Parar (art. 182): Grave'
+  - texto: 'Viaduto, ponte ou túnel — Estacionar (art. 181): Grave; Parar (art. 182): Média'
+  - texto: 'Contramão — Estacionar (art. 181): Média; Parar (art. 182): Média'
+  - texto: Estacionar costuma trazer remoção do veículo. Na contramão, só multa. Parar traz só multa.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Bloqueio comum é grave, bloqueio policial é gravíssima.
+    base: arts. 209 e 210
+  - texto: Celular tem duas naturezas. Fone de ouvido ligado ao aparelho é média. Segurar ou manusear é gravíssima.
+    base: art. 252, VI e parágrafo único
+  - texto: Defesa prévia não é recurso. A defesa vem antes da penalidade. O recurso vem depois dela.
+    base: arts. 281-A e 285
+  - texto: Retenção resolve no local, remoção leva ao depósito.
+    base: arts. 270 e 271
+flashcards:
+- id: c01
+  frente: Infração que já prevê suspensão soma pontos?
+  verso: 'Não. Exemplos: álcool, racha e mais de 50% acima da velocidade máxima.'
+  base: CTB, art. 259, § 4º, III
+- id: c02
+  frente: Quantos pontos vale cada natureza?
+  verso: Gravíssima 7, grave 5, média 4 e leve 3.
+  base: CTB, art. 259
+- id: c03
+  frente: 'Suspensão por pontos em 12 meses: quais os três limites?'
+  verso: 20 com duas ou mais gravíssimas, 30 com uma, 40 sem nenhuma.
+  base: CTB, art. 261, I
+- id: c04
+  frente: 'Motorista profissional: com quantos pontos é suspenso?'
+  verso: 40, qualquer que seja a natureza das infrações. Aos 30 pode fazer o curso preventivo.
+  base: CTB, art. 261, § 5º
+- id: c05
+  frente: 'Mais de 50% acima da velocidade máxima: qual a penalidade?'
+  verso: Multa multiplicada por 3 e suspensão do direito de dirigir. A infração é gravíssima.
+  base: CTB, art. 218, III
+- id: c06
+  frente: 'Segurar o celular ao volante: qual a natureza?'
+  verso: Gravíssima. Usar fone de ouvido ligado ao celular é média.
+  base: CTB, art. 252, VI e parágrafo único
+- id: c07
+  frente: 'Estacionar em fila dupla: natureza e medida?'
+  verso: Grave, com remoção do veículo.
+  base: CTB, art. 181, XI
+- id: c08
+  frente: 'Parar sobre a faixa de pedestres para desembarque: natureza?'
+  verso: Leve. Se fosse estacionar, seria grave.
+  base: CTB, arts. 181, VIII, e 182, VI
+- id: c09
+  frente: 'Parar sobre a faixa de pedestres na mudança do sinal: natureza?'
+  verso: Média.
+  base: CTB, art. 183
+- id: c10
+  frente: 'Recusar o teste do etilômetro: qual a penalidade?'
+  verso: Multa multiplicada por 10 e suspensão por 12 meses, a mesma de dirigir sob efeito de álcool.
+  base: CTB, art. 165-A
+- id: c11
+  frente: Prazo para expedir a notificação da autuação?
+  verso: 30 dias. Passou disso, o auto é arquivado.
+  base: CTB, art. 281, § 1º, II
+- id: c12
+  frente: Recurso à Jari tem efeito suspensivo?
+  verso: Sim, se apresentado no prazo por parte legítima. O prazo de julgamento é de 24 meses.
+  base: CTB, art. 285, caput, §§ 1º e 6º
+- id: c13
+  frente: Quando a advertência por escrito deve ser aplicada?
+  verso: Em infração leve ou média, sem nenhuma outra infração nos últimos 12 meses.
+  base: CTB, art. 267
+- id: c14
+  frente: Dirigir com o direito de dirigir suspenso gera o quê, além da multa?
+  verso: Cassação do documento de habilitação.
+  base: CTB, arts. 162, II, e 263, I
+- id: c15
+  frente: Suspensão é penalidade ou medida administrativa? E retenção?
+  verso: Suspensão é penalidade. Retenção é medida administrativa.
+  base: CTB, arts. 256, III, e 269, I
+- id: c16
+  frente: 'Transpor bloqueio viário: comum e policial, quais as naturezas?'
+  verso: Comum, grave. Policial, gravíssima, com suspensão.
+  base: CTB, arts. 209 e 210
+- id: c17
+  frente: 'CNH vencida: a partir de quando dirigir é infração?'
+  verso: Vencida há mais de 30 dias. É gravíssima, com retenção até aparecer condutor habilitado.
+  base: CTB, art. 162, V
+- id: d01
+  frente: Quais são as penalidades do CTB?
+  verso: Advertência por escrito, multa, suspensão, cassação da CNH, cassação da Permissão e curso de reciclagem.
+  base: CTB, art. 256
+- id: d02
+  frente: 'Quem aplica a penalidade: o agente ou a autoridade de trânsito?'
+  verso: A autoridade, depois de julgar a consistência do auto. O agente lavra o auto.
+  base: CTB, arts. 280, § 4º, e 281
+- id: d03
+  frente: Valor da multa por natureza?
+  verso: Gravíssima R$ 293,47, grave R$ 195,23, média R$ 130,16 e leve R$ 88,38.
+  base: CTB, art. 258
+- id: d04
+  frente: Em quais casos ocorre a cassação da habilitação?
+  verso: Dirigir suspenso, condenação por delito de trânsito e reincidência em 12 meses nos arts. 162, III, 163,
+    164, 165, 173, 174 e 175.
+  base: CTB, art. 263
+- id: d05
+  frente: Depois de cassado, quando o condutor pode pedir a reabilitação?
+  verso: Após 2 anos da cassação, refazendo os exames.
+  base: CTB, art. 263, § 2º
+- id: d06
+  frente: Quando o curso de reciclagem é obrigatório?
+  verso: Na suspensão, no sinistro grave para o qual contribuiu, na condenação por delito de trânsito e no risco
+    à segurança do trânsito.
+  base: CTB, art. 268
+- id: d07
+  frente: 'Quem responde: licenciamento vencido e avanço de sinal?'
+  verso: Licenciamento, o proprietário. Avanço de sinal, o condutor.
+  base: CTB, art. 257, §§ 2º e 3º
+- id: d08
+  frente: Prazo para o proprietário indicar quem dirigia?
+  verso: 30 dias, contados da notificação da autuação.
+  base: CTB, art. 257, § 7º
+- id: d09
+  frente: 'Empresa não indicou o condutor: qual a consequência?'
+  verso: Nova multa, no valor de 2 vezes a original, que continua valendo.
+  base: CTB, art. 257, § 8º
+- id: d10
+  frente: 'Duas infrações ao mesmo tempo: vale só a mais grave?'
+  verso: Não. As penalidades são aplicadas cumulativamente.
+  base: CTB, art. 266
+- id: d11
+  frente: 'Dirigir sob influência de álcool: o que muda na reincidência em 12 meses?'
+  verso: A multa, que já é de 10 vezes, é aplicada em dobro.
+  base: CTB, art. 165, parágrafo único
+- id: d12
+  frente: 'Avançar o sinal vermelho: qual a natureza?'
+  verso: Gravíssima.
+  base: CTB, art. 208
+- id: d13
+  frente: 'Excesso de velocidade de até 20% e de 20% a 50%: quais as naturezas?'
+  verso: Até 20%, média. Acima de 20% até 50%, grave.
+  base: CTB, art. 218, I e II
+- id: d14
+  frente: 'Disputar corrida na via: multa de quantas vezes?'
+  verso: 10 vezes, com suspensão. A infração é gravíssima e a multa dobra na reincidência em 12 meses.
+  base: CTB, art. 173
+- id: d15
+  frente: 'Falta do cinto de segurança: natureza e medida?'
+  verso: Grave, com retenção do veículo até a colocação do cinto.
+  base: CTB, art. 167
+- id: d16
+  frente: 'Buzina prolongada e direção sem atenção: qual a natureza?'
+  verso: As duas são leves.
+  base: CTB, arts. 169 e 227
+- id: d17
+  frente: 'Contramão em via de duplo sentido e em via de sentido único: naturezas?'
+  verso: Duplo sentido, grave. Sentido único, gravíssima.
+  base: CTB, art. 186
+- id: d18
+  frente: 'Não reduzir a velocidade perto de escola: qual a natureza?'
+  verso: Gravíssima.
+  base: CTB, art. 220, XIV
+- id: d19
+  frente: 'Rodar com placa violada ou falsificada: natureza e medida?'
+  verso: Gravíssima, com remoção do veículo.
+  base: CTB, art. 230, I
+- id: d20
+  frente: 'Deixar de usar a luz baixa quando ela é obrigatória: natureza?'
+  verso: Média.
+  base: CTB, art. 250, I
+- id: d21
+  frente: 'Retenção e remoção: qual leva o veículo ao depósito?'
+  verso: A remoção. Na retenção, resolvido o problema no local, o veículo é liberado.
+  base: CTB, arts. 270, § 1º, e 271
+- id: d22
+  frente: 'Veículo retido sem conserto no local, mas seguro para circular: o que ocorre?'
+  verso: Sai com condutor habilitado, o certificado de licenciamento é recolhido e há até 30 dias para regularizar.
+  base: CTB, art. 270, § 2º
+- id: d23
+  frente: 'Excesso de carga: quem paga o transbordo? A multa cai?'
+  verso: O proprietário paga. A multa continua.
+  base: CTB, art. 275
+- id: d24
+  frente: Prazo mínimo para a defesa prévia?
+  verso: 30 dias, contados da expedição da notificação da autuação.
+  base: CTB, art. 281-A
+- id: d25
+  frente: Quanto se paga da multa até o vencimento? E reconhecendo a infração pelo sistema eletrônico?
+  verso: 80% do valor. No sistema eletrônico, sem defesa nem recurso, 60%.
+  base: CTB, art. 284, caput e § 1º
+- id: d26
+  frente: A assinatura do infrator no auto serve para quê?
+  verso: Vale como notificação do cometimento da infração.
+  base: CTB, art. 280, VI
+- id: d27
+  frente: 'Recurso não julgado no prazo de 24 meses: qual a consequência?'
+  verso: Prescrição da pretensão punitiva.
+  base: CTB, arts. 285, § 6º, 289 e 289-A
+- id: d28
+  frente: Quais meios comprovam a infração por álcool ou outra substância?
+  verso: Etilômetro, aparelho para outras substâncias ou sinais de alteração. O pré-teste não serve para autuar.
+  base: Res. Contran 1.031/2026, arts. 4º e 8º
+- id: d29
+  frente: Quantos sinais de alteração psicomotora o agente precisa constatar?
+  verso: Pelo menos dois, que em conjunto comprovem a situação do condutor.
+  base: Res. Contran 1.031/2026, art. 7º, § 1º
+questoes:
+- id: q01
+  enunciado: 'Estacionar o veículo na pista de rolamento de uma rodovia constitui infração:'
+  alternativas:
+  - gravíssima, com remoção do veículo.
+  - grave, com retenção do veículo.
+  - grave, com remoção do veículo.
+  - gravíssima, com retenção do veículo.
+  - média, com remoção do veículo.
+  correta: A
+  base: CTB, art. 181, V
+  explicacao: 'É o estacionamento mais perigoso da lista: gravíssima, multa e remoção. Apenas parar no mesmo lugar
+    é infração grave. Dica: Primeiro veja se é estacionar ou parar. Depois pense no perigo do lugar.'
+- id: q02
+  enunciado: 'Um condutor para o veículo sobre a faixa destinada a pedestres, pelo tempo necessário ao desembarque
+    de um passageiro. Conforme o CTB, a infração é:'
+  alternativas:
+  - média.
+  - leve.
+  - grave.
+  - gravíssima.
+  - gravíssima, com multa multiplicada por três.
+  correta: B
+  base: CTB, art. 182, VI
+  explicacao: 'Parar no passeio ou na faixa de pedestres é leve. Se ele estacionasse, seria grave. E se parasse
+    sobre a faixa na mudança do sinal, seria média, pelo art. 183. Dica: O enunciado diz "desembarque". É a pista
+    de que se trata de parada, não de estacionamento.'
+- id: q03
+  enunciado: 'Um condutor que não exerce atividade remunerada ao veículo tem, nos últimos 12 meses, duas infrações
+    gravíssimas na pontuação. A suspensão por pontos ocorrerá quando ele atingir:'
+  alternativas:
+  - 15 pontos.
+  - 30 pontos.
+  - 20 pontos.
+  - 40 pontos.
+  - 50 pontos.
+  correta: C
+  base: CTB, art. 261, I, a
+  explicacao: 'Com duas ou mais gravíssimas o limite é 20. Com uma, 30. Sem nenhuma, 40. Dica: Quanto mais gravíssimas,
+    menor o limite. Conte as gravíssimas do enunciado e vá direto à linha certa.'
+- id: q04
+  enunciado: 'O auto de infração será arquivado e seu registro julgado insubsistente se a notificação da autuação
+    não for expedida no prazo máximo de:'
+  alternativas:
+  - 10 dias.
+  - 15 dias.
+  - 60 dias.
+  - 30 dias.
+  - 180 dias.
+  correta: D
+  base: CTB, art. 281, § 1º, II
+  explicacao: 'São 30 dias para expedir a notificação da autuação. Os 180 dias valem para a notificação da penalidade,
+    quando não há defesa prévia. Dica: Separe autuação de penalidade. São duas notificações, com prazos bem diferentes.'
+- id: q05
+  enunciado: 'O condutor que se recusar a fazer o teste do etilômetro em uma fiscalização está sujeito a:'
+  alternativas:
+  - nenhuma penalidade, pois ninguém é obrigado a produzir prova contra si.
+  - multa multiplicada por cinco, sem suspensão.
+  - multa multiplicada por dez, sem suspensão.
+  - multa multiplicada por dez e cassação da CNH.
+  - multa multiplicada por dez e suspensão do direito de dirigir por 12 meses.
+  correta: E
+  base: CTB, arts. 165-A e 277, § 3º
+  explicacao: 'A recusa tem infração própria, com a mesma penalidade de quem dirige sob efeito de álcool: multa
+    10 vezes e suspensão por 12 meses. Dica: Responda pela letra da lei. A alternativa com argumento bonito e sem
+    artigo costuma ser isca.'
+- id: q06
+  enunciado: 'Assinale a alternativa que apresenta uma medida administrativa prevista no CTB:'
+  alternativas:
+  - remoção do veículo.
+  - multa.
+  - suspensão do direito de dirigir.
+  - frequência obrigatória em curso de reciclagem.
+  - advertência por escrito.
+  correta: A
+  base: CTB, arts. 256 e 269, II
+  explicacao: 'Remoção está na lista do art. 269. As outras quatro são penalidades do art. 256. Dica: Quatro alternativas
+    da mesma família denunciam a diferente.'
+- id: q07
+  enunciado: 'Deverá ser imposta a penalidade de advertência por escrito à infração de natureza:'
+  alternativas:
+  - leve, apenas, se o infrator não for reincidente na mesma infração nos últimos 12 meses.
+  - leve ou média, se o infrator não tiver cometido nenhuma outra infração nos últimos 12 meses.
+  - leve ou média, se o infrator não for reincidente na mesma infração nos últimos 12 meses.
+  - leve, média ou grave, se o infrator não tiver cometido nenhuma outra infração nos últimos 12 meses.
+  - leve ou média, se o infrator não tiver cometido nenhuma outra infração nos últimos 24 meses.
+  correta: B
+  base: CTB, art. 267
+  explicacao: 'Desde a Lei 14.071/2020, a advertência é obrigatória, e a condição é não ter cometido nenhuma outra
+    infração em 12 meses. A regra antiga falava em reincidência na mesma infração. Dica: Compare as alternativas
+    em três pontos: natureza, condição e prazo. Só uma acerta os três.'
+- id: q08
+  enunciado: 'Apresentado no prazo e por parte legítima, o recurso contra a penalidade de multa será interposto
+    perante:'
+  alternativas:
+  - o Cetran, com efeito suspensivo.
+  - a autoridade que impôs a penalidade, sem efeito suspensivo.
+  - a autoridade que impôs a penalidade, com efeito suspensivo.
+  - o Cetran, sem efeito suspensivo.
+  - o Contran, sem efeito suspensivo.
+  correta: C
+  base: CTB, art. 285, caput e § 2º
+  explicacao: 'O recurso entra pela autoridade que multou, que o remete à Jari em 10 dias. Desde a Lei 14.229/2021,
+    tem efeito suspensivo. Dica: Pergunta "perante quem" é sobre onde se entrega, não sobre quem julga.'
+- id: q09
+  enunciado: 'Segundo o CTB, a cassação do documento de habilitação ocorrerá quando o infrator:'
+  alternativas:
+  - atingir 40 pontos em 12 meses.
+  - avançar o sinal vermelho duas vezes em 12 meses.
+  - dirigir com a CNH vencida há mais de 30 dias.
+  - conduzir qualquer veículo com o direito de dirigir suspenso.
+  - deixar de pagar a multa até o vencimento.
+  correta: D
+  base: CTB, art. 263, I
+  explicacao: 'Dirigir com o direito suspenso leva à cassação. Os 40 pontos levam à suspensão, que é menos grave.
+    Dica: Monte a escada: pontos levam à suspensão, e desrespeitar a suspensão leva à cassação.'
+- id: q10
+  enunciado: 'Dirigir veículo com a CNH vencida há mais de 30 dias constitui infração:'
+  alternativas:
+  - média, com multa e retenção do veículo até a renovação da CNH.
+  - grave, com multa e recolhimento da CNH vencida.
+  - gravíssima, com multa multiplicada por três e remoção do veículo.
+  - gravíssima, com multa e suspensão do direito de dirigir.
+  - gravíssima, com multa e retenção do veículo até a apresentação de condutor habilitado.
+  correta: E
+  base: CTB, art. 162, V
+  explicacao: 'É gravíssima, com multa simples e retenção até aparecer alguém habilitado. A multa de três vezes
+    é de quem não tem habilitação ou está com ela suspensa ou cassada. Dica: No art. 162, só muda o multiplicador:
+    sem habilitação, 3 vezes; categoria errada, 2 vezes; vencida, 1 vez.'

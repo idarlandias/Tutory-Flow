@@ -1,0 +1,323 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-di6
+origem: pacote
+nome: Provas, perícia e busca (CPP, arts. 155 a 250)
+assunto: 'Prova: disposicoes gerais (CPP art. 155 ao 157)'
+tambem:
+- 'Prova: corpo de delito, cadeia de custodia e pericias (CPP art. 158-184)'
+- Busca e apreensao (CPP art. 240 ao 250)
+rotulo: Direito
+fonte:
+  nome: Código de Processo Penal, texto compilado, arts. 155 a 184 e 240 a 250 (Planalto); Constituição Federal,
+    art. 5º, XI e LVI (Planalto); Decisão do STF na ADI 6.298, sobre o art. 157, § 5º (Senado, base de legislação)
+    e mais 1
+  url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A cadeia de custódia é a parte mais nova e interessa direto a quem chega primeiro ao local. A banca troca
+      etapas, prazos e exceções, e mistura busca pessoal com busca domiciliar.
+- titulo: 'Prova: regras gerais'
+  pontos:
+  - texto: O juiz decide pela livre apreciação da prova produzida em contraditório. Não pode decidir só com o que
+      veio da investigação, salvo provas cautelares, não repetíveis e antecipadas.
+    base: CPP, art. 155
+  - texto: Quem alega deve provar. O juiz pode, em casos limitados, mandar produzir prova urgente ou tirar dúvida
+      sobre ponto relevante.
+    base: CPP, art. 156
+  - texto: Prova ilícita é a obtida com violação da Constituição ou da lei. Ela é inadmissível e deve sair do processo.
+    base: CPP, art. 157; CF, art. 5º, LVI
+  - texto: A prova que deriva da ilícita também cai. Ela se salva se não houver ligação entre as duas ou se puder
+      ser obtida por fonte independente.
+    base: CPP, art. 157, §§ 1º e 2º
+- titulo: Exame de corpo de delito e perícia
+  pontos:
+  - texto: Se a infração deixa vestígios, o exame de corpo de delito é indispensável, direto ou indireto. A confissão
+      não o substitui.
+    base: CPP, art. 158
+  - texto: Se os vestígios desapareceram, a prova testemunhal pode suprir a falta do exame.
+    base: CPP, art. 167
+  - texto: Têm prioridade os casos de violência doméstica e familiar contra a mulher e de violência contra criança,
+      adolescente, idoso ou pessoa com deficiência.
+    base: CPP, art. 158, parágrafo único
+  - texto: A perícia é feita por perito oficial com curso superior. Na falta dele, por duas pessoas idôneas com
+      curso superior, que prestam compromisso.
+    base: CPP, art. 159, §§ 1º e 2º
+  - texto: O laudo sai em até 10 dias, com prorrogação em casos excepcionais, a pedido dos peritos. O juiz pode
+      aceitar ou rejeitar o laudo, no todo ou em parte.
+    base: CPP, arts. 160 e 182
+  - texto: O exame pode ser feito em qualquer dia e hora. A autópsia espera pelo menos 6 horas após o óbito, salvo
+      evidência dos sinais de morte.
+    base: CPP, arts. 161 e 162
+- titulo: Cadeia de custódia
+  pontos:
+  - texto: 'É o registro da história do vestígio, do reconhecimento até o descarte: quem pegou, onde esteve e o
+      que foi feito. Entrou no Código pela Lei 13.964/2019.'
+    base: CPP, art. 158-A
+  - texto: Começa com a preservação do local de crime ou com procedimento em que se detecta vestígio. O agente público
+      que reconhece um possível vestígio responde por preservá-lo.
+    base: CPP, art. 158-A, §§ 1º e 2º
+  - texto: A coleta é feita preferencialmente por perito oficial, que encaminha o vestígio à central de custódia.
+    base: CPP, art. 158-C
+  - texto: É proibido entrar em local isolado ou remover vestígio antes da liberação do perito. A lei trata isso
+      como fraude processual.
+    base: CPP, art. 158-C, § 2º
+  - texto: Cada recipiente recebe lacre numerado. Lacre rompido vai para dentro do novo recipiente, e a troca fica
+      anotada. Depois da perícia, o material volta à central.
+    base: CPP, arts. 158-D e 158-F
+- titulo: Busca e apreensão
+  pontos:
+  - texto: A busca é domiciliar ou pessoal. A domiciliar pede fundadas razões. A pessoal pede fundada suspeita.
+    base: CPP, art. 240
+  - texto: 'Busca pessoal sem mandado: no caso de prisão, com fundada suspeita de arma proibida ou de objetos do
+      crime, ou durante busca domiciliar.'
+    base: CPP, art. 244
+  - texto: 'Busca domiciliar com mandado: de dia. À noite, só se o morador consentir. Antes de entrar, a equipe
+      mostra e lê o mandado.'
+    base: CPP, art. 245
+  - texto: Sem mandado, a casa só se abre com consentimento, em flagrante, desastre ou para prestar socorro. Nesses
+      casos vale dia e noite.
+    base: CF, art. 5º, XI
+  - texto: Para o STF, a entrada sem mandado por flagrante exige fundadas razões, justificadas depois. Sem elas,
+      os atos são nulos e o agente responde.
+    base: STF, Tema 280
+  - texto: A busca em mulher é feita por outra mulher, se isso não atrasar nem prejudicar a diligência.
+    base: CPP, art. 249
+- titulo: As 10 etapas da cadeia de custódia, em ordem
+  pontos:
+  - texto: '1. Reconhecimento e 2. Isolamento — O que é: Perceber o vestígio e evitar que o estado das coisas mude'
+  - texto: '3. Fixação — O que é: Descrever o vestígio como está no local. Pode ter foto, filmagem ou croqui'
+  - texto: '4. Coleta — O que é: Recolher o vestígio'
+  - texto: '5. Acondicionamento — O que é: Embalar cada vestígio de forma individual, com data, hora e nome'
+  - texto: '6. Transporte — O que é: Levar de um local para outro em condições adequadas'
+  - texto: '7. Recebimento — O que é: Transferir formalmente a posse, com documento'
+  - texto: '8. Processamento — O que é: Fazer o exame pericial, que vira laudo'
+  - texto: '9. Armazenamento — O que é: Guardar em condições adequadas, ligado ao número do laudo'
+  - texto: '10. Descarte — O que é: Liberar o vestígio, com autorização judicial quando pertinente'
+  - texto: '[CPP, art. 158-B, I a X]'
+- titulo: Busca pessoal e busca domiciliar
+  pontos:
+  - texto: 'Motivo — Pessoal: Fundada suspeita; Domiciliar: Fundadas razões'
+  - texto: 'Mandado — Pessoal: Dispensado nos casos do art. 244; Domiciliar: Necessário, fora das exceções da Constituição'
+  - texto: 'Horário — Pessoal: Sem horário fixado no Código; Domiciliar: De dia, salvo consentimento do morador'
+  - texto: 'Base — Pessoal: CPP, arts. 240, § 2º, e 244; Domiciliar: CPP, arts. 240, § 1º, e 245; CF, art. 5º, XI'
+  - texto: O art. 241 do CPP ainda fala em busca feita pessoalmente pela autoridade policial. A Constituição de
+      1988 pede ordem judicial, então leia o artigo com essa trava.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Confissão x testemunha. A confissão nunca supre o corpo de delito. A testemunha pode suprir, se os vestígios
+      sumiram.
+    base: CPP, arts. 158 e 167
+  - texto: Um x dois peritos. Perito oficial atua sozinho, em regra. Sem perito oficial, são duas pessoas idôneas
+      com curso superior.
+    base: CPP, art. 159, caput e § 1º
+  - texto: Acondicionamento x armazenamento. Acondicionar é embalar. Armazenar é guardar.
+    base: CPP, art. 158-B, V e IX
+  - texto: Juiz que viu a prova ilícita. O § 5º do art. 157, que o impedia de sentenciar, ainda aparece no texto,
+      mas o STF o declarou inconstitucional.
+    base: CPP, art. 157, § 5º; STF, ADI 6.298
+  - texto: Só x também. A decisão não pode se apoiar exclusivamente nos elementos da investigação. Eles podem ser
+      usados junto com a prova produzida em contraditório.
+    base: CPP, art. 155
+flashcards:
+- id: c01
+  frente: A confissão supre o exame de corpo de delito?
+  verso: Não.
+  base: CPP, art. 158
+- id: c02
+  frente: O que pode suprir o exame se os vestígios desapareceram?
+  verso: A prova testemunhal.
+  base: CPP, art. 167
+- id: c03
+  frente: Prazo do laudo pericial?
+  verso: Até 10 dias, prorrogável em casos excepcionais a pedido dos peritos.
+  base: CPP, art. 160, parágrafo único
+- id: c04
+  frente: Quem faz a perícia quando falta perito oficial?
+  verso: Duas pessoas idôneas com curso superior.
+  base: CPP, art. 159, § 1º
+- id: c05
+  frente: O juiz é obrigado a seguir o laudo?
+  verso: Não. Pode aceitar ou rejeitar, no todo ou em parte.
+  base: CPP, art. 182
+- id: c06
+  frente: O que é cadeia de custódia?
+  verso: Os procedimentos que mantêm e documentam a história do vestígio, do reconhecimento ao descarte.
+  base: CPP, art. 158-A
+- id: c07
+  frente: Qual a primeira e qual a última etapa da cadeia de custódia?
+  verso: Reconhecimento e descarte.
+  base: CPP, art. 158-B
+- id: c08
+  frente: O que é vestígio?
+  verso: Todo objeto ou material bruto, visível ou latente, que se relaciona à infração penal.
+  base: CPP, art. 158-A, § 3º
+- id: c09
+  frente: Para onde vai o lacre rompido?
+  verso: Para dentro do novo recipiente.
+  base: CPP, art. 158-D, § 5º
+- id: c10
+  frente: Quem deve preservar um possível vestígio?
+  verso: O agente público que o reconheceu.
+  base: CPP, art. 158-A, § 2º
+- id: c11
+  frente: Busca domiciliar com mandado pode ser à noite?
+  verso: Só se o morador consentir.
+  base: CPP, art. 245
+- id: c12
+  frente: Quando a casa pode ser aberta sem mandado e sem consentimento?
+  verso: Em flagrante, desastre ou para prestar socorro.
+  base: CF, art. 5º, XI
+- id: c13
+  frente: Quando a autópsia pode ser feita antes de 6 horas?
+  verso: Quando os peritos veem sinais evidentes de morte e declaram isso no auto.
+  base: CPP, art. 162
+- id: c14
+  frente: Quem mais pode indicar assistente técnico além do acusado?
+  verso: O Ministério Público, o assistente de acusação, o ofendido e o querelante.
+  base: CPP, art. 159, § 3º
+- id: c15
+  frente: Se os peritos divergem, o que a autoridade faz?
+  verso: Nomeia um terceiro.
+  base: CPP, art. 180
+questoes:
+- id: q01
+  enunciado: 'Um crime deixou vestígios que ainda podem ser examinados. O acusado confessou tudo em detalhes. De
+    acordo com o CPP, o exame de corpo de delito:'
+  alternativas:
+  - continua indispensável, mesmo com a confissão.
+  - é facultativo e fica a critério do delegado de polícia.
+  - só será feito se a defesa pedir no prazo.
+  - é dispensável, porque houve confissão detalhada.
+  - pode ser trocado pelo depoimento da vítima.
+  correta: A
+  base: CPP, arts. 158 e 167
+  explicacao: 'Havendo vestígios, o exame é indispensável e a confissão não o substitui. A prova testemunhal só
+    pode suprir a falta quando os vestígios desapareceram, o que não é o caso. Dica: Primeira pergunta: ainda há
+    vestígio? Se há, o exame é obrigatório.'
+- id: q02
+  enunciado: 'Sobre as provas derivadas das ilícitas, o CPP estabelece que são:'
+  alternativas:
+  - admissíveis, desde que ajudem a esclarecer a autoria do crime.
+  - inadmissíveis, salvo se puderem ser obtidas por fonte independente.
+  - inadmissíveis em qualquer hipótese, sem exceção.
+  - admissíveis, se o juiz ouvir antes o Ministério Público.
+  - inadmissíveis, salvo em crimes punidos com reclusão.
+  correta: B
+  base: CPP, art. 157, §§ 1º e 2º
+  explicacao: 'A regra é a inadmissibilidade, com duas saídas: falta de ligação evidente entre as provas ou fonte
+    independente. A gravidade do crime não abre exceção. Dica: Cuidado com "em qualquer hipótese". O parágrafo tem
+    duas exceções expressas.'
+- id: q03
+  enunciado: 'Nos termos do CPP, o início da cadeia de custódia dá-se com:'
+  alternativas:
+  - a chegada do vestígio à central de custódia do órgão de perícia.
+  - a assinatura do laudo pelo perito oficial.
+  - a preservação do local de crime, entre outras hipóteses.
+  - o oferecimento da denúncia.
+  - a instauração formal do inquérito pela autoridade policial.
+  correta: C
+  base: CPP, art. 158-A, § 1º
+  explicacao: 'A cadeia começa bem antes do laboratório: na preservação do local ou no procedimento policial ou
+    pericial em que o vestígio é detectado. A central de custódia aparece só depois da coleta. Dica: Pense em quem
+    chega primeiro ao local. A cadeia já corre nesse momento.'
+- id: q04
+  enunciado: 'Um perito embalou separadamente cada vestígio coletado, conforme as características do material, e
+    anotou a data, a hora e o nome de quem fez a coleta. Na cadeia de custódia, essa etapa se chama:'
+  alternativas:
+  - recebimento.
+  - armazenamento.
+  - fixação.
+  - acondicionamento.
+  - processamento.
+  correta: D
+  base: CPP, art. 158-B, III, V e IX
+  explicacao: 'Embalar de forma individualizada, com essas anotações, é acondicionamento. Armazenamento é a guarda
+    do material. Fixação é a descrição do vestígio no local. Dica: Troque o nome técnico por um verbo: acondicionar
+    é embalar, armazenar é guardar, fixar é descrever.'
+- id: q05
+  enunciado: 'Em uma comarca não há perito oficial disponível. Conforme o CPP, o exame de corpo de delito será realizado
+    por:'
+  alternativas:
+  - uma pessoa idônea, portadora de diploma de curso superior.
+  - um médico escolhido pela família da vítima.
+  - dois policiais que atenderam a ocorrência.
+  - três pessoas idôneas, com ou sem diploma de curso superior.
+  - duas pessoas idôneas, portadoras de diploma de curso superior.
+  correta: E
+  base: CPP, art. 159, §§ 1º e 2º
+  explicacao: 'Na falta de perito oficial, são duas pessoas idôneas com curso superior, de preferência na área do
+    exame, entre as que tenham habilitação técnica. Elas prestam compromisso. Dica: Oficial, um. Não oficial, dois.
+    Nos dois casos, curso superior.'
+- id: q06
+  enunciado: 'A busca pessoal independerá de mandado, entre outras hipóteses, quando houver:'
+  alternativas:
+  - fundada suspeita de posse de arma proibida.
+  - simples nervosismo da pessoa diante da presença da equipe.
+  - denúncia de vizinho sobre fato antigo e já apurado.
+  - autorização verbal do chefe da equipe.
+  - recusa da pessoa em informar a sua profissão.
+  correta: A
+  base: CPP, art. 244
+  explicacao: 'O art. 244 dispensa o mandado na prisão, na fundada suspeita de arma proibida ou de objetos do corpo
+    de delito e no curso de busca domiciliar. As demais opções criam motivos que a lei não prevê. Dica: Decore a
+    expressão "fundada suspeita" ligada à posse de alguma coisa. Impressão vaga não é motivo legal.'
+- id: q07
+  enunciado: 'Às 22 horas, uma equipe chegou a uma casa com mandado judicial de busca. Não havia flagrante, desastre
+    nem necessidade de socorro. O morador não consentiu na entrada. A equipe deve:'
+  alternativas:
+  - entrar, porque o mandado judicial vale a qualquer hora.
+  - esperar o dia para cumprir o mandado.
+  - arrombar a porta, por causa da desobediência do morador.
+  - entrar, se estiver acompanhada de duas testemunhas.
+  - entrar, desde que leia o mandado em voz alta.
+  correta: B
+  base: CF, art. 5º, XI; CPP, art. 245
+  explicacao: 'A Constituição permite a entrada por determinação judicial durante o dia, e o CPP só admite a busca
+    à noite se o morador consentir. O arrombamento por desobediência vale para a busca feita no horário permitido.
+    Dica: Mandado e noite não combinam. Antes de responder, procure no caso flagrante, desastre ou socorro.'
+- id: q08
+  enunciado: 'Os vestígios de uma infração desapareceram, e o exame de corpo de delito ficou impossível. Nessa situação,
+    segundo o CPP, a falta do exame:'
+  alternativas:
+  - leva sempre à absolvição do acusado.
+  - só pode ser suprida pela confissão.
+  - poderá ser suprida por testemunhas.
+  - será suprida por presunção em favor da vítima.
+  - impede o oferecimento da denúncia.
+  correta: C
+  base: CPP, arts. 158 e 167
+  explicacao: 'O art. 167 permite que a prova testemunhal supra a falta do exame quando os vestígios sumiram. A
+    confissão é justamente o que o art. 158 não aceita como substituta. Dica: Vestígio sumiu, testemunha pode ajudar.
+    Confissão, não.'
+- id: q09
+  enunciado: 'O laudo pericial apontou uma conclusão, mas o conjunto das outras provas indica o contrário. De acordo
+    com o CPP, o juiz:'
+  alternativas:
+  - deve absolver o acusado, por haver divergência.
+  - deve seguir o laudo, por ser prova técnica feita por especialista.
+  - só pode rejeitar o laudo se o perito não for oficial.
+  - não fica preso ao laudo e pode rejeitá-lo, no todo ou em parte.
+  - só pode rejeitar o laudo com a concordância das partes.
+  correta: D
+  base: CPP, art. 182
+  explicacao: 'O juiz não fica adstrito ao laudo, ou seja, não está obrigado a segui-lo. Ele pode aceitá-lo ou rejeitá-lo,
+    no todo ou em parte, sem depender das partes nem do tipo de perito. Dica: "Adstrito" quer dizer preso, vinculado.
+    A banca usa a palavra para confundir.'
+- id: q10
+  enunciado: 'Durante uma busca pessoal em uma mulher, a regra do CPP é que a diligência seja feita:'
+  alternativas:
+  - por qualquer agente, sem distinção.
+  - sempre por outra mulher, mesmo que a diligência atrase ou se perca.
+  - somente na delegacia, com um familiar presente.
+  - por perito oficial do sexo feminino.
+  - por outra mulher, se isso não atrasar nem prejudicar a diligência.
+  correta: E
+  base: CPP, art. 249
+  explicacao: 'A preferência é por outra mulher, com ressalva: se isso atrasar ou prejudicar a diligência, a regra
+    cede. A opção com "sempre" apaga a ressalva do artigo. Dica: O artigo tem regra e exceção na mesma frase. Marque
+    a opção que traz as duas.'

@@ -1,0 +1,340 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-res1
+origem: pacote
+nome: Álcool, velocidade, capacete e crianças (1.031, 798, 940 e 819)
+assunto: Res. CONTRAN 1031/2026 - Alcoolemia e substancias psicoativas
+tambem:
+- Res. CONTRAN 798/2020 - Fiscalizacao de velocidade
+- Res. CONTRAN 940/2022 - Capacete de seguranca
+- Res. CONTRAN 819/2021 - Transporte de criancas menores de 10 anos
+- Res. CONTRAN 798 e 810/2020 (810 exceto art. 14) e 819/2021
+- Res. CONTRAN 1020/2025, 1025/2026 e 1031/2026 (novas no edital)
+rotulo: Resoluções do Contran
+fonte:
+  nome: Resolução Contran 1.031/2026; Resolução Contran 798/2020; Resolução Contran 804/2020, que alterou a 798
+    (cópia da editora Juruá) e mais 4
+  url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Ficaram
+  de fora a tabela de velocidade medida e considerada (Anexo III da Resolução 798) e o Anexo da Resolução 940, com
+  as medidas do retrorrefletivo e a lista de capacetes indevidos. O texto oficial que conseguimos ler não mostra
+  esses anexos.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca troca número e consequência: quanto marcou o etilômetro, quantos sinais, qual limite de velocidade,
+      qual idade da criança. Perde ponto quem estuda álcool pela Resolução 432, que foi revogada em agosto de 2026.'
+- titulo: 'Álcool e outras substâncias: como se constata'
+  pontos:
+  - texto: A fiscalização é rotineira. Qualquer condutor abordado pode ser testado, mesmo sem nenhum sinal de alteração.
+    base: Res. 1.031, art. 2º, § 1º
+  - texto: 'Álcool: etilômetro ou sinais. Outra substância: aparelho próprio ou sinais. O teste com aparelho tem
+      prioridade, e o etilômetro só serve para álcool.'
+    base: Res. 1.031, art. 3º
+  - texto: O pré-teste é só triagem. O resultado dele é indicativo e não pode fundamentar a autuação.
+    base: Res. 1.031, art. 4º, § 2º
+  - texto: 'Sinais: o agente precisa de pelo menos dois, que em conjunto comprovem a situação, descritos no auto
+      ou em termo próprio.'
+    base: Res. 1.031, art. 7º
+- titulo: 'Álcool: infração, recusa e crime'
+  pontos:
+  - texto: 'Infração do art. 165: etilômetro com medição de 0,05 mg/L ou mais, teste positivo para outra substância
+      ou dois sinais.'
+    base: Res. 1.031, art. 8º
+  - texto: 'Recusa: sem dois sinais, aplica-se o art. 165-A. Com pelo menos dois sinais, aplica-se o art. 165, e
+      ainda pode haver o crime do art. 306.'
+    base: Res. 1.031, art. 8º, §§ 1º e 2º
+  - texto: 'Crime do art. 306: medição de 0,34 mg/L ou mais, 6 dg por litro de sangue, teste positivo para outra
+      substância, dois sinais, laudo de médico perito ou exame de laboratório especializado.'
+    base: Res. 1.031, art. 9º
+  - texto: O veículo fica retido até chegar condutor habilitado, que também é fiscalizado. Sem ele, vai ao depósito,
+      mediante recibo.
+    base: Res. 1.031, art. 11
+  - texto: O agente não recolhe a CNH por causa das infrações desta Resolução.
+    base: Res. 1.031, art. 12
+- titulo: 'Velocidade: medidores'
+  pontos:
+  - texto: Sem medidor com registro de imagem não há infração de excesso de velocidade.
+    base: Res. 798, art. 2º
+  - texto: 'Fixo: pode ser controlador, que fiscaliza o limite da via ou de um ponto, ou redutor, que fiscaliza
+      redução pontual em trecho crítico e tem display obrigatório.'
+    base: Res. 798, art. 3º, I
+  - texto: 'Portátil: via urbana a partir de 60 km/h, rodovia rural a partir de 80 km/h e estrada rural a partir
+      de 60 km/h. Só o usa autoridade ou agente uniformizado, à vista.'
+    base: Res. 798, art. 7º
+  - texto: O medidor precisa de modelo aprovado pelo Inmetro e de verificação inicial e periódica.
+    base: Res. 798, art. 4º, I, na redação da Res. 804/2020
+  - texto: 'A penalidade usa a velocidade considerada: a medida menos o erro máximo admitido.'
+    base: Res. 798, art. 8º
+  - texto: O medidor fixo exige placa R-19 antes dele e outra junto dele. A placa R-19 não fixa é vedada para fiscalizar
+      excesso.
+    base: Res. 798, arts. 10 e 11, § 3º
+- titulo: Capacete
+  pontos:
+  - texto: É obrigatório para condutor e passageiro de moto, motoneta, ciclomotor, triciclo e quadriciclo motorizados.
+      Triciclo e quadriciclo de cabine fechada ficam fora.
+    base: Res. 940, arts. 1º e 2º
+  - texto: O agente confere a certificação do Inmetro, a fixação pela cinta jugular e engate, o retrorrefletivo
+      nas laterais e na traseira, o selo ou a etiqueta e o estado geral.
+    base: Res. 940, art. 3º
+  - texto: Sem viseira, só vale o óculos de proteção. Óculos de sol, de grau ou de segurança do trabalho, sozinhos,
+      não servem.
+    base: Res. 940, art. 4º, §§ 1º e 2º
+  - texto: À noite, a viseira é cristal. Película é proibida na viseira e nos óculos. Com o veículo parado na via,
+      a viseira pode ficar toda levantada.
+    base: Res. 940, art. 4º, §§ 3º a 5º
+- titulo: Crianças
+  pontos:
+  - texto: Quem tem menos de 10 anos e não chegou a 1,45 m vai no banco de trás, com cinto ou dispositivo equivalente.
+    base: Res. 819, art. 2º; art. 64 do CTB
+  - texto: 'Banco da frente: se só houver esse banco, se as crianças passarem da lotação de trás, se o banco traseiro
+      só tiver cinto de dois pontos de fábrica ou se a criança já tiver 1,45 m.'
+    base: Res. 819, art. 3º
+  - texto: 'Com airbag na frente: nada de dispositivo de costas para a marcha até 7 anos e meio. De frente para
+      a marcha pode, sem bandeja e com o banco todo recuado.'
+    base: Res. 819, art. 4º
+  - texto: Até 7 anos e meio, a exigência não vale em transporte coletivo, veículo de aluguel, escolar, transporte
+      individual remunerado durante o serviço e veículo acima de 3,5 t.
+    base: Res. 819, art. 2º, §§ 2º e 3º
+- titulo: Dispositivo para cada criança
+  pontos:
+  - texto: 'Bebê conforto ou conversível — Idade: Até 1 ano; Peso ou altura: Até 13 kg'
+  - texto: 'Cadeirinha — Idade: Mais de 1 até 4 anos; Peso ou altura: 9 a 18 kg'
+  - texto: 'Assento de elevação — Idade: Mais de 4 até 7 anos e meio; Peso ou altura: 15 a 36 kg, até 1,45 m'
+  - texto: 'Cinto do veículo — Idade: Mais de 7 anos e meio até 10 anos; Peso ou altura: Mais de 1,45 m'
+  - texto: O peso máximo segue o limite do fabricante do dispositivo.
+    base: Res. 819, Anexo
+- titulo: 'Etilômetro: o que marcou e o que vale'
+  pontos:
+  - texto: '0,05 mg/L — Valor considerado: 0,01 mg/L; Consequência: Começa a infração do art. 165'
+  - texto: '0,33 mg/L — Valor considerado: 0,29 mg/L; Consequência: Ainda só a infração'
+  - texto: '0,34 mg/L — Valor considerado: 0,30 mg/L; Consequência: Infração e crime do art. 306'
+  - texto: O valor considerado é a medição menos o erro máximo admissível, com duas casas e sem arredondar.
+    base: Res. 1.031, Anexo I
+- titulo: 'Capacete: qual artigo do CTB'
+  pontos:
+  - texto: 'Cinta solta, tamanho inadequado ou queixeira não abaixada ou não travada — Enquadramento: art. 169'
+  - texto: 'Capacete fora das especificações — Enquadramento: art. 230, X'
+  - texto: 'Sem capacete, não encaixado na cabeça ou capacete indevido — Enquadramento: art. 244, I ou II'
+  - texto: 'Sem viseira ou óculos, ou com eles em desacordo — Enquadramento: art. 244, X ou XI'
+  - texto: '[Res. 940, art. 5º]'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: 1.031, não 432. A Resolução 1.031/2026 revogou a 432/2013 em agosto de 2026. Questão ou apostila que
+      cita a 432 está vencida.
+    base: Res. 1.031, art. 15
+  - texto: 0,34 medido, 0,30 considerado. O 0,34 é o que o aparelho marca. O 0,30 é o que sobra depois do desconto.
+    base: Res. 1.031, art. 9º, I, e Anexo I
+  - texto: Recusa com dois sinais. Deixa de ser caso do art. 165-A e passa ao art. 165.
+    base: Res. 1.031, art. 8º, § 2º
+  - texto: Controlador e redutor. Controlador pede Levantamento Técnico a cada 2 anos. Redutor pede Estudo Técnico
+      todo ano.
+    base: Res. 798, art. 6º
+  - texto: Doze meses. O texto original da 798 falava em verificação a cada 12 meses. A Resolução 804/2020 trocou
+      por verificação periódica, conforme a regra metrológica.
+    base: Res. 798, art. 4º, I, c
+  - texto: Idade da cadeirinha. O assento de elevação vai até 7 anos e meio. A regra do banco traseiro vai até antes
+      dos 10 anos.
+    base: Res. 819, art. 2º e Anexo
+flashcards:
+- id: c01
+  frente: Qual resolução trata hoje da fiscalização de álcool?
+  verso: A 1.031/2026, que revogou a 432/2013.
+  base: Res. 1.031, art. 15
+- id: c02
+  frente: Quantos sinais de alteração o agente precisa constatar?
+  verso: Pelo menos dois, que em conjunto comprovem a situação.
+  base: Res. 1.031, art. 7º, § 1º
+- id: c03
+  frente: O pré-teste pode fundamentar a autuação?
+  verso: Não. Tem caráter só indicativo.
+  base: Res. 1.031, art. 4º, § 2º
+- id: c04
+  frente: A partir de que medição do etilômetro há infração? E crime?
+  verso: Infração com 0,05 mg/L. Crime com 0,34 mg/L.
+  base: Res. 1.031, arts. 8º, I, e 9º, I
+- id: c05
+  frente: O condutor pode escolher qual teste fazer?
+  verso: Não. A escolha da modalidade não cabe a ele.
+  base: Res. 1.031, art. 8º, § 3º
+- id: c06
+  frente: 'Veículo devolvido ao condutor já autuado, que é flagrado de novo: o que acontece?'
+  verso: Vai ao depósito, sem chance de apresentar outro condutor.
+  base: Res. 1.031, art. 11, § 4º
+- id: c07
+  frente: Qual medidor de velocidade tem display obrigatório?
+  verso: O redutor.
+  base: Res. 798, art. 3º, I, b
+- id: c08
+  frente: Distância mínima entre o portátil e o medidor fixo?
+  verso: 500 m em via urbana e 2.000 m em via rural.
+  base: Res. 798, art. 7º, § 3º
+- id: c09
+  frente: O que é a velocidade considerada?
+  verso: A velocidade medida menos o erro máximo admitido.
+  base: Res. 798, art. 8º
+- id: c10
+  frente: Medidor fixo precisa de agente no local?
+  verso: Não. A presença é dispensada.
+  base: Res. 798, art. 6º, § 5º
+- id: c11
+  frente: Onde fica o retrorrefletivo do capacete?
+  verso: Nas laterais e na traseira. Exigido nos capacetes fabricados desde 1º/8/2007.
+  base: Res. 940, art. 3º, III e parágrafo único
+- id: c12
+  frente: Qual é a viseira obrigatória à noite?
+  verso: A do padrão cristal.
+  base: Res. 940, art. 4º, § 4º
+- id: c13
+  frente: 'Capacete com a cinta solta: qual artigo do CTB?'
+  verso: Art. 169.
+  base: Res. 940, art. 5º, I
+- id: c14
+  frente: Qual dispositivo para criança de 3 anos?
+  verso: A cadeirinha, no banco de trás.
+  base: Res. 819, Anexo
+- id: c15
+  frente: O carro de aplicativo precisa de cadeirinha?
+  verso: Durante a prestação do serviço, a exigência não se aplica até 7 anos e meio.
+  base: Res. 819, art. 2º, §§ 2º e 3º
+questoes:
+- id: q01
+  enunciado: 'Abordado em uma blitz, um condutor recusou-se a soprar o etilômetro. O agente registrou no auto sonolência
+    e fala alterada, que em conjunto comprovavam a alteração. Segundo a Resolução 1.031/2026, aplicam-se as penalidades:'
+  alternativas:
+  - do art. 165 do CTB, sem prejuízo do crime do art. 306.
+  - do art. 165-A do CTB, apenas, porque houve recusa ao teste.
+  - do art. 165-A do CTB, somadas às do art. 165 pela mesma conduta.
+  - do art. 165 do CTB, afastado o crime do art. 306 por falta de teste.
+  - de nenhum dos dois artigos, até que saia o exame de sangue.
+  correta: A
+  base: Res. 1.031, art. 8º, §§ 1º e 2º
+  explicacao: 'Com pelo menos dois sinais, a recusa deixa de ser tratada pelo art. 165-A e passa ao art. 165, e
+    o crime do art. 306 continua possível. O art. 165-A fica para a recusa sem dois sinais. Dica: Conte os sinais
+    do enunciado antes de olhar as opções. Dois sinais mudam a resposta.'
+- id: q02
+  enunciado: 'O crime do art. 306 do CTB pode ser caracterizado pelo teste de etilômetro com medição realizada,
+    antes do desconto do erro máximo admissível, igual ou superior a:'
+  alternativas:
+  - 0,05 mg/L.
+  - 0,34 mg/L.
+  - 0,30 mg/L.
+  - 0,40 mg/L.
+  - 0,60 mg/L.
+  correta: B
+  base: Res. 1.031, art. 9º, I, e Anexo I
+  explicacao: 'O aparelho precisa marcar 0,34 mg/L. Com o desconto, sobra 0,30 mg/L, que é o valor considerado e
+    a principal isca. O 0,05 é o piso da infração. Dica: Procure no enunciado se ele fala em medição realizada ou
+    em valor considerado. O número muda.'
+- id: q03
+  enunciado: 'Sobre o pré-teste ou teste passivo na fiscalização do consumo de álcool, a Resolução 1.031/2026 estabelece
+    que:'
+  alternativas:
+  - é etapa obrigatória antes do teste de ar alveolar.
+  - o resultado positivo basta para autuar pelo art. 165 do CTB.
+  - o resultado é só indicativo e não fundamenta a autuação.
+  - a recusa ao pré-teste impede o uso do etilômetro.
+  - o aparelho usado precisa cumprir os requisitos do etilômetro.
+  correta: C
+  base: Res. 1.031, art. 4º, §§ 1º e 2º
+  explicacao: 'O pré-teste serve de triagem e não é obrigatório: o agente pode ir direto ao etilômetro. Para autuar,
+    é preciso um procedimento de constatação que cumpra a Resolução. Dica: Triagem separa quem será testado. Ela
+    não prova nada sozinha.'
+- id: q04
+  enunciado: 'Um agente planeja usar medidor de velocidade do tipo portátil. Considerando que nenhuma das vias rurais
+    abaixo tem características urbanas, o uso é permitido em:'
+  alternativas:
+  - via urbana com limite de 50 km/h.
+  - rodovia com limite de 60 km/h.
+  - rodovia com limite de 70 km/h.
+  - estrada com limite de 60 km/h.
+  - estrada com limite de 40 km/h.
+  correta: D
+  base: Res. 798, art. 7º, I e II
+  explicacao: 'Na estrada o portátil é permitido a partir de 60 km/h. Na rodovia rural o piso sobe para 80 km/h,
+    e por isso 60 e 70 km/h não servem. Na via urbana o piso é 60 km/h. Dica: Guarde a exceção: só a rodovia rural
+    pede 80. Urbana e estrada pedem 60.'
+- id: q05
+  enunciado: 'Entre os medidores de velocidade do tipo fixo, o redutor se caracteriza por:'
+  alternativas:
+  - ter display opcional e exigir a presença do agente no local.
+  - dispensar o display e exigir Estudo Técnico anual.
+  - ter display obrigatório e exigir Levantamento Técnico bienal.
+  - dispensar o display e exigir Levantamento Técnico bienal.
+  - ter display obrigatório e exigir Estudo Técnico anual.
+  correta: E
+  base: Res. 798, arts. 3º, I, b, e 6º, I e II
+  explicacao: 'O redutor fiscaliza redução pontual em trecho crítico, mostra a velocidade no display e depende de
+    Estudo Técnico todo ano. O Levantamento Técnico a cada dois anos é do controlador. Dica: Ligue redutor a trecho
+    crítico: risco maior, estudo mais frequente.'
+- id: q06
+  enunciado: 'Para fiscalizar o excesso de velocidade em uma avenida, a equipe colocou a placa R-19 em um cavalete,
+    retirado ao fim de cada turno. De acordo com a Resolução 798/2020, essa sinalização é:'
+  alternativas:
+  - irregular, porque é vedada a placa R-19 que não seja fixa.
+  - regular, desde que haja agente uniformizado ao lado.
+  - regular, se a placa ficar a até 500 m do medidor.
+  - irregular, porque a R-19 só se usa em vias rurais.
+  - regular, se houver registro do local no site do órgão.
+  correta: A
+  base: Res. 798, art. 11, § 3º
+  explicacao: 'A Resolução proíbe a placa R-19 não fixa na fiscalização de velocidade. Distância correta ou presença
+    de agente não corrige esse defeito. Dica: Cavalete, tripé ou suporte móvel no enunciado aponta para a palavra
+    "fixa" na resposta.'
+- id: q07
+  enunciado: 'Um motociclista circula com capacete certificado e de tamanho correto, mas com a cinta jugular solta.
+    Pela Resolução 940/2022, a conduta se enquadra no CTB, no:'
+  alternativas:
+  - art. 230, X.
+  - art. 169.
+  - art. 232.
+  - art. 244, I.
+  - art. 244, X.
+  correta: B
+  base: Res. 940, art. 5º, I e III
+  explicacao: 'Capacete sem a fixação pela cinta e pelo engate vai para o art. 169. O art. 244, I, é para quem está
+    sem capacete, com ele fora da cabeça ou com capacete indevido. Dica: Separe as perguntas: tem capacete? Está
+    encaixado? Está preso? Cada resposta leva a um artigo.'
+- id: q08
+  enunciado: 'Sobre a viseira e os óculos de proteção, é correto afirmar que:'
+  alternativas:
+  - os óculos de sol substituem os óculos de proteção durante o dia.
+  - a película é permitida na viseira, se não atrapalhar a visão.
+  - a viseira pode ficar toda levantada com o veículo parado na via.
+  - a queixeira do capacete modular pode ficar destravada.
+  - a viseira usada à noite pode ser cristal ou fumê.
+  correta: C
+  base: Res. 940, art. 4º, §§ 2º a 5º
+  explicacao: 'Parado na via, por qualquer motivo, o condutor pode levantar a viseira, mas deve baixá-la assim que
+    voltar a andar. As outras opções contrariam proibições expressas do art. 4º. Dica: Aqui a frase que parece permissiva
+    demais é a certa. Confira as outras antes de descartá-la.'
+- id: q09
+  enunciado: 'Uma criança de 5 anos, com 20 kg e 1,10 m de altura, será levada em automóvel particular com cintos
+    de três pontos em todos os bancos. O transporte correto é no banco traseiro, com:'
+  alternativas:
+  - bebê conforto.
+  - cinto de segurança do veículo, apenas.
+  - cadeirinha.
+  - assento de elevação.
+  - bebê conforto ou cadeirinha, à escolha do condutor.
+  correta: D
+  base: Res. 819, art. 2º e Anexo
+  explicacao: 'Acima de 4 e até 7 anos e meio, com 15 a 36 kg, usa-se o assento de elevação. A cadeirinha termina
+    aos 4 anos e 18 kg. O cinto sozinho começa depois de 7 anos e meio. Dica: Confira a idade e depois o peso. Os
+    dois apontam para o mesmo dispositivo.'
+- id: q10
+  enunciado: 'Uma caminhonete tem apenas o banco dianteiro, com airbag para o passageiro. O manual não traz instrução
+    especial. Segundo a Resolução 819/2021, levar uma criança de 3 anos nesse banco é:'
+  alternativas:
+  - proibido, pois menor de 10 anos só viaja no banco de trás.
+  - proibido, pois o airbag impede qualquer criança nesse banco.
+  - permitido, com o dispositivo de costas para a marcha e o banco recuado.
+  - permitido, com o cinto do veículo, sem outro dispositivo, e o banco recuado.
+  - permitido, com o dispositivo de frente para a marcha, sem bandeja, e o banco recuado.
+  correta: E
+  base: Res. 819, arts. 3º, I, e 4º, I a III
+  explicacao: 'Se o veículo só tem o banco da frente, a criança pode ir nele com o dispositivo adequado. Havendo
+    airbag, o dispositivo não pode ficar de costas para a marcha nem ter bandeja, e o banco vai todo para trás.
+    Dica: Airbag mais dispositivo virado para trás é a combinação proibida. Elimine essa opção primeiro.'

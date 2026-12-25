@@ -437,7 +437,7 @@ arquivo e refazem o gabarito:
   (duas formas certas) ficam so com a citacao conferida;
 - interpretacao: a base de cada questao existe no texto de apoio.
 
-Assuntos com conteudo hoje (14 dos 131 da trilha):
+Assuntos com conteudo escrito aqui, com citacao conferida (14 dos 131 da trilha):
 
 | Assunto | Fonte | Cartoes | Questoes |
 |---|---|---|---|
@@ -455,6 +455,29 @@ Assuntos com conteudo hoje (14 dos 131 da trilha):
 | Logica: regra de tres simples e porcentagem | aritmetica, conta refeita nos testes | 17 | 16 |
 | Logica: conjuntos numericos e operacoes fundamentais | aritmetica, conta refeita nos testes | 17 | 16 |
 | Logica: fundamentos de estatistica | aritmetica, conta refeita nos testes | 15 | 16 |
+
+### Conteudo de pacote (importado da pagina de estudos)
+
+Alem dos 14 acima, `app/conteudo/pacote-*.yaml` traz os 58 assuntos da pagina "Estudo
+transito e guarda" (580 questoes, 906 cartoes), gerados por
+`scripts/importar_pacote.py conteudo.json`. Com eles, **122 dos 131 assuntos da trilha**
+tem conteudo. Faltam: CTB Anexo II, Estado/Governo/Administracao Publica, Invalidacao e
+anulacao de atos, Jurisdicao e competencia, Coesao e coerencia, Fonologia, Formacao de
+palavras, Producao textual e Nocoes de banco de dados.
+
+O que muda em relacao ao conteudo escrito aqui:
+
+- **nao tem citacao literal** (`trecho`). As questoes citam a fonte e passaram por segunda
+  leitura, mas ninguem conferiu o texto contra a lei baixada. Por isso cada arquivo leva
+  `origem: pacote` e um `aviso` que aparece na tela do assunto. Nenhum `trecho` foi inventado;
+- **um arquivo cobre varios assuntos** do edital (`assunto` + `tambem`). O erro do
+  mini-simulado vai para o assunto da meta de onde a prova saiu ou, sem meta, para o primeiro
+  que o plano tiver;
+- **pode dividir assunto** com o conteudo escrito aqui. Quando os dois existem, a meta abre o
+  daqui; o de pacote fica no indice de Estudo, com o titulo proprio (`nome`);
+- os 11 assuntos de Jaguaribe (`pacote-j*`) tem **4 alternativas**; os demais, 5;
+- o `conteudo.json` nao esta no repositorio (traz links do Drive). Os simulados, as aulas e o
+  mapa das bancas do pacote ainda nao foram importados.
 
 Crase: a lei so da a definicao (Base XII do Acordo: preposicao `a` + artigo `a`). Os casos
 praticos (horas, "de ... a", nomes de lugar) saem dela pela gramatica usada em prova; essas

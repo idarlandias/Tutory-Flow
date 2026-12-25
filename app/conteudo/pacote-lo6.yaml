@@ -1,0 +1,259 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-lo6
+origem: pacote
+nome: Área, perímetro e medidas
+assunto: Geometria basica
+tambem:
+- Sistema monetario brasileiro e sistema de medidas
+rotulo: Lógica
+fonte:
+  nome: 'Inmetro: Quadro Geral de Unidades de Medida no Brasil; Portal da OBMEP, Material Teórico: Áreas de Outras
+    Figuras Básicas'
+  url: https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A fórmula costuma ser fácil. A armadilha está na unidade: metro com centímetro, hora decimal e raio
+      trocado por diâmetro.'
+- titulo: Comprimento e perímetro
+  pontos:
+  - texto: Perímetro é a soma dos lados, a medida do contorno. Cerca, meio-fio e rodapé pedem perímetro.
+  - texto: 'Escada do comprimento: km, hm, dam, m, dm, cm, mm. Cada degrau para a direita multiplica por 10; para
+      a esquerda, divide por 10.'
+  - texto: 'Circunferência: comprimento = 2 × π × raio. O raio é metade do diâmetro.'
+  - texto: 'Exemplo: praça retangular de 25 m por 15 m. Contorno: 2 × (25 + 15) = 80 m. Três voltas dão 240 m, ou
+      0,24 km.'
+- titulo: Área
+  pontos:
+  - texto: Área mede a superfície. Piso, pintura e grama pedem área. Use a tabela de fórmulas abaixo.
+  - texto: 'Escada da área: cada degrau vale 100. Assim, 1 m² = 10.000 cm² e 1 km² = 1.000.000 m².'
+  - texto: 'Hectare: 1 ha = 10.000 m², a área de um quadrado de 100 m de lado.'
+  - texto: Se o lado dobra, o perímetro dobra e a área fica 4 vezes maior.
+  - texto: 'Exemplo: triângulo de base 8 m e altura 5 m: 8 × 5 ÷ 2 = 20 m².'
+- titulo: Volume e capacidade
+  pontos:
+  - texto: 'Caixa retangular: comprimento × largura × altura. Cubo: aresta × aresta × aresta. Cilindro: π × raio²
+      × altura.'
+  - texto: 'Escada do volume: cada degrau vale 1.000. Assim, 1 m³ = 1.000 dm³.'
+  - texto: 'Ligação com o litro: 1 dm³ = 1 L, 1 m³ = 1.000 L e 1 cm³ = 1 mL.'
+  - texto: 'Exemplo: caixa de 50 cm × 40 cm × 30 cm. Em decímetros: 5 × 4 × 3 = 60 dm³, ou 60 L.'
+- titulo: Massa
+  pontos:
+  - texto: 'Escada da massa: kg, hg, dag, g, dg, cg, mg, de 10 em 10. Tonelada: 1 t = 1.000 kg.'
+  - texto: 'Exemplo: 0,75 t = 750 kg. E 3,2 kg = 3.200 g.'
+- titulo: Tempo e velocidade
+  pontos:
+  - texto: 'O tempo anda de 60 em 60: 1 h = 60 min = 3.600 s. O dia tem 24 h.'
+  - texto: 'Hora decimal: multiplique só a parte depois da vírgula por 60. 1,5 h é 1 h 30 min, não 1 h 50 min.'
+  - texto: De km/h para m/s, divida por 3,6. De m/s para km/h, multiplique por 3,6.
+  - texto: 'Exemplo: 90 km/h ÷ 3,6 = 25 m/s. Em 2 segundos, o veículo anda 50 m.'
+- titulo: Áreas que mais caem
+  pontos:
+  - texto: 'Quadrado — Área: lado × lado; Exemplo: lado 6: 36'
+  - texto: 'Retângulo e paralelogramo — Área: base × altura; Exemplo: 8 e 3: 24'
+  - texto: 'Triângulo — Área: base × altura ÷ 2; Exemplo: 8 e 5: 20'
+  - texto: 'Trapézio — Área: (base maior + base menor) × altura ÷ 2; Exemplo: 9, 5 e 4: 28'
+  - texto: 'Losango — Área: diagonal maior × diagonal menor ÷ 2; Exemplo: 10 e 6: 30'
+  - texto: 'Círculo — Área: π × raio × raio; Exemplo: raio 5, π = 3,14: 78,5'
+  - texto: A altura é a medida perpendicular à base, não o lado inclinado.
+- titulo: Conversões
+  pontos:
+  - texto: 'Comprimento — Degrau vale: 10; Para guardar: 1 km = 1.000 m; 1 m = 100 cm'
+  - texto: 'Área — Degrau vale: 100; Para guardar: 1 m² = 10.000 cm²; 1 ha = 10.000 m²'
+  - texto: 'Volume — Degrau vale: 1.000; Para guardar: 1 m³ = 1.000 dm³'
+  - texto: 'Capacidade — Degrau vale: 10; Para guardar: 1 L = 1.000 mL = 1 dm³'
+  - texto: 'Massa — Degrau vale: 10; Para guardar: 1 kg = 1.000 g; 1 t = 1.000 kg'
+  - texto: 'Tempo — Degrau vale: 60 (h, min, s); Para guardar: 1 h = 3.600 s; 1 dia = 1.440 min'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Perímetro e área. Contorno é soma, em metros. Superfície é multiplicação, em metros quadrados.
+  - texto: Raio e diâmetro. A questão dá o diâmetro e a fórmula pede o raio. Divida por 2 antes de tudo.
+  - texto: Dividir por 2. Triângulo, trapézio e losango têm divisão por 2. Retângulo não tem.
+  - texto: 2,4 h não é 2 h 40 min. 0,4 × 60 = 24 minutos.
+  - texto: 1 m² não é 100 cm². São 10.000 cm², porque os dois lados se convertem.
+flashcards:
+- id: c01
+  frente: Quantos metros quadrados tem 1 hectare?
+  verso: 10.000 m².
+  base: Quadrado de 100 m por 100 m
+- id: c02
+  frente: Quantos litros cabem em 1 m³?
+  verso: 1.000 L.
+  base: 1 dm³ = 1 L e 1 m³ = 1.000 dm³
+- id: c03
+  frente: 1 cm³ equivale a quanto em mL?
+  verso: 1 mL.
+  base: 1 L = 1.000 cm³ = 1.000 mL
+- id: c04
+  frente: Quantos quilogramas tem 1 tonelada?
+  verso: 1.000 kg.
+  base: 1 t = 1.000 kg
+- id: c05
+  frente: Como passar de km/h para m/s?
+  verso: Dividir por 3,6.
+  base: 1 km = 1.000 m e 1 h = 3.600 s
+- id: c06
+  frente: Quanto é 1,75 h em horas e minutos?
+  verso: 1 h 45 min.
+  base: 0,75 × 60 = 45
+- id: c07
+  frente: Área do triângulo?
+  verso: Base × altura ÷ 2.
+  base: Metade do paralelogramo de mesma base e altura
+- id: c08
+  frente: Área do trapézio?
+  verso: (Base maior + base menor) × altura ÷ 2.
+  base: '9, 5 e altura 4: 14 × 4 ÷ 2 = 28'
+- id: c09
+  frente: Área do losango?
+  verso: Diagonal maior × diagonal menor ÷ 2.
+  base: '10 e 6: 30'
+- id: c10
+  frente: Comprimento da circunferência?
+  verso: 2 × π × raio.
+  base: É o mesmo que π × diâmetro
+- id: c11
+  frente: Área do círculo?
+  verso: π × raio × raio.
+  base: 'Raio 5 e π = 3,14: 78,5'
+- id: c12
+  frente: Se o lado do quadrado triplica, o que ocorre com a área?
+  verso: Fica 9 vezes maior.
+  base: 3 × 3 = 9
+- id: c13
+  frente: Quantos cm² tem 1 m²?
+  verso: 10.000 cm².
+  base: 100 cm × 100 cm
+- id: c14
+  frente: Quantos segundos tem 1 hora?
+  verso: 3.600 s.
+  base: 60 × 60
+questoes:
+- id: q01
+  enunciado: 'Um veículo trafega a 72 km/h. Em metros por segundo, essa velocidade é de:'
+  alternativas:
+  - 20 m/s
+  - 259,2 m/s
+  - 7,2 m/s
+  - 12 m/s
+  - 25 m/s
+  correta: A
+  base: 72.000 m ÷ 3.600 s = 20 m/s
+  explicacao: 'De km/h para m/s, divide-se por 3,6. Multiplicar por 3,6 dá 259,2, que seria muito mais rápido que
+    o próprio veículo. Dica: O número em m/s é sempre menor que o número em km/h.'
+- id: q02
+  enunciado: 'Um pátio quadrado tem 48 m de perímetro. Sua área é de:'
+  alternativas:
+  - 2.304 m²
+  - 144 m²
+  - 192 m²
+  - 96 m²
+  - 576 m²
+  correta: B
+  base: 48 ÷ 4 = 12; 12 × 12 = 144
+  explicacao: 'Primeiro ache o lado: 48 ÷ 4 = 12 m. Só depois eleve ao quadrado. Elevar o perímetro ao quadrado
+    dá 2.304, e dividir por 2 em vez de 4 leva a 576. Dica: Do perímetro para a área, passe sempre pelo lado.'
+- id: q03
+  enunciado: 'Um canteiro central tem forma de trapézio, com bases de 10 m e 6 m e altura de 4 m. A área é de:'
+  alternativas:
+  - 64 m²
+  - 40 m²
+  - 32 m²
+  - 24 m²
+  - 20 m²
+  correta: C
+  base: (10 + 6) × 4 ÷ 2 = 32
+  explicacao: 'Soma das bases vezes altura, dividido por 2. Quem esquece a divisão encontra 64. As contas 10 × 4
+    e 6 × 4 são de retângulos, não do trapézio. Dica: A área do trapézio fica entre as áreas dos dois retângulos:
+    entre 24 e 40.'
+- id: q04
+  enunciado: 'Uma rotatória circular tem 20 m de diâmetro. Usando π = 3,14, a área ocupada por ela é de:'
+  alternativas:
+  - 628 m²
+  - 1.256 m²
+  - 62,8 m²
+  - 314 m²
+  - 31,4 m²
+  correta: D
+  base: 3,14 × 10 × 10 = 314
+  explicacao: 'O raio é 10 m, metade do diâmetro. Usar 20 como raio dá 1.256. O valor 62,8 é o comprimento da volta,
+    em metros. Dica: Circule a palavra "diâmetro" no enunciado e escreva o raio ao lado.'
+- id: q05
+  enunciado: Um terreno retangular de 30 m por 20 m será cercado com 3 voltas de arame, deixando sem arame um portão
+    de 4 m. Quantos metros de arame serão usados?
+  alternativas:
+  - 300 m
+  - 96 m
+  - 296 m
+  - 1.788 m
+  - 288 m
+  correta: E
+  base: 2 × (30 + 20) - 4 = 96; 96 × 3 = 288
+  explicacao: 'O contorno mede 100 m e o portão tira 4 m de cada volta. São 96 m por volta. Tirar os 4 m uma vez
+    só, no fim, dá 296. Dica: O portão fica aberto em todas as voltas. Desconte antes de multiplicar.'
+- id: q06
+  enunciado: 'Um reservatório em forma de caixa retangular mede 2 m de comprimento, 1,5 m de largura e 80 cm de
+    altura. Sua capacidade é de:'
+  alternativas:
+  - 2.400 L
+  - 24 L
+  - 24.000 L
+  - 240.000 L
+  - 240 L
+  correta: A
+  base: 2 × 1,5 × 0,8 = 2,4 m³ = 2.400 L
+  explicacao: 'Passe 80 cm para 0,8 m antes de multiplicar. O volume é 2,4 m³, e cada metro cúbico tem 1.000 litros.
+    Dica: Coloque tudo na mesma unidade antes da conta. A altura em centímetros é a isca.'
+- id: q07
+  enunciado: 'Um motorista percorreu 132 km com velocidade média de 55 km/h. O tempo gasto foi de:'
+  alternativas:
+  - 2 h 40 min
+  - 2 h 24 min
+  - 2 h 04 min
+  - 2 h 30 min
+  - 2 h 14 min
+  correta: B
+  base: 132 ÷ 55 = 2,4 h; 0,4 × 60 = 24 min
+  explicacao: '132 ÷ 55 = 2,4 horas. A parte 0,4 é fração de hora: 0,4 × 60 = 24 minutos. Ler 2,4 como 2 h 40 min
+    é o erro mais comum. Dica: Vírgula em hora não é minuto. Multiplique a parte decimal por 60.'
+- id: q08
+  enunciado: 'Uma área de 3,5 hectares corresponde a:'
+  alternativas:
+  - 350 m²
+  - 3.500 m²
+  - 35.000 m²
+  - 350.000 m²
+  - 35 m²
+  correta: C
+  base: 3,5 × 10.000 = 35.000
+  explicacao: 'Um hectare tem 10.000 m². Quem usa 1.000 encontra 3.500, e quem usa 100.000 encontra 350.000. Dica:
+    Lembre do quadrado de 100 m por 100 m: 100 × 100 = 10.000.'
+- id: q09
+  enunciado: 'Uma sala de 6 m por 4 m será revestida com placas quadradas de 40 cm de lado. Sem contar perdas, serão
+    necessárias:'
+  alternativas:
+  - 1.500 placas.
+  - 60 placas.
+  - 15 placas.
+  - 150 placas.
+  - 96 placas.
+  correta: D
+  base: 24 ÷ 0,16 = 150; ou 15 placas em um lado × 10 no outro
+  explicacao: 'Cada placa cobre 0,4 × 0,4 = 0,16 m². Dividir a área da sala por 0,4 dá 60, porque trata o lado da
+    placa como se fosse a área. Dica: Conte placas por lado: 600 ÷ 40 = 15 e 400 ÷ 40 = 10.'
+- id: q10
+  enunciado: 'Um caminhão levava 2,35 t de carga e descarregou 850 kg. A carga que restou é de:'
+  alternativas:
+  - 2.265 kg
+  - 22.650 kg
+  - 3.200 kg
+  - 150 kg
+  - 1.500 kg
+  correta: E
+  base: 2,35 × 1.000 = 2.350; 2.350 - 850 = 1.500
+  explicacao: '2,35 t são 2.350 kg. Tirando 850 kg, restam 1.500 kg. Quem trata 850 kg como 0,085 t encontra 2.265
+    kg. Dica: Passe tudo para a unidade da resposta antes de subtrair.'

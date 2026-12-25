@@ -1,0 +1,273 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-pt3
+origem: pacote
+nome: Concordância e regência
+assunto: Concordancia nominal e verbal
+tambem:
+- Regencia de nomes e verbos e transitividade
+rotulo: Português
+fonte:
+  nome: 'Senado, Manual de Comunicação: concordância verbal; Senado, Manual de Comunicação: regência nominal; Senado,
+    Manual de Comunicação: assistir e mais 4'
+  url: https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca afasta o sujeito do verbo, inverte a ordem da frase e usa haver, fazer e o pronome se. Na regência,
+      ela cobra poucos verbos: assistir, obedecer, aspirar, visar, preferir e esquecer.'
+- titulo: 'Concordância verbal: o básico'
+  pontos:
+  - texto: 'O verbo concorda com o núcleo do sujeito, não com a palavra mais próxima. A falta de placas confunde:
+      quem confunde é a falta. Com "a maioria de" mais plural, valem os dois: chegou ou chegaram.'
+  - texto: 'Sujeito depois do verbo continua mandando: chegaram os novos equipamentos.'
+  - texto: 'Com cerca de, mais de e menos de, o verbo concorda com o número: cerca de vinte agentes participaram.'
+  - texto: 'Com que, o verbo concorda com a palavra que vem antes: fomos nós que elaboramos o plano.'
+- titulo: Verbos sem sujeito
+  pontos:
+  - texto: 'Haver no sentido de existir fica no singular: havia muitos buracos. O auxiliar também: deve haver falhas.'
+  - texto: 'Existir é verbo comum e varia: existiam muitos buracos, devem existir falhas.'
+  - texto: 'Fazer que indica tempo fica no singular: faz dois meses.'
+- titulo: O pronome se
+  pontos:
+  - texto: 'Verbo que pede complemento sem preposição concorda com o que vem depois: vendem-se capacetes (capacetes
+      são vendidos).'
+  - texto: 'Verbo que pede preposição fica no singular: precisa-se de agentes, trata-se de casos raros.'
+- titulo: Concordância nominal
+  pontos:
+  - texto: 'Anexo, incluso, mesmo e próprio variam: seguem anexas as fotos; ela mesma assinou. "Em anexo" não varia.'
+  - texto: 'Meio no sentido de "um pouco" não varia: ela está meio cansada. No sentido de metade, varia: meia hora.'
+  - texto: 'Bastante no sentido de "muito" ligado a verbo ou adjetivo não varia. Ligado a substantivo, varia: bastantes
+      recursos. Menos nunca varia.'
+  - texto: 'É proibido, é necessário, é permitido: variam só se o substantivo tiver artigo ou outro determinante.
+      É proibida a entrada; é proibido entrada.'
+- titulo: Regência verbal
+  pontos:
+  - texto: 'Assistir a é ver, presenciar: assistiu à sessão. Assistir sem preposição é ajudar: o médico assistiu
+      o ferido.'
+  - texto: Obedecer e desobedecer pedem a. Aspirar a é desejar; aspirar sem preposição é respirar. Visar a é ter
+      como objetivo; sem preposição é mirar.
+  - texto: Preferir uma coisa a outra, sem "mais" e sem "do que". Pagar algo a alguém.
+  - texto: Esquecer algo, mas esquecer-se de algo. O mesmo vale para lembrar e lembrar-se de.
+  - texto: 'Se o verbo pede preposição, ela vem antes do pronome que: o cargo a que ele aspira.'
+- titulo: Regência nominal
+  pontos:
+  - texto: 'Pedem a: favorável, contrário, acessível, fiel, nocivo, alheio, preferível, inerente.'
+  - texto: 'Pedem outra preposição: compatível com, capaz de, isento de, digno de, ansioso por, versado em.'
+- titulo: 'Verbos: com e sem preposição'
+  pontos:
+  - texto: 'Assistir — Com preposição: a: ver, presenciar; Sem preposição: ajudar, socorrer'
+  - texto: 'Aspirar — Com preposição: a: desejar; Sem preposição: respirar, sugar'
+  - texto: 'Visar — Com preposição: a: ter como objetivo; Sem preposição: mirar'
+  - texto: 'Esquecer — Com preposição: esquecer-se de algo; Sem preposição: esquecer algo'
+  - texto: 'Pagar — Com preposição: a quem recebe; Sem preposição: o que se paga'
+  - texto: 'Querer — Com preposição: a: gostar de alguém; Sem preposição: desejar'
+  - texto: 'Obedecer — Com preposição: a: sempre; Sem preposição: não se usa na norma-padrão'
+- titulo: Haver, existir, fazer e se
+  pontos:
+  - texto: 'Há / havia / deve haver buracos — Verbo: Singular: haver no sentido de existir'
+  - texto: 'Existem / devem existir buracos — Verbo: Concorda com buracos'
+  - texto: 'Faz dois meses — Verbo: Singular: tempo'
+  - texto: 'Consertaram-se as placas — Verbo: Concorda com placas'
+  - texto: 'Precisa-se de agentes — Verbo: Singular: há preposição'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Haver e existir. Há vagas, existem vagas. Ao trocar um pelo outro, refaça a concordância.
+  - texto: Vendem-se e precisa-se de. A preposição trava o verbo no singular.
+  - texto: É proibido e é proibida. Sem artigo, masculino. Com artigo, concorda.
+  - texto: Meio e meia. Meio cansada, porque é "um pouco". Meia hora, porque é metade.
+  - texto: Preferir do que. O certo é preferir isto àquilo.
+flashcards:
+- id: c01
+  frente: '"___ muitos acidentes naquela curva": havia ou haviam?'
+  verso: Havia. Haver no sentido de existir não vai para o plural.
+  base: Verbo impessoal
+- id: c02
+  frente: '"Devem haver" está certo?'
+  verso: Não, com sentido de existir. O certo é deve haver.
+  base: Verbo impessoal passa ao auxiliar
+- id: c03
+  frente: '"___ dois anos que ele trabalha aqui": faz ou fazem?'
+  verso: Faz. Tempo decorrido pede singular.
+  base: Verbo impessoal
+- id: c04
+  frente: '"Aluga-se vagas" está certo?'
+  verso: 'Não. Vagas são alugadas: alugam-se vagas.'
+  base: Se apassivador
+- id: c05
+  frente: '"Precisam-se de vigias" está certo?'
+  verso: 'Não. Com preposição, o verbo fica no singular: precisa-se de vigias.'
+  base: Sujeito indeterminado
+- id: c06
+  frente: 'Seguem ___ as fotos: anexo ou anexas?'
+  verso: Anexas. Anexo é adjetivo e concorda.
+  base: Concordância nominal
+- id: c07
+  frente: 'Ela ficou ___ confusa: meio ou meia?'
+  verso: Meio. Significa um pouco e não varia.
+  base: Meio advérbio
+- id: c08
+  frente: 'É ___ a entrada de animais: proibido ou proibida?'
+  verso: Proibida, porque há o artigo a.
+  base: Concordância com é proibido
+- id: c09
+  frente: Assistir a um filme ou assistir um filme?
+  verso: A um filme. No sentido de ver, pede a.
+  base: Regência de assistir
+- id: c10
+  frente: Como se usa preferir?
+  verso: Preferir uma coisa a outra, sem "do que".
+  base: Regência de preferir
+- id: c11
+  frente: Esqueci ___ ou esqueci-me ___ documento?
+  verso: Esqueci o documento. Esqueci-me do documento.
+  base: Regência de esquecer
+- id: c12
+  frente: Favorável pede qual preposição?
+  verso: 'A: favorável ao projeto.'
+  base: Regência nominal
+- id: c13
+  frente: Compatível pede qual preposição?
+  verso: 'Com: compatível com o cargo.'
+  base: Regência nominal
+- id: c14
+  frente: 'O cargo ___ que ele aspira: qual preposição?'
+  verso: 'A: o cargo a que ele aspira.'
+  base: Regência com pronome relativo
+questoes:
+- id: q01
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "______ muitos buracos na avenida,
+    e já ______ dois meses que os moradores reclamam."'
+  alternativas:
+  - Há / faz
+  - Existe / faz
+  - Há / fazem
+  - Haviam / faz
+  - Haviam / fazem
+  correta: A
+  base: 'Haver (existir) e fazer (tempo) são impessoais: 3ª pessoa do singular'
+  explicacao: 'Haver no sentido de existir e fazer indicando tempo não têm sujeito: ficam no singular. "Existe"
+    teria de ir ao plural: existem buracos. Dica: Viu haver ou fazer em questão de concordância? Teste primeiro
+    o singular.'
+- id: q02
+  enunciado: Assinale a frase correta quanto à concordância verbal, segundo a norma-padrão.
+  alternativas:
+  - Precisam-se de agentes para o evento.
+  - Vendem-se capacetes novos nesta loja.
+  - Tratam-se de casos raros.
+  - Consertou-se as placas danificadas.
+  - Aluga-se vagas de estacionamento.
+  correta: B
+  base: 'Se apassivador: verbo concorda. Se com preposição: verbo no singular'
+  explicacao: 'Capacetes são vendidos: o verbo concorda com eles. Pela mesma razão, seriam alugam-se vagas e consertaram-se
+    as placas. Com a preposição de, o verbo fica no singular: precisa-se de, trata-se de. Dica: Procure a preposição
+    depois do se. Achou? Singular. Não achou? Concorda com o que vem depois.'
+- id: q03
+  enunciado: Assinale a frase em que o verbo concorda corretamente com o sujeito.
+  alternativas:
+  - Cerca de vinte agentes participou do curso.
+  - O relatório dos acidentes nas rodovias foram entregues ontem.
+  - A falta de placas nas ruas centrais confunde os visitantes.
+  - Fomos nós que elaborou o plano de sinalização.
+  - Chegou os novos equipamentos da equipe.
+  correta: C
+  base: O verbo concorda com o núcleo do sujeito
+  explicacao: 'O núcleo é falta, no singular. As outras seriam: o relatório foi entregue, vinte agentes participaram,
+    nós que elaboramos e chegaram os equipamentos. Dica: Risque o que vem depois de "de" ou "dos": o que sobra é
+    o núcleo. Exceção: em cerca de, mais de e menos de, vale o número.'
+- id: q04
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Seguem ______ as fotos do acidente.
+    A agente estava ______ cansada depois do plantão."'
+  alternativas:
+  - anexo / meio
+  - anexo / meia
+  - anexas / meia
+  - anexas / meio
+  - anexos / meio
+  correta: D
+  base: Anexo concorda com o substantivo; meio advérbio é invariável
+  explicacao: 'Anexo é adjetivo e concorda com fotos: anexas. Meio, com sentido de "um pouco", é advérbio e não
+    varia: meio cansada. Dica: Troque meio por "um pouco". Se couber, não varia.'
+- id: q05
+  enunciado: Assinale a frase correta quanto à concordância nominal, segundo a norma-padrão.
+  alternativas:
+  - É proibido a entrada de caminhões nesta rua.
+  - É necessário a apresentação do documento.
+  - É permitido a parada por cinco minutos.
+  - É proibida entrada de animais no local.
+  - É proibida a entrada de veículos pesados.
+  correta: E
+  base: É proibido, é necessário e é permitido só variam com determinante
+  explicacao: 'Com o artigo, a expressão concorda: é proibida a entrada, é necessária a apresentação, é permitida
+    a parada. Sem artigo, fica no masculino: é proibido entrada de animais. Dica: Olhe só para a palavra seguinte.
+    Tem "a"? Vai para o feminino.'
+- id: q06
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "Os alunos assistiram ______ palestra
+    de ontem e obedeceram ______ orientação do instrutor."'
+  alternativas:
+  - à / à
+  - a / à
+  - à / a
+  - a / a
+  - na / à
+  correta: A
+  base: Assistir (ver) e obedecer pedem a preposição a
+  explicacao: 'Assistir no sentido de ver pede a preposição a. Obedecer também. Com o artigo de palestra e de orientação,
+    há crase nas duas: à e à. Dica: Troque por palavra masculina: assistiram ao filme, obedeceram ao aviso. Deu
+    "ao", há crase.'
+- id: q07
+  enunciado: Assinale a frase correta quanto à regência verbal, segundo a norma-padrão.
+  alternativas:
+  - Prefiro andar de ônibus do que dirigir.
+  - O candidato aspira ao cargo de agente.
+  - Esqueci-me o documento em casa.
+  - A comissão precisa mais tempo para decidir.
+  - O motorista não obedeceu o sinal vermelho.
+  correta: B
+  base: Aspirar a (desejar), preferir A a B, obedecer a, esquecer-se de, precisar de
+  explicacao: 'Aspirar no sentido de desejar pede a. As outras seriam: prefiro andar a dirigir, obedeceu ao sinal,
+    esqueci-me do documento e precisa de mais tempo. Dica: "Prefiro... do que" é o erro que mais engana, porque
+    é comum na fala.'
+- id: q08
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "O cargo ______ ele aspira exige curso
+    de formação."'
+  alternativas:
+  - de que
+  - que
+  - a que
+  - em que
+  - com que
+  correta: C
+  base: A preposição pedida pelo verbo vem antes do pronome relativo
+  explicacao: 'Quem aspira, no sentido de desejar, aspira a algo. A preposição vai para antes do pronome: o cargo
+    a que ele aspira. Deixar só o "que" apaga a preposição. Dica: Refaça a frase na ordem direta: ele aspira ao
+    cargo. A preposição que aparecer é a resposta.'
+- id: q09
+  enunciado: 'Segundo a norma-padrão, assinale a opção que completa a frase: "A medida é favorável ______ pedestres
+    e compatível ______ o plano da cidade."'
+  alternativas:
+  - dos / para
+  - pelos / com
+  - aos / a
+  - aos / com
+  - nos / de
+  correta: D
+  base: 'Regência nominal: favorável a, compatível com'
+  explicacao: 'Favorável pede a: favorável aos pedestres. Compatível pede com: compatível com o plano. Compatível
+    não se usa com a preposição a. Dica: Resolva uma lacuna por vez e elimine. A segunda costuma decidir.'
+- id: q10
+  enunciado: 'Na frase "Deve haver falhas no sistema", a troca de "haver" por "existir", segundo a norma-padrão,
+    resulta em:'
+  alternativas:
+  - Deve existir falhas no sistema.
+  - Deve existirem falhas no sistema.
+  - Existe falhas no sistema.
+  - Devem existirem falhas no sistema.
+  - Devem existir falhas no sistema.
+  correta: E
+  base: Existir concorda com o sujeito; haver (existir) é impessoal
+  explicacao: 'Existir tem sujeito: falhas. Na locução, só o auxiliar varia: devem existir. Com haver, o auxiliar
+    fica no singular, porque não há sujeito. Dica: Na locução verbal, só um verbo vai para o plural: o primeiro.'

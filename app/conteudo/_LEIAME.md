@@ -60,6 +60,23 @@ alternativa pode dizer "a alternativa anterior" ou "todas as anteriores".
 usuario aponta para `<chave>/<id>`. Para retirar uma questao, apague-a; o
 historico de provas antigas simplesmente deixa de mostra-la.
 
+## Conteudo de pacote (`pacote-*.yaml`)
+
+Gerado por `scripts/importar_pacote.py` a partir do pacote da pagina de estudos; nao se
+edita a mao. Campos a mais:
+
+```yaml
+origem: pacote                 # dispensa `trecho`, exige `aviso`
+nome: "titulo que aparece na tela"
+assunto: "assunto principal do seed"
+tambem: ["outros assuntos do seed que o arquivo cobre"]
+```
+
+As regras 1, 2 e 4 valem igual. A 3 vale pela metade: toda questao cita a `base`, mas sem
+`trecho`, porque o pacote nao traz a citacao literal e ela nao se inventa. Quem quiser
+promover um assunto de pacote a conteudo conferido escreve o arquivo proprio, com `trecho`
+e fonte em `tests/fontes/`.
+
 ## Conferencia
 
 ```

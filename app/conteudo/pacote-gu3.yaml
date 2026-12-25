@@ -1,0 +1,355 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-gu3
+origem: pacote
+nome: Crimes contra a pessoa e o patrimônio (Código Penal)
+assunto: Crimes contra a pessoa (art. 121 ao 154)
+tambem:
+- Crimes contra o patrimonio (art. 155 ao 183)
+rotulo: Guarda municipal
+fonte:
+  nome: Código Penal compilado, Planalto; Lei 14.994/2024, Planalto; Lei 15.397/2026, página da norma no Senado
+    e mais 8
+  url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca cobra duas coisas: que crime é este e qual é a pena. Várias penas mudaram entre 2024 e 2026,
+      e material antigo derruba quem decorou o número velho.'
+- titulo: Crimes contra a vida
+  pontos:
+  - texto: 'Homicídio simples: matar alguém. Reclusão de 6 a 20 anos.'
+    base: art. 121
+  - texto: 'Privilégio: relevante valor social ou moral, ou violenta emoção logo em seguida a injusta provocação
+      da vítima. O juiz pode reduzir a pena de 1/6 a 1/3.'
+    base: art. 121, § 1º
+  - texto: 'Homicídio qualificado: 12 a 30 anos. Entre os casos: paga ou motivo torpe, motivo fútil, meio cruel,
+      emboscada, arma de fogo de uso restrito ou proibido, vítima menor de 14 anos e instituição de ensino.'
+    base: art. 121, § 2º
+  - texto: Também qualifica matar agente de segurança do art. 144 da Constituição, na função ou por causa dela.
+      Vale ainda para cônjuge, companheiro e parente consanguíneo até o 3º grau, por essa condição.
+    base: art. 121, § 2º, VII
+  - texto: 'Feminicídio: matar mulher por razões da condição do sexo feminino, isto é, com violência doméstica e
+      familiar ou menosprezo ou discriminação à condição de mulher. É crime autônomo, com artigo só dele: reclusão
+      de 20 a 40 anos.'
+    base: art. 121-A
+  - texto: 'Vicaricídio, novo em 2026: matar filho, pai, dependente ou pessoa sob a responsabilidade da mulher para
+      fazê-la sofrer, puni-la ou controlá-la, em violência doméstica. Pena de 20 a 40 anos.'
+    base: art. 121-B
+  - texto: 'Infanticídio: a mãe mata o próprio filho, sob influência do estado puerperal, durante o parto ou logo
+      após. Detenção de 2 a 6 anos.'
+    base: art. 123
+- titulo: Lesão corporal
+  pontos:
+  - texto: 'Leve: detenção de 3 meses a 1 ano. Culposa: detenção de 2 meses a 1 ano.'
+    base: art. 129, caput e § 6º
+  - texto: 'Grave: incapacidade para as ocupações habituais por mais de 30 dias, perigo de vida, debilidade permanente
+      ou aceleração de parto. Reclusão de 1 a 5 anos.'
+    base: art. 129, § 1º
+  - texto: 'Gravíssima (nome dado pela doutrina): incapacidade permanente para o trabalho, enfermidade incurável,
+      perda de membro, deformidade permanente ou aborto. Reclusão de 2 a 8 anos.'
+    base: art. 129, § 2º
+  - texto: 'Lesão em contexto doméstico, ou contra mulher por razões da condição do sexo feminino: reclusão de 2
+      a 5 anos.'
+    base: art. 129, §§ 9º e 13
+- titulo: Honra e liberdade
+  pontos:
+  - texto: 'Calúnia: imputar falsamente fato que é crime. Difamação: imputar fato que ofende a reputação. Injúria:
+      ofender a dignidade, sem fato.'
+    base: arts. 138 a 140
+  - texto: 'Ameaça: prometer mal injusto e grave. Depende de representação, que é a autorização da vítima. Contra
+      mulher por razões do sexo feminino, a pena dobra e a representação é dispensada.'
+    base: art. 147
+  - texto: 'Perseguição (stalking): perseguir de forma reiterada, por qualquer meio. Reclusão de 6 meses a 2 anos
+      e multa, com representação.'
+    base: art. 147-A
+  - texto: 'Violação de domicílio: não há crime ao entrar de dia para cumprir diligência legal, nem a qualquer hora
+      se um crime está sendo praticado ali.'
+    base: art. 150, § 3º
+- titulo: Furto e roubo
+  pontos:
+  - texto: 'Furto: subtrair coisa alheia móvel, sem violência. Reclusão de 1 a 6 anos e multa. No repouso noturno,
+      a pena aumenta de metade.'
+    base: art. 155, caput e § 1º
+  - texto: 'Furto de 2 a 8 anos: rompimento de obstáculo, abuso de confiança, fraude, escalada, destreza, chave
+      falsa ou duas ou mais pessoas.'
+    base: art. 155, § 4º
+  - texto: 'Furto de 4 a 10 anos: explosivo que cause perigo comum, fraude eletrônica, celular ou computador, arma
+      de fogo, animal doméstico ou de produção e veículo levado a outro Estado ou ao exterior.'
+    base: art. 155, §§ 4º-A a 7º
+  - texto: 'Roubo: subtrair com violência ou grave ameaça. De 6 a 10 anos e multa. Também é roubo usar a violência
+      logo depois de pegar a coisa, para fugir ou ficar com ela.'
+    base: art. 157, caput e § 1º
+  - texto: O roubo se consuma com a inversão da posse, mesmo por pouco tempo e com a coisa recuperada em seguida.
+    base: Súmula 582 do STJ
+- titulo: Outros crimes contra o patrimônio
+  pontos:
+  - texto: 'Extorsão: constranger com violência ou grave ameaça para obter vantagem econômica. A vítima é forçada
+      a fazer algo. De 4 a 10 anos e multa.'
+    base: art. 158
+  - texto: 'Estelionato: a vítima é enganada e entrega a vantagem. De 1 a 5 anos e multa. Ceder conta bancária para
+      dinheiro do crime entrou na lista.'
+    base: art. 171, caput e § 2º, VII
+  - texto: 'Dano a bem do Município é qualificado: detenção de 6 meses a 3 anos e multa.'
+    base: art. 163, parágrafo único, III
+  - texto: 'Crime patrimonial na família: a isenção de pena entre cônjuges, pais e filhos caiu em 18/11/2026, e
+      a exigência de representação para outros parentes também. O STF decidiu que essas regras não valem diante
+      da Constituição.'
+    base: STF, ADPFs 1.185 e 1.241
+- titulo: Penas que mudaram há pouco
+  pontos:
+  - texto: 'Feminicídio — Antes: 12 a 30 anos; Hoje: 20 a 40 anos'
+  - texto: 'Lesão em contexto doméstico — Antes: Detenção de 3 meses a 3 anos; Hoje: Reclusão de 2 a 5 anos'
+  - texto: 'Abandono de incapaz — Antes: Detenção de 6 meses a 3 anos; Hoje: Reclusão de 2 a 5 anos'
+  - texto: 'Maus-tratos — Antes: Detenção de 2 meses a 1 ano, ou multa; Hoje: Reclusão de 2 a 5 anos'
+  - texto: 'Furto simples — Antes: 1 a 4 anos; Hoje: 1 a 6 anos'
+  - texto: 'Roubo simples — Antes: 4 a 10 anos; Hoje: 6 a 10 anos'
+  - texto: 'Roubo com morte (latrocínio) — Antes: 20 a 30 anos; Hoje: 24 a 30 anos'
+  - texto: 'Receptação simples — Antes: 1 a 4 anos; Hoje: 2 a 6 anos'
+  - texto: As mudanças vêm das Leis 14.994/2024 (feminicídio e lesão), 15.163/2025 (abandono e maus-tratos) e 15.397/2026
+      (patrimônio).
+    base: arts. 121-A, 129, 133, 136, 155, 157 e 180
+- titulo: Aumentos do roubo
+  pontos:
+  - texto: 'Duas ou mais pessoas — Aumento: 1/3 até metade'
+  - texto: 'Vítima mantida em poder do agente — Aumento: 1/3 até metade'
+  - texto: 'Arma branca — Aumento: 1/3 até metade'
+  - texto: 'Celular, computador ou arma de fogo como coisa roubada — Aumento: 1/3 até metade'
+  - texto: 'Ameaça ou violência com arma de fogo — Aumento: 2/3'
+  - texto: 'Arma de fogo de uso restrito ou proibido — Aumento: Pena do caput em dobro'
+  - texto: 'Roubo com lesão grave: 7 a 18 anos. O aumento dessa pena para 16 a 24 foi vetado, e o veto ainda não
+      tinha sido votado na consulta de 24/12/2026.'
+    base: art. 157, §§ 2º a 3º
+- titulo: Como separar os crimes patrimoniais
+  pontos:
+  - texto: 'Furto — Sinal: Tira sem violência; Pena de reclusão: 1 a 6 anos'
+  - texto: 'Roubo — Sinal: Tira com violência ou grave ameaça; Pena de reclusão: 6 a 10 anos'
+  - texto: 'Extorsão — Sinal: Obriga a vítima a agir; Pena de reclusão: 4 a 10 anos'
+  - texto: 'Estelionato — Sinal: A vítima, enganada, entrega; Pena de reclusão: 1 a 5 anos'
+  - texto: 'Apropriação indébita — Sinal: Já tinha a posse e não devolve; Pena de reclusão: 1 a 4 anos'
+  - texto: 'Receptação — Sinal: Recebe coisa que sabe ser de crime; Pena de reclusão: 2 a 6 anos'
+  - texto: Todos têm também multa.
+    base: arts. 155, 157, 158, 168, 171 e 180
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Furto noturno. O aumento era de 1/3 e passou a ser de metade em 2026.
+    base: art. 155, § 1º
+  - texto: Arma do roubo. Faca aumenta de 1/3 até metade. Arma de fogo aumenta 2/3. Uso restrito ou proibido dobra
+      a pena do caput.
+    base: art. 157, §§ 2º, 2º-A e 2º-B
+  - texto: Feminicídio. Deixou de ser qualificadora do homicídio. Hoje é o art. 121-A, com 20 a 40 anos, e não mais
+      12 a 30.
+    base: art. 121-A
+  - texto: Estelionato e representação. A regra que exigia a representação da vítima foi revogada em 2026.
+    base: art. 171, § 5º, revogado
+  - texto: 'Grave x gravíssima. Incapacidade habitual por mais de 30 dias, debilidade e aceleração de parto: grave.
+      Incapacidade permanente para o trabalho, perda e aborto: gravíssima.'
+    base: art. 129, §§ 1º e 2º
+  - texto: Furto entre parentes. Os arts. 181 e 182 ainda aparecem no Código, mas o STF os afastou em 18/11/2026.
+      Não há mais isenção nem representação.
+    base: STF, ADPFs 1.185 e 1.241
+flashcards:
+- id: c01
+  frente: Pena do homicídio simples e do qualificado?
+  verso: 'Simples: 6 a 20 anos. Qualificado: 12 a 30 anos.'
+  base: CP, art. 121, caput e § 2º
+- id: c02
+  frente: Pena do feminicídio e onde está?
+  verso: Reclusão de 20 a 40 anos, em artigo separado do homicídio.
+  base: CP, art. 121-A
+- id: c03
+  frente: O que é vicaricídio?
+  verso: Matar filho, pai, dependente ou pessoa ligada à mulher para fazê-la sofrer, puni-la ou controlá-la, em
+    violência doméstica.
+  base: CP, art. 121-B, de 2026
+- id: c04
+  frente: Quais resultados tornam a lesão grave?
+  verso: Incapacidade habitual por mais de 30 dias, perigo de vida, debilidade permanente e aceleração de parto.
+  base: CP, art. 129, § 1º
+- id: c05
+  frente: Pena da lesão contra mulher por razões do sexo feminino?
+  verso: Reclusão de 2 a 5 anos.
+  base: CP, art. 129, § 13
+- id: c06
+  frente: 'Calúnia, difamação e injúria: qual a diferença?'
+  verso: Calúnia é fato criminoso falso. Difamação é fato que ofende a reputação. Injúria é ofensa sem fato.
+  base: CP, arts. 138 a 140
+- id: c07
+  frente: Quando a ameaça dispensa representação?
+  verso: Quando é contra mulher por razões da condição do sexo feminino.
+  base: CP, art. 147, § 2º
+- id: c08
+  frente: Pena do furto simples?
+  verso: Reclusão de 1 a 6 anos e multa.
+  base: CP, art. 155, redação de 2026
+- id: c09
+  frente: Quanto aumenta o furto no repouso noturno?
+  verso: Metade.
+  base: CP, art. 155, § 1º
+- id: c10
+  frente: Qual a pena do furto de celular?
+  verso: Reclusão de 4 a 10 anos e multa.
+  base: CP, art. 155, § 6º, II
+- id: c11
+  frente: Pena do roubo simples?
+  verso: Reclusão de 6 a 10 anos e multa.
+  base: CP, art. 157, redação de 2026
+- id: c12
+  frente: 'Arma de fogo e arma branca no roubo: quanto aumenta?'
+  verso: Arma de fogo, 2/3. Arma branca, 1/3 até metade.
+  base: CP, art. 157, §§ 2º, VII, e 2º-A, I
+- id: c13
+  frente: Pena do latrocínio?
+  verso: Reclusão de 24 a 30 anos e multa.
+  base: CP, art. 157, § 3º, II
+- id: c14
+  frente: Quando o roubo se consuma?
+  verso: Com a inversão da posse, mesmo breve.
+  base: Súmula 582 do STJ
+- id: c15
+  frente: Quem furta do próprio pai fica isento de pena?
+  verso: Não mais. O STF derrubou a isenção em 18/11/2026, com efeito dali em diante.
+  base: STF, ADPFs 1.185 e 1.241
+questoes:
+- id: q01
+  enunciado: 'Segundo a redação vigente do Código Penal, a pena prevista para o crime de feminicídio, sem causas
+    de aumento, é de reclusão de:'
+  alternativas:
+  - 20 a 40 anos.
+  - 12 a 30 anos.
+  - 6 a 20 anos.
+  - 20 a 30 anos.
+  - 24 a 30 anos.
+  correta: A
+  base: CP, art. 121-A
+  explicacao: 'Desde a Lei 14.994/2024 o feminicídio é crime autônomo, com 20 a 40 anos. A faixa de 12 a 30 anos
+    era a da época em que ele qualificava o homicídio. Dica: Se o número parecer conhecido demais, confira se não
+    é o da lei antiga.'
+- id: q02
+  enunciado: 'Às 3 horas da madrugada, durante o repouso noturno, um homem entra sozinho em um quintal de portão
+    aberto e leva uma bicicleta, sem violência e sem romper nada. Em relação ao furto simples, a pena será aumentada
+    de:'
+  alternativas:
+  - um sexto.
+  - metade.
+  - um terço.
+  - dois terços.
+  - um quarto.
+  correta: B
+  base: CP, art. 155, § 1º
+  explicacao: 'O furto praticado durante o repouso noturno tem aumento de metade desde a Lei 15.397/2026. A fração
+    de um terço é a da redação anterior. Dica: Furto noturno: a fração antiga está sempre entre as iscas.'
+- id: q03
+  enunciado: 'Sem que o dono perceba, o agente pega a mochila que estava ao lado dele em um banco de praça. Logo
+    em seguida é alcançado pelo dono e o ameaça de morte para conseguir fugir com ela. A conduta se enquadra como:'
+  alternativas:
+  - furto simples, porque a mochila foi tirada sem violência.
+  - furto qualificado pela destreza.
+  - roubo, porque a ameaça veio logo depois da subtração.
+  - extorsão, porque houve ameaça à vítima.
+  - apropriação indébita somada a ameaça.
+  correta: C
+  base: CP, art. 157, § 1º
+  explicacao: 'Quem usa violência ou grave ameaça logo depois de subtrair, para garantir a fuga ou a coisa, responde
+    por roubo. É o chamado roubo impróprio. Dica: Olhe o momento e a finalidade da ameaça. Logo depois e para ficar
+    com a coisa: roubo.'
+- id: q04
+  enunciado: 'Um homem rouba a carteira de um pedestre ameaçando-o com uma faca. Pelo emprego dessa arma, a pena
+    do roubo:'
+  alternativas:
+  - não sofre aumento.
+  - é aplicada em dobro.
+  - aumenta de dois terços.
+  - aumenta de um terço até metade.
+  - é aplicada em triplo.
+  correta: D
+  base: CP, art. 157, § 2º, VII
+  explicacao: 'Faca é arma branca, e o aumento é de um terço até metade. Os dois terços são para a arma de fogo.
+    O dobro é para arma de fogo de uso restrito ou proibido. Dica: Pergunte primeiro que arma é. A fração vem depois.'
+- id: q05
+  enunciado: 'Para prejudicar um colega de uma loja, um vendedor diz a todos, em conversa, que ele dorme no estoque
+    durante o expediente. O fato narrado não é crime, mas ofende a reputação do colega. O vendedor praticou:'
+  alternativas:
+  - calúnia.
+  - injúria.
+  - ameaça.
+  - perseguição.
+  - difamação.
+  correta: E
+  base: CP, art. 139
+  explicacao: 'Ele atribuiu um fato determinado que ofende a reputação. Seria calúnia se o fato fosse crime e falso.
+    Seria injúria se fosse só um xingamento, sem fato. Dica: Há fato? Se não, injúria. Se há e é crime falso, calúnia.
+    Se há e não é crime, difamação.'
+- id: q06
+  enunciado: 'A respeito do crime de ameaça cometido contra a mulher por razões da condição do sexo feminino, o
+    Código Penal determina que:'
+  alternativas:
+  - a pena é dobrada e a ação não depende de representação.
+  - a pena é dobrada, mas a ação continua dependendo de representação.
+  - a pena é a mesma da forma simples e a ação depende de representação.
+  - a pena é aumentada de um terço e a ação não depende de representação.
+  - a pena é triplicada e a ação depende de queixa.
+  correta: A
+  base: CP, art. 147, §§ 1º e 2º
+  explicacao: 'A Lei 14.994/2024 fez as duas mudanças: dobrou a pena e dispensou a representação. Nas demais ameaças,
+    a representação continua exigida. Dica: São duas perguntas em uma: quanto aumenta e quem precisa autorizar.
+    Confira as duas.'
+- id: q07
+  enunciado: 'Configura lesão corporal de natureza grave, punida com reclusão de 1 a 5 anos, a que resulta em:'
+  alternativas:
+  - incapacidade permanente para o trabalho.
+  - incapacidade para as ocupações habituais por mais de 30 dias.
+  - deformidade permanente.
+  - aborto.
+  - enfermidade incurável.
+  correta: B
+  base: CP, art. 129, § 1º, I
+  explicacao: 'A incapacidade habitual por mais de 30 dias está no § 1º. Os outros quatro resultados estão no §
+    2º, com pena de 2 a 8 anos. Dica: Permanente para o trabalho é mais sério do que habitual por mais de 30 dias.'
+- id: q08
+  enunciado: 'Por mensagem de aplicativo, um golpista finge ser filho de uma mulher de 40 anos e a convence a transferir
+    dinheiro para ele. Enganada, ela mesma faz a transferência. O crime praticado é:'
+  alternativas:
+  - estelionato simples, com reclusão de 1 a 5 anos.
+  - furto mediante fraude eletrônica, com reclusão de 4 a 10 anos.
+  - estelionato na forma de fraude eletrônica, com reclusão de 4 a 8 anos.
+  - extorsão, com reclusão de 4 a 10 anos.
+  - apropriação indébita, com reclusão de 1 a 4 anos.
+  correta: C
+  base: CP, art. 171, § 2º-A
+  explicacao: 'A vítima foi enganada por contato eletrônico e ela mesma entregou o dinheiro. No furto mediante fraude,
+    o agente é quem tira a coisa. Extorsão exigiria violência ou grave ameaça. Dica: Quem moveu o dinheiro? Se foi
+    a vítima enganada, pense em estelionato.'
+- id: q09
+  enunciado: 'Em dezembro de 2026, um homem de 25 anos, sozinho e sem violência ou ameaça, furta dinheiro do próprio
+    pai, que tem 52 anos. Considerando o Código Penal e a decisão do STF nas ADPFs 1.185 e 1.241, o filho:'
+  alternativas:
+  - responde pelo furto, mas só se o pai representar.
+  - responde pelo furto, com pena reduzida pela metade.
+  - fica isento de pena.
+  - responde pelo furto, em ação que não depende do pai.
+  - responde por apropriação indébita.
+  correta: D
+  base: STF, ADPFs 1.185 e 1.241; CP, art. 155
+  explicacao: 'Em 18/11/2026 o STF decidiu que os arts. 181 e 182 do Código Penal não valem diante da Constituição.
+    Acabaram, dali em diante, a isenção de pena entre cônjuges, pais e filhos e a exigência de representação para
+    outros parentes. O texto antigo ainda aparece no Código, e é essa a isca. Dica: Material anterior a novembro
+    de 2026 dá isenção ao filho. Confira a data do fato.'
+- id: q10
+  enunciado: 'Um guarda municipal é morto de forma intencional por causa do serviço que prestava. Sabendo que a
+    guarda está prevista no art. 144 da Constituição, o autor responde por homicídio:'
+  alternativas:
+  - simples, com pena de 6 a 20 anos.
+  - privilegiado, com pena reduzida de um sexto a um terço.
+  - simples, com pena aumentada de um terço.
+  - qualificado, com pena de 20 a 40 anos.
+  - qualificado, com pena de 12 a 30 anos.
+  correta: E
+  base: CP, art. 121, § 2º, VII, a
+  explicacao: 'Matar agente descrito no art. 144 da Constituição, na função ou em decorrência dela, qualifica o
+    homicídio: 12 a 30 anos. A faixa de 20 a 40 anos é a de feminicídio, vicaricídio e homicídio por integrante
+    de organização criminosa ultraviolenta no contexto dela. Dica: A vítima e o motivo do crime decidem a qualificadora.
+    Leia o "por causa de quê".'

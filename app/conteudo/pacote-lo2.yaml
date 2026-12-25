@@ -1,0 +1,266 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-lo2
+origem: pacote
+nome: Diagramas, conjuntos, sequências e calendário
+assunto: Raciocinio logico e nocoes de logica
+tambem:
+- Sequencias, padroes e progressoes (PA e PG)
+rotulo: Lógica
+fonte:
+  nome: 'Portal da OBMEP, Material Teórico: Expandindo o Vocabulário (quantificadores e diagramas de Venn); Unicamp,
+    Matemática Multimídia: A matemática dos calendários'
+  url: https://portaldaobmep.impa.br/uploads/material_teorico/5h8hzmu3aow08.pdf
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'São questões de método: desenhe o diagrama, comece pela interseção, escreva as diferenças da sequência
+      e use o resto da divisão por 7 no calendário.'
+- titulo: Diagramas lógicos
+  pontos:
+  - texto: 'Todo A é B: o círculo A fica dentro do B. Isso não garante que todo B seja A.'
+  - texto: 'Nenhum A é B: os círculos ficam separados. Algum A é B: os círculos têm pelo menos um elemento em comum.'
+  - texto: 'Negação: "todo A é B" vira "algum A não é B". "Algum A é B" vira "nenhum A é B".'
+  - texto: 'Teste da conclusão: tente fazer um desenho que respeite as premissas e contrarie a resposta. Se conseguir,
+      a resposta está errada.'
+  - texto: 'Exemplo: todo ciclista é usuário da via e algum usuário da via é idoso. Não dá para concluir que algum
+      ciclista é idoso: o idoso pode estar fora do círculo dos ciclistas.'
+- titulo: Conjuntos
+  pontos:
+  - texto: 'União: quem está em A ou em B. Interseção: quem está nos dois. Diferença A - B: quem está em A e não
+      está em B.'
+  - texto: 'Dois conjuntos: união = A + B - interseção. Quem está nos dois foi contado duas vezes, por isso se desconta
+      uma.'
+  - texto: 'Três conjuntos: some os três, tire as três interseções de dois em dois e some de volta a interseção
+      dos três.'
+  - texto: 'No desenho: preencha do centro para fora. "Só A" é diferente de "A".'
+  - texto: 'Exemplo: 40 pessoas, 25 têm carro, 18 têm moto e 5 não têm nada. União = 35. Os dois = 25 + 18 - 35
+      = 8. Só carro = 17.'
+- titulo: Sequências e padrões
+  pontos:
+  - texto: 1. Escreva a diferença entre vizinhos. 2. Se não ajudar, teste multiplicar e somar. 3. Teste duas sequências
+      intercaladas.
+  - texto: 'Letras: troque cada letra pela posição no alfabeto (A = 1, até Z = 26) e procure o padrão nos números.'
+  - texto: 'Padrão que se repete: divida a posição pelo tamanho do bloco. O resto diz o lugar no bloco. Resto zero
+      é o último.'
+  - texto: 'Exemplo: o bloco A, B, C, D se repete. Posição 50: 50 dividido por 4 dá resto 2, então é a letra B.'
+- titulo: Calendários
+  pontos:
+  - texto: 'Dia da semana: conte os dias até a data, divida por 7 e avance o resto. O dia de partida não entra na
+      conta.'
+  - texto: Ano comum tem 365 dias, ou 52 semanas e 1 dia. De um ano para o outro, a mesma data avança 1 dia da semana,
+      ou 2 se passar por um 29 de fevereiro.
+  - texto: 'Bissexto: múltiplo de 4. Ano terminado em 00 só é bissexto se for múltiplo de 400.'
+  - texto: 'Exemplo: hoje é terça. Daqui a 100 dias: 100 dividido por 7 dá 14 e resto 2. Terça mais 2 dias é quinta.'
+- titulo: Frase, desenho e negação
+  pontos:
+  - texto: 'Todo A é B — Desenho: A dentro de B; Negação: Algum A não é B'
+  - texto: 'Nenhum A é B — Desenho: Círculos separados; Negação: Algum A é B'
+  - texto: 'Algum A é B — Desenho: Círculos com parte comum; Negação: Nenhum A é B'
+  - texto: 'Algum A não é B — Desenho: Parte de A fora de B; Negação: Todo A é B'
+- titulo: Quanto cada mês avança na semana
+  pontos:
+  - texto: '31 — Meses: janeiro, março, maio, julho, agosto, outubro, dezembro; Avanço: 3 dias'
+  - texto: '30 — Meses: abril, junho, setembro, novembro; Avanço: 2 dias'
+  - texto: '28 — Meses: fevereiro de ano comum; Avanço: nenhum'
+  - texto: '29 — Meses: fevereiro de ano bissexto; Avanço: 1 dia'
+  - texto: 'Exemplo: se 10 de abril é sábado, 10 de maio é segunda, porque abril tem 30 dias.'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Negar "todo" com "nenhum". A negação de "todo A é B" é "algum A não é B".
+  - texto: A e só A. "25 têm carro" inclui quem também tem moto.
+  - texto: Quem não está em nenhum. Tire esse grupo do total antes de usar a fórmula da união.
+  - texto: Ano terminado em 00. 2000 foi bissexto e 2100 não será, porque 2100 não é múltiplo de 400.
+  - texto: Resto zero. No bloco que se repete, resto zero é o último elemento, não o primeiro.
+flashcards:
+- id: c01
+  frente: Qual é a negação de "todo A é B"?
+  verso: Algum A não é B.
+  base: Basta um caso contrário para derrubar o "todo"
+- id: c02
+  frente: Qual é a negação de "algum A é B"?
+  verso: Nenhum A é B.
+  base: Se é falso que exista um, não existe nenhum
+- id: c03
+  frente: De "todo A é B" se conclui "todo B é A"?
+  verso: Não. B pode ter elementos fora de A.
+  base: A está dentro de B
+- id: c04
+  frente: Número de elementos da união de A e B?
+  verso: A + B - interseção.
+  base: Quem está nos dois foi contado duas vezes
+- id: c05
+  frente: E a união de três conjuntos?
+  verso: A soma dos três, menos as interseções duas a duas, mais a interseção dos três.
+  base: A + B + C - AB - AC - BC + ABC
+- id: c06
+  frente: Por onde começar a preencher o diagrama?
+  verso: Pela interseção, do centro para fora.
+  base: Depois se desconta o centro de cada parte
+- id: c07
+  frente: Como achar o termo de um bloco que se repete?
+  verso: Divida a posição pelo tamanho do bloco e use o resto. Resto zero é o último.
+  base: 'Posição 50, bloco de 4: resto 2, segundo elemento'
+- id: c08
+  frente: Próximo termo de 2, 3, 5, 8, 12?
+  verso: '17.'
+  base: 'Diferenças 1, 2, 3, 4 e 5: 12 + 5 = 17'
+- id: c09
+  frente: Hoje é segunda. Que dia será daqui a 45 dias?
+  verso: Quinta-feira.
+  base: 45 = 6 × 7 + 3; segunda mais 3
+- id: c10
+  frente: Quantas semanas e dias tem um ano comum?
+  verso: 52 semanas e 1 dia.
+  base: 365 = 52 × 7 + 1
+- id: c11
+  frente: Quando um ano é bissexto?
+  verso: Quando é múltiplo de 4. Se terminar em 00, precisa ser múltiplo de 400.
+  base: 2024 e 2000 são; 1900 não é
+- id: c12
+  frente: Se dia 5 de um mês de 31 dias é sexta, que dia é 5 do mês seguinte?
+  verso: Segunda-feira.
+  base: 31 = 4 × 7 + 3; sexta mais 3
+- id: c13
+  frente: Como tratar sequência de letras?
+  verso: Troque cada letra pela posição no alfabeto e procure o padrão nos números.
+  base: A = 1, B = 2, até Z = 26
+questoes:
+- id: q01
+  enunciado: 'Considere verdadeiras as frases: "Todo agente de trânsito é servidor" e "Nenhum servidor é estagiário".
+    É correto concluir que:'
+  alternativas:
+  - nenhum agente de trânsito é estagiário.
+  - todo servidor é agente de trânsito.
+  - algum agente de trânsito é estagiário.
+  - algum servidor não é agente de trânsito.
+  - todo estagiário é agente de trânsito.
+  correta: A
+  base: Agentes ⊂ servidores e servidores ∩ estagiários = vazio, logo agentes ∩ estagiários = vazio
+  explicacao: 'O círculo dos agentes está dentro do círculo dos servidores, que não toca o dos estagiários. "Algum
+    servidor não é agente" pode ser verdade na vida real, mas as frases não garantem isso. Dica: Vale só o que as
+    premissas obrigam. O que você sabe do mundo não conta.'
+- id: q02
+  enunciado: 'A negação de "Todos os veículos fiscalizados estavam licenciados" é:'
+  alternativas:
+  - Nenhum veículo fiscalizado estava licenciado.
+  - Pelo menos um veículo fiscalizado não estava licenciado.
+  - Nenhum veículo sem licenciamento foi fiscalizado.
+  - Todos os veículos fiscalizados estavam sem licenciamento.
+  - Algum veículo fiscalizado estava licenciado.
+  correta: B
+  base: ~(todo A é B) = algum A não é B
+  explicacao: 'Para derrubar "todos", basta um caso contrário. "Nenhum estava" vai longe demais: se metade estava
+    licenciada, tanto a frase original quanto essa são falsas. Dica: A negação de "todo" sempre tem a ideia de "pelo
+    menos um não".'
+- id: q03
+  enunciado: Em uma pesquisa com 120 condutores, 75 usam moto, 60 usam carro e 15 não usam nenhum dos dois. Quantos
+    usam moto e carro?
+  alternativas:
+  - '15'
+  - '45'
+  - '30'
+  - '60'
+  - '105'
+  correta: C
+  base: 120 - 15 = 105; 75 + 60 - 105 = 30
+  explicacao: 'Primeiro tire os 15 que não usam nada: restam 105. Como 75 + 60 = 135, os 30 que sobram foram contados
+    duas vezes. Quem esquece os 15 encontra 135 - 120 = 15. Dica: Quando a questão fala em "nenhum", desconte esse
+    grupo antes de tudo.'
+- id: q04
+  enunciado: De 110 candidatos, 50 acertaram a questão de Português, 45 a de Lógica e 40 a de Informática. Acertaram
+    Português e Lógica 20; Português e Informática, 15; Lógica e Informática, 12; e 8 acertaram as três. Quantos
+    erraram as três questões?
+  alternativas:
+  - '8'
+  - '22'
+  - '30'
+  - '14'
+  - '96'
+  correta: D
+  base: 50 + 45 + 40 - 20 - 15 - 12 + 8 = 96; 110 - 96 = 14
+  explicacao: 'A união tem 96 candidatos, e 110 - 96 = 14. Quem esquece de somar de volta os 8 do centro encontra
+    união de 88 e responde 22. Dica: Depois de tirar as três interseções, o centro sumiu da conta. Some-o de volta.'
+- id: q05
+  enunciado: 'Na sequência 2, 5, 11, 23, 47, ..., cada termo a partir do segundo é obtido do anterior por uma mesma
+    regra. O próximo termo é:'
+  alternativas:
+  - '94'
+  - '71'
+  - '96'
+  - '93'
+  - '95'
+  correta: E
+  base: 2 × 2 + 1 = 5; 2 × 5 + 1 = 11; 2 × 11 + 1 = 23; 2 × 23 + 1 = 47; 2 × 47 + 1 = 95
+  explicacao: 'Cada termo é o dobro do anterior mais 1. Só dobrar o 47 dá 94, e repetir a última diferença, que
+    é 24, dá 71. Dica: Diferenças que dobram (3, 6, 12, 24) indicam multiplicação por 2.'
+- id: q06
+  enunciado: 'Considere o alfabeto de 26 letras. Na sequência A, C, F, J, O, ..., o salto entre letras vizinhas
+    cresce de um em um. A próxima letra é:'
+  alternativas:
+  - U
+  - T
+  - S
+  - V
+  - R
+  correta: A
+  base: 15 + 6 = 21, letra U
+  explicacao: 'As posições são 1, 3, 6, 10 e 15, com saltos de 2, 3, 4 e 5. O próximo salto é 6 e leva à posição
+    21, a letra U. Quem repete o salto 5 para na letra T. Dica: Escreva o alfabeto numerado na margem da prova.
+    Evita erro de contagem.'
+- id: q07
+  enunciado: 'Um painel mostra figuras que se repetem sempre nesta ordem: círculo, triângulo, quadrado, losango,
+    estrela, círculo, triângulo, e assim por diante. A figura da posição 138 é:'
+  alternativas:
+  - triângulo
+  - quadrado
+  - losango
+  - estrela
+  - círculo
+  correta: B
+  base: 138 = 5 × 27 + 3
+  explicacao: 'O bloco tem 5 figuras. 138 dividido por 5 dá 27 blocos completos e resto 3. A terceira figura do
+    bloco é o quadrado. Dica: O resto é a posição dentro do bloco. Se fosse zero, seria a última figura.'
+- id: q08
+  enunciado: O dia 20 de março de 2027 é um sábado. Em que dia da semana cairá 20 de agosto de 2027?
+  alternativas:
+  - Quinta-feira.
+  - Sábado.
+  - Sexta-feira.
+  - Segunda-feira.
+  - Domingo.
+  correta: C
+  base: Março 31 + abril 30 + maio 31 + junho 30 + julho 31 = 153; 153 = 7 × 21 + 6
+  explicacao: 'De 20 de março a 20 de agosto passam 153 dias. 153 dividido por 7 dá resto 6. Avançar 6 dias a partir
+    de sábado dá sexta-feira. Dica: De dia 20 a dia 20, some os meses inteiros de saída. Avançar 6 é o mesmo que
+    voltar 1.'
+- id: q09
+  enunciado: 'No calendário em uso, é bissexto o ano de:'
+  alternativas:
+  - '1900'
+  - '2026'
+  - '2100'
+  - '2400'
+  - '2300'
+  correta: D
+  base: 2400 = 400 × 6; 1900, 2100 e 2300 não são múltiplos de 400; 2026 = 4 × 506 + 2
+  explicacao: 'Ano terminado em 00 só é bissexto quando é múltiplo de 400, e 2400 é. Os outros terminados em 00
+    são múltiplos de 4 e de 100, mas não de 400. Já 2026 nem é múltiplo de 4. Dica: Final 00: corte os dois zeros
+    e veja se o que sobra é múltiplo de 4. 24 é; 19, 21 e 23 não são.'
+- id: q10
+  enunciado: Um agente trabalha um dia e folga os três seguintes, sempre nesse ciclo. Se ele trabalhou em uma segunda-feira,
+    o próximo plantão em uma segunda-feira será depois de quantos dias?
+  alternativas:
+  - '4'
+  - '11'
+  - '14'
+  - '21'
+  - '28'
+  correta: E
+  base: mmc(4, 7) = 28
+  explicacao: 'Os plantões ocorrem a cada 4 dias e as segundas a cada 7 dias. Os dois se encontram no menor múltiplo
+    comum, 28. Aos 14 e aos 21 dias é segunda, mas não é dia de plantão. Dica: Trabalha 1 e folga 3 forma ciclo
+    de 4, não de 3. Some o dia trabalhado.'

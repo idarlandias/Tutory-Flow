@@ -1,0 +1,255 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-sinalizacao
+origem: pacote
+nome: Sinalização (CTB, arts. 80 a 90)
+assunto: Sinalizacao de transito e ordem de prevalencia (art. 80-90)
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: Capítulo curto, só 12 artigos, e a banca gosta dele. A ordem de prevalência é a questão mais provável.
+- titulo: Regras gerais
+  pontos:
+  - texto: Só pode ser usada a sinalização prevista no CTB e na legislação complementar. É vedada qualquer outra.
+    base: art. 80
+  - texto: Ela precisa ser visível e legível de dia e de noite, a uma distância compatível com a segurança.
+    base: art. 80, § 1º
+  - texto: Sinalização não prevista só em caráter experimental, por período definido, com autorização do órgão máximo
+      executivo de trânsito da União.
+    base: art. 80, § 2º
+  - texto: Em vias internas de condomínio e em estacionamento privado de uso coletivo, quem instala é o proprietário.
+    base: art. 80, § 3º
+  - texto: Via pavimentada só é entregue ou reaberta depois de sinalizada na vertical e na horizontal.
+    base: art. 88
+- titulo: Classificação dos sinais
+  pontos:
+  - texto: 'São seis: verticais, horizontais, dispositivos de sinalização auxiliar, luminosos, sonoros e gestos
+      do agente de trânsito e do condutor.'
+    base: art. 87
+- titulo: Publicidade
+  pontos:
+  - texto: É proibida sobre a sinalização, nos suportes e junto deles.
+    base: art. 82
+  - texto: Ao longo da via, depende de aprovação prévia do órgão com circunscrição sobre ela.
+    base: art. 83
+  - texto: O que atrapalha a visibilidade pode ser retirado, e quem colocou paga.
+    base: art. 84
+- titulo: Quando a sinalização falha
+  pontos:
+  - texto: 'Sinalização insuficiente ou incorreta: não se aplica a sanção pela desobediência a ela.'
+    base: art. 90
+  - texto: Quem responde pela falta, insuficiência ou erro é o órgão com circunscrição sobre a via.
+    base: art. 90, § 1º
+- titulo: Quem prevalece
+  pontos:
+  - texto: '1º — Vale mais: Ordens do agente de trânsito; Sobre: Normas de circulação e outros sinais'
+  - texto: '2º — Vale mais: Indicações do semáforo; Sobre: Demais sinais'
+  - texto: '3º — Vale mais: Indicações dos sinais; Sobre: Demais normas de trânsito'
+  - texto: 'Fonte:'
+    base: art. 89
+- titulo: Quem faz o quê
+  pontos:
+  - texto: 'Implantar a sinalização da via — Responsável: Órgão com circunscrição sobre ela; CTB: art. 90, § 1º'
+  - texto: 'Sinalizar estacionamento privado de uso coletivo — Responsável: Proprietário; CTB: art. 80, § 3º'
+  - texto: 'Autorizar sinalização experimental — Responsável: Órgão máximo executivo de trânsito da União; CTB:
+      art. 80, § 2º'
+  - texto: 'Editar normas complementares de sinalização — Responsável: Contran; CTB: art. 90, § 2º'
+  - texto: 'Aprovar publicidade ao longo da via — Responsável: Órgão com circunscrição sobre ela; CTB: art. 83'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Experimental não é mais com o Contran. A Lei 14.599/2023 passou a autorização para o órgão máximo executivo
+      da União.
+    base: art. 80, § 2º
+  - texto: Vertical e horizontal. A banca troca o "e" por "ou".
+    base: art. 88
+  - texto: Publicidade junto do sinal é proibida. Ao longo da via é condicionada.
+    base: arts. 82 e 83
+flashcards:
+- id: c01
+  frente: Qual a ordem de prevalência da sinalização?
+  verso: Agente de trânsito, semáforo, demais sinais e, por último, as normas gerais.
+  base: CTB, art. 89
+- id: c02
+  frente: 'Semáforo verde e agente mandando parar: o que vale?'
+  verso: A ordem do agente.
+  base: CTB, art. 89, I
+- id: c03
+  frente: Quais são as seis classes de sinais?
+  verso: Verticais, horizontais, dispositivos auxiliares, luminosos, sonoros e gestos do agente e do condutor.
+  base: CTB, art. 87
+- id: c04
+  frente: 'Sinalização incorreta: aplica-se a multa por desobedecer a ela?'
+  verso: Não. A sanção não é aplicada quando a sinalização é insuficiente ou incorreta.
+  base: CTB, art. 90
+- id: c05
+  frente: Quem responde pela falta de sinalização?
+  verso: O órgão ou entidade com circunscrição sobre a via.
+  base: CTB, art. 90, § 1º
+- id: c06
+  frente: Quem sinaliza o estacionamento de um shopping?
+  verso: O proprietário.
+  base: CTB, art. 80, § 3º
+- id: c07
+  frente: Quem autoriza sinalização experimental?
+  verso: O órgão máximo executivo de trânsito da União.
+  base: CTB, art. 80, § 2º
+- id: c08
+  frente: Quando uma via pavimentada nova pode ser aberta ao trânsito?
+  verso: Depois de sinalizada na vertical e na horizontal.
+  base: CTB, art. 88
+- id: c09
+  frente: 'Publicidade no suporte de uma placa de trânsito: pode?'
+  verso: Não. É proibida sobre a sinalização, nos suportes e junto deles.
+  base: CTB, art. 82
+- id: c10
+  frente: Quem paga a retirada do elemento que tapa a placa?
+  verso: Quem o colocou.
+  base: CTB, art. 84
+- id: d01
+  frente: 'Linha amarela e linha branca na pista: o que cada uma separa?'
+  verso: Amarela, fluxos opostos. Branca, fluxos de mesmo sentido.
+  base: Manual de Sinalização, vol. IV
+- id: d02
+  frente: Quais são as três funções da sinalização vertical?
+  verso: Regulamentar, advertir e indicar.
+  base: Manual de Sinalização, vol. II
+- id: d03
+  frente: Forma e cores padrão da placa de advertência?
+  verso: Quadrada, com uma diagonal na vertical, amarela e preta.
+  base: Manual de Sinalização, vol. II
+questoes:
+- id: q01
+  enunciado: 'Em um cruzamento com semáforo vermelho, o agente de trânsito ordena que os condutores avancem. Pela
+    ordem de prevalência da sinalização, o condutor deve:'
+  alternativas:
+  - avançar, pois a ordem do agente prevalece sobre o semáforo.
+  - parar, pois o semáforo prevalece sobre a ordem do agente.
+  - parar, pois a ordem do agente só vale com o semáforo desligado.
+  - avançar somente se houver placa que confirme a ordem.
+  - aguardar o sinal verde e só então cumprir a ordem.
+  correta: A
+  base: CTB, art. 89, I
+  explicacao: 'A ordem do agente é a primeira da lista: prevalece sobre as normas de circulação e sobre os outros
+    sinais. Dica: Agente, semáforo, sinais, normas. Escreva a sequência no rascunho antes de ler as alternativas.'
+- id: q02
+  enunciado: 'Na classificação do art. 87 do CTB, são sinais de trânsito:'
+  alternativas:
+  - os painéis de publicidade autorizados.
+  - os gestos do agente de trânsito e do condutor.
+  - as luzes de freio dos veículos.
+  - os marcos quilométricos particulares.
+  - as faixas de propaganda em passarelas.
+  correta: B
+  base: CTB, art. 87, VI
+  explicacao: 'A lista tem seis classes, e a última é a dos gestos do agente e do condutor. Luz de freio é equipamento
+    do veículo. Dica: A classe que mais se esquece é a dos gestos. Por isso ela aparece tanto em prova.'
+- id: q03
+  enunciado: 'As sanções previstas no CTB por inobservância à sinalização, quando esta for insuficiente ou incorreta:'
+  alternativas:
+  - serão aplicadas normalmente.
+  - serão reduzidas à metade.
+  - não serão aplicadas.
+  - serão convertidas em advertência por escrito.
+  - serão aplicadas apenas nas infrações gravíssimas.
+  correta: C
+  base: CTB, art. 90
+  explicacao: 'Se o poder público sinalizou mal, o condutor não é punido por não obedecer àquele sinal. Dica: As
+    alternativas do meio, com "metade" e "convertidas", parecem razoáveis, mas não estão na lei.'
+- id: q04
+  enunciado: 'A responsabilidade pela instalação da sinalização nas vias e áreas de estacionamento de um shopping
+    center, estabelecimento privado de uso coletivo, é:'
+  alternativas:
+  - do Município.
+  - do Estado.
+  - do Contran.
+  - do proprietário do estabelecimento.
+  - dividida entre o Município e o proprietário.
+  correta: D
+  base: CTB, art. 80, § 3º
+  explicacao: 'O estacionamento privado de uso coletivo segue o CTB, mas quem instala a sinalização é o dono. Dica:
+    O CTB valer no local não quer dizer que o poder público pague a placa.'
+- id: q05
+  enunciado: 'A utilização, em caráter experimental e por período prefixado, de sinalização não prevista no CTB
+    poderá ser autorizada:'
+  alternativas:
+  - pelo Cetran.
+  - pelo órgão executivo de trânsito do Município.
+  - pela Polícia Rodoviária Federal.
+  - pela Jari.
+  - pelo órgão máximo executivo de trânsito da União.
+  correta: E
+  base: CTB, art. 80, § 2º
+  explicacao: 'Desde a Lei 14.599/2023, a autorização cabe ao órgão máximo executivo de trânsito da União. Antes,
+    era do Contran. Dica: Repare quando o Contran não aparece entre as opções. Pode ser sinal de regra que mudou
+    de dono.'
+- id: q06
+  enunciado: 'Nenhuma via pavimentada poderá ser entregue após sua construção enquanto não estiver devidamente sinalizada:'
+  alternativas:
+  - vertical e horizontalmente.
+  - verticalmente, apenas.
+  - horizontalmente, apenas.
+  - vertical ou horizontalmente, a critério do órgão responsável.
+  - por semáforos nas interseções.
+  correta: A
+  base: CTB, art. 88
+  explicacao: 'A lei exige as duas: placas e marcas no pavimento. Vale também para a via reaberta depois de obra.
+    Dica: Leia o conectivo. "E" e "ou" separam a certa da quase certa.'
+- id: q07
+  enunciado: 'A afixação de publicidade ao longo das vias, que não esteja sobre a sinalização e seus suportes nem
+    junto a eles:'
+  alternativas:
+  - é proibida em qualquer hipótese.
+  - condiciona-se à prévia aprovação do órgão ou entidade com circunscrição sobre a via.
+  - é livre, se não houver placa de sinalização a menos de cem metros do local.
+  - condiciona-se à prévia aprovação do Contran.
+  - depende apenas da autorização do dono do imóvel.
+  correta: B
+  base: CTB, arts. 82 e 83
+  explicacao: 'Ao longo da via, precisa de aprovação prévia do órgão com circunscrição. A proibição total vale para
+    a publicidade sobre a sinalização, nos suportes ou junto deles. Dica: O enunciado já excluiu a sinalização,
+    os suportes e o que está junto deles. Isso derruba a alternativa da proibição total.'
+- id: q08
+  enunciado: 'O órgão de trânsito determina a retirada de um painel que prejudica a visibilidade de uma placa de
+    sinalização. O ônus da retirada cabe:'
+  alternativas:
+  - ao Município, em qualquer caso.
+  - ao proprietário do imóvel mais próximo.
+  - a quem o tenha colocado.
+  - ao fundo nacional de segurança e educação de trânsito.
+  - ao órgão que determinou a retirada.
+  correta: C
+  base: CTB, art. 84
+  explicacao: 'Quem criou o problema paga a retirada. Dica: Ônus quer dizer custo. Traduza a palavra e a resposta
+    fica natural.'
+- id: q09
+  enunciado: 'Em um mesmo cruzamento há semáforo com luz verde e placa de parada obrigatória. Sem agente no local,
+    prevalece a indicação:'
+  alternativas:
+  - da placa, por ser sinal permanente.
+  - da placa, por ser sinal de regulamentação.
+  - de nenhum dos dois, valendo a preferência de quem vem pela direita.
+  - do semáforo.
+  - do sinal que estiver mais próximo do condutor.
+  correta: D
+  base: CTB, art. 89, II
+  explicacao: 'Depois do agente vem o semáforo, que prevalece sobre os demais sinais, inclusive a placa. Dica: O
+    enunciado avisou que não há agente. Então comece a lista pelo segundo lugar.'
+- id: q10
+  enunciado: 'Responde pela falta, insuficiência ou incorreta colocação da sinalização:'
+  alternativas:
+  - o Cetran, como órgão normativo estadual.
+  - o Contran, como coordenador do Sistema.
+  - a empresa contratada para a instalação, apenas.
+  - a Polícia Militar do Estado.
+  - o órgão ou entidade de trânsito com circunscrição sobre a via.
+  correta: E
+  base: CTB, art. 90, §§ 1º e 2º
+  explicacao: 'Quem tem a circunscrição implanta a sinalização e responde por ela. O Contran só edita as normas
+    complementares. Dica: Separe quem faz a regra de quem cuida da via. Contran e Cetran fazem regra.'

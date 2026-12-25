@@ -1,0 +1,259 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-anexo1
+origem: pacote
+nome: Definições (CTB, Anexo I)
+assunto: CTB Anexo I - Conceitos e definicoes
+rotulo: CTB
+fonte:
+  nome: CTB, Lei 9.503/1997, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: O CTB traz sua própria lista de definições. A banca copia uma definição e pergunta o nome, com o vizinho
+      mais parecido entre as alternativas.
+- titulo: Ficar parado
+  pontos:
+  - texto: 'Parada: pelo tempo estritamente necessário para embarque ou desembarque de passageiros.'
+  - texto: 'Estacionamento: por tempo superior ao necessário para embarque ou desembarque.'
+  - texto: 'Interrupção de marcha: para atender circunstância momentânea do trânsito.'
+  - texto: 'Operação de carga e descarga: pelo tempo estritamente necessário para carregar ou descarregar.'
+- titulo: Partes da via
+  pontos:
+  - texto: 'Calçada: parte da via, em geral em nível diferente, reservada a pedestres e, quando possível, a mobiliário,
+      sinalização e vegetação.'
+  - texto: 'Passeio: parte da calçada ou da pista, livre de interferências, exclusiva de pedestres e, excepcionalmente,
+      de ciclistas.'
+  - texto: Ciclovia é separada fisicamente do tráfego. Ciclofaixa é parte da pista, delimitada por sinalização.
+  - texto: 'Acostamento: para parada ou estacionamento em emergência e para pedestres e bicicletas, quando não houver
+      local apropriado.'
+  - texto: Passarela é aérea e só de pedestres. Passagem subterrânea serve a pedestres ou veículos.
+- titulo: Tipos de via
+  pontos:
+  - texto: Rodovia é rural pavimentada. Estrada é rural não pavimentada.
+  - texto: 'Trânsito rápido: sem interseção em nível, sem acesso direto aos lotes e sem travessia de pedestres em
+      nível.'
+  - texto: 'Arterial: interseções em nível, em geral com semáforo. Liga as regiões da cidade.'
+  - texto: 'Coletora: coleta e distribui o trânsito das vias rápidas e arteriais. Circula dentro das regiões.'
+  - texto: 'Local: interseções em nível sem semáforo. Só acesso local.'
+- titulo: Movimentos e quem fiscaliza
+  pontos:
+  - texto: 'Ultrapassagem: mesma faixa, sai e retorna à faixa de origem. Passagem: em faixas distintas.'
+  - texto: 'Conversão: movimento em ângulo. Retorno: inversão total do sentido.'
+  - texto: Patrulhamento viário é dos agentes de trânsito. Patrulhamento ostensivo é da PRF. Policiamento ostensivo
+      de trânsito é da PM.
+  - texto: 'Agente de trânsito: servidor civil efetivo de carreira, com atribuições de educação, operação e fiscalização
+      de trânsito e de transporte.'
+  - texto: 'Noite: do pôr ao nascer do sol.'
+- titulo: Veículos que se confundem
+  pontos:
+  - texto: 'Automóvel — O que é: Passageiros, até 8 pessoas, fora o condutor'
+  - texto: 'Caminhonete — O que é: Carga, até 3.500 kg de peso bruto total'
+  - texto: 'Camioneta — O que é: Misto: passageiros e carga no mesmo compartimento'
+  - texto: 'Utilitário — O que é: Misto e versátil, inclusive fora de estrada'
+  - texto: 'Caminhão — O que é: Carga, acima de 3.500 kg de peso bruto total'
+  - texto: 'Micro-ônibus — O que é: Coletivo, até 20 passageiros'
+  - texto: 'Ônibus — O que é: Coletivo, mais de 20 passageiros'
+  - texto: 'Motocicleta — O que é: 2 rodas, condutor em posição montada'
+  - texto: 'Motoneta — O que é: 2 rodas, condutor em posição sentada'
+  - texto: 'Ciclomotor — O que é: 2 ou 3 rodas, até 50 cm³ ou motor elétrico até 4 kW, e no máximo 50 km/h de fabricação'
+  - texto: 'Reboque — O que é: Engatado atrás de um veículo automotor'
+  - texto: 'Semirreboque — O que é: Apoia-se na unidade tratora ou é ligado a ela por articulação'
+  - texto: 'Fonte: [Anexo I] do CTB'
+- titulo: Pesos
+  pontos:
+  - texto: 'Tara — O que é: Peso próprio do veículo, com carroceria, combustível e acessórios'
+  - texto: 'Lotação — O que é: Carga útil máxima, com condutor e passageiros'
+  - texto: 'Peso bruto total — O que é: Tara mais lotação'
+  - texto: 'Capacidade máxima de tração — O que é: Máximo que a unidade de tração consegue puxar'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Caminhonete leva carga, camioneta é mista.
+  - texto: Ciclovia tem barreira física, ciclofaixa tem pintura.
+  - texto: Cruzamento é um tipo de interseção. Interseção inclui também entroncamentos e bifurcações.
+flashcards:
+- id: c01
+  frente: 'Parada ou estacionamento: qual é a diferença?'
+  verso: Parada dura só o necessário para embarque ou desembarque. Passou disso, é estacionamento.
+  base: CTB, Anexo I
+- id: c02
+  frente: 'Ciclovia ou ciclofaixa: qual tem separação física?'
+  verso: A ciclovia. A ciclofaixa é parte da pista, delimitada por sinalização.
+  base: CTB, Anexo I
+- id: c03
+  frente: 'Rodovia e estrada: o que muda?'
+  verso: As duas são rurais. A rodovia é pavimentada, a estrada não.
+  base: CTB, Anexo I
+- id: c04
+  frente: 'Caminhonete e camioneta: o que muda?'
+  verso: Caminhonete leva carga, até 3.500 kg. Camioneta é mista, com passageiros e carga no mesmo compartimento.
+  base: CTB, Anexo I
+- id: c05
+  frente: 'Motocicleta e motoneta: o que muda?'
+  verso: 'A posição do condutor: montada na motocicleta, sentada na motoneta.'
+  base: CTB, Anexo I
+- id: c06
+  frente: Limites do ciclomotor?
+  verso: Até 50 cm³ ou motor elétrico de até 4 kW, com velocidade máxima de fabricação de 50 km/h.
+  base: CTB, Anexo I
+- id: c07
+  frente: 'Ultrapassagem e passagem: o que muda?'
+  verso: Na ultrapassagem o veículo sai da faixa e retorna a ela. Na passagem, os dois estão em faixas distintas.
+  base: CTB, Anexo I
+- id: c08
+  frente: 'Conversão e retorno: o que muda?'
+  verso: Conversão é movimento em ângulo. Retorno é a inversão total do sentido.
+  base: CTB, Anexo I
+- id: c09
+  frente: Peso bruto total é a soma de quê?
+  verso: Tara mais lotação.
+  base: CTB, Anexo I
+- id: c10
+  frente: Quem faz patrulhamento viário? E patrulhamento ostensivo?
+  verso: Viário, os agentes de trânsito. Ostensivo, a Polícia Rodoviária Federal.
+  base: CTB, Anexo I
+- id: c11
+  frente: 'Micro-ônibus e ônibus: qual o limite entre eles?'
+  verso: 20 passageiros. Até 20 é micro-ônibus, acima é ônibus.
+  base: CTB, Anexo I
+- id: c12
+  frente: Qual via urbana não tem interseção nem travessia de pedestres em nível?
+  verso: A via de trânsito rápido.
+  base: CTB, Anexo I
+- id: d01
+  frente: 'Via arterial e via coletora: qual liga as regiões da cidade?'
+  verso: A arterial, entre regiões. A coletora serve ao trânsito dentro das regiões.
+  base: CTB, Anexo I
+questoes:
+- id: q01
+  enunciado: 'Para o CTB, a imobilização de veículo por tempo superior ao necessário para embarque ou desembarque
+    de passageiros é:'
+  alternativas:
+  - estacionamento.
+  - parada.
+  - interrupção de marcha.
+  - operação de carga e descarga.
+  - retenção.
+  correta: A
+  base: CTB, Anexo I
+  explicacao: 'Passou do tempo de embarque ou desembarque, virou estacionamento, mesmo com o condutor dentro do
+    veículo. Dica: A diferença está no tempo, não em desligar o motor ou sair do carro.'
+- id: q02
+  enunciado: 'A pista própria destinada à circulação de ciclos, separada fisicamente do tráfego comum, é chamada
+    pelo CTB de:'
+  alternativas:
+  - ciclofaixa.
+  - ciclovia.
+  - acostamento.
+  - passeio.
+  - refúgio.
+  correta: B
+  base: CTB, Anexo I
+  explicacao: 'A separação física define a ciclovia. A ciclofaixa é parte da pista de rolamento, delimitada por
+    sinalização. Dica: Procure as palavras "separada fisicamente". Elas só aparecem na ciclovia.'
+- id: q03
+  enunciado: 'O veículo misto destinado ao transporte de passageiros e carga no mesmo compartimento é definido no
+    CTB como:'
+  alternativas:
+  - caminhonete.
+  - automóvel.
+  - camioneta.
+  - utilitário.
+  - micro-ônibus.
+  correta: C
+  base: CTB, Anexo I
+  explicacao: 'Camioneta é a mista, com tudo no mesmo compartimento. Caminhonete é de carga. Utilitário também é
+    misto, mas a marca dele é a versatilidade de uso. Dica: "No mesmo compartimento" é a assinatura da camioneta.'
+- id: q04
+  enunciado: 'De acordo com o Anexo I do CTB, a via rural não pavimentada denomina-se:'
+  alternativas:
+  - rodovia.
+  - via coletora.
+  - via local.
+  - estrada.
+  - logradouro público.
+  correta: D
+  base: CTB, Anexo I
+  explicacao: 'Via rural só tem dois tipos: rodovia, pavimentada, e estrada, não pavimentada. Dica: O enunciado
+    diz rural. Coletora e local são urbanas e já caem fora.'
+- id: q05
+  enunciado: 'Veículo de duas rodas com motor de propulsão elétrica só será considerado ciclomotor se a velocidade
+    máxima de fabricação não exceder a 50 km/h e a potência máxima for de até:'
+  alternativas:
+  - 0,5 kW.
+  - 1 kW.
+  - 2 kW.
+  - 3 kW.
+  - 4 kW.
+  correta: E
+  base: CTB, Anexo I, redação da Lei 14.071/2020
+  explicacao: 'São dois limites para o elétrico: 4 kW e 50 km/h. No motor a combustão, o limite é de 50 cm³. Dica:
+    O número 50 vale para a cilindrada e para a velocidade. O 4 é o do motor elétrico.'
+- id: q06
+  enunciado: 'O veículo automotor de duas rodas, dirigido por condutor em posição sentada, é a:'
+  alternativas:
+  - motoneta.
+  - bicicleta elétrica.
+  - motocicleta.
+  - charrete.
+  - carroça.
+  correta: A
+  base: CTB, Anexo I
+  explicacao: 'Posição sentada define a motoneta. Na motocicleta, o condutor vai em posição montada. Dica: Pense
+    no modelo de cada uma: na scooter você senta, na moto você monta.'
+- id: q07
+  enunciado: 'O movimento de passar à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade
+    e na mesma faixa de tráfego, necessitando sair e retornar à faixa de origem, é:'
+  alternativas:
+  - passagem por outro veículo.
+  - ultrapassagem.
+  - conversão.
+  - retorno.
+  - transposição de faixas.
+  correta: B
+  base: CTB, Anexo I
+  explicacao: 'Sair e retornar à faixa de origem caracteriza a ultrapassagem. Na passagem, os veículos já estão
+    em faixas distintas. Dica: A palavra "retornar" no enunciado é isca para "retorno", que é inverter o sentido.'
+- id: q08
+  enunciado: 'Segundo o Anexo I do CTB, o patrulhamento viário é função exercida:'
+  alternativas:
+  - pelas Polícias Militares dos Estados e do Distrito Federal.
+  - pela Polícia Rodoviária Federal, nas rodovias e estradas federais.
+  - pelos agentes de trânsito dos órgãos executivos de trânsito e rodoviário.
+  - pelas Polícias Civis, no âmbito de cada Estado.
+  - pelos Corpos de Bombeiros Militares, em serviço de urgência.
+  correta: C
+  base: CTB, Anexo I
+  explicacao: 'Patrulhamento viário é dos agentes de trânsito. O patrulhamento ostensivo é da PRF, e o policiamento
+    ostensivo de trânsito é da PM. Dica: Esta é a definição do seu cargo. Guarde os três nomes juntos, um para cada
+    carreira.'
+- id: q09
+  enunciado: 'O CTB define micro-ônibus como o veículo automotor de transporte coletivo com capacidade para até:'
+  alternativas:
+  - 8 passageiros.
+  - 10 passageiros.
+  - 15 passageiros.
+  - 20 passageiros.
+  - 30 passageiros.
+  correta: D
+  base: CTB, Anexo I
+  explicacao: 'Até 20 passageiros é micro-ônibus. Mais de 20 é ônibus. Até 8, fora o condutor, é o limite do automóvel.
+    Dica: O 8 está na lista porque pertence ao automóvel. Confira a que veículo cada número pertence.'
+- id: q10
+  enunciado: 'A via caracterizada por interseções em nível, geralmente controlada por semáforo, com acessibilidade
+    aos lotes lindeiros e às vias secundárias e locais, possibilitando o trânsito entre as regiões da cidade, é
+    a:'
+  alternativas:
+  - via de trânsito rápido.
+  - via rural.
+  - via coletora.
+  - via local.
+  - via arterial.
+  correta: E
+  base: CTB, Anexo I
+  explicacao: 'Semáforo e ligação entre as regiões apontam para a arterial. A coletora circula dentro das regiões.
+    A local não tem semáforo. Dica: "Entre as regiões" é arterial. "Dentro das regiões" é coletora.'

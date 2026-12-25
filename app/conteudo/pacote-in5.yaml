@@ -1,0 +1,296 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-in5
+origem: pacote
+nome: Internet, e-mail, nuvem e videoconferência
+assunto: Redes de computadores, Internet e Intranet
+tambem:
+- Navegadores, correio eletronico e mensageria
+- 'Computacao em nuvem: IaaS, PaaS e SaaS'
+rotulo: Informática
+fonte:
+  nome: MDN, como a internet funciona; Google Chrome, atalhos; Google Chrome, navegação anônima e mais 19
+  url: https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work
+  conferido_em: '2026-12-24'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'Estude por casos: quem vê o e-mail, o que a janela anônima esconde e o que o HTTPS garante. Desconfie
+      da alternativa que promete demais.'
+- titulo: Internet, web e intranet
+  pontos:
+  - texto: 'Internet é a infraestrutura: a rede que liga computadores do mundo todo. Web é um serviço que roda sobre
+      ela, formado pelos sites.'
+  - texto: E-mail também usa a internet, mas não é a web.
+  - texto: Intranet é a rede privada de uma organização. Extranet abre parte dessa rede para parceiros e clientes.
+- titulo: Navegadores
+  pontos:
+  - texto: Cookies guardam dados do site no computador, como preferências e login. Cache guarda imagens e partes
+      das páginas para abrir mais rápido.
+  - texto: 'A navegação privativa não guarda histórico nem cookies depois que a sessão termina. O nome muda: anônima
+      no Chrome, InPrivate no Edge e privativa no Firefox.'
+  - texto: 'Ela não torna ninguém invisível: o site, o provedor e o empregador ainda podem ver o acesso. O arquivo
+      baixado continua no computador.'
+  - texto: HTTPS protege os dados no caminho entre o navegador e o site. Não prova que o site é honesto. Confira
+      o endereço.
+- titulo: Busca no Google
+  pontos:
+  - texto: 'Aspas buscam a frase exata. O hífen antes da palavra a exclui. site: limita a um site ou domínio. filetype:
+      limita ao tipo de arquivo.'
+  - texto: 'Não deixe espaço entre o operador e o termo: site:gov.br, filetype:pdf.'
+- titulo: E-mail
+  pontos:
+  - texto: 'Para é o destinatário principal. Cc é a cópia que todos veem. Cco é a cópia oculta: os outros não sabem
+      que a pessoa recebeu.'
+  - texto: Responder vai só para o remetente. Responder a todos inclui quem está em Para e Cc. Encaminhar manda
+      para novos destinatários.
+  - texto: No Outlook, encaminhar leva os anexos originais. Responder não leva.
+  - texto: Spam é mensagem não solicitada, em geral enviada a muita gente. Vale olhar a pasta de spam, porque mensagem
+      boa pode cair lá por engano.
+- titulo: Nuvem e trabalho em equipe
+  pontos:
+  - texto: Computação em nuvem é usar, pela rede e sob demanda, recursos de um provedor, como servidores, armazenamento
+      e programas.
+  - texto: No Google Drive, o Leitor só vê, o Comentador vê e comenta e o Editor altera e, em regra, compartilha.
+  - texto: Restrito abre só para quem recebeu acesso. Qualquer pessoa com o link abre para quem tiver o endereço.
+  - texto: Meet e Teams deixam apresentar a tela inteira ou só uma janela. Mostrar só a janela evita expor outros
+      dados. No Zoom, a sala de espera segura o participante até ser admitido.
+  - texto: Ao compartilhar a agenda, "ver apenas disponível/ocupado" mostra o horário sem revelar o assunto.
+- titulo: Quem vê quem no e-mail
+  pontos:
+  - texto: 'Para — Recebe a mensagem?: Sim; Os outros destinatários veem?: Sim'
+  - texto: 'Cc — Recebe a mensagem?: Sim; Os outros destinatários veem?: Sim'
+  - texto: 'Cco — Recebe a mensagem?: Sim; Os outros destinatários veem?: Não'
+  - texto: Quem está em Cco vê os endereços de Para e Cc, mas não vê os outros de Cco.
+- titulo: Atalhos iguais no Chrome e no Firefox
+  pontos:
+  - texto: 'Ctrl+T — O que faz: Abre uma guia nova'
+  - texto: 'Ctrl+Shift+T — O que faz: Reabre a última guia fechada'
+  - texto: 'Ctrl+H — O que faz: Mostra o histórico'
+  - texto: 'Ctrl+J — O que faz: Mostra os downloads'
+  - texto: 'Ctrl+D — O que faz: Salva a página nos favoritos'
+  - texto: 'Ctrl+F — O que faz: Localiza texto na página'
+  - texto: 'Ctrl+Shift+R — O que faz: Recarrega sem usar o cache'
+  - texto: 'A janela privativa muda: Ctrl+Shift+N no Chrome e no Edge, Ctrl+Shift+P no Firefox.'
+- titulo: Modelos de serviço em nuvem
+  pontos:
+  - texto: 'SaaS — O que se usa: Programa pronto, em geral pelo navegador; Quem cuida da infraestrutura: Provedor'
+  - texto: 'PaaS — O que se usa: Plataforma para publicar programas próprios; Quem cuida da infraestrutura: Provedor'
+  - texto: 'IaaS — O que se usa: Processamento, armazenamento e rede; Quem cuida da infraestrutura: Provedor cuida
+      da base. O cliente cuida do sistema e dos programas'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Internet e web. A internet é a rede. A web é um dos serviços dela.
+  - texto: Cc e Cco. O o final de Cco vem de oculta. Só o Cco esconde o destinatário.
+  - texto: Cookie e cache. Cookie lembra você. Cache lembra a página.
+  - texto: Conexão segura e site confiável. Site falso também pode usar HTTPS.
+  - texto: Comentador e Editor. O Comentador sugere em comentário, mas não altera o texto.
+  - texto: Ctrl+Shift+N e Ctrl+Shift+P. O primeiro é do Chrome e do Edge. O segundo é do Firefox.
+flashcards:
+- id: c01
+  frente: Qual a diferença entre internet e web?
+  verso: A internet é a rede. A web é o serviço de sites que roda nela.
+  base: E-mail usa a internet, mas não é a web.
+- id: c02
+  frente: O que é intranet?
+  verso: Rede privada, restrita aos membros de uma organização.
+  base: Extranet abre parte dela para parceiros.
+- id: c03
+  frente: O que é cookie?
+  verso: Dado que o site grava no computador, como preferências e login.
+  base: Apagar cookies pode desfazer o login.
+- id: c04
+  frente: O que é cache do navegador?
+  verso: Cópia temporária de imagens e partes de páginas para abrir mais rápido.
+  base: Limpar resolve página desatualizada.
+- id: c05
+  frente: Qual atalho abre a janela anônima do Chrome?
+  verso: Ctrl+Shift+N
+  base: No Firefox é Ctrl+Shift+P.
+- id: c06
+  frente: A navegação anônima esconde o acesso do empregador?
+  verso: Não. Só deixa de guardar dados no computador.
+  base: Rede e sites ainda veem o acesso.
+- id: c07
+  frente: O que o HTTPS garante?
+  verso: Que a troca de dados com o site é protegida no caminho.
+  base: Não garante que o site seja honesto.
+- id: c08
+  frente: Como buscar uma frase exata no Google?
+  verso: Colocando a frase entre aspas.
+  base: '"agente de trânsito"'
+- id: c09
+  frente: Como buscar só arquivos PDF?
+  verso: filetype:pdf
+  base: Sem espaço depois dos dois-pontos.
+- id: c10
+  frente: Como excluir uma palavra da busca?
+  verso: Hífen colado antes da palavra.
+  base: edital -retificação
+- id: c11
+  frente: Quem vê o endereço colocado em Cco?
+  verso: Só quem enviou. Os outros destinatários não veem.
+  base: Cco = cópia oculta.
+- id: c12
+  frente: Responder a todos inclui quem?
+  verso: O remetente e quem está em Para e Cc.
+  base: Quem está em Cco fica fora.
+- id: c13
+  frente: No Drive, qual papel vê e comenta, mas não altera?
+  verso: Comentador.
+  base: Leitor só vê. Editor altera.
+- id: c14
+  frente: O que é SaaS?
+  verso: Uso de programa pronto do provedor pela rede.
+  base: 'Exemplo de situação: e-mail aberto no navegador.'
+- id: c15
+  frente: Excluir no OneDrive um arquivo somente online apaga de onde?
+  verso: De todos os dispositivos e da web. Dá para restaurar pela lixeira do OneDrive dentro do prazo.
+  base: Para só liberar espaço, use Liberar espaço.
+- id: d01
+  frente: 'POP ou IMAP: qual mantém as mensagens no servidor e sincroniza os aparelhos?'
+  verso: O IMAP. O POP baixa as mensagens para um computador.
+  base: Suporte Microsoft, IMAP e POP
+- id: d02
+  frente: IaaS, PaaS e SaaS são modelos de serviço ou de implantação da nuvem?
+  verso: De serviço. Implantação é pública, privada, comunitária ou híbrida.
+  base: NIST SP 800-145
+- id: d03
+  frente: Portas padrão do HTTP e do HTTPS?
+  verso: HTTP usa a 80. HTTPS usa a 443, com criptografia TLS.
+  base: RFC 9110
+questoes:
+- id: q01
+  enunciado: 'Uma servidora enviará um aviso a 40 cidadãos que não se conhecem, e nenhum deles deve ver o endereço
+    dos demais. Os endereços dos cidadãos devem ser colocados no campo:'
+  alternativas:
+  - Cco.
+  - Cc.
+  - Para.
+  - Assunto.
+  - Responder a todos.
+  correta: A
+  base: Cco = cópia oculta
+  explicacao: 'Quem está em Cco recebe a mensagem sem que os outros vejam. Em Para e em Cc, todos os endereços aparecem
+    para todo mundo. Dica: Destinatários que não se conhecem pedem cópia oculta.'
+- id: q02
+  enunciado: 'No Outlook, um chefe recebeu um e-mail com um anexo e quer mandar a mensagem, com o arquivo original,
+    a um colega que não estava na conversa. A ação mais direta é:'
+  alternativas:
+  - Responder.
+  - Encaminhar.
+  - Arquivar.
+  - Marcar como lixo eletrônico.
+  - Responder a todos.
+  correta: B
+  base: Encaminhar inclui anexos. Responder não inclui.
+  explicacao: 'Encaminhar permite escolher novos destinatários e leva os anexos. Responder volta para o remetente
+    e não leva o arquivo. Dica: Pessoa nova na conversa e anexo junto: encaminhar.'
+- id: q03
+  enunciado: 'No computador do trabalho, um funcionário usou a janela anônima do navegador para visitar alguns sites
+    e depois a fechou. Sobre essa situação, é correto afirmar que:'
+  alternativas:
+  - os sites visitados não puderam registrar o acesso.
+  - os arquivos baixados foram apagados automaticamente.
+  - a rede da empresa ainda pode ter registrado o acesso.
+  - o computador ficou protegido contra vírus durante o uso.
+  - o histórico ficou salvo, mas os cookies foram apagados.
+  correta: C
+  base: 'Navegação privativa: privacidade no dispositivo, não anonimato na rede.'
+  explicacao: 'A janela anônima só evita guardar dados no computador. A rede, o provedor e os sites ainda podem
+    ver o acesso, e os downloads continuam lá. Dica: Descarte a alternativa que promete invisibilidade ou proteção
+    contra vírus.'
+- id: q04
+  enunciado: 'Um cidadão recebeu um link para um site que imita o de um banco. O endereço começa com https, mas
+    o nome do banco está escrito com uma letra trocada. É correto concluir que:'
+  alternativas:
+  - sites falsos não conseguem usar https.
+  - o https comprova que o site pertence ao banco.
+  - o https impede que o site peça senhas.
+  - a conexão pode ser protegida e, mesmo assim, o site ser falso.
+  - o https indica que o site foi verificado contra vírus.
+  correta: D
+  base: HTTPS trata da conexão, não da honestidade do site.
+  explicacao: 'O HTTPS protege os dados no caminho. Quem recebe esses dados pode ser um golpista. Por isso é preciso
+    conferir o endereço. Dica: Separe duas perguntas: o caminho é protegido? O destino é quem diz ser?'
+- id: q05
+  enunciado: 'Um candidato quer achar no Google arquivos PDF com a frase exata guarda municipal, somente em sites
+    terminados em gov.br. A pesquisa mais adequada é:'
+  alternativas:
+  - guarda municipal pdf gov.br
+  - '"guarda municipal" -pdf -gov.br'
+  - guarda -municipal site:pdf filetype:gov.br
+  - filetype:guarda site:municipal pdf
+  - '"guarda municipal" filetype:pdf site:gov.br'
+  correta: E
+  base: '"frase"; filetype:tipo; site:domínio; -palavra'
+  explicacao: 'As aspas pedem a frase exata, filetype: limita o tipo e site: limita o domínio. O hífen faria o contrário:
+    excluiria os termos. Dica: Traduza cada pedido do enunciado em um operador e confira um a um.'
+- id: q06
+  enunciado: Sobre internet, World Wide Web e intranet, assinale a alternativa correta.
+  alternativas:
+  - A web é um serviço que funciona sobre a internet.
+  - Internet e World Wide Web são dois nomes para a mesma coisa.
+  - A intranet é a parte pública da internet.
+  - O e-mail só existe dentro da World Wide Web.
+  - A intranet não pode usar os protocolos da internet.
+  correta: A
+  base: Internet = rede. Web = serviço. Intranet = rede privada.
+  explicacao: 'A internet é a infraestrutura, e a web é um dos serviços que a usam, como o e-mail. A intranet é
+    privada, mas usa os mesmos protocolos. Dica: "Mesma coisa" e "só existe" são sinais de generalização errada.'
+- id: q07
+  enunciado: 'No Google Drive, um coordenador quer que a equipe leia um regulamento e registre observações, sem
+    poder alterar o texto. A permissão adequada é:'
+  alternativas:
+  - Editor.
+  - Comentador.
+  - Proprietário.
+  - Qualquer pessoa com o link.
+  - Leitor.
+  correta: B
+  base: 'Leitor: vê. Comentador: vê e comenta. Editor: altera.'
+  explicacao: 'O Comentador lê e comenta. O Leitor só lê, e o Editor já pode alterar. "Qualquer pessoa com o link"
+    diz quem abre, não o que a pessoa pode fazer. Dica: Escolha sempre a menor permissão que resolve o pedido.'
+- id: q08
+  enunciado: 'Uma página foi atualizada, mas o navegador continua mostrando a versão antiga das imagens. O usuário
+    quer resolver isso sem perder os logins salvos nos sites. Ele deve limpar apenas:'
+  alternativas:
+  - os cookies.
+  - os favoritos.
+  - o cache.
+  - a lista de downloads.
+  - as senhas salvas.
+  correta: C
+  base: 'Cache: arquivos da página. Cookies: dados do usuário no site.'
+  explicacao: 'O cache guarda cópias de imagens e partes das páginas, e pode mostrar conteúdo antigo. Os cookies
+    guardam o login, e apagá-los obrigaria a entrar de novo. Dica: Imagem velha é cache. Login perdido é cookie.'
+- id: q09
+  enunciado: 'Um órgão usa um serviço de e-mail pronto, aberto no navegador, sem instalar programa nem cuidar de
+    servidores. Na computação em nuvem, esse modelo de serviço é chamado de:'
+  alternativas:
+  - nuvem privada.
+  - infraestrutura como serviço (IaaS).
+  - plataforma como serviço (PaaS).
+  - software como serviço (SaaS).
+  - intranet.
+  correta: D
+  base: 'NIST SP 800-145: SaaS, PaaS e IaaS'
+  explicacao: 'No SaaS, o usuário usa o programa pronto do provedor. No IaaS ele recebe processamento e armazenamento,
+    e no PaaS publica programas próprios. Nuvem privada é tipo de implantação, não de serviço. Dica: Programa pronto
+    é software. O nome do modelo já diz o que se recebe.'
+- id: q10
+  enunciado: 'No Explorador de Arquivos, um arquivo sincronizado com o OneDrive aparece como somente online. O usuário
+    pressiona Delete sobre ele. O efeito é:'
+  alternativas:
+  - remover só o atalho, mantendo o arquivo no OneDrive.
+  - baixar o arquivo e movê-lo para a pasta Documentos.
+  - apagar o arquivo apenas daquele computador.
+  - bloquear o acesso das outras pessoas ao arquivo.
+  - excluir o arquivo do OneDrive em todos os dispositivos.
+  correta: E
+  base: Exclusão sincroniza. Restauração pela lixeira do OneDrive na web, dentro do prazo.
+  explicacao: 'Pasta sincronizada é a mesma pasta em todo lugar: excluir em um ponto exclui nos outros. Para só
+    economizar espaço no computador, o comando é Liberar espaço. Dica: Sincronizar não é fazer cópia de segurança.
+    O que se apaga também sincroniza.'
