@@ -1,0 +1,190 @@
+/* Telas de acompanhamento: Desempenho, Cobertura, Apostas, Cronograma,
+   Concursos, Planos, Simulados, Mapa e Materiais. Aqui o numero manda, entao
+   nao ha cenario: so a cor, o icone da materia e a letra grande. Carregada
+   depois de telas-dia.css, com as mesmas regras (tests/test_telas.py). */
+
+/* ------------------------------------------------------- pecas comuns */
+.qt { flex: none; font-size: 22px; font-weight: 900; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.qt small { font-size: 14px; font-weight: 700; }
+.qt.direita small { display: block; }
+.qt.fraco { font-size: 15px; font-weight: 700; }
+.trilho.ok { color: var(--certo); }
+.trilho.nao { color: var(--errado); }
+.trilho.quase { color: var(--aviso); }
+.numerao { display: flex; align-items: flex-end; gap: 14px; margin-top: 14px; }
+.numerao b { font-size: 60px; font-weight: 900; line-height: .86; letter-spacing: -.04em; white-space: nowrap; }
+.numerao b.menor { font-size: 44px; }
+.numerao span { font-size: 16px; font-weight: 700; line-height: 1.3; }
+.alto-ficha { display: flex; align-items: center; gap: 14px; }
+.alto-ficha img { width: 52px; height: 52px; object-fit: contain; flex: none; }
+.bloco h3 { font-size: 19px; }
+.bloco .perdas li, .bloco .providencias li, .bloco .passos-lista li, .bloco .prazos li { margin-top: 0; padding-left: 0; }
+.bloco .perdas li::before, .bloco .providencias li::before, .bloco .passos-lista li::before, li.bloco::before { content: none; }
+.perdas li:last-child { border-bottom: 0; }
+.perdas .cresce > .fraco { display: block; margin-top: 2px; }
+.perdas .cresce > .selos { margin-top: 6px; }
+.posto { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding-top: 2px; border-radius: 50%; flex: none; background: var(--caixa2); font-size: 16px; font-weight: 900; line-height: 1; }
+.bloco .posto { background: var(--caixa); }
+.medidas.miudas { gap: 0; }
+.medidas.miudas li { padding: 9px 0; border-top: 1px solid var(--linha); font-size: 16px; }
+.medidas.miudas li:first-child { border-top: 0; }
+.medidas.miudas .num.ok { color: var(--certo); }
+.medidas.miudas .num.quase { color: var(--aviso); }
+.aviso-ritmo { margin-top: 18px; padding-bottom: 14px; }
+.aviso-ritmo p + p, .minima { margin-top: 8px; }
+.minima { padding-bottom: 14px; }
+.leitura p { margin-top: 6px; line-height: 1.5; }
+.resto > summary .fraco { display: block; font-weight: 500; }
+.resto > summary b { font-size: 19px; font-weight: 900; }
+.selo2 { display: inline-block; }
+.selo2 .ico { display: inline-block; vertical-align: -3px; }
+.chave span { white-space: nowrap; }
+.sub-grupo { margin-top: 20px; font-size: 18px; }
+.quadro { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 15px; line-height: 1.3; }
+.quadro th, .quadro td { padding: 11px 0 9px 8px; border-top: 1px solid var(--linha); text-align: right; vertical-align: top; }
+.quadro th:first-child { padding-left: 0; text-align: left; }
+.quadro thead th { border-top: 0; color: var(--tinta2); font-size: 14px; font-weight: 600; }
+.quadro tbody th { font-weight: 700; }
+.quadro td { font-variant-numeric: tabular-nums; }
+.quadro small { display: block; color: var(--tinta2); font-size: 14px; }
+.quadro .total > * { font-weight: 900; }
+
+/* -------------------------------------------------------- Desempenho */
+.topo-app.no-amarelo { color: #12303a; }
+.painel .centro { padding-bottom: 34px; }
+:root { --g-1: #7db4f5; --g-2: #5fdc9d; --g-3: #ffd566; --g-4: #cfa8ff; }
+html[data-tema="claro"] { --g-1: #1f5fb8; --g-2: #0c7a45; --g-3: #d08700; --g-4: #7a3fc4; }
+.fichas { margin-top: 8px; }
+.ficha-materia { border-bottom: 1px solid var(--linha); }
+.ficha-materia > summary { display: flex; align-items: center; gap: 14px; min-height: 76px; padding: 12px 0; cursor: pointer; list-style: none; }
+.ficha-materia > summary::-webkit-details-marker { display: none; }
+.ficha-materia summary img { width: 50px; height: 50px; object-fit: contain; flex: none; }
+.ficha-materia summary b { display: block; font-weight: 800; line-height: 1.25; }
+.ficha-materia summary .qt { min-width: 58px; text-align: right; }
+.ficha-materia .linhas { padding: 0 0 12px 64px; }
+.com-traco { position: relative; overflow: visible; }
+.com-traco em { position: absolute; top: -5px; width: 4px; height: 20px; margin-left: -2px; border-radius: 2px; background: var(--tinta); }
+.feito-sim { display: block; padding: 14px 0; border-bottom: 1px solid var(--linha); line-height: 1.4; text-decoration: none; }
+.linha-sim { display: block; margin-top: 4px; }
+.materias-sim { display: flex; flex-wrap: wrap; gap: 2px 14px; margin-top: 4px; font-size: 15px; font-weight: 700; }
+.materias-sim .fraco { font-weight: 500; }
+.grafico { position: relative; height: 230px; margin-top: 12px; }
+
+/* --------------------------------------------------------- Cobertura */
+.quadrinhos { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 14px; }
+.quadrinhos i, .chave i { background: var(--linha); }
+.quadrinhos i { width: 20px; height: 20px; border-radius: 6px; }
+.quadrinhos .s-completo, .chave .s-completo { background: var(--certo); }
+.quadrinhos .s-teoria, .chave .s-teoria { background: var(--g-1); }
+.quadrinhos .s-andamento, .chave .s-andamento { background: var(--g-3); }
+
+/* -------------------------------------------------------- Cronograma */
+.prazo-atencao { background: var(--aviso-leve); }
+.prazo-atencao h3 { color: var(--aviso); }
+.chave .s-critico { background: var(--errado); }
+.chave .s-atencao { background: var(--aviso); }
+.linha-tempo { margin: 14px 0 0 9px; border-left: 4px solid var(--linha); }
+.linha-tempo li { position: relative; padding: 0 0 22px 24px; line-height: 1.38; }
+.linha-tempo li::before { content: ""; position: absolute; left: -13px; top: 1px; width: 22px; height: 22px; border: 4px solid var(--fundo); border-radius: 50%; background: var(--tinta2); }
+.linha-tempo .t-critico::before { background: var(--errado); }
+.linha-tempo .t-atencao::before { background: var(--aviso); }
+.linha-tempo .data-proxima::before { background: var(--amarelo); }
+.linha-tempo h3 { margin: 3px 0; font-size: 18px; font-weight: 800; line-height: 1.25; letter-spacing: 0; }
+.linha-tempo .data-passada h3 { color: var(--tinta2); text-decoration: line-through; }
+.providencias { margin-top: 10px; }
+.providencias li { display: flex; align-items: flex-start; gap: 8px; padding: 6px 0; border-top: 1px solid var(--linha); }
+.providencias button { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; margin-left: -8px; flex: none; }
+.providencias button span { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; border: 3px solid var(--tinta2); border-radius: 9px; }
+.providencias .feito button span { border-color: var(--certo-campo); background: var(--certo-campo); color: #fff; }
+.providencias .ico { width: 20px; height: 20px; stroke-width: 3.6; }
+.providencias .cresce { padding: 11px 0 6px; line-height: 1.32; }
+.providencias .nome { font-weight: 700; }
+.providencias .feito .nome { color: var(--tinta2); text-decoration: line-through; }
+.providencias .selo2 { margin: 4px 0; }
+
+/* --------------------------------------------------------- Concursos */
+.prova-card { margin-top: 16px; border-radius: 26px; background: var(--caixa2); overflow: hidden; }
+.prova-card header { padding: 18px 18px 16px; background: var(--campo); color: var(--campo-tinta); }
+.prova-card .quem { display: flex; align-items: center; gap: 14px; }
+.prova-card header img { width: 80px; height: 80px; object-fit: contain; flex: none; }
+.prova-card h2 { font-size: 23px; line-height: 1.12; }
+.prova-card .quem p { margin-top: 5px; font-size: 15px; font-weight: 600; line-height: 1.3; }
+.contagem-prova { margin-top: 12px; font-weight: 700; line-height: 1.3; }
+.contagem-prova b { font-size: 64px; font-weight: 900; line-height: .95; letter-spacing: -.04em; }
+.contagem-prova b.menor { font-size: 34px; }
+.contagem-prova .quando { display: block; }
+.prova-card .dentro { padding: 16px 18px; }
+.prova-card .linhas { margin-top: 6px; }
+.prova-card .linhas > li > span:first-child { flex: none; }
+.prazos { margin-top: 6px; }
+.prazos li { display: flex; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--linha); line-height: 1.32; }
+.prazos b { font-weight: 800; }
+.folhinha { width: 58px; height: 62px; padding-top: 9px; border-radius: 16px; flex: none; background: var(--caixa2); font-size: 14px; font-weight: 700; line-height: 1.2; text-align: center; }
+.folhinha b { display: block; font-size: 25px; font-weight: 900; line-height: 1; }
+.letras { display: inline-flex; gap: 8px; flex: none; }
+.cor { width: 20px; height: 20px; border-radius: 6px; flex: none; }
+.fatias .g-1, .cor.g-1 { background: var(--g-2); }
+.fatias .g-2, .cor.g-2 { background: var(--g-1); }
+.fatias .g-3, .cor.g-3 { background: var(--g-4); }
+
+/* ------------------------------------------- Planos, Simulados, Materiais */
+.plano.ativo { border: 2px solid var(--amarelo); }
+.plano .fraco { margin-top: 4px; }
+fieldset { min-width: 0; border: 0; }
+fieldset.bloco { padding-top: 18px; }
+fieldset legend { float: left; width: 100%; padding: 0; font-size: 21px; font-weight: 900; line-height: 1.15; }
+fieldset legend + * { clear: both; }
+.dias-min { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding-top: 12px; }
+.dias-min .cx { text-align: center; }
+.dias-min input { padding: 8px 4px; text-align: center; }
+.escolha { display: flex; align-items: flex-start; gap: 12px; padding: 14px 0 12px; border-top: 1px solid var(--linha); cursor: pointer; }
+legend + .escolha, .bloco > .escolha:only-child { border-top: 0; }
+.escolha input { width: 24px; height: 24px; margin: 1px 0 0; flex: none; accent-color: var(--amarelo); }
+.escolha b { display: block; font-weight: 800; line-height: 1.3; }
+.escolha small { display: block; margin-top: 3px; color: var(--tinta2); font-size: 15px; line-height: 1.4; }
+
+.assunto-linha { grid-template-columns: minmax(0, 1fr); }
+.bloco.formulario { padding: 18px; }
+.formulario.tres-campos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tres-campos > .inteiro { grid-column: span 3; }
+.tres-campos .dois { grid-column: span 2; }
+.linha-disc { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 10px; padding-top: 12px; border-top: 1px solid var(--linha); }
+.disc-nome { grid-column: span 2; margin-bottom: 6px; font-size: 16px; font-weight: 800; }
+.materia .dentro { padding: 4px 16px 12px; }
+.assunto-linha { display: grid; gap: 10px; padding: 16px 0; border-top: 1px solid var(--linha); }
+.assunto-linha:first-child { border-top: 0; }
+.assunto-linha .nome { font-weight: 800; line-height: 1.3; }
+
+/* -------------------------------------------------------------- Mapa */
+.troca h3 { display: flex; align-items: center; gap: 12px; }
+.troca .alternativas { margin-top: 14px; }
+.troca-errada, .troca-certa { font-weight: 900; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.troca-errada { color: var(--errado); }
+.troca-certa { color: var(--certo); }
+.passos-lista li { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; }
+.passos-lista .cresce { padding-top: 6px; line-height: 1.42; }
+
+/* -------------------------------------------------------- tamanhos */
+@media (max-width: 374px) {
+  .numerao b { font-size: 50px; }
+  .prova-card header img { width: 66px; height: 66px; }
+  .ficha-materia .linhas { padding-left: 0; }
+}
+@media (min-width: 640px) {
+  .dias-min { grid-template-columns: repeat(7, 1fr); }
+  .criar .formulario { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .criar .formulario > .inteiro { grid-column: span 2; }
+  .linha-disc { grid-template-columns: minmax(0, 1fr) 120px 120px; align-items: end; }
+  .disc-nome { grid-column: auto; align-self: center; margin-bottom: 0; }
+  .assunto-linha { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; align-items: end; }
+  .assunto-linha .nome { grid-column: span 3; }
+}
+@media (min-width: 960px) {
+  .painel .fichas, .fichas { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; align-items: start; }
+}
+
+/* ------------------------------------------------------------ movimento */
+@media (prefers-reduced-motion: no-preference) {
+  .providencias button:active span { transform: scale(.88); }
+  .providencias button span { transition: transform .15s ease-out; }
+}

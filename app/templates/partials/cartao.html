@@ -1,77 +1,51 @@
-{# O flashcard da vez. Trocado inteiro por HTMX a cada resposta; sem HTMX, o
-   formulario envia normalmente e a pagina recarrega com o proximo cartao.
-   A resposta abre com <details> nativo: funciona mesmo se o CDN cair. #}
-{% from "partials/icones.html" import icone %}
-{% from "partials/ouvir.html" import botao_ouvir %}
+{# O flashcard da vez: a carta (pergunta na frente, resposta atras) e a folha
+   com o botao. Quem vira a carta e uma caixa de marcar, so com CSS; o envio e
+   um formulario comum, que o quiz.js troca sem recarregar a pagina. #}
+{% from "partials/quiz.html" import ico, figura, ouvir %}
+{% import "partials/vigencia.html" as vig with context %}
 <div id="cartao-da-vez">
-  {% if cartao %}
-  <p class="mb-2 text-xs text-slate-400">
-    {{ faltam }} {{ 'cartão' if faltam == 1 else 'cartões' }} nesta rodada
-  </p>
-  <article class="overflow-hidden rounded-2xl border border-slate-800 bg-slate-900/60">
-    <div class="p-5">
-      <div class="flex items-center justify-between gap-2">
-        <p class="text-[11px] font-bold uppercase tracking-widest text-slate-500">Pergunta</p>
-        {{ botao_ouvir('#cartao-frente') }}
+  <input type="checkbox" id="virar" class="so-voz" autocomplete="off" aria-label="Virar o cartão e mostrar a resposta">
+  <div class="centro">
+    <h1 class="so-voz">Flashcards: {{ assunto|pt }}</h1>
+  </div>
+  <div class="mesa centro">
+    <div class="carta-monte{{ ' tem-mais' if faltam > 1 }}{{ ' tem-varias' if faltam > 2 }}">
+      <div class="carta">
+        <article class="face frente">
+          <div class="vista" style="--dia: url('{{ cenas(tema.chave ~ '-dia') }}'); --noite: url('{{ cenas(tema.chave ~ '-noite') }}')">{{ ouvir('#cartao-frente') }}</div>
+          <label for="virar">
+            <span id="cartao-frente" class="pergunta{{ ' longo' if cartao.frente | length > 130 }}" tabindex="-1" data-foco>{{ cartao.frente }}</span>
+          </label>
+          {% set aviso = vig.etiqueta(cartao.chave) | trim %}
+          {% if aviso %}<div class="etiqueta">{{ aviso }}</div>{% endif %}
+        </article>
+        <article class="face verso">
+          <div class="tira">{{ figura('icone-' ~ tema.chave, '', 104) }}<b>Resposta</b>{{ ouvir('#cartao-verso') }}</div>
+          <div class="dentro">
+            <p class="era">{{ cartao.frente }}</p>
+            {# a base entra na leitura: "artigo 29, III" e parte da resposta #}
+            <div id="cartao-verso" class="resposta{{ ' longo' if cartao.verso | length > 150 }}">
+              <p>{{ cartao.verso }}</p>
+              <p class="base">{{ cartao.base }}</p>
+            </div>
+            {{ vig.resposta(cartao.chave) }}
+            <label for="virar" class="b3 desvirar">Ver a pergunta de novo</label>
+          </div>
+        </article>
       </div>
-      <p id="cartao-frente" class="mt-2 text-lg font-medium leading-snug">{{ cartao.frente }}</p>
-      {% import "partials/vigencia.html" as vig with context %}
-      {{ vig.etiqueta(cartao.chave) }}
     </div>
-
-    <details class="group border-t border-slate-800">
-      <summary class="flex cursor-pointer list-none items-center justify-center gap-2 bg-sky-600 px-4 py-3.5 text-sm font-bold text-white hover:bg-sky-500 group-open:hidden">
-        Mostrar resposta
-      </summary>
-      <div class="p-5">
-        <div class="flex items-center justify-between gap-2">
-          <p class="text-[11px] font-bold uppercase tracking-widest text-emerald-400">Resposta</p>
-          {{ botao_ouvir('#cartao-verso') }}
-        </div>
-        {# a base entra na leitura: "artigo 29, III" e parte da resposta #}
-        <div id="cartao-verso">
-          <p class="mt-2 text-lg leading-snug">{{ cartao.verso }}</p>
-          <p class="mt-2 text-xs text-slate-400">{{ cartao.base }}</p>
-        </div>
-        {{ vig.resposta(cartao.chave) }}
-
-        <p class="mt-5 text-xs text-slate-400">Você sabia a resposta antes de abrir?</p>
-        <form method="post" action="/estudo/cartoes/responder"
-              hx-post="/estudo/cartoes/responder" hx-target="#cartao-da-vez" hx-swap="outerHTML"
-              class="mt-2 grid grid-cols-3 gap-2">
-          <input type="hidden" name="chave" value="{{ cartao.chave }}">
-          <input type="hidden" name="escopo" value="{{ escopo }}">
-          <button name="resultado" value="errei"
-                  class="rounded-xl border border-rose-500/60 bg-rose-500/10 px-2 py-3 text-sm font-semibold text-rose-400 hover:bg-rose-500/20">
-            Errei<span class="block text-[10px] font-normal text-slate-400">volta hoje</span>
-          </button>
-          <button name="resultado" value="dificil"
-                  class="rounded-xl border border-amber-500/60 bg-amber-500/10 px-2 py-3 text-sm font-semibold text-amber-400 hover:bg-amber-500/20">
-            Difícil<span class="block text-[10px] font-normal text-slate-400">volta logo</span>
-          </button>
-          <button name="resultado" value="acertei"
-                  class="rounded-xl border border-emerald-500/60 bg-emerald-500/10 px-2 py-3 text-sm font-semibold text-emerald-400 hover:bg-emerald-500/20">
-            Acertei<span class="block text-[10px] font-normal text-slate-400">volta depois</span>
-          </button>
-        </form>
+  </div>
+  <div class="folha">
+    <div class="centro antes"><label for="virar" class="b1" data-segue>Mostrar resposta</label></div>
+    <form class="centro depois" method="post" action="/estudo/cartoes/responder" data-troca>
+      <input type="hidden" name="chave" value="{{ cartao.chave }}">
+      <input type="hidden" name="escopo" value="{{ escopo }}">
+      <p>Você sabia antes de virar?</p>
+      <div class="notas">
+        <button class="errei" name="resultado" value="errei">Errei<small>volta hoje</small></button>
+        <button class="dificil" name="resultado" value="dificil">Difícil<small>volta logo</small></button>
+        <button class="acertei" name="resultado" value="acertei">Acertei<small>volta depois</small></button>
       </div>
-    </details>
-  </article>
-  {% else %}
-  <section class="cartao-feito brilho relative overflow-hidden rounded-2xl p-5 text-white">
-    <p class="text-[11px] font-bold uppercase tracking-widest text-white/80">Rodada fechada</p>
-    <h2 class="mt-2 text-xl font-bold leading-snug">{{ icone('certo', 'h-6 w-6') }} Nenhum cartão para agora.</h2>
-    <p class="mt-1.5 text-sm text-white/90">Cada cartão volta sozinho no dia certo: 1, 3, 7, 14 e 30 dias depois de cada acerto.</p>
-    <div class="mt-4 flex flex-wrap gap-2">
-      {% if escopo != 'todos' %}
-      <form method="post" action="/estudo/{{ escopo }}/mini">
-        <button class="inline-flex items-center rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-emerald-800 shadow">Fazer o mini-simulado</button>
-      </form>
-      <a href="/estudo/{{ escopo }}" class="inline-flex items-center rounded-xl border border-white/60 px-4 py-2.5 text-sm font-semibold text-white hover:bg-white/10">Voltar ao resumo</a>
-      {% else %}
-      <a href="/estudo" class="inline-flex items-center rounded-xl bg-white px-4 py-2.5 text-sm font-bold text-emerald-800 shadow">Voltar para Estudo</a>
-      {% endif %}
-    </div>
-  </section>
-  {% endif %}
+    </form>
+  </div>
 </div>

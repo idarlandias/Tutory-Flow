@@ -29,6 +29,11 @@ PAINEL = ["dashboard.html", "agenda.html", "desempenho.html"]
 LEITURA = ["cobertura.html", "apostas.html", "erros.html", "cronograma.html"]
 
 
+def _monitor_grande() -> str:
+    css = (Path(BASE_DIR) / "app" / "static" / "telas-dia.css").read_text(encoding="utf-8")
+    return css.partition("@media (min-width: 1536px) {")[2].partition("\n}")[0]
+
+
 def _fonte(nome: str) -> str:
     return (TEMPLATES / nome).read_text(encoding="utf-8")
 
@@ -36,19 +41,15 @@ def _fonte(nome: str) -> str:
 @pytest.mark.parametrize("arquivo", PAINEL)
 def test_telas_de_painel_usam_a_tela_grande(arquivo):
     fonte = _fonte(arquivo)
-    assert "2xl:max-w-[1760px]" in fonte, (
-        f"{arquivo} e painel: em monitor grande tem que crescer, "
-        "senao sobra faixa vazia dos dois lados"
-    )
-    # o header acompanha o conteudo, senao a barra fica deslocada do corpo
-    assert fonte.count("2xl:max-w-[1760px]") >= 2, (
-        f"{arquivo}: o header precisa da mesma largura do main"
-    )
+    assert "{% block largura %} tela{% endblock %}" in fonte, "o topo acompanha o conteudo"
+    # sem crescer, sobra faixa vazia dos dois lados em monitor grande
+    assert "centro tela" in fonte
+    assert ".centro.tela { max-width: 1760px; }" in _monitor_grande()
 
 
 @pytest.mark.parametrize("arquivo", LEITURA)
 def test_telas_de_leitura_nao_sao_alargadas(arquivo):
-    assert "2xl:max-w-" not in _fonte(arquivo), (
+    assert "2xl:max-w-" not in _fonte(arquivo) and "centro tela" not in _fonte(arquivo), (
         f"{arquivo} e tela de leitura: alargar faz o olho perder a linha ao "
         "voltar. Largura nao e ganho por si."
     )
@@ -65,27 +66,27 @@ def test_o_container_ocupa_a_largura_disponivel():
 def test_a_lateral_do_hoje_vira_duas_colunas_na_tela_grande():
     """Com 3 metas no dia, a coluna da esquerda acaba cedo e sobra um vazio
     enorme embaixo dela. Em duas colunas a lateral preenche esse vazio."""
-    fonte = _fonte("dashboard.html")
-    assert "2xl:grid-cols-4" in fonte
-    assert "2xl:col-span-2" in fonte and "2xl:grid-cols-2" in fonte
+    assert '<aside class="lado">' in _fonte("dashboard.html")
+    assert ".lado { display: grid; grid-template-columns: 1fr 1fr;" in _monitor_grande()
 
 
 def test_meta_empilha_cronometro_e_botoes_no_celular():
     """Ao lado do texto, o cronometro e os botoes deixavam o titulo da meta
-    com meia tela (quatro linhas num celular de 390px). No celular eles
-    descem para uma linha propria; de sm para cima voltam para o lado."""
+    com meia tela (quatro linhas num celular de 390px). Eles moram numa linha
+    propria, fora da linha do titulo."""
     fonte = _fonte("partials/meta_item.html")
-    assert "flex-col gap-2.5 sm:flex-row" in fonte
-    assert "sm:flex-col sm:items-end" in fonte
+    alto = fonte[fonte.index('<div class="alto">'):fonte.index("{% if meta.atrasada or")]
+    assert "<h3>" in alto and "<button" not in alto and "formatado()" not in alto
+    assert fonte.index('<div class="pe">') < fonte.index("formatado()")
 
 
 def test_desempenho_nao_empurra_a_tela_do_celular():
-    """Duas causas ja vazaram a largura aqui: a grade sem grid-cols-1 e a
+    """Duas causas ja vazaram a largura aqui: a tabela de seis colunas e a
     disciplina (nome comprido) sem poder encolher ao lado do assunto."""
     fonte = _fonte("desempenho.html")
-    assert '<div class="grid grid-cols-1 gap-4 lg:grid-cols-3">' in fonte
+    assert "<table" not in fonte, "tabela larga so cabia rolando para o lado"
+    visual = (Path(BASE_DIR) / "app" / "static" / "visual.css").read_text(encoding="utf-8")
+    assert "*, *::before, *::after { box-sizing: border-box; min-width: 0; }" in visual
     bloco = fonte[fonte.index("Assuntos mais fracos"):]
     bloco = bloco[:bloco.index("</ul>")]
-    assert "shrink-0 text-xs" not in bloco, "a disciplina voltou a nao encolher"
-    assert bloco.count("block truncate") == 2
-
+    assert 'class="cresce"' in bloco and "nowrap" not in bloco

@@ -12,6 +12,7 @@ se mexer com profundidade) e `icone-<tema>.webp`.
 """
 from __future__ import annotations
 
+import re
 import unicodedata
 from dataclasses import dataclass
 
@@ -81,8 +82,33 @@ def achar(tema: str = "", rotulo: str = "", *textos: str) -> Tema:
     return PADRAO
 
 
+def do_assunto(assunto) -> Tema:
+    """Tema de um assunto do plano (ou da meta sem assunto, que e lei seca).
+    A disciplina manda, sem o "1. " ou o "Paralelo - " do comeco do nome."""
+    if assunto is None:
+        return TEMAS["transito"]
+    return da_disciplina(assunto.disciplina.nome, assunto.nome)
+
+
+def sem_ordem(nome: str) -> str:
+    """O nome da disciplina sem a ordem do YAML ("1. ", "Paralelo - ")."""
+    return re.sub(r"^(?:\d+\. |Paralelo - |Minimo - )", "", nome or "")
+
+
+def da_disciplina(nome: str, *textos: str) -> Tema:
+    return achar("", sem_ordem(nome), *textos)
+
+
 def do_conteudo(conteudo) -> Tema:
     return achar(conteudo.tema, conteudo.rotulo, conteudo.titulo, conteudo.assunto)
+
+
+# os quatro temas do modo Lei seca (app/services/lei_seca.py)
+_LEI_SECA = {"normas": "transito", "infracoes": "sinalizacao", "medidas": "guarda", "vias": "transito"}
+
+
+def da_lei_seca(tema: str) -> Tema:
+    return TEMAS[_LEI_SECA.get(tema, "transito")]
 
 
 def do_simulado(simulado) -> Tema:

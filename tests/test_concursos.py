@@ -384,9 +384,9 @@ def test_atraso_aparece_com_tamanho_e_botao_de_replanejar(cliente):
     assert "Em atraso" in html and "Replanejar tudo" in html
     assert f'hx-post="/planos/{plano_id}/replanejar"' in html
     assert "(3 dias)" in html
-    # ordem da tela no celular: anel do dia, o que estudar agora, o atraso
+    # ordem da tela no celular: o que estudar agora, o anel do dia, o atraso
     # logo abaixo, depois a lista de atrasadas e as metas do dia
-    ordem = ["do dia</span>", "Faça agora", "Em atraso", 'id="atrasadas"', "Metas do dia",
+    ordem = ["Faça agora", "do dia</span>", "Em atraso", 'id="atrasadas"', "Metas do dia",
              "Onde você está na trilha"]
     posicoes = [html.index(trecho) for trecho in ordem]
     assert posicoes == sorted(posicoes), dict(zip(ordem, posicoes))

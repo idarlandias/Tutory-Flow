@@ -327,9 +327,9 @@ def test_quiz_aparece_na_tela_hoje(cliente):
     })
     html = cliente.get("/").text
     i = html.index('class="cartao-quiz"')
-    assert i < html.index('id="agora"'), "o quiz fica no topo, a vista"
+    assert html.index("Faça agora") < i < html.index('class="bloco dia"'), "logo abaixo do botao principal, a vista"
     cartao = html[i:html.index("</section>", i)]
-    assert "/mini" in cartao and 'href="/estudo"' in cartao and "-noite-largo.webp" in cartao
+    assert "/mini" in cartao and 'href="/estudo"' in cartao and "/static/cenas/icone-" in cartao
 
     prova = cliente.post("/estudo/pacote-it7/mini", follow_redirects=False).headers["location"]
     cliente.post(f"{prova}/responder", data={"ordem": 1, "posicao": 0})
