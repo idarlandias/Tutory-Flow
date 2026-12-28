@@ -27,6 +27,15 @@
     <option value="1.1">1,1x</option>
     <option value="1.25">1,25x</option>
     <option value="1.5">1,5x</option>
+    <option value="1.75">1,75x</option>
+    <option value="2">2x</option>
   </select>
+</label>
+{# Preenchido pelo ouvir.js com as vozes em portugues do aparelho; so aparece
+   quando ha mais de uma. #}
+<label data-ouvir-controle data-ouvir-vozes hidden class="inline-flex min-h-10 items-center gap-2 text-xs text-slate-400 {{ extra }}">
+  Voz
+  <select data-ouvir-voz
+          class="min-h-10 max-w-[11rem] rounded-lg border border-slate-700 bg-slate-900 px-2 text-sm text-slate-200"></select>
 </label>
 {% endmacro %}
