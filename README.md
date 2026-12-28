@@ -635,8 +635,12 @@ e endereco, estao em `app/dados/metodo_fontes.yaml` e na tela `/metodo`.
 
 - **Sessao** (`app/services/metodo.py`): voce escolhe 25, 50 ou 90 minutos e o app leva de um passo ao
   outro: o que vence hoje, materia nova e um fechamento misturado de 10 questoes. Materia nova comeca
-  pela pergunta (licao, ou quiz e depois so o que faltou). O nucleo vem primeiro, e no maximo um bloco
-  de apoio fecha a sessao.
+  pela pergunta (licao, ou quiz e depois so o que faltou). A ordem e a da fila, com no maximo um bloco
+  de apoio por sessao.
+- **Comece por aqui** (`/licoes`): a licao da vez, o motivo e o que vem depois. A fila e uma so
+  (`metodo.fila`): a sessao abre por ela e a tela Hoje diz com o que. Dentro da materia, primeiro o que
+  mais vale ponto, pela contagem de `app/dados/o_que_cai.yaml` (`app/services/o_que_cai.py`). Contou
+  mais provas? Mude os numeros la, e a ordem e o motivo mudam juntos.
 - **Licao** (`app/licoes/`, `app/services/licoes.py`): um bloco de lei em 3 a 7 ideias. Caso para
   tentar, regra em portugues claro com desenho, letra da lei, a troca da banca, macete quando ha um
   bom, e um mapa que volta com buracos. Formato e regras em `app/licoes/_LEIAME.md`. Entra tambem pelo

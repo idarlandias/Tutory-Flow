@@ -54,3 +54,9 @@
 <span class="letra-prova" title="{{ f.apelido|pt }}"><i style="background: {{ f.cor }}"></i>{{ f.sigla if curto else (f.apelido|pt) }}</span>
 {% endfor -%}
 {%- endmacro %}
+
+{# o nome de um passo de estudo, como todas as telas o chamam #}
+{% macro passo_curto(p) -%}
+{%- set nome = (p.nome|pt).split(' (')[0] -%}
+{%- if p.tipo == 'licao' %}{{ nome }}{% elif p.tipo == 'exatas' %}Matemática na mão: {{ nome }}{% else %}Quiz: {{ nome }}{% endif -%}
+{%- endmacro %}

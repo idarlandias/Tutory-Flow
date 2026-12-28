@@ -7,8 +7,13 @@ O app decide a dose. A regra e uma so, e da para conferir na mao:
      fica em zero;
   2. disciplina com menos de 50% de acerto (o corte de Itaitinga) ganha peso
      1,5; com 80% ou mais, 0,6;
-  3. dentro da disciplina, primeiro o nucleo (o que mais cai), na ordem do
-     edital, depois o resto. Assunto dominado sai da fila.
+  3. dentro da disciplina, primeiro o que mais vale ponto, pela contagem de
+     questoes de provas reais (o_que_cai.py). A segunda passada no mesmo assunto
+     vale metade, a terceira um terco: assim ele nao segura a fila. Sem
+     contagem, primeiro o nucleo, na ordem do edital. Dominado sai da fila.
+
+A mesma fila diz o que a sessao abre, o "Comece por aqui" das licoes e o botao
+da tela Hoje (`caminho`, `comece_por_aqui`): um lugar so decide, e as telas nao se contradizem.
 
 A sessao e: voltas do dia, um ou mais blocos novos e um mini-simulado misturado
 de 10 questoes no fim. Bloco com licao: licao e quiz. Bloco de matematica: tres
@@ -21,7 +26,7 @@ import random
 import re
 import unicodedata
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date, datetime, timedelta
 
 from sqlalchemy import select
@@ -40,7 +45,7 @@ from app.models import (
     TipoMeta,
 )
 from app.services import conteudo as acervo
-from app.services import estudo, exatas, licoes, temas, voltas
+from app.services import concursos, estudo, exatas, licoes, o_que_cai, temas, voltas
 from app.services.conteudo import LETRAS, QUESTOES_DO_MINI
 
 ORDEM = "metodo"  # opcoes_plano.ordem do plano gerado por este modulo
@@ -55,8 +60,8 @@ LER_O_QUE_ERROU = 6  # minutos de leitura depois do quiz, em bloco sem licao
 FOLGA = 5  # minutos que a sessao pode passar do pedido para nao perder um bloco
 ESTUDAR = 10  # minutos de estudo que o calendario reserva por bloco
 
-# O nucleo que ele definiu: o que mais cai. Procurado no nome do assunto e da
-# disciplina, sem acento. O resto da disciplina vem depois, sem sumir.
+# O nucleo que ele definiu, procurado no nome do assunto, sem acento. Assunto
+# grande do nucleo ganha duas passadas, e o nucleo desempata quem nao tem contagem.
 _NUCLEO = re.compile(
     r"normas gerais de circulacao|infracoes de transito|medidas administrativas|penalidades"
     r"|sinalizacao de transito|classificacao das vias|sistema nacional de transito|crimes de transito"
@@ -89,6 +94,7 @@ class Situacao:
     licoes_feitas: set[str]
     provas: dict[str, ProvaEstudo]
     quizzes: Counter  # nome do assunto -> quizzes diferentes ja feitos nele
+    treinos: Counter = field(default_factory=Counter)  # nome do assunto -> contas de matematica terminadas
 
 
 def no_metodo(plano: Plano | None) -> bool:
@@ -111,7 +117,8 @@ def situacao(db: Session) -> Situacao:
         chave.split(":", 1)[1]
         for chave in db.scalars(select(RespostaMetodo.chave).where(RespostaMetodo.chave.like("fim:%")).distinct())
     }
-    return Situacao(blocos, {n: sum(v) / len(v) for n, v in taxas.items()}, feitas, provas, quizzes)
+    return Situacao(blocos, {n: sum(v) / len(v) for n, v in taxas.items()}, feitas, provas, quizzes,
+                    exatas.terminados_por_assunto(db))
 
 
 def _tem_estudo(assunto: Assunto) -> bool:
@@ -144,37 +151,61 @@ def dominado(assunto: Assunto, s: Situacao) -> bool:
     return s.taxas.get(assunto.nome, 0) >= DOMINIO and feitos >= quota(assunto)
 
 
-def _ordem_dos_assuntos(disciplina: Disciplina) -> list[Assunto]:
-    return sorted(disciplina.assuntos, key=lambda a: (not eh_nucleo(a), a.ordem))
+def feitos(assunto: Assunto, s: Situacao) -> tuple[int, int]:
+    """(gasto, fechados). Estudar por fora da sessao tambem conta: licao feita, ou
+    as contas de um bloco de matematica, ja gastam a vez da disciplina, para a
+    proxima ser outra materia; mas o bloco so fecha com o quiz, que e quem mede."""
+    sessoes, quizzes = s.blocos[assunto.nome], s.quizzes[assunto.nome]
+    daqui = licoes.do_assunto(assunto.nome)
+    if not daqui:
+        return max(sessoes, quizzes, s.treinos[assunto.nome] // TREINOS), max(sessoes, quizzes)
+    lidas = sum(x.chave in s.licoes_feitas for x in daqui)
+    return max(sessoes, lidas), max(sessoes, min(lidas, quizzes))
+
+
+def _grupos(edital) -> list[list[Disciplina]]:
+    """As disciplinas que dividem a mesma cota. Disciplina com zero ponto e a
+    continuacao de outra ("6. CTB - cai menos" continua "1. CTB"): sozinha ela so
+    entraria quando todas as outras acabassem."""
+    grupos = {d.id: [d] for d in edital.disciplinas if _pontos(d)}
+    soltas = []
+    for d in edital.disciplinas:
+        if _pontos(d):
+            continue
+        tema = temas.da_disciplina(d.nome).chave
+        dona = next((g for g in grupos.values() if temas.da_disciplina(g[0].nome).chave == tema), None)
+        dona.append(d) if dona else soltas.append([d])
+    return [*grupos.values(), *soltas]
 
 
 def fila(edital, s: Situacao, quantos: int, so: set[str] | None = None) -> list[Assunto]:
     """Os proximos `quantos` blocos, ja descontando o que foi feito. Quando
     todo assunto ja teve a sua quota, a fila recomeca pelo nucleo que ainda
     nao chegou a 80%."""
-    gasto = {d.id: float(sum(s.blocos[a.nome] for a in d.assuntos)) for d in edital.disciplinas}
-    restam: dict[int, list[Assunto]] = {}
-    for d in edital.disciplinas:
+    grupos = [[a for d in g for a in d.assuntos] for g in _grupos(edital)]
+    pesos = [sum(_pontos(d) * _peso(d, s) for d in g) for g in _grupos(edital)]
+    gasto = [float(sum(feitos(a, s)[0] for a in g)) for g in grupos]
+    restam: list[list[Assunto]] = []
+    for g in grupos:
         itens = []
-        for volta in range(3):  # a 2a passada do assunto grande vem depois da 1a dos outros
-            for a in _ordem_dos_assuntos(d):
-                if so is not None and a.nome not in so:
-                    continue
-                if not _tem_estudo(a) or dominado(a, s):
-                    continue
-                if s.blocos[a.nome] <= volta < quota(a):
-                    itens.append(a)
-        restam[d.id] = itens
-    pesos = {d.id: _pontos(d) * _peso(d, s) for d in edital.disciplinas}
-    ordem = {d.id: i for i, d in enumerate(edital.disciplinas)}
+        for posicao, a in enumerate(g):
+            if (so is not None and a.nome not in so) or not _tem_estudo(a) or dominado(a, s):
+                continue
+            abertos, fechados = feitos(a, s)
+            for volta in range(fechados, quota(a)):
+                # a licao ja foi lida e so falta o quiz: espera as licoes novas
+                # valiosas passarem, em vez de repetir o assunto na hora
+                vez = volta if volta >= abertos else quota(a) + volta
+                itens.append((-o_que_cai.pontos(a.nome) / (vez + 1), vez, not eh_nucleo(a), posicao, a))
+        restam.append([x[-1] for x in sorted(itens, key=lambda x: x[:-1])])
     saida: list[Assunto] = []
 
     def repartir() -> None:
-        while len(saida) < quantos and any(restam.values()):
+        while len(saida) < quantos and any(restam):
             # disciplina que vale zero ponto so entra quando as outras acabam
-            vivas = [i for i, itens in restam.items() if itens]
+            vivas = [i for i, itens in enumerate(restam) if itens]
             com_ponto = [i for i in vivas if pesos[i] > 0] or vivas
-            d = min(com_ponto, key=lambda i: ((gasto[i] + 0.5) / (pesos[i] or 1), ordem[i]))
+            d = min(com_ponto, key=lambda i: ((gasto[i] + 0.5) / (pesos[i] or 1), i))
             saida.append(restam[d].pop(0))
             gasto[d] += 1
 
@@ -183,38 +214,50 @@ def fila(edital, s: Situacao, quantos: int, so: set[str] | None = None) -> list[
         # sobrou dia: outra rodada do que nao chegou a 80%, na mesma proporcao
         # de pontos, com o nucleo na frente e o menos visto primeiro
         vistos = Counter(a.nome for a in saida) + s.blocos
-        for d in edital.disciplinas:
+        for i, g in enumerate(grupos):
             fracos = sorted(
-                (a for a in d.assuntos if _tem_estudo(a) and not dominado(a, s) and (so is None or a.nome in so)),
+                (a for a in g if _tem_estudo(a) and not dominado(a, s) and (so is None or a.nome in so)),
                 key=lambda a: (vistos[a.nome], not eh_nucleo(a), s.taxas.get(a.nome, 0), a.ordem),
             )
-            restam[d.id] = fracos * (1 + (quantos - len(saida)) // max(1, len(fracos))) if fracos else []
+            restam[i] = fracos * (1 + (quantos - len(saida)) // max(1, len(fracos))) if fracos else []
         repartir()
     return saida
 
 
-def proximos(db: Session, plano: Plano, quantos: int, s: Situacao | None = None) -> list[Assunto]:
-    """Com o plano do metodo, a agenda e quem diz a ordem; com outro plano, a
-    fila decide na hora."""
+def blocos(db: Session, plano: Plano, quantos: int, s: Situacao | None = None) -> list[Assunto]:
+    """Os proximos blocos, na ordem em que vem; o mesmo assunto pode repetir.
+    Com o plano do metodo, a agenda e quem diz a ordem; com outro plano, a fila
+    decide na hora."""
     s = s or situacao(db)
     if no_metodo(plano):
         metas = db.scalars(
             select(Meta).where(
                 Meta.plano_id == plano.id, Meta.status == StatusMeta.PENDENTE,
                 Meta.tipo == TipoMeta.TEORIA, Meta.assunto_id.is_not(None),
-            ).order_by(Meta.data, Meta.ordem, Meta.id).limit(60)
+            ).order_by(Meta.data, Meta.ordem, Meta.id)
         ).all()
-        vistos: list[Assunto] = []
-        for m in metas:
-            if m.assunto not in vistos and _tem_estudo(m.assunto) and not dominado(m.assunto, s):
-                vistos.append(m.assunto)
-        if vistos:
-            return vistos[:quantos]
-    vistos = []
-    for a in fila(plano.edital, s, quantos * 2):
-        if a not in vistos:
-            vistos.append(a)
-    return vistos[:quantos]
+        da_agenda = [m.assunto for m in metas if _tem_estudo(m.assunto) and not dominado(m.assunto, s)]
+        if da_agenda:
+            return da_agenda[:quantos]
+    return fila(plano.edital, s, quantos)
+
+
+def proximos(db: Session, plano: Plano, quantos: int, s: Situacao | None = None) -> list[Assunto]:
+    """Os proximos assuntos, sem repetir."""
+    return list(dict.fromkeys(blocos(db, plano, quantos * 2 if not no_metodo(plano) else 60, s)))[:quantos]
+
+
+def licoes_em_ordem(plano: Plano | None) -> list:
+    """Todas as licoes, da que mais vale a pena primeiro para a ultima, como se
+    nada estivesse feito: a lista nao muda de lugar enquanto ele estuda."""
+    if plano is None:
+        return licoes.todas()
+    assuntos = [a for d in plano.edital.disciplinas for a in d.assuntos]
+    fora = {a.nome: licoes.do_assunto(a.nome) for a in assuntos}
+    do_zero = Situacao(Counter(), {}, set(), {}, Counter())
+    ordem = [fora[a.nome].pop(0) for a in fila(plano.edital, do_zero, sum(map(quota, assuntos))) if fora[a.nome]]
+    vistas = {x.chave for x in ordem}
+    return ordem + [x for x in licoes.todas() if x.chave not in vistas]
 
 
 def conteudo_da_vez(assunto: Assunto, s: Situacao):
@@ -225,6 +268,72 @@ def conteudo_da_vez(assunto: Assunto, s: Situacao):
 
 def licao_da_vez(assunto: Assunto, s: Situacao):
     return next((x for x in licoes.do_assunto(assunto.nome) if x.chave not in s.licoes_feitas), None)
+
+
+def passo_de_licao(licao) -> dict:
+    return {"tipo": "licao", "chave": licao.chave, "nome": licao.nome, "minutos": licao.minutos, "tema": licao.tema,
+            "ideias": len(licao.ideias), "href": f"/licao/{licao.chave}", "assunto": licao.assunto,
+            "motivo": o_que_cai.motivo(licao.assunto), "pontos": round(o_que_cai.pontos(licao.assunto)), "fichas": []}
+
+
+def caminho(db: Session, plano: Plano, quantos: int, s: Situacao | None = None) -> list[dict]:
+    """Os proximos passos de estudo, um por bloco da fila, com o motivo. A sessao
+    abre pelo mesmo primeiro passo. Sem licao, o passo e a conta de matematica ou
+    o quiz: assim logica, informatica e Itaitinga nao somem de quem so olha as
+    licoes."""
+    s = s or situacao(db)
+    fichas = {f.sigla: f for f in concursos.fichas(db) if f.sigla}
+    passos: list[dict] = []
+    usadas: Counter = Counter()
+    for assunto in blocos(db, plano, quantos, s):
+        faltam = [x for x in licoes.do_assunto(assunto.nome) if x.chave not in s.licoes_feitas]
+        vez = usadas[assunto.nome]
+        usadas[assunto.nome] += 1
+        if vez < len(faltam):
+            passo = passo_de_licao(faltam[vez])
+        else:
+            conta = exatas.do_assunto(db, assunto.nome)
+            conteudo = conteudo_da_vez(assunto, s)
+            passo = {"tema": temas.do_assunto(assunto).chave, "assunto": assunto.nome,
+                     "pontos": round(o_que_cai.pontos(assunto.nome))} | (
+                {"tipo": "exatas", "chave": conta.chave, "nome": conta.nome, "minutos": MINUTOS_DE_TREINO,
+                 "href": f"/exatas#{conta.chave}"} if conta else
+                {"tipo": "quiz", "chave": conteudo.chave, "nome": conteudo.titulo, "minutos": _min(QUESTOES_DO_MINI),
+                 "href": f"/estudo/{conteudo.chave}"})
+        passos.append(passo | {
+            "apoio": _de_apoio(assunto),
+            "motivo": o_que_cai.motivo(assunto.nome, _de_apoio(assunto)),
+            "fichas": [fichas[x] for x in concursos.etiquetas(assunto.material_nota) if x in fichas],
+        })
+    return passos
+
+
+ALCANCE = 24  # blocos olhados para achar a proxima licao e as seguintes: uns dez dias
+
+
+def comece_por_aqui(db: Session, plano: Plano | None, s: Situacao | None = None) -> dict:
+    """O que a tela Licoes indica: `agora`, a proxima licao da fila; `depois`, as
+    duas licoes seguintes e dois passos sem licao, um deles sempre de materia que
+    elimina (logica, informatica ou Itaitinga), na ordem em que vem; e `sessao`,
+    o passo que abre a sessao de hoje, quando nao e a mesma licao."""
+    s = s or situacao(db)
+    faltam = [x for x in licoes_em_ordem(plano) if x.chave not in s.licoes_feitas]
+    passos = caminho(db, plano, ALCANCE, s) if plano else [passo_de_licao(x) for x in faltam[:3]]
+    agora = next((p for p in passos if p["tipo"] == "licao"), passo_de_licao(faltam[0]) if faltam else None)
+    cabem = {"licao": 2, "apoio": 1, "outro": 1} if faltam else {"licao": 0, "apoio": 2, "outro": 1}
+    depois = []
+    for p in passos:
+        lugar = "licao" if p["tipo"] == "licao" else "apoio" if p["apoio"] else "outro"
+        if p is agora or any(p["href"] == x["href"] for x in depois) or not cabem[lugar]:
+            continue
+        cabem[lugar] -= 1
+        depois.append(p)
+    # fila cheia de quiz atrasado: as licoes seguintes continuam a vista
+    vistas = {p["href"] for p in (agora, *depois) if p}
+    resto = [p for x in faltam if (p := passo_de_licao(x))["href"] not in vistas]
+    depois += resto[: cabem["licao"]]
+    primeiro = passos[0] if plano and passos else None
+    return {"agora": agora, "depois": depois, "sessao": primeiro if primeiro is not agora else None}
 
 
 # ----------------------------------------------------------------- a sessao
@@ -244,17 +353,13 @@ def montar(db: Session, plano: Plano, minutos: int, hoje: date | None = None) ->
 
     fim = _min(QUESTOES_DO_MINI)
     blocos: list[list[dict]] = []
-    # o nucleo na frente: quem para no meio parou no que menos pesa. E so um
-    # bloco de apoio (Itaitinga, logica, informatica) por sessao.
-    candidatos = proximos(db, plano, 4 + minutos // 25, s)
-    apoio = [a for a in candidatos if _de_apoio(a)]
-    cabem = 1 + minutos // 25
-    vez_do_apoio = bool(apoio) and apoio[0] in candidatos[:cabem]
-    nucleo = [a for a in candidatos if a not in apoio]
-    escolhidos = nucleo[: cabem - 1] + apoio[:1] if vez_do_apoio and nucleo else (nucleo or apoio)[:cabem]
-    if vez_do_apoio and candidatos[0] is apoio[0] and minutos == MINUTOS[0]:
-        escolhidos = apoio[:1]  # sessao de um bloco so: a vez e dele mesmo
-    for assunto in escolhidos:
+    # na ordem da fila, para abrir com o mesmo que as outras telas indicam; so
+    # um bloco de apoio (Itaitinga, logica, informatica) por sessao
+    escolhidos: list[Assunto] = []
+    for a in proximos(db, plano, 4 + minutos // 25, s):
+        if not (_de_apoio(a) and any(_de_apoio(x) for x in escolhidos)):
+            escolhidos.append(a)
+    for assunto in escolhidos[: 1 + minutos // 25]:
         licao, conteudo = licao_da_vez(assunto, s), conteudo_da_vez(assunto, s)
         comum = {"assunto": assunto.nome, "disciplina": assunto.disciplina.nome, "tema": temas.do_assunto(assunto).chave}
         quiz = {"tipo": "quiz", "chave": conteudo.chave, "nome": conteudo.titulo, "minutos": _min(QUESTOES_DO_MINI)} | comum
@@ -268,6 +373,7 @@ def montar(db: Session, plano: Plano, minutos: int, hoje: date | None = None) ->
             # sem licao pronta, as questoes comentadas ensinam primeiro e a
             # leitura vem depois, curta, so para tapar o que ele errou
             par = [quiz, {"tipo": "resumo", "chave": conteudo.chave, "nome": conteudo.titulo, "minutos": LER_O_QUE_ERROU} | comum]
+        par[0]["motivo"] = o_que_cai.motivo(assunto.nome, _de_apoio(assunto))
         custo = sum(p["minutos"] for p in par)
         # a sessao curta fica com um bloco e sem o misto: quem fecha e o quiz
         if blocos and custo + fim > resta + FOLGA:
@@ -314,7 +420,9 @@ def para_hoje(db: Session, plano: Plano) -> dict:
     feitas = db.scalars(
         select(SessaoMetodo).where(SessaoMetodo.dia == date.today(), SessaoMetodo.concluida_em.is_not(None))
     ).all()
+    primeiro = next(iter(caminho(db, plano, 1)), None) if not sessao else None
     return {
+        "primeiro": primeiro,
         "aberta": sessao, "passo": atual[0] + 1 if atual else 0, "passos": len(sessao.passos) if sessao else 0,
         "feitas": len(feitas), "minutos": sugestao_de_minutos(plano), "voltas": len(voltas.vencidas(db)),
     }

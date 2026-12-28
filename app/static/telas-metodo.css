@@ -191,6 +191,17 @@ html[data-tema="claro"] { --ramo: #075985; }
 .roteiro small { display: block; margin-top: 3px; color: var(--tinta2); font-size: 15px; line-height: 1.38; }
 .roteiro .min { flex: none; padding-top: 1px; color: var(--tinta2); font-size: 15px; font-weight: 800; }
 .roteiro .feito b { color: var(--tinta2); }
+/* o caminho em Licoes: o de agora com o motivo, e os proximos */
+.porque { margin-top: 14px; }
+.porque .motivo { margin-top: 12px; font-weight: 700; line-height: 1.4; }
+.cai-em { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; margin-top: 10px; line-height: 1.3; }
+.cai-em .letra-prova { margin-right: 4px; white-space: nowrap; }
+.secao-passos { margin-top: 28px; font-size: 22px; }
+.seguintes { margin-top: 14px; }
+.seguintes a { display: flex; gap: 14px; flex: 1; min-width: 0; color: inherit; text-decoration: none; }
+.seguintes .cresce { min-width: 0; }
+.materia-licoes.todas { margin-top: 34px; margin-bottom: 10px; }
+.todas + .trilho { color: var(--certo); }
 .certezas { display: grid; gap: 14px; margin-top: 14px; }
 .certezas .de b { font-weight: 800; }
 .certezas .risco { display: block; height: 12px; margin-top: 6px; border-radius: 6px; background: var(--linha); overflow: hidden; }

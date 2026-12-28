@@ -16,6 +16,7 @@ from __future__ import annotations
 import hashlib
 import json
 import random
+from collections import Counter
 from dataclasses import dataclass
 from datetime import datetime, timedelta
 
@@ -121,6 +122,12 @@ def do_assunto(db: Session, nome: str) -> Habilidade | None:
     ele ou se tudo ja esta dominado e em dia."""
     dele = [s for s in situacoes(db) if s.habilidade.assunto == nome and (s.rever or not s.dominada)]
     return seguinte(dele).habilidade if dele else None
+
+
+def terminados_por_assunto(db: Session) -> Counter:
+    """Quantas contas ele ja terminou em cada assunto do plano."""
+    feitas = db.scalars(select(TreinoExatas.habilidade).where(TreinoExatas.terminado_em.is_not(None)))
+    return Counter(catalogo.POR_CHAVE[h].assunto for h in feitas if h in catalogo.POR_CHAVE)
 
 
 # ---------------------------------------------------------------- treino

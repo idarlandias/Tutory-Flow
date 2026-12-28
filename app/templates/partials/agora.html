@@ -2,7 +2,7 @@
    das provas, o atraso e os flashcards que vencem. Recarregado por HTMX a cada
    meta concluida (/fragmentos/agora). #}
 {% from "partials/quiz.html" import ico, figura %}
-{% from "partials/telas.html" import des, barra, anel as anel_de %}
+{% from "partials/telas.html" import des, barra, passo_curto, anel as anel_de %}
 <div class="agora-grade">
 <div class="agora-col">
   {# ---------- a sessao do dia: o botao principal da tela de hoje ---------- #}
@@ -10,7 +10,7 @@
   <a class="grande" href="{{ '/sessao/agora' if sessao.aberta else '/sessao' }}">
     <span class="fala"><span class="olho">{{ 'Sessão aberta' if sessao.aberta else ('Sessão feita hoje' if sessao.feitas else 'Faça agora') }}</span>
       <b>{{ 'Continuar a sessão' if sessao.aberta else ('Fazer mais uma' if sessao.feitas else 'Sessão de hoje') }}</b>
-      <small>{% if sessao.aberta %}Passo {{ sessao.passo }} de {{ sessao.passos }}{% else %}{% if sessao.voltas %}{{ sessao.voltas }} {{ 'volta' if sessao.voltas == 1 else 'voltas' }} do que você errou, {% endif %}{{ 'matéria nova' if sessao.voltas else 'Matéria nova' }} e mini-simulado{% endif %}</small></span>
+      <small>{% if sessao.aberta %}Passo {{ sessao.passo }} de {{ sessao.passos }}{% else %}{% if sessao.voltas %}{{ sessao.voltas }} {{ 'volta' if sessao.voltas == 1 else 'voltas' }} do que você errou e depois {% else %}Começa por {% endif %}{{ passo_curto(sessao.primeiro) if sessao.primeiro else 'matéria nova' }}{% endif %}</small></span>
     <span class="redondo">{{ des('tocar') }}</span>
   </a>
   {% endif %}

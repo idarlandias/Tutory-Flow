@@ -171,6 +171,6 @@
   <div class="acoes"><a class="b2" href="/licao/{{ licao.chave }}/mapa?lacunas=true">Completar o mapa agora</a></div>
   <p class="fonte" style="margin: 22px 0">{{ 'Regra conferida em' if licao.materia == 'portugues' else 'Texto da lei' }}: {% if licao.fonte_url %}<a href="{{ licao.fonte_url }}" target="_blank" rel="noopener">{{ licao.fonte_nome }}</a>{% else %}{{ licao.fonte_nome }}{% endif %}, {{ 'em' if licao.materia == 'portugues' else 'conferido em' }} {{ licao.conferido_br }}.{% if licao.aviso %} {{ licao.aviso }}{% endif %}</p>
 </div>
-<div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ '/sessao/agora' if na_sessao else '/licoes' }}">{{ 'Seguir a sessão' if na_sessao else 'Ver outras lições' }} {{ ico('seta') }}</a></div></div>
+<div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ '/sessao/agora' if na_sessao else '/licoes' }}">{{ 'Seguir a sessão' if na_sessao else 'Ver a próxima' }} {{ ico('seta') }}</a></div></div>
 {% endif %}
 {% endblock %}
