@@ -32,6 +32,18 @@ class Settings(BaseSettings):
     def protegido(self) -> bool:
         return bool(self.senha) and not self.sem_senha
 
+    # ---------------- entrada pela conta Google (opcional) ----------------
+    # As tres preenchidas ligam o botao "Entrar com Google" ao lado da senha.
+    # Faltando qualquer uma, o app pede so a senha, como sempre. O id e o
+    # segredo vem de um "ID do cliente OAuth" criado no Google Cloud; a lista
+    # de e-mails (separados por virgula) diz quem pode entrar. Ficam no
+    # .env.deploy, fora do git: o repositorio e publico.
+    google_client_id: str = ""
+    google_client_secret: str = ""
+    google_emails: str = ""
+    # Assina o cookie de sessao. Vazio = derivado da senha e do segredo do Google.
+    sessao_segredo: str = ""
+
     # ---------------- cobranca diaria no Telegram ----------------
     # Token do bot e id da conversa. Vazios = cobranca desligada, e o app roda
     # exatamente como antes. Ficam no .env.deploy (fora do git) e chegam ao
