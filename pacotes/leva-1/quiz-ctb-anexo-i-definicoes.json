@@ -1,0 +1,497 @@
+{
+ "chave": "quiz-ctb-anexo-i-definicoes",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Definições do Anexo I do CTB",
+ "assunto": "CTB Anexo I - Conceitos e definicoes",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Anexo I, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Espaços que se confundem",
+   "pontos": [
+    {
+     "texto": "Passeio é a parte livre de interferências. Calçada é mais ampla e pode ter mobiliário, sinalização e vegetação.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Ciclofaixa é parte da pista, com sinalização. Ciclovia é pista própria, com separação física.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Refúgio abriga o pedestre na travessia. Ilha ordena o fluxo na interseção. Canteiro central separa duas pistas.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  },
+  {
+   "titulo": "Movimentos e imobilizações",
+   "pontos": [
+    {
+     "texto": "Mesma faixa, com saída e retorno: ultrapassagem. Faixas distintas: passagem por outro veículo.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Conversão é em ângulo. Retorno é inversão total. Transposição é ir de uma faixa demarcada para outra.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Parou pelo trânsito: interrupção de marcha. Parou para embarque ou desembarque: parada. Passou desse tempo: estacionamento.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  },
+  {
+   "titulo": "Pesos e veículos",
+   "pontos": [
+    {
+     "texto": "Tara mais lotação dá o peso bruto total. O combustível e o estepe estão na tara; condutor e passageiros, na lotação.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Carga até 3.500 kg é caminhonete. Acima disso é caminhão. Camioneta é mista.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é a diferença entre passeio e calçada?",
+   "verso": "O passeio é a parte livre de interferências, para circular. A calçada inclui mobiliário, sinalização e vegetação.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c02",
+   "frente": "O que é transposição de faixas?",
+   "verso": "A passagem de um veículo de uma faixa demarcada para outra.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é passagem de nível?",
+   "verso": "O cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c04",
+   "frente": "O que é utilitário?",
+   "verso": "Veículo misto, de uso versátil, inclusive fora de estrada.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c05",
+   "frente": "Como o Anexo I define a motocicleta?",
+   "verso": "Veículo automotor de duas rodas, com ou sem side-car, dirigido em posição montada.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c06",
+   "frente": "O que é canteiro fictício?",
+   "verso": "O canteiro central feito com marcas viárias, no lugar do obstáculo físico.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual é o período da noite para o CTB?",
+   "verso": "Do pôr do sol ao nascer do sol.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c08",
+   "frente": "O que forma o peso bruto total combinado?",
+   "verso": "O peso transmitido ao pavimento pelo caminhão-trator mais o semirreboque, ou pelo caminhão mais o reboque ou reboques.",
+   "base": "CTB, Anexo I"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Parte da calçada ou da pista de rolamento, livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas. O Anexo I do CTB dá a essa definição o nome de:",
+   "alternativas": [
+    "calçada",
+    "refúgio",
+    "acostamento",
+    "passeio",
+    "ciclofaixa"
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I, Passeio",
+   "trecho": "livre de interferências, destinada à circulação exclusiva de pedestres e, excepcionalmente, de ciclistas",
+   "explicacao": "A expressão que decide é livre de interferências. A calçada pode ter poste, banca, placa e planta. O passeio é o espaço livre para andar. Se estiver na pista, é separado por pintura ou elemento físico.",
+   "comentarios": [
+    "A calçada é mais ampla: recebe também mobiliário urbano, sinalização e vegetação. O passeio é a parte livre dela.",
+    "O refúgio é o ponto protegido em que o pedestre para durante a travessia da via.",
+    "O acostamento é diferenciado da pista e serve à parada em emergência. Pedestre o usa quando não há local apropriado.",
+    "O passeio é a parte livre de interferências, para circulação de pedestres e, por exceção, de ciclistas.",
+    "A ciclofaixa é parte da pista de rolamento, e nela circulam ciclos, com exclusividade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repare na expressão livre de interferências. Qual desses espaços não pode ter poste nem banca?",
+   "macete": "Passeio é a parte livre. Calçada é o conjunto, com poste, planta e placa."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma faixa da própria pista de rolamento foi reservada à circulação exclusiva de ciclos, delimitada apenas por sinalização específica, sem separação física. Segundo o Anexo I do CTB, trata-se de:",
+   "alternativas": [
+    "ciclovia",
+    "ciclofaixa",
+    "passeio",
+    "acostamento",
+    "bordo da pista"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Ciclofaixa",
+   "trecho": "parte da pista de rolamento destinada à circulação exclusiva de ciclos, delimitada por sinalização específica",
+   "explicacao": "Ciclofaixa é parte da pista e usa sinalização. Ciclovia é pista própria e tem separação física. A banca descreve uma e oferece o nome da outra.",
+   "comentarios": [
+    "A ciclovia é pista própria, separada fisicamente do tráfego comum. O caso diz que não há separação física.",
+    "Ela é parte da pista e se delimita por sinalização específica. É o que a separa da ciclovia.",
+    "O passeio é destinado a pedestres e só por exceção a ciclistas. Aqui a exclusividade é dos ciclos.",
+    "O acostamento é diferenciado da pista e serve à parada em emergência. Não é espaço exclusivo de ciclos.",
+    "O bordo é a margem da pista, que pode ser demarcada por linhas. Não é uma área reservada a ciclos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Dois nomes parecidos disputam a questão. O que os separa é a existência ou não de barreira física.",
+   "macete": "Ciclofaixa se marca na pista. Ciclovia tem pista própria e separação física."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No meio de uma avenida larga há um espaço sinalizado e protegido, em que o pedestre aguarda para concluir a travessia. O Anexo I do CTB chama esse espaço de:",
+   "alternativas": [
+    "ilha",
+    "passarela",
+    "canteiro central",
+    "passeio",
+    "refúgio"
+   ],
+   "correta": "E",
+   "base": "CTB, Anexo I, Refúgio",
+   "trecho": "parte da via, devidamente sinalizada e protegida, destinada ao uso de pedestres durante a travessia",
+   "explicacao": "Olhe para a finalidade. Refúgio protege o pedestre na travessia. Ilha ordena o fluxo na interseção. Canteiro central separa pistas. Os três podem ficar no meio da via, e é aí que a banca confunde.",
+   "comentarios": [
+    "A ilha é obstáculo físico na pista para ordenar o fluxo em uma interseção. A função dela é o trânsito, não o abrigo.",
+    "A passarela é uma obra em desnível aéreo. O caso descreve um espaço no meio da própria avenida.",
+    "O canteiro separa duas pistas de rolamento. A definição dele não fala em uso pelo pedestre na travessia.",
+    "O passeio serve para circular ao longo da via. O espaço de espera na travessia tem outro nome.",
+    "É a parte da via, sinalizada e protegida, destinada ao uso de pedestres durante a travessia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Olhe a finalidade do espaço: organizar carros, separar pistas ou abrigar quem anda a pé?",
+   "macete": "Refúgio abriga, ilha ordena, canteiro separa."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O condutor segue por uma avenida, entra em uma abertura e passa a trafegar no sentido oposto ao que vinha. Segundo o Anexo I do CTB, esse movimento é:",
+   "alternativas": [
+    "conversão",
+    "transposição de faixas",
+    "retorno",
+    "ultrapassagem",
+    "interrupção de marcha"
+   ],
+   "correta": "C",
+   "base": "CTB, Anexo I, Retorno",
+   "trecho": "movimento de inversão total de sentido da direção original de veículos",
+   "explicacao": "Retorno muda o sentido por inteiro. Conversão muda a direção em ângulo. A pista do enunciado é a expressão sentido oposto. Ela só combina com retorno.",
+   "comentarios": [
+    "A conversão é movimento em ângulo, à esquerda ou à direita. No caso, o sentido foi invertido por completo.",
+    "Transposição é passar de uma faixa demarcada para outra, sem inverter o sentido.",
+    "É a inversão total de sentido da direção original do veículo.",
+    "Ultrapassagem é passar à frente de outro veículo na mesma faixa, saindo dela e voltando.",
+    "Interromper a marcha é imobilizar o veículo por uma circunstância momentânea do trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare o sentido de antes com o de depois. O movimento foi em ângulo ou virou por completo?",
+   "macete": "Conversão muda a direção. Retorno inverte o sentido."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma avenida de três faixas no mesmo sentido, um carro na faixa da esquerda passa à frente de um ônibus mais lento, que está na faixa do meio. O carro não mudou de faixa em nenhum momento. Para o Anexo I do CTB, houve:",
+   "alternativas": [
+    "passagem por outro veículo",
+    "ultrapassagem",
+    "transposição de faixas",
+    "conversão",
+    "retorno"
+   ],
+   "correta": "A",
+   "base": "CTB, Anexo I, Passagem por outro veículo",
+   "trecho": "movimento de passagem à frente de outro veículo que se desloca no mesmo sentido, em menor velocidade, mas em faixas distintas da via",
+   "explicacao": "A diferença está na faixa. Mesma faixa, com saída e retorno, é ultrapassagem. Faixas distintas, é passagem. No uso comum as duas são chamadas de ultrapassar, e a banca conta com isso.",
+   "comentarios": [
+    "Os dois seguiam no mesmo sentido, em faixas distintas. É a definição de passagem por outro veículo.",
+    "A ultrapassagem exige a mesma faixa, com saída e retorno à faixa de origem. O carro não mudou de faixa.",
+    "Transposição é passar de uma faixa demarcada para outra. O carro ficou o tempo todo na mesma.",
+    "Conversão é movimento em ângulo, à esquerda ou à direita, com mudança da direção original.",
+    "Retorno é a inversão total do sentido. Os dois veículos continuaram no mesmo sentido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "No dia a dia chamam tudo pelo mesmo nome, mas o Anexo I olha a faixa de cada veículo.",
+   "macete": "Mesma faixa, saiu e voltou: ultrapassagem. Faixas distintas: passagem."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Sobre as definições do Anexo I do CTB, analise os itens.\nI. Cruzamento é a interseção de duas vias em nível.\nII. Interseção abrange cruzamento em nível, entroncamento e bifurcação.\nIII. Entroncamento e bifurcação ficam fora do conceito de interseção.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas",
+    "I e II, apenas",
+    "II, apenas",
+    "I e III, apenas",
+    "I, II e III"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Cruzamento e Interseção",
+   "trecho": "todo cruzamento em nível, entroncamento ou bifurcação, incluindo as áreas formadas por tais cruzamentos",
+   "explicacao": "Interseção é o conceito maior. Dentro dela estão o cruzamento em nível, o entroncamento, a bifurcação e as áreas formadas por eles. Todo cruzamento é interseção, mas nem toda interseção é cruzamento.",
+   "comentarios": [
+    "O item II também está certo, porque repete o que a definição de interseção abrange.",
+    "O cruzamento é uma das formas de interseção. O entroncamento e a bifurcação também entram no conceito.",
+    "O item I também está certo. O Anexo I define cruzamento como interseção de duas vias em nível.",
+    "O item III está errado. Entroncamento e bifurcação são citados na própria definição de interseção.",
+    "Os itens II e III se contradizem. O item III nega o que a definição de interseção diz."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Decida primeiro qual dos conceitos é o maior e abrange os outros.",
+   "macete": "Interseção é a família. Cruzamento, entroncamento e bifurcação são os membros."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um veículo destinado ao transporte de carga tem tara de 2.100 kg e lotação de 1.300 kg. Pelas definições do Anexo I do CTB, o peso bruto total e o tipo desse veículo são:",
+   "alternativas": [
+    "3.400 kg e caminhão",
+    "3.400 kg e camioneta",
+    "2.100 kg e caminhonete",
+    "3.400 kg e caminhonete",
+    "1.300 kg e utilitário"
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I, Peso bruto total e Caminhonete",
+   "trecho": "veículo destinado ao transporte de carga com peso bruto total de até três mil e quinhentos quilogramas",
+   "explicacao": "Faça em dois passos. Peso bruto total é tara mais lotação: 2.100 mais 1.300 dá 3.400 kg. Veículo de carga até 3.500 kg é caminhonete. Passou disso, é caminhão. A banca troca caminhonete por camioneta.",
+   "comentarios": [
+    "A soma está certa, mas caminhão é o veículo de carga com mais de 3.500 kg de peso bruto total.",
+    "A soma está certa, mas camioneta é veículo misto, de passageiros e carga no mesmo compartimento.",
+    "Os 2.100 kg são só a tara. O peso bruto total soma a tara com a lotação.",
+    "A soma da tara com a lotação dá 3.400 kg. Veículo de carga até 3.500 kg é caminhonete.",
+    "Os 1.300 kg são só a lotação. E utilitário é veículo misto, e não de carga."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Primeiro some os dois pesos. Depois compare o total com o marco que separa os veículos de carga.",
+   "macete": "Tara mais lotação dá o peso bruto total. Carga até 3.500 kg é caminhonete, acima é caminhão."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Segundo o Anexo I do CTB, a tara de um veículo NÃO inclui o peso:",
+   "alternativas": [
+    "dos passageiros e da carga",
+    "do combustível",
+    "da roda sobressalente",
+    "da carroçaria e do equipamento",
+    "do extintor de incêndio"
+   ],
+   "correta": "A",
+   "base": "CTB, Anexo I, Tara e Lotação",
+   "trecho": "carga útil máxima, incluindo condutor e passageiros, que o veículo transporta",
+   "explicacao": "Tara é o veículo pronto para rodar, mas vazio: carroçaria, combustível, ferramentas, estepe, extintor e fluido. Lotação é a carga útil máxima, com condutor e passageiros. A soma das duas é o peso bruto total.",
+   "comentarios": [
+    "Passageiros e carga entram na lotação. A tara é o peso próprio do veículo.",
+    "O combustível está na lista da tara, ao lado da carroçaria e do equipamento.",
+    "A roda sobressalente aparece de forma expressa na definição de tara.",
+    "A definição começa pelo peso próprio do veículo somado ao da carroçaria e do equipamento.",
+    "O extintor é citado na definição de tara, junto com o fluido de arrefecimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Imagine o veículo pronto para sair, antes de alguém entrar. O que ainda não está nele?",
+   "macete": "Tara é o veículo pronto e vazio. Lotação é gente e carga."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O cruzamento, no mesmo nível, entre uma via e uma linha férrea é definido no Anexo I do CTB como:",
+   "alternativas": [
+    "passagem subterrânea",
+    "interseção de vias",
+    "viaduto ferroviário",
+    "entroncamento",
+    "passagem de nível"
+   ],
+   "correta": "E",
+   "base": "CTB, Anexo I, Passagem de nível",
+   "trecho": "todo cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria",
+   "explicacao": "A palavra que resolve é férrea. Cruzou com trilho no mesmo nível, é passagem de nível. O trilho de bonde com pista própria também entra. A banca usa passagem subterrânea porque o nome é parecido.",
+   "comentarios": [
+    "A passagem subterrânea fica em desnível, abaixo da via. O enunciado fala em mesmo nível.",
+    "A interseção é entre vias, como no cruzamento em nível. Com a linha férrea, o nome é outro.",
+    "O viaduto passa por cima, em nível superior. Aqui os dois se cruzam no mesmo nível.",
+    "O entroncamento é uma forma de interseção entre vias. Não envolve linha férrea na definição.",
+    "É o cruzamento de nível entre uma via e uma linha férrea ou trilho de bonde com pista própria."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Repare em duas informações do enunciado: a altura em que os caminhos se encontram e o tipo de caminho que corta a via."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A indicação luminosa de permissão ou impedimento de locomoção na faixa apropriada, dirigida a quem anda a pé, é chamada no Anexo I do CTB de:",
+   "alternativas": [
+    "passarela de pedestres",
+    "refúgio de pedestres",
+    "foco de pedestres",
+    "faixa de travessia",
+    "luz de posição"
+   ],
+   "correta": "C",
+   "base": "CTB, Anexo I, Foco de pedestres",
+   "trecho": "indicação luminosa de permissão ou impedimento de locomoção na faixa apropriada",
+   "explicacao": "O termo foco aparece no art. 69 do CTB: onde houver foco de pedestres, obedecer às indicações das luzes. É o semáforo do pedestre, com a permissão e o impedimento de atravessar.",
+   "comentarios": [
+    "Passarela é obra em desnível aéreo para transpor a via. Ela não é uma indicação luminosa.",
+    "Refúgio é a parte da via, protegida, usada durante a travessia. Não é uma luz.",
+    "É a definição de foco de pedestres: a luz que permite ou impede a locomoção na faixa.",
+    "A faixa é a marca no chão. A definição do enunciado trata da indicação luminosa.",
+    "Luz de posição fica no veículo e indica a presença e a largura dele. Não é dirigida ao pedestre."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia o começo da definição: ela descreve uma obra, um espaço, uma pintura ou um sinal que acende?"
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um condutor para o carro na faixa de rolamento porque o veículo da frente parou por causa de um congestionamento. Ninguém embarcou nem desembarcou. Pelo Anexo I do CTB, houve:",
+   "alternativas": [
+    "parada",
+    "interrupção de marcha",
+    "estacionamento",
+    "operação de carga e descarga",
+    "retenção do veículo"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Interrupção de marcha",
+   "trecho": "imobilização do veículo para atender circunstância momentânea do trânsito",
+   "explicacao": "Pergunte por que o veículo está imóvel. Trânsito momentâneo, interrupção de marcha. Embarque ou desembarque, parada. Além desse tempo, estacionamento. Carga, operação de carga e descarga.",
+   "comentarios": [
+    "A parada tem finalidade própria: embarque ou desembarque de passageiros. Isso não ocorreu no caso.",
+    "O veículo ficou imóvel para atender uma circunstância momentânea do trânsito.",
+    "O estacionamento dura mais do que o necessário para embarque ou desembarque. Aqui a causa foi o trânsito.",
+    "Não houve carregamento nem descarregamento. A imobilização veio do congestionamento.",
+    "Retenção é medida administrativa aplicada pelo agente. O caso é uma situação comum do trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte o motivo de o veículo estar imóvel. O condutor quis parar para alguma finalidade?",
+   "macete": "Trânsito parou: interrupção. Embarque ou desembarque: parada. Passou disso: estacionamento."
+  },
+  {
+   "id": "q12",
+   "enunciado": "De acordo com o Anexo I do CTB, o acostamento é a parte da via, diferenciada da pista de rolamento, destinada:",
+   "alternativas": [
+    "à ultrapassagem em emergência e à circulação de motocicletas",
+    "ao estacionamento livre de veículos e à circulação de ciclomotores",
+    "à separação de duas pistas de rolamento com sentidos opostos",
+    "à parada ou estacionamento em emergência e a pedestres e bicicletas",
+    "à circulação exclusiva de ciclos, com separação física do tráfego"
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I, Acostamento",
+   "trecho": "destinada à parada ou estacionamento de veículos, em caso de emergência, e à circulação de pedestres e bicicletas, quando não houver local apropriado para esse fim",
+   "explicacao": "A definição tem duas partes: veículos, só em emergência; e pedestres e bicicletas, quando não houver local apropriado. A banca apaga a palavra emergência ou coloca motocicleta no lugar de bicicleta.",
+   "comentarios": [
+    "A definição não fala em ultrapassagem nem em motocicletas. Fala em parada ou estacionamento em emergência.",
+    "O estacionamento é só em caso de emergência. Ciclomotores não aparecem na definição.",
+    "Separar duas pistas de rolamento é a função do canteiro central.",
+    "Pedestres e bicicletas usam o acostamento quando não houver local apropriado para eles.",
+    "Essa é a ideia da ciclovia, que é pista própria. O acostamento não é exclusivo de ciclos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A definição tem duas partes: uma para veículos, em situação especial, e outra para quem não tem lugar próprio.",
+   "macete": "Acostamento: veículo só em emergência, pedestre e bicicleta quando falta local próprio."
+  }
+ ]
+}

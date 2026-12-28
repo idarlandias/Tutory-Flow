@@ -1,0 +1,403 @@
+{
+ "chave": "quiz-di-servicos-e-orgaos-publicos",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Serviços públicos e órgãos públicos",
+ "assunto": "Servicos publicos e orgaos publicos",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 8.987/1995 (concessões e permissões), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem presta o serviço público",
+   "pontos": [
+    {
+     "texto": "Concessão: por licitação, a pessoa jurídica ou consórcio, com prazo determinado.",
+     "base": "Lei 8.987/1995, art. 2º, II"
+    },
+    {
+     "texto": "Permissão: também por licitação, a pessoa física ou jurídica, a título precário e por contrato de adesão.",
+     "base": "Lei 8.987/1995, arts. 2º, IV, e 40"
+    },
+    {
+     "texto": "Subconcessão exige previsão no contrato, autorização expressa e concorrência.",
+     "base": "Lei 8.987/1995, art. 26"
+    },
+    {
+     "texto": "Serviço geral não separa usuários. Serviço individual mede o uso de cada um.",
+     "base": "Doutrina"
+    }
+   ]
+  },
+  {
+   "titulo": "Quando a concessão tem problema",
+   "pontos": [
+    {
+     "texto": "Intervenção: por decreto. O procedimento começa em 30 dias e termina em até 180.",
+     "base": "Lei 8.987/1995, arts. 32 e 33"
+    },
+    {
+     "texto": "Trocar o controle da empresa sem anuência prévia do poder concedente leva à caducidade.",
+     "base": "Lei 8.987/1995, art. 27"
+    },
+    {
+     "texto": "Se o poder público descumpre o contrato, a empresa pede a rescisão na Justiça e mantém o serviço até a decisão definitiva.",
+     "base": "Lei 8.987/1995, art. 39"
+    }
+   ]
+  },
+  {
+   "titulo": "Órgão, entidade e teoria do órgão",
+   "pontos": [
+    {
+     "texto": "Órgão não tem personalidade jurídica. Entidade tem.",
+     "base": "Lei 9.784/1999, art. 1º, § 2º"
+    },
+    {
+     "texto": "Teoria do órgão: a conduta do agente é atribuída à pessoa jurídica. Por isso, o réu é o Município, e não a Secretaria.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "Órgão composto tem outros órgãos dentro. Órgão colegiado decide pela vontade conjunta dos membros.",
+     "base": "Doutrina"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Pessoa física pode receber concessão pela definição da Lei 8.987/1995?",
+   "verso": "Não. A concessão vai para pessoa jurídica ou consórcio. A permissão aceita pessoa física.",
+   "base": "Lei 8.987/1995, art. 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Por qual ato se faz a intervenção na concessão?",
+   "verso": "Por decreto do poder concedente, que indica o interventor e o prazo.",
+   "base": "Lei 8.987/1995, art. 32, parágrafo único"
+  },
+  {
+   "id": "c03",
+   "frente": "O que acontece com os bens reversíveis no fim da concessão?",
+   "verso": "Voltam ao poder concedente.",
+   "base": "Lei 8.987/1995, art. 35, § 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Quais são os quatro tipos de órgão quanto à posição, do topo à base?",
+   "verso": "Independentes, autônomos, superiores e subalternos.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c05",
+   "frente": "O que diz a teoria do órgão?",
+   "verso": "Que a conduta do agente em serviço é atribuída à pessoa jurídica que o órgão integra.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é a diferença entre desconcentrar e descentralizar?",
+   "verso": "Desconcentrar divide tarefas dentro da mesma pessoa jurídica. Descentralizar passa a tarefa a outra pessoa.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c07",
+   "frente": "Quantas datas de vencimento a concessionária estadual deve oferecer ao usuário, no mínimo?",
+   "verso": "Seis datas opcionais, dentro do mês de vencimento.",
+   "base": "Lei 8.987/1995, art. 7º-A"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Dona Célia, pessoa física, quer transportar passageiros em uma linha rural do Município, por sua conta e risco. A Prefeitura pretende usar uma forma de delegação da Lei 8.987/1995 que aceite pessoa física. A forma adequada é a:",
+   "alternativas": [
+    "concessão, a título precário e sem licitação.",
+    "permissão, a título precário e sem licitação.",
+    "concessão, por prazo determinado e com licitação.",
+    "permissão, a título precário e com licitação."
+   ],
+   "correta": "D",
+   "base": "Lei 8.987/1995, art. 2º, IV",
+   "trecho": "a delegação, a título precário, mediante licitação, da prestação de serviços públicos",
+   "explicacao": "Pessoa física só cabe na permissão. A concessão é feita a pessoa jurídica ou consórcio de empresas. As duas passam por licitação, e é nisso que a banca costuma mexer.",
+   "comentarios": [
+    "A concessão vai para pessoa jurídica ou consórcio, com licitação e prazo determinado. Precária é a permissão.",
+    "A permissão é precária, mas a lei exige licitação também para ela.",
+    "As duas características são da concessão, mas ela não é feita a pessoa física na definição da lei.",
+    "O art. 2º, IV, define a permissão assim e aceita pessoa física ou jurídica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Decida primeiro quem pode receber o serviço. Depois confira se a escolha precisa de disputa.",
+   "macete": "Pessoa física? Permissão. E as duas formas têm licitação."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Os donos de uma concessionária de água venderam o controle da empresa a outro grupo e só avisaram o Município depois do negócio fechado. Pela Lei 8.987/1995, a transferência do controle societário sem prévia anuência do poder concedente implica:",
+   "alternativas": [
+    "a encampação do serviço.",
+    "a caducidade da concessão.",
+    "a rescisão pedida pela concessionária.",
+    "a reversão do contrato para permissão."
+   ],
+   "correta": "B",
+   "base": "Lei 8.987/1995, art. 27",
+   "trecho": "sem prévia anuência do poder concedente implicará a caducidade da concessão",
+   "explicacao": "O poder concedente escolheu aquela empresa em licitação, por isso precisa concordar antes com a troca de controle. Avisar depois não resolve. A consequência é a caducidade, e não a encampação.",
+   "comentarios": [
+    "A encampação é a retomada por interesse público, com lei autorizativa e indenização prévia. Não é resposta a uma falha.",
+    "O art. 27 liga a falta de anuência prévia à caducidade, que é a extinção por conduta da concessionária.",
+    "A rescisão do art. 39 parte da concessionária, quando o poder concedente descumpre o contrato.",
+    "Reversão é a volta dos bens ao poder concedente. A lei não transforma concessão em permissão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja de quem partiu a falha e qual forma de extinção combina com isso.",
+   "macete": "Caducidade: culpa da concessionária. Encampação: interesse público."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma concessionária de transporte afirma que o Município deixou de cumprir o contrato há meses e quer encerrar a concessão por esse motivo. Conforme a Lei 8.987/1995, a empresa:",
+   "alternativas": [
+    "pode rescindir por notificação e parar o serviço em trinta dias.",
+    "pode declarar a caducidade e devolver os ônibus.",
+    "deve ir à Justiça e manter o serviço até a decisão transitada em julgado.",
+    "deve ir à Justiça, mas pode parar o serviço ao propor a ação."
+   ],
+   "correta": "C",
+   "base": "Lei 8.987/1995, art. 39, parágrafo único",
+   "trecho": "não poderão ser interrompidos ou paralisados, até a decisão judicial transitada em julgado",
+   "explicacao": "O descumprimento pelo poder público não dá à empresa o direito de abandonar os usuários. Ela pede a rescisão na Justiça e continua prestando o serviço até não caber mais recurso.",
+   "comentarios": [
+    "A lei não permite que a empresa encerre por conta própria. É preciso ação judicial.",
+    "A caducidade é declarada pelo poder concedente, por falha da concessionária. Aqui a falha é do Município.",
+    "O art. 39 exige ação própria e proíbe parar o serviço antes da decisão definitiva.",
+    "A ação é mesmo o caminho, mas propô-la não autoriza a paralisação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    null,
+    "verbo"
+   ],
+   "dica": "Pense em quem ficaria prejudicado se a empresa resolvesse o conflito sozinha.",
+   "macete": "Rescisão pela concessionária: ação na Justiça e serviço rodando até o fim."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Diante de graves falhas em uma concessão, o Município decretou intervenção para garantir o serviço adequado. A Lei 8.987/1995 fixa prazos para instaurar o procedimento que comprova as causas e para concluí-lo. Esses prazos são, respectivamente:",
+   "alternativas": [
+    "30 dias e até 180 dias.",
+    "30 dias e até 90 dias.",
+    "60 dias e até 180 dias.",
+    "15 dias e até 120 dias."
+   ],
+   "correta": "A",
+   "base": "Lei 8.987/1995, art. 33, caput e § 2º",
+   "trecho": "deverá ser concluído no prazo de até cento e oitenta dias",
+   "explicacao": "A intervenção é feita por decreto e é passageira. Se o procedimento não terminar no prazo, a intervenção é considerada inválida.",
+   "comentarios": [
+    "O art. 33 dá trinta dias para instaurar, e o § 2º limita a conclusão a cento e oitenta dias.",
+    "O primeiro prazo está certo, mas a conclusão pode ir até cento e oitenta dias.",
+    "O limite para concluir está certo. A instauração, porém, tem de ocorrer em trinta dias.",
+    "Nenhum dos dois prazos está no art. 33. A lei fala em trinta e em cento e oitenta dias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "São dois prazos: um curto, para começar, e outro bem maior, para terminar.",
+   "macete": "Intervenção: 30 para abrir, 180 para fechar."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma aula, a professora comparou dois serviços. A iluminação das ruas beneficia todos os que passam, sem medir o uso de cada um. A água encanada chega a cada casa, com consumo medido. Esses serviços são, respectivamente:",
+   "alternativas": [
+    "individual (uti singuli) e geral (uti universi).",
+    "geral (uti universi) e individual (uti singuli).",
+    "geral (uti universi) nos dois casos.",
+    "individual (uti singuli) nos dois casos."
+   ],
+   "correta": "B",
+   "base": "Doutrina: classificação dos serviços públicos",
+   "explicacao": "A pergunta que resolve é se dá para saber quanto cada pessoa usou. Se não dá, o serviço é geral. Se dá, é individual. Só o individual pode ser cobrado por consumo.",
+   "comentarios": [
+    "Os conceitos foram invertidos. Geral é o que não separa usuários, e individual é o que mede o uso de cada um.",
+    "A luz da rua não tem usuário definido. A água atende usuários conhecidos, com consumo próprio.",
+    "A água encanada tem usuário individualizado e consumo medido. Ela não é serviço geral.",
+    "Na iluminação das ruas não há como separar o uso de cada pessoa. Falta usuário definido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte se é possível saber quanto cada pessoa usou do serviço.",
+   "macete": "Universi lembra universo: todos. Singuli lembra singular: cada um."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Com o aumento da frota, a Prefeitura dividiu as tarefas da Secretaria de Mobilidade e criou, dentro dela, a Coordenadoria de Fiscalização. A coordenadoria não tem patrimônio nem personalidade jurídica próprios. Houve:",
+   "alternativas": [
+    "descentralização, por outorga do serviço.",
+    "descentralização, por delegação do serviço.",
+    "desconcentração, com criação de uma entidade.",
+    "desconcentração, com criação de um órgão."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, art. 1º, § 2º, I e II; doutrina",
+   "trecho": "a unidade de atuação dotada de personalidade jurídica",
+   "explicacao": "Desconcentrar é repartir tarefas entre órgãos da mesma pessoa jurídica. Descentralizar é passar a tarefa a outra pessoa. O enunciado dá a pista ao dizer que a unidade não tem personalidade própria.",
+   "comentarios": [
+    "Na outorga, a lei passa o serviço a outra pessoa jurídica. A coordenadoria continua dentro da Prefeitura.",
+    "A delegação transfere a execução a outra pessoa, como uma concessionária. Não foi o que ocorreu.",
+    "A palavra inicial está certa, mas entidade tem personalidade jurídica. A coordenadoria é órgão.",
+    "As tarefas foram divididas dentro da mesma pessoa jurídica, em uma unidade sem personalidade própria."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Conte quantas pessoas jurídicas existem depois da mudança.",
+   "macete": "Desconcentrar é dividir dentro de casa. Descentralizar é entregar a outra pessoa."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Durante uma remoção feita por agente municipal em serviço, o carro de Hugo foi danificado. Ele quer processar a Secretaria de Trânsito, órgão da Prefeitura. Pela teoria do órgão, a ação deve ser proposta contra:",
+   "alternativas": [
+    "o Município, pois a ele se atribui a conduta do agente.",
+    "a Secretaria, pois todo órgão tem personalidade jurídica.",
+    "a Secretaria, pois o agente é seu representante legal.",
+    "o Prefeito, pois ele é o chefe de todos os órgãos."
+   ],
+   "correta": "A",
+   "base": "CF, art. 37, § 6º; doutrina: teoria do órgão ou da imputação",
+   "explicacao": "A teoria do órgão diz que a vontade do agente é atribuída à pessoa jurídica. Como a Secretaria é apenas uma parte do Município, quem pode ser réu é o Município.",
+   "comentarios": [
+    "O órgão não tem personalidade. O que o agente faz em serviço é atribuído à pessoa jurídica que o órgão integra.",
+    "Órgão é centro de competências sem personalidade jurídica própria. Quem responde é a pessoa jurídica.",
+    "A teoria da representação foi superada. E a Secretaria não é pessoa jurídica para responder.",
+    "A conduta é atribuída à pessoa jurídica, e não à pessoa física que chefia o Executivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Descubra quem tem personalidade jurídica nessa história.",
+   "macete": "O órgão age, a pessoa jurídica responde."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um conselho municipal decide pelo voto conjunto de nove membros. Ele não tem outros órgãos dentro de sua estrutura. Quanto à estrutura e à atuação, esse conselho é um órgão:",
+   "alternativas": [
+    "composto e colegiado.",
+    "composto e singular.",
+    "simples e colegiado.",
+    "simples e singular."
+   ],
+   "correta": "C",
+   "base": "Doutrina: classificação dos órgãos públicos",
+   "explicacao": "São duas perguntas separadas. Estrutura: há outros órgãos dentro dele? Atuação: quantas pessoas decidem? A pegadinha é achar que nove membros fazem o órgão ser composto.",
+   "comentarios": [
+    "A atuação está certa. Composto, porém, é o órgão que reúne outros órgãos menores, o que não ocorre aqui.",
+    "Ter vários membros não torna o órgão composto. E a decisão conjunta não é de órgão singular.",
+    "Não há outros órgãos dentro dele, e a decisão nasce da vontade conjunta dos membros.",
+    "A estrutura está certa, mas singular é o órgão que decide por um só titular."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Número de membros e número de órgãos internos são coisas diferentes.",
+   "macete": "Composto conta órgãos. Colegiado conta pessoas que decidem."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um manual descreve certos órgãos assim: ficam na cúpula da administração, logo abaixo dos que nascem diretamente da Constituição, e auxiliam esses últimos. Os Ministérios são o exemplo dado. Quanto à posição estatal, trata-se de órgãos:",
+   "alternativas": [
+    "independentes.",
+    "superiores.",
+    "subalternos.",
+    "autônomos."
+   ],
+   "correta": "D",
+   "base": "Doutrina: classificação dos órgãos públicos",
+   "explicacao": "A escada tem quatro degraus: independentes, autônomos, superiores e subalternos. O nome superiores engana, porque sugere o topo, mas eles estão no terceiro degrau.",
+   "comentarios": [
+    "Independentes são os que nascem da Constituição, como a Presidência da República. Os descritos vêm logo abaixo.",
+    "Os superiores têm direção e comando, mas estão abaixo da cúpula, como gabinetes e coordenadorias.",
+    "Os subalternos cuidam da execução, como protocolos e seções de expediente. Não ficam na cúpula.",
+    "Ficam na cúpula, logo abaixo dos independentes. Ministérios e Secretarias de Estado são os exemplos clássicos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Monte a escada dos quatro tipos e conte os degraus a partir do topo.",
+   "macete": "De cima para baixo: independente, autônomo, superior, subalterno."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma concessionária de rodovia estuda repassar tarefas a outras empresas e consultou a Lei 8.987/1995. Sobre as regras que ela encontrou, assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "Os contratos dela com terceiros seguem o direito privado.",
+    "Ela responde pelos prejuízos causados a usuários e a terceiros.",
+    "A subconcessão dispensa concorrência quando autorizada pelo poder concedente.",
+    "A subconcessão depende de previsão no contrato de concessão."
+   ],
+   "correta": "C",
+   "base": "Lei 8.987/1995, arts. 25 e 26",
+   "trecho": "A outorga de subconcessão será sempre precedida de concorrência",
+   "explicacao": "A subconcessão reúne três exigências: previsão no contrato, autorização expressa do poder concedente e concorrência. A frase errada trocou soma por alternativa, como se a autorização dispensasse a disputa.",
+   "comentarios": [
+    "O art. 25, § 2º, diz isso, e não cria relação jurídica entre os terceiros e o poder concedente.",
+    "É a regra do art. 25. A fiscalização do poder concedente não exclui nem atenua essa responsabilidade.",
+    "O art. 26, § 1º, exige concorrência sempre. A autorização é outro requisito, e um não substitui o outro.",
+    "A lei admite a subconcessão nos termos do contrato e com autorização expressa do poder concedente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare contratar um fornecedor com passar adiante uma parte da própria concessão.",
+   "macete": "Subconcessão: contrato prevê, poder autoriza e há concorrência."
+  }
+ ]
+}

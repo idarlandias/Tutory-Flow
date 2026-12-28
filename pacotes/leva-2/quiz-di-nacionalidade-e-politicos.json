@@ -1,0 +1,467 @@
+{
+ "chave": "quiz-di-nacionalidade-e-politicos",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Nacionalidade e direitos políticos (CF, arts. 12 a 16)",
+ "assunto": "Nacionalidade e direitos politicos (art. 12 ao 16)",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Constituição Federal compilada, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Nacionalidade",
+   "pontos": [
+    {
+     "texto": "Nascido no Brasil é nato, mesmo com pais estrangeiros. A exceção é a dos pais que estão a serviço do país deles.",
+     "base": "CF, art. 12, I, a"
+    },
+    {
+     "texto": "Nascido no exterior com pai ou mãe brasileira é nato se um deles estava a serviço do Brasil, se foi registrado em repartição brasileira ou se mora no Brasil e opta depois da maioridade.",
+     "base": "CF, art. 12, I, b e c"
+    },
+    {
+     "texto": "Naturalização: um ano de residência ininterrupta e idoneidade moral para quem vem de país de língua portuguesa. Para qualquer estrangeiro, mais de quinze anos ininterruptos sem condenação penal.",
+     "base": "CF, art. 12, II"
+    },
+    {
+     "texto": "Só nato pode ser Presidente ou Vice da República, Presidente da Câmara ou do Senado, Ministro do Supremo, diplomata, oficial das Forças Armadas e Ministro da Defesa.",
+     "base": "CF, art. 12, § 3º"
+    }
+   ]
+  },
+  {
+   "titulo": "Candidatura e parentes",
+   "pontos": [
+    {
+     "texto": "Presidente, Governador e Prefeito podem ser reeleitos uma vez seguida. Para outro cargo, devem renunciar até seis meses antes do pleito.",
+     "base": "CF, art. 14, §§ 5º e 6º"
+    },
+    {
+     "texto": "Cônjuge e parentes até o segundo grau do chefe do Executivo são inelegíveis no território dele, salvo se já têm mandato e buscam a reeleição.",
+     "base": "CF, art. 14, § 7º"
+    },
+    {
+     "texto": "Militar alistável é elegível. Com menos de dez anos de serviço, afasta-se. Com mais de dez, é agregado e, se eleito, vai para a inatividade na diplomação.",
+     "base": "CF, art. 14, § 8º"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinhas",
+   "pontos": [
+    {
+     "texto": "Cassação de direitos políticos é proibida. A banca escreve cassação no lugar de perda ou suspensão.",
+     "base": "CF, art. 15"
+    },
+    {
+     "texto": "Adquirir outra nacionalidade não tira a brasileira desde a EC 131/2023. A perda por vontade própria exige pedido expresso.",
+     "base": "CF, art. 12, § 4º, II"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Filho de brasileiro a serviço do Brasil, nascido no exterior, precisa optar para ser nato?",
+   "verso": "Não. Basta que o pai ou a mãe estivesse a serviço da República Federativa do Brasil.",
+   "base": "CF, art. 12, I, b"
+  },
+  {
+   "id": "c02",
+   "frente": "A lei comum pode criar diferença entre brasileiro nato e naturalizado?",
+   "verso": "Não. Só a própria Constituição pode fazer essa distinção.",
+   "base": "CF, art. 12, § 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "O que o português com residência permanente precisa para ter os direitos do brasileiro?",
+   "verso": "Reciprocidade em favor de brasileiros. Ficam de fora os casos previstos na Constituição.",
+   "base": "CF, art. 12, § 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Quais são os símbolos da República?",
+   "verso": "A bandeira, o hino, as armas e o selo nacionais. Estados, Distrito Federal e Municípios podem ter símbolos próprios.",
+   "base": "CF, art. 13, §§ 1º e 2º"
+  },
+  {
+   "id": "c05",
+   "frente": "Quais são as condições de elegibilidade?",
+   "verso": "Nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento, domicílio eleitoral na circunscrição, filiação partidária e idade mínima.",
+   "base": "CF, art. 14, § 3º"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem é inelegível em qualquer eleição?",
+   "verso": "Quem não pode alistar-se e o analfabeto.",
+   "base": "CF, art. 14, § 4º"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual o prazo para impugnar o mandato na Justiça Eleitoral?",
+   "verso": "Quinze dias contados da diplomação. A ação corre em segredo de justiça.",
+   "base": "CF, art. 14, §§ 10 e 11"
+  },
+  {
+   "id": "c08",
+   "frente": "Recusar obrigação imposta a todos e também a prestação alternativa afeta os direitos políticos?",
+   "verso": "Sim. É um dos casos de perda ou suspensão da lista do art. 15.",
+   "base": "CF, art. 15, IV"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Ingrid nasceu em Fortaleza. Os pais dela são estrangeiros e só moravam no Brasil porque estavam a serviço do governo do país deles. Aos 19 anos, ela pergunta se é brasileira nata. Pela Constituição, Ingrid:",
+   "alternativas": [
+    "é nata, pois basta ter nascido em território nacional.",
+    "é nata, se optar pela nacionalidade após a maioridade.",
+    "não é nata, pois os pais estavam a serviço de seu país.",
+    "é naturalizada desde o dia em que nasceu no Brasil."
+   ],
+   "correta": "C",
+   "base": "CF, art. 12, I, a",
+   "trecho": "ainda que de pais estrangeiros, desde que estes não estejam a serviço de seu país",
+   "explicacao": "Quem nasce no Brasil é nato, mesmo com pais estrangeiros. A exceção é a dos pais que estão a serviço do país deles. A banca costuma contar só a regra e esconder a exceção.",
+   "comentarios": [
+    "Nascer no Brasil é a regra geral, mas a Constituição abre exceção quando os pais estrangeiros estão a serviço do país deles.",
+    "A opção depois da maioridade foi feita para quem nasce no exterior e tem pai ou mãe brasileira, o que não é o caso.",
+    "É a exceção do nascimento em solo brasileiro: filho de estrangeiros que estão aqui a serviço do próprio país não é brasileiro nato.",
+    "Naturalização não vem do nascimento. Ela depende de pedido e dos requisitos do art. 12, II."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Não olhe só para o lugar do nascimento. Veja também o que os pais faziam no Brasil.",
+   "macete": "Nasceu aqui, é nato, salvo se os pais estrangeiros estavam a serviço do país deles."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Davi nasceu no exterior. A mãe é brasileira, trabalhava lá em uma empresa privada e não registrou o filho em repartição brasileira. Hoje, com 34 anos, ele mora no Ceará e quer ser reconhecido como brasileiro nato. Pela Constituição, ele:",
+   "alternativas": [
+    "pode optar pela nacionalidade, em qualquer tempo após a maioridade.",
+    "perdeu o direito, pois a opção só pode ser feita até os 21 anos.",
+    "só pode ser naturalizado, pois nasceu fora do território nacional.",
+    "já é nato sem nenhum ato, pois basta ter mãe ou pai brasileiro."
+   ],
+   "correta": "A",
+   "base": "CF, art. 12, I, c",
+   "trecho": "optem, em qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira",
+   "explicacao": "O nascido no exterior com pai ou mãe brasileira é nato por dois caminhos: registro em repartição brasileira ou residência no Brasil com opção. A opção é feita depois da maioridade e não tem prazo final. A troca comum é inventar uma idade limite.",
+   "comentarios": [
+    "Filho de mãe brasileira nascido fora e sem registro vira nato se morar no Brasil e optar, sem limite de idade depois da maioridade.",
+    "A Constituição não fixa idade máxima. Ela diz que a opção é feita em qualquer tempo, depois de atingida a maioridade.",
+    "Quem tem pai ou mãe brasileira pode ser nato mesmo nascendo no exterior, pelo registro ou pela opção.",
+    "O parentesco sozinho não basta quando a mãe não estava a serviço do Brasil. Falta o registro ou a opção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Confira se a Constituição fixa um prazo final para essa escolha ou só um momento inicial.",
+   "macete": "Nasceu fora e o pai ou a mãe é do Brasil: registro lá, ou morar aqui e optar quando quiser, já maior."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Tomé veio de um país de língua portuguesa. Ulrich nasceu em um país de língua alemã e quer usar a naturalização do art. 12, II, b, da Constituição. Sem contar os outros requisitos, os tempos de residência ininterrupta exigidos de Tomé e de Ulrich são, respectivamente:",
+   "alternativas": [
+    "um ano e mais de dez anos.",
+    "dois anos e mais de quinze anos.",
+    "quinze anos e mais de um ano.",
+    "um ano e mais de quinze anos."
+   ],
+   "correta": "D",
+   "base": "CF, art. 12, II, a e b",
+   "trecho": "residência por um ano ininterrupto e idoneidade moral",
+   "explicacao": "Quem vem de país de língua portuguesa precisa de um ano de residência ininterrupta e idoneidade moral. O estrangeiro de qualquer nacionalidade precisa de mais de quinze anos ininterruptos e de não ter condenação penal. A banca inverte os prazos ou troca quinze por dez.",
+   "comentarios": [
+    "O primeiro prazo confere, mas o estrangeiro de qualquer nacionalidade precisa de mais de quinze anos, não de dez.",
+    "Para o originário de país de língua portuguesa, a Constituição pede só um ano ininterrupto.",
+    "Os prazos aparecem invertidos. O tempo menor é o de quem vem de país de língua portuguesa.",
+    "Língua portuguesa: um ano ininterrupto e idoneidade moral. Qualquer nacionalidade: mais de quinze anos ininterruptos, sem condenação penal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Pense em quem a Constituição favorece por causa da língua e veja a ordem pedida no enunciado.",
+   "macete": "País de língua portuguesa: um ano. Qualquer nacionalidade: mais de quinze anos."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Helga, 40 anos, estrangeira de origem, naturalizou-se brasileira e entrou na vida pública. Ela preenche todos os outros requisitos legais e quer saber que cargo a Constituição não reserva a brasileiro nato. Entre os citados, ela pode ocupar o de:",
+   "alternativas": [
+    "Presidente da Câmara dos Deputados.",
+    "Senadora da República.",
+    "Ministra do Supremo Tribunal Federal.",
+    "oficial das Forças Armadas."
+   ],
+   "correta": "B",
+   "base": "CF, art. 12, § 3º",
+   "trecho": "São privativos de brasileiro nato os cargos",
+   "explicacao": "A lista dos cargos privativos de nato é fechada: Presidente e Vice, Presidente da Câmara, Presidente do Senado, Ministro do Supremo, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. Ser parlamentar não exige ser nato. A troca é confundir o membro da Casa com quem a preside.",
+   "comentarios": [
+    "Esse cargo está na lista dos privativos de brasileiro nato. O naturalizado pode ser Deputado, mas não presidir a Câmara.",
+    "O cargo de Senador não está na lista do art. 12, § 3º. O que se reserva ao nato é a Presidência do Senado.",
+    "Ministro do Supremo é cargo privativo de brasileiro nato, pois está na linha de substituição do Presidente.",
+    "O oficialato nas Forças Armadas está no art. 12, § 3º, VI, como privativo de brasileiro nato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "Lembre a lista do art. 12, § 3º. Ela junta a linha de substituição do Presidente, a diplomacia e a defesa do país.",
+   "macete": "Naturalizado pode ser Deputado e Senador. Só não pode presidir a Câmara nem o Senado."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Murilo, brasileiro nato, vive há dez anos no exterior. Por vontade própria, pediu e obteve a nacionalidade daquele país. Ele nunca fez pedido algum às autoridades brasileiras. Pelo texto atual da Constituição, Murilo:",
+   "alternativas": [
+    "perdeu a nacionalidade, pois adquiriu outra por vontade própria.",
+    "continua brasileiro, pois não pediu a perda da nacionalidade.",
+    "continua brasileiro, mas passa à condição de naturalizado.",
+    "perdeu a nacionalidade, salvo se a outra lhe foi imposta."
+   ],
+   "correta": "B",
+   "base": "CF, art. 12, § 4º, II, com a redação da EC 131/2023",
+   "trecho": "fizer pedido expresso de perda da nacionalidade brasileira perante autoridade brasileira competente",
+   "explicacao": "Adquirir outra nacionalidade não faz perder a brasileira. A perda vem de pedido expresso do interessado ou do cancelamento da naturalização por sentença. Material antigo ainda ensina a regra anterior a 2023.",
+   "comentarios": [
+    "Essa era a regra antiga. A EC 131/2023 tirou da lista de perda a aquisição de outra nacionalidade.",
+    "Desde a EC 131/2023, a perda por vontade própria depende de pedido expresso à autoridade brasileira competente.",
+    "Ter outra nacionalidade não muda a origem. O nato continua nato e não vira naturalizado.",
+    "A ressalva da nacionalidade imposta por outro país fazia parte do texto antigo e foi revogada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Essa regra mudou em 2023. Pergunte que atitude do próprio brasileiro a Constituição passou a exigir.",
+   "macete": "Outra nacionalidade não tira a brasileira. Quem quer sair tem de pedir."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Sabrina, brasileira nata, já tinha uma segunda nacionalidade e fez pedido expresso de perda da brasileira. A perda foi declarada. Anos depois, ela se arrependeu e quer voltar a ser brasileira. Pela Constituição, a renúncia que ela fez:",
+   "alternativas": [
+    "é definitiva e impede qualquer nova aquisição da nacionalidade.",
+    "só permite que ela volte como naturalizada, após quinze anos.",
+    "perde o efeito por si só, no dia em que ela voltar a morar no país.",
+    "não impede readquirir a nacionalidade originária, nos termos da lei."
+   ],
+   "correta": "D",
+   "base": "CF, art. 12, § 5º, incluído pela EC 131/2023",
+   "trecho": "não impede o interessado de readquirir sua nacionalidade brasileira originária, nos termos da lei",
+   "explicacao": "Desde 2023, o brasileiro pode renunciar à nacionalidade por pedido expresso. Essa renúncia não fecha a porta: ele pode readquirir a nacionalidade originária, nos termos da lei. A banca troca originária por naturalizada ou diz que o ato é definitivo.",
+   "comentarios": [
+    "A Constituição diz o contrário: a renúncia não impede o interessado de readquirir a nacionalidade.",
+    "O que se readquire é a nacionalidade originária. O prazo de quinze anos é de outra regra, a do estrangeiro.",
+    "Não há retorno automático pela mudança de endereço. A reaquisição segue os termos da lei.",
+    "É o que diz o § 5º do art. 12: quem renunciou pode readquirir a nacionalidade brasileira originária, nos termos da lei."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Leia o parágrafo final do art. 12 e veja se a renúncia é um caminho sem volta.",
+   "macete": "Renunciou, pode readquirir, e volta como originária."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Na mesa de alistamento de um cartório eleitoral, um atendente estuda três situações:\nI. Lindalva, 45 anos, não sabe ler nem escrever e quer votar.\nII. Pietro, italiano, mora no Brasil há 20 anos e não se naturalizou.\nIII. Caio, 18 anos, está no período do serviço militar obrigatório.\nPela Constituição, não pode alistar-se como eleitor o que consta em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "C",
+   "base": "CF, art. 14, §§ 1º e 2º",
+   "trecho": "Não podem alistar-se como eleitores os estrangeiros e, durante o período do serviço militar obrigatório, os conscritos",
+   "explicacao": "O § 2º do art. 14 traz só dois impedidos de se alistar: o estrangeiro e o conscrito durante o serviço militar obrigatório. O analfabeto está em outra lista, a do voto facultativo. Ele vota, mas não pode ser eleito.",
+   "comentarios": [
+    "A pessoa analfabeta pode alistar-se e votar, de forma facultativa. O impedimento atinge também o conscrito.",
+    "O analfabeto tem alistamento facultativo, não proibido. E faltou o estrangeiro, que não pode alistar-se.",
+    "Estrangeiro e conscrito, durante o serviço militar obrigatório, não podem alistar-se. Lindalva pode, se quiser.",
+    "Só dois dos três estão impedidos. Para o analfabeto, o alistamento e o voto são facultativos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista"
+   ],
+   "dica": "Separe quem pode escolher se vota de quem não pode nem tirar o título.",
+   "macete": "Título negado a dois: estrangeiro e conscrito. Analfabeto vota se quiser."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Otoniel é Prefeito e está no segundo ano do mandato. Ele decidiu disputar uma vaga de Deputado Estadual na próxima eleição. Conforme a Constituição, para concorrer a esse outro cargo, ele deve:",
+   "alternativas": [
+    "renunciar ao mandato até seis meses antes do pleito.",
+    "renunciar ao mandato até três meses antes do pleito.",
+    "licenciar-se do mandato até seis meses antes do pleito.",
+    "licenciar-se do mandato até a data da convenção do partido."
+   ],
+   "correta": "A",
+   "base": "CF, art. 14, § 6º",
+   "trecho": "devem renunciar aos respectivos mandatos até seis meses antes do pleito",
+   "explicacao": "Presidente, Governador e Prefeito que querem outro cargo devem renunciar até seis meses antes do pleito. A banca troca o verbo renunciar por licenciar-se ou mexe no prazo.",
+   "comentarios": [
+    "Para outro cargo, o chefe do Executivo precisa renunciar, e o prazo da Constituição é de até seis meses antes do pleito.",
+    "O ato está certo, mas o prazo não. A Constituição fala em até seis meses antes do pleito.",
+    "A Constituição usa o verbo renunciar. Licença é afastamento temporário e não basta.",
+    "Nem o ato nem o momento conferem. O texto exige renúncia, com prazo contado do pleito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "verbo",
+    "conceito"
+   ],
+   "dica": "Atenção a dois pontos do texto: o verbo usado e o prazo contado da eleição.",
+   "macete": "Outro cargo: renúncia, seis meses antes."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Cícera é irmã da esposa do Prefeito de um Município, que está no mandato há três anos. Ela nunca foi eleita para nada e quer ser candidata a Vereadora nesse mesmo Município. Pela Constituição, Cícera é:",
+   "alternativas": [
+    "elegível, pois a regra só alcança parentes consanguíneos.",
+    "elegível, pois a proibição vai somente até o primeiro grau.",
+    "inelegível em todo o Estado, enquanto durar o mandato dele.",
+    "inelegível no Município, por ser parente afim de segundo grau."
+   ],
+   "correta": "D",
+   "base": "CF, art. 14, § 7º",
+   "trecho": "até o segundo grau ou por adoção",
+   "explicacao": "Cônjuge e parentes consanguíneos ou afins, até o segundo grau ou por adoção, são inelegíveis no território de jurisdição do Prefeito. A ressalva é para quem já tem mandato e disputa a reeleição. Cícera nunca foi eleita, então a ressalva não a ajuda.",
+   "comentarios": [
+    "O texto cita parentes consanguíneos ou afins. Cunhado é parente por afinidade e entra na regra.",
+    "A inelegibilidade alcança os parentes até o segundo grau, e a cunhada está nesse grau.",
+    "A restrição vale no território de jurisdição do titular. No caso do Prefeito, é o Município.",
+    "A cunhada é parente afim de segundo grau, dentro do limite do art. 14, § 7º, e não tem mandato para se encaixar na ressalva."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "Três perguntas resolvem: que parentes entram na regra, até que grau e em qual território.",
+   "macete": "Parente do chefe até o segundo grau não concorre no território dele, salvo se já tem mandato e busca a reeleição."
+  },
+  {
+   "id": "q10",
+   "enunciado": "O sargento Abel é alistável, tem 14 anos de serviço militar e foi escolhido candidato a Vereador. Ele quer saber o que acontece com a carreira dele. Segundo a Constituição, Abel:",
+   "alternativas": [
+    "deverá afastar-se da atividade já no registro da candidatura.",
+    "será agregado e, se eleito, passará à inatividade na diplomação.",
+    "será agregado e, se eleito, passará à inatividade no dia da posse.",
+    "não poderá ser eleito, pois militar da ativa é sempre inelegível."
+   ],
+   "correta": "B",
+   "base": "CF, art. 14, § 8º, II",
+   "trecho": "passará automaticamente, no ato da diplomação, para a inatividade",
+   "explicacao": "O militar alistável pode ser eleito. Com menos de dez anos de serviço, deve afastar-se da atividade. Com mais de dez, é agregado e, se eleito, passa para a inatividade na diplomação. A banca costuma trocar diplomação por posse.",
+   "comentarios": [
+    "Afastar-se da atividade é a regra de quem tem menos de dez anos de serviço. Abel tem quatorze.",
+    "Com mais de dez anos de serviço, o militar é agregado e, se eleito, vai para a inatividade no ato da diplomação.",
+    "O momento está trocado. A passagem para a inatividade é automática no ato da diplomação.",
+    "O militar alistável é elegível. O texto só impõe condições, conforme o tempo de serviço."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "O tempo de serviço muda a resposta. Depois, repare em qual ato eleitoral a mudança acontece.",
+   "macete": "Menos de dez, afasta. Mais de dez, agrega e, eleito, vai para a inatividade na diplomação."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Gilmar foi condenado por um crime na primeira instância, recorreu e aguarda o julgamento em liberdade. Não há contra ele outro processo. Um vizinho diz que ele já não pode votar. Pela Constituição, por causa dessa condenação, os direitos políticos de Gilmar:",
+   "alternativas": [
+    "continuam valendo, pois ainda cabe julgar o recurso.",
+    "ficam suspensos desde a data da sentença de primeira instância.",
+    "foram cassados, pois houve sentença criminal condenatória.",
+    "ficam suspensos até a decisão do recurso e depois são devolvidos."
+   ],
+   "correta": "A",
+   "base": "CF, art. 15, III",
+   "trecho": "condenação criminal transitada em julgado, enquanto durarem seus efeitos",
+   "explicacao": "O art. 15 proíbe a cassação de direitos políticos. A condenação criminal só os suspende depois de transitar em julgado e enquanto durarem seus efeitos. Gilmar recorreu e está solto, então nada mudou para ele.",
+   "comentarios": [
+    "A condenação criminal só suspende os direitos políticos depois do trânsito em julgado, isto é, quando não cabe mais recurso.",
+    "Falta o trânsito em julgado. Sentença que ainda pode mudar com o recurso não gera esse efeito.",
+    "A cassação de direitos políticos é proibida pela Constituição. Só existem perda ou suspensão.",
+    "A ordem está invertida. O recurso pendente mantém os direitos, e a suspensão só viria com a condenação definitiva."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja em que etapa está o processo e se a condenação ainda pode ser mudada.",
+   "macete": "Direito político não se cassa. Condenação criminal só suspende com trânsito em julgado."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Uma lei que muda regras do processo eleitoral foi publicada e entrou em vigor em abril de um ano em que haveria eleição em outubro. Um candidato quer usar as novas regras já nessa eleição. Pela Constituição, a lei:",
+   "alternativas": [
+    "está em vigor e se aplica à eleição de outubro.",
+    "só entra em vigor um ano depois de publicada.",
+    "está em vigor, mas não se aplica à eleição de outubro.",
+    "só se aplica a eleições após seis meses de vigência."
+   ],
+   "correta": "C",
+   "base": "CF, art. 16",
+   "trecho": "não se aplicando à eleição que ocorra até um ano da data de sua vigência",
+   "explicacao": "O art. 16 separa vigência de aplicação. A lei eleitoral vigora na data da publicação, mas não se aplica à eleição que ocorra até um ano depois. A banca mistura as duas coisas e diz que a lei demora um ano para entrar em vigor.",
+   "comentarios": [
+    "A vigência é imediata, mas entre abril e outubro há menos de um ano, e a aplicação fica barrada.",
+    "A Constituição diz que a lei entra em vigor na data da publicação. O que espera é a aplicação.",
+    "A lei vale desde a publicação, mas não alcança a eleição que ocorra até um ano da data de sua vigência.",
+    "O intervalo do art. 16 é de um ano. Seis meses é o prazo da renúncia do art. 14, § 6º."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "numero"
+   ],
+   "dica": "Uma coisa é a lei estar em vigor. Outra é ela alcançar uma eleição próxima. Conte os meses.",
+   "macete": "Lei eleitoral vigora já, mas só se aplica à eleição que ocorra depois de um ano."
+  }
+ ]
+}

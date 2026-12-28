@@ -1,0 +1,491 @@
+{
+ "chave": "quiz-pt-regencia-verbal-e-nominal",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Regência verbal e nominal",
+ "assunto": "Regencia de nomes e verbos e transitividade",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Manual de Redação da Presidência da República, 3ª edição, portal gov.br",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Verbos que mudam de sentido",
+   "pontos": [
+    {
+     "texto": "Querer algo é desejar. Querer a alguém é estimar.",
+     "base": "Querer"
+    },
+    {
+     "texto": "Proceder a é realizar. Proceder de é ter origem. Sem complemento, é ter fundamento.",
+     "base": "Proceder"
+    },
+    {
+     "texto": "Referir algo é relatar. Referir-se a algo é mencionar.",
+     "base": "Manual, item 11.8.1"
+    }
+   ]
+  },
+  {
+   "titulo": "Coisa e pessoa",
+   "pontos": [
+    {
+     "texto": "Pagar, perdoar e agradecer: a coisa vem sem preposição, e a pessoa vem com a.",
+     "base": "Verbos com dois complementos"
+    },
+    {
+     "texto": "A pessoa vira lhe: agradeceu-lhe a ajuda. Mas assistir, no sentido de ver, pede a ele ou a ela.",
+     "base": "Manual, item 11.8.1"
+    },
+    {
+     "texto": "Declinar de um convite. Incumbir alguém de uma tarefa.",
+     "base": "Manual, item 11.8.1"
+    }
+   ]
+  },
+  {
+   "titulo": "Relativo e nomes",
+   "pontos": [
+    {
+     "texto": "A preposição do verbo vem antes do que: a norma a que se refere, o tema de que falei.",
+     "base": "Manual, item 11.8.1"
+    },
+    {
+     "texto": "Com cujo, a preposição pode vir antes, e o artigo nunca vem depois: por cujas ruas passamos.",
+     "base": "Cujo"
+    },
+    {
+     "texto": "Coerente com, digno de, desfavorável a, inerente a, hábil em.",
+     "base": "Regência nominal"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Pagou os funcionários o salário ou pagou o salário aos funcionários?",
+   "verso": "Pagou o salário aos funcionários. A pessoa leva a preposição.",
+   "base": "Pagar"
+  },
+  {
+   "id": "c02",
+   "frente": "O colega que confio ou em que confio?",
+   "verso": "Em que confio, ou em quem confio. Confiar pede a preposição em.",
+   "base": "Pronome relativo"
+  },
+  {
+   "id": "c03",
+   "frente": "Assisti à aula: assisti-lhe ou assisti a ela?",
+   "verso": "Assisti a ela. No sentido de ver, assistir não aceita lhe.",
+   "base": "Manual, item 11.8.1"
+  },
+  {
+   "id": "c04",
+   "frente": "Coerente pede qual preposição?",
+   "verso": "Com: coerente com as imagens.",
+   "base": "Regência nominal"
+  },
+  {
+   "id": "c05",
+   "frente": "O que significa \"querer aos netos\"?",
+   "verso": "Ter afeto por eles. Com a preposição a, querer é estimar.",
+   "base": "Querer"
+  },
+  {
+   "id": "c06",
+   "frente": "Procedeu a contagem ou procedeu à contagem?",
+   "verso": "Procedeu à contagem. No sentido de realizar, pede a preposição a.",
+   "base": "Proceder"
+  },
+  {
+   "id": "c07",
+   "frente": "Por cujas ruas ou por cujas as ruas?",
+   "verso": "Por cujas ruas. Depois de cujo não se usa artigo.",
+   "base": "Cujo"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a frase em que o verbo \"querer\" significa \"ter afeto, estimar\" e segue a norma-padrão.",
+   "alternativas": [
+    "O morador quer uma rua segura.",
+    "A banca quer respostas curtas.",
+    "A avó quer muito aos netos.",
+    "O aluno quer passar no concurso.",
+    "A turma quer um horário melhor."
+   ],
+   "correta": "C",
+   "base": "Regência de querer",
+   "trecho": "Queria muito aos seus amigos.",
+   "explicacao": "Querer algo é desejar, sem preposição. Querer a alguém é ter afeto, com a preposição a. A preposição é a pista: ela só aparece em \"aos netos\".",
+   "comentarios": [
+    "Aqui o sentido é desejar. O verbo não pede preposição: quer uma rua.",
+    "O sentido é desejar ou exigir. A frase está correta, mas não fala de afeto.",
+    "No sentido de estimar, querer pede a preposição a: quer aos netos, isto é, tem afeto por eles.",
+    "Querer se liga a outro verbo e indica vontade. Não há ideia de estima.",
+    "O verbo indica desejo, com objeto direto: um horário. Não é o sentido pedido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Troque o verbo por \"desejar\" e depois por \"ter afeto por\" em cada frase.",
+   "macete": "Querer a coisa: desejar. Querer a alguém, com preposição: estimar."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Assinale a frase correta quanto à regência do verbo \"pagar\", segundo a norma-padrão.",
+   "alternativas": [
+    "A prefeitura pagou os servidores o abono.",
+    "A prefeitura pagou ao abono os servidores.",
+    "A prefeitura pagou dos servidores o abono.",
+    "A prefeitura pagou o abono aos servidores.",
+    "A prefeitura pagou ao abono aos servidores."
+   ],
+   "correta": "D",
+   "base": "Regência de pagar",
+   "explicacao": "Pagar tem dois complementos: a coisa, sem preposição, e a pessoa, com a preposição a. Perdoar e agradecer seguem o mesmo modelo: perdoou a dívida ao cliente.",
+   "comentarios": [
+    "Falta a preposição antes de quem recebe. O certo é aos servidores.",
+    "A preposição está no termo errado. O abono é a coisa paga e vem sem ela.",
+    "Pagar pede a preposição a para quem recebe, e não a preposição de.",
+    "O que se paga vem sem preposição, e quem recebe vem com a: o abono aos servidores.",
+    "A coisa paga é objeto direto. Só quem recebe leva a preposição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe a coisa paga de quem recebe e veja qual dos dois pede preposição.",
+   "macete": "Paga-se a coisa à pessoa. A preposição é da pessoa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase em que o verbo \"proceder\" significa \"realizar\" e segue a norma-padrão.",
+   "alternativas": [
+    "A comissão procedeu à contagem dos votos.",
+    "A comissão procedeu a contagem dos votos.",
+    "O ônibus procede da cidade vizinha.",
+    "A queixa do morador não procede.",
+    "O aluno procedeu mal na aula."
+   ],
+   "correta": "A",
+   "base": "Regência de proceder",
+   "trecho": "Procedeu-se à contagem dos votos",
+   "explicacao": "Proceder muda de sentido conforme a construção: proceder a é realizar, proceder de é ter origem, e proceder sem complemento é ter fundamento ou comportar-se.",
+   "comentarios": [
+    "No sentido de realizar, proceder pede a preposição a. Com a contagem, forma-se a crase.",
+    "O sentido é realizar, mas falta a preposição. No masculino, seria \"procedeu ao exame\".",
+    "Aqui o sentido é vir de algum lugar. O verbo indica origem e pede a preposição de.",
+    "O sentido é ter fundamento. O verbo não tem complemento.",
+    "O sentido é comportar-se. O verbo vem com o advérbio mal, e não com complemento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Troque o verbo por \"realizar\". Depois, na frase que servir, confira a preposição.",
+   "macete": "Proceder a: realizar. Proceder de: vir de."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em \"A moradora agradeceu a ajuda ao agente\", a troca de \"ao agente\" por um pronome resulta em:",
+   "alternativas": [
+    "agradeceu-o a ajuda.",
+    "agradeceu-se a ajuda.",
+    "agradeceu-a ao agente.",
+    "agradeceu-lhe ao agente.",
+    "agradeceu-lhe a ajuda."
+   ],
+   "correta": "E",
+   "base": "Agradecer: objeto direto e indireto",
+   "explicacao": "A coisa agradecida é objeto direto: a ajuda. A pessoa é objeto indireto: ao agente. Para a pessoa, usa-se lhe. O mesmo vale para pagar e perdoar.",
+   "comentarios": [
+    "O pronome o substitui objeto direto. O objeto direto já é a ajuda.",
+    "O pronome se mudaria o sentido: a ajuda foi agradecida, sem dizer a quem.",
+    "Nessa versão, o pronome a substituiu a ajuda, e o termo pedido continuou na frase.",
+    "O pronome lhe já representa o agente. Repetir o termo não é trocar um pelo outro.",
+    "Agradece-se algo a alguém. Quem recebe o agradecimento é objeto indireto, representado por lhe."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra se o termo que será trocado tem preposição.",
+   "macete": "Agradecer, pagar e perdoar: a coisa sem preposição, a pessoa com a. Pessoa vira lhe."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Leia: \"A reunião ______ me lembro foi na sala ______ trabalho hoje.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "que / em que",
+    "de que / em que",
+    "de que / que",
+    "em que / de que",
+    "que / que"
+   ],
+   "correta": "B",
+   "base": "Preposição antes do pronome relativo",
+   "explicacao": "Desmonte a frase: eu me lembro da reunião, eu trabalho na sala. A preposição que aparece aí vai para antes do que: a reunião de que me lembro, a sala em que trabalho.",
+   "comentarios": [
+    "A forma lembrar-se pede a preposição de. Sem ela, a primeira lacuna fica incompleta.",
+    "Quem se lembra, lembra-se de algo. Quem trabalha, trabalha em algum lugar. As preposições vêm antes do que.",
+    "Falta a preposição em: trabalho em uma sala, logo, a sala em que trabalho.",
+    "As preposições estão trocadas. Lembro-me de algo e trabalho em algum lugar.",
+    "Os dois verbos pedem preposição, e ela deve aparecer antes do pronome relativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Monte uma frase simples com cada verbo e veja qual preposição aparece.",
+   "macete": "O verbo do fim escolhe a preposição que vem antes do que."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Assinale a frase correta quanto à regência, segundo a norma-padrão.",
+   "alternativas": [
+    "O colega que confio faltou hoje.",
+    "A norma a que o texto se refere mudou.",
+    "A vaga que concorro é na capital.",
+    "O tema que falei cai na prova.",
+    "O apoio que preciso vem do grupo."
+   ],
+   "correta": "B",
+   "base": "Preposição antes do pronome relativo",
+   "trecho": "Esses são os recursos de que o Estado dispõe",
+   "explicacao": "Na fala, é comum soltar a preposição: o colega que confio, o tema que falei. Na norma-padrão, ela fica: em que confio, de que falei, a que concorro.",
+   "comentarios": [
+    "Confiar pede em: confio no colega. O certo é \"o colega em que confio\" ou \"em quem confio\".",
+    "Referir-se pede a preposição a, e ela está antes do que: refere-se a uma norma.",
+    "Concorrer pede a: concorro a uma vaga. O certo é \"a vaga a que concorro\".",
+    "Falar, nesse sentido, pede de: falei do tema. O certo é \"o tema de que falei\".",
+    "Precisar pede de: preciso de apoio. O certo é \"o apoio de que preciso\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia o verbo do meio de cada frase e pergunte qual preposição ele pede.",
+   "macete": "Verbo pede preposição? Ela vai para antes do que."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Leia: \"O bairro ______ ruas passamos é o mais antigo da cidade.\" Segundo a norma-padrão, a lacuna é preenchida por:",
+   "alternativas": [
+    "cujas",
+    "por cujas as",
+    "por cujas",
+    "de cujas",
+    "por que as"
+   ],
+   "correta": "C",
+   "base": "Cujo com preposição",
+   "explicacao": "São duas decisões. Há posse, ruas do bairro, então cabe cujas. O verbo passar pede por, então a preposição vem antes: o bairro por cujas ruas passamos.",
+   "comentarios": [
+    "Falta a preposição pedida por passar: passamos pelas ruas do bairro.",
+    "Depois de cujo e cuja não se usa artigo. A palavra já se liga ao nome seguinte.",
+    "Passamos por ruas, e as ruas são do bairro. Cujas liga os dois nomes, e a preposição vem antes.",
+    "Passar, no sentido de atravessar, pede por, e não de.",
+    "O pronome que não indica posse. Para ligar bairro e ruas, usa-se cujas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Desmonte em duas ideias: as ruas são do bairro, e nós passamos por elas.",
+   "macete": "Cujo: preposição pode vir antes, artigo nunca vem depois."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Leia: \"O relato é coerente ______ as imagens, e a equipe é digna ______ elogio.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "a / de",
+    "com / a",
+    "de / com",
+    "em / para",
+    "com / de"
+   ],
+   "correta": "E",
+   "base": "Regência nominal: coerente e digno",
+   "explicacao": "Regência nominal se aprende por grupo. Com a preposição com: coerente, compatível, cuidadoso. Com a preposição de: digno, capaz, desejoso, isento.",
+   "comentarios": [
+    "Coerente não pede a. Uma coisa é coerente com outra.",
+    "Digno pede de: digno de elogio, digno de confiança.",
+    "As preposições estão trocadas: coerente com algo, digno de algo.",
+    "Nenhum dos dois adjetivos pede essas preposições nesse sentido.",
+    "Coerente pede com, e digno pede de. São regências fixas dos dois adjetivos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense em expressões comuns com cada adjetivo e na preposição que sempre aparece nelas.",
+   "macete": "Coerente e compatível com. Digno e capaz de."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Assinale a frase INCORRETA quanto à regência nominal, segundo a norma-padrão.",
+   "alternativas": [
+    "O morador é desfavorável da mudança.",
+    "O risco é inerente ao serviço.",
+    "O aluno está ansioso por férias.",
+    "O chefe é indiferente a críticas.",
+    "A agente é hábil em negociar."
+   ],
+   "correta": "A",
+   "base": "Regência nominal: desfavorável",
+   "explicacao": "Favorável e desfavorável pedem a mesma preposição: a. O enunciado quer a frase com erro, e as outras quatro usam a preposição certa de cada adjetivo.",
+   "comentarios": [
+    "Desfavorável pede a preposição a, como favorável: desfavorável à mudança.",
+    "Inerente pede a preposição a: inerente ao serviço. A frase segue a norma.",
+    "Ansioso aceita a preposição por: ansioso por férias. A frase segue a norma.",
+    "Indiferente pede a: indiferente a críticas. A frase segue a norma.",
+    "Hábil pede em: hábil em negociar. A frase segue a norma."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Junte cada adjetivo à palavra “algo” e pense na preposição que costuma vir entre os dois.",
+   "macete": "Pedem a: favorável, desfavorável, inerente, indiferente, alheio."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em \"Assistimos à cerimônia\", com o verbo no sentido de ver, a troca de \"à cerimônia\" por um pronome resulta em:",
+   "alternativas": [
+    "Assistimos-lhe.",
+    "Assistimo-la.",
+    "Assistimos ela.",
+    "Assistimos a ela.",
+    "Assistimos na mesma."
+   ],
+   "correta": "D",
+   "base": "Pronome com assistir",
+   "trecho": "Não assisti à reunião ontem. Não assisti a ela.",
+   "explicacao": "O Manual de Redação dá o modelo: \"Não assisti à reunião ontem. Não assisti a ela\". O pronome lhe fica para outros verbos, como obedecer, e para assistir no sentido de ajudar.",
+   "comentarios": [
+    "Nesse sentido, assistir não aceita lhe. Usa-se a preposição com o pronome: a ela.",
+    "O pronome la substitui objeto direto. Assistir, no sentido de ver, pede preposição.",
+    "Falta a preposição, e o pronome ela não serve de objeto direto na norma-padrão.",
+    "No sentido de ver, assistir pede a preposição a e usa a forma a ele, a ela.",
+    "A preposição em não é pedida por assistir nesse sentido. Quem vê, assiste a algo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre que nem todo complemento com a preposição a pode virar \"lhe\".",
+   "macete": "Assistir (ver) e aspirar (desejar): a ele, a ela, nunca lhe."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Leia: \"O vereador declinou ______ convite e incumbiu o assessor ______ avisar a equipe.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "ao / de",
+    "do / a",
+    "no / para",
+    "ao / a",
+    "do / de"
+   ],
+   "correta": "E",
+   "base": "Regência de declinar e incumbir",
+   "trecho": "Declinou das homenagens que lhe eram devidas.",
+   "explicacao": "Declinar de algo é recusar. Incumbir alguém de algo é dar uma tarefa. Também existe incumbir a alguém alguma coisa, mas na frase a pessoa vem sem preposição, então a tarefa vem com de.",
+   "comentarios": [
+    "Declinar não pede a nesse sentido. Quem rejeita um convite declina do convite.",
+    "Incumbir alguém pede a preposição de: incumbiu o assessor de avisar.",
+    "Declinar e incumbir pedem de nas duas construções da frase.",
+    "Os dois verbos pedem a mesma preposição na frase, e ela não é a.",
+    "Declinar, no sentido de rejeitar, pede de. Incumbir alguém também pede de: de avisar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Observe que \"o assessor\" aparece sem preposição. Isso define como vem a tarefa.",
+   "macete": "Declinar de um convite. Incumbir alguém de uma tarefa."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Compare: I. \"O agente referiu o fato ao chefe.\" II. \"O agente referiu-se ao fato no relatório.\" Segundo a norma-padrão, é correto afirmar que:",
+   "alternativas": [
+    "as duas estão corretas e têm sentidos iguais, com ou sem o pronome se.",
+    "só a I está correta, pois o verbo referir não aceita o pronome se.",
+    "as duas estão corretas: em I, referir é relatar; em II, referir-se é fazer menção.",
+    "só a II está correta, pois o verbo referir sempre vem com o pronome se.",
+    "as duas estão erradas, pois o verbo referir pede a preposição de."
+   ],
+   "correta": "C",
+   "base": "Regência de referir e referir-se",
+   "trecho": "Referiu as informações (referiu-as) ao encarregado.",
+   "explicacao": "O pronome muda a regência e o sentido. Referir as informações ao encarregado é relatá-las. Referir-se às informações é citá-las. Quem só conhece a segunda forma tende a achar que a primeira está errada.",
+   "comentarios": [
+    "Os sentidos são diferentes. Em I, o agente contou o fato. Em II, apenas fez menção a ele.",
+    "A forma referir-se existe e é muito usada. Ela pede a preposição a.",
+    "Referir algo é contar, sem preposição. Referir-se a algo é mencionar.",
+    "No sentido de relatar, referir vem sem o pronome e tem objeto direto: o fato.",
+    "A preposição de não cabe em nenhuma. Em I, a coisa vem sem preposição. Em II, vem com a."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque o verbo por \"contar\" em uma frase e por \"mencionar\" na outra.",
+   "macete": "Referir algo: relatar. Referir-se a algo: mencionar."
+  }
+ ]
+}

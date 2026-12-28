@@ -1,0 +1,470 @@
+{
+ "chave": "quiz-ctb-normas-na-pratica",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Normas de circulação na prática (CTB, arts. 26 a 59 e 63 a 67)",
+ "assunto": "Normas gerais de circulacao e conduta (art. 26-67)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "CTB, Lei 9.503/1997, arts. 26 a 67, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Preferência e ultrapassagem",
+   "pontos": [
+    {
+     "texto": "Local sem sinalização: primeiro passa quem vem pela rodovia, se só um dos fluxos vier dela. Depois, quem já está na rotatória. Nos demais casos, quem vem pela direita do condutor.",
+     "base": "CTB, art. 29, III"
+    },
+    {
+     "texto": "Para ultrapassar ônibus parado em embarque ou desembarque, o condutor reduz a velocidade com atenção redobrada ou para.",
+     "base": "CTB, art. 31"
+    }
+   ]
+  },
+  {
+   "titulo": "Conversão e retorno",
+   "pontos": [
+    {
+     "texto": "Via com acostamento e sem local próprio para virar à esquerda ou retornar: espera-se no acostamento, à direita. A pegadinha é mandar esperar no eixo da pista.",
+     "base": "CTB, art. 37"
+    },
+    {
+     "texto": "Para sair pela esquerda, o condutor vai para junto do eixo quando a pista tem dois sentidos, e para o bordo esquerdo quando tem um só.",
+     "base": "CTB, art. 38, II"
+    }
+   ]
+  },
+  {
+   "titulo": "Luzes, parada e porta",
+   "pontos": [
+    {
+     "texto": "À noite, veículo parado para embarque, desembarque, carga ou descarga mantém acesas as luzes de posição.",
+     "base": "CTB, art. 40, VII"
+    },
+    {
+     "texto": "Em via com acostamento, quem para, estaciona ou descarrega fica fora da pista de rolamento.",
+     "base": "CTB, art. 48, § 1º"
+    },
+    {
+     "texto": "Embarque e desembarque são sempre do lado da calçada. Só o condutor pode sair pelo outro lado, depois de conferir que não há perigo.",
+     "base": "CTB, art. 49"
+    }
+   ]
+  },
+  {
+   "titulo": "Duas rodas e competições",
+   "pontos": [
+    {
+     "texto": "Passageiro de moto vai em carro lateral ou em assento suplementar atrás do condutor, com capacete e vestuário de proteção.",
+     "base": "CTB, art. 55"
+    },
+    {
+     "texto": "Bicicleta no contrafluxo só com autorização da autoridade de trânsito e em trecho com ciclofaixa.",
+     "base": "CTB, art. 58, parágrafo único"
+    },
+    {
+     "texto": "Competição em via aberta exige permissão prévia da autoridade de trânsito, e o ensaio também conta.",
+     "base": "CTB, art. 67"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Cruzamento sem sinalização, um veículo vem de rodovia e outro de via urbana. Quem passa primeiro?",
+   "verso": "O que circula pela rodovia.",
+   "base": "CTB, art. 29, III, a"
+  },
+  {
+   "id": "c02",
+   "frente": "Onde esperar para virar à esquerda em via com acostamento e sem local apropriado?",
+   "verso": "No acostamento, à direita.",
+   "base": "CTB, art. 37"
+  },
+  {
+   "id": "c03",
+   "frente": "Quais luzes ficam acesas à noite no veículo parado para embarque ou carga?",
+   "verso": "As luzes de posição.",
+   "base": "CTB, art. 40, VII"
+  },
+  {
+   "id": "c04",
+   "frente": "Que prerrogativas tem o veículo de utilidade pública em atendimento na via?",
+   "verso": "Livre parada e estacionamento no local do serviço, desde que sinalizado.",
+   "base": "CTB, art. 29, VIII"
+  },
+  {
+   "id": "c05",
+   "frente": "Quem paga a sinalização das vias internas de um condomínio?",
+   "verso": "O condomínio, depois de o órgão com circunscrição sobre a via aprovar os projetos.",
+   "base": "CTB, art. 51"
+  },
+  {
+   "id": "c06",
+   "frente": "O que é preciso para a bicicleta circular no contrafluxo?",
+   "verso": "Autorização da autoridade de trânsito e ciclofaixa no trecho.",
+   "base": "CTB, art. 58, parágrafo único"
+  },
+  {
+   "id": "c07",
+   "frente": "Por onde o ciclomotor não pode circular?",
+   "verso": "Pelas vias de trânsito rápido e sobre as calçadas das vias urbanas.",
+   "base": "CTB, art. 57"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Otávio dirige por uma via urbana e chega a um cruzamento sem nenhuma sinalização. A via que ele vai cruzar é uma rodovia, por onde se aproxima, pela esquerda dele, o carro de Joana. Apenas o fluxo de Joana vem de rodovia. De acordo com o CTB, a preferência de passagem é de:",
+   "alternativas": [
+    "Otávio, porque ele se aproxima pela direita de Joana.",
+    "Joana, porque ela está circulando pela rodovia.",
+    "Otávio, porque a via urbana prevalece sobre a rural.",
+    "quem chegar primeiro à área do cruzamento."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 29, III, a",
+   "trecho": "no caso de apenas um fluxo ser proveniente de rodovia, aquele que estiver circulando por ela",
+   "explicacao": "A regra da direita só vale nos demais casos. Se apenas um dos fluxos vem de rodovia, passa primeiro quem está nela, não importa o lado. A banca pôs Joana à esquerda para puxar o candidato para a regra errada.",
+   "comentarios": [
+    "A regra da direita vale nos demais casos. Aqui um só fluxo vem de rodovia, e isso é decidido antes.",
+    "Quando só um dos fluxos vem de rodovia, a lei dá a preferência a quem circula por ela.",
+    "O CTB não traz essa prevalência. No local sem sinalização, a rodovia é que recebe preferência.",
+    "A ordem de chegada não aparece no art. 29. A lei olha a rodovia, a rotatória e a direita."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "O art. 29 traz uma ordem de casos. Antes de olhar o lado, veja de que tipo de via vem cada fluxo.",
+   "macete": "Sem sinalização, a ordem é: rodovia, rotatória, direita."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um caminhão de uma empresa de energia atende a uma queda de poste. O veículo está identificado e devidamente sinalizado no local do serviço. Um agente de trânsito é chamado para dizer que tratamento o CTB dá a esse veículo de utilidade pública. O agente deve responder que o veículo goza de:",
+   "alternativas": [
+    "livre parada e estacionamento no local da prestação do serviço.",
+    "livre circulação, parada e estacionamento em qualquer via.",
+    "prioridade de passagem no trajeto de ida até o local do serviço.",
+    "livre estacionamento, com dispensa de qualquer sinalização."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 29, VIII",
+   "trecho": "gozam de livre parada e estacionamento no local da prestação de serviço, desde que devidamente sinalizados",
+   "explicacao": "O veículo de utilidade pública tem livre parada e estacionamento, e só no local do serviço. Livre circulação é prerrogativa dos veículos do inciso VII, como ambulância e polícia. A troca entre os dois incisos é clássica.",
+   "comentarios": [
+    "É o que o inciso VIII garante ao veículo em atendimento na via, desde que sinalizado e identificado.",
+    "Livre circulação é dos veículos do inciso VII, como as ambulâncias. Aqui vale só o local do serviço.",
+    "O inciso VIII não dá prioridade de passagem. Ele trata da parada e do estacionamento no atendimento.",
+    "A lei condiciona o benefício à sinalização. Sem ela, o veículo não tem a prerrogativa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "conceito",
+    "verbo"
+   ],
+   "dica": "Separe dois grupos do art. 29: o dos veículos de urgência e o dos serviços como luz e água.",
+   "macete": "Utilidade pública: livre parada e estacionamento, só no local do serviço e com sinalização."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um ônibus urbano está parado no ponto, com passageiros descendo. Fabiana vem logo atrás, em um automóvel, e pretende ultrapassar o ônibus. Não há sinalização especial no trecho. Segundo o CTB, Fabiana deverá:",
+   "alternativas": [
+    "aguardar a saída do ônibus, pois ultrapassá-lo no ponto é proibido.",
+    "ultrapassar pela direita, para ficar longe da pista contrária.",
+    "acionar a buzina de forma contínua até concluir a ultrapassagem.",
+    "reduzir a velocidade, com atenção redobrada, ou parar o veículo."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 31",
+   "trecho": "deverá reduzir a velocidade, dirigindo com atenção redobrada ou parar o veículo com vistas à segurança dos pedestres",
+   "explicacao": "O art. 31 não proíbe a ultrapassagem do ônibus parado. Ele exige reduzir a velocidade com atenção redobrada ou parar, para proteger os pedestres. A banca costuma transformar o cuidado em proibição.",
+   "comentarios": [
+    "A lei não proíbe a ultrapassagem nesse caso. Ela cobra velocidade reduzida e atenção, ou a parada.",
+    "A ultrapassagem é pela esquerda. Pela direita ela passaria no meio de quem está descendo.",
+    "O CTB só admite buzina em toque breve. E o art. 31 pede velocidade reduzida, não aviso sonoro.",
+    "São as duas condutas que o art. 31 admite, com vistas à segurança dos pedestres."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "A regra pensa no pedestre que acabou de descer. O que o condutor precisa fazer para não o atingir?",
+   "macete": "Ônibus parado no ponto: pode ultrapassar, mas devagar e atento, ou então pare."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Joaquim trafega por uma via de pista única e duplo sentido, com acostamento dos dois lados. Ele precisa entrar em um sítio que fica à esquerda, mas não existe local apropriado para a conversão no trecho. Para cumprir o CTB, Joaquim deverá aguardar:",
+   "alternativas": [
+    "junto ao eixo da pista, com a luz indicadora de direção ligada.",
+    "no acostamento da esquerda, no sentido contrário ao fluxo.",
+    "no acostamento, à direita, para cruzar a pista com segurança.",
+    "na faixa em que está, com o pisca-alerta ligado até a pista ficar livre."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 37",
+   "trecho": "o condutor deverá aguardar no acostamento, à direita, para cruzar a pista com segurança",
+   "explicacao": "Em via com acostamento, a conversão à esquerda e o retorno são feitos no local apropriado. Se ele não existe, o condutor espera no acostamento da direita. Esperar no eixo da pista só vale onde não há acostamento.",
+   "comentarios": [
+    "Aproximar-se do eixo é a regra do art. 38. Havendo acostamento, o art. 37 manda sair da pista.",
+    "Para chegar ali ele já teria cruzado a pista. A lei manda aguardar no acostamento à direita.",
+    "É a solução do art. 37 quando a via tem acostamento e não há local próprio para a conversão.",
+    "Parar na pista cria o risco que o artigo quer evitar. O lugar da espera é o acostamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "A via tem acostamento, e isso muda o lugar da espera. Lembre do que o art. 37 diz sobre esse caso.",
+   "macete": "Tem acostamento e não tem local próprio? Espere no acostamento da direita."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Beatriz dirige por uma rua de sentido único, com duas faixas. Ela vai entrar na próxima rua à esquerda. Antes da manobra, conforme o CTB, Beatriz deverá aproximar-se o máximo possível do:",
+   "alternativas": [
+    "bordo esquerdo da pista.",
+    "eixo ou da linha divisória da pista.",
+    "bordo direito da pista.",
+    "acostamento, para cruzar a pista."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 38, II",
+   "trecho": "ou do bordo esquerdo, tratando-se de uma pista de um só sentido",
+   "explicacao": "Para sair pela esquerda, o ponto de aproximação muda com a via. Na pista de dois sentidos é o eixo ou a linha divisória. Na pista de um só sentido, como a do caso, é o bordo esquerdo.",
+   "comentarios": [
+    "A rua tem um só sentido, e para essa situação a lei indica o bordo esquerdo.",
+    "Essa é a regra da pista com circulação nos dois sentidos. A rua de Beatriz tem sentido único.",
+    "O bordo direito serve para quem vai sair pelo lado direito. Beatriz vai entrar à esquerda.",
+    "Aguardar no acostamento é regra de via que tem acostamento, tratada no art. 37."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O ponto de aproximação muda conforme a rua tenha um ou dois sentidos. Volte ao enunciado e confira.",
+   "macete": "Entrar à esquerda: mão dupla, junto ao eixo; mão única, junto ao bordo esquerdo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "São 21 horas. Um motorista de caminhão parou regularmente junto ao meio-fio para descarregar mercadorias e deixou o veículo ligado. Um agente orienta o motorista sobre o uso de luzes nessa situação. De acordo com o CTB, durante a descarga o veículo deverá manter acesas:",
+   "alternativas": [
+    "os faróis em luz alta.",
+    "os faróis em luz baixa.",
+    "as luzes de posição.",
+    "as luzes de rodagem diurna."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 40, VII",
+   "trecho": "o condutor manterá acesas, à noite, as luzes de posição quando o veículo estiver parado para fins de embarque ou desembarque de passageiros e carga ou descarga",
+   "explicacao": "Para o veículo parado à noite em embarque, desembarque, carga ou descarga, a lei pede as luzes de posição. O pisca-alerta fica para imobilização, emergência ou quando a regulamentação da via mandar.",
+   "comentarios": [
+    "A luz alta é para circular em via não iluminada. Parado, o caminhão só ofuscaria os outros.",
+    "A luz baixa é exigida do veículo em circulação. Para o parado em descarga, a lei cita outra luz.",
+    "O inciso VII cita exatamente a parada noturna para carga ou descarga e pede essas luzes.",
+    "Essas luzes têm uso durante o dia. O caso é noturno e a lei pede as de posição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O caminhão está parado e a noite já caiu. A lei separa as luzes de quem circula das luzes de quem está parado.",
+   "macete": "Parado à noite para carga ou passageiro: luzes de posição."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Helena trafega à noite por uma via rural sem iluminação e usa a luz alta. Um carro se aproxima no sentido contrário. Pouco depois, ela passa a seguir de perto outro veículo. Com base no CTB, Helena deverá usar a luz alta:",
+   "alternativas": [
+    "sempre, porque a via não é iluminada.",
+    "exceto ao cruzar com outro veículo ou ao segui-lo.",
+    "exceto ao cruzar com outro veículo, podendo mantê-la ao segui-lo.",
+    "exceto ao seguir outro veículo, podendo mantê-la ao cruzar com ele."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 40, II",
+   "trecho": "nas vias não iluminadas o condutor deve usar luz alta, exceto ao cruzar com outro veículo ou ao segui-lo",
+   "explicacao": "Em via sem iluminação a luz alta é dever, mas com duas exceções: cruzar com outro veículo e seguir outro veículo. Quase sempre a questão lembra só da primeira e esquece a segunda.",
+   "comentarios": [
+    "A regra tem duas exceções no próprio inciso, e as duas aconteceram no caso.",
+    "A lei tira a luz alta nos dois momentos do caso: o cruzamento e o acompanhamento.",
+    "Seguir outro veículo também é exceção, porque o farol alto ofusca pelos retrovisores.",
+    "O cruzamento é a primeira exceção da lei, já que a luz alta atinge quem vem de frente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "A regra da via sem iluminação tem ressalvas. Conte quantas são antes de escolher.",
+   "macete": "Luz alta na via escura, menos em dois momentos: ao cruzar e ao seguir outro veículo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Tiago estacionou o carro ao lado da calçada direita de uma rua de mão dupla. Com ele estão dois passageiros. Antes de abrirem as portas, um agente explica a regra de desembarque do CTB. A orientação correta é a de que o desembarque deve ocorrer:",
+   "alternativas": [
+    "sempre do lado da calçada, inclusive para o condutor.",
+    "do lado que oferecer mais espaço, a critério dos ocupantes.",
+    "do lado da calçada, exceto para os passageiros do banco dianteiro.",
+    "sempre do lado da calçada, exceto para o condutor."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 49, parágrafo único",
+   "trecho": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor",
+   "explicacao": "Todos saem pelo lado da calçada, menos o condutor. Mesmo assim, ninguém abre a porta sem antes conferir se há perigo para os usuários da via. A banca costuma apagar a exceção ou estendê-la aos passageiros.",
+   "comentarios": [
+    "O parágrafo único faz ressalva para o condutor, que pode sair pelo lado da via.",
+    "A lei não deixa a escolha com os ocupantes. O lado é o da calçada, com uma só exceção.",
+    "A exceção é do condutor. O passageiro da frente também sai pelo lado da calçada.",
+    "É a regra literal: lado da calçada para todos, com ressalva apenas para quem dirige."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "verbo",
+    "conceito",
+    null
+   ],
+   "dica": "A regra é uma só para quase todos dentro do carro. Pense em quem ficaria sem saída prática se ela não tivesse ressalva.",
+   "macete": "Todos saem pela calçada. Só o condutor pode sair pelo outro lado."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Nair quer levar a sobrinha adulta na garupa da motocicleta e pergunta a um agente quais são as exigências do CTB para o transporte de passageiros nesse tipo de veículo. O agente lista quatro regras. Assinale a INCORRETA.",
+   "alternativas": [
+    "O passageiro pode ir no assento suplementar, à frente do condutor.",
+    "O passageiro pode ir em carro lateral acoplado ao veículo.",
+    "O passageiro deve utilizar capacete de segurança.",
+    "O passageiro deve usar vestuário de proteção, conforme o Contran."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 55",
+   "trecho": "em carro lateral acoplado aos veículos ou em assento suplementar atrás do condutor",
+   "explicacao": "O passageiro da moto pode ir em dois lugares: no carro lateral acoplado ou no assento suplementar atrás do condutor. Nunca à frente. Capacete e vestuário de proteção também são exigidos dele.",
+   "comentarios": [
+    "A lei diz atrás do condutor. A troca de atrás por à frente torna essa regra falsa.",
+    "O art. 55 admite o carro lateral ao lado da opção do assento suplementar.",
+    "O capacete é a primeira condição que a lei impõe para transportar passageiro.",
+    "A exigência de vestuário consta do inciso III, com as especificações do Contran."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Três frases seguem o art. 55. Confira com calma a posição de quem vai de carona e o equipamento exigido.",
+   "macete": "Passageiro de moto: carro lateral ou assento atrás do condutor, com capacete e vestuário de proteção."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma prefeitura quer permitir que ciclistas circulem no sentido contrário ao dos carros em uma rua do centro. A equipe técnica consulta o CTB para saber se isso é possível. A conclusão adequada é a de que essa circulação:",
+   "alternativas": [
+    "é proibida em qualquer hipótese, por ser contramão.",
+    "é livre, sem depender de autorização ou de obra no trecho.",
+    "poderá ser autorizada, desde que o trecho tenha ciclofaixa.",
+    "poderá ser autorizada, desde que o trecho tenha acostamento."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 58, parágrafo único",
+   "trecho": "poderá autorizar a circulação de bicicletas no sentido contrário ao fluxo dos veículos automotores, desde que dotado o trecho com ciclofaixa",
+   "explicacao": "A regra é a bicicleta seguir o sentido da via. A autoridade de trânsito pode autorizar o contrafluxo, com uma condição: o trecho precisa ter ciclofaixa. A banca troca a ciclofaixa por acostamento ou por calçada.",
+   "comentarios": [
+    "O parágrafo único do art. 58 abre essa possibilidade, com autorização e ciclofaixa.",
+    "A lei pede as duas coisas: autorização da autoridade de trânsito e ciclofaixa no trecho.",
+    "É o que a lei permite à autoridade de trânsito com circunscrição sobre a via.",
+    "O acostamento não é a condição citada. O CTB exige que o trecho tenha ciclofaixa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    null,
+    "conceito"
+   ],
+   "dica": "A regra é seguir o mesmo sentido dos carros. Lembre o que o parágrafo único do art. 58 diz sobre isso e que condição ele põe.",
+   "macete": "Bicicleta no contrafluxo pede duas coisas: autorização e ciclofaixa."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um clube pretende realizar uma corrida de bicicletas em avenida aberta à circulação e procura o órgão de trânsito do município. O servidor explica o que o CTB exige para provas ou competições desportivas nesse tipo de via. Assinale a informação INCORRETA.",
+   "alternativas": [
+    "É necessária caução ou fiança para cobrir danos materiais à via.",
+    "É necessário contrato de seguro em favor de terceiros.",
+    "É necessário recolher antes o valor dos custos operacionais do órgão.",
+    "Os ensaios da prova na mesma via dispensam a permissão da autoridade."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 67",
+   "trecho": "As provas ou competições desportivas, inclusive seus ensaios, em via aberta à circulação, só poderão ser realizadas mediante prévia permissão da autoridade de trânsito",
+   "explicacao": "A permissão prévia vale para a prova e também para os ensaios. Os outros requisitos são autorização da confederação ou entidade estadual filiada, caução ou fiança, seguro para terceiros e recolhimento dos custos operacionais.",
+   "comentarios": [
+    "O inciso II traz essa garantia, voltada aos possíveis danos materiais à via.",
+    "O inciso III pede seguro contra riscos e sinistros em favor de terceiros.",
+    "O inciso IV manda recolher previamente os custos em que o órgão vai incorrer.",
+    "O art. 67 inclui os ensaios na exigência de permissão prévia, por isso essa informação é falsa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O art. 67 começa dizendo o que precisa de permissão. Lembre até onde vai essa exigência.",
+   "macete": "Competição na via: permissão, caução ou fiança, seguro e custos pagos antes. O ensaio segue a mesma regra."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Os moradores de um condomínio de casas querem instalar placas de velocidade nas ruas internas. O síndico afirma que a prefeitura deve pagar pela sinalização. Um morador discorda e cita o CTB. Nas vias internas de condomínios constituídos por unidades autônomas, a sinalização de regulamentação será implantada e mantida:",
+   "alternativas": [
+    "pelo órgão de trânsito, após pedido aprovado em assembleia.",
+    "pelo condomínio, após aprovação dos projetos pelo órgão de trânsito.",
+    "pelo condomínio, sem necessidade de aprovação dos projetos.",
+    "pelo órgão de trânsito, com rateio dos custos entre os moradores."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 51",
+   "trecho": "será implantada e mantida às expensas do condomínio, após aprovação dos projetos pelo órgão ou entidade com circunscrição sobre a via",
+   "explicacao": "O condomínio paga, mas não decide sozinho. O projeto passa antes pela aprovação do órgão com circunscrição sobre a via. As trocas comuns são inverter quem paga e retirar a aprovação.",
+   "comentarios": [
+    "A despesa não é do órgão. Ele aprova o projeto, e o condomínio paga a sinalização.",
+    "O art. 51 junta as duas partes: despesa do condomínio e aprovação prévia do órgão com circunscrição.",
+    "A despesa é mesmo do condomínio, mas a lei exige que o órgão aprove antes os projetos.",
+    "O CTB não prevê implantação pelo órgão com rateio. A sinalização corre às expensas do condomínio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "verbo",
+    "orgao"
+   ],
+   "dica": "São duas perguntas: quem paga a placa e quem confere o projeto. Lembre o que o art. 51 diz de cada uma.",
+   "macete": "No condomínio, o condomínio paga e o órgão de trânsito aprova."
+  }
+ ]
+}

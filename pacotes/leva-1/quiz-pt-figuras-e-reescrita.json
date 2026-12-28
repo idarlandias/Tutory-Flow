@@ -1,0 +1,453 @@
+{
+ "chave": "quiz-pt-figuras-e-reescrita",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Figuras de linguagem e reescrita de frases",
+ "assunto": "Figuras de linguagem e reescrita de frases",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Figuras de linguagem; Manual de Redação da Presidência da República, 3ª edição",
+  "url": "https://www.todamateria.com.br/figuras-de-linguagem/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Figuras que se confundem",
+   "pontos": [
+    {
+     "texto": "Metáfora compara sem conectivo. Comparação usa “como”, “tal qual”, “assim como”. Procure o conectivo antes de marcar.",
+     "base": "Metáfora e comparação"
+    },
+    {
+     "texto": "Antítese põe opostos lado a lado. Paradoxo junta opostos na mesma ideia, e a frase parece impossível ao pé da letra.",
+     "base": "Antítese e paradoxo"
+    },
+    {
+     "texto": "Metonímia troca termos que têm ligação real: autor pela obra, lugar pelas pessoas. Catacrese toma nome emprestado por falta de outro: braço da cadeira.",
+     "base": "Metonímia e catacrese"
+    },
+    {
+     "texto": "Hipérbole exagera, eufemismo suaviza, ironia diz o contrário. Na ironia, o contexto é que entrega.",
+     "base": "Hipérbole, eufemismo e ironia"
+    }
+   ]
+  },
+  {
+   "titulo": "Reescrita: o que conferir",
+   "pontos": [
+    {
+     "texto": "Voz passiva: mantenha o tempo do verbo e faça o particípio concordar com o novo sujeito.",
+     "base": "Voz passiva"
+    },
+    {
+     "texto": "Trocar a conjunção pode mudar o verbo: “caso chova”, “se chover”. E pode mudar a relação: causa, condição, concessão.",
+     "base": "Conjunções"
+    },
+    {
+     "texto": "“Nem todos” não é “nenhum”. Veja o que a negação atinge.",
+     "base": "Alcance da negação"
+    },
+    {
+     "texto": "Haver no sentido de existir fica no singular, e o auxiliar também: deve haver soluções. “Cujo” não aceita artigo depois dele.",
+     "base": "Norma-padrão"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que separa a metáfora da comparação?",
+   "verso": "O conectivo. A comparação usa “como” ou equivalente. A metáfora, não.",
+   "base": "Figuras de linguagem"
+  },
+  {
+   "id": "c02",
+   "frente": "“Boca do fogão” é exemplo de qual figura?",
+   "verso": "Catacrese: nome emprestado por falta de outro mais específico.",
+   "base": "Catacrese"
+  },
+  {
+   "id": "c03",
+   "frente": "“Ler um autor” no lugar de “ler o livro do autor” é qual figura?",
+   "verso": "Metonímia: o autor pela obra.",
+   "base": "Metonímia"
+  },
+  {
+   "id": "c04",
+   "frente": "Como diferenciar antítese de paradoxo?",
+   "verso": "Na antítese, os opostos convivem sem problema. No paradoxo, eles se contradizem na mesma ideia.",
+   "base": "Antítese e paradoxo"
+  },
+  {
+   "id": "c05",
+   "frente": "Passe para a passiva: “A banca corrigiu as provas”.",
+   "verso": "As provas foram corrigidas pela banca. O tempo se mantém, e o particípio concorda com provas.",
+   "base": "Voz passiva"
+  },
+  {
+   "id": "c06",
+   "frente": "“Devem haver vagas” está de acordo com a norma-padrão?",
+   "verso": "Não. O certo é “Deve haver vagas”, porque haver no sentido de existir é impessoal.",
+   "base": "Verbo haver"
+  },
+  {
+   "id": "c07",
+   "frente": "“Cujo o carro” ou “cujo carro”?",
+   "verso": "Cujo carro. Depois de “cujo” não se usa artigo.",
+   "base": "Pronome relativo"
+  },
+  {
+   "id": "c08",
+   "frente": "“Nem todos vieram” significa que ninguém veio?",
+   "verso": "Não. Significa que uma parte não veio.",
+   "base": "Alcance da negação"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um cartaz preso no quadro de avisos de um terminal dizia: “Celular ao volante é uma venda nos olhos de quem dirige”. Ao aproximar o aparelho de uma venda, sem usar palavra que marque a comparação, o autor do cartaz empregou:",
+   "alternativas": [
+    "comparação.",
+    "metáfora.",
+    "metonímia.",
+    "eufemismo."
+   ],
+   "correta": "B",
+   "base": "Metáfora",
+   "trecho": "representa uma comparação de palavras com significados diferentes",
+   "explicacao": "Metáfora e comparação partem de uma semelhança. O que as separa é o conectivo: “como”, “assim como”, “tal qual”. Sem ele, é metáfora.",
+   "comentarios": [
+    "Exigiria um conectivo, como em “é como uma venda”. O cartaz liga os termos só com o verbo ser.",
+    "Há comparação de sentidos sem conectivo: o celular é a venda, porque impede o motorista de ver a rua.",
+    "A metonímia troca termos ligados na realidade, como o autor pela obra. Aqui, a relação é de semelhança.",
+    "O eufemismo suaviza uma ideia dura. O cartaz faz o contrário: usa uma imagem forte para alertar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare no verbo que liga os dois termos e na informação do enunciado sobre a falta de conectivo.",
+   "macete": "Tem “como”? Comparação. Não tem? Metáfora."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Leia a abertura de uma crônica: “Passava da meia-noite. O semáforo da praça, cansado de tanto obedecer, cochilava em amarelo para a avenida vazia”. A figura de linguagem que se destaca no trecho, ao tratar o semáforo, é a:",
+   "alternativas": [
+    "catacrese.",
+    "antítese.",
+    "metonímia.",
+    "personificação."
+   ],
+   "correta": "D",
+   "base": "Personificação",
+   "trecho": "é a atribuição de qualidades e sentimentos humanos a objetos ou aos seres irracionais",
+   "explicacao": "Procure o ser inanimado que faz ou sente algo de gente: o semáforo cansado que cochila. Essa é a marca da personificação.",
+   "comentarios": [
+    "A catacrese é empréstimo de nome já gasto pelo uso, como pé da mesa. Aqui, há criação, não falta de nome.",
+    "A antítese põe em contraste palavras opostas. O trecho não aproxima contrários.",
+    "Nenhum termo substitui outro ligado a ele. O semáforo é o próprio semáforo, com ações humanas.",
+    "Um objeto recebe cansaço e sono, que são próprios de seres vivos. É a personificação, ou prosopopeia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte quem costuma ficar cansado e cochilar. O semáforo faz isso ao pé da letra?",
+   "macete": "Coisa ou bicho agindo como gente: personificação, também chamada prosopopeia."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Algumas palavras são tomadas de empréstimo porque a coisa não tem nome próprio, e o uso as torna tão comuns que quase não se percebe a figura. É o que se chama catacrese. Assinale a alternativa em que ela ocorre.",
+   "alternativas": [
+    "O braço da cadeira soltou durante a reunião.",
+    "O teatro inteiro aplaudiu o grupo de dança.",
+    "Chorei rios de lágrimas quando li a carta.",
+    "A lua espiava os namorados pela janela."
+   ],
+   "correta": "A",
+   "base": "Catacrese",
+   "trecho": "representa o emprego impróprio de uma palavra por não existir outra mais específica",
+   "explicacao": "Outros exemplos do dia a dia: pé da mesa, boca do fogão, dente de alho. Se existe nome próprio e a troca é de invenção do autor, não é catacrese.",
+   "comentarios": [
+    "Cadeira não tem braço de verdade. Usa-se o nome da parte do corpo por falta de outro mais específico.",
+    "É metonímia: o lugar foi usado no lugar das pessoas que estavam nele.",
+    "É hipérbole: um exagero intencional para mostrar a intensidade do choro.",
+    "É personificação: a lua recebe a ação humana de espiar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Procure o nome tão comum que você nem percebe que ele foi emprestado de outra coisa.",
+   "macete": "Pé da mesa, boca do fogão, dente de alho: nome emprestado por falta de outro é catacrese."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A antítese aproxima palavras de sentidos opostos que se referem a momentos ou seres diferentes. O paradoxo vai além: une, no mesmo ser e ao mesmo tempo, ideias que se contradizem. Com base nessa distinção, há paradoxo em:",
+   "alternativas": [
+    "De manhã a praça enche, e à noite ela esvazia.",
+    "O irmão mais velho falava muito; o caçula calava.",
+    "Aquela ausência era a presença mais forte da casa.",
+    "Esperei uma eternidade pelo resultado da prova."
+   ],
+   "correta": "C",
+   "base": "Antítese e paradoxo",
+   "trecho": "representa o uso de ideias que têm sentidos opostos, não apenas de termos",
+   "explicacao": "Pergunte se os opostos podem conviver sem problema. Se podem, por estarem em tempos ou seres distintos, é antítese. Se a frase parece impossível ao pé da letra, é paradoxo.",
+   "comentarios": [
+    "É antítese: encher e esvaziar se opõem, mas em horários diferentes. Não há contradição.",
+    "É antítese: falar e calar se opõem, mas cada ação é de uma pessoa.",
+    "A mesma coisa é ausência e presença ao mesmo tempo. A contradição está dentro de uma única ideia.",
+    "É hipérbole: a demora foi exagerada de propósito. Não há termos opostos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Em cada frase, veja se os opostos estão em tempos ou pessoas diferentes ou se caem na mesma coisa.",
+   "macete": "Antítese: opostos lado a lado. Paradoxo: opostos na mesma coisa, ao mesmo tempo."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma professora anotou no quadro três frases ouvidas no recreio.\nI. “Já repeti isso um milhão de vezes.”\nII. “O bilhete dele faltou com a verdade.”\nIII. “Derrubou o suco de novo? Que mãos habilidosas!”\nAs figuras presentes nas frases I, II e III são, nessa ordem:",
+   "alternativas": [
+    "hipérbole, ironia e eufemismo.",
+    "eufemismo, hipérbole e ironia.",
+    "ironia, eufemismo e hipérbole.",
+    "hipérbole, eufemismo e ironia."
+   ],
+   "correta": "D",
+   "base": "Hipérbole, eufemismo e ironia",
+   "trecho": "hipérbole: exagero de uma ideia; eufemismo: suavizar o discurso; ironia: o contrário daquilo que se afirma",
+   "explicacao": "Três perguntas resolvem: a frase exagera, suaviza ou diz o contrário do que pensa? O contexto é decisivo na ironia: quem derruba o suco não tem mãos habilidosas.",
+   "comentarios": [
+    "A frase I está certa, mas as outras foram trocadas: a II suaviza, e a III diz o contrário do que pensa.",
+    "A frase III está certa, mas a I exagera, não suaviza, e a II suaviza, não exagera.",
+    "A frase II está certa, mas a I é exagero sem deboche, e a III é deboche sem exagero.",
+    "Um milhão é exagero, “faltou com a verdade” suaviza mentir, e o elogio às mãos quer dizer o contrário."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Para cada frase, pergunte: aumenta, ameniza ou diz o oposto do que pensa?",
+   "macete": "Hipérbole aumenta, eufemismo ameniza, ironia diz o contrário."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um aluno montou uma tabela com frases e o nome da figura de linguagem que, segundo ele, aparece em cada uma. Ao revisar o trabalho, um colega encontrou um engano. Assinale a alternativa em que a classificação está INCORRETA.",
+   "alternativas": [
+    "“A mim ninguém me engana com esse truque.” (pleonasmo)",
+    "“O vento assobiava uma canção triste.” (eufemismo)",
+    "“Dirigia devagar, como quem leva um bolo no banco.” (comparação)",
+    "“Passou as férias lendo um autor cearense.” (metonímia)"
+   ],
+   "correta": "B",
+   "base": "Figuras de linguagem, comando INCORRETA",
+   "trecho": "é a atribuição de qualidades e sentimentos humanos a objetos ou aos seres irracionais",
+   "explicacao": "O comando pede a classificação que não serve. Eufemismo troca uma expressão dura por outra mais leve, o que não acontece com o vento que assobia.",
+   "comentarios": [
+    "A classificação serve: “a mim” e “me” repetem a mesma pessoa, para dar ênfase à frase.",
+    "O vento recebe a ação humana de assobiar uma canção, o que é personificação. Nada é suavizado.",
+    "A classificação serve: há semelhança marcada pelo conectivo “como”.",
+    "A classificação serve: leem-se os livros, e o autor foi posto no lugar da obra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O comando pede o engano. Veja se a figura entre parênteses explica mesmo o que a frase faz.",
+   "macete": "Eufemismo só existe quando há algo duro ou desagradável para suavizar."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Ao revisar um relatório, a coordenadora pediu que a frase “Os agentes vistoriaram os veículos” fosse passada para a voz passiva, sem mudar o tempo do verbo nem o sentido. A reescrita correta é:",
+   "alternativas": [
+    "Os veículos eram vistoriados pelos agentes.",
+    "Os veículos foram vistoriado pelos agentes.",
+    "Os veículos foram vistoriados pelos agentes.",
+    "Os agentes foram vistoriados pelos veículos."
+   ],
+   "correta": "C",
+   "base": "Reescrita: voz ativa e voz passiva",
+   "explicacao": "Na passagem para a passiva, três coisas são conferidas: quem faz e quem recebe continuam os mesmos, o tempo do verbo se mantém e o particípio concorda com o novo sujeito.",
+   "comentarios": [
+    "O tempo mudou: “eram” indica hábito no passado, e a frase original fala de ação concluída.",
+    "O particípio precisa concordar com o sujeito: veículos, no plural, pede vistoriados.",
+    "O objeto vira sujeito, o verbo ser fica no passado, como vistoriaram, e o particípio concorda com veículos.",
+    "Quem pratica e quem recebe a ação foram trocados. O sentido ficou outro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Confira três pontos: quem pratica a ação, o tempo do verbo e o plural da última forma verbal.",
+   "macete": "Passiva: mesmo tempo verbal, e o particípio concorda com o novo sujeito."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um aviso no pátio de uma autoescola informa: “Caso chova, a aula prática será adiada”. Assinale a alternativa que reescreve o aviso com o mesmo sentido e de acordo com a norma-padrão.",
+   "alternativas": [
+    "Se chover, a aula prática será adiada.",
+    "Se chovesse, a aula prática será adiada.",
+    "Embora chova, a aula prática será adiada.",
+    "Como choveu, a aula prática será adiada."
+   ],
+   "correta": "A",
+   "base": "Reescrita: conjunções condicionais",
+   "explicacao": "Troca de conjunção mexe também no verbo: “caso chova”, mas “se chover”. As erradas mudam a relação entre as ideias ou o tempo do verbo.",
+   "comentarios": [
+    "“Caso” e “se” indicam condição. Com “se”, o verbo passa ao futuro do subjuntivo: chover.",
+    "Os tempos não combinam: “se chovesse” pede “seria adiada”, e mudaria o sentido do aviso.",
+    "“Embora” indica concessão, um fato que não impede o outro. A ideia de condição se perdeu.",
+    "“Como” indica causa e trata a chuva como fato ocorrido. O aviso fala de uma possibilidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O aviso fala de algo que pode acontecer. Veja se a relação e os tempos verbais continuam combinando.",
+   "macete": "“Caso” pede chova. “Se” pede chover."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um redator quer unir em um só período as frases “O condutor recorreu da multa” e “O carro do condutor estava na oficina”, evitando repetir palavras. A forma que respeita a norma-padrão é:",
+   "alternativas": [
+    "O condutor cujo o carro estava na oficina recorreu da multa.",
+    "O condutor que o carro dele estava na oficina recorreu da multa.",
+    "O condutor cujo carro estava na oficina recorreu da multa.",
+    "O condutor onde o carro estava na oficina recorreu da multa."
+   ],
+   "correta": "C",
+   "base": "Reescrita: pronome relativo “cujo”",
+   "explicacao": "“Cujo” liga dois substantivos em relação de posse: o carro do condutor. Concorda com a coisa possuída, e o artigo não aparece depois dele.",
+   "comentarios": [
+    "O pronome “cujo” não admite artigo depois dele. Escreve-se “cujo carro”.",
+    "É construção da fala. Na norma-padrão, a ideia de posse pede “cujo”, sem o “dele”.",
+    "“Cujo” indica posse, concorda com carro e não aceita artigo depois dele.",
+    "“Onde” se refere a lugar. Condutor não é lugar, e a relação aqui é de posse."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "A ideia é de posse: o carro é de quem? Lembre do que não pode vir logo depois desse relativo.",
+   "macete": "Depois de “cujo” não entra artigo: cujo carro, cuja casa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Ao fim de uma inscrição, a organização publicou: “Nem todos os candidatos entregaram o comprovante”. Assinale a alternativa que mantém o sentido dessa informação.",
+   "alternativas": [
+    "Nenhum dos candidatos entregou o comprovante.",
+    "Poucos candidatos entregaram o comprovante.",
+    "Todos os candidatos deixaram de entregar o comprovante.",
+    "Alguns candidatos não entregaram o comprovante."
+   ],
+   "correta": "D",
+   "base": "Reescrita: alcance da negação",
+   "explicacao": "A posição da negação muda o alcance. “Nem todos” nega o total, e não cada um. As erradas exageram a falta ou inventam uma quantidade que o aviso não dá.",
+   "comentarios": [
+    "“Nenhum” nega todos. A frase original só nega que a entrega tenha sido total.",
+    "A frase original não diz se foram poucos ou muitos. Pode ter faltado só uma pequena parte.",
+    "É o mesmo que dizer que ninguém entregou, e a frase original não afirma isso.",
+    "“Nem todos” significa que pelo menos uma parte não entregou. É isso que “alguns não” informa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "palavra",
+    null
+   ],
+   "dica": "Pergunte o que a negação atinge: cada candidato ou apenas o total?",
+   "macete": "“Nem todos” quer dizer que parte não. “Nenhum” quer dizer que ninguém."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um informe da empresa de transporte dizia: “Como a ponte estava interditada, o ônibus mudou de rota”. Assinale a reescrita que conserva a relação de sentido entre as duas partes.",
+   "alternativas": [
+    "O ônibus mudou de rota porque a ponte estava interditada.",
+    "O ônibus mudou de rota, portanto a ponte estava interditada.",
+    "O ônibus mudou de rota, embora a ponte estivesse interditada.",
+    "O ônibus mudou de rota para que a ponte estivesse interditada."
+   ],
+   "correta": "A",
+   "base": "Reescrita: relação de causa",
+   "explicacao": "No começo da frase, “como” pode ter valor de “já que”. Ao inverter a ordem, usa-se “porque”. Troque a conjunção e pergunte: qual fato provocou o outro?",
+   "comentarios": [
+    "A ponte interditada continua sendo a causa, e a mudança de rota, a consequência. Só a ordem mudou.",
+    "“Portanto” introduz conclusão. A causa e a consequência foram invertidas.",
+    "“Embora” indica concessão, como se a interdição devesse impedir a mudança. O sentido é outro.",
+    "“Para que” indica finalidade. Ninguém muda a rota a fim de interditar a ponte."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Descubra qual dos dois fatos provocou o outro e veja se isso se mantém na reescrita.",
+   "macete": "“Como” no começo da frase pode valer “já que”. Invertendo a ordem, vira “porque”."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em um ofício, o servidor escreveu “Devem existir soluções para a travessia” e decidiu trocar o verbo existir pelo verbo haver, com o mesmo sentido. Para respeitar a norma-padrão, a frase deve ficar assim:",
+   "alternativas": [
+    "Devem haver soluções para a travessia.",
+    "Deve haver soluções para a travessia.",
+    "Deve haverem soluções para a travessia.",
+    "Devem haverem soluções para a travessia."
+   ],
+   "correta": "B",
+   "base": "Reescrita: verbo haver impessoal",
+   "trecho": "Errado: Devem haver soluções urgentes para estes problemas. Certo: Deve haver soluções urgentes para estes problemas.",
+   "explicacao": "Existir tem sujeito e concorda com ele: devem existir soluções. Haver, no mesmo sentido, não tem sujeito: deve haver soluções. A troca de verbo obriga a mudar o auxiliar.",
+   "comentarios": [
+    "O auxiliar não vai ao plural, porque haver, aqui, não tem sujeito. “Soluções” é objeto.",
+    "Haver com sentido de existir é impessoal e fica no singular. O auxiliar “dever” acompanha essa regra.",
+    "Haver no sentido de existir não se flexiona no plural, nem sozinho nem na locução verbal.",
+    "Os dois verbos foram ao plural, e nenhum deveria ir: haver é impessoal e transmite isso ao auxiliar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre que um dos dois verbos não tem sujeito quando indica existência. E veja o que isso faz com o auxiliar.",
+   "macete": "Haver no sentido de existir fica no singular e leva o auxiliar junto. Existir concorda normalmente."
+  }
+ ]
+}

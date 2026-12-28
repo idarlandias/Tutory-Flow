@@ -1,0 +1,428 @@
+{
+ "chave": "quiz-res-798-2",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Fiscalização de velocidade, rodada 2",
+ "assunto": "Res. CONTRAN 798/2020 - Fiscalizacao de velocidade",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 798/2020, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao7982020.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem decide e o que o local precisa ter",
+   "pontos": [
+    {
+     "texto": "Quem tem circunscrição sobre a via decide a localização, a sinalização, a instalação e a operação do medidor. O Inmetro cuida só do aparelho.",
+     "base": "Res. 798, art. 5º"
+    },
+    {
+     "texto": "Controlador pede Levantamento Técnico a cada dois anos. Redutor pede Estudo Técnico todo ano.",
+     "base": "Res. 798, art. 6º, I e II"
+    },
+    {
+     "texto": "Trecho crítico é medido por raio: 2.500 m em via rural e 500 m em via urbana ou com características urbanas.",
+     "base": "Res. 798, art. 6º, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidor portátil",
+   "pontos": [
+    {
+     "texto": "O planejamento olha três coisas: potencial de acidentes, histórico de acidentes e desrespeito recorrente ao limite.",
+     "base": "Res. 798, art. 7º, § 1º"
+    },
+    {
+     "texto": "Só a autoridade ou o agente uniformizado opera, sem nada que obstrua a visibilidade.",
+     "base": "Res. 798, art. 7º, § 4º"
+    }
+   ]
+  },
+  {
+   "titulo": "Sinalização e conta da velocidade",
+   "pontos": [
+    {
+     "texto": "Se houver acesso de outra via entre a placa e o medidor, entra mais uma R-19 depois do acesso.",
+     "base": "Res. 798, art. 11, § 2º"
+    },
+    {
+     "texto": "Na via rural, a placa fica de 1.000 a 2.000 m antes do medidor se o limite for de 80 km/h ou mais, e de 300 a 1.000 m se for menor.",
+     "base": "Res. 798, Anexo IV"
+    },
+    {
+     "texto": "Primeiro se desconta o erro máximo, depois se calcula o percentual. Exatos 50% acima do limite ainda são infração grave.",
+     "base": "Res. 798, art. 8º; CTB, art. 218"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem escolhe o local do medidor de velocidade?",
+   "verso": "O órgão ou entidade com circunscrição sobre a via.",
+   "base": "Res. 798, art. 5º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quantos displays são exigidos em via com duas ou mais faixas no mesmo sentido?",
+   "verso": "Um para cada faixa.",
+   "base": "Res. 798, art. 3º, § 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a periodicidade do Levantamento Técnico do controlador?",
+   "verso": "Bienal, ou seja, a cada dois anos.",
+   "base": "Res. 798, art. 6º, I"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o raio do trecho crítico em via rural? E em via urbana?",
+   "verso": "2.500 metros na rural e 500 metros na urbana.",
+   "base": "Res. 798, art. 6º, § 2º"
+  },
+  {
+   "id": "c05",
+   "frente": "Que exigências a norma faz a quem opera o medidor portátil?",
+   "verso": "Estar uniformizado, em ação de fiscalização, e sem obstrução da visibilidade.",
+   "base": "Res. 798, art. 7º, § 4º"
+  },
+  {
+   "id": "c06",
+   "frente": "Velocidade considerada exatamente 50% acima do limite: qual a natureza da infração?",
+   "verso": "Grave. A gravíssima exige mais de 50%.",
+   "base": "CTB, art. 218, II e III"
+  },
+  {
+   "id": "c07",
+   "frente": "Rodovia rural com limite de 80 km/h ou mais: a que distância do medidor fica a placa R-19?",
+   "verso": "De 1.000 a 2.000 metros.",
+   "base": "Res. 798, Anexo IV"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um Município vai instalar um medidor de velocidade fixo em uma avenida sob sua circunscrição. Segundo a Resolução 798/2020, determinar a localização, a sinalização, a instalação e a operação do medidor cabe ao:",
+   "alternativas": [
+    "órgão com circunscrição sobre a via",
+    "órgão máximo executivo de trânsito da União",
+    "Inmetro, ao aprovar o modelo do aparelho",
+    "Conselho Estadual de Trânsito, o Cetran",
+    "órgão executivo de trânsito do Estado"
+   ],
+   "correta": "A",
+   "base": "Res. 798, art. 5º",
+   "trecho": "Cabe ao órgão ou entidade com circunscrição sobre a via determinar a localização",
+   "explicacao": "A resolução segue a regra geral do trânsito: quem cuida da via decide onde e como o medidor funciona. A banca troca esse órgão pelo Inmetro, que só cuida da parte metrológica do aparelho.",
+   "comentarios": [
+    "O art. 5º entrega as quatro decisões a quem tem circunscrição sobre a via, que aqui é o órgão do Município.",
+    "A resolução não leva essa escolha para a União. Quem decide é o órgão que tem circunscrição sobre a avenida.",
+    "O Inmetro aprova o modelo e cuida da parte metrológica. O ponto e a operação são decididos por quem cuida da via.",
+    "O Cetran não recebe essa tarefa na resolução. Ela é do órgão ou entidade com circunscrição sobre a via.",
+    "O Estado só decidiria em via sob sua própria circunscrição. A avenida do caso é do Município."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Separe duas tarefas: garantir que o aparelho mede certo e escolher onde ele vai funcionar.",
+   "macete": "Inmetro cuida do aparelho. Quem cuida da via escolhe o ponto."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma via tem três faixas no mesmo sentido e vai receber um medidor fixo do tipo redutor, que tem display obrigatório. Pela Resolução 798/2020, deve ser instalado:",
+   "alternativas": [
+    "um único display para toda a via",
+    "um display para cada duas faixas",
+    "um display para cada faixa da via",
+    "um display apenas na faixa da esquerda",
+    "um display apenas na faixa da direita"
+   ],
+   "correta": "C",
+   "base": "Res. 798, art. 3º, § 2º",
+   "trecho": "deve-se instalar um display para cada faixa",
+   "explicacao": "O display mostra a velocidade registrada, e cada motorista precisa reconhecer a sua. Por isso, em via com duas ou mais faixas no mesmo sentido, há um painel por faixa. A banca usa o número \"duas\" da regra para sugerir outra proporção.",
+   "comentarios": [
+    "Um painel só não atende à regra. Com duas ou mais faixas no mesmo sentido, a exigência é por faixa.",
+    "A expressão \"duas ou mais faixas\" é a condição para aplicar a regra, e não a proporção de painéis.",
+    "Com duas ou mais faixas no mesmo sentido, cada uma recebe seu próprio painel, nos lados da via ou em pórtico.",
+    "A norma não escolhe uma faixa. Todas as faixas do mesmo sentido precisam do seu painel.",
+    "O painel não fica só na faixa mais lenta. Cada faixa do mesmo sentido precisa ter o seu."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "palavra",
+    "palavra"
+   ],
+   "dica": "A regra do display muda conforme o número de faixas no mesmo sentido. Lembre qual é a proporção exigida.",
+   "macete": "Duas ou mais faixas no mesmo sentido: um display por faixa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um controlador de velocidade funciona em uma avenida que não sofreu nenhuma mudança. O último Levantamento Técnico foi feito há três anos. Conforme a Resolução 798/2020, esse Levantamento está:",
+   "alternativas": [
+    "vencido, porque a periodicidade é de um ano",
+    "em dia, porque a periodicidade é de quatro anos",
+    "em dia, porque só se refaz quando a via muda",
+    "vencido, porque a periodicidade é de dois anos",
+    "dispensado, porque só o redutor exige estudo"
+   ],
+   "correta": "D",
+   "base": "Res. 798, art. 6º, I",
+   "trecho": "realizar Levantamento Técnico, com periodicidade bienal",
+   "explicacao": "O controlador pede Levantamento Técnico a cada dois anos. O redutor pede Estudo Técnico todo ano. A banca cruza os dois prazos e ainda sugere que o documento só vence quando a via muda.",
+   "comentarios": [
+    "A periodicidade anual é do Estudo Técnico do redutor. Para o controlador, o intervalo é de dois anos.",
+    "A norma não dá quatro anos. O Levantamento Técnico do controlador é refeito a cada dois.",
+    "A mudança na via antecipa um novo Levantamento, mas a renovação periódica existe mesmo sem ela.",
+    "Para o controlador, a periodicidade é bienal. Com três anos, o prazo já passou, mesmo sem mudança na via.",
+    "Os dois tipos exigem documento técnico: Levantamento para o controlador e Estudo para o redutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "Há dois tipos de medidor fixo, cada um com seu documento e seu prazo. Identifique primeiro qual é o do caso.",
+   "macete": "Controlador: Levantamento bienal. Redutor: Estudo anual."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Para instalar um redutor em uma rodovia rural, a equipe técnica delimitou o trecho crítico, que a Resolução 798/2020 define por uma área circular. Em via rural, o raio dessa área é de:",
+   "alternativas": [
+    "500 metros",
+    "2.500 metros",
+    "1.000 metros",
+    "2.000 metros",
+    "5.000 metros"
+   ],
+   "correta": "B",
+   "base": "Res. 798, art. 6º, § 2º, I",
+   "trecho": "cujo raio é de: I - 2.500 m (dois mil e quinhentos metros) nas vias rurais",
+   "explicacao": "Trecho crítico é o segmento dentro da área circular com número significativo de acidentes com mortes e lesões. O raio muda conforme a via. A banca aproveita que a resolução usa outros números em metros e troca um pelo outro.",
+   "comentarios": [
+    "Esse é o raio das vias urbanas e das rurais com características urbanas. A rodovia rural tem raio maior.",
+    "Esse é o raio para as vias rurais. Nas urbanas, ou nas rurais com características urbanas, ele cai para 500 metros.",
+    "Esse número aparece no anexo de distâncias da placa R-19, e não na definição de trecho crítico.",
+    "Essa é a distância mínima entre o medidor portátil e o fixo em via rural. O raio do trecho crítico é outro.",
+    "Esse valor seria o diâmetro da área. A norma mede o trecho crítico pelo raio, que é a metade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "A resolução tem várias medidas em metros. Procure a que define uma área, e não a que separa dois equipamentos.",
+   "macete": "Trecho crítico: raio de 2.500 m na rural e de 500 m na urbana."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Antes de usar medidor portátil, o órgão de trânsito deve fazer um planejamento operacional. Entre os critérios que a Resolução 798/2020 manda considerar na escolha dos locais, está:",
+   "alternativas": [
+    "a maior arrecadação de multas no ano anterior",
+    "a existência de medidor fixo no mesmo ponto",
+    "a falta de placa que informe o limite da via",
+    "o pedido formal dos moradores da região",
+    "a recorrente inobservância dos limites de velocidade"
+   ],
+   "correta": "E",
+   "base": "Res. 798, art. 7º, § 1º",
+   "trecho": "em que haja recorrente inobservância dos limites de velocidade previstos para a referida via ou trecho",
+   "explicacao": "São três situações: potencial de acidentes, histórico de acidentes com mortes ou lesões e desrespeito recorrente aos limites. A banca mantém a ideia de planejamento e troca o motivo por outro que parece razoável.",
+   "comentarios": [
+    "A resolução não trata a arrecadação como critério. O foco são os acidentes e o excesso de velocidade.",
+    "O portátil deve guardar distância mínima do fixo. A presença de um não é motivo para usar o outro ali.",
+    "A ausência de sinalização não entra entre os critérios. Eles tratam de risco e de comportamento.",
+    "A norma não condiciona a escolha a pedido. Ela lista acidentes e desrespeito recorrente à velocidade.",
+    "É um dos três critérios do § 1º, ao lado do potencial e do histórico de acidentes de trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "dica": "Pergunte o que justifica fiscalizar velocidade em um ponto: segurança ou conveniência.",
+   "macete": "Portátil: acidente que pode ocorrer, acidente que já ocorreu e limite sempre desrespeitado."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um agente em roupas comuns, escondido atrás de um tapume, opera um medidor portátil em uma avenida. À luz da Resolução 798/2020, a operação é:",
+   "alternativas": [
+    "irregular, apenas pela falta de uniforme do operador",
+    "irregular, apenas pela obstrução da visão com o tapume",
+    "regular, porque o uniforme só é exigido em medidor fixo",
+    "irregular, pela falta de uniforme e pela obstrução da visão",
+    "regular, porque o agente pode escolher onde se posicionar"
+   ],
+   "correta": "D",
+   "base": "Res. 798, art. 7º, § 4º",
+   "trecho": "devidamente uniformizados, em ações de fiscalização",
+   "explicacao": "O medidor portátil só pode ser usado pela autoridade ou pelo agente, uniformizados e sem obstrução da visibilidade. A banca costuma lembrar uma exigência e calar a outra, por isso vale contar quantas foram descumpridas.",
+   "comentarios": [
+    "O uniforme é uma das exigências, mas o tapume também viola a norma, que proíbe obstruir a visibilidade.",
+    "O tapume viola a regra, mas a roupa comum também. O operador precisa estar uniformizado.",
+    "É o contrário: o fixo dispensa a presença do agente, e o portátil exige operador uniformizado.",
+    "O § 4º faz as duas exigências juntas: operador uniformizado e nenhum obstáculo que tape a visibilidade.",
+    "A escolha do ponto tem limite. O operador não pode ficar com a visibilidade obstruída."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre o que a norma exige de quem opera o portátil e confira o caso, exigência por exigência.",
+   "macete": "Portátil: agente uniformizado e à vista."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Luana recebeu uma notificação de autuação por excesso de velocidade e quer conferir as informações obrigatórias sobre o medidor. Conforme a Resolução 798/2020, deve constar no documento a data:",
+   "alternativas": [
+    "do último Levantamento Técnico do local",
+    "da última verificação metrológica do medidor",
+    "da compra do medidor pelo órgão de trânsito",
+    "da instalação da placa R-19 no local",
+    "do início da operação do medidor no local"
+   ],
+   "correta": "B",
+   "base": "Res. 798, art. 9º, VIII",
+   "trecho": "data da última verificação metrológica",
+   "explicacao": "O auto e a notificação trazem, entre outros dados, a velocidade da via, a medida e a considerada, a identificação do aparelho e a data da última verificação metrológica. A banca troca essa data por outra ligada ao mesmo equipamento.",
+   "comentarios": [
+    "O Levantamento Técnico fica disponível ao público no órgão, mas a data dele não está na lista do art. 9º.",
+    "O art. 9º inclui esse dado porque ele permite saber se a medição do aparelho estava em dia.",
+    "A data de compra não prova que o aparelho mede certo e não aparece entre os dados obrigatórios.",
+    "A sinalização é exigida na via, mas a data da colocação da placa não precisa vir na notificação.",
+    "O art. 9º pede data e hora da infração e da verificação do aparelho, e não a do começo da operação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre a lista do art. 9º: ela reúne dados da infração e dados do aparelho."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em uma rua com limite de 40 km/h, a notificação por excesso de velocidade traz a velocidade medida e a velocidade considerada, que é de 60 km/h. Pela Resolução 798/2020 e pelo art. 218 do CTB, a infração é de natureza:",
+   "alternativas": [
+    "grave, pois a velocidade considerada excede o limite em 50%",
+    "gravíssima, pois a velocidade considerada excede o limite em 50%",
+    "gravíssima, pois o cálculo usa a velocidade medida, sem desconto",
+    "média, pois a velocidade considerada excede o limite em 20%",
+    "média, pois o desconto do erro reduz a infração em um grau"
+   ],
+   "correta": "A",
+   "base": "Res. 798, art. 8º e Anexo III; CTB, art. 218, II",
+   "trecho": "quando a velocidade for superior à máxima em mais de 20% (vinte por cento) até 50% (cinqüenta por cento)",
+   "explicacao": "A velocidade considerada já é a medida menos o erro máximo admitido, e é ela que define a infração. São 60 km/h em via de 40: 20 a mais, ou 50%. O art. 218 deixa os 50% exatos na infração grave, porque a gravíssima pede mais do que isso.",
+   "comentarios": [
+    "São 20 km/h acima de 40, o que dá 50% exatos. A faixa da infração grave vai de mais de 20% até 50%.",
+    "A conta está feita, mas a gravíssima exige mais de 50%. Com 50% exatos, a infração ainda é grave.",
+    "O enquadramento usa a velocidade considerada, que já vem com o erro máximo admitido descontado da medida.",
+    "O excesso é de 20 km/h, e não de 20%. Em relação ao limite de 40 km/h, ele representa a metade.",
+    "O desconto é feito na velocidade, e não na natureza. O grau sai do percentual que sobra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Calcule quanto a velocidade passa do limite, em percentual, e lembre onde começa e onde termina cada faixa do art. 218.",
+   "macete": "Até 20%: média. Mais de 20% até 50%: grave. Mais de 50%: gravíssima."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Entre a placa R-19 e o medidor fixo existe a entrada de uma rua transversal, por onde veículos chegam à avenida fiscalizada. Nesse caso, a Resolução 798/2020 manda:",
+   "alternativas": [
+    "retirar o medidor fixo daquele trecho da avenida",
+    "manter só a placa já instalada antes do acesso",
+    "trocar a placa R-19 por aviso pintado no asfalto",
+    "usar placa R-19 móvel nos horários de maior fluxo",
+    "acrescentar placa R-19 entre o acesso e o medidor"
+   ],
+   "correta": "E",
+   "base": "Res. 798, art. 11, § 2º",
+   "trecho": "no trecho compreendido entre o acesso e o medidor de velocidade",
+   "explicacao": "Todo motorista precisa saber o limite antes de passar pelo medidor, inclusive quem entra no meio do caminho. Por isso a resolução manda repetir a R-19 depois do acesso. A banca oferece soluções que parecem práticas, mas deixam esse motorista sem aviso.",
+   "comentarios": [
+    "A norma não proíbe o medidor nesse ponto. Ela resolve o problema com sinalização acrescentada.",
+    "A placa que ficou para trás não informa quem entrou depois dela. Por isso a norma pede outra.",
+    "A sinalização horizontal pode complementar em alguns casos, mas não substitui a placa R-19.",
+    "A placa R-19 que não seja fixa é vedada para esse fim. O acréscimo tem de ser permanente.",
+    "Quem entra pela transversal não viu a primeira placa. Por isso é preciso outra no trecho que falta percorrer."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Coloque-se no lugar de quem chega pela rua transversal e siga o trajeto até o medidor.",
+   "macete": "Entrou via no meio? Mais uma R-19 depois da entrada."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em uma rodovia rural com limite de 100 km/h, será colocada a placa R-19 antes de um medidor fixo. Segundo o Anexo IV da Resolução 798/2020, a distância entre a placa e o medidor deve ficar entre:",
+   "alternativas": [
+    "100 e 300 metros",
+    "300 e 1.000 metros",
+    "1.000 e 2.000 metros",
+    "400 e 500 metros",
+    "2.000 e 2.500 metros"
+   ],
+   "correta": "C",
+   "base": "Res. 798, art. 11 e Anexo IV",
+   "trecho": "V ≥ 80: 1000 a 2000 (coluna Via Rural da tabela)",
+   "explicacao": "O Anexo IV cruza o tipo de via com a velocidade, e a linha divisória é 80 km/h. Quanto mais rápida a via, mais longe fica a placa. A banca usa o intervalo certo de outra combinação.",
+   "comentarios": [
+    "Esse intervalo é da via urbana com limite abaixo de 80 km/h, e o caso trata de rodovia rural.",
+    "Esse intervalo também é de via rural, mas só quando o limite é menor que 80 km/h.",
+    "É o intervalo das vias rurais com limite igual ou superior a 80 km/h, que são as de maior velocidade.",
+    "Esse intervalo é da via urbana com limite igual ou superior a 80 km/h. O caso trata de via rural.",
+    "Esse intervalo não existe no Anexo IV. O maior deles termina em 2.000 metros."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Use as duas informações do caso: se a via é urbana ou rural e se o limite passa ou não de 80 km/h.",
+   "macete": "Rural rápida: de 1 a 2 km. Rural abaixo de 80: de 300 m a 1 km."
+  }
+ ]
+}

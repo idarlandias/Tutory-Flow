@@ -1,0 +1,609 @@
+{
+ "chave": "quiz-pt-interpretacao-3",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Interpretação de textos, rodada 3",
+ "assunto": "Compreensao e interpretacao de textos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "UFRGS, Cadernos do IL: artigo sobre inferência na leitura. Os textos de apoio são originais",
+  "url": "https://seer.ufrgs.br/cadernosdoil/article/download/24908/15015",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Achar a ideia que cobre o texto",
+   "pontos": [
+    {
+     "texto": "Quando o autor critica e depois ressalva, a ideia central traz os dois lados. A errada costuma ficar só com a crítica.",
+     "base": "Ideia central"
+    },
+    {
+     "texto": "Título bom diz o fato principal sem ampliar. Cuidado com a pesquisa de um bairro que vira “todo o país”.",
+     "base": "Título possível"
+    }
+   ]
+  },
+  {
+   "titulo": "Pistas que o texto deixa",
+   "pontos": [
+    {
+     "texto": "O narrador nem sempre conta: às vezes mostra um detalhe. Pergunte por que aquele detalhe está ali.",
+     "base": "Inferência"
+    },
+    {
+     "texto": "“Embora” põe lado a lado duas informações que se chocam. A que desmente a outra costuma ser a pista.",
+     "base": "Concessão"
+    },
+    {
+     "texto": "O tempo do verbo revela mudança: “fui contra” não é o mesmo que “sou contra”.",
+     "base": "Tempo verbal"
+    },
+    {
+     "texto": "Informação que seria razoável na vida real, mas não está no texto, continua sendo invenção do leitor.",
+     "base": "Extrapolação"
+    }
+   ]
+  },
+  {
+   "titulo": "Regras, contas e conectores",
+   "pontos": [
+    {
+     "texto": "Quando o texto traz requisitos, liste todos antes de olhar os casos. Basta faltar um para o caso não servir.",
+     "base": "Informação explícita"
+    },
+    {
+     "texto": "“Caso contrário” nega a condição que veio logo antes, e não a consequência dela.",
+     "base": "Valor de conector"
+    },
+    {
+     "texto": "Numa comparação, procure o que as duas coisas têm em comum. É essa semelhança que a banca pergunta.",
+     "base": "Comparação"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O autor escreve “não se trata de condenar”. O que ele está fazendo?",
+   "verso": "Está pondo um limite à própria crítica. Dizer que ele condena a coisa toda é exagerar.",
+   "base": "Ressalva"
+  },
+  {
+   "id": "c02",
+   "frente": "Como testar o referente de um pronome?",
+   "verso": "Troque o pronome pela palavra candidata e leia a frase inteira. Se fechar, é ela.",
+   "base": "Referência"
+  },
+  {
+   "id": "c03",
+   "frente": "O que “caso contrário” nega?",
+   "verso": "A condição que acabou de ser dita. “Se passar de 90%; caso contrário” quer dizer: se não passar.",
+   "base": "Conector"
+  },
+  {
+   "id": "c04",
+   "frente": "Relógio que atrasa mostra hora maior ou menor que a real?",
+   "verso": "Menor. Ele mostra uma hora que já passou.",
+   "base": "Leitura de dados"
+  },
+  {
+   "id": "c05",
+   "frente": "Como entender uma comparação do texto?",
+   "verso": "Procure o ponto comum entre as duas coisas. Ele costuma estar na mesma frase.",
+   "base": "Comparação"
+  },
+  {
+   "id": "c06",
+   "frente": "O que faz um bom título de notícia?",
+   "verso": "Resume o fato principal, sem ampliar o alcance nem promover um detalhe.",
+   "base": "Título"
+  },
+  {
+   "id": "c07",
+   "frente": "Personagem nega, mas o narrador mostra uma prova. O que concluir?",
+   "verso": "O leitor deve confiar na prova. A negativa entra para dar graça ou suspeita.",
+   "base": "Inferência"
+  }
+ ],
+ "textos": {
+  "t1": "A língua da buzina\n\nA buzina tem uma sílaba só, mas quem dirige jura que ela fala. Um toque curto, no semáforo que acabou de abrir, pode querer dizer “acorde”. O mesmo toque, na porta de um amigo, vira “cheguei”. Dois toques na saída da garagem avisam: “cuidado, estou passando”. E há o toque longo, de mão espalmada, que não informa nada: apenas descarrega.\n\nO problema é que essa língua não tem dicionário. Quem ouve não sabe se foi avisado, cumprimentado ou xingado e, na dúvida, costuma escolher a pior tradução. Um aviso de boa-fé chega ao outro carro como ofensa, a ofensa recebe resposta, e dois desconhecidos começam uma briga por causa de uma palavra que nenhum dos dois disse.\n\nCuriosamente, os mesmos motoristas que brigam por um toque se entendem muito bem em silêncio. Na rua estreita, um deles encosta, o outro passa e levanta dois dedos do volante. O gesto é mínimo, porém não deixa dúvida: todo mundo reconhece um agradecimento. Ele funciona porque mostra quem o fez. A buzina, ao contrário, vem de um carro, e contra um carro é fácil ter raiva.\n\nNão se trata, portanto, de condenar a buzina. Ela existe para evitar o pior, e um toque breve, na hora certa, pode poupar um acidente. Trata-se de não pedir a ela o que não sabe fazer. Buzina avisa; não ensina, não apressa e não conversa. Para o resto, ainda temos o rosto, a mão e, com alguma sorte, um segundo de paciência.",
+  "t2": "Sete minutos\n\nO relógio da igreja atrasava sete minutos havia mais tempo do que qualquer um sabia contar. Ninguém na cidade reclamava. Quem marcava compromisso pela torre já somava a diferença sem perceber, como quem desvia de um buraco antigo na rua de casa.\n\nO único que se incomodava era o novo gerente do banco, homem de cidade grande e de pulso apertado. Na segunda semana, ofereceu-se para pagar o conserto. O padre coçou a cabeça, o prefeito elogiou a iniciativa, e um relojoeiro veio de longe com uma maleta de couro. Numa tarde, acertou tudo.\n\nNo dia seguinte, a cidade amanheceu adiantada. O padeiro, que abria a porta pela torre, abriu antes de o pão sair do forno. As crianças chegaram à escola e encontraram o portão fechado. O ônibus das sete, que nunca dera confiança a relógio de igreja, saiu na hora de sempre, e Dona Quitéria o esperou sete minutos no ponto, de mala na mão, dizendo que o motorista é que estava errado.\n\nDurou nove dias. No décimo, sem que ninguém visse quem subiu, o relógio voltou a atrasar. O padre jurou que não sabia de nada, embora tivesse graxa na manga da batina. O gerente olhou para a torre, olhou para o próprio pulso e, pela primeira vez desde que chegara, riu.\n\nContam que hoje o relógio dele também atrasa sete minutos. Ele diz que é a pilha.",
+  "t3": "Quem precisar de uma furadeira por uma tarde, no bairro Jardim Aurora, já não depende do vizinho. Há dois meses, a biblioteca comunitária empresta, além de livros, ferramentas de uso doméstico. O acervo começou com 62 peças, quase todas doadas por moradores, entre elas furadeiras, alicates, escadas e um carrinho de mão.\n\nPara retirar uma ferramenta, é preciso ter cadastro na biblioteca há pelo menos três meses e assinar um termo de responsabilidade. O prazo é de quatro dias, contra quinze dos livros, e não há renovação quando existe fila. As peças elétricas só saem depois que o morador participa de uma demonstração de uso, feita aos sábados pela manhã.\n\nA ideia partiu de uma pesquisa com 180 famílias, realizada pelos próprios voluntários. Seis em cada dez disseram ter em casa ao menos uma ferramenta usada menos de uma vez por ano. “Percebemos que o bairro já tinha tudo de que precisava, mas trancado em armários diferentes”, conta a coordenadora, Rosângela Vilar.\n\nNem todos aprovaram a novidade de imediato. Parte dos frequentadores temia que o barulho e o movimento atrapalhassem a leitura. A solução foi instalar o balcão das ferramentas na antiga garagem, com entrada independente. “Fui contra, confesso. Agora venho devolver a escada e acabo levando um romance”, diz o aposentado Josué Paiva.\n\nA equipe fará um balanço no fim do semestre. Se o índice de devolução no prazo passar de 90%, o acervo receberá máquinas de costura; caso contrário, o empréstimo continuará restrito às peças atuais."
+ },
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A ideia central do texto é que a buzina:",
+   "texto": "t1",
+   "alternativas": [
+    "deveria ser abandonada, já que os motoristas se entendem melhor em silêncio.",
+    "provoca brigas porque os motoristas a usam com a intenção de ofender.",
+    "cumpre bem o papel de avisar, mas falha quando serve para dizer outras coisas.",
+    "tem um código conhecido, no qual cada tipo de toque corresponde a um só sentido.",
+    "substitui com vantagem os gestos feitos com a mão em ruas estreitas."
+   ],
+   "correta": "C",
+   "base": "Ideia central",
+   "trecho": "Buzina avisa; não ensina, não apressa e não conversa.",
+   "explicacao": "O texto mostra a confusão que a buzina causa e fecha com o seu limite: “Buzina avisa; não ensina, não apressa e não conversa”. A ideia central precisa juntar a utilidade e o limite. As erradas exageram um dos lados.",
+   "comentarios": [
+    "O último parágrafo diz o contrário: “Não se trata, portanto, de condenar a buzina”. O silêncio é elogiado, mas a buzina fica.",
+    "O texto fala de aviso de boa-fé recebido como ofensa. O conflito nasce da interpretação de quem ouve, e não da intenção.",
+    "Une os dois lados do texto: o toque que evita acidente e o mal-entendido de quem tenta conversar pela buzina.",
+    "O autor afirma que essa língua “não tem dicionário”, e mostra o mesmo toque curto com dois sentidos diferentes.",
+    "Contradiz o terceiro parágrafo: ali é o gesto que não deixa dúvida, enquanto a buzina facilita a raiva."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O texto elogia ou condena? Veja se o último parágrafo escolhe um lado ou põe um limite.",
+   "macete": "Texto que critica o mau uso não condena a coisa. Procure a ressalva antes de marcar."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Segundo o segundo parágrafo, quem ouve uma buzina e não tem certeza do que ela quis dizer costuma:",
+   "texto": "t1",
+   "alternativas": [
+    "entendê-la do modo mais desfavorável.",
+    "ignorá-la para não começar uma discussão.",
+    "tomá-la como cumprimento de um conhecido.",
+    "parar o carro para perguntar o que houve.",
+    "responder com um gesto de agradecimento."
+   ],
+   "correta": "A",
+   "base": "Informação explícita",
+   "trecho": "na dúvida, costuma escolher a pior tradução",
+   "explicacao": "A resposta está escrita com outras palavras: “pior tradução” equivale a entender do modo mais desfavorável. As erradas trazem reações que o texto não descreve ou que pertencem a outra cena.",
+   "comentarios": [
+    "É outra forma de dizer que a pessoa, “na dúvida, costuma escolher a pior tradução”.",
+    "O texto descreve a reação oposta: a suposta ofensa “recebe resposta” e vira briga.",
+    "O cumprimento é um dos sentidos possíveis, mas não o que o ouvinte escolhe quando está em dúvida.",
+    "Nada no texto fala em parar ou perguntar. É uma atitude razoável, mas o leitor é que a acrescentaria.",
+    "O gesto aparece no terceiro parágrafo, na cena da rua estreita, e não como resposta a uma buzina duvidosa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Localize a expressão “na dúvida” e troque a imagem que vem depois dela por palavras comuns."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No trecho “Ele funciona porque mostra quem o fez”, do terceiro parágrafo, os pronomes “Ele” e “o” referem-se:",
+   "texto": "t1",
+   "alternativas": [
+    "ao motorista que encosta o carro na rua estreita.",
+    "ao toque curto da buzina no semáforo.",
+    "ao silêncio que existe entre os motoristas.",
+    "ao volante de onde os dedos são levantados.",
+    "ao gesto de levantar dois dedos do volante."
+   ],
+   "correta": "E",
+   "base": "Referência de pronome",
+   "trecho": "O gesto é mínimo, porém não deixa dúvida: todo mundo reconhece um agradecimento. Ele funciona porque mostra quem o fez.",
+   "explicacao": "Os dois pronomes retomam “O gesto”, assunto da frase anterior. A prova é a troca: “O gesto funciona porque mostra quem fez o gesto”. Com os outros termos, a frase perde o sentido.",
+   "comentarios": [
+    "O motorista é quem encosta, não algo que alguém “fez”. Além disso, quem levanta os dedos é o outro condutor.",
+    "A buzina só volta na frase seguinte, em contraste: “A buzina, ao contrário, vem de um carro”.",
+    "O silêncio é o ambiente da cena. Ele não mostra quem agradeceu; o que mostra é o movimento da mão.",
+    "O volante é só o lugar da ação. A frase fala de algo que uma pessoa fez para se comunicar.",
+    "Trocando os pronomes, a frase fecha: o gesto funciona porque mostra quem fez o gesto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque cada pronome pela palavra candidata e leia a frase inteira. O verbo “fez” ajuda a eliminar.",
+   "macete": "Pronome se testa trocando: se a frase fecha com a palavra, achou o referente."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Da frase “A buzina, ao contrário, vem de um carro, e contra um carro é fácil ter raiva”, infere-se que a hostilidade no trânsito aumenta quando:",
+   "texto": "t1",
+   "alternativas": [
+    "os carros envolvidos são maiores e mais barulhentos.",
+    "a pessoa que está ao volante deixa de ser percebida.",
+    "os motoristas envolvidos já se conhecem de outras brigas.",
+    "a rua é estreita demais para a passagem de dois carros.",
+    "o motorista utiliza gestos no lugar da buzina."
+   ],
+   "correta": "B",
+   "base": "Inferência",
+   "trecho": "Ele funciona porque mostra quem o fez. A buzina, ao contrário, vem de um carro",
+   "explicacao": "A expressão “ao contrário” opõe a buzina ao gesto, que “mostra quem o fez”. Se o gesto acalma por revelar a pessoa, a buzina irrita por escondê-la. É uma conclusão apoiada nas duas frases.",
+   "comentarios": [
+    "O texto não compara tamanho nem barulho de veículos. Seria acrescentar um dado que não está lá.",
+    "O gesto funciona porque mostra quem o fez; a buzina esconde a pessoa atrás da máquina. Daí a raiva fácil.",
+    "O segundo parágrafo fala de “dois desconhecidos”, justamente o oposto de quem já tem uma história.",
+    "A rua estreita é o cenário do entendimento, não da hostilidade: ali um encosta e o outro agradece.",
+    "Inverte o contraste. O gesto é o que aproxima; a buzina é que facilita a raiva."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "A frase se opõe à anterior. O que o gesto mostra e o som não mostra?"
+  },
+  {
+   "id": "q05",
+   "enunciado": "No primeiro parágrafo, ao dizer que o toque longo “não informa nada: apenas descarrega”, o autor usa o verbo “descarregar” com o sentido de:",
+   "texto": "t1",
+   "alternativas": [
+    "consumir a bateria do veículo.",
+    "retirar a mercadoria do veículo.",
+    "avisar os demais sobre um perigo.",
+    "dar vazão à irritação de quem buzina.",
+    "diminuir aos poucos o volume do som."
+   ],
+   "correta": "D",
+   "base": "Sentido no contexto",
+   "trecho": "E há o toque longo, de mão espalmada, que não informa nada: apenas descarrega.",
+   "explicacao": "O sentido vem das pistas vizinhas: toque longo, mão espalmada, nenhuma informação. O que se descarrega é a irritação do motorista, em sentido figurado. Os sentidos literais do verbo não cabem na frase.",
+   "comentarios": [
+    "É o sentido literal, ligado à eletricidade. Aqui se fala da pessoa de “mão espalmada”, não da peça do carro.",
+    "É outro sentido de dicionário, próprio de caminhões. Nada na frase trata de carga.",
+    "O próprio trecho exclui essa leitura: esse toque “não informa nada”, logo também não avisa.",
+    "A mão espalmada e o toque longo sem mensagem mostram alguém que só põe a raiva para fora.",
+    "O texto descreve um toque longo e forte. Não há indicação de que o som vá enfraquecendo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Repare na mão espalmada e no que o autor diz que esse toque não faz.",
+   "macete": "Palavra conhecida em lugar estranho pede o sentido do contexto, não o mais comum."
+  },
+  {
+   "id": "q06",
+   "enunciado": "A crônica conta o conserto do relógio da igreja principalmente para:",
+   "texto": "t2",
+   "alternativas": [
+    "criticar o descaso das cidades pequenas com o seu patrimônio.",
+    "mostrar, com humor, que a cidade tinha um tempo próprio, que funcionava bem.",
+    "ensinar que a pontualidade é indispensável para o comércio.",
+    "denunciar o gasto de dinheiro público em uma obra inútil.",
+    "provar que os moradores não sabiam ver as horas."
+   ],
+   "correta": "B",
+   "base": "Intenção do autor",
+   "trecho": "No dia seguinte, a cidade amanheceu adiantada.",
+   "explicacao": "Tudo na crônica aponta para o mesmo lado: com o relógio certo, a vida desandou; com o atraso de volta, tudo se acertou. A intenção é sorrir desse modo local de medir o tempo, e não criticar os moradores.",
+   "comentarios": [
+    "O texto trata o atraso com simpatia. Os moradores não eram descuidados: tinham aprendido a viver com ele.",
+    "O conserto “certo” desorganiza todos, e a volta do atraso devolve a ordem. É daí que vem a graça.",
+    "O relógio certo fez o padeiro abrir antes da hora do pão. A história caminha na direção oposta.",
+    "Quem se ofereceu para pagar foi o gerente do banco. O prefeito só elogiou a iniciativa.",
+    "Sabiam tão bem que somavam a diferença sem perceber. O texto valoriza esse costume."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare a vida da cidade antes do conserto, durante os nove dias e depois deles.",
+   "macete": "Na crônica, o fato pequeno é o caminho; pergunte o que ele diz sobre as pessoas."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Do trecho “O padre jurou que não sabia de nada, embora tivesse graxa na manga da batina”, conclui-se que o padre, provavelmente:",
+   "texto": "t2",
+   "alternativas": [
+    "tinha ajudado o relojoeiro no dia do conserto.",
+    "desconhecia que o relógio tinha voltado a atrasar.",
+    "suspeitava que o gerente tivesse subido na torre.",
+    "tinha participado da volta do antigo atraso.",
+    "costumava cuidar sozinho da limpeza da torre."
+   ],
+   "correta": "D",
+   "base": "Inferência",
+   "trecho": "O padre jurou que não sabia de nada, embora tivesse graxa na manga da batina.",
+   "explicacao": "O narrador não acusa ninguém; deixa a pista. “Embora” liga duas informações que se chocam: o juramento e a graxa de quem mexeu em engrenagem. O leitor junta as duas e conclui.",
+   "comentarios": [
+    "O conserto foi dez dias antes. A graxa é notada quando o relógio volta a atrasar, e é isso que ele nega saber.",
+    "Ele nega saber quem mexeu, mas a graxa desmente a negativa. O “embora” serve para mostrar o contraste.",
+    "O texto não registra suspeita alguma. A pista material, a graxa, está na roupa do padre.",
+    "A graxa na manga é a marca de quem mexeu na máquina, e o “embora” opõe essa marca ao juramento.",
+    "Seria outra explicação para a graxa, mas nenhuma frase fala em limpeza ou em costume. É invenção do leitor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O que a palavra “embora” faz com o juramento que veio antes dela?",
+   "macete": "Inferência boa tem prova: aponte com o dedo o detalhe que a sustenta."
+  },
+  {
+   "id": "q08",
+   "enunciado": "De acordo com o texto, antes do conserto, quando eram exatamente oito horas, o relógio da igreja marcava:",
+   "texto": "t2",
+   "alternativas": [
+    "sete horas e cinquenta e três minutos.",
+    "oito horas e sete minutos.",
+    "sete horas e sete minutos.",
+    "oito horas em ponto.",
+    "sete horas e cinquenta e sete minutos."
+   ],
+   "correta": "A",
+   "base": "Informação explícita",
+   "trecho": "O relógio da igreja atrasava sete minutos",
+   "explicacao": "Relógio atrasado mostra uma hora que já passou. Com sete minutos de atraso, às oito em ponto ele ainda marcava 7h53. A troca clássica é confundir atrasar com adiantar.",
+   "comentarios": [
+    "O relógio atrasava sete minutos, então marcava uma hora anterior à real: oito horas menos sete minutos.",
+    "Seria um relógio adiantado. O texto diz que ele atrasava, ou seja, ficava atrás da hora certa.",
+    "Mistura os números: aí o atraso seria de cinquenta e três minutos, e não de sete.",
+    "Isso só aconteceu durante os nove dias em que o relógio ficou certo, depois do conserto.",
+    "Aí o atraso seria de três minutos. O texto e o título falam em sete."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Relógio que atrasa mostra uma hora que já passou ou uma que ainda vai chegar?",
+   "macete": "Relógio atrasado mostra menos que a hora real; adiantado mostra mais."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O último parágrafo da crônica permite concluir que o gerente do banco:",
+   "texto": "t2",
+   "alternativas": [
+    "teve prejuízo por comprar um relógio de má qualidade.",
+    "ficou irritado com o fracasso do conserto que pagou.",
+    "acabou aderindo ao costume da cidade, sem admitir.",
+    "decidiu pagar um segundo conserto do relógio da torre.",
+    "descobriu quem tinha subido na torre naquela noite."
+   ],
+   "correta": "C",
+   "base": "Inferência",
+   "trecho": "Contam que hoje o relógio dele também atrasa sete minutos. Ele diz que é a pilha.",
+   "explicacao": "Duas pistas se somam: o riso diante da torre e o atraso igual no próprio pulso. Dizer “que é a pilha” funciona como a graxa do padre: uma negativa que ninguém leva a sério.",
+   "comentarios": [
+    "O leitor não deve acreditar na desculpa da pilha. O atraso é exatamente o da torre, coincidência boa demais.",
+    "No parágrafo anterior ele olha para a torre e ri, “pela primeira vez desde que chegara”. Não é irritação.",
+    "O relógio dele atrasa os mesmos sete minutos, e a pilha é a desculpa de quem não quer confessar a mudança.",
+    "Nenhuma frase fala em novo conserto. O riso mostra que ele aceitou a situação.",
+    "O texto não diz que ele descobriu. O riso revela aceitação, não a solução de um mistério."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare o atraso do relógio de pulso com o da torre e pense se a desculpa convence."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Ao comparar a conta dos moradores com o ato de quem “desvia de um buraco antigo na rua de casa”, o autor sugere que somar os sete minutos era algo:",
+   "texto": "t2",
+   "alternativas": [
+    "perigoso, que podia causar um acidente a qualquer momento.",
+    "cansativo, que os moradores queriam deixar de fazer.",
+    "provisório, que terminaria quando a prefeitura agisse.",
+    "complicado, que só os mais velhos conseguiam calcular.",
+    "automático, que se fazia por hábito e sem esforço."
+   ],
+   "correta": "E",
+   "base": "Valor de comparação",
+   "trecho": "já somava a diferença sem perceber, como quem desvia de um buraco antigo na rua de casa",
+   "explicacao": "Para entender uma comparação, procure o que as duas coisas têm em comum. Aqui, a própria frase entrega o ponto: “sem perceber”. O buraco antigo é aquele de que se desvia por costume.",
+   "comentarios": [
+    "O buraco entra na comparação por ser conhecido, não por ser perigoso. Quem o conhece já não corre risco.",
+    "O texto diz que ninguém reclamava. A comparação mostra algo que não pesa para ninguém.",
+    "O atraso existia “havia mais tempo do que qualquer um sabia contar”. Nada ali era provisório.",
+    "A conta era feita “sem perceber”, e nenhuma frase a limita aos mais velhos.",
+    "O ponto comum entre as duas ações é o costume: conhece-se tão bem o obstáculo que o corpo resolve sozinho."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Releia o que vem logo antes da palavra “como”: ali está o ponto comum das duas ações.",
+   "macete": "Comparação se resolve pela semelhança, não pela coisa comparada."
+  },
+  {
+   "id": "q11",
+   "enunciado": "A notícia foi apresentada sem título. O mais adequado ao conjunto das informações é:",
+   "texto": "t3",
+   "alternativas": [
+    "“Pesquisa revela desperdício de ferramentas em todo o país”.",
+    "“Barulho de ferramentas afasta leitores de biblioteca”.",
+    "“Biblioteca troca livros por ferramentas doadas por moradores”.",
+    "“Biblioteca de bairro passa a emprestar também ferramentas”.",
+    "“Oficina gratuita ensina moradores a fazer consertos em casa”."
+   ],
+   "correta": "D",
+   "base": "Título possível",
+   "trecho": "a biblioteca comunitária empresta, além de livros, ferramentas de uso doméstico",
+   "explicacao": "Título de notícia resume o fato principal, sem ampliar nem trocar. O fato é o novo serviço da biblioteca. As erradas generalizam a pesquisa, transformam um receio em fato ou inflam um detalhe.",
+   "comentarios": [
+    "A pesquisa ouviu 180 famílias do bairro. Levar o resultado para o país inteiro é ir além do texto.",
+    "Havia esse receio, mas ele foi resolvido com o balcão na antiga garagem. O texto não registra afastamento.",
+    "As ferramentas foram acrescentadas aos livros. A notícia diz que a biblioteca empresta umas “além de” outros.",
+    "Diz quem, o quê e onde, e o “também” respeita o fato de que os livros continuam.",
+    "Existe só uma demonstração de uso das peças elétricas. Ela é uma condição do empréstimo, não o assunto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Um bom título responde a quem fez o quê, sem dizer mais do que a notícia diz.",
+   "macete": "Título certo cabe no texto inteiro. Se só cabe em um parágrafo, é detalhe."
+  },
+  {
+   "id": "q12",
+   "enunciado": "De acordo com as regras descritas na notícia, já pode levar uma furadeira para casa:",
+   "texto": "t3",
+   "alternativas": [
+    "Caio, com cadastro feito há dois meses, que assinou o termo e participou da demonstração.",
+    "Lídia, com cadastro feito há cinco meses, que assinou o termo e participou da demonstração.",
+    "Nara, com cadastro feito há um ano, que assinou o termo e dispensou a demonstração por ter prática.",
+    "Ivo, com cadastro feito há quatro meses, que participou da demonstração e não assinou o termo.",
+    "Téo, que doou uma furadeira ao acervo e participou da demonstração, mas não tem cadastro."
+   ],
+   "correta": "B",
+   "base": "Informação explícita",
+   "trecho": "As peças elétricas só saem depois que o morador participa de uma demonstração de uso",
+   "explicacao": "São três condições somadas: cadastro há pelo menos três meses, termo assinado e, por ser peça elétrica, a demonstração. Em cada caso errado falta uma delas. Falta uma só, e o empréstimo não sai.",
+   "comentarios": [
+    "Falta tempo de cadastro: a biblioteca exige pelo menos três meses.",
+    "Ela cumpre os três requisitos de uma peça elétrica: tempo de cadastro, termo assinado e demonstração.",
+    "A furadeira é elétrica, e essas peças “só saem depois” da demonstração. A notícia não abre exceção para quem tem prática.",
+    "O termo de responsabilidade é exigido para retirar qualquer ferramenta, elétrica ou não.",
+    "Doar peças não substitui o cadastro. A notícia não prevê nenhuma vantagem para o doador."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Liste no rascunho todas as condições e lembre que a furadeira tem uma exigência a mais.",
+   "macete": "Regra com “e” soma condições: basta faltar uma para não valer."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Com a frase “o bairro já tinha tudo de que precisava, mas trancado em armários diferentes”, a coordenadora quer dizer que as ferramentas:",
+   "texto": "t3",
+   "alternativas": [
+    "existiam, mas cada família guardava as suas, sem uso comum.",
+    "tinham sido escondidas pelos moradores por medo de furto.",
+    "eram guardadas pela biblioteca em lugares separados.",
+    "estavam quebradas e, por isso, ninguém as utilizava mais.",
+    "precisavam ser compradas, pois faltavam no bairro."
+   ],
+   "correta": "A",
+   "base": "Sentido figurado",
+   "trecho": "Percebemos que o bairro já tinha tudo de que precisava, mas trancado em armários diferentes",
+   "explicacao": "A imagem se explica pela frase anterior: seis em cada dez famílias tinham ao menos uma ferramenta quase sem uso. Não faltava ferramenta, faltava partilha. As erradas leem “trancado” ao pé da letra.",
+   "comentarios": [
+    "Os “armários diferentes” são as casas. O recurso estava lá, só não circulava entre os vizinhos.",
+    "A fala não menciona medo nem furto. “Trancado” indica falta de uso, não proteção contra ladrões.",
+    "Os armários são os das famílias pesquisadas. A biblioteca só reuniu as peças depois da pesquisa.",
+    "A pesquisa fala em pouco uso, menos de uma vez por ano, e não em defeito.",
+    "É o oposto da fala: “o bairro já tinha tudo de que precisava”. O acervo veio quase todo de doações."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Volte ao resultado da pesquisa, na frase anterior, e pergunte de quem são os armários."
+  },
+  {
+   "id": "q14",
+   "enunciado": "No último parágrafo, a expressão “caso contrário” indica a hipótese de:",
+   "texto": "t3",
+   "alternativas": [
+    "a equipe desistir de fazer o balanço.",
+    "o acervo receber as máquinas de costura.",
+    "os moradores se oporem às peças atuais.",
+    "a biblioteca encerrar todos os empréstimos.",
+    "o índice de devolução no prazo não passar de 90%."
+   ],
+   "correta": "E",
+   "base": "Valor de conector",
+   "trecho": "Se o índice de devolução no prazo passar de 90%, o acervo receberá máquinas de costura; caso contrário",
+   "explicacao": "“Caso contrário” retoma a condição anterior e a nega. A condição era “Se o índice de devolução no prazo passar de 90%”; o contrário é não passar. As erradas confundem a condição com a consequência.",
+   "comentarios": [
+    "O balanço é certo: “A equipe fará um balanço”. O que está em aberto é o resultado.",
+    "Essa é a consequência da hipótese favorável. “Caso contrário” abre a outra possibilidade.",
+    "A expressão nega uma condição sobre prazos. Oposição de moradores não aparece nesse parágrafo.",
+    "Mesmo no pior cenário, o empréstimo “continuará restrito às peças atuais”. Restringir não é encerrar.",
+    "“Caso contrário” nega a condição que acabou de ser dita: se o índice não passar de 90%."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ache a oração que começa com “se” e pense no que seria o contrário dela.",
+   "macete": "“Caso contrário” quer dizer: se a condição que acabei de citar não acontecer."
+  },
+  {
+   "id": "q15",
+   "enunciado": "Do depoimento de Josué Paiva, no quarto parágrafo, infere-se que ele:",
+   "texto": "t3",
+   "alternativas": [
+    "continua contrário ao empréstimo de ferramentas.",
+    "começou a frequentar a biblioteca por causa das ferramentas.",
+    "mudou de opinião e passou a usar os dois serviços.",
+    "prefere hoje as ferramentas e deixou os livros de lado.",
+    "propôs que o balcão fosse instalado na antiga garagem."
+   ],
+   "correta": "C",
+   "base": "Inferência",
+   "trecho": "Fui contra, confesso. Agora venho devolver a escada e acabo levando um romance",
+   "explicacao": "O contraste entre “Fui contra” e “Agora venho devolver a escada” prova a mudança. O romance que ele acaba levando mostra que os dois usos convivem. As erradas mudam o tempo do verbo ou inventam uma ação.",
+   "comentarios": [
+    "“Fui contra” está no passado, e hoje ele mesmo pega a escada emprestada.",
+    "A notícia o liga aos frequentadores que se preocupavam com a leitura. Quem reclamava já era do lugar.",
+    "O verbo no passado (“Fui contra”) mostra a mudança; a escada e o romance mostram os dois serviços.",
+    "Ele diz que vai devolver a escada e acaba levando um romance. Os livros continuam presentes.",
+    "A notícia apresenta a solução sem dizer quem a propôs. Atribuí-la a Josué é acrescentar um fato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Observe o tempo dos verbos: o que ele diz do passado e o que diz do presente?",
+   "macete": "Mudança de opinião aparece no verbo: “fui” conta o antes, “agora venho” conta o depois."
+  }
+ ]
+}

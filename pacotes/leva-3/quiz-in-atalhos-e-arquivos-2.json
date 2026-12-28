@@ -1,0 +1,438 @@
+{
+ "chave": "quiz-in-atalhos-e-arquivos-2",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Windows, arquivos e atalhos: rodada 2",
+ "assunto": "Sistemas operacionais: Windows 11 e Ubuntu Linux",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Microsoft, atalhos de teclado no Windows",
+  "url": "https://support.microsoft.com/pt-br/windows/atalhos-do-teclado-no-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Windows 11: tela e janelas",
+   "pontos": [
+    {
+     "texto": "Alt+PrtScn copia só a janela ativa. Windows+PrtScn captura a tela inteira e salva em arquivo na pasta Imagens.",
+     "base": "Microsoft, atalhos do Windows"
+    },
+    {
+     "texto": "Windows+M minimiza todas as janelas. Windows+Home minimiza todas, menos a ativa.",
+     "base": "Microsoft, atalhos do Windows"
+    },
+    {
+     "texto": "Windows+S abre a pesquisa, e Windows+X abre o menu Link Rápido.",
+     "base": "Microsoft, atalhos do Windows"
+    }
+   ]
+  },
+  {
+   "titulo": "Explorador e área de transferência",
+   "pontos": [
+    {
+     "texto": "Alt+seta para cima sobe um nível no caminho. Alt+seta para a esquerda volta à pasta visitada antes.",
+     "base": "Microsoft, atalhos do Windows"
+    },
+    {
+     "texto": "Exibir, Mostrar reúne as opções de extensões de nome de arquivo e de itens ocultos.",
+     "base": "Microsoft, Explorador de Arquivos"
+    },
+    {
+     "texto": "Reiniciar limpa o histórico da área de transferência, menos os itens fixados. Ele guarda até 25 entradas.",
+     "base": "Microsoft, área de transferência"
+    }
+   ]
+  },
+  {
+   "titulo": "Terminal do Ubuntu",
+   "pontos": [
+    {
+     "texto": "Um sinal de maior grava por cima do arquivo. Dois acrescentam no fim.",
+     "base": "Ubuntu, linha de comando"
+    },
+    {
+     "texto": "O sinal de interrogação vale por um caractere. O asterisco vale por zero ou mais.",
+     "base": "Ubuntu, linha de comando"
+    },
+    {
+     "texto": "Escala.txt e escala.txt são arquivos diferentes no Linux.",
+     "base": "Ubuntu, linha de comando"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual atalho copia a imagem só da janela ativa?",
+   "verso": "Alt+PrtScn.",
+   "base": "Atalhos do Windows"
+  },
+  {
+   "id": "c02",
+   "frente": "Para onde vai a captura feita com Windows+PrtScn?",
+   "verso": "Para um arquivo na subpasta Capturas de tela, da pasta Imagens.",
+   "base": "Atalhos do Windows"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual atalho minimiza todas as janelas, menos a ativa?",
+   "verso": "Windows+Home.",
+   "base": "Atalhos do Windows"
+  },
+  {
+   "id": "c04",
+   "frente": "O que faz Ctrl+Shift+V no Windows 11?",
+   "verso": "Cola o texto sem a formatação de origem.",
+   "base": "Atalhos do Windows"
+  },
+  {
+   "id": "c05",
+   "frente": "Como abrir uma nova guia no Explorador de Arquivos?",
+   "verso": "Com Ctrl+T. O Ctrl+W fecha a guia ativa.",
+   "base": "Atalhos do Windows"
+  },
+  {
+   "id": "c06",
+   "frente": "O que sobra no histórico da área de transferência após reiniciar?",
+   "verso": "Só os itens fixados.",
+   "base": "Área de transferência"
+  },
+  {
+   "id": "c07",
+   "frente": "No terminal do Ubuntu, o que faz o comando cd digitado sozinho?",
+   "verso": "Volta para a pasta pessoal do usuário.",
+   "base": "Ubuntu, linha de comando"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual comando conta as linhas de um arquivo no Ubuntu?",
+   "verso": "wc -l, seguido do nome do arquivo.",
+   "base": "Ubuntu, linha de comando"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "No Windows 11, um agente está com várias janelas abertas e quer copiar para a área de transferência a imagem apenas da janela ativa, direto pelo teclado, sem escolher região na tela. O atalho é:",
+   "alternativas": [
+    "Windows+PrtScn",
+    "PrtScn",
+    "Alt+PrtScn",
+    "Alt+Tab",
+    "Windows+Shift+S"
+   ],
+   "correta": "C",
+   "base": "Microsoft, atalhos de teclado no Windows",
+   "trecho": "Capture uma captura de tela da janela ativa e copie-a para a área de transferência.",
+   "explicacao": "Alt+PrtScn pega só a janela em uso e copia a imagem. Windows+PrtScn pega a tela inteira e grava um arquivo. A banca troca o alcance da captura e o destino da imagem.",
+   "comentarios": [
+    "Esse atalho captura a tela inteira e salva a imagem em arquivo, na subpasta Capturas de tela da pasta Imagens.",
+    "Sozinha, a tecla serve para selecionar uma região da tela no Windows 11. O agente não quer marcar a região.",
+    "Com Alt, a captura se limita à janela ativa, e a imagem vai para a área de transferência.",
+    "Esse atalho alterna entre as janelas abertas. Ele não captura imagem.",
+    "Esse atalho captura parte da tela, mas o usuário marca a área. O enunciado afasta essa escolha."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe duas perguntas: quanto da tela será capturado e para onde a imagem vai.",
+   "macete": "Alt com PrtScn: só a janela ativa, copiada. Windows com PrtScn: tela inteira, salva em arquivo."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Durante uma reunião, uma servidora com oito janelas abertas no Windows 11 quer minimizar todas as outras e manter na tela só a janela em que está trabalhando. O atalho que faz isso de uma vez é:",
+   "alternativas": [
+    "Windows+M",
+    "Windows+D",
+    "Windows+L",
+    "Windows+seta para baixo",
+    "Windows+Home"
+   ],
+   "correta": "E",
+   "base": "Microsoft, atalhos de teclado no Windows",
+   "trecho": "Minimize ou restaure todas as janelas, exceto a janela ativa.",
+   "explicacao": "Windows+Home preserva a janela ativa e minimiza as outras. Pressionado de novo, restaura. Já Windows+M minimiza todas, sem exceção, e Windows+Shift+M traz de volta as janelas minimizadas.",
+   "comentarios": [
+    "Esse atalho minimiza todas as janelas, inclusive aquela em que a servidora está trabalhando.",
+    "Esse atalho mostra ou oculta a área de trabalho. A janela em uso também sairia da tela.",
+    "Esse atalho bloqueia o computador e leva à tela de bloqueio. As janelas não são minimizadas.",
+    "Esse atalho age sobre a janela ativa, que é a única que a servidora quer manter como está.",
+    "Esse atalho minimiza ou restaura todas as janelas, menos a que está ativa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre quais janelas cada atalho atinge: todas, uma só ou quase todas.",
+   "macete": "Windows+M minimiza todas. Windows+Home poupa a janela ativa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No Windows 11, sem usar o mouse, um servidor quer abrir a pesquisa do sistema para localizar um aplicativo pelo nome. O atalho que abre a pesquisa é:",
+   "alternativas": [
+    "Windows+S",
+    "Windows+E",
+    "Windows+I",
+    "Windows+N",
+    "Windows+X"
+   ],
+   "correta": "A",
+   "base": "Microsoft, atalhos de teclado no Windows",
+   "trecho": "Abra a pesquisa.",
+   "explicacao": "Cada letra tem uma função: S pesquisa, E abre o Explorador, I abre as Configurações, N abre as notificações e X abre o menu Link Rápido. A troca entre elas é o que a prova explora.",
+   "comentarios": [
+    "O S lembra search, que é pesquisar em inglês. O atalho abre a pesquisa do Windows.",
+    "Esse atalho abre o Explorador de Arquivos, onde se navega por pastas e arquivos.",
+    "Esse atalho abre as Configurações do Windows, e não a pesquisa.",
+    "Esse atalho abre o centro de notificações e o calendário. O N lembra notificação.",
+    "Esse atalho abre o menu Link Rápido, o mesmo do clique com o botão direito no Iniciar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Muitas dessas letras vêm de palavras em inglês. Relacione cada letra a uma função do sistema.",
+   "macete": "S de search: pesquisa. E de Explorador. I das Configurações. N de notificação."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No Windows 11, com o histórico da área de transferência ligado, Celina copiou três trechos de texto e fixou apenas o primeiro. Depois, reiniciou o computador. Ao pressionar Windows+V, ela encontrará:",
+   "alternativas": [
+    "os três trechos copiados.",
+    "só o trecho fixado.",
+    "só o último trecho copiado.",
+    "os dois trechos não fixados.",
+    "nenhum dos três trechos."
+   ],
+   "correta": "B",
+   "base": "Microsoft, área de transferência",
+   "trecho": "O histórico da área de transferência é limpo sempre que você reinicia o computador, exceto os itens fixados.",
+   "explicacao": "Fixar um item o protege da limpeza do histórico, seja pela reinicialização, seja pela opção de limpar. Os outros trechos precisam ser copiados de novo.",
+   "comentarios": [
+    "O histórico não sobrevive inteiro à reinicialização. Dois dos trechos não foram fixados e se perderam.",
+    "Ao reiniciar, o histórico é limpo, mas os itens fixados são preservados. Só o primeiro trecho continua disponível.",
+    "O último trecho não foi fixado. A ordem da cópia não protege o item, o que protege é fixar.",
+    "A regra é o contrário: os itens sem fixação somem, e o item fixado permanece.",
+    "O histórico é limpo ao reiniciar, mas existe uma exceção para os itens fixados, como o primeiro trecho."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre o que a reinicialização faz com o histórico e para que serve fixar um item.",
+   "macete": "Reiniciou, o histórico some. O que estava fixado fica."
+  },
+  {
+   "id": "q05",
+   "enunciado": "No Explorador de Arquivos do Windows 11, uma pasta mostra três arquivos chamados relatorio, e o usuário não vê qual termina em .pdf, .docx ou .xlsx. Para que o final do nome passe a aparecer em todos, ele deve usar:",
+   "alternativas": [
+    "Exibir, Mostrar, Itens ocultos",
+    "Exibir, Mostrar, Painel de navegação",
+    "Exibir, Modo de exibição compacto",
+    "Exibir, Mostrar, Extensões de nome de arquivo",
+    "Renomear, com a tecla F2, em cada arquivo"
+   ],
+   "correta": "D",
+   "base": "Microsoft, Explorador de Arquivos",
+   "trecho": "Extensões de nome de arquivo",
+   "explicacao": "A extensão indica o tipo do arquivo e pode ficar escondida. A opção Extensões de nome de arquivo fica em Exibir, Mostrar. Ela não muda o arquivo, só passa a exibir o final do nome.",
+   "comentarios": [
+    "Essa opção faz aparecer arquivos e pastas ocultos. Os três arquivos já estão visíveis, falta só o final do nome.",
+    "Essa opção mostra a lista de locais no lado esquerdo da janela. O nome dos arquivos não muda.",
+    "Esse modo diminui o espaço entre os itens da lista. Ele não acrescenta o final do nome.",
+    "A extensão é o final do nome, como .pdf. Com essa opção marcada, ela aparece em todos os arquivos.",
+    "Renomear muda o nome de um item, e a extensão continuaria escondida. Não é o caminho para exibir o que já existe."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre o que cada opção do menu Exibir liga ou desliga na janela.",
+   "macete": "Exibir, Mostrar: ali ficam as extensões de nome e os itens ocultos."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No Windows 11, um usuário estava na pasta Downloads e, por um atalho, foi direto para C:\\Guarda\\Escalas\\Julho. Agora, no Explorador de Arquivos, quer ir para C:\\Guarda\\Escalas, um nível acima no caminho. O atalho correto é:",
+   "alternativas": [
+    "Alt+seta para cima",
+    "Alt+seta para a esquerda",
+    "Alt+P",
+    "F5",
+    "Alt+Enter"
+   ],
+   "correta": "A",
+   "base": "Microsoft, atalhos do Explorador de Arquivos",
+   "trecho": "Mover-se um nível acima no caminho da pasta.",
+   "explicacao": "Subir um nível e voltar são coisas diferentes. Alt+seta para cima segue o caminho da pasta, e Alt+seta para a esquerda segue o histórico de navegação. No caso, voltar levaria a Downloads.",
+   "comentarios": [
+    "Esse atalho sobe um nível no caminho da pasta. De Julho, ele leva a Escalas, onde quer que o usuário estivesse antes.",
+    "Esse atalho volta à pasta anterior no histórico. Como o usuário veio de Downloads, voltaria para lá.",
+    "Esse atalho mostra ou oculta o painel de visualização. A pasta aberta continua a mesma.",
+    "Essa tecla atualiza a janela. O usuário continuaria na pasta Julho.",
+    "Esse atalho mostra as propriedades do item selecionado. Ele não muda de pasta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare duas ideias: o caminho escrito da pasta e a ordem em que as pastas foram visitadas.",
+   "macete": "Seta para cima sobe no caminho. Seta para a esquerda volta no histórico."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No Windows 11, um usuário quer que a barra de tarefas saia da tela sozinha quando não estiver em uso, para sobrar mais espaço ao mapa que consulta. Nas configurações da barra de tarefas, em Comportamentos da barra de tarefas, ele deve:",
+   "alternativas": [
+    "mudar o alinhamento da barra de tarefas.",
+    "mostrar a barra de tarefas em todas as telas.",
+    "usar o canto da barra para mostrar a área de trabalho.",
+    "ativar os selos nos aplicativos da barra de tarefas.",
+    "marcar a opção de ocultar automaticamente a barra."
+   ],
+   "correta": "E",
+   "base": "Microsoft, personalizar a barra de tarefas",
+   "trecho": "marque ou desmarque a opção Ocultar automaticamente a barra de tarefas",
+   "explicacao": "A opção Ocultar automaticamente a barra de tarefas fica no grupo Comportamentos da barra de tarefas. As outras mudanças mexem na posição dos ícones, nos avisos ou nas janelas, e não no espaço que a barra ocupa.",
+   "comentarios": [
+    "O alinhamento só decide se os ícones ficam no centro ou à esquerda. A barra continua ocupando o mesmo espaço.",
+    "Essa opção serve para quem usa mais de um monitor. Ela repete a barra nas outras telas, em vez de escondê-la.",
+    "Essa opção minimiza as janelas ao clicar no canto da barra. O mapa seria escondido, e a barra continuaria visível.",
+    "Os selos avisam de mensagens e pendências nos ícones. Eles não escondem a barra.",
+    "Com essa opção marcada, a barra some quando não está em uso e reaparece quando se leva o ponteiro até a borda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Leia o objetivo do usuário e pense no que cada configuração muda na tela."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No terminal do Ubuntu, o arquivo turno.txt já tem dez linhas de texto. Um usuário executou o comando echo Plantao >> turno.txt. O resultado é que o arquivo:",
+   "alternativas": [
+    "ficou só com a palavra Plantao.",
+    "manteve as dez linhas e ganhou outra no final.",
+    "não mudou, e a palavra apareceu só na tela.",
+    "ganhou a palavra Plantao antes da primeira linha.",
+    "foi renomeado para Plantao, com as dez linhas."
+   ],
+   "correta": "B",
+   "base": "Ubuntu, linha de comando para iniciantes",
+   "trecho": "If you do want to append to, rather than replace, the content of the files, double up on the greater-than character",
+   "explicacao": "No terminal, um sinal de maior grava a saída no arquivo e apaga o conteúdo anterior. Dois sinais acrescentam ao final. A diferença de um caractere pode custar o arquivo inteiro.",
+   "comentarios": [
+    "Isso aconteceria com um único sinal de maior, que limpa o arquivo antes de gravar. Com dois, o conteúdo antigo fica.",
+    "O sinal duplicado acrescenta a saída do comando ao fim do arquivo, sem apagar o que já existia.",
+    "Sem redirecionamento, o echo escreveria na tela. Com os sinais de maior, a saída vai para o arquivo.",
+    "O texto novo entra no fim do arquivo, e não no começo.",
+    "Quem renomeia arquivo é o comando mv. O echo só produz texto, que aqui foi enviado para o arquivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Observe quantas vezes o sinal de maior aparece no comando.",
+   "macete": "Um sinal de maior substitui. Dois sinais acrescentam no fim."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No terminal do Ubuntu, a pasta atual contém os arquivos rel.txt, rel1.txt, rel2.txt, rel10.txt e relA.pdf. O comando ls rel?.txt listará:",
+   "alternativas": [
+    "rel1.txt, rel2.txt e rel10.txt",
+    "rel.txt, rel1.txt, rel2.txt e rel10.txt",
+    "rel.txt, rel1.txt e rel2.txt",
+    "rel1.txt e rel2.txt",
+    "rel1.txt, rel2.txt e relA.pdf"
+   ],
+   "correta": "D",
+   "base": "Ubuntu, linha de comando para iniciantes",
+   "trecho": "A question mark (“?”) can be used to indicate “any single character” within the file name.",
+   "explicacao": "O sinal de interrogação vale por um único caractere, e o asterisco vale por zero ou mais. Com rel?.txt, ficam só os nomes com um caractere entre rel e .txt.",
+   "comentarios": [
+    "O nome rel10.txt tem dois caracteres entre rel e o ponto, e o sinal de interrogação aceita só um.",
+    "Essa seria a lista com o asterisco, que aceita zero ou mais caracteres. O sinal de interrogação exige exatamente um.",
+    "Em rel.txt não há caractere entre rel e o ponto. O sinal de interrogação não aceita ausência, ele pede um caractere.",
+    "Só esses nomes têm exatamente um caractere entre rel e .txt, que é o que o sinal de interrogação representa.",
+    "relA.pdf tem um caractere depois de rel, mas termina em .pdf. O comando exige o final .txt."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Conte quantos caracteres há entre rel e o ponto em cada nome e confira também o final.",
+   "macete": "Interrogação: um caractere, nem mais, nem menos. Asterisco: zero ou mais."
+  },
+  {
+   "id": "q10",
+   "enunciado": "No Ubuntu, uma pasta contém os arquivos Escala.txt e modelo.txt. No terminal, dentro dessa pasta, um usuário executou cp modelo.txt escala.txt, com e minúsculo. Depois do comando, o arquivo Escala.txt:",
+   "alternativas": [
+    "foi substituído pelo conteúdo de modelo.txt.",
+    "passou a se chamar escala.txt.",
+    "continua como estava, ao lado do novo escala.txt.",
+    "impediu a cópia, por já existir esse nome na pasta.",
+    "foi enviado para a Lixeira antes da cópia."
+   ],
+   "correta": "C",
+   "base": "Ubuntu, linha de comando para iniciantes",
+   "trecho": "Unix systems are case-sensitive, that is, they consider “A.txt” and “a.txt” to be two different files.",
+   "explicacao": "No terminal do Ubuntu, Escala.txt e escala.txt são arquivos diferentes. O comando criou o segundo com o conteúdo de modelo.txt e não tocou no primeiro. No Windows, na configuração normal, os dois nomes seriam tratados como o mesmo.",
+   "comentarios": [
+    "Isso ocorreria se o destino fosse Escala.txt, com E maiúsculo. Para o Linux, escala.txt é outro nome.",
+    "O comando cp copia, não renomeia. E a cópia foi feita a partir de modelo.txt, não de Escala.txt.",
+    "O Linux diferencia maiúsculas de minúsculas. São dois nomes diferentes, e a pasta passa a ter três arquivos.",
+    "O nome não se repete para o Linux, porque a letra inicial muda. A cópia é feita sem conflito.",
+    "O cp não manda nada para a Lixeira, e o Escala.txt nem foi citado no comando."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare letra por letra o nome do destino no comando com o nome do arquivo que já existia.",
+   "macete": "No Linux, maiúscula e minúscula mudam o nome do arquivo."
+  }
+ ]
+}

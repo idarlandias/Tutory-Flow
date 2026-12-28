@@ -1,0 +1,497 @@
+{
+ "chave": "quiz-pt-concordancia",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Concordância: casos que mais caem",
+ "assunto": "Concordancia nominal e verbal",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Manual de Redação da Presidência da República, 3ª edição, portal gov.br",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Verbo: ache quem manda",
+   "pontos": [
+    {
+     "texto": "Vossa Senhoria concorda como você: receberá o seu crachá.",
+     "base": "Pronome de tratamento"
+    },
+    {
+     "texto": "Nome de lugar no plural: o artigo decide. Minas Gerais abriu, os Estados Unidos enviaram.",
+     "base": "Nome próprio no plural"
+    },
+    {
+     "texto": "Cada um, nenhum e ninguém pedem singular, mesmo com plural depois: cada um dos agentes recebeu.",
+     "base": "Cada um"
+    },
+    {
+     "texto": "O relógio deu dez horas. No relógio, deram dez horas.",
+     "base": "Verbo dar com horas"
+    }
+   ]
+  },
+  {
+   "titulo": "Verbo: casos próprios",
+   "pontos": [
+    {
+     "texto": "Com que, o verbo concorda com o termo anterior: fomos nós que pintamos.",
+     "base": "Pronome que"
+    },
+    {
+     "texto": "Coisa no singular com predicativo no plural leva o verbo ser ao plural: o problema são os buracos.",
+     "base": "Manual, item 11.7.1, k"
+    },
+    {
+     "texto": "Com os e as, o infinitivo não varia: mandou-os entrar.",
+     "base": "Manual, item 11.7.1, m"
+    }
+   ]
+  },
+  {
+   "titulo": "Nome e adjetivo",
+   "pontos": [
+    {
+     "texto": "Obrigado concorda com quem agradece. Mesmo e quite concordam com o termo a que se referem.",
+     "base": "Obrigado, mesmo e quite"
+    },
+    {
+     "texto": "A palavra “só” vai ao plural quando quer dizer “sozinhos”. “Meio” varia quando quer dizer metade. “Menos” nunca varia.",
+     "base": "Só, meio e menos"
+    },
+    {
+     "texto": "Cor que é nome de coisa não varia: coletes laranja. No composto, só o último varia: calças verde-escuras.",
+     "base": "Cores"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Vossa Excelência trouxe o seu ou o vosso documento?",
+   "verso": "O seu documento. Verbo e possessivo ficam na terceira pessoa.",
+   "base": "Pronome de tratamento"
+  },
+  {
+   "id": "c02",
+   "frente": "Cada um dos guardas fez ou fizeram?",
+   "verso": "Fez. O verbo concorda com cada um.",
+   "base": "Cada um"
+  },
+  {
+   "id": "c03",
+   "frente": "Deu três horas ou deram três horas?",
+   "verso": "Deram três horas. As horas são o sujeito.",
+   "base": "Verbo dar com horas"
+  },
+  {
+   "id": "c04",
+   "frente": "Mandou-os sair ou mandou-os saírem?",
+   "verso": "Mandou-os sair. Com o pronome os, o infinitivo não varia.",
+   "base": "Manual, item 11.7.1, m"
+  },
+  {
+   "id": "c05",
+   "frente": "Blusas laranja ou blusas laranjas?",
+   "verso": "Blusas laranja. A cor vem do nome da fruta e não varia.",
+   "base": "Cores"
+  },
+  {
+   "id": "c06",
+   "frente": "Eles moram só ou moram sós?",
+   "verso": "Moram sós, no sentido de sozinhos.",
+   "base": "Só"
+  },
+  {
+   "id": "c07",
+   "frente": "Meio-dia e meio ou meio-dia e meia?",
+   "verso": "Meio-dia e meia, porque a palavra escondida é hora.",
+   "base": "Meio e meia"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a frase correta quanto à concordância com o pronome de tratamento.",
+   "alternativas": [
+    "Vossa Senhoria receberá o seu crachá amanhã.",
+    "Vossa Senhoria receberá o vosso crachá amanhã.",
+    "Vossa Senhoria recebereis o seu crachá amanhã.",
+    "Vossa Senhoria recebereis o vosso crachá amanhã.",
+    "Vossa Senhoria receberás o teu crachá amanhã."
+   ],
+   "correta": "A",
+   "base": "Concordância com pronome de tratamento",
+   "trecho": "levam a concordância para a terceira pessoa",
+   "explicacao": "Vossa Senhoria se dirige a quem ouve, mas a concordância é a mesma de você: você receberá o seu crachá. O vossa faz parte do título e não muda o verbo nem o possessivo.",
+   "comentarios": [
+    "Verbo e possessivo ficam na terceira pessoa: receberá, seu. É a regra dos pronomes de tratamento.",
+    "O verbo está certo, mas vosso é da segunda pessoa do plural. O possessivo deve ser seu.",
+    "O possessivo está certo, mas recebereis concorda com vós. O verbo deve ser receberá.",
+    "A palavra vossa não leva o verbo para vós. A concordância é toda na terceira pessoa.",
+    "Receberás e teu concordam com tu. Com pronome de tratamento, usa-se receberá e seu."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque o pronome de tratamento por \"você\" e releia a frase.",
+   "macete": "Vossa Senhoria concorda como você: receberá o seu."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Leia: \"Minas Gerais ______ dez vagas, e os Estados Unidos ______ dois observadores ao curso.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "abriram / enviaram",
+    "abriu / enviou",
+    "abriram / enviou",
+    "abriu / enviaram",
+    "abrem / envia"
+   ],
+   "correta": "D",
+   "base": "Concordância com nome próprio no plural",
+   "trecho": "Minas Gerais defende regra de transição.",
+   "explicacao": "O artigo decide. \"Os Estados Unidos enviaram\" tem artigo no plural. \"Minas Gerais abriu\" não tem artigo. O nome termina em s nos dois casos, e é aí que a banca engana.",
+   "comentarios": [
+    "Minas Gerais aparece sem artigo e, apesar da forma, conta como singular: abriu.",
+    "O artigo os, antes de Estados Unidos, leva o verbo para o plural: enviaram.",
+    "As formas estão trocadas. Sem artigo, singular. Com artigo no plural, plural.",
+    "Minas Gerais, sem artigo, leva o verbo ao singular. Os Estados Unidos, com artigo no plural, ao plural.",
+    "O problema não é o tempo do verbo. Minas Gerais pede singular, e os Estados Unidos, plural."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Repare se cada nome de lugar vem com artigo ou sem ele.",
+   "macete": "Com artigo no plural, verbo no plural. Sem artigo, verbo no singular."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase correta quanto à concordância verbal, segundo a norma-padrão.",
+   "alternativas": [
+    "Cada um dos agentes receberam um rádio.",
+    "Nenhum dos carros passaram na vistoria.",
+    "Cada um dos agentes recebeu um rádio.",
+    "Ninguém da equipe chegaram atrasados.",
+    "A lista de nomes foram publicadas ontem."
+   ],
+   "correta": "C",
+   "base": "Concordância com cada um",
+   "explicacao": "Cada um, nenhum e ninguém levam o verbo ao singular, ainda que venha depois uma palavra no plural. A palavra próxima ao verbo é a armadilha.",
+   "comentarios": [
+    "O verbo concordou com agentes, a palavra mais próxima. O sujeito é cada um.",
+    "Nenhum está no singular e comanda o verbo: nenhum dos carros passou.",
+    "O núcleo do sujeito é cada um, no singular. O termo dos agentes não muda o verbo.",
+    "Ninguém pede verbo no singular: ninguém da equipe chegou atrasado.",
+    "O núcleo é lista, e não nomes: a lista de nomes foi publicada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Corte o trecho que começa com \"de\" ou \"dos\" e leia só o que sobrou com o verbo.",
+   "macete": "Cada um faz, cada um fez. Sempre no singular."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Leia: \"O relógio da matriz ______ dez horas; no relógio da escola, ______ nove.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "deram / deu",
+    "deu / deram",
+    "deu / deu",
+    "deram / deram",
+    "dará / dá"
+   ],
+   "correta": "B",
+   "base": "Verbo dar com horas",
+   "trecho": "No relógio deram duas horas",
+   "explicacao": "Procure o sujeito. \"O relógio\" não tem preposição e manda no verbo: deu. \"No relógio\" tem preposição, é só lugar, e então as horas são o sujeito: deram nove horas.",
+   "comentarios": [
+    "As formas estão trocadas. \"No relógio\" tem preposição e não pode ser sujeito.",
+    "Na primeira, o sujeito é o relógio. Na segunda, o relógio é o lugar, e o sujeito são as horas.",
+    "Na segunda oração, o sujeito é nove horas. O verbo vai para o plural.",
+    "Na primeira oração, quem dá as horas é o relógio, no singular: deu.",
+    "O verbo precisa concordar com nove horas na segunda oração. O singular não serve."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare \"o relógio\" com \"no relógio\": só um deles pode ser sujeito.",
+   "macete": "O relógio deu. No relógio, deram."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Leia: \"Fomos nós que ______ a faixa, mas foi ele que ______ o desenho.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "pintou / fez",
+    "pintaram / fez",
+    "pintamos / fizemos",
+    "pintou / fizemos",
+    "pintamos / fez"
+   ],
+   "correta": "E",
+   "base": "Concordância com o pronome que",
+   "trecho": "Foram os integrantes da comissão que rejeitaram a proposta.",
+   "explicacao": "O pronome que não tem pessoa própria e copia a do termo anterior: fui eu que fiz, foi ele que fez, fomos nós que fizemos. Com quem, a regra é outra e aceita duas formas.",
+   "comentarios": [
+    "O que retoma nós. O verbo deve ficar na primeira pessoa do plural: pintamos.",
+    "Pintaram concorda com eles. O pronome retomado é nós, que pede pintamos.",
+    "Na segunda oração, o que retoma ele, e não nós. O certo é fez.",
+    "As duas formas ignoram o pronome retomado: nós pintamos, ele fez.",
+    "Com que, o verbo concorda com a palavra anterior: nós pintamos, ele fez."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja que pronome aparece logo antes de cada \"que\".",
+   "macete": "Que: o verbo concorda com o termo de trás."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em \"O maior problema da avenida são os buracos\", o verbo \"ser\" está no plural porque:",
+   "alternativas": [
+    "o sujeito é coisa, no singular, e o predicativo está no plural.",
+    "o sujeito é composto e aparece antes do verbo.",
+    "o sujeito é \"os buracos\", que está depois do verbo.",
+    "o verbo \"ser\" fica sempre no plural ao falar de coisas.",
+    "a palavra \"avenida\" tem sentido coletivo."
+   ],
+   "correta": "A",
+   "base": "Manual de Redação da PR, item 11.7.1, k, II",
+   "trecho": "Quando o sujeito refere-se a coisa e está no singular e o predicativo é substantivo no plural",
+   "explicacao": "O verbo ser foge da regra geral em alguns casos. Um deles: sujeito que indica coisa, no singular, e predicativo no plural. O Manual traz o exemplo \"Minha preocupação são os despossuídos\".",
+   "comentarios": [
+    "Nesse caso, o verbo ser concorda com o predicativo, os buracos.",
+    "O sujeito tem um só núcleo, problema. Não é composto.",
+    "O sujeito é o maior problema da avenida. Os buracos é o predicativo.",
+    "Não há essa regra. Com predicativo no singular, ficaria: o problema é o buraco.",
+    "Avenida não é coletivo e está dentro do sujeito, sem mandar no verbo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Separe a frase em duas partes, antes e depois do verbo, e veja o número de cada uma.",
+   "macete": "Coisa no singular + ser + plural: o verbo vai com o plural."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Leia: \"O supervisor parou os motoristas e mandou-os ______ no pátio.\" Segundo a norma-padrão, a lacuna é preenchida por:",
+   "alternativas": [
+    "entrarem",
+    "entraram",
+    "entrar",
+    "entrando",
+    "entrado"
+   ],
+   "correta": "C",
+   "base": "Manual de Redação da PR, item 11.7.1, m",
+   "explicacao": "Com mandar, deixar, fazer, ver e ouvir, o infinitivo pode variar se o sujeito for um nome: mandou os motoristas entrar ou entrarem. Se o sujeito vira os, ele não varia: mandou-os entrar.",
+   "comentarios": [
+    "A flexão caberia com o nome: mandou os motoristas entrarem. Com o pronome os, não.",
+    "O verbo mandar pede infinitivo. Entraram é forma do passado.",
+    "Com o pronome os antes do infinitivo, o verbo não se flexiona: mandou-os entrar.",
+    "O gerúndio não completa mandar. A ordem dada se expressa com o infinitivo.",
+    "O particípio não cabe depois de mandou-os com esse sentido. O certo é o infinitivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Repare que o nome foi trocado por um pronome antes da lacuna.",
+   "macete": "Mandou-os entrar, deixou-as sair, viu-os cair: com os e as, infinitivo sem plural."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Leia: \"Muito ______, disse a diretora. Ela ______ entregou os prêmios, sem mandar ninguém no seu lugar.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "obrigado / mesma",
+    "obrigada / mesmo",
+    "obrigado / mesmo",
+    "obrigada / mesma",
+    "obrigadas / mesmas"
+   ],
+   "correta": "D",
+   "base": "Concordância de obrigado e mesmo",
+   "trecho": "Ela mesma diz que merece a punição.",
+   "explicacao": "Obrigado concorda com quem agradece, e não com quem ouve. Mesmo, com o sentido de \"em pessoa\", concorda com o termo a que se refere: ela mesma, eles mesmos.",
+   "comentarios": [
+    "Quem agradece é uma mulher. A palavra concorda com quem fala: obrigada.",
+    "No sentido de \"em pessoa\", mesmo concorda com o pronome: ela mesma.",
+    "As duas palavras variam. A referência é a diretora, no feminino singular.",
+    "As duas palavras concordam com a diretora: ela diz obrigada, e ela mesma entregou.",
+    "Só uma pessoa fala e entrega os prêmios. O plural não cabe."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra quem fala e quem pratica a ação na segunda frase.",
+   "macete": "Mulher diz obrigada. Homem diz obrigado. Quem fala decide."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Leia: \"Os sócios estão ______ com a prefeitura e moram ______, sem parentes por perto.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "quite / sós",
+    "quites / sós",
+    "quites / só",
+    "quite / só",
+    "quites / somente"
+   ],
+   "correta": "B",
+   "base": "Concordância de quite e só",
+   "trecho": "As meninas ficavam sós a maior parte do tempo.",
+   "explicacao": "Quite varia como qualquer adjetivo. Só tem dois papéis: no sentido de sozinho, varia (moram sós); no sentido de somente, não varia (só eles vieram).",
+   "comentarios": [
+    "Quite é adjetivo e varia: eu estou quite, eles estão quites.",
+    "Quite concorda com os sócios. Só, no sentido de sozinho, também varia: moram sós.",
+    "Só ficaria invariável se valesse \"somente\". Aqui vale \"sozinhos\" e vai para o plural.",
+    "As duas palavras são adjetivos nessa frase e devem concordar com os sócios.",
+    "Somente não indica estado. A frase quer dizer que eles moram sozinhos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque a segunda palavra por \"sozinhos\" e por \"somente\" e veja qual cabe.",
+   "macete": "Só = sozinho, varia. Só = somente, não varia. Quite sempre varia."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Segundo a norma-padrão, na frase \"O posto recebeu rádio e lanterna ______\", o adjetivo \"novo\" pode aparecer nas formas:",
+   "alternativas": [
+    "\"novo\" e \"nova\".",
+    "\"novas\" e \"novos\".",
+    "\"nova\" e \"novos\".",
+    "\"nova\" e \"novas\".",
+    "\"novo\" e \"novos\"."
+   ],
+   "correta": "C",
+   "base": "Adjetivo depois de dois substantivos",
+   "explicacao": "Quando o adjetivo vem depois dos nomes, há dois caminhos: concordar com o último, lanterna nova, ou com os dois, rádio e lanterna novos. O segundo deixa mais claro que os dois são novos.",
+   "comentarios": [
+    "Novo concordaria só com rádio, que está longe do adjetivo. As opções são nova e novos.",
+    "Com um nome masculino na lista, o plural é masculino. Novas não serve.",
+    "Depois de dois nomes, o adjetivo concorda com o mais próximo, lanterna, ou vai ao masculino plural.",
+    "A forma nova é possível, mas novas não: rádio é masculino e leva o plural para novos.",
+    "O mais próximo é lanterna, palavra feminina. Por isso, o singular possível é nova."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja qual nome está encostado no adjetivo e qual é o gênero do conjunto.",
+   "macete": "Adjetivo depois de dois nomes: com o último ou com os dois no masculino plural."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Assinale a frase correta quanto à concordância das cores, segundo a norma-padrão.",
+   "alternativas": [
+    "Os agentes usam coletes laranjas e calças azuis.",
+    "Os agentes usam coletes laranja e calças azul.",
+    "Os agentes usam calças azuis-marinhos e botas pretas.",
+    "Os agentes usam calças verdes-escuras e botas pretas.",
+    "Os agentes usam coletes laranja e calças azuis."
+   ],
+   "correta": "E",
+   "base": "Concordância das cores",
+   "explicacao": "Pergunte se a cor é também nome de alguma coisa. Laranja, rosa e vinho são, por isso não variam. Azul, verde e preto são adjetivos e variam. Azul-marinho é exceção e não varia.",
+   "comentarios": [
+    "Laranja, como cor, vem de substantivo e fica invariável: coletes laranja.",
+    "Azul é adjetivo simples e concorda com calças: azuis.",
+    "Azul-marinho é invariável: calças azul-marinho.",
+    "No adjetivo composto, só o último elemento varia: calças verde-escuras.",
+    "Laranja é nome de fruta usado como cor e não varia. Azul é adjetivo e varia: calças azuis."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe as cores que são só cores das que também são nome de fruta ou objeto.",
+   "macete": "Cor que é nome de coisa não varia: blusas laranja, blusas vinho."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Assinale a frase correta quanto à concordância nominal, segundo a norma-padrão.",
+   "alternativas": [
+    "A reunião começa ao meio-dia e meio.",
+    "A reunião começa ao meio-dia e meia.",
+    "A viagem durou duas horas e meio.",
+    "Havia menas pessoas na fila hoje.",
+    "As portas estavam meias abertas."
+   ],
+   "correta": "B",
+   "base": "Concordância: meio, meia e menos",
+   "trecho": "Use meio-dia e meia (e não meio-dia e meio)",
+   "explicacao": "Meio varia quando indica metade: meia hora, meio-dia e meia. Quando quer dizer \"um pouco\", não varia: meio abertas. Já menos não varia em nenhum caso.",
+   "comentarios": [
+    "A palavra escondida é hora, no feminino. O certo é meio-dia e meia.",
+    "Meia concorda com hora, que está subentendida: meio-dia e meia hora.",
+    "Trata-se de metade de uma hora: duas horas e meia.",
+    "Menos nunca varia. A forma menas não existe na norma-padrão.",
+    "Meio, no sentido de \"um pouco\", não varia: meio abertas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte metade de quê em cada frase com \"meio\" ou \"meia\".",
+   "macete": "Meio-dia e meia (hora). Meio aberta (um pouco). Menos, sempre menos."
+  }
+ ]
+}

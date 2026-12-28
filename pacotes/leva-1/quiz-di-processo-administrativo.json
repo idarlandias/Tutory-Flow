@@ -1,0 +1,407 @@
+{
+ "chave": "quiz-di-processo-administrativo",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Processo administrativo (Lei 9.784/1999)",
+ "assunto": "Processo administrativo",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 9.784/1999 (processo administrativo federal), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Andamento do processo",
+   "pontos": [
+    {
+     "texto": "Quem não atende à intimação não confessa os fatos nem renuncia a direito.",
+     "base": "Lei 9.784/1999, art. 27"
+    },
+    {
+     "texto": "Parecer obrigatório e vinculante atrasado trava o processo. Se não for vinculante, o processo pode seguir sem ele.",
+     "base": "Lei 9.784/1999, art. 42, §§ 1º e 2º"
+    },
+    {
+     "texto": "Prazos em dias são contínuos. Exclui-se o dia da ciência, inclui-se o do vencimento, e o fim em dia sem expediente passa para o próximo dia útil.",
+     "base": "Lei 9.784/1999, art. 66"
+    },
+    {
+     "texto": "Terminada a instrução, a decisão sai em até 30 dias, prorrogáveis por igual período com motivação expressa.",
+     "base": "Lei 9.784/1999, art. 49"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem decide e por quê",
+   "pontos": [
+    {
+     "texto": "O recurso contra a negativa da suspeição não tem efeito suspensivo.",
+     "base": "Lei 9.784/1999, art. 21"
+    },
+    {
+     "texto": "Decisão tomada por delegação é considerada editada pelo delegado.",
+     "base": "Lei 9.784/1999, art. 14, § 3º"
+    },
+    {
+     "texto": "Negar direito exige motivação. Ela pode ser a concordância com um parecer anterior.",
+     "base": "Lei 9.784/1999, art. 50"
+    }
+   ]
+  },
+  {
+   "titulo": "Recurso, revisão e anulação",
+   "pontos": [
+    {
+     "texto": "Recurso ao órgão errado: a autoridade certa é indicada, e o prazo é devolvido.",
+     "base": "Lei 9.784/1999, art. 63, § 1º"
+    },
+    {
+     "texto": "Revisão de sanção: a qualquer tempo, a pedido ou de ofício, com fato novo. Não pode piorar a pena.",
+     "base": "Lei 9.784/1999, art. 65"
+    },
+    {
+     "texto": "Anulação de ato favorável: a administração tem 5 anos, salvo comprovada má-fé.",
+     "base": "Lei 9.784/1999, art. 54"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que acontece com quem não comunica o próprio impedimento?",
+   "verso": "Comete falta grave, para efeitos disciplinares.",
+   "base": "Lei 9.784/1999, art. 19, parágrafo único"
+  },
+  {
+   "id": "c02",
+   "frente": "Intimação irregular pode ser corrigida pelo comparecimento?",
+   "verso": "Sim. O comparecimento do administrado supre a falta ou a irregularidade.",
+   "base": "Lei 9.784/1999, art. 26, § 5º"
+  },
+  {
+   "id": "c03",
+   "frente": "Em quanto tempo o recurso administrativo deve ser decidido?",
+   "verso": "Em até 30 dias do recebimento dos autos, prorrogáveis por igual período com justificativa explícita.",
+   "base": "Lei 9.784/1999, art. 59, §§ 1º e 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "Se um de vários interessados desiste, o que acontece com os outros?",
+   "verso": "Nada muda para eles. A desistência atinge só quem a formulou.",
+   "base": "Lei 9.784/1999, art. 51, § 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "O recurso pode ganhar efeito suspensivo?",
+   "verso": "Pode, de ofício ou a pedido, se houver justo receio de prejuízo de difícil ou incerta reparação.",
+   "base": "Lei 9.784/1999, art. 61, parágrafo único"
+  },
+  {
+   "id": "c06",
+   "frente": "Com que idade a pessoa é capaz para o processo administrativo federal?",
+   "verso": "Aos 18 anos, salvo previsão especial em ato normativo próprio.",
+   "base": "Lei 9.784/1999, art. 10"
+  },
+  {
+   "id": "c07",
+   "frente": "O que afasta o limite de 5 anos para anular ato favorável ao destinatário?",
+   "verso": "A má-fé comprovada.",
+   "base": "Lei 9.784/1999, art. 54"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em um processo federal, Tânia alegou que a servidora responsável era amiga íntima da outra interessada. A autoridade indeferiu a alegação de suspeição. Pela Lei 9.784/1999, contra esse indeferimento:",
+   "alternativas": [
+    "não cabe recurso, pois a decisão é final.",
+    "cabe recurso, sem efeito suspensivo.",
+    "cabe recurso, com efeito suspensivo.",
+    "cabe apenas ação judicial."
+   ],
+   "correta": "B",
+   "base": "Lei 9.784/1999, art. 21",
+   "trecho": "poderá ser objeto de recurso, sem efeito suspensivo",
+   "explicacao": "Amizade íntima e inimizade notória são causas de suspeição, que precisa ser alegada. Se a alegação for negada, há recurso, mas ele não para o processo. A banca costuma trocar sem por com.",
+   "comentarios": [
+    "A lei prevê recurso contra o indeferimento. O que ela afasta é o efeito suspensivo.",
+    "O art. 21 admite o recurso e deixa claro que ele não paralisa o processo.",
+    "O recurso existe, mas o processo continua andando enquanto ele é examinado.",
+    "O caminho administrativo está aberto: a própria lei prevê o recurso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "São duas perguntas: existe recurso? E o que acontece com o processo enquanto isso?",
+   "macete": "Negaram a suspeição: recorra, mas o processo segue."
+  },
+  {
+   "id": "q02",
+   "enunciado": "A lei exigia parecer de um órgão consultivo antes da decisão, mas o parecer não era vinculante. O prazo passou, e o órgão não se manifestou. Segundo a Lei 9.784/1999, o processo:",
+   "alternativas": [
+    "fica parado até o parecer ser apresentado.",
+    "deve ser arquivado por falta de requisito.",
+    "volta ao início, com novo pedido do interessado.",
+    "pode seguir e ser decidido sem o parecer."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, art. 42, § 2º",
+   "trecho": "o processo poderá ter prosseguimento e ser decidido com sua dispensa",
+   "explicacao": "Tudo depende de uma palavra. Se o parecer obrigatório é vinculante, o processo espera. Se não é vinculante, pode seguir sem ele. Nos dois casos, responde quem causou o atraso.",
+   "comentarios": [
+    "Essa é a consequência para o parecer obrigatório e vinculante. O deste caso não era vinculante.",
+    "A lei não manda arquivar. O atraso de um órgão não encerra o pedido do interessado.",
+    "O interessado não precisa recomeçar nada. O atraso é do órgão, e quem se omitiu pode responder.",
+    "O art. 42, § 2º, permite prosseguir com dispensa do parecer e responsabilizar quem se omitiu."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "O caso usa a palavra vinculante com um não na frente. Pense no peso que isso tem.",
+   "macete": "Vinculante trava. Não vinculante deixa passar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Intimado para se manifestar em um processo administrativo federal, Otávio não respondeu. O servidor escreveu que o silêncio provava os fatos contra ele. Conforme a Lei 9.784/1999, o desatendimento da intimação:",
+   "alternativas": [
+    "não importa reconhecimento dos fatos nem renúncia a direito.",
+    "importa reconhecimento dos fatos, mas não renúncia a direito.",
+    "importa renúncia a direito, mas não reconhecimento dos fatos.",
+    "importa reconhecimento dos fatos e encerra a fase de defesa."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 27",
+   "trecho": "não importa o reconhecimento da verdade dos fatos, nem a renúncia a direito pelo administrado",
+   "explicacao": "Quem não atende à intimação não confessa e não perde direito. A administração continua com o dever de apurar. A pegadinha é trazer a revelia do processo civil para o processo administrativo.",
+   "comentarios": [
+    "O art. 27 afasta os dois efeitos. O silêncio não vira confissão no processo administrativo.",
+    "A segunda parte está certa. A primeira contraria a lei, que também afasta o reconhecimento dos fatos.",
+    "A lei protege também o direito do administrado. O silêncio não significa renúncia.",
+    "Os fatos não são tidos como verdadeiros, e a lei garante a ampla defesa no prosseguimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre se o silêncio do interessado dispensa a administração de apurar.",
+   "macete": "Calar no processo administrativo não é confessar nem renunciar."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Terminada a instrução de um processo administrativo federal, a autoridade percebeu que não conseguiria decidir logo. De acordo com a Lei 9.784/1999, o prazo para decidir é de até:",
+   "alternativas": [
+    "30 dias, sem prorrogação.",
+    "15 dias, prorrogáveis por igual período.",
+    "30 dias, prorrogáveis por igual período, com motivação expressa.",
+    "60 dias, prorrogáveis por igual período, com motivação expressa."
+   ],
+   "correta": "C",
+   "base": "Lei 9.784/1999, art. 49",
+   "trecho": "a Administração tem o prazo de até trinta dias para decidir",
+   "explicacao": "O relógio começa quando a instrução termina. A prorrogação existe, mas exige motivação expressa. A banca troca o número pelo prazo do parecer ou esconde a possibilidade de prorrogar.",
+   "comentarios": [
+    "O prazo inicial está certo, mas a lei admite prorrogar por igual período, com motivação expressa.",
+    "Quinze dias é o prazo máximo do parecer de órgão consultivo. Para decidir, o prazo é outro.",
+    "É a regra do art. 49: trinta dias depois da instrução e mais trinta se a autoridade justificar.",
+    "Sessenta dias é o total que pode resultar da prorrogação, e não o prazo inicial."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Separe o prazo do parecer do prazo da decisão e pense se cabe estender.",
+   "macete": "Decidir: 30 mais 30, com motivo escrito."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma autoridade federal negou um pedido de Marta. No texto, declarou apenas que concordava com os fundamentos de um parecer que já estava no processo. Pela Lei 9.784/1999, essa motivação é:",
+   "alternativas": [
+    "inválida, pois a autoridade deve escrever fundamentos próprios.",
+    "dispensável, pois a negativa de pedido não exige motivação.",
+    "válida, e o parecer passa a fazer parte do ato.",
+    "válida, mas só se o parecer vier de um tribunal."
+   ],
+   "correta": "C",
+   "base": "Lei 9.784/1999, art. 50, I e § 1º",
+   "trecho": "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres",
+   "explicacao": "A motivação precisa ser explícita, clara e congruente, mas pode remeter a um parecer que já existe. Nesse caso, o parecer integra o ato, e a pessoa sabe por que o pedido foi negado.",
+   "comentarios": [
+    "A lei aceita que a autoridade adote os fundamentos de parecer anterior por declaração de concordância.",
+    "Ato que nega direito ou interesse tem de ser motivado. Está no art. 50, I.",
+    "O art. 50, § 1º, permite a concordância com parecer anterior, que se torna parte integrante do ato.",
+    "A lei fala em anteriores pareceres, informações, decisões ou propostas, sem exigir origem em tribunal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "verbo",
+    null,
+    "palavra"
+   ],
+   "dica": "O que importa é a pessoa conseguir saber as razões. Pense se elas precisam ser reescritas.",
+   "macete": "Concordou com o parecer? O parecer vira parte do ato."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Dentro do prazo, Bruno apresentou recurso administrativo a um órgão federal que não tinha competência para recebê-lo. Conforme a Lei 9.784/1999, o recurso não será conhecido, e:",
+   "alternativas": [
+    "Bruno perde o direito de recorrer.",
+    "a autoridade competente é indicada, e o prazo é devolvido a Bruno.",
+    "a autoridade competente é indicada, mas o prazo não é devolvido.",
+    "o órgão julga o mérito, para não prejudicar Bruno."
+   ],
+   "correta": "B",
+   "base": "Lei 9.784/1999, art. 63, § 1º",
+   "trecho": "será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso",
+   "explicacao": "Errar o endereço do recurso não acaba com o direito. Das hipóteses de não conhecimento, esta é a que ganhou solução própria: indicação da autoridade competente e prazo de volta.",
+   "comentarios": [
+    "A lei protege quem errou o destino: indica a autoridade certa e devolve o prazo.",
+    "O art. 63, § 1º, prevê as duas providências quando o recurso vai a órgão incompetente.",
+    "A indicação está certa, mas a lei também devolve o prazo para o recurso.",
+    "Órgão incompetente não julga. O recurso não é conhecido e pode ser apresentado no lugar certo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Pense no que seria justo com quem recorreu a tempo, mas bateu na porta errada.",
+   "macete": "Porta errada: mostram a certa e devolvem o prazo."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Há nove anos, Sílvia recebeu uma sanção em processo administrativo federal. Agora surgiu um documento novo que indica que a punição foi inadequada. Pela Lei 9.784/1999, a revisão do processo:",
+   "alternativas": [
+    "não é mais possível, pois passaram cinco anos.",
+    "é possível a qualquer tempo, mas só de ofício.",
+    "é possível só a pedido, em até dez dias do fato novo.",
+    "é possível a qualquer tempo, a pedido ou de ofício."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, art. 65",
+   "trecho": "poderão ser revistos, a qualquer tempo, a pedido ou de ofício, quando surgirem fatos novos",
+   "explicacao": "Recurso e revisão são diferentes. O recurso tem prazo e ataca a decisão recente. A revisão atinge a sanção, depende de fato novo ou circunstância relevante e pode ocorrer a qualquer tempo.",
+   "comentarios": [
+    "Os cinco anos são o prazo para anular ato favorável ao destinatário. A revisão de sanção não tem esse limite.",
+    "O tempo está certo, mas a lei admite a revisão a pedido ou de ofício.",
+    "Dez dias é o prazo do recurso. A revisão pode ocorrer a qualquer tempo e também de ofício.",
+    "O art. 65 permite rever a sanção quando surgem fatos novos ou circunstâncias relevantes, sem fixar prazo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "palavra",
+    "numero",
+    null
+   ],
+   "dica": "Não confunda três institutos: recurso, revisão e anulação. Cada um tem sua regra de tempo.",
+   "macete": "Revisão de sanção: fato novo, sem prazo e sem piorar."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Por delegação da diretora, um coordenador federal negou um pedido e registrou no texto que decidia por delegação. Para a Lei 9.784/1999, essa decisão se considera editada:",
+   "alternativas": [
+    "pela diretora, que é a titular da competência.",
+    "pelos dois, em conjunto.",
+    "pelo coordenador, que recebeu a delegação.",
+    "pelo órgão superior aos dois."
+   ],
+   "correta": "C",
+   "base": "Lei 9.784/1999, art. 14, § 3º",
+   "trecho": "considerar-se-ão editadas pelo delegado",
+   "explicacao": "Quem decide por delegação assume a autoria do ato e deve mencionar essa condição no texto. Isso interessa a quem vai recorrer, porque mostra de quem é a decisão.",
+   "comentarios": [
+    "A diretora continua titular e pode revogar a delegação, mas a decisão é atribuída a quem a tomou.",
+    "A lei não divide a autoria. Ela a atribui a uma só autoridade.",
+    "O art. 14, § 3º, diz que a decisão adotada por delegação é considerada editada pelo delegado.",
+    "O órgão superior não participou da decisão. A lei olha para quem exerceu a competência."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Pense em quem realmente analisou o pedido e assinou a decisão.",
+   "macete": "Decidiu por delegação, a decisão é do delegado."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Renata foi cientificada de uma decisão federal em uma quarta-feira, dia 10, e tem dez dias para recorrer. O dia 20 é um sábado, sem expediente. Na segunda-feira, dia 22, a repartição funciona no horário normal. Pela Lei 9.784/1999, o prazo termina:",
+   "alternativas": [
+    "na segunda-feira, dia 22.",
+    "na sexta-feira, dia 19.",
+    "no sábado, dia 20.",
+    "na quarta-feira, dia 24."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 66, caput e §§ 1º e 2º",
+   "trecho": "Considera-se prorrogado o prazo até o primeiro dia útil seguinte",
+   "explicacao": "Exclui-se o dia da ciência e inclui-se o do vencimento. Os dias correm sem pular fim de semana. Só o último dia recebe tratamento especial: se não há expediente, o prazo vai para o dia útil seguinte.",
+   "comentarios": [
+    "A contagem começa no dia 11 e chega ao dia 20. Como não há expediente, passa para o primeiro dia útil.",
+    "O prazo não encolhe para o último dia útil. Quando vence sem expediente, ele se estende.",
+    "A conta chega ao dia 20, mas a lei prorroga o vencimento que cai em dia sem expediente.",
+    "Essa data viria de contar só dias úteis. A lei manda contar os dias de modo contínuo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Não conte o dia da ciência e veja se o fim de semana entra na soma.",
+   "macete": "Exclui o começo, inclui o fim, conta corrido. Caiu em dia sem expediente, estica."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma associação preparou um folheto para orientar pessoas com processos em órgãos federais, com base na Lei 9.784/1999. Entre as frases do folheto, assinale a INCORRETA.",
+   "alternativas": [
+    "Provas obtidas por meio ilícito não são aceitas no processo.",
+    "Todo documento entregue precisa ter firma reconhecida.",
+    "A administração impulsiona o processo de ofício.",
+    "Pessoa com 60 anos ou mais tem prioridade na tramitação."
+   ],
+   "correta": "B",
+   "base": "Lei 9.784/1999, art. 22, § 2º",
+   "trecho": "o reconhecimento de firma somente será exigido quando houver dúvida de autenticidade",
+   "explicacao": "O processo administrativo prefere formas simples. A firma reconhecida é exceção, para quando existe dúvida ou a lei manda. A palavra todo transformou a exceção em regra.",
+   "comentarios": [
+    "A frase está de acordo com o art. 30, que declara inadmissíveis essas provas.",
+    "Salvo imposição legal, o reconhecimento de firma só é exigido quando há dúvida de autenticidade.",
+    "A frase traduz o art. 2º, XII: a impulsão é de ofício, sem impedir a atuação dos interessados.",
+    "A prioridade está no art. 69-A, I, para quem tem idade igual ou superior a sessenta anos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Relembre o que a lei diz sobre formalidade, prova, impulso do processo e prioridade.",
+   "macete": "Firma reconhecida: só na dúvida ou se a lei mandar."
+  }
+ ]
+}

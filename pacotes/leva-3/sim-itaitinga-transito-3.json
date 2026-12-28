@@ -1,0 +1,1726 @@
+{
+ "chave": "sim-itaitinga-transito-3",
+ "nome": "Itaitinga, agente de trânsito, simulado 3",
+ "banca": "IDIB",
+ "alternativas": 5,
+ "duracao_minutos": 240,
+ "total_de_pontos": 70,
+ "minimo_total": 35,
+ "conferido_em": "2026-12-28",
+ "tema": "transito",
+ "aviso": "Simulado escrito em 28/12/2026 no formato do edital, com questões inéditas. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "regra": [
+  {
+   "materia": "Específicos",
+   "questoes": 20,
+   "pontos_cada": 2,
+   "minimo_de_acertos": 10
+  },
+  {
+   "materia": "Português",
+   "questoes": 15,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 8
+  },
+  {
+   "materia": "Itaitinga",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  },
+  {
+   "materia": "Lógica",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  },
+  {
+   "materia": "Informática",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  }
+ ],
+ "textos": {
+  "t1": "O MINUTO QUE NINGUÉM GUARDA\n\nQuem corre no trânsito costuma ter uma boa desculpa: está atrasado. A conta, porém, não ajuda o apressado. Em um trecho de dez quilômetros, quem dirige a 60 km/h gasta dez minutos. Quem pisa fundo e vai a 80 km/h gasta sete minutos e meio. A diferença cabe no tempo de um café. E isso em pista livre, sem semáforo, sem chuva e sem fila, condição que a cidade raramente oferece.\n\nO que faz, então, o motorista com os dois minutos e meio que economizou? Em geral, nada. Ele os devolve no primeiro sinal fechado, ao lado do carro que vinha atrás, sem pressa, e que chega ali quase junto. O minuto ganho na avenida é moeda sem troco: ninguém consegue gastá-la.\n\nO preço, ao contrário, é bem real. A velocidade maior encurta o tempo de reagir e alonga a distância de parar. Quem atravessa a rua não assinou esse contrato nem leu as letras miúdas. Paga a conta do atraso de um desconhecido.\n\nHá quem diga que o problema é a falta de fiscalização. Em parte, é. Mas nenhum radar acompanha o condutor da garagem ao trabalho, e a pressa viaja sempre no banco da frente. Sair de casa dez minutos antes custa pouco e dispensa multa, sermão e susto.\n\nRelógio atrasado se acerta com dois dedos. Certos atrasos, não. Por isso, da próxima vez que a pressa pedir passagem, convém perguntar a ela para onde vai. Quase nunca ela sabe responder."
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Com base no texto, analise as assertivas.\n\nI. No trecho de dez quilômetros usado como exemplo, a velocidade maior poupa dois minutos e meio.\nII. O autor garante que essa economia se repete em qualquer condição de trânsito.\nIII. Para o autor, a falta de fiscalização explica sozinha o problema da velocidade.\nIV. O pedestre sofre as consequências de uma pressa que não é dele.\n\nEstão corretas:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, III e IV, apenas."
+   ],
+   "gabarito": "B",
+   "comentario": "A I sai da conta do primeiro parágrafo: dez minutos menos sete e meio. A IV resume o terceiro, em que quem atravessa paga a conta do atraso de um desconhecido. A II e a III generalizam o que o texto limita.",
+   "comentarios": [
+    "A I está no texto, mas a II não: a economia vale para pista livre, condição que a cidade raramente oferece.",
+    "A I vem da subtração dos tempos do exemplo, e a IV retoma a ideia de que quem atravessa paga a conta alheia.",
+    "As duas exageram. A economia depende de pista livre, e a falta de fiscalização explica o problema só em parte.",
+    "A IV é verdadeira, mas a III não: sobre a fiscalização, o autor responde apenas \"em parte, é\".",
+    "A III derruba o conjunto. O autor aceita só em parte a ideia de que falta fiscalização."
+   ],
+   "dica": "Para cada assertiva, ache no texto o trecho que trata do assunto e compare as duas redações.",
+   "fonte": "Texto de apoio, 1º, 3º e 4º parágrafos",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Palavra que generaliza, como qualquer e sozinha, pede prova no texto."
+  },
+  {
+   "numero": 2,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "No segundo parágrafo, a imagem \"moeda sem troco\" é usada para mostrar que o tempo ganho com a velocidade:",
+   "alternativas": [
+    "custa caro ao motorista, que acaba pagando multa.",
+    "pode ser guardado e usado em outro momento do dia.",
+    "é dividido com o motorista do carro que vinha atrás.",
+    "não tem utilidade, porque se perde logo em seguida.",
+    "vale mais na avenida do que nas ruas do bairro."
+   ],
+   "gabarito": "D",
+   "comentario": "O próprio texto explica a imagem depois dos dois-pontos: ninguém consegue gastar essa moeda. O tempo ganho é devolvido no primeiro sinal fechado, sem proveito.",
+   "comentarios": [
+    "A multa só aparece no quarto parágrafo. Aqui o assunto é a falta de proveito do tempo ganho.",
+    "O título e a imagem dizem o contrário: é um minuto que ninguém guarda nem consegue gastar.",
+    "O outro carro chega quase junto ao sinal, mas o texto não fala em repartir o tempo entre os dois.",
+    "A explicação vem logo depois: \"ninguém consegue gastá-la\". O ganho é devolvido no primeiro sinal.",
+    "O texto não compara avenida e bairro. A avenida é só o lugar onde o minuto foi ganho."
+   ],
+   "dica": "Leia o que vem logo depois dos dois-pontos: o autor explica a própria imagem.",
+   "fonte": "Texto de apoio, 2º parágrafo",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 3,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "No trecho \"Sair de casa dez minutos antes custa pouco e dispensa multa, sermão e susto\", a forma \"dispensa\" pode ser trocada, sem mudar o sentido, por:",
+   "alternativas": [
+    "autoriza.",
+    "evita.",
+    "distribui.",
+    "adia.",
+    "anula."
+   ],
+   "gabarito": "B",
+   "comentario": "Quem sai mais cedo não precisa correr e, por isso, não chega a levar multa, sermão nem susto. Nesse contexto, dispensar é tornar desnecessário, ou seja, evitar.",
+   "comentarios": [
+    "Autorizar é dar licença. O trecho diz que a multa e o susto deixam de acontecer.",
+    "Saindo mais cedo, o motorista não passa pela multa, pelo sermão nem pelo susto.",
+    "Distribuir é repartir entre várias pessoas, ideia que não aparece no trecho.",
+    "Adiar é deixar para depois. No texto, esses problemas simplesmente não chegam a ocorrer.",
+    "Anular supõe algo que já existe, como uma multa aplicada. Aqui, ela nem chega a ser aplicada."
+   ],
+   "dica": "Troque a palavra na frase inteira e veja se a ideia do autor continua a mesma.",
+   "fonte": "Texto de apoio, 4º parágrafo",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 4,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "No quarto parágrafo, ao escrever \"Em parte, é. Mas nenhum radar acompanha o condutor da garagem ao trabalho\", o autor:",
+   "alternativas": [
+    "muda de assunto e abandona a discussão sobre a velocidade.",
+    "concorda por completo com quem culpa somente a falta de fiscalização.",
+    "nega que a fiscalização tenha qualquer relação com o problema.",
+    "apresenta um dado técnico sobre o alcance dos radares.",
+    "aceita parte do argumento contrário e depois mostra o limite dele."
+   ],
+   "gabarito": "E",
+   "comentario": "\"Em parte, é\" concede razão a quem pensa diferente. O \"mas\" que vem depois traz o limite desse argumento e devolve a responsabilidade ao condutor.",
+   "comentarios": [
+    "O assunto continua o mesmo: por que se corre. O autor só passa a responder a uma opinião alheia.",
+    "A expressão \"em parte\" impede a concordância total, e o \"mas\" anuncia a ressalva.",
+    "A resposta \"em parte, é\" admite que a fiscalização tem relação com o problema.",
+    "A frase sobre o radar não traz medida nem fonte. É um argumento de bom senso.",
+    "Primeiro ele concede com \"em parte, é\". Depois, com \"mas\", mostra o que a fiscalização não alcança."
+   ],
+   "dica": "Leia as duas frases juntas e pense no papel de cada uma dentro do argumento.",
+   "fonte": "Texto de apoio, 4º parágrafo",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Sim, em parte, mas: o autor concede para depois limitar."
+  },
+  {
+   "numero": 5,
+   "materia": "Português",
+   "assunto": "pt2",
+   "texto": "t1",
+   "enunciado": "Em \"Por isso, da próxima vez que a pressa pedir passagem, convém perguntar a ela para onde vai\", as vírgulas que cercam o trecho \"da próxima vez que a pressa pedir passagem\" foram usadas porque ele:",
+   "alternativas": [
+    "indica tempo e vem antes da oração principal.",
+    "é o sujeito da forma verbal \"convém\".",
+    "enumera ações da mesma natureza.",
+    "chama a atenção do leitor, como faria um vocativo.",
+    "explica quem é a pessoa citada antes."
+   ],
+   "gabarito": "A",
+   "comentario": "O trecho diz quando convém perguntar. Como a circunstância de tempo foi levada para antes da oração principal, ela fica separada por vírgulas.",
+   "comentarios": [
+    "É uma circunstância de tempo longa e antecipada, e por isso vem isolada por vírgulas.",
+    "O sujeito de \"convém\" é a oração \"perguntar a ela para onde vai\". Sujeito não se separa por vírgula.",
+    "Não há lista de ações. Existe uma só circunstância, a do momento em que a pressa aparece.",
+    "Vocativo é chamamento, como em \"Leitor, espere\". O trecho não chama ninguém.",
+    "Quem explica um nome anterior é o aposto. Aqui não há pessoa citada antes para explicar."
+   ],
+   "dica": "Pergunte que ideia o trecho acrescenta: quem, como, quando ou por quê.",
+   "fonte": "Vírgula com expressão de tempo antecipada",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Circunstância longa que pula para a frente leva vírgula."
+  },
+  {
+   "numero": 6,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Em \"Ele os devolve no primeiro sinal fechado\", no segundo parágrafo, o pronome \"os\" retoma:",
+   "alternativas": [
+    "os carros que vinham atrás do motorista.",
+    "os semáforos da avenida.",
+    "os dois minutos e meio economizados.",
+    "os dez quilômetros do trecho.",
+    "os sete minutos e meio de viagem."
+   ],
+   "gabarito": "C",
+   "comentario": "A pergunta anterior fala dos dois minutos e meio que o motorista economizou. É esse tempo que ele devolve no sinal fechado.",
+   "comentarios": [
+    "O carro que vinha atrás aparece só depois, e no singular. Não é ele que o motorista devolve.",
+    "O sinal fechado é o lugar da devolução, e não a coisa devolvida.",
+    "É a expressão masculina e plural da pergunta anterior, e o verbo devolver combina com tempo economizado.",
+    "A distância não se devolve. Além disso, ela foi citada em outro parágrafo.",
+    "Esse é o tempo total da viagem mais rápida. O que se devolve é apenas o ganho."
+   ],
+   "dica": "Volte à frase anterior e procure o que se pode devolver.",
+   "fonte": "Texto de apoio, 2º parágrafo; coesão por pronome",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 7,
+   "materia": "Português",
+   "assunto": "pt4",
+   "texto": "t1",
+   "enunciado": "Em \"Certos atrasos, não\", no último parágrafo, a palavra \"Certos\" é classificada como:",
+   "alternativas": [
+    "adjetivo.",
+    "advérbio.",
+    "pronome demonstrativo.",
+    "pronome indefinido.",
+    "substantivo."
+   ],
+   "gabarito": "D",
+   "comentario": "Antes do substantivo, \"certos\" quer dizer \"alguns\", sem dizer quais. Esse sentido vago é o do pronome indefinido. Depois do substantivo, como em \"resposta certa\", a palavra vira adjetivo.",
+   "comentarios": [
+    "Seria adjetivo se viesse depois, com sentido de correto, como em \"horários certos\".",
+    "Advérbio não varia e não acompanha substantivo. Aqui a palavra está no plural, ligada a \"atrasos\".",
+    "O demonstrativo aponta para algo determinado, como \"estes atrasos\". Aqui o sentido é vago.",
+    "Vem antes do substantivo e significa \"alguns\", sem determinar quais atrasos são esses.",
+    "O substantivo do trecho é \"atrasos\". \"Certos\" apenas o acompanha."
+   ],
+   "dica": "Veja a que palavra ela se liga e o que mudaria se viesse depois dela.",
+   "fonte": "Classes de palavras: certo antes e depois do substantivo",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Certo antes do nome: algum. Certo depois do nome: correto."
+  },
+  {
+   "numero": 8,
+   "materia": "Português",
+   "assunto": "pt1",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"Com o calor, o asfalto se ______; a areia ______ o óleo derramado, e o alarme ______ ao meio-dia.\"",
+   "alternativas": [
+    "dilatou / absorveu / soou",
+    "delatou / absorveu / soou",
+    "dilatou / absolveu / soou",
+    "dilatou / absorveu / suou",
+    "delatou / absolveu / suou"
+   ],
+   "gabarito": "A",
+   "comentario": "Dilatar é aumentar de volume, absorver é sugar e soar é produzir som. Os parônimos delatar (denunciar), absolver (perdoar) e suar (transpirar) têm outros sentidos.",
+   "comentarios": [
+    "O asfalto aumenta de volume, a areia suga o óleo e o alarme produz som.",
+    "Delatar é denunciar. O asfalto que cresce com o calor se dilata.",
+    "Absolver é declarar inocente ou perdoar. Quem suga o óleo o absorve.",
+    "Suar é transpirar. O alarme produz som, portanto soa.",
+    "As três formas são parônimos com outro sentido: denunciar, perdoar e transpirar."
+   ],
+   "dica": "Resolva uma lacuna por vez e risque as opções que caem em cada uma.",
+   "fonte": "Parônimos: dilatar e delatar, absorver e absolver, soar e suar",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Quem sua transpira; quem soa faz som."
+  },
+  {
+   "numero": 9,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Assinale o grupo em que TODAS as lacunas devem ser preenchidas com a letra \"x\".",
+   "alternativas": [
+    "en__ente, me__er, fai__a",
+    "pu__ar, me__erica, salsi__a",
+    "en__arcar, bai__o, li__eira",
+    "fle__a, pei__e, en__ada",
+    "en__aqueca, me__erica, fai__a"
+   ],
+   "gabarito": "E",
+   "comentario": "Usa-se \"x\" depois de ditongo (faixa), depois de \"me\" inicial (mexerica) e depois de \"en\" inicial (enxaqueca). As palavras da família de cheio e de charco mantêm o \"ch\": enchente e encharcar.",
+   "comentarios": [
+    "Enchente vem de cheio e mantém o \"ch\". Mexer e faixa são com \"x\".",
+    "Salsicha se escreve com \"ch\". Puxar e mexerica são com \"x\".",
+    "Encharcar vem de charco e se escreve com \"ch\". Baixo e lixeira são com \"x\".",
+    "Flecha se escreve com \"ch\". Peixe e enxada são com \"x\".",
+    "Enxaqueca, mexerica e faixa seguem as três regras do \"x\": depois de en, de me e de ditongo."
+   ],
+   "dica": "Procure a palavra de origem: ela pode explicar um \"ch\" onde a regra pedia \"x\".",
+   "fonte": "Ortografia: emprego de x e ch",
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "macete": "Depois de en, de me e de ditongo, x. Exceção: família de cheio e de charco."
+  },
+  {
+   "numero": 10,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Assinale o grupo em que as três palavras recebem acento pela mesma regra que justifica o acento de \"ninguém\".",
+   "alternativas": [
+    "também, táxi, você",
+    "armazém, júri, café",
+    "parabéns, também, armazém",
+    "porém, tênis, avós",
+    "alguém, útil, parabéns"
+   ],
+   "gabarito": "C",
+   "comentario": "Ninguém é oxítona terminada em \"em\". Seguem a mesma regra as oxítonas terminadas em \"em\" e \"ens\", como parabéns, também e armazém.",
+   "comentarios": [
+    "Também segue a regra, mas táxi é paroxítona terminada em \"i\", e você é oxítona terminada em \"e\".",
+    "Armazém segue a regra. Júri é paroxítona terminada em \"i\", e café é oxítona terminada em \"e\".",
+    "As três são oxítonas com final \"em\" ou \"ens\", como ninguém.",
+    "Porém segue a regra. Tênis é paroxítona terminada em \"is\", e avós é oxítona terminada em \"os\".",
+    "Alguém e parabéns seguem a regra, mas útil é paroxítona terminada em \"l\"."
+   ],
+   "dica": "Primeiro ache a sílaba forte. Depois olhe como a palavra termina.",
+   "fonte": "Acentuação das oxítonas terminadas em em e ens",
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista",
+    "lista"
+   ],
+   "macete": "Oxítona acentuada: a, e, o, em, ens."
+  },
+  {
+   "numero": 11,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"A equipe ficou ______ disposição dos moradores, atendeu ______ pé mesmo e só foi embora ______ dez da noite.\"",
+   "alternativas": [
+    "a / a / às",
+    "à / a / às",
+    "à / à / às",
+    "à / a / as",
+    "a / à / as"
+   ],
+   "gabarito": "B",
+   "comentario": "Há crase na locução feminina \"à disposição\" e na indicação de horas, \"às dez\". Não há crase em \"a pé\", porque pé é palavra masculina.",
+   "comentarios": [
+    "Falta o acento em \"à disposição\", locução formada por palavra feminina.",
+    "Locução feminina e hora levam crase. Antes de palavra masculina, como pé, só existe a preposição.",
+    "Pé é masculino e não aceita o artigo \"a\". Por isso, \"a pé\" não leva crase.",
+    "A hora determinada leva crase: às dez da noite. O \"as\" sem acento seria só artigo.",
+    "As três lacunas foram invertidas: falta crase na locução e na hora, e sobra em \"a pé\"."
+   ],
+   "dica": "Veja o gênero da palavra que vem depois de cada lacuna.",
+   "fonte": "Crase em locução feminina e em horas; ausência antes de palavra masculina",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "A pé, a cavalo, a gás: palavra masculina não leva crase."
+  },
+  {
+   "numero": 12,
+   "materia": "Português",
+   "assunto": "pt3",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"Ontem ______ os coletes novos, mas ainda ______ dez capacetes, e não ______ no depósito as caixas de luvas.\"",
+   "alternativas": [
+    "chegaram / faltam / estavam",
+    "chegou / falta / estava",
+    "chegaram / falta / estavam",
+    "chegou / faltam / estavam",
+    "chegaram / faltam / estava"
+   ],
+   "gabarito": "A",
+   "comentario": "Os três verbos vêm antes do sujeito, mas concordam com ele. Os sujeitos são \"os coletes novos\", \"dez capacetes\" e \"as caixas de luvas\", todos no plural.",
+   "comentarios": [
+    "Os coletes chegaram, dez capacetes faltam e as caixas estavam: três sujeitos no plural, depois do verbo.",
+    "O sujeito posposto não dispensa a concordância. Os três núcleos estão no plural.",
+    "\"Dez capacetes\" é o sujeito de faltar, e não um complemento. O verbo vai ao plural.",
+    "\"Os coletes novos\" é o sujeito de chegar, e por isso o verbo fica no plural.",
+    "O sujeito é \"as caixas\", no plural. \"No depósito\" só indica lugar."
+   ],
+   "dica": "Ponha o sujeito antes do verbo e leia a frase de novo.",
+   "fonte": "Concordância verbal com sujeito posposto",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Verbo na frente não muda a regra: ache o sujeito lá atrás."
+  },
+  {
+   "numero": 13,
+   "materia": "Português",
+   "assunto": "pt3",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"Os moradores já pagaram ______ pedreiro e perdoaram ______ vizinho, mas não perdoaram ______ atraso da obra.\"",
+   "alternativas": [
+    "o / o / o",
+    "ao / o / o",
+    "o / ao / ao",
+    "ao / ao / ao",
+    "ao / ao / o"
+   ],
+   "gabarito": "E",
+   "comentario": "Pagar e perdoar pedem a preposição \"a\" quando o complemento é pessoa. Quando o complemento é coisa, vêm sem preposição: paga-se a conta e perdoa-se o atraso.",
+   "comentarios": [
+    "Faltou a preposição antes das pessoas: paga-se ao pedreiro e perdoa-se ao vizinho.",
+    "Vizinho é pessoa, e perdoar pede a preposição \"a\" nesse caso.",
+    "Os casos foram invertidos. Pessoa pede \"ao\", e coisa vem sem preposição.",
+    "Atraso é coisa, não pessoa. O verbo perdoar o recebe sem preposição.",
+    "Pessoa com preposição, coisa sem preposição: ao pedreiro, ao vizinho, o atraso."
+   ],
+   "dica": "Separe os complementos em dois grupos: pessoa e coisa.",
+   "fonte": "Regência de pagar e perdoar",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Pagar e perdoar: a alguém, alguma coisa."
+  },
+  {
+   "numero": 14,
+   "materia": "Português",
+   "assunto": "pt4",
+   "enunciado": "Passando para a voz ativa a frase \"As rotas vinham sendo estudadas pelos técnicos\", sem mudar o tempo verbal, obtém-se:",
+   "alternativas": [
+    "Os técnicos estudaram as rotas.",
+    "Os técnicos tinham estudado as rotas.",
+    "Os técnicos vinham estudando as rotas.",
+    "Os técnicos vêm estudando as rotas.",
+    "Estudavam-se as rotas."
+   ],
+   "gabarito": "C",
+   "comentario": "O agente da passiva, \"os técnicos\", vira sujeito. O auxiliar \"vinham\" fica no mesmo tempo, e o gerúndio passa para o verbo principal: vinham estudando.",
+   "comentarios": [
+    "O pretérito perfeito indica ação concluída. A frase original fala de ação que se prolongava.",
+    "O auxiliar mudou de \"vir\" para \"ter\", o que indica ação já terminada antes de outra.",
+    "Mantém o auxiliar no pretérito imperfeito e a ideia de duração, agora com os técnicos como sujeito.",
+    "\"Vêm\" está no presente. A frase original traz \"vinham\", no pretérito imperfeito.",
+    "Essa é a passiva sintética, e não a ativa. Além disso, ela apaga os técnicos."
+   ],
+   "dica": "Conserve o tempo do primeiro verbo da locução e procure quem pratica a ação.",
+   "fonte": "Vozes verbais: da passiva com gerúndio para a ativa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Tirou o verbo ser, o gerúndio desce para o verbo principal."
+  },
+  {
+   "numero": 15,
+   "materia": "Português",
+   "assunto": "pt5",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"Os relatórios chegaram, e vou ______ hoje. A planilha está pronta, e alguém precisa ______ ao setor.\"",
+   "alternativas": [
+    "revisar-los / entregar-la",
+    "revisar-lhes / entregá-la",
+    "revisá-los / entregar-lhe",
+    "revisá-los / entregá-la",
+    "revisa-los / entrega-la"
+   ],
+   "gabarito": "D",
+   "comentario": "Revisar e entregar são transitivos diretos para a coisa revisada ou entregue. Com verbo terminado em r, essa letra cai, o pronome vira lo, la, los, las e a vogal final recebe acento: revisá-los, entregá-la.",
+   "comentarios": [
+    "Diante de lo e la, o r do infinitivo desaparece. As duas formas mantiveram a letra.",
+    "Lhes não retoma os relatórios, que são objeto direto. Quem revisa, revisa algo.",
+    "Lhe serviria para o destinatário. A planilha é a coisa entregue, ou seja, objeto direto.",
+    "O r cai, o pronome ganha l e as formas verbais, oxítonas terminadas em a, levam acento.",
+    "O r caiu, como devia, mas faltou o acento nas duas oxítonas terminadas em a."
+   ],
+   "dica": "Observe três coisas: a letra final do verbo, o acento e a função do pronome.",
+   "fonte": "Pronome oblíquo átono depois de infinitivo: lo, la, los, las",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Caiu o r, nasce o l e aparece o acento: entregá-la."
+  },
+  {
+   "numero": 16,
+   "materia": "Itaitinga",
+   "assunto": "it1",
+   "enunciado": "De acordo com o site da Prefeitura, a autoria do hino de Itaitinga e o arranjo da música pertencem, respectivamente, a:",
+   "alternativas": [
+    "Jardilino Maciel e Alex Bessa Daniel.",
+    "Alex Bessa Daniel e Jardilino Maciel.",
+    "Sebastião Soares Cavalcante e Jardilino Maciel.",
+    "Alex Bessa Daniel e Sebastião Soares Cavalcante.",
+    "Lourival Assunção Tavares e Francisco Moreira Xavier Filho."
+   ],
+   "gabarito": "B",
+   "comentario": "O autor do hino é Alex Bessa Daniel, e o arranjo é do maestro Jardilino Maciel. O hino é símbolo oficial do Município, mas a Lei 961/2025 trata só do brasão e da bandeira.",
+   "comentarios": [
+    "Os nomes são do hino da cidade, mas foram trocados: Jardilino fez o arranjo.",
+    "Alex escreveu o hino, e o maestro Jardilino fez o arranjo, como informa a Prefeitura.",
+    "O arranjo está certo, mas Sebastião foi o primeiro prefeito da cidade, e não o autor do hino.",
+    "O autor está certo. O arranjo é do maestro Jardilino Maciel, e Sebastião foi o primeiro prefeito.",
+    "São nomes da política local: Lourival foi prefeito a partir de 1997, e Francisco, vice no primeiro mandato."
+   ],
+   "dica": "Preste atenção à palavra respectivamente: a ordem dos nomes conta.",
+   "fonte": "Site da Prefeitura de Itaitinga, hino do Município",
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Alex Bessa é o autor do hino; o maestro Jardilino fez o arranjo."
+  },
+  {
+   "numero": 17,
+   "materia": "Itaitinga",
+   "assunto": "it1",
+   "enunciado": "O Censo de 2022 contou 64.650 moradores em Itaitinga, e a área do Município, segundo o IBGE, é de 153,686 km². A densidade demográfica é de, aproximadamente:",
+   "alternativas": [
+    "42 habitantes por km².",
+    "233 habitantes por km².",
+    "421 habitantes por km².",
+    "483 habitantes por km².",
+    "4.207 habitantes por km²."
+   ],
+   "gabarito": "C",
+   "comentario": "Densidade é população dividida por área: 64.650 dividido por 153,686 dá cerca de 420,7. Usar a população de 2010 ou a estimativa de 2026 leva a outros números.",
+   "comentarios": [
+    "É dez vezes menor que o resultado correto. A vírgula foi deslocada na divisão.",
+    "Vem de 35.817 dividido pela área. Esse é o número de moradores do Censo de 2010.",
+    "É o quociente de 64.650 por 153,686, que dá 420,7, arredondado para o inteiro.",
+    "Vem de 74.250 dividido pela área. Esse número é a estimativa para 2026, não o Censo.",
+    "É dez vezes maior que o resultado correto. Confira a ordem de grandeza: 150 vezes 400 dá 60 mil."
+   ],
+   "dica": "Lembre o que a densidade compara e confira a ordem de grandeza no fim.",
+   "fonte": "IBGE, Censo 2022 e área territorial; cálculo: 64.650 ÷ 153,686 = 420,7",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "macete": "Densidade: gente dividida por área."
+  },
+  {
+   "numero": 18,
+   "materia": "Itaitinga",
+   "assunto": "it2",
+   "enunciado": "O Prefeito de Itaitinga enviou à Câmara um projeto de Código Tributário, matéria de lei complementar, e pediu urgência para que fosse votado em até 30 dias. Conforme a Lei Orgânica, esse prazo:",
+   "alternativas": [
+    "não se aplica, porque a urgência não vale para projeto de lei complementar.",
+    "aplica-se, porque todo projeto do Prefeito pode tramitar em regime de urgência.",
+    "aplica-se, desde que a Câmara o aprove por dois terços dos membros.",
+    "aplica-se, mas em dobro, por ser matéria tributária.",
+    "não se aplica, porque só os vereadores podem pedir urgência."
+   ],
+   "gabarito": "A",
+   "comentario": "O Prefeito pode pedir urgência, com votação em até 30 dias. O próprio art. 50, § 3º, afasta esse prazo no caso de lei complementar, e o Código Tributário é uma delas.",
+   "comentarios": [
+    "O art. 50, § 3º, tira a lei complementar do regime de urgência, e o Código Tributário depende dela.",
+    "A urgência é um direito do Prefeito, mas não alcança todo projeto. A lei complementar fica fora.",
+    "A lei complementar pede maioria absoluta para ser aprovada, e nenhum quórum a coloca em urgência.",
+    "A Lei Orgânica não prevê prazo em dobro. Ela apenas afasta os 30 dias nesse tipo de projeto.",
+    "Quem pede a urgência é justamente o Prefeito, para projeto dele. O obstáculo é o tipo de lei."
+   ],
+   "dica": "Releia o caso e separe três dados: quem pediu, o que pediu e a espécie de norma.",
+   "fonte": "LOM, arts. 50, §§ 1º e 3º, e 53",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "numero",
+    "conceito",
+    "orgao"
+   ],
+   "macete": "Lei complementar não tem pressa: 30 dias não valem para ela."
+  },
+  {
+   "numero": 19,
+   "materia": "Itaitinga",
+   "assunto": "it3",
+   "enunciado": "O Prefeito de Itaitinga quer que um secretário passe a cuidar de certas funções administrativas que não são exclusivas do Prefeito. Pela Lei Orgânica, essa delegação:",
+   "alternativas": [
+    "é proibida, porque toda função do Prefeito é indelegável.",
+    "depende de lei complementar aprovada pela Câmara.",
+    "é feita por portaria, porque trata de pessoal.",
+    "depende de resolução da Mesa da Câmara.",
+    "pode ser feita por decreto."
+   ],
+   "gabarito": "E",
+   "comentario": "O parágrafo único do art. 80 permite ao Prefeito delegar aos secretários, por decreto, funções administrativas que não sejam exclusivas dele.",
+   "comentarios": [
+    "Só as funções exclusivas ficam presas ao Prefeito. As outras podem ser delegadas.",
+    "O ato é do próprio Prefeito e não passa pela Câmara. A lei complementar cuida de códigos e do Plano Diretor.",
+    "Portaria serve para provimento, lotação e penalidade de servidor. A delegação ao secretário sai por decreto.",
+    "Resolução trata de assunto interno da Câmara, e não da divisão de tarefas na Prefeitura.",
+    "É a forma que a Lei Orgânica prevê para passar ao secretário função que não seja exclusiva do Prefeito."
+   ],
+   "dica": "Lembre para que serve cada tipo de ato na administração municipal.",
+   "fonte": "LOM, art. 80, parágrafo único",
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "macete": "Delegar a secretário: por decreto, e só o que não é exclusivo."
+  },
+  {
+   "numero": 20,
+   "materia": "Itaitinga",
+   "assunto": "it9",
+   "enunciado": "Segundo a ementa, a Lei Municipal nº 673, de 15 de janeiro de 2021, criou em Itaitinga a Coordenadoria e o Conselho Municipal de:",
+   "alternativas": [
+    "Segurança Alimentar.",
+    "Educação para o Trânsito.",
+    "Defesa do Consumidor.",
+    "Proteção e Defesa Civil.",
+    "Proteção Animal."
+   ],
+   "gabarito": "D",
+   "comentario": "A Lei 673/2021 criou a Coordenadoria, de sigla COMPDECI, e o Conselho Municipal de Proteção e Defesa Civil. A Defesa Civil é coordenada pela Secretaria de Segurança e Trânsito.",
+   "comentarios": [
+    "A ementa não trata de alimentação. O tema dela é proteção e defesa civil.",
+    "O órgão de trânsito da cidade é o Demutran, instituído por outra lei, a 652/2020.",
+    "A palavra defesa engana. Na ementa, ela aparece em defesa civil, e não do consumidor.",
+    "É o que diz a ementa: a coordenadoria, de sigla COMPDECI, e o conselho da mesma área.",
+    "A palavra proteção aparece na ementa, mas ligada à defesa civil, e não aos animais."
+   ],
+   "dica": "Tente lembrar a sigla do órgão criado por essa lei e o que cada letra quer dizer.",
+   "fonte": "Lei Municipal 673/2021, ementa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "COMPDECI: proteção e defesa civil, Lei 673/2021."
+  },
+  {
+   "numero": 21,
+   "materia": "Lógica",
+   "assunto": "lo1",
+   "enunciado": "Considere a proposição: \"Se o guincho chega, então a via é liberada ou o agente sinaliza o local\". Essa proposição é FALSA somente quando:",
+   "alternativas": [
+    "o guincho chega, a via é liberada e o agente não sinaliza o local.",
+    "o guincho não chega, a via não é liberada e o agente não sinaliza o local.",
+    "o guincho chega, a via não é liberada e o agente não sinaliza o local.",
+    "o guincho chega, a via não é liberada e o agente sinaliza o local.",
+    "o guincho não chega, a via é liberada e o agente sinaliza o local."
+   ],
+   "gabarito": "C",
+   "comentario": "A condicional só é falsa com a primeira parte verdadeira e a segunda falsa. A segunda parte é uma frase com \"ou\", que só é falsa quando as duas partes dela são falsas: via não liberada e agente sem sinalizar.",
+   "comentarios": [
+    "Com a via liberada, a frase com \"ou\" já é verdadeira, e a condicional também.",
+    "Se o guincho não chega, a primeira parte é falsa e a condicional é verdadeira.",
+    "A primeira parte é verdadeira, e as duas partes da frase com \"ou\" são falsas.",
+    "O agente sinaliza. Basta isso para a frase com \"ou\" ser verdadeira.",
+    "Com a primeira parte falsa, a condicional é verdadeira, aconteça o que acontecer depois."
+   ],
+   "dica": "Resolva em dois passos: quando a condicional é falsa e quando a frase com \"ou\" é falsa.",
+   "fonte": "p → (q ∨ r) é falsa só com p verdadeira, q falsa e r falsa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Condicional falsa: V na frente, F atrás. O \"ou\" só dá F com tudo F."
+  },
+  {
+   "numero": 22,
+   "materia": "Lógica",
+   "assunto": "lo2",
+   "enunciado": "Observe a sequência 3, 4, 8, 17, 33, x, em que as diferenças entre termos seguidos obedecem a uma regra. O valor de x é:",
+   "alternativas": [
+    "49.",
+    "50.",
+    "54.",
+    "57.",
+    "58."
+   ],
+   "gabarito": "E",
+   "comentario": "As diferenças são 1, 4, 9 e 16, ou seja, os quadrados de 1, 2, 3 e 4. A próxima é 25, o quadrado de 5, e 33 mais 25 é 58.",
+   "comentarios": [
+    "Repete a última diferença, 16. Ela não é constante: cresce a cada passo.",
+    "Soma 17 a 33, como se a sequência fosse a soma de dois termos seguidos.",
+    "Soma 21, sem respeitar o padrão dos quadrados perfeitos das diferenças.",
+    "Soma 24. Por pouco: o quadrado de 5 é 25.",
+    "A diferença seguinte é 25, o quadrado de 5, e 33 + 25 = 58."
+   ],
+   "dica": "Escreva as diferenças entre os vizinhos e procure um padrão nelas.",
+   "fonte": "Diferenças 1, 4, 9, 16, 25; 33 + 25 = 58",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "macete": "Travou na sequência? Olhe as diferenças."
+  },
+  {
+   "numero": 23,
+   "materia": "Lógica",
+   "assunto": "lo3",
+   "enunciado": "Uma tarifa sofreu aumento de 20%. Meses depois, sobre o novo valor, foi aplicado um desconto de 25%. Em relação ao valor inicial, a tarifa final ficou:",
+   "alternativas": [
+    "5% menor.",
+    "10% menor.",
+    "igual.",
+    "5% maior.",
+    "15% menor."
+   ],
+   "gabarito": "B",
+   "comentario": "Os percentuais incidem sobre valores diferentes, por isso não se somam. O fator total é 1,20 vezes 0,75, que dá 0,90. Restaram 90% do valor inicial.",
+   "comentarios": [
+    "É o resultado de fazer 20 menos 25. Porcentagens sucessivas se multiplicam, não se somam.",
+    "1,20 × 0,75 = 0,90. Uma tarifa de R$ 100,00 iria a R$ 120,00 e depois a R$ 90,00.",
+    "Para voltar ao valor inicial depois de subir 20%, o desconto teria de ser de cerca de 16,7%.",
+    "Se o desconto é maior que o aumento e incide sobre valor maior, a tarifa não pode subir.",
+    "Com R$ 100,00, o valor vai a 120,00 e cai 30,00. Termina em 90,00, e não em 85,00."
+   ],
+   "dica": "Suponha que a tarifa custava R$ 100,00 e faça as duas contas em ordem.",
+   "fonte": "1,20 × 0,75 = 0,90; queda de 10%",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "macete": "Percentual em sequência: multiplique os fatores."
+  },
+  {
+   "numero": 24,
+   "materia": "Lógica",
+   "assunto": "lo5",
+   "enunciado": "De um grupo de 7 agentes serão escolhidos um coordenador, um motorista e dois auxiliares, sem que ninguém acumule funções. Os dois auxiliares têm a mesma função. O número de equipes diferentes é:",
+   "alternativas": [
+    "420.",
+    "840.",
+    "210.",
+    "35.",
+    "105."
+   ],
+   "gabarito": "A",
+   "comentario": "São 7 escolhas para coordenador e 6 para motorista. Dos 5 restantes, os dois auxiliares formam 10 pares, porque a ordem entre eles não importa. O total é 7 × 6 × 10 = 420.",
+   "comentarios": [
+    "7 × 6 × 10 = 420, em que 10 é o número de duplas de auxiliares entre 5 agentes.",
+    "É 7 × 6 × 5 × 4. Conta cada dupla de auxiliares duas vezes, como se a ordem importasse.",
+    "É a metade do resultado correto. O coordenador e o motorista têm funções diferentes, e a ordem entre eles conta.",
+    "É o número de grupos de 4 entre 7, sem distribuir as funções dentro do grupo.",
+    "É 21 × 5: escolhe duplas demais e não distingue o coordenador do motorista."
+   ],
+   "dica": "Escolha primeiro as funções diferentes. Depois veja se a ordem dos auxiliares importa.",
+   "fonte": "7 × 6 × C(5, 2) = 7 × 6 × 10 = 420",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "macete": "Função diferente: ordem conta. Função igual: divida pelas repetições."
+  },
+  {
+   "numero": 25,
+   "materia": "Lógica",
+   "assunto": "lo6",
+   "enunciado": "Uma escada reta de 2,5 m foi apoiada em uma parede vertical para a troca de uma placa. O pé da escada ficou a 0,7 m da parede, em piso plano. A altura que a escada alcança na parede é de:",
+   "alternativas": [
+    "1,8 m.",
+    "2,0 m.",
+    "2,6 m.",
+    "2,4 m.",
+    "3,2 m."
+   ],
+   "gabarito": "D",
+   "comentario": "Escada, parede e piso formam um triângulo retângulo, e a escada é a hipotenusa. A altura ao quadrado é 2,5² - 0,7² = 6,25 - 0,49 = 5,76. A raiz de 5,76 é 2,4.",
+   "comentarios": [
+    "Subtrai as medidas, 2,5 - 0,7. No triângulo retângulo, a subtração é dos quadrados.",
+    "Para alcançar 2,0 m, o pé da escada teria de ficar a 1,5 m da parede.",
+    "Soma os quadrados em vez de subtrair. A altura não pode passar do comprimento da escada.",
+    "2,4² + 0,7² = 5,76 + 0,49 = 6,25, que é o quadrado de 2,5.",
+    "Soma as duas medidas. A escada de 2,5 m não alcançaria essa altura."
+   ],
+   "dica": "Faça o desenho e descubra qual dos três lados é a escada.",
+   "fonte": "Teorema de Pitágoras: 2,5² - 0,7² = 5,76; raiz = 2,4",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Escada na parede é sempre a hipotenusa."
+  },
+  {
+   "numero": 26,
+   "materia": "Informática",
+   "assunto": "in1",
+   "enunciado": "Uma agente tem 1.200 fotos de vistorias, com 5 MB cada uma, e um pen drive com 4 GB livres. Considerando 1 GB = 1.000 MB, a quantidade de fotos que NÃO caberá no pen drive é:",
+   "alternativas": [
+    "200.",
+    "300.",
+    "400.",
+    "800.",
+    "1.000."
+   ],
+   "gabarito": "C",
+   "comentario": "O espaço livre é de 4.000 MB, e cada foto ocupa 5 MB. Cabem 4.000 ÷ 5 = 800 fotos, e sobram 1.200 - 800 = 400.",
+   "comentarios": [
+    "Seria preciso que coubessem 1.000 fotos, o que pede 5.000 MB livres. Há só 4.000 MB.",
+    "Supõe 900 fotos no pen drive, ou 4.500 MB, mais do que o espaço livre.",
+    "Cabem 800 fotos em 4.000 MB. As outras 400, de um total de 1.200, ficam de fora.",
+    "É a quantidade que cabe. A pergunta quer a que fica de fora.",
+    "Só 200 fotos estariam no pen drive, ou 1.000 MB. O espaço livre é quatro vezes maior."
+   ],
+   "dica": "Marque o NÃO do enunciado e converta o espaço livre antes de dividir.",
+   "fonte": "4 GB = 4.000 MB; 4.000 ÷ 5 = 800; 1.200 - 800 = 400",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "conceito",
+    "numero"
+   ],
+   "macete": "De GB para MB, multiplique por mil."
+  },
+  {
+   "numero": 27,
+   "materia": "Informática",
+   "assunto": "in2",
+   "enunciado": "No Windows 11, um servidor quer abrir diretamente a janela Configurações, usando apenas o teclado. O atalho correto é:",
+   "alternativas": [
+    "Windows + I.",
+    "Windows + E.",
+    "Windows + A.",
+    "Windows + S.",
+    "Windows + X."
+   ],
+   "gabarito": "A",
+   "comentario": "Na lista oficial da Microsoft, a tecla Windows com I abre Configurações. As outras combinações também existem, mas abrem outros recursos.",
+   "comentarios": [
+    "Abre a janela Configurações, em que se ajustam rede, som, contas e atualizações.",
+    "Abre o Explorador de Arquivos, onde ficam as pastas e os documentos.",
+    "Abre a central de ações, com os ajustes rápidos, e não a janela Configurações.",
+    "Abre a pesquisa. Dela até dá para procurar as Configurações, mas não é o atalho direto.",
+    "Abre o menu Link Rápido, com atalhos para ferramentas do sistema."
+   ],
+   "dica": "Todas as opções existem. Descarte as que você já usou para outra coisa.",
+   "fonte": "Microsoft, atalhos do teclado no Windows",
+   "trecho": "Abra Configurações.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Windows + I abre Configurações; Windows + E, o Explorador."
+  },
+  {
+   "numero": 28,
+   "materia": "Informática",
+   "assunto": "in4",
+   "enunciado": "No Excel, a célula B2 contém a data 25/02/2027, e a célula C2, a data 10/03/2027. Com o resultado formatado como número, a fórmula =C2-B2 exibe:",
+   "alternativas": [
+    "#VALOR!",
+    "12.",
+    "14.",
+    "15.",
+    "13."
+   ],
+   "gabarito": "E",
+   "comentario": "O Excel guarda cada data como um número de série, e a subtração dá os dias entre elas. De 25 a 28 de fevereiro são 3 dias, e daí até 10 de março, mais 10. Total: 13, porque 2027 não é bissexto.",
+   "comentarios": [
+    "O erro apareceria se uma das células tivesse um texto que não fosse data. Datas válidas são números.",
+    "Falta um dia. São 3 dias até 28 de fevereiro e 10 dias até 10 de março.",
+    "Seria o resultado em ano bissexto ou com a contagem do dia inicial. A subtração não faz isso.",
+    "É 25 menos 10. A conta é entre as datas inteiras, e não só entre os dias do mês.",
+    "São 3 dias até o fim de fevereiro, que tem 28 em 2027, mais 10 dias de março."
+   ],
+   "dica": "Veja se fevereiro de 2027 tem 28 ou 29 dias antes de contar.",
+   "fonte": "Excel, subtração de datas: 3 + 10 = 13 dias",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "macete": "Data menos data dá dias."
+  },
+  {
+   "numero": 29,
+   "materia": "Informática",
+   "assunto": "in5",
+   "enunciado": "No Gmail, pelo computador, uma servidora clicou em Enviar e, logo depois, percebeu que faltava o anexo. Quanto ao recurso Desfazer envio, é correto afirmar que ele:",
+   "alternativas": [
+    "funciona a qualquer tempo, desde que o destinatário não tenha lido a mensagem.",
+    "funciona por um curto período, que pode ser ajustado para até 30 segundos.",
+    "funciona por até 24 horas, com a autorização do destinatário.",
+    "apaga a mensagem da caixa do destinatário, mesmo depois de lida.",
+    "só funciona para mensagens enviadas a outro endereço do Gmail."
+   ],
+   "gabarito": "B",
+   "comentario": "Nas configurações, o usuário escolhe um período de cancelamento de 5, 10, 20 ou 30 segundos. Passado esse tempo, a mensagem segue e não pode mais ser retirada.",
+   "comentarios": [
+    "O recurso não depende de leitura. Ele só vale nos segundos que seguem o envio.",
+    "A ajuda do Gmail oferece 5, 10, 20 ou 30 segundos para cancelar o envio.",
+    "Não existe prazo de um dia nem pedido de autorização. São apenas alguns segundos.",
+    "O Gmail não retira mensagem que já chegou. O recurso apenas segura a saída por instantes.",
+    "O cancelamento ocorre antes da saída da mensagem, qualquer que seja o endereço de destino."
+   ],
+   "dica": "Lembre onde esse recurso é ajustado nas configurações do Gmail e o que se escolhe ali.",
+   "fonte": "Google, Ajuda do Gmail, anular o envio de mensagens",
+   "trecho": "selecione um Período para cancelamento de envio de 5, 10, 20 ou 30 segundos",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "conceito",
+    "palavra"
+   ],
+   "macete": "Desfazer envio: 5, 10, 20 ou 30 segundos, e acabou."
+  },
+  {
+   "numero": 30,
+   "materia": "Informática",
+   "assunto": "in6",
+   "enunciado": "Antes de tentar uma invasão, um atacante fez buscas minuciosas na rede da prefeitura para descobrir quais computadores estavam ativos e quais serviços e programas havia neles. Essa técnica é a:",
+   "alternativas": [
+    "desfiguração de página.",
+    "força bruta.",
+    "negação de serviço.",
+    "varredura em redes.",
+    "falsificação de e-mail."
+   ],
+   "gabarito": "D",
+   "comentario": "A varredura em redes, ou scan, identifica computadores ativos e coleta informações sobre eles, como serviços disponibilizados e programas instalados. Com isso, o atacante procura pontos fracos.",
+   "comentarios": [
+    "É a alteração do conteúdo de uma página da internet. No caso, nada foi alterado.",
+    "É adivinhar usuário e senha por tentativa e erro. O atacante ainda não tentou entrar em conta.",
+    "É tirar um serviço de operação. No caso, os computadores continuaram funcionando.",
+    "Também chamada de scan, levanta quais máquinas estão ativas e o que há nelas.",
+    "É alterar campos do cabeçalho para a mensagem parecer enviada de outra origem."
+   ],
+   "dica": "Repare no que o atacante já fez e no que ainda não fez.",
+   "fonte": "CERT.br, Cartilha de Segurança para Internet",
+   "trecho": "consiste em efetuar buscas minuciosas em redes, com o objetivo de identificar computadores ativos",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Scan é o ladrão que olha as janelas antes de entrar."
+  },
+  {
+   "numero": 31,
+   "materia": "Específicos",
+   "assunto": "normas",
+   "enunciado": "Sobre as normas gerais de circulação e conduta do CTB, analise as assertivas.\n\nI. O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor.\nII. Nas vias internas de condomínio de unidades autônomas, a sinalização de regulamentação é implantada e mantida às expensas do Município.\nIII. Os passageiros de motocicleta podem ser levados em assento suplementar à frente do condutor.\nIV. O uso das faixas laterais de domínio das rodovias obedece às condições de segurança estabelecidas pelo órgão com circunscrição sobre a via.\n\nEstão corretas:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e IV, apenas.",
+    "II e III, apenas.",
+    "III e IV, apenas.",
+    "I, II e IV, apenas."
+   ],
+   "gabarito": "B",
+   "comentario": "A I repete o parágrafo único do art. 49, e a IV, o art. 50. No condomínio, quem paga a sinalização é o próprio condomínio (art. 51). O passageiro da moto vai atrás do condutor ou em carro lateral (art. 55).",
+   "comentarios": [
+    "A II trocou quem paga: a sinalização interna corre às expensas do condomínio, após aprovação dos projetos.",
+    "A I está no art. 49, parágrafo único, e a IV reproduz a regra do art. 50.",
+    "Nenhuma das duas serve: o custo é do condomínio, e o assento suplementar fica atrás do condutor.",
+    "A IV está certa, mas o art. 55 só admite o assento suplementar atrás do condutor, ou o carro lateral.",
+    "A II derruba o conjunto, porque o art. 51 põe a despesa na conta do condomínio."
+   ],
+   "dica": "Confira em cada assertiva quem faz, quem paga e onde a pessoa fica.",
+   "fonte": "CTB, arts. 49, parágrafo único, 50, 51 e 55, II",
+   "trecho": "O embarque e o desembarque devem ocorrer sempre do lado da calçada, exceto para o condutor.",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "conceito",
+    "orgao"
+   ],
+   "macete": "Condomínio sinaliza, condomínio paga."
+  },
+  {
+   "numero": 32,
+   "materia": "Específicos",
+   "assunto": "normas",
+   "enunciado": "Em um cruzamento, a placa autoriza a conversão à direita com o semáforo vermelho. Um motorista vai virar, mas há pedestres atravessando na faixa da via em que ele vai entrar. Conforme o CTB, ele:",
+   "alternativas": [
+    "pode virar, mas antes deve dar passagem aos pedestres.",
+    "pode virar primeiro, porque a placa lhe dá a preferência.",
+    "não pode virar em caso nenhum enquanto o sinal estiver vermelho.",
+    "pode virar primeiro, desde que acione a buzina.",
+    "só pode virar com a ordem de um agente de trânsito."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 44-A libera a conversão onde houver sinalização que a permita, mas manda observar os arts. 44, 45 e 70. Eles exigem prudência, parada para o pedestre e respeito à faixa.",
+   "comentarios": [
+    "A liberação do art. 44-A vem junto com o dever de dar passagem, tirado dos arts. 44 e 70.",
+    "A placa libera o movimento, mas não cria preferência sobre o pedestre que atravessa.",
+    "Onde há sinalização indicativa, a conversão à direita é livre mesmo no vermelho.",
+    "Buzina serve para advertência breve. Ela não tira a prioridade de quem está na faixa.",
+    "A sinalização indicativa basta. A lei não exige a presença do agente."
+   ],
+   "dica": "Separe duas perguntas: se o movimento é permitido e quem passa primeiro.",
+   "fonte": "CTB, arts. 44, 44-A e 70",
+   "trecho": "É livre o movimento de conversão à direita diante de sinal vermelho do semáforo onde houver sinalização indicativa",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "conceito",
+    "orgao"
+   ],
+   "macete": "Placa libera a conversão, mas o pedestre passa primeiro."
+  },
+  {
+   "numero": 33,
+   "materia": "Específicos",
+   "assunto": "infracoes",
+   "enunciado": "Em 12 meses, um condutor foi autuado, sempre como responsável, por: dirigir manuseando o celular, estacionar em fila dupla (duas vezes), dirigir sem portar documento obrigatório e exceder a velocidade máxima em mais de 50%. Quantos pontos serão atribuídos ao prontuário dele?",
+   "alternativas": [
+    "10.",
+    "13.",
+    "17.",
+    "20.",
+    "27."
+   ],
+   "gabarito": "C",
+   "comentario": "O celular na mão vale 7 pontos, e cada fila dupla vale 5. A falta de documento (art. 232) e a velocidade acima de 50%, que já tem suspensão específica, não geram pontos. O total é 7 + 10 = 17.",
+   "comentarios": [
+    "Conta só as duas filas duplas. Faltou o celular manuseado, que é infração gravíssima.",
+    "Trata o celular como leve, de 3 pontos. Segurar ou manusear o aparelho é gravíssima.",
+    "7 pelo celular e 10 pelas duas filas duplas. As outras duas infrações não pontuam.",
+    "Soma 3 pontos da falta de documento. O art. 259, § 4º, II, tira a infração do art. 232 da pontuação.",
+    "Soma todas as infrações. O § 4º do art. 259 exclui o art. 232 e as que já preveem suspensão."
+   ],
+   "dica": "Ache a natureza de cada infração e confira no art. 259 como se faz a soma.",
+   "fonte": "CTB, arts. 181, XI, 218, III, 232, 252, parágrafo único, e 259, caput e § 4º, II e III",
+   "trecho": "puníveis de forma específica com suspensão do direito de dirigir",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "lista",
+    "lista"
+   ],
+   "macete": "Já suspende sozinha? Então não soma ponto."
+  },
+  {
+   "numero": 34,
+   "materia": "Específicos",
+   "assunto": "infracoes",
+   "enunciado": "Uma motorista recebeu multa por mudar de faixa sem dar seta, infração grave. Ela não usa o sistema de notificação eletrônica e pagou até o vencimento indicado na notificação. De acordo com os arts. 258 e 284 do CTB, o valor pago foi de:",
+   "alternativas": [
+    "R$ 104,13.",
+    "R$ 117,14.",
+    "R$ 195,23.",
+    "R$ 156,18.",
+    "R$ 234,78."
+   ],
+   "gabarito": "D",
+   "comentario": "A multa grave é de R$ 195,23. Quem paga até o vencimento recolhe 80% do valor: 195,23 × 0,80 = 156,18. Os 60% só valem para quem usa a notificação eletrônica e reconhece a infração.",
+   "comentarios": [
+    "São 80% de R$ 130,16, o valor da infração média. Deixar de dar seta é infração grave.",
+    "São 60% de R$ 195,23. Esse desconto pede adesão ao sistema eletrônico e reconhecimento da infração.",
+    "É o valor cheio da multa grave, sem o desconto de quem paga até o vencimento.",
+    "São 80% de R$ 195,23, o percentual para pagamento até o vencimento.",
+    "São 80% de R$ 293,47, o valor da infração gravíssima."
+   ],
+   "dica": "Confira o valor dessa natureza no art. 258 e a forma de pagamento no art. 284.",
+   "fonte": "CTB, arts. 196, 258, II, e 284, caput; cálculo: 195,23 × 0,80 = 156,18",
+   "trecho": "poderá ser efetuado até a data do vencimento expressa na notificação, por oitenta por cento do seu valor",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "macete": "No prazo, 80%. Pelo sistema eletrônico e sem discutir, 60%."
+  },
+  {
+   "numero": 35,
+   "materia": "Específicos",
+   "assunto": "infracoes",
+   "enunciado": "Na balança, um caminhão apresentou excesso de peso bruto total. A nota fiscal da carga já declarava peso superior ao limite legal. De acordo com o art. 257 do CTB, respondem por essa infração:",
+   "alternativas": [
+    "o condutor, apenas.",
+    "o proprietário do veículo, apenas.",
+    "o embarcador, apenas.",
+    "o transportador, apenas.",
+    "o transportador e o embarcador, de forma solidária."
+   ],
+   "gabarito": "E",
+   "comentario": "Se o próprio documento já mostrava peso acima do limite, os dois sabiam do excesso. Por isso o § 6º prevê responsabilidade solidária do transportador e do embarcador pelo excesso de peso bruto total.",
+   "comentarios": [
+    "O condutor responde pelos atos praticados na direção. O excesso de peso tem regra própria.",
+    "O proprietário responde pela regularização e pela conservação do veículo, não por esse excesso.",
+    "Ele responde sozinho quando é o único remetente e declara peso menor que o aferido.",
+    "Ele responde sozinho pelo excesso nos eixos ou quando a carga vem de mais de um embarcador.",
+    "É a regra do § 6º, para o peso declarado na nota superior ao limite legal."
+   ],
+   "dica": "O art. 257 traz mais de uma hipótese de excesso de peso. Compare o caso com cada uma.",
+   "fonte": "CTB, art. 257, § 6º",
+   "trecho": "O transportador e o embarcador são solidariamente responsáveis pela infração relativa ao excesso de peso bruto total",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "lista",
+    "lista",
+    null
+   ],
+   "macete": "Nota mente: embarcador. Nota confessa: os dois."
+  },
+  {
+   "numero": 36,
+   "materia": "Específicos",
+   "assunto": "habilitacao",
+   "enunciado": "Surda desde a infância, Jaqueline vai iniciar o processo de habilitação e quer intérprete da Libras nas aulas práticas e teóricas. Conforme o art. 147-A do CTB, ela poderá requerer esse serviço:",
+   "alternativas": [
+    "no ato da inscrição.",
+    "somente depois de aprovada no exame teórico.",
+    "somente para as aulas teóricas.",
+    "apenas mediante ordem judicial.",
+    "apenas se pagar a despesa com o intérprete."
+   ],
+   "gabarito": "A",
+   "comentario": "O § 2º do art. 147-A assegura ao candidato com deficiência auditiva requerer, no ato de sua inscrição, os serviços de intérprete da Libras, para aulas práticas e teóricas.",
+   "comentarios": [
+    "É o momento fixado pela lei, para que o intérprete acompanhe o candidato desde o começo.",
+    "O pedido não espera aprovação. A acessibilidade vale em todas as etapas do processo.",
+    "A lei fala em aulas práticas e teóricas, sem limitar o acompanhamento a uma delas.",
+    "O direito está na lei, e basta requerer. O juiz não precisa intervir.",
+    "A lei assegura o serviço e não condiciona o pedido a pagamento pelo candidato."
+   ],
+   "dica": "Lembre em que etapa do processo de habilitação a lei coloca esse pedido.",
+   "fonte": "CTB, art. 147-A, § 2º",
+   "trecho": "requerer, no ato de sua inscrição, os serviços de intérprete da Libras",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "palavra",
+    "conceito",
+    "palavra"
+   ],
+   "macete": "Libras: pede na inscrição, vale na teórica e na prática."
+  },
+  {
+   "numero": 37,
+   "materia": "Específicos",
+   "assunto": "sinalizacao",
+   "enunciado": "Segundo o Volume IV do Manual Brasileiro de Sinalização de Trânsito, associe a classe de sinalização horizontal à sua função.\n\n1. Marcas longitudinais\n2. Marcas transversais\n3. Marcas de canalização\n4. Marcas de delimitação e controle de estacionamento ou parada\n\n( ) Orientam os fluxos de tráfego em uma via.\n( ) Separam e ordenam as correntes de tráfego.\n( ) Propiciam o controle das áreas onde é proibido ou regulamentado o estacionamento.\n( ) Ordenam os deslocamentos frontais dos veículos.\n\nA sequência correta, de cima para baixo, é:",
+   "alternativas": [
+    "1, 3, 4 e 2.",
+    "3, 2, 4 e 1.",
+    "3, 1, 4 e 2.",
+    "2, 1, 4 e 3.",
+    "3, 1, 2 e 4."
+   ],
+   "gabarito": "C",
+   "comentario": "Canalização orienta os fluxos. As longitudinais separam e ordenam correntes de tráfego. As transversais ordenam os deslocamentos frontais e disciplinam os dos pedestres. A quarta classe cuida de estacionamento e parada.",
+   "comentarios": [
+    "Inverteu canalização e longitudinais. Quem separa as correntes de tráfego são as longitudinais.",
+    "Inverteu longitudinais e transversais. O deslocamento frontal é assunto das transversais, como a faixa de retenção.",
+    "Canalização, longitudinais, estacionamento e transversais, na ordem das funções apresentadas.",
+    "Trocou canalização e transversais. Orientar os fluxos é função das marcas de canalização.",
+    "As duas últimas foram trocadas. O controle de estacionamento é da classe que leva esse nome."
+   ],
+   "dica": "Associe cada classe a um exemplo de marca no chão e pense para que ela serve.",
+   "fonte": "MBST, Volume IV, item 3.9",
+   "trecho": "separam e ordenam as correntes de tráfego",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Longitudinal separa, transversal freia, canalização orienta."
+  },
+  {
+   "numero": 38,
+   "materia": "Específicos",
+   "assunto": "crimes",
+   "enunciado": "Dirigindo sob a influência de álcool, Fábio causou, por culpa, lesão corporal leve em um ciclista. Conforme o art. 291, §§ 1º e 2º, do CTB, nesse caso:",
+   "alternativas": [
+    "o caso se encerra se Fábio pagar os danos civis, por acordo escrito com o ciclista.",
+    "deverá ser instaurado inquérito policial para a investigação da infração penal.",
+    "basta o termo circunstanciado, porque a lesão foi leve.",
+    "a ação penal dependerá de representação do ciclista.",
+    "aplicam-se os benefícios da Lei nº 9.099/1995, desde que Fábio seja primário."
+   ],
+   "gabarito": "B",
+   "comentario": "Na lesão culposa de trânsito valem, em regra, a composição civil, a transação penal e a representação. A influência de álcool afasta esses três benefícios, e o § 2º manda instaurar inquérito policial.",
+   "comentarios": [
+    "A composição civil do art. 74 da Lei 9.099/1995 não se aplica a quem estava sob influência de álcool.",
+    "É a ordem do § 2º para as hipóteses do § 1º, entre elas a influência de álcool.",
+    "O § 2º exige inquérito policial nessas hipóteses, sem distinguir a gravidade da lesão.",
+    "A representação do art. 88 da Lei 9.099/1995 também é afastada pela influência de álcool.",
+    "A exceção do § 1º não abre espaço para o réu primário. O álcool afasta os arts. 74, 76 e 88."
+   ],
+   "dica": "Leia o art. 291 em dois passos: a regra geral para a lesão culposa e as situações do § 1º.",
+   "fonte": "CTB, art. 291, §§ 1º, I, e 2º",
+   "trecho": "deverá ser instaurado inquérito policial para a investigação da infração penal",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "palavra"
+   ],
+   "macete": "Lesão culposa com álcool: sem acordo, com inquérito."
+  },
+  {
+   "numero": 39,
+   "materia": "Específicos",
+   "assunto": "crimes",
+   "enunciado": "Por imprudência, um motorista habilitado e sóbrio atropelou e matou uma pessoa na pista. Ele podia prestar socorro sem risco pessoal, mas foi embora. Quanto à omissão de socorro, segundo o CTB, ele responderá:",
+   "alternativas": [
+    "por homicídio culposo e também pelo crime do art. 304, somando-se as penas.",
+    "apenas pelo crime do art. 304, que absorve o homicídio culposo.",
+    "apenas por homicídio culposo, sem qualquer aumento de pena.",
+    "por homicídio culposo, com a pena aumentada de um terço à metade.",
+    "por homicídio culposo, com a pena aumentada de um a dois terços."
+   ],
+   "gabarito": "D",
+   "comentario": "Deixar de socorrer é causa de aumento do homicídio culposo (art. 302, § 1º, III). O art. 304 só se aplica quando o fato não constitui elemento de crime mais grave.",
+   "comentarios": [
+    "A omissão já aumenta a pena do homicídio. Puni-la outra vez pelo art. 304 seria contar duas vezes o mesmo fato.",
+    "É o contrário: o crime mais grave prevalece, e o art. 304 é que fica afastado.",
+    "A falta de socorro, quando possível sem risco pessoal, aumenta a pena do art. 302.",
+    "É a causa de aumento do art. 302, § 1º, III, na fração prevista para todo o parágrafo.",
+    "A causa de aumento existe, mas a fração é outra: de um terço à metade."
+   ],
+   "dica": "Compare o art. 302, § 1º, com o art. 304 e veja quando cada um se aplica.",
+   "fonte": "CTB, arts. 302, § 1º, III, e 304",
+   "trecho": "deixar de prestar socorro, quando possível fazê-lo sem risco pessoal, à vítima do sinistro",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "numero"
+   ],
+   "macete": "Matou e fugiu: aumento de 1/3 à metade, não dois crimes."
+  },
+  {
+   "numero": 40,
+   "materia": "Específicos",
+   "assunto": "snt",
+   "enunciado": "Um condutor atingiu o limite de pontos que leva à suspensão. As multas foram aplicadas por um Município, pela Polícia Rodoviária Federal e pelo órgão rodoviário do Estado. Segundo o art. 22 do CTB, o processo de suspensão por pontos cabe ao órgão:",
+   "alternativas": [
+    "que aplicou a última das multas.",
+    "que aplicou a multa de maior valor.",
+    "executivo de trânsito do Município onde ele mora.",
+    "máximo executivo de trânsito da União.",
+    "executivo de trânsito do Estado."
+   ],
+   "gabarito": "E",
+   "comentario": "O § 1º, I, do art. 22 dá ao órgão executivo de trânsito do Estado, o Detran, o processo de suspensão do condutor que atinge o limite de pontos. Quem multou só cuida da suspensão específica da própria infração.",
+   "comentarios": [
+    "Isso só vale para a infração que prevê suspensão de forma específica, e não para a soma de pontos.",
+    "O valor da multa não define competência. O que importa é a causa da suspensão, a soma de pontos.",
+    "O Município trata da suspensão ligada à multa específica que aplicou, e não do prontuário inteiro.",
+    "O órgão da União organiza o Renach e o sistema de pontos, mas não abre esse processo.",
+    "É o Detran, que controla o prontuário e a suspensão por limite de pontos."
+   ],
+   "dica": "Lembre o que o § 1º do art. 22 diz sobre quando cada órgão abre esse processo.",
+   "fonte": "CTB, art. 22, II e § 1º, I",
+   "trecho": "o condutor atingir o limite de pontos estabelecido no inciso I do art. 261 deste Código",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "macete": "Pontos: Detran. Suspensão direta: quem multou."
+  },
+  {
+   "numero": 41,
+   "materia": "Específicos",
+   "assunto": "anexo1",
+   "enunciado": "Associe os termos às definições do Anexo I do CTB.\n\n1. Tara\n2. Lotação\n3. Peso bruto total\n4. Capacidade máxima de tração\n\n( ) Peso máximo que o veículo transmite ao pavimento.\n( ) Peso próprio do veículo, acrescido do combustível, das ferramentas e da roda sobressalente, entre outros.\n( ) Máximo peso que a unidade de tração é capaz de tracionar.\n( ) Carga útil máxima, incluindo condutor e passageiros, que o veículo transporta.\n\nA sequência correta, de cima para baixo, é:",
+   "alternativas": [
+    "3, 1, 4 e 2.",
+    "1, 3, 4 e 2.",
+    "3, 2, 4 e 1.",
+    "4, 1, 3 e 2.",
+    "3, 1, 2 e 4."
+   ],
+   "gabarito": "A",
+   "comentario": "Peso bruto total é a soma da tara com a lotação. A tara é o peso próprio do veículo pronto para rodar, e a lotação é a carga útil, com as pessoas incluídas. A tração mede o que ele consegue puxar.",
+   "comentarios": [
+    "Peso bruto total, tara, tração e lotação, na ordem das definições apresentadas.",
+    "Trocou tara e peso bruto total. O peso transmitido ao pavimento já soma a carga.",
+    "Trocou tara e lotação. O peso próprio do veículo é a tara, e a carga útil é a lotação.",
+    "Trocou tração e peso bruto total. Tracionar é puxar, e não pesar sobre o pavimento.",
+    "Trocou lotação e tração. A carga útil com condutor e passageiros é a lotação."
+   ],
+   "dica": "Lembre a conta: um desses termos é a soma de outros dois.",
+   "fonte": "CTB, Anexo I",
+   "trecho": "peso máximo que o veículo transmite ao pavimento, constituído da soma da tara mais a lotação",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Tara + lotação = PBT."
+  },
+  {
+   "numero": 42,
+   "materia": "Específicos",
+   "assunto": "res1",
+   "enunciado": "Autuado por dirigir sob influência de álcool, Caio teve o carro entregue a Sílvia, que é habilitada e fez o teste do etilômetro, com resultado zero. O agente não anotou no auto o teste de Sílvia. Pela Resolução Contran nº 1.031/2026, o auto é:",
+   "alternativas": [
+    "irregular, porque os dois testes deveriam constar dele.",
+    "irregular, porque Sílvia não poderia receber o veículo.",
+    "regular, porque essa informação é dispensável.",
+    "regular, desde que Sílvia seja a dona do veículo.",
+    "regular, desde que o agente faça outro auto para ela."
+   ],
+   "gabarito": "C",
+   "comentario": "O condutor que recebe o veículo também passa pela fiscalização. Mas o art. 11, § 2º, dispensa registrar no auto os procedimentos aplicados a ele. A falta dessa anotação não torna o auto irregular.",
+   "comentarios": [
+    "O auto trata da infração de Caio. O registro do teste feito em Sílvia é dispensável.",
+    "Habilitada e em condições de dirigir, ela é a pessoa a quem o veículo pode ser entregue.",
+    "É o que prevê o § 2º do art. 11 sobre os testes feitos em quem recebe o veículo.",
+    "A resolução pede condutor habilitado e em condições de dirigir, e não o dono do veículo.",
+    "Sílvia não cometeu infração. Não há motivo para lavrar auto em nome dela."
+   ],
+   "dica": "Lembre o que a resolução trata como essencial para a regularidade do auto.",
+   "fonte": "Resolução Contran 1.031/2026, art. 11, caput e § 2º",
+   "trecho": "É dispensável, para regularidade do auto de infração de trânsito",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra",
+    "palavra"
+   ],
+   "macete": "Quem recebe o carro faz o teste, mas não entra no auto."
+  },
+  {
+   "numero": 43,
+   "materia": "Específicos",
+   "assunto": "res1",
+   "enunciado": "Rute vai levar a neta de cinco anos em uma picape de cabine simples. O lado do passageiro tem airbag, o dispositivo de retenção é o correto para a idade, fica voltado para a frente e não tem bandeja, e o fabricante não dá orientação diferente. Conforme a Resolução Contran nº 819/2021, o banco com airbag deve ficar:",
+   "alternativas": [
+    "o mais perto possível do painel.",
+    "em sua última posição de recuo.",
+    "na posição do meio do trilho.",
+    "com o encosto todo reclinado.",
+    "em qualquer posição do trilho."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 4º, III, manda ajustar o banco com airbag em sua última posição de recuo quando a criança for levada nele. A distância reduz o risco de o airbag atingir a criança com força.",
+   "comentarios": [
+    "Perto do painel, a criança ficaria mais exposta ao airbag. A norma manda o contrário.",
+    "É o ajuste do art. 4º, III: o banco vai todo para trás, longe do airbag.",
+    "A norma não aceita meio-termo. O banco vai até o fim do trilho, para trás.",
+    "A regra trata da posição do banco no trilho, e não da inclinação do encosto.",
+    "O cinto e o dispositivo não bastam. A resolução fixa também a posição do banco."
+   ],
+   "dica": "Lembre o que a resolução manda ajustar quando a criança vai no banco da frente.",
+   "fonte": "Resolução Contran 819/2021, art. 4º, III",
+   "trecho": "deve ser ajustado em sua última posição de recuo",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "palavra"
+   ],
+   "macete": "Airbag na frente, banco para trás."
+  },
+  {
+   "numero": 44,
+   "materia": "Específicos",
+   "assunto": "res2",
+   "enunciado": "O estacionamento de um shopping, estabelecimento privado de uso coletivo, tem vagas reservadas para pessoa com deficiência. Além da sinalização, a Resolução Contran nº 965/2022 exige que essas vagas sejam:",
+   "alternativas": [
+    "identificadas com o número da credencial.",
+    "numeradas de novo a partir de 1 em cada piso.",
+    "pintadas pelo órgão de trânsito do Município.",
+    "fechadas com cone ou com corrente.",
+    "numeradas em sequência, sem repetir números."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 7º manda numerar em sequência, sem repetição de números, as vagas de estabelecimentos privados de uso coletivo. Assim, cada vaga pode ser identificada com exatidão em uma fiscalização.",
+   "comentarios": [
+    "A credencial é da pessoa, e não da vaga. Várias pessoas usam a mesma vaga.",
+    "Recomeçar a contagem em cada piso repetiria números, o que a norma proíbe.",
+    "Em área privada de uso coletivo, a sinalização cabe ao proprietário do estabelecimento.",
+    "A resolução não pede barreira na vaga, que poderia atrapalhar quem tem direito a ela.",
+    "Cada vaga tem um número só dela, na ordem, em todo o estabelecimento."
+   ],
+   "dica": "Lembre o que o art. 7º da resolução pede para as vagas de áreas privadas.",
+   "fonte": "Resolução Contran 965/2022, art. 7º",
+   "trecho": "devem ser numeradas sequencialmente, sem repetição de números",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    "conceito",
+    null
+   ],
+   "macete": "Vaga reservada no shopping tem número único."
+  },
+  {
+   "numero": 45,
+   "materia": "Específicos",
+   "assunto": "res3",
+   "enunciado": "Um Município quer permitir patinetes elétricos em vias diferentes das previstas na Resolução Contran nº 996/2023 e com outros limites de velocidade. Conforme o art. 10 dessa resolução, isso é:",
+   "alternativas": [
+    "proibido, porque só o Contran pode mudar vias e velocidades.",
+    "permitido, desde que os equipamentos sejam registrados e emplacados no Detran.",
+    "permitido, desde que a Câmara Municipal aprove lei complementar.",
+    "permitido, mediante estudos técnicos de engenharia que garantam a segurança.",
+    "proibido, salvo se os condutores tiverem CNH na categoria A."
+   ],
+   "gabarito": "D",
+   "comentario": "O órgão com circunscrição sobre a via pode definir velocidade e vias diversas das previstas nos arts. 7º, 8º e 9º. A condição é ter estudos técnicos de engenharia que garantam a segurança de todos os usuários da via.",
+   "comentarios": [
+    "A própria resolução entrega essa escolha ao órgão com circunscrição sobre a via.",
+    "O autopropelido é dispensado de registro, licenciamento e placa. Essa não é a condição.",
+    "A resolução pede estudo técnico do órgão da via, e não lei complementar.",
+    "É a condição do art. 10: estudos técnicos que garantam a segurança de todos.",
+    "A norma não exige habilitação para o autopropelido nem usa a CNH como condição."
+   ],
+   "dica": "Lembre o papel do órgão que cuida da via e o que a resolução pede para mudar a regra geral.",
+   "fonte": "Resolução Contran 996/2023, art. 10",
+   "trecho": "pode, mediante estudos técnicos de engenharia",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "conceito",
+    "orgao",
+    null,
+    "conceito"
+   ],
+   "macete": "Regra diferente na via: só com estudo de engenharia."
+  },
+  {
+   "numero": 46,
+   "materia": "Específicos",
+   "assunto": "res4",
+   "enunciado": "Um automóvel saiu de fábrica com conjunto de roda e pneu de 640 mm de diâmetro externo. Pela tolerância da Resolução Contran nº 916/2022, o maior diâmetro externo permitido na troca é de:",
+   "alternativas": [
+    "659,2 mm.",
+    "643,0 mm.",
+    "652,8 mm.",
+    "672,0 mm.",
+    "704,0 mm."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 10, II, proíbe aumentar ou diminuir o diâmetro externo além de 3%. Três por cento de 640 são 19,2, e 640 + 19,2 = 659,2 mm.",
+   "comentarios": [
+    "640 × 1,03 = 659,2. Acima disso, o conjunto passa da tolerância.",
+    "Soma 3 mm em vez de 3%. A tolerância é percentual.",
+    "Usa 2% de tolerância. A resolução fixa 3% para mais ou para menos.",
+    "Usa 5% de tolerância. O limite da norma é de 3%.",
+    "Usa 10% de tolerância, bem mais do que a norma admite."
+   ],
+   "dica": "Lembre o percentual de tolerância e aplique sobre o diâmetro original.",
+   "fonte": "Resolução Contran 916/2022, art. 10, II; cálculo: 640 × 1,03 = 659,2",
+   "trecho": "o aumento ou diminuição do diâmetro externo do conjunto roda/pneu além da tolerância de ± 3%",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "macete": "Roda e pneu: 3% para cima ou para baixo."
+  },
+  {
+   "numero": 47,
+   "materia": "Específicos",
+   "assunto": "di1",
+   "enunciado": "Sobre o acesso de pessoas com deficiência aos cargos e empregos públicos, o art. 37, VIII, da Constituição Federal determina que:",
+   "alternativas": [
+    "a lei poderá dispensá-las do concurso público.",
+    "o edital de cada concurso definirá livremente se haverá reserva.",
+    "a lei reservará percentual dos cargos e definirá os critérios de sua admissão.",
+    "a lei reservará a elas apenas os cargos em comissão.",
+    "a administração reservará a metade das vagas em todos os concursos que realizar."
+   ],
+   "gabarito": "C",
+   "comentario": "A Constituição manda a lei reservar percentual dos cargos e empregos públicos e definir os critérios de admissão. O verbo é \"reservará\", um dever, e o número fica para a lei.",
+   "comentarios": [
+    "A reserva não dispensa o concurso. O candidato disputa as vagas reservadas.",
+    "A reserva não é opção do edital. A Constituição a entrega à lei, como dever.",
+    "É a regra do inciso VIII, para cargos e empregos públicos.",
+    "A reserva alcança cargos e empregos públicos, sem ficar presa aos cargos em comissão.",
+    "A Constituição não fixa o percentual. Ela deixa essa medida para a lei."
+   ],
+   "dica": "Observe quem fixa a reserva e se ela é dever ou escolha.",
+   "fonte": "CF, art. 37, VIII",
+   "trecho": "a lei reservará percentual dos cargos e empregos públicos",
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "orgao",
+    null,
+    "palavra",
+    "numero"
+   ],
+   "macete": "A Constituição manda reservar; a lei diz quanto."
+  },
+  {
+   "numero": 48,
+   "materia": "Específicos",
+   "assunto": "di2",
+   "enunciado": "Um projeto de lei quer deixar em sigilo todos os processos criminais do Estado, para evitar críticas na imprensa. Segundo o art. 5º, LX, da Constituição Federal, a lei só poderá restringir a publicidade dos atos processuais quando o exigirem:",
+   "alternativas": [
+    "a segurança do juiz ou a ordem nas audiências.",
+    "a vontade do réu ou o pedido do advogado.",
+    "a rapidez do processo ou a economia de gastos.",
+    "a imagem do Estado ou a gravidade do crime.",
+    "a defesa da intimidade ou o interesse social."
+   ],
+   "gabarito": "E",
+   "comentario": "A regra é a publicidade. O inciso LX só admite que a lei restrinja o acesso aos atos processuais por dois motivos: a defesa da intimidade ou o interesse social. Evitar críticas não é nenhum deles.",
+   "comentarios": [
+    "O inciso não cita a segurança do juiz. Os motivos são a intimidade e o interesse social.",
+    "A vontade das partes não basta. É preciso um dos dois motivos previstos na Constituição.",
+    "Rapidez é outro direito, do inciso LXXVIII, e não serve de motivo para o sigilo.",
+    "Nem a imagem do Estado nem a gravidade do crime estão no inciso LX.",
+    "São os dois únicos motivos do inciso para a lei restringir a publicidade."
+   ],
+   "dica": "São dois motivos na Constituição. Tente lembrar os dois antes de ler as opções.",
+   "fonte": "CF, art. 5º, LX",
+   "trecho": "a lei só poderá restringir a publicidade dos atos processuais quando a defesa da intimidade ou o interesse social o exigirem",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Processo é público; sigilo só por intimidade ou interesse social."
+  },
+  {
+   "numero": 49,
+   "materia": "Específicos",
+   "assunto": "di5",
+   "enunciado": "Por um crime tentado, o juiz chegou à pena de 9 anos que caberia ao crime consumado e vai aplicar a redução da tentativa. Sem disposição em contrário, conforme o art. 14 do Código Penal, a pena ficará entre:",
+   "alternativas": [
+    "1 ano e 6 meses e 4 anos e 6 meses.",
+    "3 e 6 anos.",
+    "4 anos e 6 meses e 6 anos.",
+    "6 e 7 anos.",
+    "6 anos e 7 anos e 6 meses."
+   ],
+   "gabarito": "B",
+   "comentario": "A tentativa é punida com a pena do crime consumado, diminuída de um a dois terços. Um terço de 9 anos são 3, e dois terços são 6. A pena fica entre 9 - 6 = 3 e 9 - 3 = 6 anos.",
+   "comentarios": [
+    "Aplica redução da metade a cinco sextos. A lei fala em um a dois terços.",
+    "Tirando um terço, restam 6 anos. Tirando dois terços, restam 3 anos.",
+    "Aplica redução de um terço à metade, fração usada em outros artigos, não na tentativa.",
+    "A menor redução possível, de um terço, já deixa 6 anos. Não há como passar disso.",
+    "Aplica redução de um sexto a um terço, que é a da participação de menor importância."
+   ],
+   "dica": "Calcule a menor e a maior redução. Cada uma dá um limite da pena.",
+   "fonte": "CP, art. 14, parágrafo único; cálculo: 9 - 3 = 6 e 9 - 6 = 3",
+   "trecho": "diminuída de um a dois terços",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "macete": "Tentativa: tira de 1/3 a 2/3."
+  },
+  {
+   "numero": 50,
+   "materia": "Específicos",
+   "assunto": "di7",
+   "enunciado": "Para adiantar o serviço no fim de semana, Lívia levou para casa, sem autorização, um processo da repartição. Tomando como referência o Decreto nº 1.171/1994, a conduta é:",
+   "alternativas": [
+    "permitida, porque o objetivo era trabalhar em favor do serviço público.",
+    "permitida, desde que o processo seja devolvido no primeiro dia útil.",
+    "vedada apenas se o processo tiver informação sigilosa.",
+    "vedada, porque o documento saiu do órgão sem autorização legal.",
+    "vedada apenas se houver prejuízo comprovado a algum cidadão."
+   ],
+   "gabarito": "D",
+   "comentario": "O item XV, l, proíbe retirar da repartição, sem estar legalmente autorizado, qualquer documento, livro ou bem do patrimônio público. A boa intenção e a devolução rápida não substituem a autorização.",
+   "comentarios": [
+    "A regra olha para a autorização, e não para o motivo. Trabalhar em casa não a dispensa.",
+    "A devolução não apaga a retirada sem autorização, que é o que o código veda.",
+    "O texto fala em qualquer documento, livro ou bem, e não só nos sigilosos.",
+    "Faltou a autorização legal, que o item XV, l, exige para retirar qualquer documento.",
+    "A vedação não depende de dano. Basta retirar o documento sem autorização."
+   ],
+   "dica": "Compare o caso com as vedações do item XV do Código de Ética, palavra por palavra.",
+   "fonte": "Decreto 1.171/1994, Anexo, XV, l",
+   "trecho": "retirar da repartição pública, sem estar legalmente autorizado, qualquer documento, livro ou bem",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "macete": "Papel da repartição só sai com autorização."
+  }
+ ]
+}

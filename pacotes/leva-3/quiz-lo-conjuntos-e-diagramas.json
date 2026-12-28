@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-lo-conjuntos-e-diagramas",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Conjuntos e diagramas",
+ "assunto": "Conjuntos numericos e operacoes fundamentais",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Expandindo o Vocabulário (diagramas de Venn)",
+  "url": "https://portaldaobmep.impa.br/uploads/material_teorico/5h8hzmu3aow08.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Conjuntos",
+   "pontos": [
+    {
+     "texto": "Tire do total quem está fora dos grupos antes de fazer qualquer conta.",
+     "base": "Dois conjuntos"
+    },
+    {
+     "texto": "Apenas um é a união menos a interseção. Pelo menos um é a união inteira.",
+     "base": "Dois conjuntos"
+    },
+    {
+     "texto": "Em três conjuntos, o número de cada par ainda inclui o centro. Para exatamente dois, tire o centro de cada par.",
+     "base": "Três conjuntos"
+    },
+    {
+     "texto": "Menor interseção possível: soma dos dois grupos menos o total. Maior possível: o grupo menor.",
+     "base": "Interseção mínima e máxima"
+    }
+   ]
+  },
+  {
+   "titulo": "MMC e MDC",
+   "pontos": [
+    {
+     "texto": "Mesmo resto em várias divisões: calcule o MMC e some o resto.",
+     "base": "MMC"
+    },
+    {
+     "texto": "Maior pedaço ou placa sem sobra: MDC. Leia se a pergunta é o tamanho ou a quantidade.",
+     "base": "MDC"
+    },
+    {
+     "texto": "Para dois números, MDC × MMC é igual ao produto deles.",
+     "base": "Relação entre MDC e MMC"
+    }
+   ]
+  },
+  {
+   "titulo": "Divisibilidade",
+   "pontos": [
+    {
+     "texto": "Por 9: soma dos algarismos múltipla de 9. O que falta para o próximo múltiplo é o que se soma ao número.",
+     "base": "Critério do 9"
+    },
+    {
+     "texto": "Com duas letras no número, comece pela regra que decide o último algarismo.",
+     "base": "Critérios combinados"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Em 50 pessoas, 30 têm carro e 28 têm moto. Qual é o mínimo com os dois?",
+   "verso": "8, porque 30 + 28 - 50 = 8.",
+   "base": "Interseção mínima"
+  },
+  {
+   "id": "c02",
+   "frente": "O que é A - B?",
+   "verso": "O conjunto do que está em A e não está em B.",
+   "base": "Diferença"
+  },
+  {
+   "id": "c03",
+   "frente": "Quantos divisores positivos tem 360?",
+   "verso": "24. Como 360 = 2³ × 3² × 5, a conta é 4 × 3 × 2.",
+   "base": "Divisores"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o menor número maior que 1 que deixa resto 1 na divisão por 4, 5 e 6?",
+   "verso": "61, porque o MMC é 60.",
+   "base": "MMC com resto"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual é o MDC de 24 e 36?",
+   "verso": "12.",
+   "base": "MDC"
+  },
+  {
+   "id": "c06",
+   "frente": "Número divisível por 9 é sempre divisível por 3?",
+   "verso": "Sim. O contrário não vale: 12 é divisível por 3 e não por 9.",
+   "base": "Divisibilidade"
+  },
+  {
+   "id": "c07",
+   "frente": "Dois números primos entre si têm qual MDC?",
+   "verso": "1. E o MMC deles é o produto.",
+   "base": "MDC e MMC"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Dos 90 servidores de uma prefeitura, 50 fizeram o curso de primeiros socorros, 38 fizeram o de direção defensiva e 14 não fizeram nenhum dos dois. O número de servidores que fizeram apenas um dos cursos é:",
+   "alternativas": [
+    "12",
+    "76",
+    "88",
+    "64",
+    "38"
+   ],
+   "correta": "D",
+   "base": "Dois conjuntos",
+   "trecho": "90 - 14 = 76; 50 + 38 - 76 = 12; 76 - 12 = 64",
+   "explicacao": "Tire primeiro quem não fez nada: sobram 76. A soma dos cursos dá 88, então 12 pessoas foram contadas duas vezes. Apenas um curso é a união menos a interseção.",
+   "comentarios": [
+    "Esse é o número de quem fez os dois cursos: 50 + 38 - 76. O enunciado pede quem fez só um.",
+    "Esse é o número de quem fez pelo menos um curso, 90 - 14. Falta tirar quem fez os dois.",
+    "É a soma direta de 50 e 38, que conta duas vezes quem fez os dois cursos.",
+    "Fizeram algum curso 76 pessoas. Fizeram os dois 88 - 76 = 12. Só um curso: 76 - 12 = 64.",
+    "Esse é o total do curso de direção defensiva, que inclui quem também fez o outro. É só um dado do enunciado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Comece tirando do total quem ficou de fora. Depois descubra quem foi contado em dobro.",
+   "macete": "Apenas um = união menos os dois."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma pesquisa com moradores registrou que 80 usam ônibus, 60 usam bicicleta e 50 usam moto. Usam ônibus e bicicleta 30; ônibus e moto, 25; bicicleta e moto, 20; e 10 usam os três. O número de moradores que usam exatamente dois desses meios é:",
+   "alternativas": [
+    "75",
+    "45",
+    "65",
+    "55",
+    "70"
+   ],
+   "correta": "B",
+   "base": "Três conjuntos",
+   "trecho": "(30 - 10) + (25 - 10) + (20 - 10) = 20 + 15 + 10 = 45",
+   "explicacao": "O dado ônibus e bicicleta inclui quem também usa moto. Por isso, em cada par, tira-se o centro. Depois se somam as três partes: 20, 15 e 10.",
+   "comentarios": [
+    "É a soma direta de 30, 25 e 20. Ela inclui, três vezes, as 10 pessoas que usam os três meios.",
+    "Tire os 10 do centro de cada par: 20 + 15 + 10 = 45.",
+    "Os 10 do centro foram tirados uma vez só: 75 - 10. Eles aparecem nos três pares.",
+    "Aqui entram também os 10 que usam os três meios. O enunciado pede exatamente dois.",
+    "Esse é o número de quem usa apenas um meio: 35 + 20 + 15."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Desenhe três círculos e preencha do centro para fora. O número de cada par ainda contém o centro.",
+   "macete": "Exatamente dois: tire o centro de cada par antes de somar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Considere os conjuntos A = {1, 2, 3, 4, 5, 6}, B = {2, 4, 6, 8, 10} e C = {3, 4, 5, 6, 7}. O conjunto (A união B) - C é:",
+   "alternativas": [
+    "{1, 2, 8, 10}",
+    "{2}",
+    "{3, 4, 5, 6}",
+    "{1, 2}",
+    "{1, 2, 7, 8, 10}"
+   ],
+   "correta": "A",
+   "base": "União e diferença",
+   "trecho": "(A ∪ B) - C = {1, 2, 3, 4, 5, 6, 8, 10} - {3, 4, 5, 6, 7} = {1, 2, 8, 10}",
+   "explicacao": "Resolva primeiro o parêntese: junte A e B sem repetir. Depois risque tudo o que aparece em C. O que está só em C, como o 7, não entra.",
+   "comentarios": [
+    "A união tem 1, 2, 3, 4, 5, 6, 8 e 10. Tirando 3, 4, 5 e 6, que estão em C, sobram esses quatro.",
+    "Esse seria o resultado com a interseção de A e B no lugar da união, menos C.",
+    "Esses são os elementos da união que também estão em C. A diferença pede justamente os que não estão.",
+    "Esse é o conjunto A - C. Faltou juntar os elementos de B que ficam fora de C.",
+    "O 7 pertence a C, mas não está em A nem em B. Ele não pode aparecer na diferença."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "lista",
+    "lista"
+   ],
+   "dica": "Faça em duas etapas: junte, depois risque. Elemento repetido se escreve uma vez.",
+   "macete": "A - C: fica o que está em A e não está em C."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em um grupo de 60 agentes, 45 sabem pilotar moto e 40 sabem dirigir viatura. O menor número possível de agentes que sabem fazer as duas coisas é:",
+   "alternativas": [
+    "20",
+    "15",
+    "40",
+    "5",
+    "25"
+   ],
+   "correta": "E",
+   "base": "Interseção mínima",
+   "trecho": "45 + 40 - 60 = 25",
+   "explicacao": "Somando os grupos, são 85 habilidades para 60 pessoas. O que passa de 60 tem de cair em quem já foi contado. Por isso pelo menos 25 agentes estão nos dois grupos. O mínimo ocorre quando ninguém fica de fora.",
+   "comentarios": [
+    "Esse é o número de quem não sabe dirigir viatura, 60 - 40. Falta descontar também quem não pilota.",
+    "Esse é o número de quem não sabe pilotar moto, 60 - 45. Ele não mede quem faz as duas coisas.",
+    "Esse é o maior número possível, quando todos os que dirigem viatura também pilotam. O enunciado pede o menor.",
+    "Essa é a diferença entre 45 e 40. Ela não diz nada sobre quem está nos dois grupos.",
+    "A soma é 85, mas só há 60 pessoas. Sobram 25 que precisam estar nos dois grupos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Imagine que todos os agentes sabem pelo menos uma das duas coisas. Quantas repetições sobram?",
+   "macete": "Mínimo nos dois = soma dos grupos menos o total."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Considere verdadeiras as frases \"Todo vigia é servidor\" e \"Algum vigia é ciclista\". É correto concluir que:",
+   "alternativas": [
+    "todo servidor é vigia.",
+    "todo ciclista é servidor.",
+    "algum servidor é ciclista.",
+    "todo vigia é ciclista.",
+    "algum ciclista não é servidor."
+   ],
+   "correta": "C",
+   "base": "Diagramas lógicos",
+   "trecho": "Vigias ⊂ servidores; vigias ∩ ciclistas não é vazio; logo servidores ∩ ciclistas não é vazio",
+   "explicacao": "Siga a pessoa que a segunda frase garante: ela é vigia e ciclista. Como todo vigia é servidor, ela também é servidora. Logo, há pelo menos um servidor ciclista.",
+   "comentarios": [
+    "O círculo dos vigias está dentro do círculo dos servidores. Pode haver servidor que não é vigia.",
+    "Só se sabe de alguns ciclistas que são vigias. Outros ciclistas podem estar fora dos servidores.",
+    "O vigia que é ciclista também é servidor, porque todo vigia é servidor. Então ele está nos dois grupos.",
+    "A frase dada fala em algum, e não em todo. Pode haver vigia que não anda de bicicleta.",
+    "As frases não garantem isso. Pode ser que todos os ciclistas sejam servidores."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Acompanhe a pessoa que com certeza existe e veja em quantos círculos ela está.",
+   "macete": "Algum dentro de um círculo está também no círculo maior."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um servidor contou uma pilha de processos. Ao agrupá-los de 6 em 6, de 8 em 8 ou de 10 em 10, sempre sobraram 3. Se há mais de 3 processos, o menor número possível deles é:",
+   "alternativas": [
+    "120",
+    "243",
+    "123",
+    "483",
+    "27"
+   ],
+   "correta": "C",
+   "base": "MMC com resto",
+   "trecho": "6 = 2 × 3; 8 = 2³; 10 = 2 × 5; mmc = 2³ × 3 × 5 = 120; 120 + 3 = 123",
+   "explicacao": "Tirando os 3 que sobram, o que resta é múltiplo de 6, de 8 e de 10 ao mesmo tempo. O menor é o MMC, 120. Depois se devolvem os 3.",
+   "comentarios": [
+    "Esse é o MMC de 6, 8 e 10. Com 120 processos não sobraria nenhum, e o enunciado diz que sobram 3.",
+    "Esse número também deixa resto 3, mas é o seguinte, 240 + 3. O enunciado pede o menor.",
+    "O MMC de 6, 8 e 10 é 120. Somando a sobra de 3, chega-se a 123.",
+    "Vem do produto 6 × 8 × 10 = 480, mais 3. O produto é múltiplo comum, mas não o menor.",
+    "Dá resto 3 na divisão por 6 e por 8, mas na divisão por 10 sobram 7."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe a sobra e pense no que resta: ele cabe certinho em todos os grupos.",
+   "macete": "Mesmo resto em todas as divisões: MMC mais o resto."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O piso de uma sala retangular de 6,30 m por 4,50 m será coberto por placas quadradas iguais, inteiras e do maior tamanho possível. O número de placas necessárias é:",
+   "alternativas": [
+    "90",
+    "35",
+    "12",
+    "24",
+    "315"
+   ],
+   "correta": "B",
+   "base": "MDC",
+   "trecho": "mdc(630, 450) = 90; 630 ÷ 90 = 7; 450 ÷ 90 = 5; 7 × 5 = 35",
+   "explicacao": "Passe tudo para centímetros. O maior lado que divide 630 e 450 sem sobra é o MDC, 90 cm. Cabem 7 placas em um lado e 5 no outro, e a multiplicação dá o total.",
+   "comentarios": [
+    "Esse é o lado da placa, em centímetros: o MDC de 630 e 450. O enunciado pede a quantidade de placas.",
+    "O MDC de 630 e 450 é 90. São 7 placas em um lado e 5 no outro: 7 × 5 = 35.",
+    "É a soma 7 + 5. Para cobrir a área, as placas dos dois lados se multiplicam.",
+    "Esse é o contorno contado em placas, 2 × (7 + 5). O piso precisa ser coberto por dentro também.",
+    "Vem de placas de 30 cm de lado, 21 × 15. Elas cabem, mas não são as maiores possíveis."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque metros por centímetros e procure o maior número que divide as duas medidas.",
+   "macete": "Maior pedaço igual, sem sobra: MDC. Depois multiplique as quantidades dos dois lados."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O menor número natural que se deve somar a 2.347 para obter um múltiplo de 9 é:",
+   "alternativas": [
+    "7",
+    "1",
+    "4",
+    "2",
+    "8"
+   ],
+   "correta": "D",
+   "base": "Divisibilidade por 9",
+   "trecho": "2 + 3 + 4 + 7 = 16; 18 - 16 = 2; 2.349 = 9 × 261",
+   "explicacao": "Um número é múltiplo de 9 quando a soma dos algarismos é múltipla de 9. Em 2.347, a soma é 16. O próximo múltiplo de 9 é 18. O erro comum é marcar o resto da divisão.",
+   "comentarios": [
+    "Esse é o resto da divisão de 2.347 por 9. É o que se tira, e não o que se soma, para chegar a um múltiplo.",
+    "Somar 1 dá 2.348, cujos algarismos somam 17. Ainda não é múltiplo de 9.",
+    "Somar 4 dá 2.351, cujos algarismos somam 11. Não é múltiplo de 9.",
+    "A soma dos algarismos é 16. Faltam 2 para 18, e 2.349 é igual a 9 × 261.",
+    "Somar 8 dá 2.355, cujos algarismos somam 15. Esse número é múltiplo de 3, mas não de 9."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Some os algarismos e veja quanto falta para o próximo múltiplo de 9.",
+   "macete": "O resto se tira. O que falta para completar 9 se soma."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O número de quatro algarismos 5x3y, em que x é o algarismo das centenas e y o das unidades, é divisível por 9 e por 10 ao mesmo tempo. O valor de x + y é:",
+   "alternativas": [
+    "1",
+    "0",
+    "6",
+    "4",
+    "10"
+   ],
+   "correta": "A",
+   "base": "Divisibilidade por 9 e por 10",
+   "trecho": "y = 0; 5 + x + 3 + 0 = 9, logo x = 1; 5.130 ÷ 90 = 57",
+   "explicacao": "A divisibilidade por 10 resolve o último algarismo: zero. Depois, a soma dos algarismos precisa ser múltipla de 9. Como 5 + 3 já dão 8, falta 1. O número é 5.130.",
+   "comentarios": [
+    "Por 10, y é 0. Por 9, 5 + x + 3 precisa dar 9, então x é 1. A soma é 1 + 0.",
+    "Só y vale zero. Com x igual a zero, os algarismos somariam 8, que não é múltiplo de 9.",
+    "Seria o caso de y igual a 5. O número terminado em 5 é divisível por 5, mas não por 10.",
+    "Com x igual a 4 e y igual a 0, os algarismos somam 12. Isso serve para 3, mas não para 9.",
+    "A soma dos algarismos daria 18, mas com y igual a 0 o x teria de valer 10, que não é algarismo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Comece pela regra que olha só o último algarismo. Depois use a soma.",
+   "macete": "Por 10, termina em zero. Por 9, soma múltipla de 9. Comece pelo fim do número."
+  },
+  {
+   "id": "q10",
+   "enunciado": "O MDC de dois números naturais é 12 e o MMC deles é 180. Se um dos números é 36, o outro é:",
+   "alternativas": [
+    "15",
+    "5",
+    "48",
+    "24",
+    "60"
+   ],
+   "correta": "E",
+   "base": "Relação entre MDC e MMC",
+   "trecho": "12 × 180 = 2.160; 2.160 ÷ 36 = 60; mdc(36, 60) = 12 e mmc(36, 60) = 180",
+   "explicacao": "Para dois números naturais, MDC vezes MMC é igual ao produto dos números. Então basta dividir 2.160 por 36. Confira: 36 e 60 têm MDC 12 e MMC 180.",
+   "comentarios": [
+    "Vem de 180 ÷ 12. Essa divisão deixa de usar o número 36, que foi dado.",
+    "Vem de 180 ÷ 36. Falta multiplicar pelo MDC, que é 12.",
+    "Vem de 36 + 12. A relação entre MDC e MMC é de produto, e não de soma.",
+    "O MDC de 36 e 24 é mesmo 12, mas o MMC deles é 72, e não 180.",
+    "O produto dos dois números é igual ao MDC vezes o MMC: 2.160. Dividindo por 36, dá 60."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Existe uma igualdade entre o produto dos dois números e o produto de MDC e MMC.",
+   "macete": "MDC × MMC = produto dos dois números."
+  }
+ ]
+}

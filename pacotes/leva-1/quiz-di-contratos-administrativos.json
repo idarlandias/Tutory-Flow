@@ -1,0 +1,466 @@
+{
+ "chave": "quiz-di-contratos-administrativos",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Contratos administrativos (Lei 14.133/2021, arts. 89 a 163)",
+ "assunto": "Licitacoes e contratos administrativos",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 14.133/2021, Planalto, e manual de licitações do TCU",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Garantia e prazo",
+   "pontos": [
+    {
+     "texto": "A Administração decide se exige garantia, com previsão no edital. O contratado escolhe entre caução, seguro-garantia, fiança bancária e título de capitalização.",
+     "base": "Lei 14.133/2021, art. 96"
+    },
+    {
+     "texto": "Tetos da garantia: 5% em regra, 10% com justificativa e 30% em obra de grande vulto com cláusula de retomada.",
+     "base": "Lei 14.133/2021, arts. 98 e 99"
+    },
+    {
+     "texto": "Serviço ou fornecimento contínuo: até 5 anos no início e até 10 anos com as prorrogações.",
+     "base": "Lei 14.133/2021, arts. 106 e 107"
+    }
+   ]
+  },
+  {
+   "titulo": "Execução e extinção",
+   "pontos": [
+    {
+     "texto": "A execução é acompanhada por 1 ou mais fiscais. Terceiros podem ajudar, mas não substituem o fiscal nem apagam a responsabilidade dele.",
+     "base": "Lei 14.133/2021, art. 117"
+    },
+    {
+     "texto": "Só o contratado responde pelos encargos. A exceção é a dedicação exclusiva de mão de obra com falha na fiscalização: previdência, solidária; trabalho, subsidiária.",
+     "base": "Lei 14.133/2021, art. 121"
+    },
+    {
+     "texto": "O contratado tem direito à extinção se o pagamento atrasar mais de 2 meses, contados da nota fiscal, ou se a Administração suspender o contrato por mais de 3 meses.",
+     "base": "Lei 14.133/2021, art. 137, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Sanções",
+   "pontos": [
+    {
+     "texto": "Advertência só pune inexecução parcial. A multa cabe em qualquer infração, de 0,5% a 30%.",
+     "base": "Lei 14.133/2021, art. 156, §§ 2º e 3º"
+    },
+    {
+     "texto": "Impedimento e inidoneidade pedem comissão de 2 ou mais servidores estáveis e 15 dias úteis de defesa.",
+     "base": "Lei 14.133/2021, art. 158"
+    },
+    {
+     "texto": "Reabilitação: 1 ano no impedimento e 3 anos na inidoneidade, com dano reparado e multa paga.",
+     "base": "Lei 14.133/2021, art. 163"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quais são as modalidades de garantia do contrato?",
+   "verso": "Caução em dinheiro ou títulos da dívida pública, seguro-garantia, fiança bancária e título de capitalização.",
+   "base": "Lei 14.133/2021, art. 96, § 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "O pagamento antecipado é permitido?",
+   "verso": "Em regra, não. Só se trouxer sensível economia ou for condição indispensável, com justificativa e previsão no edital.",
+   "base": "Lei 14.133/2021, art. 145"
+  },
+  {
+   "id": "c03",
+   "frente": "Trocar a modalidade da garantia durante o contrato é alteração unilateral?",
+   "verso": "Não. Depende de acordo entre as partes, quando for conveniente a substituição.",
+   "base": "Lei 14.133/2021, art. 124, II, a"
+  },
+  {
+   "id": "c04",
+   "frente": "Até onde o contratado pode subcontratar?",
+   "verso": "Partes da obra, do serviço ou do fornecimento, até o limite autorizado pela Administração.",
+   "base": "Lei 14.133/2021, art. 122"
+  },
+  {
+   "id": "c05",
+   "frente": "Se só uma parte da conta é discutida, o que acontece com o resto?",
+   "verso": "A parcela incontroversa deve ser liberada no prazo previsto para o pagamento.",
+   "base": "Lei 14.133/2021, art. 143"
+  },
+  {
+   "id": "c06",
+   "frente": "De que formas o contrato pode ser extinto?",
+   "verso": "Por ato unilateral da Administração, por acordo ou por decisão arbitral ou judicial.",
+   "base": "Lei 14.133/2021, art. 138"
+  },
+  {
+   "id": "c07",
+   "frente": "O recebimento definitivo da obra encerra a responsabilidade da empresa?",
+   "verso": "Não. Continua a responsabilidade civil pela solidez e pela segurança da obra.",
+   "base": "Lei 14.133/2021, art. 140, § 2º"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual é o prazo para pedir reconsideração da inidoneidade?",
+   "verso": "15 dias úteis, contados da intimação.",
+   "base": "Lei 14.133/2021, art. 167"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O edital de um contrato de limpeza exige garantia. Vencedora, a empresa quer apresentar seguro-garantia. O fiscal insiste em caução em dinheiro, por achar mais simples. Pela Lei 14.133/2021, a escolha da modalidade de garantia cabe:",
+   "alternativas": [
+    "à Administração, que deve indicar a modalidade no edital.",
+    "ao fiscal do contrato, conforme o risco da execução.",
+    "ao contratado, entre as modalidades previstas na lei.",
+    "às duas partes, por acordo escrito antes da assinatura."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 96, § 1º",
+   "trecho": "Caberá ao contratado optar por uma das seguintes modalidades de garantia",
+   "explicacao": "São duas decisões de donos diferentes. Exigir garantia é decisão da autoridade, prevista no edital. Escolher entre caução, seguro-garantia, fiança bancária ou título de capitalização é do contratado.",
+   "comentarios": [
+    "A Administração decide se exige a garantia, com previsão no edital. A modalidade é escolha do contratado.",
+    "O fiscal acompanha a execução. A lei não lhe dá o poder de escolher a modalidade da garantia.",
+    "O art. 96, § 1º, diz que cabe ao contratado optar por uma das modalidades que a lei lista.",
+    "A lei não pede acordo para essa escolha inicial. Quem opta é uma das partes, o contratado."
+   ],
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Separe quem decide exigir a garantia de quem decide a forma dela.",
+   "macete": "A Administração exige, o contratado escolhe.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Para construir uma ponte, contratação de grande vulto, o edital exige seguro-garantia com cláusula de retomada, em que a seguradora assume a obra se a empresa falhar. Segundo a Lei 14.133/2021, essa garantia pode chegar a:",
+   "alternativas": [
+    "30% do valor inicial do contrato.",
+    "5% do valor inicial do contrato.",
+    "10% do valor inicial do contrato.",
+    "50% do valor inicial do contrato."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, art. 99",
+   "trecho": "em percentual equivalente a até 30% (trinta por cento) do valor inicial do contrato",
+   "explicacao": "A lei tem três tetos de garantia: o comum, o majorado com justificativa e o de grande vulto. O detalhe da cláusula de retomada mostra que o caso é o último.",
+   "comentarios": [
+    "O art. 99 permite até 30% do valor inicial em obras e serviços de engenharia de grande vulto, com cláusula de retomada.",
+    "Esse é o teto comum das obras, serviços e fornecimentos, no art. 98. O caso é de grande vulto, com regra própria.",
+    "Esse é o teto majorado do art. 98, que pede justificativa pela complexidade técnica e pelos riscos. Aqui vale o art. 99.",
+    "Esse percentual aparece no acréscimo em reforma de edifício ou equipamento, e não na garantia."
+   ],
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "A lei tem mais de um teto para a garantia. Veja que detalhes do caso definem o teto aplicável.",
+   "macete": "Garantia: 5 comum, 10 com justificativa, 30 em grande vulto.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um Município contratou serviço contínuo de vigilância por 5 anos. O edital prevê prorrogação, e a autoridade atestou que as condições e os preços seguem vantajosos. Conforme a Lei 14.133/2021, somadas as prorrogações, o contrato pode chegar a:",
+   "alternativas": [
+    "6 anos.",
+    "10 anos.",
+    "15 anos.",
+    "5 anos."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, arts. 106 e 107",
+   "trecho": "respeitada a vigência máxima decenal, desde que haja previsão em edital",
+   "explicacao": "O contrato contínuo começa com até 5 anos e pode ser prorrogado. Para isso, o edital precisa prever e a autoridade precisa atestar que continua vantajoso.",
+   "comentarios": [
+    "A lei atual não usa esse limite. O teto dos contratos contínuos é maior.",
+    "O art. 107 permite prorrogações sucessivas, respeitada a vigência máxima decenal.",
+    "A vigência máxima do art. 107 é decenal. Passar disso contraria a lei, mesmo com preço vantajoso.",
+    "Cinco anos é o prazo inicial máximo do art. 106. Com previsão em edital e vantagem atestada, cabe prorrogar."
+   ],
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Um número é o do prazo inicial, outro é o do total com prorrogações.",
+   "macete": "Contínuo: até 5 para começar, até 10 no total.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Raul Teles é fiscal de um contrato de sinalização. A Prefeitura contratou uma empresa de engenharia para lhe dar apoio técnico. Raul conclui que, com isso, deixou de responder pela fiscalização. Pela Lei 14.133/2021, a contratação da empresa é:",
+   "alternativas": [
+    "permitida, e transfere à empresa toda a responsabilidade do fiscal.",
+    "proibida, pois a fiscalização não admite a ajuda de terceiros.",
+    "permitida, e autoriza a empresa a exercer a função própria do fiscal.",
+    "permitida, mas não exime o fiscal, nos limites das informações que recebeu."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 117, caput e § 4º",
+   "trecho": "a contratação de terceiros não eximirá de responsabilidade o fiscal do contrato",
+   "explicacao": "O terceiro ajuda com informação, e a decisão continua com o fiscal, que é representante da Administração. A lei só limita a responsabilidade dele ao que foi informado.",
+   "comentarios": [
+    "A empresa responde pela veracidade e precisão das informações, mas isso não retira a responsabilidade do fiscal.",
+    "O caput do art. 117 permite expressamente contratar terceiros para assistir e subsidiar os fiscais.",
+    "A lei diz que o terceiro não pode exercer atribuição própria e exclusiva de fiscal de contrato.",
+    "O art. 117 permite terceiros para assistir e subsidiar o fiscal, e o § 4º, II, mantém a responsabilidade dele nesses limites."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "verbo",
+    "conceito",
+    null
+   ],
+   "dica": "Ajudar na tarefa é diferente de assumir a tarefa.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um Município tem contrato de fornecimento de uniformes, com valor inicial atualizado de R$ 200.000,00. Por necessidade nova, quer aumentar a compra sem depender da concordância da empresa. Pela Lei 14.133/2021, o contratado é obrigado a aceitar acréscimo de até:",
+   "alternativas": [
+    "R$ 100.000,00.",
+    "R$ 50.000,00.",
+    "R$ 20.000,00.",
+    "R$ 60.000,00."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, arts. 124, I, e 125",
+   "trecho": "acréscimos ou supressões de até 25% (vinte e cinco por cento) do valor inicial atualizado do contrato",
+   "explicacao": "Compra de uniforme não é reforma, então vale o limite geral. A conta é 200.000 vezes 0,25. A banca oferece valores que saem de outros percentuais da mesma lei.",
+   "comentarios": [
+    "Esse valor corresponde a 50%, percentual reservado ao acréscimo em reforma de edifício ou de equipamento.",
+    "O limite do art. 125 é de 25% do valor inicial atualizado, e 25% de 200 mil são 50 mil.",
+    "Esse valor corresponde a 10%, teto da garantia majorada. O limite de alteração unilateral é maior.",
+    "Esse valor corresponde a 30%, percentual que não limita acréscimos. Ele aparece no teto da multa, por exemplo."
+   ],
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Primeiro descubra se o caso é de reforma. Depois faça a conta sobre o valor inicial atualizado.",
+   "macete": "Regra 25 para mais ou para menos; reforma 50 só para mais.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma empresa entregou placas de trânsito e emitiu a nota fiscal, mas o Município não paga. Sem calamidade, guerra ou outra situação que justifique o atraso, a dona quer saber quando terá direito à extinção do contrato. Pela Lei 14.133/2021, isso ocorre com atraso superior a:",
+   "alternativas": [
+    "90 dias, contado da entrega das placas.",
+    "3 meses, contado da emissão da nota fiscal.",
+    "2 meses, contado da assinatura do contrato.",
+    "2 meses, contado da emissão da nota fiscal."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 137, § 2º, IV, e § 3º, I",
+   "trecho": "atraso superior a 2 (dois) meses, contado da emissão da nota fiscal",
+   "explicacao": "O contratado não precisa suportar atraso sem fim. A lei fixa o limite e o ponto de partida. Em calamidade, perturbação da ordem interna ou guerra, esse direito não é admitido, salvo exceções da lei.",
+   "comentarios": [
+    "A regra de 90 dias era a da lei antiga, de 1993. Hoje o prazo é menor e conta da emissão da nota fiscal.",
+    "Três meses é o prazo da suspensão do contrato por ordem da Administração. Para falta de pagamento, são 2.",
+    "O tempo está certo, mas a contagem começa na emissão da nota fiscal, e não na assinatura.",
+    "O art. 137, § 2º, IV, dá esse direito quando o atraso passa de 2 meses, contado da emissão da nota fiscal."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "São dois dados a conferir: o tempo e o marco em que a contagem começa.",
+   "macete": "Suspendeu, mais de 3 meses. Não pagou, mais de 2 meses da nota.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "O contrato de uma praça foi extinto por culpa exclusiva da Prefeitura, que não liberou o terreno. A empresa já havia feito parte do serviço e montado o canteiro. Além dos prejuízos comprovados, a Lei 14.133/2021 lhe dá direito a:",
+   "alternativas": [
+    "devolução da garantia, pagamento do que executou e custo da desmobilização.",
+    "devolução da garantia e pagamento do que executou, sem a desmobilização.",
+    "pagamento do que executou e custo da desmobilização, sem a garantia.",
+    "devolução da garantia, pagamento do que executou e o lucro do restante."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, art. 138, § 2º",
+   "trecho": "Quando a extinção decorrer de culpa exclusiva da Administração, o contratado será ressarcido pelos prejuízos",
+   "explicacao": "Se a culpa é só da Administração, a empresa sai sem prejuízo: recebe o que fez, pega a garantia de volta e não paga para desmontar a estrutura.",
+   "comentarios": [
+    "O art. 138, § 2º, lista essas três parcelas, além do ressarcimento dos prejuízos comprovados.",
+    "A lei também inclui o custo da desmobilização, ou seja, de desmontar o canteiro. A banca cortou a lista.",
+    "A garantia deve ser devolvida quando a culpa é exclusiva da Administração. Faltou esse item.",
+    "A lei não garante o lucro da parte não executada. O terceiro item da lista é o custo da desmobilização."
+   ],
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Imagine tudo o que a empresa gastou, entregou ou deixou retido até o dia da extinção.",
+   "macete": "Culpa da Administração: garantia, execução e desmobilização, mais prejuízo comprovado.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma empresa presta serviço contínuo de portaria, com dedicação exclusiva de mão de obra, e deixou de pagar salários e contribuições previdenciárias. Ficou comprovada falha na fiscalização do contrato. Pela Lei 14.133/2021, o Município responde:",
+   "alternativas": [
+    "subsidiariamente pelos previdenciários e solidariamente pelos trabalhistas.",
+    "solidariamente pelos encargos previdenciários e também pelos trabalhistas.",
+    "solidariamente pelos previdenciários e subsidiariamente pelos trabalhistas.",
+    "somente pelos encargos trabalhistas, e de forma subsidiária, em qualquer caso."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 121, § 2º",
+   "trecho": "a Administração responderá solidariamente pelos encargos previdenciários e subsidiariamente pelos encargos trabalhistas",
+   "explicacao": "A regra geral é que só o contratado responde pelos encargos. A exceção pede três coisas: serviço contínuo, dedicação exclusiva de mão de obra e falha na fiscalização.",
+   "comentarios": [
+    "As palavras estão invertidas. A solidariedade é dos encargos previdenciários.",
+    "Nos encargos trabalhistas a responsabilidade é subsidiária: primeiro se cobra da empresa.",
+    "É a regra do art. 121, § 2º, para esse tipo de serviço, quando se comprova falha na fiscalização.",
+    "Faltam os encargos previdenciários. Além disso, a lei exige falha comprovada na fiscalização."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "lista"
+   ],
+   "dica": "São duas dívidas e dois tipos de responsabilidade. Associe cada uma à sua.",
+   "macete": "Previdência, solidária. Trabalhista, subsidiária: primeiro se cobra da empresa.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma servidora do setor de contratos revisa um guia sobre as sanções da Lei 14.133/2021. Uma das frases do guia está em desacordo com a lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "A advertência cabe para qualquer infração, inclusive a fraude à licitação.",
+    "A multa fica entre 0,5% e 30% do valor do contrato licitado ou celebrado.",
+    "No processo de multa, o interessado tem 15 dias úteis para apresentar defesa.",
+    "Punir a empresa não exclui a obrigação de reparar integralmente o dano."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, arts. 156, §§ 2º, 3º e 9º, e 157",
+   "trecho": "exclusivamente pela infração administrativa prevista no inciso I do caput",
+   "explicacao": "A advertência é a sanção mais leve e tem uso único: inexecução parcial, quando não se justificar penalidade mais grave. A palavra qualquer pertence à multa.",
+   "comentarios": [
+    "O art. 156, § 2º, reserva a advertência exclusivamente à inexecução parcial do contrato, sem pena mais grave a aplicar.",
+    "São os limites do art. 156, § 3º. Ela pode punir qualquer infração prevista no art. 155.",
+    "O art. 157 garante essa defesa antes da punição, com prazo contado da data da intimação, quando a sanção é a multa.",
+    "É o art. 156, § 9º: a sanção não afasta, em hipótese alguma, a reparação integral do dano."
+   ],
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Relembre o alcance de cada sanção e quando a lei permite usá-la.",
+   "macete": "Advertência, só inexecução parcial. Multa, qualquer infração.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um Município vai abrir processo para declarar inidônea uma empresa que fraudou contrato. O secretário pergunta quem conduz a apuração e qual é o prazo de defesa. Segundo o art. 158 da Lei 14.133/2021, o processo será conduzido por comissão de:",
+   "alternativas": [
+    "3 ou mais servidores estáveis, com 15 dias úteis para a defesa.",
+    "2 ou mais servidores estáveis, com 5 dias úteis para a defesa.",
+    "2 ou mais servidores comissionados, com 15 dias úteis para a defesa.",
+    "2 ou mais servidores estáveis, com 15 dias úteis para a defesa."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 158, caput",
+   "trecho": "comissão composta de 2 (dois) ou mais servidores estáveis",
+   "explicacao": "Impedimento e inidoneidade são as sanções mais pesadas, por isso exigem processo com comissão. Onde não há servidores estatutários, a comissão é formada por empregados públicos do quadro permanente.",
+   "comentarios": [
+    "Três é o mínimo da comissão de contratação, no art. 8º. Para apurar essa sanção, bastam 2 estáveis.",
+    "A composição está certa, mas o prazo de defesa do art. 158 é de 15 dias úteis.",
+    "A lei pede servidores estáveis, que têm mais independência. Cargo em comissão é de livre exoneração.",
+    "O art. 158 exige comissão de 2 ou mais servidores estáveis e dá 15 dias úteis de defesa, contados da intimação."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "Confira três dados: quantos são, que vínculo têm e o prazo de defesa.",
+   "macete": "Sanção pesada: 2 estáveis e 15 dias úteis.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Uma construtora foi declarada inidônea e quer voltar a participar de licitações por meio da reabilitação. Já reparou o dano e pagou a multa. Pela Lei 14.133/2021, contado da aplicação da penalidade, o prazo mínimo para a reabilitação é de:",
+   "alternativas": [
+    "1 ano.",
+    "6 anos.",
+    "3 anos.",
+    "2 anos."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 163, III",
+   "trecho": "ou de 3 (três) anos da aplicação da penalidade, no caso de declaração de inidoneidade",
+   "explicacao": "A reabilitação soma exigências: reparar o dano, pagar a multa, esperar o prazo, cumprir as condições do ato punitivo e passar por análise jurídica. O prazo muda conforme a sanção.",
+   "comentarios": [
+    "Esse é o prazo mínimo para quem sofreu impedimento de licitar e contratar. A sanção do caso é mais grave.",
+    "Seis anos é a duração máxima da inidoneidade, e não o tempo mínimo para pedir reabilitação.",
+    "O art. 163, III, exige 3 anos da aplicação da penalidade no caso de declaração de inidoneidade.",
+    "Esse prazo era o da lei antiga, de 1993. O art. 163 trabalha com outros dois números."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Identifique qual sanção a empresa sofreu, porque cada uma tem o seu tempo.",
+   "macete": "Reabilitação: impedimento 1 ano, inidoneidade 3 anos.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em um treinamento da Prefeitura sobre a forma dos contratos na Lei 14.133/2021, a instrutora apresentou quatro frases, e uma delas contraria a lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "Contratos e aditivos podem ser celebrados na forma eletrônica.",
+    "O contrato verbal com a Administração é válido, qualquer que seja o valor.",
+    "Contrato sobre direito real de imóvel é feito por escritura pública.",
+    "Contratos e aditivos têm forma escrita e são juntados ao processo."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, arts. 91 e 95, § 2º",
+   "trecho": "É nulo e de nenhum efeito o contrato verbal com a Administração, salvo o de pequenas compras",
+   "explicacao": "A regra é o papel escrito, físico ou eletrônico. O acordo de boca só escapa da nulidade em pequenas compras ou serviços de pronto pagamento, até o valor fixado.",
+   "comentarios": [
+    "O art. 91, § 3º, admite a forma eletrônica para contratos e termos aditivos, conforme regulamento.",
+    "O art. 95, § 2º, diz que ele é nulo, salvo pequenas compras ou serviços de pronto pagamento, dentro do limite legal.",
+    "É o art. 91, § 2º: escritura pública lavrada em notas de tabelião, com o teor divulgado e arquivado.",
+    "É a regra geral do art. 91. O contrato fica no mesmo processo que deu origem à contratação."
+   ],
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Relembre a regra geral sobre a forma do contrato e as exceções que a lei aceita.",
+   "macete": "Contrato de boca é nulo, salvo compra pequena e pronto pagamento.",
+   "conferido": true
+  }
+ ]
+}

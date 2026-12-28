@@ -1,0 +1,429 @@
+{
+ "chave": "quiz-lo-porcentagem-e-regra-de-tres",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Porcentagem e regra de três, rodada 2",
+ "assunto": "Regra de tres simples e porcentagem",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Frações como Porcentagem, Parte 2",
+  "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/t2b4k2gc56ows.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Porcentagem",
+   "pontos": [
+    {
+     "texto": "Descontos seguidos: multiplique o que sobra e só no fim calcule o desconto total.",
+     "base": "Fatores sucessivos"
+    },
+    {
+     "texto": "Para anular um aumento, o desconto é menor que ele, porque a base ficou maior.",
+     "base": "Mudança de base"
+    },
+    {
+     "texto": "Porcentagem de porcentagem é multiplicação: 15% de 40% são 6%.",
+     "base": "Mudança de base"
+    },
+    {
+     "texto": "Ponto percentual é subtração de porcentagens. Aumento em por cento é divisão pelo valor antigo.",
+     "base": "Variação"
+    }
+   ]
+  },
+  {
+   "titulo": "Regra de três",
+   "pontos": [
+    {
+     "texto": "Trabalho em etapas: conte o serviço em diárias, desconte o que foi feito e divida pela equipe nova.",
+     "base": "Inversa"
+    },
+    {
+     "texto": "Antes da proporção, ponha tempo e comprimento na mesma unidade.",
+     "base": "Direta"
+    }
+   ]
+  },
+  {
+   "titulo": "Razão e escala",
+   "pontos": [
+    {
+     "texto": "Razão de a para b: o total tem a + b partes.",
+     "base": "Razão"
+    },
+    {
+     "texto": "Escala é desenho dividido por real, na mesma unidade.",
+     "base": "Escala"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Dois descontos seguidos de 10% dão quantos por cento no total?",
+   "verso": "19%, porque 0,90 × 0,90 = 0,81.",
+   "base": "Descontos sucessivos"
+  },
+  {
+   "id": "c02",
+   "frente": "Um índice foi de 40% para 50%. Quantos pontos percentuais e quantos por cento?",
+   "verso": "10 pontos percentuais e 25%.",
+   "base": "Variação"
+  },
+  {
+   "id": "c03",
+   "frente": "Subiu 100%. Que desconto faz voltar?",
+   "verso": "50%, porque o valor dobrou.",
+   "base": "Mudança de base"
+  },
+  {
+   "id": "c04",
+   "frente": "Na escala 1 : 500, quanto vale 1 cm no terreno?",
+   "verso": "500 cm, ou seja, 5 m.",
+   "base": "Escala"
+  },
+  {
+   "id": "c05",
+   "frente": "20% de 30% são quantos por cento do total?",
+   "verso": "6%.",
+   "base": "Porcentagem de porcentagem"
+  },
+  {
+   "id": "c06",
+   "frente": "Em razão de 2 para 7, quantas partes tem o total?",
+   "verso": "9 partes.",
+   "base": "Razão"
+  },
+  {
+   "id": "c07",
+   "frente": "Velocidade maior no mesmo trajeto: relação direta ou inversa com o tempo?",
+   "verso": "Inversa. Mais velocidade, menos tempo.",
+   "base": "Regra de três"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um equipamento de sinalização teve desconto de 30% e, sobre o novo preço, outro desconto de 10%. Os dois descontos seguidos equivalem a um desconto único de:",
+   "alternativas": [
+    "40%",
+    "33%",
+    "63%",
+    "37%",
+    "27%"
+   ],
+   "correta": "D",
+   "base": "Descontos sucessivos",
+   "trecho": "0,70 × 0,90 = 0,63; 1 - 0,63 = 0,37",
+   "explicacao": "Cada desconto vale sobre o preço daquele momento. Multiplique os fatores do que sobra e só no fim veja quanto falta para 100%. O total é sempre menor que a soma dos dois descontos.",
+   "comentarios": [
+    "Os 10% não incidem sobre o preço inicial, e sim sobre os 70% que sobraram. Por isso não se somam.",
+    "Aqui os 10% foram calculados sobre os 30% de desconto. Eles incidem sobre os 70% que restaram.",
+    "Esse é o percentual do preço que se paga, 0,70 × 0,90. O desconto é o que falta para 100%.",
+    "Paga-se 0,70 × 0,90 = 0,63 do preço. O desconto total é de 100% - 63% = 37%.",
+    "Vem de 0,30 × 0,90, que mistura o desconto com o que sobra. O certo é multiplicar o que sobra nas duas vezes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Acompanhe um preço de R$ 100,00 passando pelos dois descontos, um de cada vez.",
+   "macete": "Descontos seguidos: multiplique o que sobra. Nunca some os percentuais."
+  },
+  {
+   "id": "q02",
+   "enunciado": "A tarifa de um estacionamento público subiu 25%. Para que ela volte ao valor de antes, o novo valor deve ter um desconto de:",
+   "alternativas": [
+    "20%",
+    "25%",
+    "75%",
+    "15%",
+    "30%"
+   ],
+   "correta": "A",
+   "base": "Desconto que anula um aumento",
+   "trecho": "100 × 1,25 = 125; 25 ÷ 125 = 0,20 = 20%",
+   "explicacao": "O valor a retirar é o mesmo que foi somado, mas a base mudou: agora é a tarifa maior. Por isso o percentual da volta é menor que o da ida.",
+   "comentarios": [
+    "Uma tarifa de 100 foi a 125. Para voltar, é preciso tirar 25 de 125, que é um quinto.",
+    "Vinte e cinco por cento de 125 são 31,25, e a tarifa cairia abaixo do valor antigo.",
+    "Esse percentual é 100% - 25%. Tirar tudo isso derrubaria a tarifa muito abaixo do valor antigo.",
+    "Com 15% de desconto, 125 iria a 106,25. Ainda ficaria acima do valor antigo.",
+    "Com 30% de desconto, 125 iria a 87,50. Ficaria abaixo do valor antigo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Use uma tarifa de R$ 100,00 e repare sobre qual valor o desconto vai incidir.",
+   "macete": "A volta parte de um valor maior, então o percentual é menor que o da ida."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Dez agentes fariam o recadastramento de placas de uma cidade em 12 dias. Depois de 4 dias de trabalho, dois agentes saíram da equipe. No mesmo ritmo, o serviço todo levou:",
+   "alternativas": [
+    "10 dias",
+    "15 dias",
+    "14 dias",
+    "12 dias",
+    "16 dias"
+   ],
+   "correta": "C",
+   "base": "Regra de três inversa em duas etapas",
+   "trecho": "10 × 12 = 120; 120 - 10 × 4 = 80; 80 ÷ 8 = 10; 4 + 10 = 14",
+   "explicacao": "Conte o serviço em diárias de agente: 10 × 12 = 120. Nos 4 primeiros dias foram feitas 40. As 80 que sobram, divididas por 8 agentes, dão 10 dias. A pergunta é o tempo total.",
+   "comentarios": [
+    "Esse é o tempo dos 8 agentes para terminar o que faltava. Falta somar os 4 dias já trabalhados.",
+    "Esse seria o tempo com 8 agentes desde o começo: 120 ÷ 8. Nos primeiros 4 dias, eram 10.",
+    "Restavam 120 - 40 = 80 diárias. Com 8 agentes, são mais 10 dias. Com os 4 já feitos, dá 14.",
+    "Esse era o prazo com a equipe completa. Com menos gente, o serviço demora mais.",
+    "Aqui os 4 dias iniciais foram somados ao prazo original. Parte do serviço já estava pronta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Meça o serviço em diárias de agente e veja quantas ainda faltavam quando a equipe diminuiu.",
+   "macete": "Menos gente, mais dias. Desconte o que já foi feito e some os dias do começo."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em uma planta, uma rua de 84 m de comprimento aparece com 12 cm. A escala dessa planta é de:",
+   "alternativas": [
+    "1 : 7",
+    "1 : 70",
+    "1 : 1.008",
+    "1 : 7.000",
+    "1 : 700"
+   ],
+   "correta": "E",
+   "base": "Escala",
+   "trecho": "84 m = 8.400 cm; 8.400 ÷ 12 = 700",
+   "explicacao": "Escala é a razão entre a medida no desenho e a medida real, na mesma unidade. Por isso o primeiro passo é passar 84 m para centímetros. A isca mais comum é dividir direto, sem converter.",
+   "comentarios": [
+    "Foi dividido 84 por 12 com unidades diferentes. É preciso passar os metros para centímetros.",
+    "Falta um zero na conversão. Cada metro tem 100 centímetros, então 84 m são 8.400 cm.",
+    "Aqui as medidas foram multiplicadas, 84 × 12. A escala vem de uma divisão.",
+    "Há um zero a mais. Nessa escala, 12 cm representariam 840 m.",
+    "84 m são 8.400 cm. Dividindo por 12 cm, cada centímetro da planta vale 700 cm na rua."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "As duas medidas precisam estar na mesma unidade antes da divisão.",
+   "macete": "Escala: desenho sobre real, na mesma unidade. Um metro tem 100 cm."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma operação, 40% dos veículos fiscalizados eram motos, e 15% dessas motos estavam irregulares. As motos irregulares representam, do total de veículos fiscalizados:",
+   "alternativas": [
+    "55%",
+    "6%",
+    "25%",
+    "15%",
+    "60%"
+   ],
+   "correta": "B",
+   "base": "Porcentagem de porcentagem",
+   "trecho": "0,15 × 0,40 = 0,06 = 6%",
+   "explicacao": "A base muda de uma frase para a outra: 40% são do total, e 15% são das motos. Para voltar ao total, multiplique os dois. O teste com 100 veículos confirma: 40 motos e 6 irregulares.",
+   "comentarios": [
+    "As porcentagens foram somadas. A segunda incide só sobre as motos, e não sobre o total.",
+    "São 15% de 40%: 0,15 × 0,40 = 0,06. Em 100 veículos, há 40 motos e 6 irregulares.",
+    "É a diferença entre 40 e 15. Porcentagem de porcentagem se calcula com multiplicação.",
+    "Esse percentual vale dentro do grupo das motos. O enunciado pede a parte do total de veículos.",
+    "É a parte dos veículos que não são motos, 100% - 40%. Ela não mede as motos irregulares."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Imagine 100 veículos na operação e siga o texto, passo a passo.",
+   "macete": "Porcentagem de porcentagem: multiplique. O de vira vezes."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma cidade, o uso do cinto no banco de trás passou de 60% para 75% dos passageiros observados. Em relação ao índice anterior, houve aumento de:",
+   "alternativas": [
+    "15 pontos percentuais, o que corresponde a 25%.",
+    "15 pontos percentuais, o que corresponde a 15%.",
+    "25 pontos percentuais, o que corresponde a 15%.",
+    "15 pontos percentuais, o que corresponde a 20%.",
+    "25 pontos percentuais, o que corresponde a 25%."
+   ],
+   "correta": "A",
+   "base": "Ponto percentual e variação relativa",
+   "trecho": "75 - 60 = 15 pontos percentuais; 15 ÷ 60 = 0,25 = 25%",
+   "explicacao": "Ponto percentual é a subtração direta de duas porcentagens. Aumento em porcentagem compara essa diferença com o valor antigo. O mesmo fato dá 15 pontos percentuais e 25%.",
+   "comentarios": [
+    "A diferença é de 15 pontos percentuais. Em relação aos 60% de antes, 15 ÷ 60 = 25%.",
+    "Os 15 pontos estão certos, mas o aumento relativo se calcula sobre os 60% iniciais.",
+    "Os dois conceitos foram trocados. Pontos percentuais são a diferença direta entre 75 e 60.",
+    "Os 20% vêm de 15 ÷ 75. A base do aumento é o índice antigo, 60%, e não o novo.",
+    "O aumento relativo está certo, mas a diferença entre 75% e 60% é de 15 pontos percentuais."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O enunciado permite duas medidas do mesmo aumento. Uma é subtração; a outra é divisão pela base antiga.",
+   "macete": "Subtraiu as porcentagens: pontos percentuais. Dividiu pelo antigo: por cento."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma taxa municipal de R$ 250,00 foi paga com 15 dias de atraso. São cobrados 2% de multa, uma única vez, e juros simples de 0,1% por dia, ambos sobre o valor original. O total pago foi de:",
+   "alternativas": [
+    "R$ 255,00",
+    "R$ 253,75",
+    "R$ 292,50",
+    "R$ 258,75",
+    "R$ 255,25"
+   ],
+   "correta": "D",
+   "base": "Porcentagem com multa e juros simples",
+   "trecho": "250 × 0,02 = 5,00; 250 × 0,001 × 15 = 3,75; 250 + 5 + 3,75 = 258,75",
+   "explicacao": "Separe as duas cobranças. A multa entra uma vez. Os juros entram por dia, e um décimo por cento de 250 são R$ 0,25. Em 15 dias, R$ 3,75. Some tudo ao valor original.",
+   "comentarios": [
+    "Foi somada só a multa de 2%. Faltam os juros dos 15 dias de atraso.",
+    "Foram somados só os juros, de R$ 3,75. Falta a multa de R$ 5,00.",
+    "Os juros foram contados como 1% ao dia. O enunciado diz 0,1% ao dia.",
+    "A multa é de R$ 5,00, e os juros são de R$ 0,25 por dia, R$ 3,75 em 15 dias. O total é R$ 258,75.",
+    "Entraram a multa e os juros de um dia só. O atraso foi de 15 dias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Calcule a multa e os juros em separado. Cuidado com a vírgula do percentual diário.",
+   "macete": "Multa entra uma vez. Juros simples entram por dia, sempre sobre o valor original."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em uma blitz, a razão entre o número de orientações e o de autuações foi de 5 para 3. Ao todo, foram 240 registros desses dois tipos. A diferença entre orientações e autuações foi de:",
+   "alternativas": [
+    "150",
+    "90",
+    "60",
+    "30",
+    "120"
+   ],
+   "correta": "C",
+   "base": "Razão e partes",
+   "trecho": "5 + 3 = 8 partes; 240 ÷ 8 = 30; (5 - 3) × 30 = 60",
+   "explicacao": "Na razão de 5 para 3, o total tem 8 partes. Cada parte vale 30 registros. São 150 orientações e 90 autuações, com diferença de 60. Dá para ir direto: a diferença é de 2 partes.",
+   "comentarios": [
+    "Esse é o número de orientações, 5 × 30. O enunciado pede a diferença entre os dois tipos.",
+    "Esse é o número de autuações, 3 × 30. Falta comparar com as orientações.",
+    "São 8 partes de 30. A diferença entre 5 e 3 é de 2 partes, ou seja, 60.",
+    "Esse é o valor de uma parte, 240 ÷ 8. A diferença é de duas partes.",
+    "É a metade do total. A diferença entre os tipos é de 2 partes em 8, e não de 4 em 8."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Transforme a razão em partes iguais e descubra quanto vale cada uma.",
+   "macete": "Total dividido pela soma das partes. Diferença é a diferença das partes."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um radar registrou, em média, 18 veículos a cada 4 minutos. No mesmo ritmo, em 1 hora e 30 minutos, ele registraria:",
+   "alternativas": [
+    "585 veículos",
+    "405 veículos",
+    "360 veículos",
+    "270 veículos",
+    "1.620 veículos"
+   ],
+   "correta": "B",
+   "base": "Regra de três direta",
+   "trecho": "1 h 30 min = 90 min; 90 ÷ 4 = 22,5; 22,5 × 18 = 405",
+   "explicacao": "Mais tempo, mais veículos: a relação é direta. Antes da conta, passe o tempo para minutos. A isca é ler 1 hora e 30 minutos como 130 minutos.",
+   "comentarios": [
+    "Aqui 1 hora e 30 minutos virou 130 minutos. O certo é 60 + 30 = 90 minutos.",
+    "São 90 minutos, ou 22,5 intervalos de 4 minutos. Multiplicando por 18, dá 405.",
+    "Esse é o resultado para 80 minutos. Faltam 10 minutos de registro.",
+    "Esse é o resultado de 1 hora. Falta somar a meia hora restante.",
+    "Foi multiplicado 18 por 90, como se fossem 18 veículos por minuto. São 18 a cada 4 minutos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ponha os dois tempos na mesma unidade antes de montar a proporção.",
+   "macete": "Hora não é decimal: 1 hora e 30 minutos são 90 minutos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "O preço de uma caixa de coletes refletivos teve aumento de 10%. Depois, a prefeitura comprou a caixa com desconto de 20% sobre o novo preço e pagou R$ 528,00. O preço da caixa antes do aumento era de:",
+   "alternativas": [
+    "R$ 580,80",
+    "R$ 660,00",
+    "R$ 475,20",
+    "R$ 586,67",
+    "R$ 600,00"
+   ],
+   "correta": "E",
+   "base": "Valor inicial depois de aumento e desconto",
+   "trecho": "1,10 × 0,80 = 0,88; 528 ÷ 0,88 = 600",
+   "explicacao": "Para voltar ao começo, desfaça os fatores com divisão. O aumento e o desconto juntos valem 0,88. Confira na ida: 600 vai a 660 e, com 20% de desconto, a 528.",
+   "comentarios": [
+    "Foi aplicado um aumento de 10% sobre o valor final. Para voltar, é preciso dividir pelos dois fatores.",
+    "Esse é o preço depois do aumento e antes do desconto, 528 ÷ 0,80. Falta desfazer o aumento.",
+    "Foi tirado 10% do valor final. O caminho de volta começa pelo desconto, com divisão.",
+    "Aqui o aumento e o desconto foram juntados em 10% de desconto, 528 ÷ 0,90. As bases são diferentes.",
+    "O fator total é 1,10 × 0,80 = 0,88. Dividindo 528 por 0,88, o preço inicial era R$ 600,00."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O valor dado é o do fim da história. Pense em como desfazer cada multiplicação.",
+   "macete": "Para ir, multiplica. Para voltar, divide pelo mesmo fator."
+  }
+ ]
+}

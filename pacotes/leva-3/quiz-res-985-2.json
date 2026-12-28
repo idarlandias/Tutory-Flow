@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-res-985-2",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Manual de Fiscalização, rodada 2: preenchimento do auto",
+ "assunto": "Res. CONTRAN 985/2022 - Manual de Fiscalizacao (parte geral, sem fichas)",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Manual Brasileiro de Fiscalização de Trânsito, Resolução Contran 985/2022",
+  "url": "https://www.gov.br/transportes/pt-br/pt-br/assuntos/transito/conteudo-contran/resolucoes/mbvt20222.pdf/@@download/file/MBVT20222.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Preenchimento do auto",
+   "pontos": [
+    {
+     "texto": "Auto de papel não aceita rasura, emenda, corretivo nem outra adulteração.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "O campo Observações é facultativo, mas vira obrigatório quando a ficha exige a informação para caracterizar a infração.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "Estacionamento irregular sem remoção rende um auto só enquanto o veículo não for movimentado, seja qual for o tempo.",
+     "base": "Res. 985, Manual, item 7"
+    }
+   ]
+  },
+  {
+   "titulo": "Combinação de veículos",
+   "pontos": [
+    {
+     "texto": "Infração de circulação: de preferência, autua-se a unidade tratora. A tracionada só entra se a tratora não puder ser identificada.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "Defeito, placa ou licenciamento: autua-se cada unidade irregular.",
+     "base": "Res. 985, Manual, item 7"
+    }
+   ]
+  },
+  {
+   "titulo": "Quando autuar e quando não",
+   "pontos": [
+    {
+     "texto": "Flagrante é estar cometendo ou acabar de cometer a infração, com ou sem abordagem.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "Ficha com a indicação \"mediante abordagem\": sem abordar o condutor, não há como constatar a infração.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "Em sinistro, só com elementos de convicção suficientes. Presunção pessoal do agente não serve.",
+     "base": "Res. 985, Manual, item 7"
+    },
+    {
+     "texto": "Prazo de regularização vencido e veículo em circulação: auto e depósito.",
+     "base": "Res. 985, Manual, item 8.1; CTB, art. 270, § 7º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O auto de infração em papel pode ter corretivo?",
+   "verso": "Não. Também não pode ter rasura, emenda ou outra adulteração.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando o campo Observações é obrigatório?",
+   "verso": "Quando a ficha exige expressamente a informação para caracterizar a infração.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c03",
+   "frente": "Carro parado irregularmente o dia todo, sem sair do lugar: quantos autos?",
+   "verso": "Um só, independentemente do tempo.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c04",
+   "frente": "Combinação de veículos avança o sinal: qual unidade autuar?",
+   "verso": "De preferência, a unidade tratora.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c05",
+   "frente": "Semirreboque com lâmpada queimada: qual unidade autuar?",
+   "verso": "O próprio semirreboque, que é a unidade irregular.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c06",
+   "frente": "O que é flagrante para o Manual?",
+   "verso": "Estar cometendo a infração ou acabar de cometê-la, com ou sem abordagem.",
+   "base": "Res. 985, Manual, item 7"
+  },
+  {
+   "id": "c07",
+   "frente": "Por que a CNH em papel não pode ser plastificada?",
+   "verso": "Para que a autenticidade possa ser verificada.",
+   "base": "Res. 985, Manual, item 9"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Ao preencher um auto de infração de papel, o agente errou um dígito da placa, passou corretivo e escreveu o número certo por cima. Segundo o Manual Brasileiro de Fiscalização de Trânsito, essa correção é:",
+   "alternativas": [
+    "admitida, se o agente rubricar ao lado do dígito",
+    "admitida, se for explicada no campo Observações",
+    "vedada apenas no campo da tipificação da infração",
+    "vedada, pois o auto físico não admite corretivo",
+    "vedada apenas depois da assinatura do condutor"
+   ],
+   "correta": "D",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "não poderá conter rasuras, emendas, uso de corretivos, ou qualquer tipo de adulteração",
+   "explicacao": "O auto inicia o processo administrativo e precisa ser confiável do começo ao fim. Por isso, o de papel não aceita rasura, emenda ou corretivo. A banca inventa um jeito de regularizar a emenda, que o Manual não prevê.",
+   "comentarios": [
+    "A rubrica não salva a emenda. O auto físico não pode conter corretivo, com ou sem assinatura ao lado.",
+    "Esse campo serve para detalhar a conduta. Ele não autoriza correção feita por cima do que foi escrito.",
+    "A proibição vale para o auto inteiro, e não só para um campo. A placa também entra nela.",
+    "O Manual proíbe rasuras, emendas, corretivos e qualquer tipo de adulteração no auto preenchido em papel.",
+    "O Manual não liga a proibição ao momento da assinatura. O corretivo não cabe em nenhuma fase."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "Pense no auto como prova e lembre o que o Manual diz sobre alterações feitas no papel.",
+   "macete": "Auto de papel: sem rasura, sem emenda, sem corretivo."
+  },
+  {
+   "id": "q02",
+   "enunciado": "A ficha de uma infração exige, de forma expressa, que certa informação seja registrada para caracterizá-la. Conforme o Manual Brasileiro de Fiscalização de Trânsito, nesse caso o preenchimento do campo Observações é:",
+   "alternativas": [
+    "obrigatório, pois a ficha prevê a informação",
+    "facultativo, pois o campo nunca é exigido",
+    "facultativo, se houver abordagem do condutor",
+    "obrigatório, se o condutor recusar a assinatura",
+    "vedado, pois a tipificação já descreve o fato"
+   ],
+   "correta": "A",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "deverá ser preenchido, de forma obrigatória, nas infrações cuja ficha de fiscalização preveja de forma expressa",
+   "explicacao": "A regra é a facultatividade, e a exceção vem da ficha. O exemplo do Manual é o art. 169 do CTB, dirigir sem atenção ou cuidado, em que é preciso dizer o que o condutor fez. A banca cobra a exceção usando a regra como isca.",
+   "comentarios": [
+    "O campo costuma ser facultativo, mas vira obrigatório quando a ficha diz que o dado é necessário para caracterizar a infração.",
+    "Essa é a regra comum, que tem exceção. Quando a ficha pede a informação, o agente precisa registrá-la.",
+    "A abordagem não muda a exigência. O que torna o campo obrigatório é a previsão expressa da ficha.",
+    "A recusa de assinatura não é o critério do Manual. Ele olha para o que a ficha da infração pede.",
+    "O Manual admite e às vezes exige detalhar a conduta. O código da infração nem sempre basta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O campo tem uma regra geral e uma exceção. Veja quem, no enunciado, está pedindo a informação.",
+   "macete": "A ficha pediu, o campo Observações vira obrigatório."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um carro ficou estacionado irregularmente das 8h às 14h no mesmo lugar, sem ser movimentado, e não houve remoção. A equipe passou por ali três vezes. Segundo o Manual Brasileiro de Fiscalização de Trânsito, cabe lavrar:",
+   "alternativas": [
+    "três autos, um para cada passagem da equipe",
+    "um só auto, pois o veículo não foi movimentado",
+    "seis autos, um para cada hora de permanência",
+    "dois autos, um da manhã e outro da tarde",
+    "nenhum auto, por não ter havido a remoção"
+   ],
+   "correta": "B",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "Será lavrado somente um AIT quando o veículo estiver estacionado irregularmente",
+   "explicacao": "Para o Manual, o tempo parado não multiplica a infração de estacionamento. Só haveria novo auto se o veículo fosse movimentado e voltasse a estacionar de forma irregular. A banca usa o tempo e o número de rondas para sugerir vários autos.",
+   "comentarios": [
+    "O número de vezes que o agente passa não cria novas infrações. O que importa é o veículo não ter saído.",
+    "Enquanto o carro permanece no lugar, a infração de estacionamento é uma só, seja qual for o tempo.",
+    "O Manual não conta por hora. O auto é único, independentemente do tempo de permanência.",
+    "A mudança de turno não divide a conduta. O carro ficou parado no mesmo lugar, na mesma situação.",
+    "A remoção é medida administrativa. A falta dela não impede autuar o estacionamento irregular."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Procure no caso o fato que encerraria uma infração e começaria outra. Ele aconteceu?",
+   "macete": "Carro que não saiu do lugar: um auto só, por mais que demore."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um caminhão-trator puxando um semirreboque avança o sinal vermelho. As placas das duas unidades estão visíveis. De acordo com o Manual Brasileiro de Fiscalização de Trânsito, a autuação deve ser feita, de preferência:",
+   "alternativas": [
+    "na unidade tracionada",
+    "nas duas unidades",
+    "na unidade mais pesada",
+    "na unidade mais antiga",
+    "na unidade tratora"
+   ],
+   "correta": "E",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "preferencialmente, deverá ser autuada a unidade tratora",
+   "explicacao": "Nas infrações de circulação de uma combinação, a preferência é pela unidade tratora. Se ela não puder ser identificada, autua-se a tracionada e se registra no campo Observações que era uma combinação. A banca inverte essa ordem.",
+   "comentarios": [
+    "Só se autua a tracionada quando não é possível identificar a tratora, o que não ocorre no caso.",
+    "O avanço de sinal é uma infração só. O Manual não manda duplicar o auto nas infrações de circulação.",
+    "O peso das unidades não é critério. O Manual olha para a função de cada uma na combinação.",
+    "O ano do veículo não tem relação com a escolha. Vale a unidade que traciona a outra.",
+    "A infração é de circulação, e quem comanda o movimento é a unidade que puxa. O Manual dá preferência a ela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Veja se a infração é de circulação ou do estado do veículo. O Manual trata cada caso de um jeito.",
+   "macete": "Infração de circulação: autue quem puxa."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma combinação de veículos, o caminhão-trator está em ordem, mas o semirreboque tem lâmpadas queimadas. Segundo o Manual Brasileiro de Fiscalização de Trânsito, o auto deve ser lavrado:",
+   "alternativas": [
+    "no caminhão-trator, que traciona a outra unidade",
+    "nas duas unidades, que formam um só conjunto",
+    "no semirreboque, que é a unidade irregular",
+    "no caminhão-trator, com registro no campo Observações",
+    "no semirreboque, só se ele estiver desatrelado"
+   ],
+   "correta": "C",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "a autuação deverá ser feita em cada unidade irregular",
+   "explicacao": "O Manual separa duas situações. Se a infração é de circulação, prefere-se a unidade tratora. Se é de condição do veículo, como licenciamento, placa ou lâmpada, autua-se cada unidade irregular. A banca aplica a regra de uma na outra.",
+   "comentarios": [
+    "A preferência pela tratora vale para infração de circulação. Defeito de uma unidade é autuado nela mesma.",
+    "O caminhão-trator está em ordem. A autuação é por unidade irregular, e só uma delas está assim.",
+    "Quando o problema é a condição da unidade, a autuação recai sobre aquela que está irregular.",
+    "O registro não transfere o defeito de uma unidade para a outra. Autua-se a que tem a irregularidade.",
+    "A condição de estar desatrelado aparece na regra de estacionamento. Aqui, a falha é da própria unidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Decida primeiro se a infração vem do modo de circular ou do estado de uma das unidades.",
+   "macete": "Defeito na unidade: autue a unidade que tem o defeito."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Chamado depois de um sinistro sem testemunhas, o agente não encontrou prova da causa, mas achou que um dos condutores devia estar em alta velocidade. Conforme o Manual Brasileiro de Fiscalização de Trânsito, ele:",
+   "alternativas": [
+    "não deve autuar, pois é proibido lavrar auto em sinistro",
+    "não deve autuar, pois só tem uma presunção pessoal",
+    "deve autuar, pois a experiência do agente é suficiente",
+    "deve autuar, se o outro condutor confirmar a suspeita",
+    "deve autuar os dois, até que a perícia aponte a causa"
+   ],
+   "correta": "B",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "mera presunção subjetiva do agente",
+   "explicacao": "O agente pode autuar em sinistro, desde que haja elementos de convicção, como condutor sem habilitação ou veículo não licenciado. O que ele não pode é transformar suspeita em infração. A banca oferece os dois exageros: autuar sempre ou nunca.",
+   "comentarios": [
+    "O Manual permite autuar em sinistro quando há elementos suficientes. Falta prova, e não permissão.",
+    "Em sinistro, o auto exige elementos de convicção suficientes. A impressão do agente não comprova a infração.",
+    "O Manual afasta a mera presunção subjetiva. A experiência não substitui a materialidade da infração.",
+    "A opinião do outro envolvido não cria a prova. É vedado autuar por solicitação de terceiros.",
+    "Autuar para depois investigar inverte a ordem. O auto registra infração já constatada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre o que o Manual exige para autuar em sinistro e confira se o caso traz isso.",
+   "macete": "Sinistro: com elementos, autua. Só com palpite, não."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um veículo foi liberado com prazo para corrigir uma irregularidade. Vencido o prazo sem regularização, ele foi flagrado em circulação. Segundo o Manual Brasileiro de Fiscalização de Trânsito e o art. 270, § 7º, do CTB, o veículo deve ser:",
+   "alternativas": [
+    "autuado pela irregularidade e liberado com novo prazo",
+    "recolhido ao depósito, mas sem nova autuação",
+    "retido no local até a correção da irregularidade",
+    "apreendido por decisão judicial, a pedido do agente",
+    "autuado pela irregularidade e recolhido ao depósito"
+   ],
+   "correta": "E",
+   "base": "Res. 985, Manual, item 8.1; CTB, art. 270, § 7º",
+   "trecho": "deverá ser autuado pela respectiva irregularidade e recolhido ao depósito",
+   "explicacao": "A liberação com prazo é um voto de confiança. Se o veículo volta a circular sem regularizar depois do prazo, é autuado e vai ao depósito, com a restrição registrada no Renavam. A banca sugere um segundo prazo, que não existe.",
+   "comentarios": [
+    "O prazo já foi dado e não foi cumprido. Nessa hora, a norma prevê o depósito, e não outra oportunidade.",
+    "O Manual manda fazer as duas coisas: autuar pela irregularidade que persiste e recolher o veículo.",
+    "A retenção no local já passou. O descumprimento do prazo leva ao recolhimento ao depósito.",
+    "O recolhimento é medida administrativa prevista no CTB. Não depende de ordem do juiz.",
+    "Quem não cumpre a obrigação assumida perde a chance de seguir circulando, e o veículo vai para o depósito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "Lembre as consequências que o CTB liga ao prazo de regularização não cumprido.",
+   "macete": "Prazo vencido e ainda irregular na rua: auto e depósito."
+  },
+  {
+   "id": "q08",
+   "enunciado": "A ficha de uma infração traz a indicação \"mediante abordagem\". O agente viu o veículo passar, mas não conseguiu abordar o condutor. Conforme o Manual Brasileiro de Fiscalização de Trânsito, essa infração:",
+   "alternativas": [
+    "não pode ser constatada, pois a abordagem é condição",
+    "pode ser autuada, com a justificativa no auto",
+    "pode ser autuada, sem precisar de justificativa",
+    "pode ser autuada, se a placa tiver sido anotada",
+    "não pode ser autuada, salvo se outro agente confirmar"
+   ],
+   "correta": "A",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "significa que a infração só pode ser constatada se houver a abordagem do condutor",
+   "explicacao": "As fichas usam três indicações: possível sem abordagem, mediante abordagem e vide procedimentos. Na segunda, a abordagem é condição para constatar a infração. A banca aplica a ela a regra da primeira.",
+   "comentarios": [
+    "A indicação da ficha significa que só com o condutor abordado a infração pode ser verificada.",
+    "Justificar não supre a falta. Nessa categoria, sem abordagem não há como constatar a infração.",
+    "Essa é a regra das fichas marcadas como \"possível sem abordagem\". A do caso é a categoria oposta.",
+    "A placa identifica o veículo, mas não comprova uma infração que depende de abordar o condutor.",
+    "O Manual não prevê essa saída para a categoria. A constatação exige abordar o condutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "As fichas têm três categorias. Lembre o que cada uma exige do agente.",
+   "macete": "Mediante abordagem: sem parar o condutor, sem auto."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um agente viu um motorista concluir uma conversão proibida e começou a lavrar o auto logo em seguida, sem abordá-lo. Para o Manual Brasileiro de Fiscalização de Trânsito, a situação do motorista é de flagrante porque:",
+   "alternativas": [
+    "ele será abordado depois, ainda que em outro local",
+    "ele poderá ser identificado, ainda que por terceiros",
+    "a infração é grave, ainda que já esteja concluída",
+    "ele acabou de cometer a infração, ainda que sem abordagem",
+    "a via era sinalizada, ainda que sem fiscalização visível"
+   ],
+   "correta": "D",
+   "base": "Res. 985, Manual, item 7",
+   "trecho": "considera-se em flagrante quem está cometendo a infração de trânsito ou acaba de cometê-la, com ou sem abordagem",
+   "explicacao": "Flagrante, para o Manual, tem dois momentos: durante a infração ou logo depois dela. Parar o condutor não faz parte do conceito. A banca costuma acrescentar a palavra \"abordagem\" como se fosse requisito.",
+   "comentarios": [
+    "O flagrante não depende de abordagem futura. Ele vem do momento em que o agente constata a conduta.",
+    "A identificação posterior não define o flagrante. Conta o agente ter visto a infração acontecer.",
+    "A natureza da infração não interfere. O conceito vale para qualquer infração constatada na hora.",
+    "O flagrante alcança quem está cometendo e quem acaba de cometer a infração, com ou sem abordagem.",
+    "A sinalização é exigida para a infração existir, mas não é ela que define o flagrante."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre a definição de flagrante que o Manual traz e o que ela não exige.",
+   "macete": "Flagrante: está cometendo ou acabou de cometer, com ou sem abordagem."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Para proteger a CNH de papel, Osvaldo mandou plastificar o documento e o apresentou ao agente. Segundo o Manual Brasileiro de Fiscalização de Trânsito, o documento de habilitação:",
+   "alternativas": [
+    "pode estar plastificado, se os dados estiverem legíveis",
+    "pode estar plastificado, se estiver dentro da validade",
+    "não pode estar plastificado, para permitir a verificação",
+    "não pode estar plastificado, salvo se for a Permissão",
+    "não pode ser apresentado em papel, só em meio digital"
+   ],
+   "correta": "C",
+   "base": "Res. 985, Manual, item 9",
+   "trecho": "O documento de habilitação não pode estar plastificado para que sua autenticidade possa ser verificada",
+   "explicacao": "O documento físico deve ser o original e permitir a checagem de autenticidade. O plástico atrapalha essa checagem. A banca oferece condições que parecem sensatas, como legibilidade e validade, mas elas não afastam a proibição.",
+   "comentarios": [
+    "Ler os dados não basta. O agente precisa conseguir verificar se o documento é autêntico.",
+    "A validade é outra exigência. Um documento válido também não pode estar plastificado.",
+    "O plástico impede conferir os elementos de segurança do papel, e por isso o Manual não aceita a prática.",
+    "O Manual fala em documento de habilitação de modo geral, sem abrir exceção para a Permissão.",
+    "O documento em papel continua aceito. A proibição é de cobrir o original com plástico."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Lembre o que o Manual pede do documento de papel na hora da conferência na rua.",
+   "macete": "Plastificou, atrapalhou a conferência: o Manual não aceita."
+  }
+ ]
+}

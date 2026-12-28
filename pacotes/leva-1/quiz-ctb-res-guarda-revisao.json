@@ -1,0 +1,437 @@
+{
+ "chave": "quiz-ctb-res-guarda-revisao",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Revisão das resoluções: a que resolução pertence?",
+ "assunto": "Res. CONTRAN 985/2022 - Manual de Fiscalizacao (parte geral, sem fichas)",
+ "tambem": [
+  "Res. CONTRAN 798/2020 - Fiscalizacao de velocidade",
+  "Res. CONTRAN 1031/2026 - Alcoolemia e substancias psicoativas",
+  "Res. CONTRAN 940/2022 - Capacete de seguranca",
+  "Res. CONTRAN 969/2022 - Placas de identificacao de veiculos"
+ ],
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Lista oficial das resoluções do Contran, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-Senatran/resolucoes-contran",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Condutor e condução",
+   "pontos": [
+    {
+     "texto": "798/2020: fiscalização de velocidade. 1.031/2026: álcool e outras substâncias, no lugar da 432/2013, que foi revogada.",
+     "base": "Res. 798, art. 1º; Res. 1.031, arts. 1º e 15"
+    },
+    {
+     "texto": "940/2022: capacete. 819/2021: transporte de crianças. 1.020/2025: aprendizagem, exames e habilitação.",
+     "base": "Ementas das resoluções"
+    },
+    {
+     "texto": "985/2022: aprova o Manual Brasileiro de Fiscalização de Trânsito.",
+     "base": "Res. 985, art. 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "O veículo e seus documentos",
+   "pontos": [
+    {
+     "texto": "911/2022: veículo novo antes do registro. 916/2022: modificações no veículo.",
+     "base": "Ementas das resoluções"
+    },
+    {
+     "texto": "968 e 969, ambas de 2022, são as mais trocadas: 968 é o número do veículo, como o VIN, e 969 é a placa.",
+     "base": "Res. 968, art. 1º; Res. 969, art. 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Equipamento, carga e via",
+   "pontos": [
+    {
+     "texto": "993/2023: equipamentos obrigatórios. 996/2023: ciclomotor, bicicleta elétrica e autopropelido. As duas são de 2023 e a banca inverte os números.",
+     "base": "Res. 993 e 996, art. 1º"
+    },
+    {
+     "texto": "955/2022: carga e bicicleta do lado de fora. 960/2022: vidros e películas. 965/2022: áreas de segurança e estacionamento.",
+     "base": "Ementas das resoluções"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual resolução trata das placas e qual trata do VIN?",
+   "verso": "A 969/2022 trata das placas (PIV). A 968/2022 trata da identificação do veículo, como o VIN.",
+   "base": "Res. 968 e 969, art. 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual resolução trata dos equipamentos obrigatórios?",
+   "verso": "A Resolução 993/2023.",
+   "base": "Res. 993, art. 1º"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual resolução trata de ciclomotor, bicicleta elétrica e autopropelido?",
+   "verso": "A Resolução 996/2023.",
+   "base": "Res. 996, art. 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual resolução trata do capacete?",
+   "verso": "A Resolução 940/2022.",
+   "base": "Res. 940, art. 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual resolução trata das áreas de estacionamento específico?",
+   "verso": "A Resolução 965/2022, alterada pela 1.012/2024.",
+   "base": "Res. 965, art. 1º"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual resolução trata do consumo de álcool e de outra substância?",
+   "verso": "A Resolução 1.031/2026, que revogou a 432/2013.",
+   "base": "Res. 1.031, arts. 1º e 15"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual resolução trata das modificações em veículos?",
+   "verso": "A Resolução 916/2022.",
+   "base": "Res. 916, art. 1º"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual resolução trata de carga ou bicicleta nas partes externas?",
+   "verso": "A Resolução 955/2022.",
+   "base": "Res. 955, art. 1º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um agente recém-nomeado quer estudar as regras sobre abordagem, lavratura do auto e medidas administrativas reunidas no Manual Brasileiro de Fiscalização de Trânsito. O Manual foi aprovado pela Resolução Contran:",
+   "alternativas": [
+    "965/2022.",
+    "985/2022.",
+    "993/2023.",
+    "968/2022.",
+    "916/2022."
+   ],
+   "correta": "B",
+   "base": "Res. 985, art. 1º",
+   "trecho": "Manual Brasileiro de Fiscalização de Trânsito (MBFT)",
+   "explicacao": "O Manual é o anexo da Resolução 985/2022. Os outros números são de normas do mesmo edital, com assuntos bem diferentes.",
+   "comentarios": [
+    "Esta norma define as áreas de segurança e os estacionamentos específicos de veículos.",
+    "Esta é a resolução que aprova o Manual Brasileiro de Fiscalização de Trânsito, em anexo.",
+    "Esta norma estabelece os equipamentos obrigatórios da frota em circulação.",
+    "Esta norma trata do critério de identificação dos veículos, como o número do chassi.",
+    "Esta norma trata das modificações permitidas em veículos e do código de marca, modelo e versão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Associe cada número ao assunto que você já estudou e veja qual deles fala do trabalho do agente na rua.",
+   "macete": "985 é o Manual do agente."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Sônia comprou um carro zero na capital e vai dirigi-lo, ainda sem placa e com o DANFe em mãos, até o Município onde será registrado. A norma do Contran que permite esse trânsito e fixa, em regra, o prazo de 15 dias consecutivos é a Resolução:",
+   "alternativas": [
+    "969/2022.",
+    "968/2022.",
+    "916/2022.",
+    "911/2022.",
+    "1.020/2025."
+   ],
+   "correta": "D",
+   "base": "Res. 911, art. 4º, § 1º",
+   "trecho": "podendo transitar por 15 (quinze) dias consecutivos",
+   "explicacao": "O veículo novo antes do registro é assunto da Resolução 911/2022. A isca é a 969/2022, que trata das placas, porque o carro ainda está sem placa.",
+   "comentarios": [
+    "Ela trata do sistema de placas. O trânsito antes do registro, ainda sem placa, está em outra resolução.",
+    "Ela trata da identificação do veículo, como o VIN no chassi e o VIS nos vidros.",
+    "Ela trata das modificações em veículos já registrados, e não do carro novo a caminho do registro.",
+    "Ela trata do trânsito de veículos novos antes do registro e do licenciamento, com prazo geral de 15 dias.",
+    "Ela trata da formação e da habilitação dos condutores, e não do documento do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Pense no momento em que o carro está: já saiu da loja, mas ainda não passou pelo Detran.",
+   "macete": "911: carro novo antes do registro, em regra 15 dias. 969: placas."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em 28 de dezembro de 2026, um agente vai usar o etilômetro em uma blitz. A resolução do Contran em vigor sobre a fiscalização do consumo de álcool e de outra substância psicoativa é a:",
+   "alternativas": [
+    "1.031/2026, que revogou a 432/2013.",
+    "432/2013, alterada pela 1.031/2026.",
+    "798/2020, que revogou a 432/2013.",
+    "985/2022, que revogou a 432/2013.",
+    "1.020/2025, que revogou a 432/2013."
+   ],
+   "correta": "A",
+   "base": "Res. 1.031, arts. 1º e 15",
+   "trecho": "Fica revogada a Resolução Contran nº 432, de 23 de janeiro de 2013.",
+   "explicacao": "A Resolução 1.031/2026 é a norma atual e revogou a 432/2013. Muito material antigo ainda cita a 432, e é nisso que a banca aposta.",
+   "comentarios": [
+    "É a norma em vigor sobre o tema, e o seu art. 15 revoga expressamente a Resolução 432/2013.",
+    "A 432 não foi alterada, e sim revogada. A norma que vale hoje é a de 2026.",
+    "A 798 trata da fiscalização de velocidade. Quem revogou a 432 foi a Resolução 1.031.",
+    "A 985 aprova o Manual de Fiscalização. Quem revogou a 432 foi a Resolução 1.031.",
+    "A 1.020 trata da habilitação de condutores. Quem revogou a 432 foi a Resolução 1.031."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Confira se a norma antiga foi só alterada ou se saiu de vez do sistema.",
+   "macete": "Álcool: sai a 432, entra a 1.031."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Assinale a alternativa em que o número da resolução do Contran corresponde corretamente ao assunto:",
+   "alternativas": [
+    "969/2022: transporte de cargas no teto do veículo.",
+    "965/2022: equipamentos obrigatórios da frota.",
+    "993/2023: ciclomotores e bicicletas elétricas.",
+    "955/2022: vidros e películas dos veículos.",
+    "968/2022: critério de identificação de veículos."
+   ],
+   "correta": "E",
+   "base": "Res. 968, art. 1º",
+   "trecho": "estabelece o critério de identificação de veículos",
+   "explicacao": "A 968/2022 é a da identificação do veículo, com o VIN. As outras opções trocam assuntos entre normas de números próximos, que é o modo mais comum de cobrar esse conteúdo.",
+   "comentarios": [
+    "A carga nas partes externas está na Resolução 955/2022. A 969 trata do sistema de placas.",
+    "Os equipamentos estão na Resolução 993/2023. A 965 trata de áreas de segurança e de estacionamento.",
+    "Esses veículos estão na Resolução 996/2023. A 993 trata dos equipamentos obrigatórios.",
+    "Vidros e películas estão na Resolução 960/2022. A 955 trata de carga e bicicleta do lado de fora.",
+    "Ela regula o VIN, o VIS nos vidros e a regravação do número do chassi."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Cada item casa um número com um assunto. Teste um por um, começando pelos que você tem certeza.",
+   "macete": "968 é o chassi, 969 é a placa."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Sobre o conteúdo das resoluções do Contran, analise as afirmativas:\nI. A Resolução 955/2022 trata do transporte de cargas ou bicicletas nas partes externas de veículos.\nII. A Resolução 916/2022 trata das modificações permitidas em veículos.\nIII. A Resolução 940/2022 trata do transporte de crianças em dispositivo de retenção.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "correta": "C",
+   "base": "Res. 955, 916 e 940, art. 1º",
+   "trecho": "Disciplina o uso de capacete para condutor e passageiro de motocicletas, motonetas, ciclomotores",
+   "explicacao": "As duas primeiras descrevem bem as normas. A terceira troca a 940/2022, do capacete, pela 819/2021, que é a do transporte de crianças.",
+   "comentarios": [
+    "A afirmativa III está errada, pois a 940 trata do capacete, e a II, que ficou de fora, está certa.",
+    "A afirmativa III está errada, pois criança é assunto da 819, e a I, que ficou de fora, está certa.",
+    "A 955 é da carga externa e a 916 é das modificações. A 940 é do capacete, o que derruba a afirmativa III.",
+    "A afirmativa I está certa, mas a II também está, porque a 916 trata das modificações em veículos.",
+    "A afirmativa III não se sustenta. O transporte de crianças está na Resolução 819/2021."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "Julgue cada afirmativa sozinha e diga em voz alta o assunto de cada número antes de olhar as combinações.",
+   "macete": "940: capacete na cabeça. 819: criança no banco de trás."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma fiscalização, o agente mede a transmitância luminosa do para-brisa de um automóvel. A norma do Contran aplicável e o percentual mínimo exigido para esse vidro são, respectivamente:",
+   "alternativas": [
+    "Resolução 960/2022 e 28%.",
+    "Resolução 960/2022 e 70%.",
+    "Resolução 940/2022 e 70%.",
+    "Resolução 993/2023 e 28%.",
+    "Resolução 916/2022 e 50%."
+   ],
+   "correta": "B",
+   "base": "Res. 960, art. 4º, I",
+   "trecho": "não poderá ser inferior a 70% para os vidros dos para-brisas e das demais áreas envidraçadas",
+   "explicacao": "Vidros e películas estão na Resolução 960/2022, e o mínimo do para-brisa é de 70%. O número 28% vem de redação antiga e nunca foi do para-brisa.",
+   "comentarios": [
+    "A norma está certa, mas o para-brisa exige 70%. Os 28% são da redação antiga, para outros vidros.",
+    "A 960 trata dos vidros, e o art. 4º, I, fixa o mínimo de 70% para o para-brisa.",
+    "O percentual está certo, mas a 940 é a resolução do capacete, e não a dos vidros.",
+    "A 993 trata dos equipamentos obrigatórios, e o mínimo do para-brisa é de 70%.",
+    "A 916 trata de modificações. Os 50% dela se referem à área pintada que muda a cor do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "São duas respostas em uma: o número da norma dos vidros e o mínimo do vidro da frente.",
+   "macete": "960 é vidro. Para-brisa, no mínimo 70%."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Para aplicar a penalidade por excesso, subtrai-se da velocidade medida o erro máximo admitido, e o resultado é a velocidade considerada. Essa regra está na Resolução Contran:",
+   "alternativas": [
+    "985/2022.",
+    "965/2022.",
+    "1.031/2026.",
+    "798/2020.",
+    "819/2021."
+   ],
+   "correta": "D",
+   "base": "Res. 798, art. 8º",
+   "trecho": "a velocidade considerada para aplicação da penalidade é o resultado da subtração",
+   "explicacao": "Velocidade medida, erro máximo e velocidade considerada são da Resolução 798/2020. A 1.031/2026 também usa desconto, mas na medição do etilômetro.",
+   "comentarios": [
+    "Ela aprova o Manual de Fiscalização. O cálculo da velocidade considerada está em norma própria.",
+    "Ela define áreas de segurança e de estacionamento, sem tratar de medição de velocidade.",
+    "Ela também usa erro máximo admissível, mas para o etilômetro, na fiscalização do consumo de álcool.",
+    "Ela traz os requisitos técnicos mínimos para a fiscalização da velocidade, inclusive o desconto do erro máximo.",
+    "Ela trata do transporte de crianças com menos de dez anos, e não de medidores de velocidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Pense em qual aparelho faz essa medição na via e lembre o ano da norma que trata dele.",
+   "macete": "798: radar. 1.031: etilômetro. As duas descontam o erro máximo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma candidata à primeira habilitação quer saber quantas questões tem o exame teórico e quantos acertos são necessários. A resposta, 30 questões e no mínimo 20 acertos, está na Resolução Contran:",
+   "alternativas": [
+    "1.020/2025.",
+    "1.031/2026.",
+    "985/2022.",
+    "911/2022.",
+    "996/2023."
+   ],
+   "correta": "A",
+   "base": "Res. 1.020, arts. 33, § 1º, e 34",
+   "trecho": "Para aprovação nos exames teóricos, o candidato deverá alcançar aproveitamento mínimo de vinte acertos.",
+   "explicacao": "Aprendizagem, exames e habilitação estão na Resolução 1.020/2025. A 1.031/2026 tem número parecido, mas cuida do álcool e de outras substâncias.",
+   "comentarios": [
+    "Ela normatiza a aprendizagem e a habilitação de condutores, incluindo os exames teóricos.",
+    "O número é parecido, mas ela trata da fiscalização do consumo de álcool e de outra substância.",
+    "Ela aprova o Manual de Fiscalização, dirigido aos agentes, e não regula o exame da habilitação.",
+    "Ela trata do veículo novo que circula antes do registro, sem ligação com o exame teórico.",
+    "Ela trata de ciclomotores e bicicletas elétricas. O exame para obter a habilitação está em outra norma."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Duas normas recentes têm números parecidos. Uma cuida de quem vai se habilitar e a outra, de quem bebeu.",
+   "macete": "1.020 forma o condutor, 1.031 fiscaliza o álcool. Prova teórica: 30 questões, 20 acertos."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um pai quer levar o filho de 6 anos, com 1,15 m de altura, no banco dianteiro do automóvel, que tem banco traseiro livre. A norma do Contran que regula esse transporte e a regra aplicável são:",
+   "alternativas": [
+    "Resolução 819/2021; pode ir no banco dianteiro.",
+    "Resolução 993/2023; deve ir no banco traseiro.",
+    "Resolução 940/2022; deve ir no banco traseiro.",
+    "Resolução 965/2022; pode ir no banco dianteiro.",
+    "Resolução 819/2021; deve ir no banco traseiro."
+   ],
+   "correta": "E",
+   "base": "Res. 819, art. 2º",
+   "trecho": "devem ser transportados nos bancos traseiros usando individualmente cinto de segurança",
+   "explicacao": "O transporte de menores de dez anos que não chegaram a 1,45 m é assunto da Resolução 819/2021. A regra é o banco traseiro, com cinto ou dispositivo adequado.",
+   "comentarios": [
+    "O número está certo, mas o banco da frente só é admitido em hipóteses próprias, que não ocorrem aqui.",
+    "A regra está certa, mas a 993 trata dos equipamentos obrigatórios do veículo.",
+    "A regra está certa, mas a 940 trata do uso do capacete em motocicletas e similares.",
+    "A 965 trata de estacionamento e áreas de segurança, e a criança do caso deve ir atrás.",
+    "A norma manda levar no banco traseiro o menor de dez anos que não chegou a 1,45 m, com o dispositivo adequado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Primeiro ache a norma das crianças. Depois veja se o caso traz alguma situação que libere o banco da frente.",
+   "macete": "819: menor de 10 anos que não chegou a 1,45 m vai atrás."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um agente aborda um veículo elétrico de duas rodas e precisa decidir se ele é ciclomotor, bicicleta elétrica ou equipamento autopropelido. Os critérios de potência e velocidade para essa classificação estão na Resolução Contran:",
+   "alternativas": [
+    "993/2023.",
+    "940/2022.",
+    "996/2023.",
+    "969/2022.",
+    "911/2022."
+   ],
+   "correta": "C",
+   "base": "Res. 996, arts. 1º e 2º",
+   "trecho": "trânsito, em via pública, de ciclomotores, bicicletas elétricas",
+   "explicacao": "A Resolução 996/2023 define cada um desses veículos, com potência, velocidade e dimensões. A vizinha 993/2023, do mesmo ano, é a dos equipamentos obrigatórios.",
+   "comentarios": [
+    "Ela é do mesmo ano, mas trata dos equipamentos obrigatórios da frota em circulação.",
+    "Ela disciplina o uso do capacete, inclusive em ciclomotores, mas não define cada veículo elétrico.",
+    "Ela define ciclomotor, bicicleta elétrica e autopropelido e regula o trânsito deles em via pública.",
+    "Ela trata das placas. Saber se o veículo precisa de placa depende antes da classificação dele.",
+    "Ela trata do trânsito de veículos novos antes do registro, e não da classificação de elétricos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "São duas normas do mesmo ano com números vizinhos. Uma é do equipamento, a outra é do veículo leve.",
+   "macete": "993: equipamentos obrigatórios. 996: ciclomotor, bicicleta elétrica e autopropelido."
+  }
+ ]
+}

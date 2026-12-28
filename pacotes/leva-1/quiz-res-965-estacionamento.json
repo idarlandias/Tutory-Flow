@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-res-965-estacionamento",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Áreas de estacionamento (Res. Contran 965/2022)",
+ "assunto": "Res. CONTRAN 965/2022 - Areas de estacionamento",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 965/2022, com a Resolução 1.012/2024, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Tipos de vaga",
+   "pontos": [
+    {
+     "texto": "Curta duração: gratuita, com pisca-alerta ligado, por até 30 minutos.",
+     "base": "Res. 965, art. 3º, VII"
+    },
+    {
+     "texto": "Rotativo: por período determinado pelo órgão, gratuito ou pago.",
+     "base": "Res. 965, art. 3º, VI"
+    },
+    {
+     "texto": "Elétrico: só durante a recarga. Ambulância e viatura: uso exclusivo, com veículo identificado.",
+     "base": "Res. 965, art. 3º, V, VIII e IX"
+    },
+    {
+     "texto": "Área de segurança: proibido parar e estacionar, para qualquer veículo.",
+     "base": "Res. 965, art. 6º"
+    }
+   ]
+  },
+  {
+   "titulo": "Credencial",
+   "pontos": [
+    {
+     "texto": "A física é do Município de domicílio. A digital é da União. As duas valem no país inteiro.",
+     "base": "Res. 965, arts. 11, 12 e 12-A"
+    },
+    {
+     "texto": "Só vale quando o beneficiário está sendo transportado.",
+     "base": "Res. 965, art. 14, II"
+    },
+    {
+     "texto": "Não livra do pagamento do rotativo.",
+     "base": "Res. 965, art. 18"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinhas",
+   "pontos": [
+    {
+     "texto": "O agente não recolhe mais a credencial. Quem emitiu suspende ou cassa, com processo.",
+     "base": "Res. 965, art. 17; Res. 1.012, art. 7º"
+    },
+    {
+     "texto": "Comércio não ganha vaga privativa na via pública.",
+     "base": "Res. 965, art. 19"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quanto tempo se pode ficar na vaga de curta duração?",
+   "verso": "Até 30 minutos, com o pisca-alerta ligado e sem pagar.",
+   "base": "Res. 965, art. 3º, VII"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem emite a credencial digital?",
+   "verso": "O órgão máximo executivo de trânsito da União.",
+   "base": "Res. 965, art. 12-A"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem emite a credencial física?",
+   "verso": "O órgão executivo de trânsito do Município de domicílio do beneficiário.",
+   "base": "Res. 965, art. 12"
+  },
+  {
+   "id": "c04",
+   "frente": "Credencial digital sem vínculo com veículo: como usar?",
+   "verso": "Com a versão impressa no painel, com a frente voltada para cima.",
+   "base": "Res. 965, art. 12-A, § 5º"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual a infração por usar vaga reservada sem credencial?",
+   "verso": "Gravíssima, com multa e remoção do veículo.",
+   "base": "CTB, art. 181, XX"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual sinal marca a área de segurança?",
+   "verso": "O R-6c, proibido parar e estacionar, com a informação Área de Segurança.",
+   "base": "Res. 965, art. 6º, § 3º"
+  },
+  {
+   "id": "c07",
+   "frente": "Onde pode ficar a vaga de viatura policial?",
+   "verso": "Na testada das instituições de segurança pública.",
+   "base": "Res. 965, art. 3º, VIII"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O dono de um carro elétrico recarregou a bateria em vaga sinalizada para veículos elétricos e, com a recarga terminada, deixou o carro ali pelo resto da tarde. Pela Resolução 965/2022, o uso dessa vaga é permitido:",
+   "alternativas": [
+    "a qualquer tempo, por ser veículo elétrico",
+    "só durante o período de recarga",
+    "por até trinta minutos, com pisca-alerta",
+    "só no período noturno, com recarga",
+    "por até duas horas após a recarga"
+   ],
+   "correta": "B",
+   "base": "Res. 965, art. 3º, IX",
+   "trecho": "exclusivamente durante o período de recarga",
+   "explicacao": "São duas condições: veículo com dispositivo de conexão à rede e recarga em andamento. Terminou a carga, acabou o direito de ficar na vaga.",
+   "comentarios": [
+    "Ser elétrico é só metade da exigência. A vaga existe para a recarga, e não para o estacionamento livre.",
+    "O art. 3º, IX, destina a área ao veículo elétrico exclusivamente durante o período de recarga.",
+    "Trinta minutos com pisca-alerta é a regra da área de curta duração, que é outra.",
+    "A norma não fixa horário para a vaga. O limite é a duração da recarga.",
+    "Não há tolerância depois da recarga. A palavra da norma é exclusivamente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "numero",
+    "palavra",
+    "numero"
+   ],
+   "dica": "Pense na finalidade da vaga: ela existe para o carro ficar guardado ou para outra coisa?",
+   "macete": "Vaga de elétrico: acabou a carga, acabou a vaga."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um policial quer usar, com seu carro particular, a vaga de viaturas em frente à delegacia onde trabalha. Segundo a Resolução 965/2022, essa área é destinada:",
+   "alternativas": [
+    "aos veículos de qualquer servidor da delegacia",
+    "às viaturas e aos carros dos policiais em serviço",
+    "às viaturas de qualquer órgão público",
+    "às viaturas policiais devidamente caracterizadas",
+    "aos veículos apreendidos pela polícia"
+   ],
+   "correta": "D",
+   "base": "Res. 965, art. 3º, VIII",
+   "trecho": "para o estacionamento exclusivo de viaturas policiais devidamente caracterizadas",
+   "explicacao": "Dois limites: só viatura caracterizada e só na testada da instituição de segurança pública. O carro do policial não entra.",
+   "comentarios": [
+    "A vaga não é do servidor. Ela é da viatura policial devidamente caracterizada.",
+    "O carro particular fica de fora mesmo com o policial em serviço. A área é exclusiva das viaturas.",
+    "A norma fala em viaturas policiais, e não em veículos oficiais de qualquer repartição.",
+    "O art. 3º, VIII, fala em estacionamento exclusivo de viaturas policiais devidamente caracterizadas.",
+    "Veículo apreendido vai para o depósito. A área é para a viatura, na frente da instituição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "A vaga pertence ao veículo ou à pessoa que trabalha ali? Repare também em como o veículo se apresenta.",
+   "macete": "Vaga de viatura: só viatura caracterizada e só na frente da instituição."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um acompanhante parou o carro particular na área de estacionamento de ambulância, em frente a um hospital, para levar um parente à consulta. Conforme a Resolução 965/2022, essa área:",
+   "alternativas": [
+    "é exclusiva de ambulâncias identificadas",
+    "pode ser usada por quem leva paciente",
+    "pode ser usada por táxi com passageiro doente",
+    "é exclusiva dos médicos do hospital",
+    "é livre quando não houver ambulância no local"
+   ],
+   "correta": "A",
+   "base": "Res. 965, art. 3º, V",
+   "trecho": "para o estacionamento exclusivo de ambulâncias devidamente identificadas",
+   "explicacao": "A palavra que decide é exclusivo. A banca cria situações simpáticas, como levar um doente, mas a vaga é do veículo identificado.",
+   "comentarios": [
+    "O art. 3º, V, reserva a área para o estacionamento exclusivo de ambulâncias devidamente identificadas.",
+    "Levar paciente não transforma o carro em ambulância. A área é exclusiva dela.",
+    "O táxi tem área própria, a de veículos de aluguel. A vaga da ambulância não é compartilhada.",
+    "A norma não reserva vaga para médicos. Ela trata do veículo, que é a ambulância.",
+    "Vaga vazia continua reservada. A ambulância precisa encontrar o espaço livre ao chegar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "verbo",
+    "verbo",
+    "conceito",
+    "verbo"
+   ],
+   "dica": "Pense no que aconteceria se uma emergência chegasse e a vaga estivesse com outro veículo.",
+   "macete": "Vaga de ambulância é exclusiva, mesmo vazia."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Usando o carro e a credencial do avô, que ficou em casa, Bruno estacionou em vaga reservada à pessoa idosa, com a credencial física original no painel. Pela Resolução 965/2022, nesse uso a credencial:",
+   "alternativas": [
+    "é válida, porque está no original",
+    "é válida, porque o carro é do beneficiário",
+    "é válida, porque Bruno é parente próximo",
+    "não é válida, porque o formato físico acabou",
+    "não é válida, porque o avô não era transportado"
+   ],
+   "correta": "E",
+   "base": "Res. 965, art. 14, II, na redação da Res. 1.012/2024",
+   "trecho": "para transporte do beneficiário",
+   "explicacao": "Original no painel e carro certo não bastam. A credencial só vale quando o beneficiário está sendo transportado, como condutor ou passageiro.",
+   "comentarios": [
+    "O original é uma das condições da credencial física, mas não a única. Falta o transporte do beneficiário.",
+    "A credencial é da pessoa, e não do carro. Sem o idoso no veículo, ela não vale.",
+    "O parentesco não aparece na norma. O que conta é o transporte do beneficiário.",
+    "O formato físico continua existindo e é emitido pelo Município de domicílio.",
+    "O art. 14, II, só reconhece a credencial quando usada para o transporte do beneficiário."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A credencial pertence a uma pessoa. Veja onde essa pessoa estava na hora do uso.",
+   "macete": "Sem o beneficiário no veículo, a credencial não vale."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Dona Celina, idosa, quer a credencial em papel e a versão no celular. De acordo com a Resolução 965/2022, com a redação dada em 2024, a emissão cabe, respectivamente:",
+   "alternativas": [
+    "ao Estado e ao Município de domicílio",
+    "à União e ao Município de domicílio",
+    "ao Município de domicílio e à União",
+    "ao Município de domicílio e ao Estado",
+    "ao Município de domicílio nos dois casos"
+   ],
+   "correta": "C",
+   "base": "Res. 965, arts. 12 e 12-A, na redação da Res. 1.012/2024",
+   "trecho": "A credencial em formato digital será expedida pelo órgão máximo executivo de trânsito da União.",
+   "explicacao": "Papel com o Município, digital com a União. As duas valem em todo o território nacional, e isso a banca também gosta de trocar.",
+   "comentarios": [
+    "O Estado não aparece como emissor principal da física. Ela é do Município, e a digital é da União.",
+    "A ordem está invertida. O papel é do Município e a versão do celular é da União.",
+    "O art. 12 dá a física ao Município de domicílio, e o art. 12-A dá a digital ao órgão máximo da União.",
+    "A primeira parte está certa. A digital, porém, é expedida pelo órgão máximo executivo da União.",
+    "O Município cuida só do formato físico. A Resolução 1.012/2024 deu o digital à União."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Desde a mudança de 2024, cada formato tem seu emissor. Pense em onde a pessoa mora e em quem mantém os serviços digitais de trânsito.",
+   "macete": "Papel com o Município. Celular com a União."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Com credencial de pessoa com deficiência, Tadeu estacionou em área de rotativo pago e não pagou a tarifa, dizendo que a credencial o isenta. Segundo a Resolução 965/2022, a credencial:",
+   "alternativas": [
+    "isenta do pagamento em todo o país",
+    "não isenta do pagamento do rotativo",
+    "isenta só no Município que a emitiu",
+    "isenta por até trinta minutos",
+    "reduz a tarifa do rotativo à metade"
+   ],
+   "correta": "B",
+   "base": "Res. 965, art. 18",
+   "trecho": "A credencial não exime o beneficiário do pagamento de cobranças em estacionamento rotativo pago",
+   "explicacao": "A credencial reserva o lugar, mas não paga a conta. Eximir é livrar, e o texto diz que ela não exime.",
+   "comentarios": [
+    "A validade nacional é da credencial, e não de uma isenção. O pagamento continua devido.",
+    "O art. 18 diz que a credencial não exime o beneficiário das cobranças do rotativo pago.",
+    "A Resolução não cria isenção, nem no Município de emissão. Ela afirma o contrário.",
+    "Trinta minutos é o tempo da área de curta duração, que é gratuita para todos.",
+    "Não há desconto na norma. A credencial dá acesso à vaga reservada, sem mexer na tarifa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "verbo",
+    "verbo",
+    "verbo"
+   ],
+   "dica": "Separe duas coisas: o direito de usar a vaga reservada e a cobrança pelo tempo nela.",
+   "macete": "A credencial garante a vaga, mas não paga o rotativo."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em frente a um prédio público considerado especial foi criada uma área de segurança. De acordo com a Resolução 965/2022, nesse trecho da via:",
+   "alternativas": [
+    "são proibidos a parada e o estacionamento",
+    "é proibido estacionar, mas a parada é livre",
+    "só estacionam os veículos oficiais do prédio",
+    "o estacionamento é livre à noite e no feriado",
+    "só estacionam os servidores com credencial"
+   ],
+   "correta": "A",
+   "base": "Res. 965, art. 6º",
+   "trecho": "nas quais a parada e o estacionamento são proibidos",
+   "explicacao": "A área tem a extensão da testada do imóvel e é sinalizada com o sinal R-6c. Nem o veículo do próprio órgão pode estacionar ali.",
+   "comentarios": [
+    "O art. 6º proíbe parar e estacionar na área de segurança, para qualquer veículo.",
+    "A parada também está proibida. A placa usada é a de proibido parar e estacionar.",
+    "A norma veda o estacionamento de qualquer veículo. Não abre exceção para o carro oficial.",
+    "Não há exceção por horário no art. 6º. A proibição acompanha a área sinalizada.",
+    "Não existe credencial para a área de segurança. Ali ninguém estaciona."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "verbo",
+    "verbo",
+    "verbo"
+   ],
+   "dica": "Lembre o que a placa R-6c comunica e se ela costuma abrir exceção para alguém.",
+   "macete": "Área de segurança tem R-6c: ninguém para e ninguém estaciona."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma farmácia pediu ao Município que reservasse, na via pública, duas vagas só para os carros dos seus clientes. Pela Resolução 965/2022, o pedido:",
+   "alternativas": [
+    "pode ser aceito, com pagamento de taxa",
+    "pode ser aceito, com cones da própria farmácia",
+    "pode ser aceito, se o alvará estiver em dia",
+    "deve ser negado, por ser uso privativo da via",
+    "deve ser negado, por faltar aval do Contran"
+   ],
+   "correta": "D",
+   "base": "Res. 965, art. 19",
+   "trecho": "Fica vedado destinar parte da via para estacionamento privativo de qualquer veículo",
+   "explicacao": "Farmácia não está na lista de áreas específicas. O caminho possível é a área de curta duração, que é gratuita e aberta a todos, por até 30 minutos.",
+   "comentarios": [
+    "Pagar taxa não libera a reserva. A via pública não vira estacionamento privativo por isso.",
+    "O cone particular não cria vaga. Reservar a via dessa forma também é irregular.",
+    "O alvará autoriza o comércio funcionar. Ele não dá direito a vaga exclusiva na rua.",
+    "O art. 19 veda destinar parte da via a estacionamento privativo fora dos casos da Resolução.",
+    "O problema não é a falta de um aval. A norma já veda o uso privativo fora dos casos que ela lista."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    "verbo",
+    null,
+    "orgao"
+   ],
+   "dica": "Pense se um comércio pode ter para si um pedaço da rua, que é de todos.",
+   "macete": "Rua não vira vaga de cliente. Para o comércio existe a curta duração, aberta a todos."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O órgão que emitiu uma credencial de estacionamento descobriu que ela foi obtida com documento falso. Segundo a Resolução 965/2022, na redação atual, ele poderá:",
+   "alternativas": [
+    "aguardar o vencimento para não renovar",
+    "mandar o agente recolher na rua, sem processo",
+    "suspender ou cassar, com devido processo legal",
+    "aplicar apenas advertência por escrito",
+    "cassar de imediato, sem ouvir o beneficiário"
+   ],
+   "correta": "C",
+   "base": "Res. 965, art. 17, na redação da Res. 1.012/2024",
+   "trecho": "poderá, a qualquer tempo, suspender ou cassar a credencial, assegurado o devido processo legal",
+   "explicacao": "Quem emite é quem suspende ou cassa, a qualquer tempo e com processo. O recolhimento da credencial pelo agente saiu da norma em 2024.",
+   "comentarios": [
+    "A norma permite agir a qualquer tempo. Não é preciso esperar prazo de validade.",
+    "O artigo que previa o recolhimento pelo agente foi revogado em 2024. E o devido processo é exigido.",
+    "O art. 17 dá ao órgão emissor o poder de suspender ou cassar, assegurado o devido processo legal.",
+    "O art. 17 prevê suspensão e cassação. Advertência não é a medida dada ao órgão emissor.",
+    "O texto assegura o devido processo legal. Cassar sem ouvir a pessoa desrespeita essa garantia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "orgao",
+    null,
+    "palavra",
+    "verbo"
+   ],
+   "dica": "Quem deu a credencial pode tirá-la, mas pense no que a Constituição garante antes de alguém perder um direito.",
+   "macete": "Emissor suspende ou cassa, a qualquer tempo, com devido processo. O agente não recolhe."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um condutor sem credencial estacionou em vaga reservada à pessoa com deficiência. Conforme o art. 181, XX, do CTB, trata-se de infração:",
+   "alternativas": [
+    "média, com remoção do veículo",
+    "grave, com remoção do veículo",
+    "grave, com retenção do veículo",
+    "gravíssima, com retenção do veículo",
+    "gravíssima, com remoção do veículo"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 181, XX",
+   "trecho": "nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial que comprove tal condição",
+   "explicacao": "A mesma regra vale para a vaga da pessoa idosa. Retenção é para veículo que pode ser regularizado no local; estacionamento irregular leva à remoção.",
+   "comentarios": [
+    "A remoção confere, mas a natureza não. Vaga reservada sem credencial é gravíssima.",
+    "Grave é o estacionamento em desacordo com a placa em geral. A vaga reservada tem inciso próprio.",
+    "As duas partes estão trocadas. A infração é gravíssima e o veículo é removido.",
+    "A natureza confere, mas a medida administrativa prevista é a remoção do veículo.",
+    "O inciso XX prevê infração gravíssima, multa e remoção do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Esta vaga tem inciso próprio no art. 181. Lembre a natureza dele e a medida que acompanha o estacionamento proibido.",
+   "macete": "Vaga reservada sem credencial: gravíssima, multa e remoção."
+  }
+ ]
+}

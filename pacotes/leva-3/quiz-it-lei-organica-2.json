@@ -1,0 +1,493 @@
+{
+ "chave": "quiz-it-lei-organica-2",
+ "origem": "pacote",
+ "tema": "itaitinga",
+ "nome": "Lei Orgânica de Itaitinga, rodada 2: Câmara e processo legislativo",
+ "assunto": "Lei Organica do Municipio de Itaitinga",
+ "rotulo": "Itaitinga",
+ "fonte": {
+  "nome": "Lei Orgânica do Município de Itaitinga (texto de 2005), Câmara Municipal",
+  "url": "https://camaraitaitinga.ce.gov.br/doc/LeiOrganica.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial. O PDF da Câmara traz o texto de 2005.",
+ "resumo": [
+  {
+   "titulo": "Prazos que a banca troca",
+   "pontos": [
+    {
+     "texto": "Requisição de comissão de inquérito: 30 dias, prorrogáveis por igual período. O pedido de informação ao Prefeito tem 15 dias.",
+     "base": "LOM, arts. 29, § 2º, e 80, XXVII"
+    },
+    {
+     "texto": "Contas da Câmara: todo mês, até o dia 15 do mês seguinte. As do Prefeito são anuais.",
+     "base": "LOM, arts. 37 e 80, XXIII"
+    },
+    {
+     "texto": "Sanção pelo silêncio ou veto rejeitado: o Prefeito tem 48 horas. Depois, o Presidente da Câmara promulga em 48 horas.",
+     "base": "LOM, art. 55, § 6º"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem promulga o quê",
+   "pontos": [
+    {
+     "texto": "A Mesa promulga as emendas à Lei Orgânica. O Presidente da Câmara promulga resoluções e leis com sanção tácita ou veto rejeitado.",
+     "base": "LOM, arts. 26, IV, e 36, V e VI"
+    },
+    {
+     "texto": "O art. 32 lista o que a Câmara decide sozinha. O art. 33 lista o que depende de sanção do Prefeito.",
+     "base": "LOM, arts. 32 e 33"
+    }
+   ]
+  },
+  {
+   "titulo": "Quóruns e limites",
+   "pontos": [
+    {
+     "texto": "Maioria absoluta: reunir fora do recinto, chamar matéria para o Plenário e decidir caso omisso do Regimento.",
+     "base": "LOM, arts. 23, 66 e 67"
+    },
+    {
+     "texto": "Projeto da Mesa sobre cargos da Câmara só recebe emenda que aumenta despesa se metade dos vereadores assinar.",
+     "base": "LOM, art. 27, parágrafo único"
+    },
+    {
+     "texto": "A Lei Orgânica não pode ser emendada durante estado de sítio ou intervenção no Município.",
+     "base": "LOM, art. 61"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quantos dias tem um órgão municipal para atender à requisição de uma comissão de inquérito?",
+   "verso": "30 dias, prorrogáveis por igual período.",
+   "base": "LOM, art. 29, § 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem promulga emenda à Lei Orgânica de Itaitinga?",
+   "verso": "A Mesa da Câmara.",
+   "base": "LOM, art. 26, IV"
+  },
+  {
+   "id": "c03",
+   "frente": "O projeto popular não foi votado em 60 dias. O que acontece?",
+   "verso": "Vai à votação de forma automática, mesmo sem parecer.",
+   "base": "LOM, art. 63, §§ 1º e 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "Com quantas horas de antecedência deve sair o parecer sobre o veto?",
+   "verso": "No mínimo 48 horas antes da votação.",
+   "base": "LOM, art. 56, parágrafo único"
+  },
+  {
+   "id": "c05",
+   "frente": "Que emenda com aumento de despesa cabe em projeto da Mesa sobre cargos da Câmara?",
+   "verso": "A que for assinada pela metade dos vereadores.",
+   "base": "LOM, art. 27, parágrafo único"
+  },
+  {
+   "id": "c06",
+   "frente": "Quais matérias de orçamento não podem ser delegadas ao Prefeito?",
+   "verso": "Planos plurianuais, diretrizes orçamentárias e orçamento.",
+   "base": "LOM, art. 57, § 1º"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem decide os casos omissos do Regimento Interno da Câmara?",
+   "verso": "O Plenário, por maioria absoluta dos vereadores.",
+   "base": "LOM, art. 67"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A Câmara de Itaitinga realizou uma sessão no auditório de uma escola, sem que o Plenário tivesse decidido nada sobre o local. Segundo a Lei Orgânica, essa sessão é:",
+   "alternativas": [
+    "válida, se estava presente a maioria absoluta dos vereadores.",
+    "válida, se o Presidente da Câmara autorizou a mudança de local.",
+    "nula, porque a mudança de local exige a maioria absoluta do Plenário.",
+    "nula, porque a mudança de local exige dois terços do Plenário.",
+    "nula, porque a Lei Orgânica não admite sessão em outro local."
+   ],
+   "correta": "C",
+   "base": "LOM, art. 23 e parágrafo único",
+   "trecho": "considerando-se nulas as que se realizarem fora delas",
+   "explicacao": "A regra é a sessão no recinto próprio, e a feita fora dele é nula. O parágrafo único abre uma exceção: reunião em outro local, só por decisão da maioria absoluta do Plenário. A banca troca quem decide ou a fração de votos.",
+   "comentarios": [
+    "A presença da maioria absoluta permite abrir a sessão, mas não resolve o local. Faltou a decisão do Plenário sobre a mudança.",
+    "A mudança de local não é decisão do Presidente sozinho. Ela cabe ao Plenário, por maioria absoluta.",
+    "As sessões fora do recinto próprio são nulas. A exceção depende de decisão da maioria absoluta do Plenário, que não houve.",
+    "O resultado está certo, mas o número não. Para reunir em outro local, basta a maioria absoluta do Plenário.",
+    "A Lei Orgânica admite, sim, a reunião em outro local, desde que a maioria absoluta do Plenário decida."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    null,
+    "numero",
+    "palavra"
+   ],
+   "dica": "Separe duas coisas: quantos vereadores abrem a sessão e quem pode mudar o lugar dela.",
+   "macete": "Fora da casa, sessão nula. Só a maioria absoluta do Plenário muda o endereço."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma comissão parlamentar de inquérito da Câmara de Itaitinga requisitou documentos a uma autarquia municipal. Pela Lei Orgânica, o prazo para atender à requisição é de:",
+   "alternativas": [
+    "30 dias, prorrogáveis por igual período.",
+    "15 dias, prorrogáveis por igual período.",
+    "30 dias, sem possibilidade de prorrogação.",
+    "60 dias, prorrogáveis por igual período.",
+    "10 dias, sem possibilidade de prorrogação."
+   ],
+   "correta": "A",
+   "base": "LOM, art. 29, § 2º",
+   "trecho": "fixada em 30 (trinta) dias, prorrogáveis por igual período",
+   "explicacao": "Os órgãos da administração direta e da indireta têm 30 dias para atender às requisições da comissão de inquérito, e o prazo pode ser prorrogado por igual período. A troca comum é usar os 15 dias da resposta do Prefeito ou negar a prorrogação.",
+   "comentarios": [
+    "O prazo é de 30 dias e pode ser prorrogado por igual período, com justificativa.",
+    "Quinze dias é o prazo do Prefeito para responder aos pedidos de informação da Câmara. A requisição da comissão tem prazo maior.",
+    "O número está certo, mas a Lei Orgânica permite prorrogar por igual período, se houver justificativa.",
+    "Sessenta dias é o prazo da Câmara para julgar as contas do Prefeito. Para a requisição da comissão, o prazo é a metade.",
+    "Dez dias é prazo ligado à posse e à viagem do Prefeito. Aqui são 30 dias, com prorrogação possível."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "palavra",
+    "numero",
+    "numero"
+   ],
+   "dica": "Não confunda o pedido de informação feito ao Prefeito com a requisição feita por comissão de inquérito.",
+   "macete": "Pedido ao Prefeito: 15 dias. Requisição de comissão de inquérito: 30, mais 30 se justificar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Durante o recesso, sem convocação extraordinária, funciona uma comissão representativa da Câmara de Itaitinga. Conforme a Lei Orgânica, ela é eleita:",
+   "alternativas": [
+    "na sessão solene de instalação da legislatura.",
+    "na primeira sessão ordinária depois do recesso.",
+    "em sessão extraordinária marcada para esse fim.",
+    "na última sessão ordinária do período legislativo.",
+    "em reunião da Mesa, no primeiro dia do recesso."
+   ],
+   "correta": "D",
+   "base": "LOM, art. 28, § 4º",
+   "trecho": "eleita na última sessão ordinária do período legislativo",
+   "explicacao": "A comissão representativa existe para a Câmara não ficar parada no recesso. Por isso é eleita antes de ele começar, na última sessão ordinária do período legislativo. As atribuições dela estão no Regimento Interno.",
+   "comentarios": [
+    "A sessão solene de 1º de janeiro serve para a posse. A comissão do recesso é escolhida no fim de cada período legislativo.",
+    "Nessa data o recesso já acabou, e a comissão não teria função. A escolha vem antes, na última sessão ordinária.",
+    "A eleição não pede sessão extraordinária. Ela ocorre na última sessão ordinária do período legislativo.",
+    "A eleição ocorre antes de o recesso começar, na última sessão ordinária do período, com proporção partidária quando possível.",
+    "A Mesa não escolhe a comissão sozinha. A eleição é feita na última sessão ordinária do período legislativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "orgao"
+   ],
+   "dica": "Pense na utilidade dessa comissão: em que momento ela já precisa estar pronta?",
+   "macete": "A comissão do recesso nasce antes do recesso, na última sessão ordinária."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A Câmara de Itaitinga aprovou uma emenda à Lei Orgânica. De acordo com a própria Lei Orgânica, a promulgação dessa emenda compete:",
+   "alternativas": [
+    "ao Prefeito, no prazo de sanção.",
+    "à Mesa da Câmara Municipal.",
+    "ao Vice-Prefeito, por delegação.",
+    "ao Presidente da Câmara, sozinho.",
+    "à Procuradoria Geral do Município."
+   ],
+   "correta": "B",
+   "base": "LOM, art. 26, IV",
+   "trecho": "promulgar as emendas a esta Lei Orgânica",
+   "explicacao": "A emenda à Lei Orgânica é promulgada pela Mesa, sem sanção nem veto. A isca mais forte é o Presidente da Câmara, que promulga outros atos: resoluções e leis com sanção tácita ou com veto rejeitado.",
+   "comentarios": [
+    "A emenda à Lei Orgânica não passa por sanção do Prefeito. Quem promulga é a Mesa da Câmara.",
+    "Promulgar as emendas à Lei Orgânica está na lista de competências da Mesa.",
+    "O Vice-Prefeito não tem essa função, nem por delegação. A promulgação da emenda é ato da Mesa da Câmara.",
+    "O Presidente promulga resoluções e leis com sanção tácita ou veto rejeitado. A emenda à Lei Orgânica é promulgada pela Mesa.",
+    "A Procuradoria representa o Município e dá consultoria ao Executivo. Ela não promulga normas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Veja se esse tipo de norma depende da vontade do Prefeito. Depois lembre a lista de atos de cada órgão da Câmara.",
+   "macete": "Emenda à Lei Orgânica: Mesa. Resolução e lei com sanção tácita: Presidente da Câmara."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Segundo a Lei Orgânica de Itaitinga, a prestação de contas da própria Câmara Municipal será realizada:",
+   "alternativas": [
+    "mensalmente, até o dia 20 do mês seguinte.",
+    "a cada bimestre, até o dia 15 do mês seguinte.",
+    "anualmente, até 60 dias depois da abertura da sessão.",
+    "a cada semestre, até o último dia do mês seguinte.",
+    "mensalmente, até o dia 15 do mês seguinte."
+   ],
+   "correta": "E",
+   "base": "LOM, art. 37",
+   "trecho": "mensalmente até o dia 15 (quinze) de cada mês subsequente",
+   "explicacao": "A Câmara presta contas todo mês, até o dia 15 do mês seguinte. A banca costuma misturar com as contas do Prefeito, que são anuais e chegam em até 60 dias depois da abertura da sessão legislativa.",
+   "comentarios": [
+    "O dia 20 aparece em outro dever: o Prefeito entrega à Câmara os recursos mensais dela até essa data. As contas têm outro dia.",
+    "O dia está certo, mas a frequência não. A Câmara presta contas todo mês, e não de dois em dois meses.",
+    "Essa é a regra das contas do Prefeito, do exercício anterior. A Câmara presta contas todo mês.",
+    "A Lei Orgânica não fala em semestre para isso. As contas da Câmara são mensais e têm dia certo.",
+    "As contas da Câmara são mensais e vão até o dia 15 do mês seguinte, com cópia aos Vereadores e ao Conselho de Contas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "orgao",
+    "numero",
+    null
+   ],
+   "dica": "O enunciado fala das contas da Câmara, não das contas do Prefeito. Cada uma tem frequência própria.",
+   "macete": "Contas da Câmara: todo mês, até o dia 15. Contas do Prefeito: uma vez por ano."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma vereadora recém-eleita de Itaitinga quer saber quando deve apresentar a declaração de bens que constará em ata. Conforme a Lei Orgânica, ela deve apresentá-la:",
+   "alternativas": [
+    "na posse e no último dia do mandato.",
+    "na posse e no penúltimo mês do mandato.",
+    "no registro da candidatura e na posse.",
+    "na posse e no início de cada ano.",
+    "na diplomação e no fim do mandato."
+   ],
+   "correta": "B",
+   "base": "LOM, art. 46",
+   "trecho": "No ato de suas posses e no penúltimo mês de mandato",
+   "explicacao": "O vereador declara os bens na posse e de novo no penúltimo mês do mandato. A isca é trocar o penúltimo mês pelo último dia. Já o Prefeito e o Vice declaram ao assumir e ao deixar o cargo.",
+   "comentarios": [
+    "A posse está certa, mas a segunda data é outra: a Lei Orgânica exige a declaração antes, no penúltimo mês do mandato.",
+    "São dois momentos: o ato da posse e o penúltimo mês do mandato. A declaração fica com a Mesa Diretora.",
+    "O registro da candidatura é assunto da Justiça Eleitoral. Para a Câmara, os momentos são a posse e o penúltimo mês.",
+    "A Lei Orgânica não pede renovação anual ao vereador. A segunda declaração vem só perto do fim do mandato.",
+    "A diplomação não é o momento previsto. A primeira declaração é feita no ato da posse."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Pense em quando interessa comparar o patrimônio de quem exerce o cargo. Repare na data exata de cada momento.",
+   "macete": "Vereador declara bens na entrada e no penúltimo mês, antes da saída."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O Prefeito de Itaitinga pediu urgência para um projeto de lei ordinária de sua iniciativa. O prazo de apreciação acabou, e a Câmara não deliberou. Pela Lei Orgânica, o projeto:",
+   "alternativas": [
+    "é considerado aprovado na forma em que foi enviado.",
+    "é arquivado e só volta na sessão legislativa seguinte.",
+    "volta ao Prefeito, que o promulga em 48 horas.",
+    "perde a urgência e segue a tramitação comum.",
+    "entra na ordem do dia, e as demais proposições esperam."
+   ],
+   "correta": "E",
+   "base": "LOM, art. 50, § 2º",
+   "trecho": "será a proposição incluída na ordem do dia, sobrestando-se as demais proposições",
+   "explicacao": "Sobrestar é deixar parado. Vencido o prazo da urgência, o projeto entra na ordem do dia e as demais proposições aguardam. Aprovação por decurso de prazo não existe nesse caso.",
+   "comentarios": [
+    "O silêncio da Câmara não aprova projeto urgente. Ele apenas passa à frente dos outros na votação.",
+    "A falta de votação não derruba o projeto. Ele entra na ordem do dia e trava os demais.",
+    "O Prefeito não pode transformar o projeto em lei por conta própria. O texto precisa ser votado pela Câmara.",
+    "Acontece o contrário: o projeto ganha preferência na pauta, e as outras proposições esperam.",
+    "Vencido o prazo, o projeto vai para a ordem do dia, e as outras proposições ficam paradas até a votação dele."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre o que acontece com a pauta de votações quando o prazo da urgência termina.",
+   "macete": "Urgência vencida não aprova: tranca a pauta."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em Itaitinga, a resolução que delegou ao Prefeito a elaboração de uma lei determinou que o projeto passasse pelo Plenário da Câmara. Nesse caso, segundo a Lei Orgânica, haverá:",
+   "alternativas": [
+    "votação única, vedada qualquer emenda.",
+    "votação única, admitidas emendas de redação.",
+    "votação em dois turnos, vedada qualquer emenda.",
+    "votação em dois turnos, admitidas as emendas.",
+    "votação única, admitidas emendas da Mesa."
+   ],
+   "correta": "A",
+   "base": "LOM, art. 57, § 3º",
+   "trecho": "votação única, vedada qualquer emenda",
+   "explicacao": "Na lei delegada, a Câmara pode reservar para si a palavra final. Quando isso ocorre, o Plenário vota o texto uma única vez e não muda nada: ou aceita, ou rejeita.",
+   "comentarios": [
+    "Quando a resolução pede a apreciação do Plenário, o projeto é votado uma só vez e não recebe emenda.",
+    "A votação é mesmo única, mas nenhuma emenda é aceita. A Lei Orgânica não abre exceção para redação.",
+    "A proibição de emenda está certa, mas não há dois turnos. O Plenário vota uma vez só.",
+    "As duas partes trocam a regra. A lei delegada que vai ao Plenário tem uma votação e nenhuma emenda.",
+    "A Mesa também não pode emendar. O Plenário aceita ou rejeita o texto como ele veio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "numero",
+    "numero",
+    "orgao"
+   ],
+   "dica": "São dois pontos: quantas votações acontecem e se o texto ainda pode mudar.",
+   "macete": "Lei delegada no Plenário: um voto só e nenhuma emenda."
+  },
+  {
+   "id": "q09",
+   "enunciado": "A Lei Orgânica de Itaitinga proíbe que ela própria seja emendada em certas situações. Isso ocorre na vigência de:",
+   "alternativas": [
+    "recesso parlamentar ou convocação extraordinária.",
+    "calamidade pública ou greve de servidores.",
+    "estado de sítio ou intervenção no Município.",
+    "ano eleitoral ou transição de governo.",
+    "licença do Prefeito ou vacância do cargo."
+   ],
+   "correta": "C",
+   "base": "LOM, art. 61",
+   "trecho": "não poderá ser emendada na vigência do estado de sítio ou de intervenção",
+   "explicacao": "O art. 61 cita duas situações: estado de sítio e intervenção no Município. Esse limite trata do momento da mudança. O art. 60 trata do conteúdo, como a autonomia do Município e a participação popular.",
+   "comentarios": [
+    "O recesso para as reuniões ordinárias, mas não está na lista que proíbe emendar a Lei Orgânica.",
+    "A calamidade pública pode ser decretada pelo Prefeito, mas não impede emenda. A greve também não consta na regra.",
+    "São exatamente as duas situações do art. 61. Nelas, a vida política não está normal, e a Lei Orgânica não muda.",
+    "A Lei Orgânica não proíbe emenda por causa de eleição ou de troca de governo.",
+    "A ausência do Prefeito é resolvida com o Vice-Prefeito. Ela não impede a mudança da Lei Orgânica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "O limite aqui é de momento, e não de conteúdo. Lembre a lista curta que a Lei Orgânica traz.",
+   "macete": "Sítio ou intervenção: ninguém mexe na Lei Orgânica."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Com base na Lei Orgânica de Itaitinga, analise as medidas que dependem do voto da maioria absoluta da Câmara:\nI. O Plenário chamar para si matéria submetida à Mesa ou às comissões.\nII. O Plenário decidir os casos omissos do Regimento Interno.\nIII. A Câmara afastar o parecer sobre as contas do Prefeito.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "LOM, arts. 32, VII, 66 e 67",
+   "trecho": "pelo voto da maioria absoluta de seus membros",
+   "explicacao": "Chamar matéria para o Plenário e resolver casos omissos do Regimento pedem maioria absoluta. O parecer sobre as contas do Prefeito tem proteção maior: só cai com dois terços dos membros.",
+   "comentarios": [
+    "O item II também entra: os casos omissos do Regimento são decididos pelo Plenário, por maioria absoluta.",
+    "O item I também entra: para chamar a matéria a si, o Plenário precisa da maioria absoluta dos membros.",
+    "O item III exige dois terços dos membros, mais do que a maioria absoluta. E faltou incluir o item II.",
+    "Os itens I e II pedem maioria absoluta. O parecer sobre as contas só cai com dois terços.",
+    "O item III não cabe: para afastar o parecer sobre as contas do Prefeito, são necessários dois terços da Câmara."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Lembre o quórum de cada medida, uma por uma, antes de olhar as combinações.",
+   "macete": "Assunto interno do Plenário: maioria absoluta. Derrubar parecer de contas: dois terços."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O Prefeito de Itaitinga não se manifestou no prazo de veto, e houve sanção pelo silêncio. Nas 48 horas seguintes, ele também não sancionou a lei. Conforme a Lei Orgânica, a lei será promulgada:",
+   "alternativas": [
+    "pelo Vice-Prefeito, no prazo de 48 horas.",
+    "pela Mesa da Câmara, no prazo de 15 dias.",
+    "pelo Presidente da Câmara, no prazo de 15 dias.",
+    "pelo Presidente da Câmara, no prazo de 48 horas.",
+    "pelo Presidente da Câmara, no prazo de 24 horas."
+   ],
+   "correta": "D",
+   "base": "LOM, arts. 36, VI, e 55, § 6º",
+   "trecho": "Se a lei não for sancionada dentro de 48 (quarenta e oito) horas",
+   "explicacao": "O silêncio do Prefeito vale como sanção. Depois disso ele ainda tem 48 horas para agir. Se não agir, o Presidente da Câmara promulga a lei, também em 48 horas. O mesmo vale para o veto rejeitado.",
+   "comentarios": [
+    "O Vice-Prefeito não promulga lei por omissão do Prefeito. A tarefa passa para o Presidente da Câmara.",
+    "A Mesa promulga emendas à Lei Orgânica. Aqui quem age é o Presidente da Câmara, e o prazo é de 48 horas.",
+    "A autoridade está certa, mas o prazo não. O Presidente tem o mesmo prazo dado ao Prefeito, de 48 horas.",
+    "Se o Prefeito não age em 48 horas, o Presidente da Câmara promulga a lei no mesmo prazo.",
+    "Vinte e quatro horas é a antecedência da convocação extraordinária. Para promulgar, o prazo é de 48 horas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "São dois pontos: quem age no lugar do Prefeito e em quanto tempo. Não misture com o prazo de vetar.",
+   "macete": "Prefeito calou: 48 horas para ele e, depois, 48 horas para o Presidente da Câmara."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Na Lei Orgânica de Itaitinga, algumas matérias são decididas só pela Câmara e outras dependem de sanção do Prefeito. Depende de sanção do Prefeito:",
+   "alternativas": [
+    "elaborar o regimento interno da Câmara.",
+    "delimitar o perímetro urbano.",
+    "eleger a Mesa Diretora da Câmara.",
+    "conceder licença de afastamento ao Prefeito.",
+    "solicitar a intervenção do Estado no Município."
+   ],
+   "correta": "B",
+   "base": "LOM, arts. 32, I, II, V e XV, e 33, XIV",
+   "trecho": "delimitar o perímetro urbano",
+   "explicacao": "O art. 32 traz o que a Câmara faz sozinha, como o regimento, a Mesa e as licenças. O art. 33 traz as matérias do Município tratadas em lei, com sanção do Prefeito, como tributos, orçamento e perímetro urbano.",
+   "comentarios": [
+    "O regimento é assunto interno. A Câmara o elabora sozinha, sem passar pelo Prefeito.",
+    "Essa matéria está na lista do art. 33, em que a Câmara decide com a sanção do Prefeito.",
+    "A eleição da Mesa é competência privativa da Câmara e não depende de outro Poder.",
+    "A Câmara decide a licença por competência privativa. Não faria sentido o próprio interessado sancionar o ato.",
+    "O pedido de intervenção está na lista privativa da Câmara, no art. 32, e dispensa sanção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Pergunte de cada item: é assunto da vida interna ou do controle da Câmara, ou é assunto da cidade inteira?",
+   "macete": "Casa e controle: só a Câmara. Cidade e dinheiro: Câmara com sanção do Prefeito."
+  }
+ ]
+}

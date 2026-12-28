@@ -1,0 +1,561 @@
+{
+ "chave": "quiz-gu-eca-2",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "ECA, rodada 2: ato infracional, viagem e medidas",
+ "assunto": "Lei 8.069/1990 - Estatuto da Crianca e do Adolescente",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Lei 8.069/1990 (ECA) compilada, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Prevenção",
+   "pontos": [
+    {
+     "texto": "Hotel não hospeda criança ou adolescente sem autorização ou companhia dos pais ou responsável, tenha a idade que tiver.",
+     "base": "ECA, art. 82"
+    },
+    {
+     "texto": "Menor de 16 anos pode ir sozinho a comarca contígua do mesmo Estado sem autorização do juiz.",
+     "base": "ECA, art. 83, § 1º, a"
+    }
+   ]
+  },
+  {
+   "titulo": "Do flagrante ao Ministério Público",
+   "pontos": [
+    {
+     "texto": "Na coautoria com adulto, prevalece a repartição especializada em adolescentes, quando existe.",
+     "base": "ECA, art. 172, parágrafo único"
+    },
+    {
+     "texto": "Sem violência nem grave ameaça, o auto de apreensão pode ser trocado por boletim de ocorrência circunstanciada.",
+     "base": "ECA, art. 173, parágrafo único"
+    },
+    {
+     "texto": "Liberado com os pais, ele se apresenta ao Ministério Público no mesmo dia ou no primeiro dia útil imediato.",
+     "base": "ECA, art. 174"
+    },
+    {
+     "texto": "Três prazos para não misturar: 24 horas para apresentar, 5 dias para remover e 45 dias de internação provisória.",
+     "base": "ECA, arts. 108, 175 e 185"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas e proteção",
+   "pontos": [
+    {
+     "texto": "Advertência aceita indícios de autoria. Da reparação do dano à internação, a lei pede provas suficientes.",
+     "base": "ECA, art. 114"
+    },
+    {
+     "texto": "Semiliberdade permite atividades externas sem autorização judicial. Na internação, elas dependem da equipe técnica, salvo ordem do juiz em contrário.",
+     "base": "ECA, arts. 120 e 121, § 1º"
+    },
+    {
+     "texto": "Expor imagem que identifique adolescente em ato infracional gera multa, mesmo sem citar o nome.",
+     "base": "ECA, art. 247, § 1º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem decide afastar a criança do convívio familiar, fora das emergências?",
+   "verso": "Só a autoridade judiciária.",
+   "base": "ECA, art. 101, § 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Criança nascida no Brasil pode sair do País com estrangeiro que mora no exterior?",
+   "verso": "Só com prévia e expressa autorização judicial.",
+   "base": "ECA, art. 85"
+  },
+  {
+   "id": "c03",
+   "frente": "Por quanto tempo vale a autorização de viagem que o juiz concede a pedido dos pais?",
+   "verso": "Pode valer por dois anos.",
+   "base": "ECA, art. 83, § 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "Quais medidas não podem acompanhar a remissão?",
+   "verso": "Semiliberdade e internação.",
+   "base": "ECA, art. 127"
+  },
+  {
+   "id": "c05",
+   "frente": "Quais requisitos a lei exige de quem se candidata ao Conselho Tutelar?",
+   "verso": "Idoneidade moral reconhecida, idade superior a 21 anos e residência no município.",
+   "base": "ECA, art. 133"
+  },
+  {
+   "id": "c06",
+   "frente": "Irmãos podem servir no mesmo Conselho Tutelar?",
+   "verso": "Não. O ECA lista parentes impedidos, e irmãos estão entre eles.",
+   "base": "ECA, art. 140"
+  },
+  {
+   "id": "c07",
+   "frente": "O que pode acontecer com quem impede a ação do Conselho Tutelar?",
+   "verso": "Responde por crime, com detenção de seis meses a dois anos.",
+   "base": "ECA, art. 236"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Sozinho e sem autorização, um adolescente de 17 anos pede um quarto em um hotel. Segundo o art. 82 do ECA, a hospedagem dele é:",
+   "alternativas": [
+    "permitida, pois a proibição alcança só os menores de 16 anos.",
+    "permitida, desde que o hotel avise o Conselho Tutelar no mesmo dia.",
+    "proibida, mesmo que os pais ou o responsável autorizem por escrito a estadia.",
+    "proibida, salvo com autorização ou companhia dos pais ou responsável.",
+    "permitida, desde que ele apresente documento e pague adiantado."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 82",
+   "trecho": "salvo se autorizado ou acompanhado pelos pais ou responsável",
+   "explicacao": "Na hospedagem, a lei fala em criança ou adolescente, sem limite menor de idade. A banca aproveita o número 16, que pertence à regra da viagem dentro do país.",
+   "comentarios": [
+    "O limite de 16 anos é da viagem fora da comarca. Na hospedagem, a regra vale para todo adolescente.",
+    "A lei não troca a autorização dos pais por um aviso ao Conselho Tutelar.",
+    "A autorização dos pais ou do responsável é justamente uma das ressalvas da lei.",
+    "O art. 82 proíbe hospedar criança ou adolescente, com a ressalva da autorização ou da companhia dos pais ou responsável.",
+    "Documento e pagamento não substituem a autorização ou a companhia dos pais ou responsável."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Cuidado para não misturar a regra da hospedagem com a regra da viagem.",
+   "macete": "Hotel: a regra protege todo menor de 18. Viagem sem os pais para fora da comarca: menor de 16."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma adolescente de 14 anos viajará de ônibus, sozinha, para uma comarca contígua à sua, no mesmo Estado. De acordo com o ECA, a autorização judicial é:",
+   "alternativas": [
+    "exigida, pois ela tem menos de 16 anos e está desacompanhada.",
+    "dispensada, pois a comarca é contígua e fica no mesmo Estado.",
+    "dispensada, pois a exigência só alcança menores de 12 anos.",
+    "exigida, salvo se ela viajar com pessoa maior de 21 anos.",
+    "dispensada só se as duas comarcas forem da mesma região metropolitana."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 83, § 1º, a",
+   "trecho": "tratar-se de comarca contígua à da residência da criança ou do adolescente menor de 16 (dezesseis) anos, se na mesma unidade da Federação",
+   "explicacao": "A regra é a autorização judicial para o menor de 16 anos que sai sozinho da comarca. Uma exceção é o destino próximo: comarca contígua no mesmo Estado ou na mesma região metropolitana. A banca esconde a exceção e cobra a regra.",
+   "comentarios": [
+    "Essa é a regra geral, mas a comarca contígua do mesmo Estado é uma das exceções.",
+    "A lei dispensa a autorização para comarca contígua à da residência, se na mesma unidade da Federação.",
+    "Desde 2019 a exigência alcança o menor de 16 anos. O que dispensa aqui é o destino.",
+    "A lei não usa 21 anos. No caso, o destino já dispensa a autorização, sem precisar de acompanhante.",
+    "Mesma região metropolitana é uma das hipóteses. Estar na mesma unidade da Federação, em comarca contígua, também basta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "numero",
+    "palavra"
+   ],
+   "dica": "Confira a idade, o destino e a companhia antes de decidir.",
+   "macete": "Comarca vizinha no mesmo Estado: sem autorização do juiz."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Fora das situações de emergência, o Conselho Tutelar conclui que uma criança precisa ser afastada do convívio familiar. Pelo art. 101 do ECA, decidir esse afastamento é competência:",
+   "alternativas": [
+    "exclusiva da autoridade judiciária.",
+    "exclusiva do Conselho Tutelar.",
+    "exclusiva do Ministério Público.",
+    "comum ao juiz e ao Conselho Tutelar.",
+    "comum ao juiz e à autoridade policial."
+   ],
+   "correta": "A",
+   "base": "ECA, art. 101, § 2º",
+   "trecho": "o afastamento da criança ou adolescente do convívio familiar é de competência exclusiva da autoridade judiciária",
+   "explicacao": "O § 2º ressalva as medidas emergenciais para proteger vítimas de violência ou abuso sexual. Fora disso, só o juiz afasta do convívio familiar. A banca aposta no engano de dar esse poder ao Conselho Tutelar.",
+   "comentarios": [
+    "O § 2º usa a palavra exclusiva e a liga à autoridade judiciária, com procedimento que garante a defesa dos pais.",
+    "O Conselho Tutelar não decide esse afastamento. Ele comunica o fato ao Ministério Público.",
+    "O Ministério Público pode pedir a abertura do procedimento, mas quem decide é o juiz.",
+    "A competência não é dividida. A lei a entrega apenas à autoridade judiciária.",
+    "A autoridade policial não divide essa decisão com o juiz. A competência é exclusiva dele."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Pense no peso dessa decisão e em quem precisa garantir a defesa dos pais.",
+   "macete": "Afastar da família: só o juiz. O Conselho Tutelar avisa o Ministério Público."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Apreendido em flagrante de ato infracional, um adolescente de 13 anos pergunta o nome dos guardas que o conduzem. Segundo o ECA:",
+   "alternativas": [
+    "o nome só é informado aos pais ou ao responsável dele.",
+    "o nome só é informado com autorização da autoridade policial.",
+    "ele tem direito à identificação dos responsáveis pela apreensão.",
+    "o direito à identificação surge na audiência com o juiz.",
+    "o direito à identificação existe a partir dos 16 anos."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 106, parágrafo único",
+   "trecho": "O adolescente tem direito à identificação dos responsáveis pela sua apreensão",
+   "explicacao": "O adolescente apreendido tem dois direitos no mesmo parágrafo: saber quem o apreendeu e ser informado sobre seus direitos. A banca cria condição, momento ou idade que a lei não prevê.",
+   "comentarios": [
+    "O direito é do próprio adolescente. A lei não o transfere aos pais.",
+    "A lei não condiciona o direito à autorização de ninguém.",
+    "O parágrafo único do art. 106 garante essa identificação e também a informação sobre os direitos.",
+    "O direito nasce com a apreensão. Não é preciso esperar a audiência.",
+    "A lei fala em adolescente, sem idade mínima dentro dessa faixa. Aos 13 anos ele já é adolescente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    null,
+    "conceito",
+    "numero"
+   ],
+   "dica": "Compare com o que se garante ao adulto preso na hora da captura.",
+   "macete": "Apreendeu, se identificou e informou os direitos."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um adolescente e um adulto são apanhados juntos em flagrante de roubo. A cidade tem delegacia especializada no atendimento de adolescentes. Pelo ECA:",
+   "alternativas": [
+    "prevalece a comum, que depois encaminha o adolescente à especializada.",
+    "cada um vai direto à sua repartição, sem passar pela do outro.",
+    "os dois vão direto ao juiz, por haver ato praticado em conjunto.",
+    "os dois vão ao Ministério Público, que escolhe a repartição que cuidará do caso.",
+    "prevalece a especializada, que depois encaminha o adulto à repartição própria."
+   ],
+   "correta": "E",
+   "base": "ECA, art. 172, parágrafo único",
+   "trecho": "prevalecerá a atribuição da repartição especializada",
+   "explicacao": "O flagrante leva à autoridade policial. Se há coautoria com adulto e existe repartição especializada, ela cuida primeiro do caso e depois encaminha o maior. A banca inverte a ordem.",
+   "comentarios": [
+    "A ordem está invertida. A atribuição que prevalece é a da repartição especializada.",
+    "Na coautoria, a lei concentra o atendimento inicial na especializada, em vez de separar desde o começo.",
+    "Vai direto à autoridade judiciária quem é apreendido por ordem judicial. Aqui houve flagrante.",
+    "O Ministério Público não faz essa escolha. A própria lei define a repartição que prevalece.",
+    "A lei dá prevalência à repartição especializada na coautoria com maior. Tomadas as providências, ela encaminha o adulto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Lembre qual cuidado a lei teve quando um adolescente e um adulto agem juntos.",
+   "macete": "Adolescente com adulto no flagrante: a especializada vem primeiro."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um adolescente é apreendido em flagrante de furto simples, sem violência nem grave ameaça a pessoa. Conforme o ECA, a lavratura do auto de apreensão poderá ser:",
+   "alternativas": [
+    "substituída por termo de compromisso assinado pelos pais.",
+    "substituída por boletim de ocorrência circunstanciada.",
+    "dispensada, sem necessidade de nenhum outro registro.",
+    "substituída por relatório elaborado pelo Conselho Tutelar.",
+    "adiada até que o Ministério Público ouça o adolescente."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 173, parágrafo único",
+   "trecho": "a lavratura do auto poderá ser substituída por boletim de ocorrência circunstanciada",
+   "explicacao": "O auto de apreensão é dever quando há violência ou grave ameaça a pessoa. Nas demais hipóteses de flagrante, cabe o boletim circunstanciado. A banca troca o documento ou diz que não precisa de nenhum.",
+   "comentarios": [
+    "O termo de compromisso serve para a liberação do adolescente. Ele não substitui o auto.",
+    "Sem violência ou grave ameaça a pessoa, a lei permite trocar o auto pelo boletim de ocorrência circunstanciada.",
+    "O registro continua obrigatório. O que muda é a forma, que pode ser o boletim circunstanciado.",
+    "Quem registra o flagrante é a autoridade policial. O Conselho Tutelar não faz esse relatório.",
+    "A lei não prevê adiar o registro. O auto ou o boletim acompanha o caso até o Ministério Público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Veja como o ato foi cometido e lembre o que a lei pede para documentar cada tipo de flagrante.",
+   "macete": "Com violência: auto de apreensão. Sem violência: pode ser boletim circunstanciado."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em caso sem gravidade, o pai comparece à delegacia, e o adolescente apreendido em flagrante é liberado. Pelo termo de compromisso previsto no ECA, o adolescente será apresentado:",
+   "alternativas": [
+    "ao juiz, no mesmo dia ou no primeiro dia útil imediato.",
+    "ao Conselho Tutelar, no mesmo dia ou no dia seguinte.",
+    "ao Ministério Público, em até cinco dias depois da liberação.",
+    "ao Ministério Público, no mesmo dia ou no primeiro dia útil imediato.",
+    "ao Ministério Público, em até quarenta e oito horas úteis."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 174",
+   "trecho": "sob termo de compromisso e responsabilidade de sua apresentação ao representante do Ministério Público, no mesmo dia ou, sendo impossível, no primeiro dia útil imediato",
+   "explicacao": "Com o comparecimento dos pais ou do responsável, a regra é a pronta liberação, sob termo de compromisso. A exceção é a gravidade do ato com repercussão social. A banca troca o órgão ou o prazo.",
+   "comentarios": [
+    "O prazo está certo, mas o destino não. A apresentação é ao representante do Ministério Público.",
+    "O Conselho Tutelar não recebe essa apresentação. Ela é feita ao Ministério Público.",
+    "A lei não dá cinco dias. Ela manda apresentar no mesmo dia ou no primeiro dia útil imediato.",
+    "O termo é de apresentação ao Ministério Público no mesmo dia ou, sendo impossível, no primeiro dia útil imediato.",
+    "A lei não conta em horas nesse ponto. O limite é o primeiro dia útil imediato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Separe duas perguntas: a quem o adolescente se apresenta e até quando.",
+   "macete": "Liberou com os pais: Ministério Público no mesmo dia ou no próximo dia útil."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um adolescente não foi liberado, e a apresentação imediata ao Ministério Público é impossível. A cidade não tem entidade de atendimento nem delegacia especializada. Pelo ECA, ele aguardará:",
+   "alternativas": [
+    "em dependência separada da destinada a maiores, por até 24 horas.",
+    "em dependência separada da destinada a maiores, por até 5 dias.",
+    "em cela comum da delegacia, sob vigilância, por até 24 horas.",
+    "em casa de família acolhedora, até a data da apresentação.",
+    "em dependência separada da destinada a maiores, por até 45 dias."
+   ],
+   "correta": "A",
+   "base": "ECA, art. 175, §§ 1º e 2º",
+   "trecho": "o adolescente aguardará a apresentação em dependência separada da destinada a maiores",
+   "explicacao": "São dois cuidados: lugar separado dos maiores e tempo curto, sem exceção. A banca mistura os três prazos do ECA: 24 horas para apresentar, 5 dias para remover e 45 dias de internação provisória.",
+   "comentarios": [
+    "A lei exige separação dos maiores e não deixa passar do prazo de vinte e quatro horas em nenhuma hipótese.",
+    "Cinco dias é o limite para aguardar remoção depois da internação decretada. Aqui o prazo é menor.",
+    "O prazo está certo, mas o lugar não. A dependência deve ser separada da destinada a maiores.",
+    "O acolhimento familiar é medida de proteção. A lei manda aguardar em dependência separada.",
+    "Quarenta e cinco dias é o máximo da internação antes da sentença, e não desta espera."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "conceito",
+    "conceito",
+    "numero"
+   ],
+   "dica": "Identifique em que fase o caso está: ainda não houve decisão do juiz.",
+   "macete": "Apresentar ao Ministério Público: 24 horas. Esperar remoção: 5 dias. Internação provisória: 45 dias."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O juiz decretou a internação de um adolescente, mas não há entidade adequada na comarca, e a transferência imediata é impossível. Segundo o ECA, ele poderá aguardar a remoção em repartição policial:",
+   "alternativas": [
+    "em seção isolada dos adultos, por no máximo 45 dias.",
+    "em qualquer seção, por no máximo 5 dias.",
+    "em seção isolada dos adultos, por no máximo 5 dias.",
+    "em seção isolada dos adultos, por no máximo 24 horas.",
+    "em seção isolada dos adultos, sem prazo definido."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 185, § 2º",
+   "trecho": "não podendo ultrapassar o prazo máximo de cinco dias, sob pena de responsabilidade",
+   "explicacao": "A internação nunca é cumprida em estabelecimento prisional. A repartição policial é só um lugar de espera, com separação e prazo curto. A banca troca esse prazo pelos outros dois do ato infracional.",
+   "comentarios": [
+    "Quarenta e cinco dias é o teto da internação provisória, e não da espera na repartição policial.",
+    "O prazo confere, mas a seção precisa ser isolada dos adultos e ter instalações apropriadas.",
+    "A lei exige seção isolada dos adultos, instalações apropriadas e respeito ao máximo de cinco dias.",
+    "Vinte e quatro horas é o prazo de apresentação ao Ministério Público, uma fase anterior.",
+    "Há prazo máximo, e passar dele gera responsabilidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    null,
+    "numero",
+    "conceito"
+   ],
+   "dica": "Note que o juiz já decidiu. A espera agora é por transporte até a entidade certa.",
+   "macete": "Espera pela remoção: seção isolada e, no máximo, cinco dias."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Há prova da materialidade de um ato infracional, mas, quanto à autoria, existem só indícios suficientes. Sem remissão no caso, a medida socioeducativa que o ECA permite aplicar com esse conjunto é:",
+   "alternativas": [
+    "a prestação de serviços à comunidade.",
+    "a liberdade assistida.",
+    "a obrigação de reparar o dano.",
+    "a semiliberdade.",
+    "a advertência."
+   ],
+   "correta": "E",
+   "base": "ECA, art. 114, parágrafo único",
+   "trecho": "A advertência poderá ser aplicada sempre que houver prova da materialidade e indícios suficientes da autoria",
+   "explicacao": "O art. 114 separa as medidas: da reparação do dano à internação, a autoria precisa de provas suficientes. Só a advertência aceita indícios de autoria, desde que a materialidade esteja provada.",
+   "comentarios": [
+    "Essa medida pede provas suficientes da autoria e da materialidade. Indícios de autoria não bastam.",
+    "A liberdade assistida está entre as medidas que exigem provas suficientes também da autoria.",
+    "Reparar o dano também depende de provas suficientes da autoria, e não só de indícios.",
+    "A semiliberdade restringe a liberdade e exige provas suficientes da autoria e da materialidade.",
+    "Para a advertência bastam a prova da materialidade e os indícios suficientes da autoria."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Compare a força da prova disponível com o peso de cada medida.",
+   "macete": "Advertência: materialidade provada e autoria com indícios suficientes."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um adolescente recebe a remissão. Conforme o art. 127 do ECA, a remissão pode incluir a aplicação de:",
+   "alternativas": [
+    "semiliberdade, mas não de internação.",
+    "liberdade assistida, mas não de semiliberdade nem de internação.",
+    "internação, se o ato foi cometido com violência a pessoa.",
+    "advertência apenas, por ser a medida mais leve.",
+    "qualquer medida socioeducativa, sem nenhuma exceção prevista."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 127",
+   "trecho": "exceto a colocação em regime de semi-liberdade e a internação",
+   "explicacao": "A remissão não significa reconhecer a responsabilidade nem conta como antecedente. Ela pode vir com medida, desde que não seja semiliberdade nem internação. A banca corta a exceção pela metade.",
+   "comentarios": [
+    "As duas estão na exceção da lei. A semiliberdade também não pode acompanhar a remissão.",
+    "A remissão pode vir com qualquer medida prevista em lei, exceto semiliberdade e internação.",
+    "A internação está excluída da remissão, sem ressalva para atos violentos.",
+    "A advertência cabe, mas não sozinha na lista. Outras medidas em meio aberto também são possíveis.",
+    "A lei traz exceção expressa para as duas medidas que atingem a liberdade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "A remissão é uma forma de perdão. Pense em quais medidas combinam com ela.",
+   "macete": "Remissão combina com medida em meio aberto. Semiliberdade e internação ficam fora."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Para executar uma decisão que protege um adolescente ameaçado, o Conselho Tutelar precisa de serviço público da área de segurança. De acordo com o ECA, o Conselho:",
+   "alternativas": [
+    "pode requisitar serviço apenas de saúde, de educação e de assistência social.",
+    "deve pedir ao juiz, o único que requisita serviço de segurança.",
+    "deve pedir ao Ministério Público, que faz a requisição por ele.",
+    "pode requisitar o serviço, pois a segurança está na lista da lei.",
+    "pode sugerir o serviço, sem poder de requisitar a sua prestação."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 136, III, a",
+   "trecho": "requisitar serviços públicos nas áreas de saúde, educação, assistência social, previdência, trabalho e segurança",
+   "explicacao": "A lei quer que a decisão do Conselho Tutelar saia do papel. Por isso ele requisita serviços em saúde, educação, assistência social, previdência, trabalho e segurança. A banca corta a lista ou troca o verbo.",
+   "comentarios": [
+    "A lista é maior: também inclui previdência, trabalho e segurança.",
+    "A lei dá ao próprio Conselho Tutelar o poder de requisitar para executar suas decisões.",
+    "O Conselho não depende do Ministério Público para requisitar esses serviços.",
+    "O art. 136 permite requisitar serviços em seis áreas, e a segurança é uma delas.",
+    "O verbo da lei é requisitar, mais forte do que sugerir ou solicitar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "orgao",
+    "orgao",
+    null,
+    "verbo"
+   ],
+   "dica": "Recorde os poderes que o Conselho Tutelar tem para fazer valer as próprias decisões.",
+   "macete": "O Conselho Tutelar requisita: saúde, educação, assistência, previdência, trabalho e segurança."
+  },
+  {
+   "id": "q13",
+   "enunciado": "O dono de uma pensão tranca a porta para impedir a ação de um membro do Conselho Tutelar, que exercia função prevista no ECA. A conduta do dono é:",
+   "alternativas": [
+    "crime, com detenção de seis meses a dois anos.",
+    "infração administrativa, punida com multa.",
+    "crime, com reclusão de dois a quatro anos.",
+    "crime, com detenção de um a três anos.",
+    "infração administrativa, se for reincidente."
+   ],
+   "correta": "A",
+   "base": "ECA, art. 236",
+   "trecho": "Impedir ou embaraçar a ação de autoridade judiciária, membro do Conselho Tutelar ou representante do Ministério Público",
+   "explicacao": "O art. 236 protege o trabalho do juiz, do Conselho Tutelar e do Ministério Público. Basta embaraçar a ação. A banca joga o fato para o capítulo das infrações administrativas ou muda a pena.",
+   "comentarios": [
+    "O art. 236 pune com detenção de seis meses a dois anos quem impede ou embaraça a ação do conselheiro.",
+    "O fato está entre os crimes do ECA, e não entre as infrações administrativas.",
+    "A pena desse crime é de detenção, com limites menores.",
+    "A espécie de pena está certa, mas os limites são de seis meses a dois anos.",
+    "Desde a primeira vez o fato já é crime. A reincidência não muda a natureza."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Lembre que o ECA separa os crimes das infrações administrativas, punidas com multa.",
+   "macete": "Embaraçou juiz, promotor ou conselheiro tutelar: detenção de seis meses a dois anos."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Um guarda publica em rede social, sem autorização, vídeo em que se reconhece o rosto de um adolescente apreendido por ato infracional. Segundo o art. 247 do ECA, exibir essa imagem é:",
+   "alternativas": [
+    "conduta permitida, se o nome do adolescente não aparecer no vídeo nem na legenda.",
+    "conduta permitida, se a apreensão ocorreu em lugar público.",
+    "infração administrativa, com multa de três a vinte salários de referência.",
+    "infração administrativa, com multa de vinte a cem salários de referência.",
+    "infração administrativa, com multa aplicável só a órgão de imprensa."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 247, § 1º",
+   "trecho": "de forma a permitir sua identificação",
+   "explicacao": "A lei protege a identidade do adolescente a quem se atribui ato infracional. A redação de 2024 fala em imagem, vídeo ou corrente de vídeo. A banca apela para a falta do nome ou para o lugar público.",
+   "comentarios": [
+    "A lei não exige o nome. Basta que a imagem permita a identificação.",
+    "O lugar da gravação não afasta a proteção da identidade do adolescente.",
+    "O § 1º aplica a mesma multa a quem exibe imagem que permita identificar o adolescente envolvido em ato infracional.",
+    "Essa faixa aparece em infrações ligadas a espetáculos e programação. No art. 247 a multa é menor.",
+    "A regra vale para quem exibe ou transmite a imagem. Não é exclusiva da imprensa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "numero",
+    "palavra"
+   ],
+   "dica": "Pergunte o que a lei quer proteger quando limita a exposição do adolescente.",
+   "macete": "Vídeo que identifica adolescente em ato infracional: multa de três a vinte salários de referência."
+  }
+ ]
+}

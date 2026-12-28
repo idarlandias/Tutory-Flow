@@ -1,0 +1,561 @@
+{
+ "chave": "quiz-di-art-5-casos",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Art. 5º em casos práticos",
+ "assunto": "Direitos e garantias fundamentais (art. 5)",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Constituição Federal, art. 5º, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Casa, sigilo e reunião",
+   "pontos": [
+    {
+     "texto": "Flagrante delito autoriza a entrada na casa a qualquer hora, sem ordem judicial. A ordem do juiz só serve durante o dia.",
+     "base": "CF, art. 5º, XI"
+    },
+    {
+     "texto": "Escuta telefônica depende de ordem judicial. Delegado e Ministério Público podem pedir, mas quem autoriza é o juiz.",
+     "base": "CF, art. 5º, XII"
+    },
+    {
+     "texto": "O aviso prévio não garante a praça para quem chega depois: a reunião não pode frustrar outra já convocada para o mesmo local.",
+     "base": "CF, art. 5º, XVI"
+    }
+   ]
+  },
+  {
+   "titulo": "Prisão e defesa",
+   "pontos": [
+    {
+     "texto": "Fora do flagrante, a prisão pede ordem escrita e fundamentada de juiz. Ordem verbal de delegado não basta.",
+     "base": "CF, art. 5º, LXI"
+    },
+    {
+     "texto": "A Constituição manda avisar o juiz e a família, ou a pessoa indicada pelo preso, imediatamente. O prazo de 24 horas é do CPP e trata do auto.",
+     "base": "CF, art. 5º, LXII"
+    },
+    {
+     "texto": "Contraditório e ampla defesa valem no processo judicial e também no administrativo.",
+     "base": "CF, art. 5º, LV"
+    }
+   ]
+  },
+  {
+   "titulo": "Remédios",
+   "pontos": [
+    {
+     "texto": "Mandado de segurança é o que sobra: direito líquido e certo que não cabe em habeas corpus nem em habeas data.",
+     "base": "CF, art. 5º, LXIX"
+    },
+    {
+     "texto": "Habeas data só alcança informações da própria pessoa que entra com a ação.",
+     "base": "CF, art. 5º, LXXII"
+    },
+    {
+     "texto": "Quem perde ação popular sem má-fé não paga custas nem ônus da sucumbência.",
+     "base": "CF, art. 5º, LXXIII"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O preso tem direito de saber quem o prendeu?",
+   "verso": "Sim. Tem direito à identificação dos responsáveis por sua prisão ou por seu interrogatório policial.",
+   "base": "CF, art. 5º, LXIV"
+  },
+  {
+   "id": "c02",
+   "frente": "O habeas data serve só para conhecer dados?",
+   "verso": "Não. Serve também para retificar dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo.",
+   "base": "CF, art. 5º, LXXII, b"
+  },
+  {
+   "id": "c03",
+   "frente": "Que critérios separam os estabelecimentos onde a pena é cumprida?",
+   "verso": "A natureza do delito, a idade e o sexo do apenado.",
+   "base": "CF, art. 5º, XLVIII"
+  },
+  {
+   "id": "c04",
+   "frente": "O que a Constituição assegura às presidiárias que amamentam?",
+   "verso": "Condições para que possam permanecer com seus filhos durante o período de amamentação.",
+   "base": "CF, art. 5º, L"
+  },
+  {
+   "id": "c05",
+   "frente": "Quem pode ser responsável pela ilegalidade no mandado de segurança?",
+   "verso": "Autoridade pública ou agente de pessoa jurídica no exercício de atribuições do Poder Público.",
+   "base": "CF, art. 5º, LXIX"
+  },
+  {
+   "id": "c06",
+   "frente": "Partido político pode impetrar mandado de segurança coletivo?",
+   "verso": "Sim, se tiver representação no Congresso Nacional.",
+   "base": "CF, art. 5º, LXX, a"
+  },
+  {
+   "id": "c07",
+   "frente": "Alguém pode ser obrigado a continuar em uma associação?",
+   "verso": "Não. Ninguém poderá ser compelido a associar-se ou a permanecer associado.",
+   "base": "CF, art. 5º, XX"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Às 2 horas da madrugada, guardas municipais veem, pela janela de uma casa, um homem esfaqueando outro. Eles não têm ordem judicial nem conseguem autorização do morador. Pelo art. 5º, XI, da Constituição, a entrada imediata na casa é:",
+   "alternativas": [
+    "lícita, pois há flagrante delito, que vale a qualquer hora.",
+    "ilícita, pois à noite só se entra com ordem judicial.",
+    "ilícita, pois o consentimento do morador nunca é dispensado.",
+    "lícita, desde que um juiz confirme a entrada em 24 horas.",
+    "lícita, pois a proteção da casa só existe durante o dia."
+   ],
+   "correta": "A",
+   "base": "CF, art. 5º, XI",
+   "trecho": "salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial",
+   "explicacao": "O inciso XI lista quatro situações em que se entra sem consentimento. Três valem a qualquer hora: flagrante, desastre e socorro. Só a determinação judicial fica presa ao dia, e a banca costuma levar esse limite para o flagrante.",
+   "comentarios": [
+    "A Constituição ressalva o flagrante delito sem limitar o horário. O limite do dia aparece só para a ordem judicial.",
+    "É o contrário: a ordem judicial é justamente a que só vale durante o dia. À noite, o que autoriza a entrada é flagrante, desastre ou socorro.",
+    "O texto traz ressalvas em que o consentimento é dispensado: flagrante, desastre, socorro e ordem judicial durante o dia.",
+    "O inciso XI não exige confirmação judicial posterior nem fixa prazo. O flagrante, sozinho, autoriza a entrada.",
+    "A casa é asilo inviolável de dia e de noite. O dia aparece no texto apenas como limite para cumprir ordem judicial."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Separe as hipóteses do inciso que têm limite de horário das que não têm.",
+   "macete": "Flagrante, desastre e socorro: qualquer hora. Ordem do juiz: só de dia.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um delegado mandou, por telefone, que uma equipe prendesse Hélio, suspeito de um furto ocorrido no mês anterior. Não havia situação de flagrante nem ordem de juiz, e Hélio é civil. Pelo art. 5º, LXI, da Constituição, a prisão seria:",
+   "alternativas": [
+    "legal, se o delegado puser a ordem por escrito no mesmo dia.",
+    "ilegal, pois faltam o flagrante e a ordem escrita do juiz.",
+    "legal, pois o furto é crime e a suspeita já permite prender.",
+    "ilegal, pois civil só pode ser preso em flagrante delito.",
+    "legal, pois ordem verbal vale quando parte de autoridade."
+   ],
+   "correta": "B",
+   "base": "CF, art. 5º, LXI",
+   "trecho": "ninguém será preso senão em flagrante delito ou por ordem escrita e fundamentada de autoridade judiciária competente",
+   "explicacao": "São dois caminhos para prender: flagrante ou ordem escrita e fundamentada do juiz. A ressalva militar, de transgressão e crime propriamente militar, não ajuda, porque Hélio é civil. A banca troca o juiz pelo delegado.",
+   "comentarios": [
+    "A forma escrita não resolve, porque a ordem tem de vir de autoridade judiciária. Delegado não é juiz.",
+    "Sem flagrante, a prisão pede ordem escrita e fundamentada de autoridade judiciária competente. Aqui não há nenhuma das duas bases.",
+    "Suspeita não substitui o flagrante nem a ordem judicial. O crime ocorreu um mês antes e não estava em curso.",
+    "Civil também pode ser preso por ordem escrita e fundamentada do juiz. O flagrante não é o único caminho.",
+    "O texto pede ordem escrita e fundamentada. Ordem verbal, de quem quer que seja, não atende à Constituição."
+   ],
+   "pegadinhas": [
+    "orgao",
+    null,
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Veja quem deu a ordem, de que forma e quando o crime aconteceu.",
+   "macete": "Prisão: ou flagrante, ou ordem escrita, fundamentada e de juiz.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Breno foi preso em flagrante e pediu que avisassem sua irmã. Segundo o texto da Constituição, a prisão e o local onde Breno se encontra serão comunicados:",
+   "alternativas": [
+    "em até 24 horas ao juiz competente e à pessoa que ele indicou.",
+    "imediatamente ao juiz competente, e à família após a audiência.",
+    "imediatamente ao juiz competente e à pessoa que ele indicou.",
+    "imediatamente à Defensoria Pública, que depois avisa o juiz.",
+    "em até 48 horas à família, e ao juiz ao fim do inquérito."
+   ],
+   "correta": "C",
+   "base": "CF, art. 5º, LXII",
+   "trecho": "serão comunicados imediatamente ao juiz competente e à família do preso ou à pessoa por ele indicada",
+   "explicacao": "São dois destinatários e um só tempo: o juiz e a família, ou a pessoa que o preso escolher, avisados imediatamente. A troca comum é pôr as 24 horas do CPP no lugar da palavra imediatamente.",
+   "comentarios": [
+    "A Constituição manda comunicar imediatamente. As 24 horas estão no CPP, para enviar o auto de prisão e entregar a nota de culpa.",
+    "A família ou a pessoa indicada é avisada junto com o juiz. O texto não manda esperar audiência.",
+    "O inciso manda avisar na hora o juiz competente e a família do preso ou a pessoa por ele indicada, como a irmã.",
+    "O texto constitucional manda avisar direto o juiz competente. A Defensoria não aparece nesse inciso como intermediária.",
+    "Não há esses prazos. A comunicação ao juiz e à família, ou à pessoa indicada, é imediata."
+   ],
+   "pegadinhas": [
+    "numero",
+    "lista",
+    null,
+    "orgao",
+    "numero"
+   ],
+   "dica": "Confira no inciso dois pontos: quando se avisa e quem é avisado.",
+   "macete": "Avisar juiz e família: imediatamente. As 24 horas são do auto de prisão.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Levado à delegacia, Caio pediu a presença de seu advogado. Responderam que esse direito só começa quando o caso chega ao juiz. De acordo com o art. 5º, LXIII, da Constituição, a resposta está:",
+   "alternativas": [
+    "certa, pois na delegacia só existe o direito ao silêncio.",
+    "certa, se o crime investigado for inafiançável.",
+    "errada, mas só para o preso que não puder pagar advogado.",
+    "errada, pois o preso já tem assistência de advogado assegurada.",
+    "certa, salvo se o delegado autorizar a entrada do advogado."
+   ],
+   "correta": "D",
+   "base": "CF, art. 5º, LXIII",
+   "trecho": "o preso será informado de seus direitos, entre os quais o de permanecer calado, sendo-lhe assegurada a assistência da família e de advogado",
+   "explicacao": "O direito nasce com a prisão. O inciso reúne três garantias: ser informado dos direitos, poder ficar calado e ter assistência da família e de advogado. Nenhuma delas espera o juiz.",
+   "comentarios": [
+    "O silêncio é um dos direitos do preso, não o único. A assistência da família e de advogado vem na mesma frase.",
+    "O inciso não separa crimes afiançáveis de inafiançáveis. A assistência é assegurada a todo preso.",
+    "A insuficiência de recursos importa para a assistência jurídica gratuita do Estado. O direito a advogado é de todo preso.",
+    "O preso tem assegurada a assistência da família e de advogado. O texto liga o direito à condição de preso, e não à fase do processo.",
+    "O direito vem da Constituição e não depende de autorização do delegado."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    null,
+    "orgao"
+   ],
+   "dica": "Pense a quem o inciso dá o direito: ao preso ou ao réu em juízo?",
+   "macete": "Preso: informado, calado se quiser, com família e advogado.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Dário foi preso legalmente. A lei admite liberdade provisória para o caso dele, mas a autoridade quer mantê-lo preso porque ele não tem dinheiro para a fiança. Pelo art. 5º, LXVI, da Constituição:",
+   "alternativas": [
+    "a prisão continua, pois liberdade provisória exige fiança.",
+    "a prisão continua até a sentença, por ter sido legal.",
+    "a prisão deve ser relaxada, por ter se tornado ilegal na origem.",
+    "a fiança deve ser paga pela família em até 24 horas.",
+    "ninguém será mantido preso se a lei admitir a liberdade provisória."
+   ],
+   "correta": "E",
+   "base": "CF, art. 5º, LXVI",
+   "trecho": "quando a lei admitir a liberdade provisória, com ou sem fiança",
+   "explicacao": "Se a lei admite a liberdade provisória, a pessoa não será levada à prisão nem mantida nela. A expressão com ou sem fiança mostra que a falta de dinheiro, sozinha, não decide. A banca troca liberdade provisória por relaxamento, que é para prisão ilegal.",
+   "comentarios": [
+    "A Constituição fala em liberdade provisória com ou sem fiança. O pagamento não é requisito em todo caso.",
+    "Prisão legal também cede quando a lei admite a liberdade provisória. Ela não precisa durar até a sentença.",
+    "Relaxamento é para prisão ilegal. Esta foi legal, e a saída adequada é a liberdade provisória.",
+    "O inciso não fixa prazo nem passa a obrigação à família. Ele proíbe manter preso quem pode responder solto.",
+    "O inciso proíbe levar ou manter na prisão quando a lei admite liberdade provisória, com ou sem fiança."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    "numero",
+    null
+   ],
+   "dica": "Lembre as duas formas que a liberdade provisória pode ter.",
+   "macete": "Prisão ilegal: relaxa. Prisão legal com liberdade admitida: solta, com ou sem fiança.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Três pessoas têm dívidas. Ivo não pagou o aluguel. Lia deixou de pagar o cartão. Ney, embora tivesse dinheiro, decidiu não pagar a pensão alimentícia do filho. Segundo o art. 5º, LXVII, da Constituição, cabe prisão civil por dívida contra:",
+   "alternativas": [
+    "Ney, apenas.",
+    "Ivo e Ney, apenas.",
+    "Lia e Ney, apenas.",
+    "Ivo, Lia e Ney.",
+    "Ivo e Lia, apenas."
+   ],
+   "correta": "A",
+   "base": "CF, art. 5º, LXVII",
+   "trecho": "salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia",
+   "explicacao": "A regra é que dívida não leva à prisão civil. A ressalva da pensão exige que o não pagamento seja voluntário e inescusável, e Ney tinha dinheiro e escolheu não pagar.",
+   "comentarios": [
+    "A exceção alcança quem deixa de pagar obrigação alimentícia por vontade própria e sem desculpa. É o caso de Ney.",
+    "Aluguel atrasado não autoriza prisão civil. Das três dívidas, só a pensão alimentícia está na ressalva.",
+    "Dívida de cartão é dívida comum e não leva à prisão civil. Só a obrigação alimentícia do caso entra na ressalva.",
+    "A regra é não haver prisão civil por dívida. Aluguel e cartão ficam na regra geral.",
+    "Aluguel e cartão são dívidas comuns e não levam à prisão civil. Ficou de fora justamente quem se enquadra na ressalva."
+   ],
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Separe a regra geral sobre dívidas da ressalva que a Constituição faz.",
+   "macete": "Dívida comum não prende. Pensão não paga por vontade própria, sim.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um grupo pacífico e sem armas avisou a Prefeitura de que faria um ato no domingo, às 9 horas, na praça central. Outro grupo já havia convocado reunião para a mesma praça, no mesmo horário, e as duas não cabem ali. Pela Constituição, o grupo que chegou depois:",
+   "alternativas": [
+    "pode manter o ato, pois já cumpriu a exigência do aviso.",
+    "não pode frustrar a reunião convocada antes para o local.",
+    "pode manter o ato, se a Prefeitura der autorização.",
+    "não pode reunir-se na praça, por ser local aberto ao público.",
+    "não pode fazer o ato sem ordem judicial que fixe a data."
+   ],
+   "correta": "B",
+   "base": "CF, art. 5º, XVI",
+   "trecho": "desde que não frustrem outra reunião anteriormente convocada para o mesmo local",
+   "explicacao": "O inciso junta vários requisitos: fim pacífico, sem armas, local aberto ao público, aviso prévio e não frustrar reunião anterior no mesmo local. O segundo grupo cumpriu quase todos, mas falhou no último.",
+   "comentarios": [
+    "O aviso é só um dos requisitos. O texto também proíbe frustrar reunião já convocada para o mesmo local.",
+    "A liberdade de reunião vale desde que não frustre outra anteriormente convocada para o mesmo local.",
+    "A reunião independe de autorização, e a Prefeitura não pode usá-la para atropelar a reunião convocada antes.",
+    "É justamente em locais abertos ao público que a Constituição garante a reunião. O problema é a outra já convocada.",
+    "Reunião não depende de ordem do juiz nem de autorização. Exige aviso à autoridade competente e respeito à convocada antes."
+   ],
+   "pegadinhas": [
+    "lista",
+    null,
+    "conceito",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Repasse todos os requisitos do inciso, não só os mais lembrados.",
+   "macete": "Reunião: paz, sem armas, aviso prévio e respeito a quem convocou antes.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Para apurar um crime, uma equipe quer ouvir em tempo real as conversas telefônicas de um suspeito, sem que ele saiba. De acordo com o art. 5º, XII, da Constituição, a medida depende de ordem:",
+   "alternativas": [
+    "do delegado que preside o inquérito, na forma da lei.",
+    "do Ministério Público, titular da ação penal pública.",
+    "do comandante da corporação, em caso de urgência.",
+    "de comissão parlamentar, por ser fato de interesse público.",
+    "do juiz, nas hipóteses e na forma que a lei estabelecer."
+   ],
+   "correta": "E",
+   "base": "CF, art. 5º, XII",
+   "trecho": "por ordem judicial, nas hipóteses e na forma que a lei estabelecer",
+   "explicacao": "O inciso protege o sigilo e abre a exceção das comunicações telefônicas com três filtros: ordem judicial, hipóteses e forma previstas em lei, e finalidade penal. A troca da banca é o órgão que manda.",
+   "comentarios": [
+    "O delegado pode pedir a medida, mas a Constituição exige ordem judicial para afastar o sigilo das comunicações telefônicas.",
+    "Ser titular da ação penal não dá ao Ministério Público o poder de autorizar a escuta. O texto fala em ordem judicial.",
+    "Não há exceção de urgência para o comando. A ordem tem de ser judicial, nas hipóteses e na forma da lei.",
+    "O inciso exige ordem judicial. Interesse público não troca o juiz por outro órgão na escuta telefônica.",
+    "O sigilo das comunicações telefônicas só cede por ordem judicial, nos casos e na forma da lei, para fins penais."
+   ],
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "A pergunta é sobre quem manda, não sobre quem pede.",
+   "macete": "Escuta telefônica: juiz manda, lei diz como, finalidade é penal.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Com documentos, Lúcia provou ter direito líquido e certo a uma licença. A autoridade municipal negou o pedido de forma ilegal. O caso não trata de liberdade de ir e vir nem de informações pessoais em banco de dados. O remédio constitucional adequado é:",
+   "alternativas": [
+    "o habeas data.",
+    "o mandado de injunção.",
+    "a ação popular.",
+    "o mandado de segurança.",
+    "o habeas corpus."
+   ],
+   "correta": "D",
+   "base": "CF, art. 5º, LXIX",
+   "trecho": "para proteger direito líquido e certo, não amparado por habeas corpus ou habeas data",
+   "explicacao": "O mandado de segurança entra quando há direito líquido e certo, ilegalidade ou abuso de autoridade e não cabem habeas corpus nem habeas data. O enunciado afastou os dois de propósito.",
+   "comentarios": [
+    "Habeas data serve para conhecer ou retificar informações da própria pessoa em banco de dados. O caso é de licença negada.",
+    "O mandado de injunção é para a falta de norma regulamentadora. Aqui a norma existe e foi desrespeitada.",
+    "A ação popular anula ato lesivo ao patrimônio público, à moralidade e a outros bens coletivos. Lúcia defende direito próprio.",
+    "Protege direito líquido e certo não amparado por habeas corpus nem habeas data, contra ilegalidade de autoridade pública.",
+    "O habeas corpus protege a liberdade de locomoção, e o enunciado diz que ela não está em jogo."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte que tipo de direito ela tem e quem o desrespeitou.",
+   "macete": "Direito líquido e certo sem corpus nem data: mandado de segurança.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Marta desconfia do vizinho e quer entrar com habeas data para conhecer o que consta sobre ele em um banco de dados público. Pelo art. 5º, LXXII, da Constituição, o pedido:",
+   "alternativas": [
+    "cabe, pois o banco de dados é de caráter público.",
+    "cabe, desde que Marta pague as custas da ação.",
+    "não cabe, pois as informações não são sobre ela mesma.",
+    "não cabe, pois ele serve apenas para corrigir dados.",
+    "cabe, se o vizinho for servidor do mesmo município."
+   ],
+   "correta": "C",
+   "base": "CF, art. 5º, LXXII, a",
+   "trecho": "para assegurar o conhecimento de informações relativas à pessoa do impetrante",
+   "explicacao": "Impetrante é quem entra com a ação. O habeas data protege o acesso da pessoa aos próprios dados, em registros de entidades governamentais ou de caráter público. Não serve para investigar terceiros.",
+   "comentarios": [
+    "O caráter público do banco é um dos requisitos. Falta o outro: as informações precisam ser da própria pessoa que pede.",
+    "O habeas data é gratuito, e pagar não resolveria. O obstáculo é pedir informações sobre outra pessoa.",
+    "O habeas data assegura o conhecimento de informações relativas à pessoa do impetrante, isto é, de quem entra com a ação.",
+    "Serve para conhecer e também para retificar dados. O que impede o pedido é tratar-se de dados do vizinho.",
+    "O cargo do vizinho não muda a regra. O texto exige que os dados sejam de quem impetra a ação."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Repare de quem são os dados que ela quer conhecer.",
+   "macete": "Habeas data: meus dados, para conhecer ou corrigir. Dados dos outros, não.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "De boa-fé, o eleitor Osmar propôs ação popular para anular um ato da Prefeitura que julgava lesivo ao patrimônio público. A Justiça negou o pedido. Não houve prova de má-fé. Quanto às custas judiciais e ao ônus da sucumbência, Osmar:",
+   "alternativas": [
+    "paga apenas as custas judiciais.",
+    "paga apenas o ônus da sucumbência.",
+    "paga os dois, porque perdeu a ação.",
+    "fica isento dos dois.",
+    "fica isento só se provar pobreza."
+   ],
+   "correta": "D",
+   "base": "CF, art. 5º, LXXIII",
+   "trecho": "ficando o autor, salvo comprovada má-fé, isento de custas judiciais e do ônus da sucumbência",
+   "explicacao": "A Constituição protege o cidadão que age de boa-fé para que o medo de pagar não o afaste da ação popular. A isenção vale mesmo quando ele perde. Só a má-fé comprovada muda isso.",
+   "comentarios": [
+    "A isenção cobre as duas coisas: custas judiciais e ônus da sucumbência. O texto não separa uma da outra.",
+    "O ônus da sucumbência também está na isenção, junto com as custas judiciais.",
+    "Perder a ação não basta. A cobrança só existe com má-fé comprovada, e o enunciado diz que ela não houve.",
+    "O autor da ação popular é isento de custas judiciais e do ônus da sucumbência, salvo comprovada má-fé.",
+    "A isenção não depende da renda do autor. A única ressalva é a má-fé comprovada."
+   ],
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre por que a Constituição quis estimular o cidadão a propor essa ação.",
+   "macete": "Ação popular sem má-fé: não paga custas nem sucumbência.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Durante uma enchente com risco iminente para moradores, a autoridade competente usou o barco de Otávio no resgate, sem esperar a concordância dele. O barco foi devolvido sem nenhum dano. Pelo art. 5º, XXV, da Constituição, Otávio:",
+   "alternativas": [
+    "não tem indenização a receber, pois não houve dano.",
+    "tem direito a indenização prévia, em dinheiro.",
+    "tem direito a indenização pelo simples uso do barco.",
+    "tem direito a indenização, por não ter autorizado o uso.",
+    "não tem indenização a receber, pois o uso foi público."
+   ],
+   "correta": "A",
+   "base": "CF, art. 5º, XXV",
+   "trecho": "assegurada ao proprietário indenização ulterior, se houver dano",
+   "explicacao": "Em iminente perigo público, a autoridade competente pode usar a propriedade particular. A palavra ulterior quer dizer posterior, e o final do inciso traz a condição: se houver dano. A banca mistura com a desapropriação, que pede indenização prévia.",
+   "comentarios": [
+    "A indenização é posterior e depende de dano. Sem dano ao barco, não há o que indenizar.",
+    "Indenização justa e prévia em dinheiro é a regra da desapropriação. No perigo público, ela vem depois e só se houver dano.",
+    "O texto liga a indenização ao dano, e não ao uso em si. O barco voltou intacto.",
+    "A Constituição permite o uso em iminente perigo público e não exige a concordância do dono.",
+    "Uso público não elimina a indenização. Se houvesse dano, Otávio teria direito a ela depois."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia com atenção como o barco foi devolvido.",
+   "macete": "Perigo público: usa agora, indeniza depois, só se houver dano.",
+   "conferido": true
+  },
+  {
+   "id": "q13",
+   "enunciado": "Condenado a dois anos de prisão, Rui só foi solto dois anos e cinco meses depois de começar a cumprir a pena, por falha do sistema. Não houve erro na condenação. Pelo art. 5º, LXXV, da Constituição, o Estado:",
+   "alternativas": [
+    "não indeniza, pois a condenação foi correta.",
+    "não indeniza, salvo se Rui provar que é pobre.",
+    "indeniza, pois ele ficou preso além do tempo da sentença.",
+    "indeniza, se um novo processo o declarar inocente.",
+    "indeniza, desde que o atraso passe de um ano."
+   ],
+   "correta": "C",
+   "base": "CF, art. 5º, LXXV",
+   "trecho": "assim como o que ficar preso além do tempo fixado na sentença",
+   "explicacao": "São duas portas para a indenização: o erro judiciário e o tempo de prisão que passa do fixado na sentença. O caso de Rui entra pela segunda, sem precisar discutir a culpa dele no crime.",
+   "comentarios": [
+    "O inciso traz duas hipóteses: erro judiciário e prisão além do tempo da sentença. A segunda vale mesmo com condenação certa.",
+    "A renda do preso não importa aqui. A insuficiência de recursos é requisito da assistência jurídica gratuita.",
+    "Ficar preso além do tempo fixado na sentença gera, por si, o dever de indenizar do Estado.",
+    "Isso se liga ao erro judiciário, que é a outra hipótese. Aqui basta o tempo a mais na prisão.",
+    "A Constituição não fixa tempo mínimo. Basta ter ficado preso além do tempo fixado na sentença."
+   ],
+   "pegadinhas": [
+    "lista",
+    "conceito",
+    null,
+    "conceito",
+    "numero"
+   ],
+   "dica": "Recorde em que situações o inciso LXXV manda o Estado indenizar.",
+   "macete": "Estado indeniza: condenou errado ou prendeu além da conta.",
+   "conferido": true
+  },
+  {
+   "id": "q14",
+   "enunciado": "Um guarda municipal foi punido em processo administrativo disciplinar sem ter sido ouvido nem poder apresentar provas. A comissão alegou que a ampla defesa só é garantida perante o juiz. Pelo art. 5º, LV, da Constituição, a punição é:",
+   "alternativas": [
+    "válida, pois processo administrativo não tem contraditório.",
+    "inválida, pois a defesa vale também no processo administrativo.",
+    "válida, se a pena aplicada for apenas uma advertência.",
+    "inválida, pois só o juiz pode punir servidor público.",
+    "válida, desde que ele possa recorrer depois à Justiça."
+   ],
+   "correta": "B",
+   "base": "CF, art. 5º, LV",
+   "trecho": "aos litigantes, em processo judicial ou administrativo, e aos acusados em geral são assegurados o contraditório e ampla defesa",
+   "explicacao": "O inciso coloca lado a lado o processo judicial e o administrativo. Por isso o servidor precisa ter chance de se defender antes da punição. A banca costuma cortar a palavra administrativo da lista.",
+   "comentarios": [
+    "O texto cita o processo administrativo de forma expressa, junto com o judicial.",
+    "Contraditório e ampla defesa são assegurados aos litigantes em processo judicial ou administrativo.",
+    "O inciso não abre exceção para punição leve. A garantia vale para o processo, qualquer que seja a pena.",
+    "A Administração pode punir por processo administrativo. O defeito foi a falta de defesa, não a falta de juiz.",
+    "Poder ir à Justiça é outro direito. Ele não substitui a defesa dentro do próprio processo administrativo."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Lembre em quais tipos de processo a garantia aparece.",
+   "macete": "Contraditório e ampla defesa: na Justiça e na repartição.",
+   "conferido": true
+  }
+ ]
+}

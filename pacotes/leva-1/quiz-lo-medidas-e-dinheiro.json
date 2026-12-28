@@ -1,0 +1,430 @@
+{
+ "chave": "quiz-lo-medidas-e-dinheiro",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Medidas e dinheiro",
+ "assunto": "Sistema monetario brasileiro e sistema de medidas",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Inmetro, Quadro Geral de Unidades de Medida no Brasil",
+  "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/publicacoes/documentos-tecnicos-em-metrologia/quadro-geral-de-unidades-de-medida-no-brasil.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Converter sem errar",
+   "pontos": [
+    {
+     "texto": "De uma unidade grande para uma pequena, o número cresce. Se diminuiu, a conta foi feita ao contrário.",
+     "base": "Conversão"
+    },
+    {
+     "texto": "1 km² tem 100 ha, e 1 ha tem 10.000 m². De cm² para m², divida por 10.000, e não por 100.",
+     "base": "Inmetro, Quadro Geral de Unidades, tabela 5a"
+    },
+    {
+     "texto": "1 L equivale a 1 dm³, e 1 m³ tem 1.000 L. Antes de dividir em garrafas ou galões, passe tudo para litros.",
+     "base": "Inmetro, Quadro Geral de Unidades, tabela 5a"
+    },
+    {
+     "texto": "Escala 1 : 25.000 quer dizer que 1 cm no mapa vale 25.000 cm no terreno. Para quilômetro, corte cinco casas.",
+     "base": "Escala"
+    }
+   ]
+  },
+  {
+   "titulo": "Tempo e velocidade",
+   "pontos": [
+    {
+     "texto": "Some horas com horas e minutos com minutos. Passou de 60 minutos, vira 1 hora. Passou de 24 horas, tire 24.",
+     "base": "Tempo"
+    },
+    {
+     "texto": "Metros divididos por segundos dão m/s. Para km/h, multiplique por 3,6.",
+     "base": "Velocidade"
+    }
+   ]
+  },
+  {
+   "titulo": "Dinheiro",
+   "pontos": [
+    {
+     "texto": "Troco é valor entregue menos total da compra. Prova real: compra mais troco dá o valor entregue.",
+     "base": "Compras"
+    },
+    {
+     "texto": "Para comparar embalagens, calcule o preço de 1 kg ou de 1 L. O menor preço total pode ser o mais caro por quilo.",
+     "base": "Preço por unidade"
+    },
+    {
+     "texto": "Menor número de cédulas: comece pelas maiores e confira se o resto fecha. Com cédulas de 5 e de 2, R$ 8 pedem quatro de 2.",
+     "base": "Cédulas"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quantos hectares há em 1 km²?",
+   "verso": "100 hectares.",
+   "base": "Inmetro, tabela 5a"
+  },
+  {
+   "id": "c02",
+   "frente": "Quantos centímetros quadrados há em 1 m²?",
+   "verso": "10.000, porque são 100 × 100.",
+   "base": "Área"
+  },
+  {
+   "id": "c03",
+   "frente": "750 mL são quantos litros?",
+   "verso": "0,75 L. Divide-se por 1.000.",
+   "base": "Capacidade"
+  },
+  {
+   "id": "c04",
+   "frente": "De m/s para km/h: multiplica ou divide por 3,6?",
+   "verso": "Multiplica. O número em km/h é maior.",
+   "base": "Velocidade"
+  },
+  {
+   "id": "c05",
+   "frente": "Como se calcula o preço por quilograma?",
+   "verso": "Preço dividido pela massa em quilogramas.",
+   "base": "Preço por unidade"
+  },
+  {
+   "id": "c06",
+   "frente": "22 h 50 min mais 1 h 20 min dá que horas?",
+   "verso": "0 h 10 min do dia seguinte.",
+   "base": "Tempo"
+  },
+  {
+   "id": "c07",
+   "frente": "Na escala 1 : 10.000, 1 cm do mapa vale quantos metros?",
+   "verso": "100 metros, porque 10.000 cm são 100 m.",
+   "base": "Escala"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um parque municipal tem 2,5 km² de área. Em hectares, essa área corresponde a:",
+   "alternativas": [
+    "25 ha",
+    "2.500 ha",
+    "250 ha",
+    "2.500.000 ha",
+    "0,025 ha"
+   ],
+   "correta": "C",
+   "base": "Conversão de área",
+   "trecho": "2,5 km² = 2.500.000 m²; 2.500.000 ÷ 10.000 = 250",
+   "explicacao": "Em área, 1 km² tem 1.000.000 m² e 1 ha tem 10.000 m². Logo, 1 km² tem 100 ha. A troca comum é usar a razão do comprimento.",
+   "comentarios": [
+    "Aqui cada km² foi contado como 10 hectares. Um quilômetro quadrado tem 100 hectares.",
+    "Foi usada a razão 1.000, que serve para comprimento, de quilômetro para metro. Entre km² e hectare, a razão é 100.",
+    "São 2.500.000 m², e cada hectare tem 10.000 m². A divisão dá 250 hectares.",
+    "Esse é o número de metros quadrados. Ainda falta dividir pelos 10.000 m² de cada hectare.",
+    "A área foi dividida por 100, e não multiplicada. O hectare é menor que o km², então o número aumenta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Passe primeiro para metros quadrados. Lembre que o hectare é um quadrado de 100 metros de lado.",
+   "macete": "1 km² tem 100 hectares. 1 hectare tem 10.000 m²."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um adesivo de sinalização ocupa 4.500 cm². Em metros quadrados, essa área é de:",
+   "alternativas": [
+    "0,45 m²",
+    "45 m²",
+    "4,5 m²",
+    "0,045 m²",
+    "0,0045 m²"
+   ],
+   "correta": "A",
+   "base": "Conversão de área",
+   "trecho": "4.500 ÷ (100 × 100) = 0,45",
+   "explicacao": "Na área, os dois lados se convertem, e por isso a razão é 100 × 100. Quem divide só por 100 trata área como comprimento.",
+   "comentarios": [
+    "Um metro quadrado tem 100 × 100 = 10.000 cm². Então 4.500 ÷ 10.000 = 0,45.",
+    "A divisão foi por 100, que é a razão entre centímetro e metro. Em área, a razão é 10.000.",
+    "A divisão foi por 1.000, razão que serve para volume em degrau único. De cm² para m², são dois degraus de 100.",
+    "A divisão foi por 100.000, com uma casa a mais. Um metro quadrado tem 10.000 cm².",
+    "A divisão foi por 1.000.000, que é o número de cm³ em 1 m³. Aqui a grandeza é área."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Imagine um quadrado de 1 metro de lado e conte quantos quadradinhos de 1 centímetro cabem nele.",
+   "macete": "Comprimento anda de 10 em 10, área de 100 em 100, volume de 1.000 em 1.000."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um reservatório com 1,2 m³ de água vai encher garrafas de 750 mL. O número de garrafas cheias será de:",
+   "alternativas": [
+    "160",
+    "900",
+    "16.000",
+    "1.600",
+    "1.200"
+   ],
+   "correta": "D",
+   "base": "Volume e capacidade",
+   "trecho": "1,2 m³ = 1.200 L; 1.200 ÷ 0,75 = 1.600",
+   "explicacao": "Primeiro passe tudo para litros: 1 m³ tem 1.000 L e 750 mL são 0,75 L. Depois divida o total pelo que cabe em cada garrafa.",
+   "comentarios": [
+    "O reservatório foi contado com 120 L. Um metro cúbico tem 1.000 L, então 1,2 m³ são 1.200 L.",
+    "Houve multiplicação, 1.200 × 0,75. Para saber quantas vezes a garrafa cabe no total, divide-se.",
+    "Os 750 mL foram contados como 0,075 L. Dividindo por 1.000, o certo é 0,75 L.",
+    "São 1.200 L no reservatório e 0,75 L em cada garrafa. A divisão 1.200 ÷ 0,75 dá 1.600.",
+    "Esse é o número de litros, e serviria para garrafas de 1 litro. Cada garrafa leva só 750 mL."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "Escolha uma unidade só, litro ou mililitro, para o reservatório e para a garrafa.",
+   "macete": "1 m³ são 1.000 L; 1 L são 1.000 mL; então 1 cm³ é 1 mL."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Uma equipe carrega 3 caixas de 1,25 kg cada e 8 pacotes de 350 g cada. A massa total é de:",
+   "alternativas": [
+    "4,03 kg",
+    "6,55 kg",
+    "31,75 kg",
+    "1,60 kg",
+    "17,60 kg"
+   ],
+   "correta": "B",
+   "base": "Conversão de massa",
+   "trecho": "3 × 1,25 + 8 × 0,35 = 3,75 + 2,80 = 6,55",
+   "explicacao": "O enunciado mistura quilo e grama. Converta os gramas para quilos antes de somar e multiplique cada massa pela quantidade certa.",
+   "comentarios": [
+    "Os 350 g foram lidos como 0,035 kg. Dividindo por 1.000, cada pacote tem 0,35 kg.",
+    "As caixas somam 3,75 kg. Os pacotes somam 2.800 g, ou 2,8 kg. O total é 6,55 kg.",
+    "Os 2.800 g dos pacotes foram divididos por 100 e viraram 28 kg. A razão entre grama e quilo é 1.000.",
+    "Foi somada uma caixa com um pacote só. É preciso multiplicar pelas quantidades, 3 e 8.",
+    "A soma de uma caixa com um pacote foi multiplicada por 11. Cada massa tem a sua própria quantidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    null,
+    null
+   ],
+   "dica": "Há duas unidades de massa no enunciado. Calcule os dois grupos em separado e só depois some."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma ronda noturna começou às 21 h 40 min e durou 7 h 45 min. Ela terminou às:",
+   "alternativas": [
+    "4 h 25 min",
+    "4 h 40 min",
+    "5 h 10 min",
+    "6 h 25 min",
+    "5 h 25 min"
+   ],
+   "correta": "E",
+   "base": "Medida de tempo",
+   "trecho": "21 h 40 + 7 h 45 = 28 h 85 = 29 h 25; 29 h 25 - 24 h = 5 h 25",
+   "explicacao": "Os minutos somam 85, que são 1 h 25 min. As horas somam 28 mais essa 1, ou 29. Como o dia tem 24 horas, o relógio marca 5 h 25 min.",
+   "comentarios": [
+    "Os 85 minutos viraram 25, mas a hora que eles formam não foi somada. Faltou o vai um.",
+    "Só as 7 horas foram somadas. Ainda faltam os 45 minutos da duração da ronda.",
+    "Esse horário corresponde a uma ronda de 7 h 30 min. A duração informada é de 7 h 45 min.",
+    "Uma hora foi contada a mais. Os 85 minutos valem 1 h 25 min, e a hora extra entra uma vez só.",
+    "Somando 7 h, chega-se a 4 h 40 min do dia seguinte. Mais 45 min, são 5 h 25 min."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "numero",
+    null,
+    null
+   ],
+   "dica": "Some primeiro as horas inteiras e passe pela meia-noite. Depois acrescente os minutos.",
+   "macete": "Passou de 60 minutos, vira 1 hora. Passou de 24 horas, tire 24."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Duas marcas no asfalto estão a 330 m uma da outra. Um veículo levou 12 s para ir de uma à outra. A velocidade média dele, em km/h, foi de:",
+   "alternativas": [
+    "99",
+    "27,5",
+    "7,6",
+    "990",
+    "1,65"
+   ],
+   "correta": "A",
+   "base": "Velocidade média",
+   "trecho": "330 ÷ 12 = 27,5 m/s; 27,5 × 3,6 = 99",
+   "explicacao": "Distância em metros dividida por tempo em segundos dá metros por segundo. Para passar a km/h, multiplica-se por 3,6, porque 1 hora tem 3.600 s e 1 km tem 1.000 m.",
+   "comentarios": [
+    "A velocidade é 330 ÷ 12 = 27,5 m/s. Multiplicando por 3,6, chega-se a 99 km/h.",
+    "Esse é o valor em metros por segundo. A pergunta pede quilômetros por hora, e falta multiplicar por 3,6.",
+    "Os 27,5 m/s foram divididos por 3,6. A divisão serve para o caminho contrário, de km/h para m/s.",
+    "Houve erro de casa decimal: 27,5 foi multiplicado por 36. O fator é 3,6.",
+    "Esse é o valor em quilômetros por minuto. Falta multiplicar por 60 para chegar a uma hora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "O resultado da divisão sai em metros por segundo. Pense se o número em km/h deve ficar maior ou menor.",
+   "macete": "De m/s para km/h, multiplica por 3,6 e o número cresce. Na volta, divide."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um servidor comprou 4 cadernos a R$ 12,90 cada e 6 canetas a R$ 2,45 cada. Pagou com uma cédula de R$ 100,00. O troco foi de:",
+   "alternativas": [
+    "R$ 66,30",
+    "R$ 34,70",
+    "R$ 33,70",
+    "R$ 84,65",
+    "R$ 48,40"
+   ],
+   "correta": "C",
+   "base": "Compra e troco",
+   "trecho": "4 × 12,90 + 6 × 2,45 = 51,60 + 14,70 = 66,30; 100 - 66,30 = 33,70",
+   "explicacao": "São três passos: multiplicar cada preço pela quantidade, somar e tirar do valor entregue. O total da compra quase sempre aparece entre as respostas para pegar quem para cedo.",
+   "comentarios": [
+    "Esse é o total da compra. O troco é o que falta para chegar aos R$ 100,00.",
+    "Faltou descontar o empréstimo na subtração. Somando R$ 34,70 a R$ 66,30, dá R$ 101,00.",
+    "Os cadernos custam R$ 51,60 e as canetas, R$ 14,70. O total é R$ 66,30, e sobram R$ 33,70.",
+    "Foi descontado o preço de um caderno e uma caneta. A compra teve 4 cadernos e 6 canetas.",
+    "Foram descontados só os cadernos, R$ 51,60. Faltou tirar também os R$ 14,70 das canetas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Faça a prova real: compra mais troco tem de dar o valor da cédula entregue."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um caixa vai pagar R$ 388,00 só com cédulas de R$ 100, R$ 50, R$ 20, R$ 10, R$ 5 e R$ 2, sem usar moedas. O menor número de cédulas possível é:",
+   "alternativas": [
+    "9",
+    "8",
+    "11",
+    "10",
+    "12"
+   ],
+   "correta": "D",
+   "base": "Sistema monetário",
+   "trecho": "3 × 100 + 50 + 20 + 10 + 4 × 2 = 388; 3 + 1 + 1 + 1 + 4 = 10",
+   "explicacao": "Pegar sempre a maior cédula funciona até restarem R$ 8. Ali, usar a de 5 deixa R$ 3, que não se paga com cédula de 2. A saída são quatro cédulas de 2.",
+   "comentarios": [
+    "Essa conta usa 1 cédula de 5, 1 de 2 e uma moeda de R$ 1. O enunciado não permite moedas.",
+    "Com 1 cédula de 5 e 1 de 2 no fim, o pagamento para em R$ 387. Ainda falta R$ 1.",
+    "É possível pagar assim, trocando a cédula de 10 por duas de 5. Mas existe um modo com uma cédula a menos.",
+    "São 3 de 100, 1 de 50, 1 de 20, 1 de 10 e 4 de 2. A cédula de 5 não ajuda, porque deixaria R$ 3 sem fechar.",
+    "É possível pagar assim, trocando a cédula de 50 por duas de 20 e uma de 10. Mas há um modo com menos cédulas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Vá da maior cédula para a menor, mas teste com cuidado o final. Veja se o resto fecha com as cédulas permitidas."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O mesmo produto é vendido em cinco embalagens. O menor preço por quilograma está na embalagem de:",
+   "alternativas": [
+    "400 g por R$ 3,80",
+    "1,5 kg por R$ 12,75",
+    "750 g por R$ 6,45",
+    "900 g por R$ 8,10",
+    "2 kg por R$ 17,60"
+   ],
+   "correta": "B",
+   "base": "Preço por unidade de medida",
+   "trecho": "12,75 ÷ 1,5 = 8,50; os outros: 9,50; 8,60; 9,00; 8,80",
+   "explicacao": "Para comparar embalagens, leve todas ao preço de 1 kg: preço dividido pela massa em quilogramas. O menor preço total e a maior embalagem são as iscas.",
+   "comentarios": [
+    "Tem o menor preço total, mas o quilograma sai por R$ 9,50, o mais caro de todos.",
+    "Dividindo 12,75 por 1,5, o quilograma sai por R$ 8,50, o menor valor entre os cinco.",
+    "Dividindo 6,45 por 0,75, o quilograma sai por R$ 8,60, dez centavos acima do menor.",
+    "Dividindo 8,10 por 0,9, o quilograma sai por R$ 9,00. Há embalagem mais barata por quilograma.",
+    "É a maior embalagem, mas o quilograma sai por R$ 8,80. Tamanho maior nem sempre é mais barato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    "conceito"
+   ],
+   "dica": "Passe as massas para quilogramas e divida o preço pela massa. Não se guie pelo tamanho da embalagem.",
+   "macete": "Preço por quilo: preço dividido pela massa em quilos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em um mapa na escala 1 : 25.000, a distância entre dois cruzamentos é de 14 cm. Em linha reta, a distância real é de:",
+   "alternativas": [
+    "35 km",
+    "0,35 km",
+    "350 km",
+    "1,8 km",
+    "3,5 km"
+   ],
+   "correta": "E",
+   "base": "Escala e conversão de comprimento",
+   "trecho": "14 × 25.000 = 350.000 cm; 350.000 ÷ 100.000 = 3,5",
+   "explicacao": "A escala diz quantas vezes a medida real é maior, na mesma unidade. O resultado sai em centímetros. Tire duas casas para metros e mais três para quilômetros.",
+   "comentarios": [
+    "Os 350.000 cm foram divididos por 10.000. De centímetro para quilômetro, a divisão é por 100.000.",
+    "Os 350.000 cm foram divididos por 1.000.000. De centímetro para quilômetro, a divisão é por 100.000.",
+    "Os 350.000 cm foram tratados como metros. A escala mantém a unidade do mapa, que é o centímetro.",
+    "Houve divisão de 25 por 14, no lugar da multiplicação. Cada centímetro do mapa vale 0,25 km.",
+    "Cada centímetro do mapa vale 25.000 cm. São 350.000 cm, ou 3.500 m, ou 3,5 km."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "A escala não muda a unidade: o que entra em centímetro sai em centímetro. A conversão vem depois.",
+   "macete": "De centímetro para quilômetro, corte cinco casas: 100.000 cm são 1 km."
+  }
+ ]
+}

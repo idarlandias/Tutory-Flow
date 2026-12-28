@@ -1,0 +1,462 @@
+{
+ "chave": "quiz-pt-concordancia-e-regencia-na-prova",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Concordância e regência: revisão de prova",
+ "assunto": "Concordancia nominal e verbal",
+ "tambem": [
+  "Regencia de nomes e verbos e transitividade"
+ ],
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "TSE, Manual de Revisão e Padronização de Publicações",
+  "url": "https://www.tse.jus.br/institucional/catalogo-de-publicacoes/arquivos/manual_de_revisao_web",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Concordância verbal que cai em prova",
+   "pontos": [
+    {
+     "texto": "Faltar concorda com o que falta: faltam dois cones. Se o que falta é uma ação, fica no singular: falta resolver três pendências.",
+     "base": "Sujeito depois do verbo"
+    },
+    {
+     "texto": "Com porcentagem, se o número e o nome estão no plural, o verbo vai ao plural: setenta por cento dos moradores aprovaram.",
+     "base": "Porcentagem"
+    },
+    {
+     "texto": "Mais de um pede singular: mais de um condutor reclamou. Cerca de dez pede plural: cerca de dez agentes participaram.",
+     "base": "Mais de um, cerca de"
+    }
+   ]
+  },
+  {
+   "titulo": "Concordância nominal que cai em prova",
+   "pontos": [
+    {
+     "texto": "É necessário cautela, sem artigo. É necessária a cautela, com artigo.",
+     "base": "É necessário, é proibido"
+    },
+    {
+     "texto": "Bastantes, no plural, quando equivale a muitos: bastantes cones. Bastante, sem variar, quando equivale a muito: bastante cansados.",
+     "base": "Bastante"
+    }
+   ]
+  },
+  {
+   "titulo": "Regência que cai em prova",
+   "pontos": [
+    {
+     "texto": "Chegar e ir pedem a na norma-padrão: chegou ao local, foi à delegacia.",
+     "base": "Chegar e ir"
+    },
+    {
+     "texto": "Esquecer o documento ou esquecer-se do documento. Não misture as duas formas.",
+     "base": "Esquecer"
+    },
+    {
+     "texto": "Namorar não pede preposição: namora um guarda. Simpatizar pede com e não usa \"se\": simpatiza com a equipe.",
+     "base": "Namorar e simpatizar"
+    },
+    {
+     "texto": "Implicar algo é ter como consequência. Implicar com alguém é ter má vontade.",
+     "base": "Implicar"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Falta ou faltam resolver três pendências?",
+   "verso": "Falta resolver. O sujeito é a ação de resolver, e não as pendências.",
+   "base": "Sujeito depois do verbo"
+  },
+  {
+   "id": "c02",
+   "frente": "Mais de um condutor reclamou ou reclamaram?",
+   "verso": "Reclamou. A expressão mais de um pede singular, embora a ideia seja de vários.",
+   "base": "Mais de um"
+  },
+  {
+   "id": "c03",
+   "frente": "É necessário cautela ou é necessária cautela?",
+   "verso": "É necessário cautela. Só varia com artigo: é necessária a cautela.",
+   "base": "É necessário, é proibido"
+  },
+  {
+   "id": "c04",
+   "frente": "Esqueceu do documento está certo?",
+   "verso": "Não na norma-padrão. Use esqueceu o documento ou esqueceu-se do documento.",
+   "base": "Esquecer"
+  },
+  {
+   "id": "c05",
+   "frente": "Namora com um guarda está certo?",
+   "verso": "Não na norma-padrão. O certo é namora um guarda, sem preposição.",
+   "base": "Namorar"
+  },
+  {
+   "id": "c06",
+   "frente": "Quando implicar pede \"com\"?",
+   "verso": "Quando quer dizer ter implicância: o chefe implica com atrasos.",
+   "base": "Implicar"
+  },
+  {
+   "id": "c07",
+   "frente": "Nocivo, versado e isento pedem quais preposições?",
+   "verso": "Nocivo a, versado em, isento de.",
+   "base": "Regência nominal"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Antes de fechar uma rua para a corrida, o responsável anotou no quadro: \"______ dois cones para fechar a rua e ______ resolver três pendências\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "Falta / falta",
+    "Faltam / faltam",
+    "Faltam / falta",
+    "Falta / faltam"
+   ],
+   "correta": "C",
+   "base": "Sujeito posposto e sujeito em forma de oração",
+   "explicacao": "O verbo faltar tem sujeito, em geral depois dele. Pergunte o que falta: dois cones, plural; resolver pendências, uma ação, singular. O plural pendências é a isca.",
+   "comentarios": [
+    "Na primeira lacuna, o sujeito \"dois cones\" vem depois do verbo e o leva ao plural: faltam.",
+    "Na segunda, \"três pendências\" completa resolver. O sujeito é a oração \"resolver três pendências\", no singular.",
+    "Quem falta são os dois cones, no plural. Depois, o que falta é a ação de resolver, que deixa o verbo no singular.",
+    "As duas estão trocadas: os cones pedem plural, e a ação de resolver pede singular."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte \"o que falta?\" em cada lacuna. Uma resposta é um ser e a outra é uma ação.",
+   "macete": "Faltam coisas, falta fazer: sujeito que é ação deixa o verbo no singular."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um jornal da região publicou os números de uma pesquisa sobre a mudança de sentido das ruas e a situação da frota. O revisor precisa escolher a frase que segue a norma-padrão.\nAssinale a frase correta quanto à concordância.",
+   "alternativas": [
+    "Setenta por cento dos moradores aprovaram a mudança.",
+    "Quarenta por cento dos condutores foi multado.",
+    "Vinte por cento dos veículos está irregular.",
+    "Trinta por cento das motos circula sem espelho."
+   ],
+   "correta": "A",
+   "base": "Concordância com porcentagem",
+   "trecho": "Noventa por cento dos eleitores votaram",
+   "explicacao": "O verbo pode seguir o número ou o nome que vem depois. Quando os dois estão no plural, não há escolha: o verbo vai ao plural.",
+   "comentarios": [
+    "O número e o nome que vem depois, moradores, estão no plural, portanto o verbo vai ao plural.",
+    "Quarenta e condutores estão no plural. O verbo e o particípio devem acompanhar: foram multados.",
+    "Vinte e veículos estão no plural. O certo é \"estão irregulares\".",
+    "Trinta e motos estão no plural. O certo é \"circulam sem espelho\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare o número da porcentagem com o número do nome que vem depois dela.",
+   "macete": "Número no plural e nome no plural: verbo no plural."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma estudante achou estas duas frases em textos oficiais: \"Ele foi um dos agentes que organizaram o bloqueio\" e \"Ele foi um dos agentes que organizou o bloqueio\". Ela consultou o Manual de Redação da Presidência da República.\nSegundo esse Manual, com a expressão \"um dos que\", o verbo:",
+   "alternativas": [
+    "deve ficar no plural, e o singular é tratado como erro.",
+    "deve ficar no singular, porque concorda com a palavra \"um\".",
+    "pode ficar no plural ou no singular, com preferência atual pelo singular.",
+    "pode ficar no plural ou no singular, com preferência atual pelo plural."
+   ],
+   "correta": "D",
+   "base": "Um dos que, no Manual de Redação da Presidência",
+   "trecho": "admite-se dupla sintaxe, verbo no singular ou verbo no plural (prevalece este no uso atual)",
+   "explicacao": "A resposta vale para o Manual citado, que admite dupla construção. Outros manuais recomendam só o plural, por isso ele é a escolha mais segura ao escrever.",
+   "comentarios": [
+    "O Manual não trata o singular como erro. Ele aceita as duas construções na expressão.",
+    "O singular é aceito, mas não é obrigatório. O plural é a forma que prevalece hoje.",
+    "As duas formas são aceitas, mas a preferência está invertida: no uso atual prevalece o plural.",
+    "O Manual admite as duas formas e informa que o plural prevalece no uso atual."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    "conceito",
+    null
+   ],
+   "dica": "O Manual trata do verbo depois de \"um dos que\". Lembre se ele admite uma ou duas construções e o que diz do uso atual.",
+   "macete": "Um dos que: no Manual valem os dois, e o plural prevalece."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A equipe de educação para o trânsito prepara um cartaz para os dias de chuva. O texto é: \"É ______ cautela na pista molhada, e é ______ a atenção aos pedestres\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "necessária / necessária",
+    "necessário / necessária",
+    "necessário / necessário",
+    "necessária / necessário"
+   ],
+   "correta": "B",
+   "base": "É necessário, é proibido, é permitido",
+   "trecho": "É necessário paciência",
+   "explicacao": "O artigo decide. Sem ele, a expressão fica no masculino: é necessário cautela. Com ele, há concordância: é necessária a atenção.",
+   "comentarios": [
+    "Antes de cautela não há artigo nem outro determinante. Nesse caso, a expressão fica em \"é necessário\".",
+    "Cautela está sem artigo, e a expressão não varia. Atenção tem o artigo a, e o adjetivo concorda com ela.",
+    "A palavra atenção vem com o artigo a. Com artigo, o adjetivo concorda: é necessária a atenção.",
+    "As duas estão trocadas: quem varia é o adjetivo ligado ao nome com artigo, \"a atenção\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja qual das duas palavras, cautela ou atenção, tem artigo na frente.",
+   "macete": "Sem artigo, é necessário cautela. Com artigo, é necessária a cautela."
+  },
+  {
+   "id": "q05",
+   "enunciado": "No fim do plantão, o encarregado escreveu no livro de registro: \"Havia ______ cones no depósito, mas os agentes estavam ______ cansados para buscá-los\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "bastante / bastante",
+    "bastantes / bastantes",
+    "bastantes / bastante",
+    "bastante / bastantes"
+   ],
+   "correta": "C",
+   "base": "Bastante e bastantes",
+   "explicacao": "Troque por muito. Se der muitos, use bastantes: muitos cones. Se der muito, use bastante: muito cansados.",
+   "comentarios": [
+    "Na primeira lacuna, a palavra acompanha o substantivo cones, no plural. Troque por muitos: bastantes.",
+    "Na segunda, a palavra intensifica o adjetivo cansados. Troque por muito, sem plural: bastante.",
+    "Ligado ao substantivo cones, varia e equivale a muitos. Ligado ao adjetivo cansados, é advérbio e não varia.",
+    "As duas estão trocadas: varia a que acompanha o substantivo, e não a que intensifica o adjetivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque cada lacuna por \"muito\" ou \"muitos\" e veja qual delas vai para o plural.",
+   "macete": "Onde cabe muitos, bastantes. Onde cabe muito, bastante."
+  },
+  {
+   "id": "q06",
+   "enunciado": "A ouvidoria de um órgão de trânsito recebeu quatro textos para a página de notícias. Um deles tem erro de concordância e precisa voltar para o autor.\nAssinale a frase INCORRETA, segundo a norma-padrão.",
+   "alternativas": [
+    "Cerca de dez agentes participaram do curso.",
+    "Chegaram ontem os novos capacetes.",
+    "A lista de aprovados saiu na segunda-feira.",
+    "Mais de um condutor reclamaram da demora."
+   ],
+   "correta": "D",
+   "base": "Mais de um, cerca de, sujeito posposto e núcleo",
+   "trecho": "Mais de um senador votou contra a orientação do partido.",
+   "explicacao": "\"Mais de um\" dá ideia de plural, mas o verbo segue o numeral um e fica no singular. Só vai ao plural se a expressão se repetir ou se houver ação recíproca.",
+   "comentarios": [
+    "Com \"cerca de\", o verbo concorda com o número. Dez agentes leva o verbo ao plural.",
+    "O sujeito \"os novos capacetes\" vem depois do verbo e continua mandando na concordância.",
+    "O núcleo do sujeito é lista, no singular. \"De aprovados\" apenas a detalha e não muda o verbo.",
+    "A expressão \"mais de um\" pede verbo no singular: mais de um condutor reclamou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Em cada frase, ache o núcleo do sujeito e o número que ele traz. Só depois confira o verbo.",
+   "macete": "Mais de um pede singular; mais de dois pede plural."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No relatório de uma ocorrência, o agente quer contar o deslocamento da equipe: \"Os agentes chegaram ______ local às nove horas e depois foram ______ delegacia\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "ao / à",
+    "no / na",
+    "ao / na",
+    "no / à"
+   ],
+   "correta": "A",
+   "base": "Regência de chegar e ir",
+   "trecho": "Chegamos ao local indicado no mapa.",
+   "explicacao": "Verbo que indica movimento para um lugar pede a. O \"em\" aparece na fala: chegou em casa, foi na feira. Na prova, vale a forma da norma-padrão.",
+   "comentarios": [
+    "Chegar e ir pedem a preposição a na norma-padrão. Com delegacia, palavra feminina, ela se junta ao artigo.",
+    "\"Chegar em\" e \"ir em\" são da fala informal. A norma-padrão usa a preposição a com esses verbos.",
+    "\"Chegaram ao local\" está certo, mas o verbo ir também pede a preposição a: foram à delegacia.",
+    "\"Foram à delegacia\" está certo, mas o verbo chegar também pede a preposição a: chegaram ao local."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "São dois verbos de movimento. Lembre a preposição que a escrita formal usa com eles, e não a da fala.",
+   "macete": "Quem chega, chega a; quem vai, vai a: ao posto, à delegacia."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um fiscal de prova anotou por que uma pessoa não pôde entrar na sala. O texto passou por quatro versões até ficar de acordo com a norma-padrão.\nAssinale a frase correta quanto à regência.",
+   "alternativas": [
+    "O candidato esqueceu do documento.",
+    "O candidato esqueceu-se do documento.",
+    "O candidato esqueceu-se o documento.",
+    "O candidato esqueceu ao documento."
+   ],
+   "correta": "B",
+   "base": "Regência de esquecer e esquecer-se",
+   "trecho": "Esqueci-me do meu material.",
+   "explicacao": "São duas construções, e elas não se misturam: esquecer algo ou esquecer-se de algo. O pronome e a preposição andam juntos: ou aparecem os dois, ou nenhum.",
+   "comentarios": [
+    "Sem o pronome, esquecer não pede preposição. O certo é \"esqueceu o documento\".",
+    "Com o pronome \"se\", o verbo pede a preposição de: esqueceu-se de algo.",
+    "Com o pronome \"se\", falta a preposição de: esqueceu-se do documento.",
+    "Esquecer não pede a preposição a. As formas são \"esqueceu o\" ou \"esqueceu-se do\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O pronome e a preposição andam juntos nesse verbo. Procure a frase em que não falta nem sobra um deles.",
+   "macete": "Esquecer algo ou esquecer-se de algo: aparecem os dois, pronome e preposição, ou nenhum."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em uma roda de conversa sobre gramática, quatro colegas falaram da vida de Lívia. Só um deles usou os verbos namorar e simpatizar como manda a norma-padrão.\nAssinale a frase correta quanto à regência.",
+   "alternativas": [
+    "Lívia namora com um guarda e simpatiza com a equipe dele.",
+    "Lívia namora um guarda e se simpatiza com a equipe dele.",
+    "Lívia namora um guarda e simpatiza com a equipe dele.",
+    "Lívia namora com um guarda e simpatiza a equipe dele."
+   ],
+   "correta": "C",
+   "base": "Regência de namorar e simpatizar",
+   "trecho": "Simpatiza com os mais velhinhos.",
+   "explicacao": "Namorar alguém, sem \"com\". Simpatizar com alguém, sem \"se\". A fala costuma pôr o que sobra em cada um deles, e a banca cobra essa diferença.",
+   "comentarios": [
+    "\"Simpatiza com\" está certo, mas namorar não pede preposição: namora um guarda.",
+    "\"Namora um guarda\" está certo, mas simpatizar não leva o pronome \"se\": simpatiza com a equipe.",
+    "Namorar não pede preposição. Simpatizar pede com e não leva o pronome \"se\".",
+    "Os dois estão trocados: namorar vem sem preposição, e simpatizar pede com."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Desconfie do jeito de falar do dia a dia. Pergunte, para cada verbo, se ele pede preposição e se pede pronome.",
+   "macete": "Namorar alguém, sem com. Simpatizar com alguém, sem se."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Dois avisos ficaram lado a lado no quadro do setor: I. \"A falta sem justificativa implica desconto.\" II. \"O chefe implica com atrasos.\" Um servidor disse que um dos dois só podia estar errado.\nSobre o verbo implicar nas frases, é correto afirmar que:",
+   "alternativas": [
+    "só a frase I está correta, porque o verbo nunca pede preposição.",
+    "só a frase II está correta, porque o verbo sempre pede preposição.",
+    "as duas estão erradas, porque o verbo pede a preposição em.",
+    "as duas estão corretas, porque o verbo tem sentidos diferentes."
+   ],
+   "correta": "D",
+   "base": "Regência e sentidos de implicar",
+   "trecho": "Implicava com o guarda.",
+   "explicacao": "Implicar algo é acarretar: implica desconto. Implicar com alguém ou com algo é mostrar má vontade. O sentido decide a preposição.",
+   "comentarios": [
+    "O verbo pede com quando quer dizer ter má vontade: o chefe implica com atrasos.",
+    "No sentido de acarretar, implicar vem sem preposição: a falta implica desconto.",
+    "\"Implicar em\" com ideia de consequência é uso comum na fala. A forma aconselhada é sem preposição.",
+    "Em I, implicar é ter como consequência, sem preposição. Em II, é ter implicância e pede com."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "Troque o verbo por \"acarretar\" e depois por \"ter má vontade\" e veja o que cabe em cada aviso.",
+   "macete": "Implicar algo é ter como consequência. Implicar com alguém é ter má vontade."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Ao pedir ajuda para uma blitz, a coordenadora escreveu: \"O rádio ______ precisamos ficou com o colega ______ sempre confiamos\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "de que / em quem",
+    "que / em quem",
+    "de que / que",
+    "em que / de quem"
+   ],
+   "correta": "A",
+   "base": "Preposição antes do pronome relativo",
+   "trecho": "os verbos que regem determinada preposição, ao serem empregados em orações introduzidas por pronome relativo, mantêm essa regência",
+   "explicacao": "Leia o verbo que vem depois da lacuna e descubra a preposição que ele pede. Ela passa para antes do relativo: precisar de, de que; confiar em, em quem.",
+   "comentarios": [
+    "Precisar pede de, e confiar pede em. Cada preposição vem antes do seu pronome relativo.",
+    "\"Em quem\" está certo, mas falta a preposição de precisar: o rádio de que precisamos.",
+    "\"De que\" está certo, mas falta a preposição de confiar: o colega em quem confiamos.",
+    "As preposições estão trocadas: precisamos de algo e confiamos em alguém."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia o verbo que vem depois de cada lacuna e pergunte qual preposição ele pede.",
+   "macete": "A preposição do verbo passa para antes do relativo: preciso de, de que preciso."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um panfleto da prefeitura traz três informações: \"A fumaça dos veículos é nociva ______ saúde; a atendente é versada ______ legislação; o idoso está isento ______ taxa\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "na / em / da",
+    "à / em / da",
+    "à / de / da",
+    "à / em / à"
+   ],
+   "correta": "B",
+   "base": "Regência nominal: nocivo a, versado em, isento de",
+   "trecho": "versado em",
+   "explicacao": "Nome também pede preposição, e cada um tem a sua. Vale guardar em grupos: nocivo, favorável e acessível pedem a; isento e digno pedem de; versado pede em.",
+   "comentarios": [
+    "Versada em e isento da estão certos, mas nocivo pede a preposição a: nociva à saúde.",
+    "Nocivo pede a, que se junta ao artigo de saúde. Versado pede em. Isento pede de, aqui junto do artigo.",
+    "Nociva à e isento da estão certos, mas versado pede a preposição em: versada em legislação.",
+    "Nociva à e versada em estão certos, mas isento pede a preposição de: isento da taxa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Cada nome pede a sua preposição. Complete em voz alta: nocivo..., versado..., isento...",
+   "macete": "Nocivo a, versado em, isento de."
+  }
+ ]
+}

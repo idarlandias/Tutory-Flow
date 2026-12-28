@@ -1,0 +1,462 @@
+{
+ "chave": "quiz-ctb-engenharia-e-motorista-profissional",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Engenharia de tráfego e motorista profissional (CTB, arts. 67-A a 67-E e 91 a 95)",
+ "assunto": "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)",
+ "tambem": [
+  "Conducao de veiculos por motoristas profissionais (art. 67-A a 67-E)"
+ ],
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Engenharia de tráfego",
+   "pontos": [
+    {
+     "texto": "O Contran fixa as normas de Engenharia de Tráfego para todo o país.",
+     "base": "CTB, art. 91"
+    },
+    {
+     "texto": "Polo atrativo de trânsito: anuência prévia do órgão da via, estacionamento e vias de acesso indicadas.",
+     "base": "CTB, art. 93"
+    },
+    {
+     "texto": "Obstáculo na via ou na calçada que não pode ser retirado é sinalizado de imediato.",
+     "base": "CTB, art. 94"
+    },
+    {
+     "texto": "Interdição sem emergência: aviso com 48 horas e caminhos alternativos.",
+     "base": "CTB, art. 95, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Motorista profissional",
+   "pontos": [
+    {
+     "texto": "Descanso de 30 minutos: a cada 4 horas em passageiros, dentro de cada 6 horas em cargas. Pode ser fracionado.",
+     "base": "CTB, art. 67-C, §§ 1º e 1º-A"
+    },
+    {
+     "texto": "Tempo de direção é só o período efetivamente ao volante.",
+     "base": "CTB, art. 67-C, § 4º"
+    },
+    {
+     "texto": "O motorista só inicia a viagem depois de cumprir por inteiro o descanso, que é de no mínimo 11 horas em cada 24.",
+     "base": "CTB, art. 67-C, §§ 3º e 6º"
+    }
+   ]
+  },
+  {
+   "titulo": "Trocas para vigiar",
+   "pontos": [
+    {
+     "texto": "Lombada e sonorizador são proibidos, salvo casos especiais do órgão competente, nos padrões do Contran.",
+     "base": "CTB, art. 94, parágrafo único"
+    },
+    {
+     "texto": "Servidor que não faz cumprir a regra da obra: multa diária de 50% do dia de vencimento.",
+     "base": "CTB, art. 95, § 4º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Descanso na condução de ônibus rodoviário: quanto e a cada quanto?",
+   "verso": "30 minutos a cada 4 horas.",
+   "base": "CTB, art. 67-C, § 1º-A"
+  },
+  {
+   "id": "c02",
+   "frente": "Descanso na condução de caminhão: quanto e a cada quanto?",
+   "verso": "30 minutos dentro de cada 6 horas, sem passar de 5 horas e meia seguidas ao volante.",
+   "base": "CTB, art. 67-C, § 1º"
+  },
+  {
+   "id": "c03",
+   "frente": "Tempo parado esperando descarga conta como tempo de direção?",
+   "verso": "Não. Só conta o período efetivamente ao volante.",
+   "base": "CTB, art. 67-C, § 4º"
+  },
+  {
+   "id": "c04",
+   "frente": "O que o motorista profissional precisa cumprir antes de iniciar uma viagem?",
+   "verso": "O intervalo de descanso por inteiro. O mínimo é de 11 horas dentro de cada 24.",
+   "base": "CTB, art. 67-C, §§ 3º e 6º"
+  },
+  {
+   "id": "c05",
+   "frente": "O que precisa constar do projeto de um polo atrativo de trânsito?",
+   "verso": "Área para estacionamento e indicação das vias de acesso adequadas, além da anuência prévia.",
+   "base": "CTB, art. 93"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem pode definir o caso especial em que se usa lombada?",
+   "verso": "O órgão ou entidade competente, nos padrões e critérios do Contran.",
+   "base": "CTB, art. 94, parágrafo único"
+  },
+  {
+   "id": "c07",
+   "frente": "Com quanta antecedência se avisa a interdição programada da via?",
+   "verso": "48 horas, com os caminhos alternativos.",
+   "base": "CTB, art. 95, § 2º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma equipe municipal vai revisar o desenho dos cruzamentos da cidade e procura as normas e regulamentos de Engenharia de Tráfego a seguir. Segundo o art. 91 do CTB, estabelecer essas normas, para todo o território nacional, cabe:",
+   "alternativas": [
+    "a cada Município, em sua própria área",
+    "ao Conselho Estadual de Trânsito",
+    "ao Conselho Nacional de Trânsito",
+    "à Polícia Rodoviária Federal"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 91",
+   "trecho": "O CONTRAN estabelecerá as normas e regulamentos a serem adotados em todo o território nacional",
+   "explicacao": "O Contran padroniza a Engenharia de Tráfego, e todos os órgãos do Sistema Nacional de Trânsito seguem esses padrões. A expressão todo o território nacional aponta para o conselho nacional.",
+   "comentarios": [
+    "O Município aplica as normas em suas vias. Quem as estabelece para todo o território nacional é o Contran.",
+    "O conselho estadual atua no Estado. As normas do art. 91 valem no país todo e são do Contran.",
+    "O art. 91 dá ao Contran as normas, os regulamentos e os padrões de Engenharia de Tráfego para o país inteiro.",
+    "A PRF atua nas rodovias federais. Ela não edita normas de Engenharia de Tráfego."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "A expressão todo o território nacional diz de que nível é o órgão. Entre os nacionais, procure o que edita normas."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma empresa quer construir um shopping em uma avenida já congestionada. O projeto pode transformar o local em polo atrativo de trânsito. Segundo o art. 93 do CTB, para ser aprovado, o projeto precisa de:",
+   "alternativas": [
+    "anuência prévia do órgão da via, estacionamento e vias de acesso",
+    "anuência prévia do órgão da via, dispensado o estacionamento",
+    "anuência do órgão da via após a abertura, com estacionamento",
+    "anuência prévia do Contran, com estacionamento e vias de acesso"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 93",
+   "trecho": "sem prévia anuência do órgão ou entidade com circunscrição sobre a via e sem que do projeto conste área para estacionamento e indicação das vias de acesso adequadas",
+   "explicacao": "O art. 93 bloqueia a aprovação do projeto que não cumpra as três exigências. A banca corta uma delas ou troca o órgão com circunscrição sobre a via pelo Contran.",
+   "comentarios": [
+    "São os três pontos do art. 93: anuência do órgão com circunscrição, área para estacionar e acessos indicados.",
+    "A anuência está certa, mas a área para estacionamento deve constar do projeto.",
+    "A anuência é prévia. Depois da abertura, o projeto já teria sido aprovado sem ela.",
+    "Quem dá a anuência é o órgão com circunscrição sobre a via, e não o Contran."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "São três exigências, e o momento de cumpri-las importa. Confira também qual órgão opina.",
+   "macete": "Polo atrativo: anuência antes, vaga para estacionar e acesso indicado."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Depois de uma ventania, um tronco pesado caiu sobre a calçada e não pode ser retirado antes do dia seguinte. A pista ficou livre. De acordo com o art. 94 do CTB, esse obstáculo:",
+   "alternativas": [
+    "deve ser sinalizado em até 48 horas, mesmo estando na calçada",
+    "não precisa de sinalização, pois a pista de rolamento está livre",
+    "só deve ser sinalizado se um pedestre se machucar",
+    "deve ser sinalizado de imediato, mesmo estando na calçada"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 94",
+   "trecho": "tanto na via quanto na calçada, caso não possa ser retirado, deve ser devida e imediatamente sinalizado",
+   "explicacao": "A ordem do art. 94 é simples: retirar o obstáculo e, se não der, sinalizar na hora. Vale para a via e para a calçada. A banca apaga a calçada ou inventa um prazo.",
+   "comentarios": [
+    "A sinalização é imediata. O prazo de 48 horas é do aviso de interdição, no art. 95, § 2º.",
+    "O artigo protege veículos e também pedestres, e cita a calçada de forma expressa.",
+    "A regra é preventiva. O CTB não espera que alguém se machuque para exigir a sinalização.",
+    "O art. 94 cita a via e a calçada. Se não puder ser retirado, o obstáculo é sinalizado imediatamente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "lista",
+    "palavra",
+    null
+   ],
+   "dica": "A regra protege quem dirige e quem anda a pé. Pense no que pode acontecer se a providência demorar.",
+   "macete": "Não dá para tirar o obstáculo? Sinalize na hora, na via ou na calçada."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Moradores de uma rua pedem um quebra-molas para reduzir a velocidade dos carros. Um deles se oferece para construir por conta própria. Segundo o art. 94, parágrafo único, do CTB, usar ondulação transversal como redutor de velocidade é:",
+   "alternativas": [
+    "proibido em qualquer caso, sem nenhuma exceção no Código",
+    "proibido, salvo casos especiais definidos pelo órgão competente",
+    "permitido em rua local, a critério dos próprios moradores",
+    "permitido em toda via urbana, sem necessidade de padrão"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 94, parágrafo único",
+   "trecho": "É proibida a utilização das ondulações transversais e de sonorizadores como redutores de velocidade, salvo em casos especiais definidos pelo órgão ou entidade competente",
+   "explicacao": "A regra vale para ondulações transversais e sonorizadores: proibição, com exceção para casos especiais. A exceção depende de duas coisas: decisão do órgão competente e padrão do Contran.",
+   "comentarios": [
+    "A lei abre exceção para casos especiais, definidos pelo órgão competente nos padrões do Contran.",
+    "A regra é a proibição. A exceção é decidida pelo órgão ou entidade competente, nos padrões do Contran.",
+    "O morador não decide nem constrói. O caso especial é definido pelo órgão ou entidade competente.",
+    "Não há permissão geral. E, no caso especial, seguem-se os padrões e critérios do Contran."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "verbo",
+    "verbo"
+   ],
+   "dica": "Veja qual é a regra e se ela tem saída. Depois pergunte quem pode usar essa saída.",
+   "macete": "Lombada e sonorizador: a regra é não. O caso especial é do órgão competente, no padrão do Contran."
+  },
+  {
+   "id": "q05",
+   "enunciado": "A autoridade de trânsito vai interditar uma avenida no domingo para um serviço programado, sem emergência. Ela precisa avisar a comunidade pelos meios de comunicação. Conforme o art. 95, § 2º, do CTB, o aviso deve ser feito com antecedência de:",
+   "alternativas": [
+    "48 horas, com a indicação dos caminhos alternativos",
+    "24 horas, com a indicação dos caminhos alternativos",
+    "48 horas, sem a indicação dos caminhos alternativos",
+    "72 horas, com a indicação dos caminhos alternativos"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 95, § 2º",
+   "trecho": "com quarenta e oito horas de antecedência, de qualquer interdição da via, indicando-se os caminhos alternativos",
+   "explicacao": "São dois elementos: 48 horas de antecedência e indicação dos caminhos alternativos. A exceção é a emergência, em que não dá para esperar. A banca troca o prazo ou retira os caminhos.",
+   "comentarios": [
+    "O § 2º traz o prazo de quarenta e oito horas e manda indicar os caminhos alternativos.",
+    "A indicação dos caminhos está certa, mas o prazo é de quarenta e oito horas.",
+    "O prazo está certo, mas o aviso deve mostrar os caminhos alternativos a serem usados.",
+    "O CTB fala em quarenta e oito horas. O prazo de 72 horas não aparece no § 2º do art. 95."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "lista",
+    "numero"
+   ],
+   "dica": "O aviso serve para o motorista se organizar. Confira o tempo e o que mais precisa ser informado.",
+   "macete": "Interdição programada: 48 horas antes e com o caminho alternativo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um servidor público, responsável por fazer cumprir as regras sobre obras na via, deixou de agir diante de uma obra irregular. A situação durou dez dias. Segundo o art. 95, § 4º, do CTB, a autoridade de trânsito aplicará a ele:",
+   "alternativas": [
+    "multa única de 50% do dia de vencimento ou remuneração",
+    "multa diária de 10% do dia de vencimento ou remuneração",
+    "multa única de um salário mínimo, sem relação com os dias",
+    "multa diária de 50% do dia de vencimento ou remuneração"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 95, § 4º",
+   "trecho": "multa diária na base de cinqüenta por cento do dia de vencimento ou remuneração devida enquanto permanecer a irregularidade",
+   "explicacao": "Não confunda as duas multas do art. 95. A do § 3º pune o descumprimento da regra da obra ou do evento. A do § 4º é do servidor que não fez cumprir a norma, na base de metade do dia de vencimento.",
+   "comentarios": [
+    "A porcentagem está certa, mas a multa é diária e dura enquanto permanecer a irregularidade.",
+    "A multa é mesmo diária, mas na base de cinquenta por cento, e não de dez.",
+    "O CTB não usa o salário mínimo aqui. A conta é por dia, sobre o vencimento ou a remuneração.",
+    "É a base do § 4º: cinquenta por cento do dia de vencimento ou remuneração, enquanto durar a irregularidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "Confira se a multa é cobrada uma vez ou se repete, e sobre qual base ela é calculada.",
+   "macete": "Servidor omisso: metade do dia de vencimento, por dia, até regularizar."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um sindicato quer saber a quais motoristas se aplica o capítulo do CTB que limita o tempo de direção e exige descanso. O advogado consultou o art. 67-A. As regras alcançam os motoristas profissionais de transporte rodoviário:",
+   "alternativas": [
+    "de cargas, excluído o de passageiros",
+    "coletivo de passageiros, excluído o de cargas",
+    "coletivo de passageiros e de cargas",
+    "individual de passageiros e de cargas"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 67-A, I e II",
+   "trecho": "I - de transporte rodoviário coletivo de passageiros; II - de transporte rodoviário de cargas.",
+   "explicacao": "O capítulo do motorista profissional tem alcance fechado: ônibus e semelhantes, no transporte coletivo rodoviário, e caminhões, no transporte de cargas. A palavra coletivo costuma ser trocada por individual.",
+   "comentarios": [
+    "O inciso I do art. 67-A inclui o transporte rodoviário coletivo de passageiros.",
+    "O inciso II do art. 67-A inclui o transporte rodoviário de cargas.",
+    "São os dois incisos do art. 67-A: transporte rodoviário coletivo de passageiros e transporte rodoviário de cargas.",
+    "O texto fala em transporte coletivo de passageiros, e não individual. A troca foi de uma palavra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "conceito"
+   ],
+   "dica": "O art. 67-A tem dois incisos. Procure a opção que traz os dois sem trocar o tipo de transporte."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma empresa de ônibus rodoviário vai montar a escala dos motoristas e precisa incluir o descanso durante a viagem. Pelo art. 67-C, § 1º-A, do CTB, na condução de veículo rodoviário de passageiros serão observados:",
+   "alternativas": [
+    "30 minutos a cada 4 horas, com fracionamento proibido",
+    "30 minutos a cada 4 horas, com fracionamento permitido",
+    "30 minutos a cada 6 horas, com fracionamento permitido",
+    "15 minutos a cada 4 horas, com fracionamento permitido"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 67-C, § 1º-A",
+   "trecho": "30 (trinta) minutos para descanso a cada 4 (quatro) horas na condução de veículo rodoviário de passageiros, sendo facultado o seu fracionamento",
+   "explicacao": "O descanso é o mesmo nos dois transportes: 30 minutos. O que muda é o período: 4 horas para passageiros e 6 horas para cargas. A banca troca um pelo outro quase sempre.",
+   "comentarios": [
+    "Os números estão certos, mas o § 1º-A faculta o fracionamento do descanso e do tempo de direção.",
+    "É a regra dos passageiros: trinta minutos a cada quatro horas, e a lei permite fracionar.",
+    "Seis horas é o intervalo do transporte de cargas, no § 1º. Para passageiros são quatro horas.",
+    "O intervalo de quatro horas está certo, mas o descanso é de trinta minutos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Passageiros e cargas têm o mesmo tempo de pausa, mas períodos diferentes. E veja se a pausa pode ser dividida.",
+   "macete": "Pausa de 30 minutos: passageiros a cada 4 horas, cargas dentro de cada 6 horas."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um motorista de caminhão dirigiu das 6h às 9h e descansou 15 minutos. Depois, dirigiu das 9h15 às 11h45 e descansou mais 15 minutos, até as 12h. Pelo art. 67-C, § 1º, do CTB, o descanso dele nesse período está:",
+   "alternativas": [
+    "irregular, pois o descanso no transporte de cargas não se fraciona",
+    "irregular, pois no transporte de cargas são 30 minutos a cada 4 horas",
+    "regular, pois no transporte de cargas não há descanso obrigatório",
+    "regular, pois soma 30 minutos em 6 horas, de forma fracionada"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 67-C, § 1º",
+   "trecho": "30 (trinta) minutos para descanso dentro de cada 6 (seis) horas na condução de veículo de transporte de carga, sendo facultado o seu fracionamento",
+   "explicacao": "A conta é simples: 15 mais 15 dá 30 minutos, entre 6h e 12h, que são 6 horas. O maior trecho seguido foi de 3 horas, abaixo do limite de 5 horas e meia. O fracionamento é permitido.",
+   "comentarios": [
+    "O § 1º faculta o fracionamento do descanso no transporte de cargas.",
+    "Quatro horas é a regra do transporte de passageiros. Para cargas, são 30 minutos dentro de cada 6 horas.",
+    "A situação é regular, mas por ter cumprido o descanso. O § 1º exige 30 minutos dentro de cada 6 horas.",
+    "São duas pausas de 15 minutos dentro de 6 horas, e nenhum trecho passou de 5 horas e meia ao volante."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "numero",
+    "verbo",
+    null
+   ],
+   "dica": "Some as pausas, veja o tamanho do período e confira se algum trecho seguido passou do limite.",
+   "macete": "Carga: 30 minutos dentro de cada 6 horas, sem passar de 5 horas e meia seguidas."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Perto do limite de direção, um motorista de carga encontra a estrada sem nenhum ponto seguro para parar. Ele registra a situação e quer saber se pode seguir um pouco mais. Pelo art. 67-C, § 2º, do CTB, o tempo de direção poderá ser elevado:",
+   "alternativas": [
+    "pelo período necessário para chegar a um lugar seguro",
+    "por até duas horas, sem necessidade de registro",
+    "apenas com autorização prévia da polícia rodoviária",
+    "pelo período que a empresa transportadora achar necessário"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 67-C, § 2º",
+   "trecho": "o tempo de direção poderá ser elevado pelo período necessário para que o condutor, o veículo e a carga cheguem a um lugar que ofereça a segurança",
+   "explicacao": "A exceção do § 2º tem quatro condições: situação excepcional, justificativa, registro e segurança. O tempo extra é só o necessário para o condutor, o veículo e a carga chegarem a um lugar adequado.",
+   "comentarios": [
+    "Vale para situação excepcional, justificada e registrada, e desde que não comprometa a segurança rodoviária.",
+    "O § 2º não fixa duas horas e exige que a situação seja devidamente registrada.",
+    "A lei não exige autorização da polícia. Exige justificativa, registro e segurança.",
+    "A medida não é a vontade da empresa. É o tempo para chegar a lugar com segurança e atendimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "A exceção existe por segurança. Pense até onde ela precisa ir para cumprir essa finalidade.",
+   "macete": "Sem ponto seguro: siga só até achar um, com justificativa e registro."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um caminhoneiro ficou três horas parado no pátio de uma fábrica, esperando para descarregar, e não dirigiu nesse intervalo. A empresa quer saber se essas horas entram no tempo de direção. Pelo art. 67-C, § 4º, do CTB, elas:",
+   "alternativas": [
+    "entram, pois toda a viagem conta como tempo de direção",
+    "entram pela metade, por ser um tempo de espera",
+    "não entram, pois só conta o período efetivamente ao volante",
+    "não entram, pois só conta o período dirigido à noite"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 67-C, § 4º",
+   "trecho": "apenas o período em que o condutor estiver efetivamente ao volante",
+   "explicacao": "Tempo de direção é um conceito mais estreito do que tempo de viagem ou de trabalho. Para o CTB, só vale o período ao volante, em curso. Outras contas, como salário e jornada, seguem a lei trabalhista.",
+   "comentarios": [
+    "A viagem inteira não é tempo de direção. O § 4º usa a palavra apenas para o período ao volante.",
+    "O CTB não manda contar metade. O período parado fica fora do tempo de direção.",
+    "O § 4º limita o tempo de direção ao período em que o condutor está de fato ao volante, entre a origem e o destino.",
+    "O horário não importa. O que conta é estar efetivamente ao volante, de dia ou de noite."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "palavra"
+   ],
+   "dica": "Esperar no pátio pode ser trabalho, mas o CTB usa um conceito mais estreito. O que o motorista estava fazendo?",
+   "macete": "Tempo de direção é mão no volante. Parado não conta."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em uma fiscalização, faltava o registro do tempo de condução de um caminhão. O condutor, motorista profissional, disse que esse controle não era tarefa dele. Segundo o art. 67-E do CTB, controlar e registrar o tempo de condução do art. 67-C é responsabilidade:",
+   "alternativas": [
+    "da transportadora que contratou a viagem",
+    "do próprio motorista profissional",
+    "do embarcador, dono da carga levada",
+    "do órgão com circunscrição sobre a via"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 67-E",
+   "trecho": "O motorista profissional é responsável por controlar e registrar o tempo de condução estipulado no art. 67-C",
+   "explicacao": "O art. 67-E põe o controle e o registro nas mãos de quem dirige. Ele também guarda e preserva os dados do registrador, segundo o § 4º. A banca troca o motorista pela empresa, que tem outro dever: não ordenar viagem sem o descanso cumprido.",
+   "comentarios": [
+    "O transportador tem outro dever, no art. 67-C, § 7º: não ordenar que o motorista viaje sem o descanso cumprido.",
+    "É o texto do art. 67-E: o motorista profissional responde por controlar e registrar o tempo de condução.",
+    "O embarcador aparece no art. 67-C, § 7º, que o proíbe de ordenar viagem sem o descanso. O registro não é tarefa dele.",
+    "O órgão da via divulga os pontos de parada e descanso, no art. 67-C, § 9º. Ele não registra o tempo de cada motorista."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "O art. 67-E aponta um responsável. Pense em quem tem esses dados à mão durante toda a viagem.",
+   "macete": "Art. 67-E: quem dirige controla e registra o próprio tempo."
+  }
+ ]
+}

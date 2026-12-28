@@ -1,0 +1,507 @@
+{
+ "chave": "quiz-in-office-e-google",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Microsoft Office e Google Workspace",
+ "assunto": "Aplicativos de escritorio: Microsoft Office e Google Workspace",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Microsoft, função PROCV",
+  "url": "https://support.microsoft.com/pt-br/office/fun%C3%A7%C3%A3o-procv-0bbc8083-26fe-4963-8ab8-93a18ad188a1",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Fórmulas do Excel",
+   "pontos": [
+    {
+     "texto": "PROCV: o que procurar, onde, de qual coluna trazer e FALSO para busca exata. O valor procurado fica na primeira coluna do intervalo.",
+     "base": "Microsoft, PROCV"
+    },
+    {
+     "texto": "SOMASE: intervalo testado, critério e intervalo a somar. Ele soma, e o CONT.SE conta.",
+     "base": "Microsoft, SOMASE"
+    },
+    {
+     "texto": "SE dentro de SE: resolva na ordem e pare no primeiro teste verdadeiro.",
+     "base": "Microsoft, SE"
+    },
+    {
+     "texto": "Em fórmula, 10% vale 0,1. Para desconto, multiplique o valor por 1 menos a taxa.",
+     "base": "Conta"
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos",
+   "pontos": [
+    {
+     "texto": "Mala Direta une um texto fixo a uma lista de dados e gera documentos personalizados.",
+     "base": "Microsoft, mala direta"
+    },
+    {
+     "texto": "Pincel de Formatação: um clique vale para um trecho, dois cliques valem para vários, e Esc desliga.",
+     "base": "Microsoft, Pincel"
+    },
+    {
+     "texto": "Congelar Painéis prende o que está acima e à esquerda da célula selecionada.",
+     "base": "Microsoft, Congelar Painéis"
+    },
+    {
+     "texto": "Slide oculto continua no arquivo, mas não aparece na apresentação.",
+     "base": "Microsoft, ocultar slide"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinhas",
+   "pontos": [
+    {
+     "texto": "#N/D quer dizer que a busca não achou o valor. #NOME? indica texto que o Excel não reconhece.",
+     "base": "Microsoft, erros de fórmula"
+    },
+    {
+     "texto": "No Drive, o acesso geral diz quem abre o arquivo, e o papel (Leitor, Comentador ou Editor) diz o que a pessoa pode fazer.",
+     "base": "Google, compartilhar arquivos"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que indica o terceiro argumento do PROCV?",
+   "verso": "O número da coluna, contado dentro do intervalo, de onde sai a resposta.",
+   "base": "PROCV"
+  },
+  {
+   "id": "c02",
+   "frente": "SOMASE ou CONT.SE: qual soma valores?",
+   "verso": "SOMASE. O CONT.SE conta células.",
+   "base": "Excel"
+  },
+  {
+   "id": "c03",
+   "frente": "Como fica =$B3 ao ser copiada três linhas abaixo?",
+   "verso": "=$B6. A coluna está travada e a linha acompanha.",
+   "base": "Referência mista"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual erro aparece quando o PROCV exato não acha o valor?",
+   "verso": "#N/D.",
+   "base": "Excel"
+  },
+  {
+   "id": "c05",
+   "frente": "Para que serve a mala direta?",
+   "verso": "Para gerar documentos personalizados a partir de uma lista de dados.",
+   "base": "Word"
+  },
+  {
+   "id": "c06",
+   "frente": "Como manter o Pincel de Formatação ligado?",
+   "verso": "Com clique duplo no botão. Esc desliga.",
+   "base": "Word"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual célula selecionar para congelar a linha 1 e a coluna A?",
+   "verso": "B2.",
+   "base": "Excel"
+  },
+  {
+   "id": "c08",
+   "frente": "No Google Drive, quem abre um arquivo com acesso geral Restrito?",
+   "verso": "Só quem recebeu acesso. Ter o link não basta.",
+   "base": "Google Drive"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "No Excel, uma planilha traz o código, o nome e os pontos de condutores:\nA2 = 101, B2 = Lia, C2 = 12\nA3 = 102, B3 = Rui, C3 = 20\nA4 = 103, B4 = Caio, C4 = 8\nA5 = 104, B5 = Nara, C5 = 15\nO resultado de =PROCV(103;A2:C5;3;FALSO) é:",
+   "alternativas": [
+    "Caio",
+    "8",
+    "103",
+    "20",
+    "15"
+   ],
+   "correta": "B",
+   "base": "Excel, função PROCV",
+   "trecho": "deve estar na primeira coluna do intervalo de células especificado",
+   "explicacao": "Leia os argumentos na ordem: o que procurar, onde procurar, de qual coluna trazer a resposta e se a busca é exata. A coluna é contada dentro do intervalo, a partir da esquerda. FALSO pede valor exato.",
+   "comentarios": [
+    "Esse seria o resultado com o número 2 no terceiro argumento, que indica a coluna do nome.",
+    "O 103 está na linha 4. A terceira coluna do intervalo é a C, e C4 contém 8.",
+    "Esse é o valor procurado, que está na coluna 1. A fórmula pede o conteúdo da coluna 3.",
+    "Esse é o valor de C3, da linha do código 102. A busca parou na linha do código 103.",
+    "Esse é o valor de C5, da linha do código 104. O FALSO exige o código exato, que está na linha 4."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ache primeiro a linha do código. Depois conte as colunas dentro do intervalo.",
+   "macete": "PROCV: o quê, onde, qual coluna, FALSO para busca exata."
+  },
+  {
+   "id": "q02",
+   "enunciado": "No Excel, F2:F6 traz os bairros e G2:G6 a quantidade de multas de cada registro:\nF2 = Centro, G2 = 30\nF3 = Aldeota, G3 = 50\nF4 = Centro, G4 = 45\nF5 = Barra, G5 = 20\nF6 = Centro, G6 = 5\nO resultado de =SOMASE(F2:F6;\"Centro\";G2:G6) é:",
+   "alternativas": [
+    "3",
+    "75",
+    "150",
+    "70",
+    "80"
+   ],
+   "correta": "E",
+   "base": "Excel, função SOMASE",
+   "trecho": "SOMASE(intervalo; critérios; [intervalo_soma])",
+   "explicacao": "O primeiro intervalo é o que será testado, o critério diz o que procurar e o último intervalo traz os números a somar. O nome já ajuda: soma se a condição for atendida.",
+   "comentarios": [
+    "Três é a quantidade de linhas com Centro. Contar é função do CONT.SE, e não do SOMASE.",
+    "Aqui faltou somar a última linha. F6 também é Centro e acrescenta 5 ao total.",
+    "Esse é o total de todas as linhas, resultado de =SOMA(G2:G6), sem aplicar o critério.",
+    "Esse valor soma Aldeota e Barra, justamente os bairros que não atendem ao critério.",
+    "São somadas só as multas das linhas em que o bairro é Centro: 30 + 45 + 5 = 80."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Marque as linhas que atendem ao critério e só depois olhe para a coluna dos números.",
+   "macete": "SOMASE soma valores. CONT.SE conta células."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No Excel, a nota de um candidato está em B2 e vale 5. A célula C2 contém:\n=SE(B2>=7;\"Aprovado\";SE(B2>=5;\"Recuperação\";\"Reprovado\"))\nC2 exibirá:",
+   "alternativas": [
+    "Recuperação",
+    "Aprovado",
+    "Reprovado",
+    "VERDADEIRO",
+    "FALSO"
+   ],
+   "correta": "A",
+   "base": "Excel, função SE dentro de SE",
+   "trecho": "Também é possível aninhar várias funções SE juntas para realizar várias comparações",
+   "explicacao": "O SE de dentro só é calculado quando o de fora dá falso. Siga na ordem: 5 é maior ou igual a 7? Não. É maior ou igual a 5? Sim, então o texto é Recuperação. A pegadinha está no valor do limite.",
+   "comentarios": [
+    "O primeiro teste é falso, porque 5 é menor que 7. O segundo é verdadeiro, porque inclui o próprio 5.",
+    "Para isso a nota teria de ser 7 ou mais. Com 5, o primeiro teste dá falso e o Excel segue adiante.",
+    "Esse texto só aparece com nota menor que 5. O sinal de maior ou igual inclui o 5 na recuperação.",
+    "A função devolve o texto escolhido, e não o resultado do teste. VERDADEIRO fica só no cálculo interno.",
+    "FALSO apareceria se faltasse o último argumento e nenhum teste fosse atendido. Aqui há resposta para todos os casos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Resolva um teste por vez e repare no sinal de igual dentro da comparação.",
+   "macete": "SE aninhado: pare no primeiro teste verdadeiro."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No Excel, a célula C3 contém a fórmula =$B3*C$2. Ao copiar C3 e colar em E6, a fórmula em E6 será:",
+   "alternativas": [
+    "=$B3*C$2",
+    "=$D6*E$5",
+    "=$B6*C$2",
+    "=$B6*E$2",
+    "=$B3*E$2"
+   ],
+   "correta": "D",
+   "base": "Excel, referência mista",
+   "trecho": "A$1 (coluna relativa e linha absoluta)",
+   "explicacao": "O cifrão protege o que vem logo depois dele. Em $B3 a coluna não muda e a linha acompanha a cópia. Em C$2 a linha não muda e a coluna acompanha. Trate cada referência em separado.",
+   "comentarios": [
+    "Assim só ficaria se tudo estivesse travado, com $B$3 e $C$2. Aqui metade de cada referência é relativa.",
+    "Essa opção ignora os cifrões e desloca tudo. O $ trava a coluna B e também a linha 2.",
+    "A segunda referência trava só a linha 2. A coluna C é relativa e avança duas, até E.",
+    "De C3 para E6 são 2 colunas e 3 linhas. A coluna B e a linha 2 estão travadas, e o resto acompanha.",
+    "A primeira referência trava só a coluna B. A linha 3 é relativa e avança três, até 6."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Conte quantas colunas e quantas linhas a cópia andou e veja o que o cifrão segura.",
+   "macete": "O cifrão trava quem vem logo depois dele."
+  },
+  {
+   "id": "q05",
+   "enunciado": "No Excel, B2 = 200, valor de uma compra. A fórmula que calcula corretamente o valor com desconto de 10% é:",
+   "alternativas": [
+    "=B2-10%",
+    "=B2*10%",
+    "=B2*(1-10%)",
+    "=B2/10%",
+    "=B2-10"
+   ],
+   "correta": "C",
+   "base": "Excel, porcentagem em fórmula",
+   "trecho": "200 x (1 - 0,10) = 180",
+   "explicacao": "Na fórmula, 10% vale 0,1. Ele precisa multiplicar o valor da compra, porque sozinho não sabe de quanto é a porcentagem. Também daria certo =B2-B2*10%.",
+   "comentarios": [
+    "O Excel lê 10% como 0,1 e faz 200 menos 0,1. O resultado é 199,9, e não 180.",
+    "Essa fórmula calcula só o desconto, que é 20. Faltou retirar esse valor dos 200.",
+    "Um menos 10% é 0,9, e 200 vezes 0,9 dá 180, que é o valor já com o desconto.",
+    "Dividir por 0,1 é o mesmo que multiplicar por 10. O resultado seria 2.000.",
+    "Aqui o desconto é de 10 reais, e não de 10%. O resultado seria 190."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Teste cada fórmula com os 200 e compare com a conta feita de cabeça.",
+   "macete": "Desconto: multiplique por 1 menos a taxa. Aumento: multiplique por 1 mais a taxa."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No Excel, a fórmula =PROCV(109;A2:C5;3;FALSO) procura um código que não existe na primeira coluna do intervalo. A célula exibirá o erro:",
+   "alternativas": [
+    "#DIV/0!",
+    "#NOME?",
+    "#REF!",
+    "#VALOR!",
+    "#N/D"
+   ],
+   "correta": "E",
+   "base": "Excel, mensagens de erro",
+   "trecho": "geralmente indica que uma fórmula não consegue encontrar o item solicitado",
+   "explicacao": "Cada erro aponta uma causa. N/D quer dizer não disponível: a busca foi feita e não achou o código. Conferir se o código existe na primeira coluna é o primeiro passo para corrigir.",
+   "comentarios": [
+    "Esse surge quando um número é dividido por zero ou por célula vazia. Não há divisão na fórmula.",
+    "Esse aparece quando o Excel não reconhece um texto da fórmula, como uma função escrita errada.",
+    "Esse indica referência inválida, como a de uma célula excluída. O intervalo A2:C5 existe.",
+    "Esse aparece quando a fórmula recebe tipo de dado inadequado, como texto no lugar de número.",
+    "Ele indica que o item procurado não foi encontrado. É o erro típico do PROCV com busca exata."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A fórmula está escrita do jeito certo. O problema está no resultado da busca.",
+   "macete": "#N/D: não achou. #NOME?: escreveu errado. #REF!: perdeu a célula. #DIV/0!: dividiu por zero."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um servidor precisa gerar 300 convites no Word com o mesmo texto, mudando em cada um apenas o nome e o endereço, que estão em uma planilha. O recurso próprio para isso é:",
+   "alternativas": [
+    "a Referência Cruzada",
+    "o Controlar Alterações",
+    "a Mala Direta",
+    "o Sumário Automático",
+    "a Quebra de Seção"
+   ],
+   "correta": "C",
+   "base": "Word, mala direta",
+   "trecho": "criação de um lote de documentos personalizados para cada destinatário",
+   "explicacao": "São duas partes: o documento principal, com o texto fixo e os campos, e a fonte de dados, que pode ser uma planilha. O Word junta as duas. Serve para cartas, etiquetas, envelopes e e-mails.",
+   "comentarios": [
+    "Ela aponta para outro ponto do mesmo documento, como uma figura ou um título. Não cria cópias personalizadas.",
+    "Esse recurso marca inclusões e exclusões para revisão. Não busca dados em planilha.",
+    "Ela une um documento principal a uma fonte de dados e gera um convite para cada linha da planilha.",
+    "O sumário lista os títulos do documento com as páginas. Não gera convites para destinatários.",
+    "A quebra divide o documento em partes com formatação própria. O texto não é preenchido por ela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O recurso precisa juntar um texto fixo com uma lista de dados.",
+   "macete": "Mala direta: texto fixo mais lista de dados."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No Word, um usuário quer aplicar a formatação de um título a vários trechos separados, sem voltar ao botão do Pincel de Formatação a cada vez. Com o título selecionado, ele deve:",
+   "alternativas": [
+    "clicar duas vezes no Pincel e pressionar Esc ao terminar",
+    "clicar uma vez no Pincel e pressionar Enter ao terminar",
+    "clicar uma vez no Pincel e arrastar segurando a tecla Alt",
+    "copiar o título com Ctrl+C e colar em cada um dos trechos",
+    "clicar duas vezes no título e pressionar F7 ao terminar"
+   ],
+   "correta": "A",
+   "base": "Word, Pincel de Formatação",
+   "trecho": "Para interromper a formatação, pressione ESC",
+   "explicacao": "O Pincel fica na guia Página Inicial e copia a aparência, não o conteúdo. Um clique vale para um trecho. Dois cliques valem para vários, até o Esc.",
+   "comentarios": [
+    "O clique duplo mantém o Pincel ligado para vários trechos, até o usuário pressionar Esc.",
+    "Com um clique só, o Pincel vale para uma aplicação e se desliga. A tecla Enter não prolonga o uso.",
+    "Um clique aplica a formatação uma única vez. A tecla Alt não mantém o Pincel ligado.",
+    "Copiar e colar traz também o texto do título. O pedido era levar só a formatação.",
+    "Clique duplo no texto seleciona uma palavra, e F7 abre a verificação ortográfica. Nada seria formatado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A diferença entre usar uma vez e usar várias está no modo de acionar o botão.",
+   "macete": "Pincel: um clique, um trecho. Dois cliques, vários trechos. Esc desliga."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em uma apresentação do PowerPoint, o usuário clicou com o botão direito na miniatura do slide 5 e escolheu Ocultar Slide. O slide 5:",
+   "alternativas": [
+    "sai do arquivo e só volta com o comando Desfazer",
+    "continua no arquivo, mas não aparece durante a apresentação",
+    "continua na apresentação, mas perde as animações",
+    "passa para o fim da apresentação, sem o seu número",
+    "fica bloqueado para edição até a senha ser digitada"
+   ],
+   "correta": "B",
+   "base": "PowerPoint, ocultar slide",
+   "trecho": "Um slide oculto permanece no arquivo",
+   "explicacao": "É útil para guardar um slide reserva, que só interessa a certo público. Na lista de miniaturas, o número aparece marcado. A banca confunde ocultar com excluir.",
+   "comentarios": [
+    "Quem tira o slide do arquivo é Excluir. Ocultar é reversível a qualquer momento, no mesmo menu.",
+    "Ocultar só tira o slide da exibição ao público. Ele segue no arquivo e pode ser editado.",
+    "As animações não são alteradas. O que muda é a exibição do slide inteiro.",
+    "Ocultar não muda a ordem dos slides. O slide continua na quinta posição.",
+    "Ocultar não protege nem pede senha. O slide pode ser editado normalmente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Diferencie esconder do público e retirar do arquivo.",
+   "macete": "Ocultar esconde do público. Excluir tira do arquivo."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma planilha do Excel tem os títulos na linha 1, os nomes na coluna A e 800 linhas de dados. Para que a linha 1 e a coluna A fiquem visíveis ao rolar, antes de usar Exibir, Congelar Painéis, deve-se selecionar a célula:",
+   "alternativas": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C3"
+   ],
+   "correta": "D",
+   "base": "Excel, Congelar Painéis",
+   "trecho": "Selecione a célula abaixo das linhas e à direita das colunas que você deseja manter visíveis",
+   "explicacao": "O Excel congela o que está acima e à esquerda da célula selecionada. Por isso a escolha é a primeira célula que ainda pode rolar. Congelar não protege nem oculta dados, só segura a visão.",
+   "comentarios": [
+    "A célula A1 não tem linhas acima nem colunas à esquerda. Ela não define o que deve ficar preso.",
+    "Com A2 só a linha 1 fica presa. Não há coluna à esquerda da A, então os nomes sairiam da tela.",
+    "Com B1 só a coluna A fica presa. Não há linha acima da 1, então os títulos sairiam da tela.",
+    "Ela fica logo abaixo da linha 1 e à direita da coluna A, então as duas ficam congeladas.",
+    "Com C3 ficariam presas as linhas 1 e 2 e as colunas A e B. É mais do que o pedido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Para cada célula, pergunte quais linhas estão acima dela e quais colunas estão ao lado.",
+   "macete": "Congela o que está acima e à esquerda da célula selecionada."
+  },
+  {
+   "id": "q11",
+   "enunciado": "No Planilhas Google, a equipe precisa preencher uma tabela, mas não pode mexer nas células com fórmulas. A medida adequada é:",
+   "alternativas": [
+    "proteger o intervalo das fórmulas, pelo menu Dados",
+    "dar à equipe apenas a permissão de Leitor no arquivo",
+    "ocultar a página inteira em que estão as fórmulas",
+    "congelar as linhas das fórmulas, pelo menu Ver",
+    "restaurar a versão anterior a cada erro da equipe"
+   ],
+   "correta": "A",
+   "base": "Planilhas Google, proteger intervalos",
+   "trecho": "Você pode proteger uma planilha se não quiser que as pessoas editem o conteúdo",
+   "explicacao": "A proteção pode valer para uma página inteira ou só para um intervalo. Ela evita alterações por engano, mas o Google avisa que não serve como medida de segurança, porque os dados ainda podem ser copiados.",
+   "comentarios": [
+    "Em Dados, Proteger páginas e intervalos, o dono escolhe quem pode editar aquelas células. O resto segue livre.",
+    "O Leitor só vê. A equipe ficaria sem poder preencher a tabela, que é o objetivo.",
+    "Ocultar não é proteger, como avisa a ajuda do Google. E a tabela a preencher sumiria junto.",
+    "Congelar mantém as linhas visíveis ao rolar. As células continuam abertas à edição.",
+    "O histórico conserta depois do erro. O pedido é impedir a alteração antes que ela ocorra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A solução precisa bloquear só uma parte e deixar o resto aberto para a equipe.",
+   "macete": "Proteger impede edição. Ocultar esconde. Congelar segura na tela."
+  },
+  {
+   "id": "q12",
+   "enunciado": "No Google Drive, uma escala estava com o acesso geral \"Qualquer pessoa com o link\", e o link circulou fora do órgão. O dono quer que o mesmo link só abra para as pessoas que ele adicionou. Ele deve:",
+   "alternativas": [
+    "mudar o papel do link de Editor para Leitor",
+    "renomear o arquivo e mover para outra pasta",
+    "converter o arquivo em PDF, na mesma pasta",
+    "mudar o papel do link para Comentador",
+    "mudar o acesso geral para Restrito"
+   ],
+   "correta": "E",
+   "base": "Google Drive, acesso geral",
+   "trecho": "só quem tem acesso pode abrir o arquivo",
+   "explicacao": "O compartilhamento tem duas escolhas separadas: quem abre e o que essa pessoa pode fazer. O acesso geral decide quem abre. Os papéis Leitor, Comentador e Editor decidem o que se faz depois. A banca troca uma escolha pela outra.",
+   "comentarios": [
+    "O papel de Leitor impede a edição, mas o link continuaria abrindo para qualquer pessoa que o recebesse.",
+    "Nome e pasta não mudam o acesso geral. O link antigo segue apontando para o mesmo arquivo.",
+    "Isso criaria outro arquivo. O original continuaria aberto a quem tem o link.",
+    "O Comentador lê e comenta. A troca de papel não limita quem consegue abrir o arquivo.",
+    "Com Restrito, só abre o arquivo quem recebeu acesso. O link deixa de servir para os outros."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Separe duas perguntas: quem consegue abrir o arquivo e o que cada um pode fazer nele.",
+   "macete": "Acesso geral diz quem abre. Papel (Leitor, Comentador, Editor) diz o que pode fazer."
+  }
+ ]
+}

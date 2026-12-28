@@ -1,0 +1,470 @@
+{
+ "chave": "quiz-di-ato-administrativo",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Ato administrativo: requisitos, atributos e espécies",
+ "assunto": "Ato administrativo: conceito, requisitos, atributos e especies",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 9.784/1999, Planalto, com a Lei 4.717/1965",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Atributos e classificação",
+   "pontos": [
+    {
+     "texto": "A presunção de legitimidade é relativa: o ato vale até prova em contrário, e quem contesta é que prova.",
+     "base": "Atributos do ato administrativo (doutrina)"
+    },
+    {
+     "texto": "Imperatividade impõe a obrigação sem pedir concordância. Autoexecutoriedade faz cumprir sem ordem do juiz.",
+     "base": "Atributos do ato administrativo (doutrina)"
+    },
+    {
+     "texto": "Licença é ato vinculado: cumpriu os requisitos, tem direito. Autorização é ato discricionário e precário.",
+     "base": "Atos vinculados e discricionários (doutrina)"
+    },
+    {
+     "texto": "Ato complexo soma vontades de órgãos diferentes. Ato composto tem um principal e outro que confirma.",
+     "base": "Classificação dos atos quanto à formação (doutrina)"
+    }
+   ]
+  },
+  {
+   "titulo": "Motivo e motivação",
+   "pontos": [
+    {
+     "texto": "Quem declara o motivo fica preso a ele. Se o fato for falso, o ato é inválido, mesmo que não precisasse de motivação.",
+     "base": "Teoria dos motivos determinantes (doutrina)"
+    },
+    {
+     "texto": "Precisam de motivação, entre outros, os atos que negam direito, punem, decidem recurso, dispensam licitação ou anulam e revogam ato.",
+     "base": "Lei 9.784/1999, art. 50"
+    },
+    {
+     "texto": "Vale motivar pela concordância com parecer anterior, que passa a fazer parte do ato.",
+     "base": "Lei 9.784/1999, art. 50, § 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Competência e correção do ato",
+   "pontos": [
+    {
+     "texto": "Pode haver delegação a quem não é subordinado. O ato é considerado de quem recebeu a delegação e o praticou.",
+     "base": "Lei 9.784/1999, arts. 12 e 14, § 3º"
+    },
+    {
+     "texto": "A avocação é excepcional, temporária, justificada e só alcança órgão hierarquicamente inferior.",
+     "base": "Lei 9.784/1999, art. 15"
+    },
+    {
+     "texto": "Defeito sanável pode ser convalidado, se não houver lesão ao interesse público nem prejuízo a terceiros.",
+     "base": "Lei 9.784/1999, art. 55"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quais são os cinco elementos do ato administrativo?",
+   "verso": "Competência, finalidade, forma, motivo e objeto.",
+   "base": "Lei 4.717/1965, art. 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "A competência pode ser renunciada?",
+   "verso": "Não. É irrenunciável, salvo os casos de delegação e avocação admitidos em lei.",
+   "base": "Lei 9.784/1999, art. 11"
+  },
+  {
+   "id": "c03",
+   "frente": "Quando a delegação pode ser revogada?",
+   "verso": "A qualquer tempo, pela autoridade delegante.",
+   "base": "Lei 9.784/1999, art. 14, § 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "O ato de delegação precisa ser publicado?",
+   "verso": "Sim. A delegação e a sua revogação saem no meio oficial.",
+   "base": "Lei 9.784/1999, art. 14"
+  },
+  {
+   "id": "c05",
+   "frente": "O ato do processo administrativo tem forma obrigatória?",
+   "verso": "Só quando a lei exige expressamente. Mas é escrito, em português, com data, local e assinatura.",
+   "base": "Lei 9.784/1999, art. 22"
+  },
+  {
+   "id": "c06",
+   "frente": "Quando se exige reconhecimento de firma?",
+   "verso": "Quando houver dúvida de autenticidade ou imposição legal.",
+   "base": "Lei 9.784/1999, art. 22, § 2º"
+  },
+  {
+   "id": "c07",
+   "frente": "Sem regra de competência, onde começa o processo?",
+   "verso": "Perante a autoridade de menor grau hierárquico para decidir.",
+   "base": "Lei 9.784/1999, art. 17"
+  },
+  {
+   "id": "c08",
+   "frente": "O que é ato administrativo perfeito?",
+   "verso": "Aquele que completou o ciclo de formação. Pode, mesmo assim, ser inválido ou ineficaz.",
+   "base": "Planos do ato administrativo (doutrina)"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Autuado por um agente de trânsito, o motorista Breno Salles recorreu dizendo apenas que o auto não prova nada e que cabe ao Município demonstrar cada fato. Pela presunção de legitimidade dos atos administrativos, o auto de infração:",
+   "alternativas": [
+    "vale de forma absoluta, sem admitir prova em contrário.",
+    "só vale depois de confirmado por decisão judicial.",
+    "vale até prova em contrário, que cabe ao motorista apresentar.",
+    "vale até prova em contrário, que cabe ao Município apresentar."
+   ],
+   "correta": "C",
+   "base": "Atributos do ato administrativo (doutrina)",
+   "trecho": "presunção relativa (juris tantum)",
+   "explicacao": "Presumir legítimo não é o mesmo que ser intocável. O ato vale desde já, mas pode ser desfeito com prova. A banca mexe em dois pontos: presunção absoluta e quem deve provar.",
+   "comentarios": [
+    "A presunção é relativa. O motorista pode derrubar o auto, se provar o erro.",
+    "O ato nasce presumidamente legítimo e já produz efeitos, sem precisar de confirmação do Judiciário.",
+    "A presunção é relativa e inverte o ônus da prova: quem contesta o ato é que precisa provar o defeito.",
+    "A presunção favorece o ato. Por isso, a prova do defeito fica com quem o contesta."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pense em quem fica com a tarefa de provar e se a prova é possível.",
+   "macete": "Presunção relativa: vale até alguém provar o contrário, e quem alega prova.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "A vigilância sanitária editou norma que obriga os restaurantes a adotar novas regras de higiene. Vários donos não concordaram, mas a obrigação passou a valer para eles do mesmo jeito. O atributo que explica essa imposição sem concordância é a:",
+   "alternativas": [
+    "imperatividade.",
+    "autoexecutoriedade.",
+    "presunção de legitimidade.",
+    "tipicidade."
+   ],
+   "correta": "A",
+   "base": "Atributos do ato administrativo (doutrina)",
+   "trecho": "se impõem aos particulares, independentemente de sua concordância",
+   "explicacao": "Imperatividade é impor. Autoexecutoriedade é executar sem o juiz. Nem todo ato tem imperatividade: uma licença, por exemplo, atende a um pedido do próprio particular.",
+   "comentarios": [
+    "Por ela, o ato se impõe ao particular independentemente de sua concordância.",
+    "Esse atributo permite executar a decisão sem ordem judicial. O caso fala de criar obrigação sem consentimento.",
+    "Ela faz o ato valer como legal até prova em contrário. Não trata da concordância do destinatário.",
+    "Ela exige que o ato corresponda a figura prevista em lei. Não explica a obrigação sem concordância."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe criar a obrigação de fazer cumprir a obrigação com as próprias mãos.",
+   "macete": "Imperatividade impõe; autoexecutoriedade executa.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Para construir, Aline Matos cumpriu todos os requisitos legais e pediu a licença. O setor de obras negou, dizendo que o momento não era conveniente. Quanto à natureza desse ato, a negativa está:",
+   "alternativas": [
+    "de acordo com a lei, pois a licença é ato discricionário.",
+    "de acordo com a lei, pois a licença é ato precário.",
+    "em desacordo com a lei, pois a licença é ato discricionário.",
+    "em desacordo com a lei, pois a licença é ato vinculado."
+   ],
+   "correta": "D",
+   "base": "Atos vinculados e discricionários (doutrina)",
+   "trecho": "Quando não há, para o agente, liberdade de escolha, devendo se sujeitar às determinações da Lei",
+   "explicacao": "No ato vinculado, a lei já decidiu tudo e o agente só confere. No discricionário, a lei deixa uma escolha. Licença e autorização são o par preferido da banca.",
+   "comentarios": [
+    "Discricionária é a autorização. Na licença, a administração só confere se os requisitos foram cumpridos.",
+    "Precária é a autorização, que pode ser revogada por conveniência. A licença gera direito a quem cumpre a lei.",
+    "O resultado está certo, mas a razão não. Se fosse discricionária, a conveniência poderia ser usada.",
+    "Cumpridos os requisitos, nasce o direito à licença. Não sobra espaço para conveniência."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Veja se a lei deixou alguma escolha para o agente depois de cumpridos os requisitos.",
+   "macete": "Licença é vinculada; autorização é discricionária e precária.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um cidadão pediu à Prefeitura documento que apenas atestasse o que consta nos registros sobre o tempo em que ele trabalhou no órgão. O documento não cria direito novo nem dá ordem. Quanto à espécie, esse ato é:",
+   "alternativas": [
+    "ordinatório, como a circular.",
+    "enunciativo, como a certidão.",
+    "negocial, como a autorização.",
+    "normativo, como o decreto."
+   ],
+   "correta": "B",
+   "base": "Espécies de atos administrativos (doutrina)",
+   "trecho": "se limitam a certificar ou atestar um fato",
+   "explicacao": "A palavra-chave do caso é atestar. Certidão, atestado e parecer são enunciativos. Circular, portaria e ordem de serviço são ordinatórios. Licença e autorização são negociais.",
+   "comentarios": [
+    "O ordinatório disciplina o funcionamento interno da administração e a conduta dos servidores.",
+    "O ato enunciativo só certifica ou atesta um fato que já existe nos registros.",
+    "O negocial atende a um interesse do particular e traz declaração de vontade do poder público, como na licença.",
+    "O normativo traz comando geral, para detalhar a lei. A certidão fala de uma situação já registrada."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Procure o verbo que resume o que o documento faz.",
+   "macete": "NONEP: normativo, ordinatório, negocial, enunciativo e punitivo.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Para um certo ato existir, a lei exige que dois órgãos diferentes manifestem a vontade. As duas vontades se somam e formam um único ato, sem que uma apenas ratifique a outra. Quanto à formação, esse ato é:",
+   "alternativas": [
+    "composto.",
+    "complexo.",
+    "simples colegiado.",
+    "de império."
+   ],
+   "correta": "B",
+   "base": "Classificação dos atos quanto à formação (doutrina)",
+   "trecho": "resultam da soma de vontade de 2 ou mais órgãos",
+   "explicacao": "O número de órgãos não basta para responder. No complexo, as vontades se fundem num ato só. No composto, existe um ato principal e outro que o confirma.",
+   "comentarios": [
+    "No composto, um órgão pratica o ato e outro apenas ratifica. O caso afasta essa hipótese.",
+    "No ato complexo, a vontade de dois ou mais órgãos se soma para formar um só ato.",
+    "No simples, a vontade é de um só órgão, mesmo que ele seja formado por várias pessoas.",
+    "Essa classificação olha para as prerrogativas da administração, e não para o número de vontades."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Não basta contar os órgãos: veja se as vontades se somam ou se uma só confirma a outra.",
+   "macete": "Complexo soma; composto confirma.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um prefeito podia exonerar livremente a assessora Iara Dutra, de cargo em comissão, sem explicar. Preferiu justificar o ato com falta de dinheiro para pagar o cargo. Ficou provado que a verba existia. Pela teoria dos motivos determinantes, a exoneração:",
+   "alternativas": [
+    "é válida, pois o cargo é de livre exoneração e dispensava motivo.",
+    "é válida, pois motivo falso só anula a exoneração de servidor efetivo.",
+    "é inválida, pois todo ato de exoneração exige processo com defesa.",
+    "é inválida, pois o ato fica preso à existência do motivo declarado."
+   ],
+   "correta": "D",
+   "base": "Teoria dos motivos determinantes (doutrina)",
+   "trecho": "a validade do ato fica subordinada à efetiva existência desses motivos invocados",
+   "explicacao": "Quem declara o motivo se prende a ele. O erro comum é parar na livre exoneração e esquecer que a autoridade escolheu justificar o ato com um fato falso.",
+   "comentarios": [
+    "Podia não dizer o motivo. Mas, ao declará-lo, a autoridade se vinculou a ele.",
+    "A teoria vale para o ato em geral, sem essa diferença entre efetivo e comissionado.",
+    "Cargo em comissão não exige processo para exonerar. O defeito está no motivo falso.",
+    "Declarado o motivo, a validade do ato depende de ele existir de fato, mesmo quando não era preciso motivar."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "O ponto não é se ela precisava explicar, mas o que ocorre depois que explica.",
+   "macete": "Falou o motivo, ficou preso a ele.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em uma autarquia federal, a diretora negou um pedido e escreveu apenas que concordava com os fundamentos de um parecer anterior do setor técnico, que indicou no processo. O interessado alega falta de motivação. Pela Lei 9.784/1999, a decisão:",
+   "alternativas": [
+    "não está motivada, pois cada decisão deve trazer fundamentos inéditos.",
+    "está motivada, mas o parecer não passa a fazer parte do ato.",
+    "está motivada, e o parecer passa a ser parte integrante do ato.",
+    "não está motivada, pois negar pedido é ato que dispensa a motivação."
+   ],
+   "correta": "C",
+   "base": "Lei 9.784/1999, art. 50, I e § 1º",
+   "trecho": "podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas",
+   "explicacao": "Apontar um parecer como fundamento é uma forma válida de motivar. O que não se aceita é a decisão que nega o pedido sem indicar fato nem fundamento.",
+   "comentarios": [
+    "A lei não exige texto novo. Ela pede motivação explícita, clara e congruente, e aceita a concordância com parecer.",
+    "A primeira ideia está certa, mas a lei diz que o parecer será parte integrante do ato.",
+    "O art. 50, § 1º, permite motivar pela concordância com pareceres anteriores, que passam a integrar o ato.",
+    "Negar direito ou interesse está na lista do art. 50 e exige motivação. No caso ela existe, pela concordância com o parecer."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "verbo"
+   ],
+   "dica": "Veja se a lei aceita aproveitar fundamentos que já estão no processo.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma comissão federal prepara um roteiro sobre a motivação dos atos, com base no art. 50 da Lei 9.784/1999. Ao revisar o texto, um servidor achou uma frase contrária à lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "A motivação de decisão oral dispensa o registro em ata ou em termo.",
+    "A decisão de recurso administrativo precisa ser motivada.",
+    "A dispensa de licitação é ato que precisa ser motivado.",
+    "A revogação de ato administrativo precisa ser motivada."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 50, IV, V e VIII e § 3º",
+   "trecho": "constará da respectiva ata ou de termo escrito",
+   "explicacao": "Decidir falando não apaga o dever de explicar. O que muda é o lugar do registro: em vez de despacho, a motivação vai para a ata ou para um termo escrito.",
+   "comentarios": [
+    "O art. 50, § 3º, manda que ela conste da ata ou de termo escrito, assim como a de órgãos colegiados.",
+    "O art. 50, V, inclui os atos que decidam recursos administrativos entre os que exigem motivação.",
+    "É o art. 50, IV: atos que dispensem ou declarem a inexigibilidade de licitação exigem motivação.",
+    "O art. 50, VIII, cita anulação, revogação, suspensão e convalidação. Todas pedem motivação."
+   ],
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Relembre quais atos pedem motivação e como ela deve ficar registrada.",
+   "macete": "Decisão falada também tem motivo escrito: ata ou termo.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em um órgão federal, o diretor delegou a uma chefe de outro setor, que não é sua subordinada, a assinatura de certas autorizações. Ela assinou uma delas dentro dos limites recebidos. Conforme a Lei 9.784/1999, esse ato:",
+   "alternativas": [
+    "considera-se editado pelo diretor, que fez a delegação.",
+    "é inválido, pois só se delega a quem é subordinado.",
+    "só é válido se o diretor confirmar depois a assinatura.",
+    "considera-se editado pela chefe, que recebeu a delegação."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, arts. 12 e 14, § 3º",
+   "trecho": "considerar-se-ão editadas pelo delegado",
+   "explicacao": "Quem assina responde pelo ato, desde que diga que age por delegação. O delegante pode revogar a delegação a qualquer tempo, mas não vira autor do que o outro decidiu.",
+   "comentarios": [
+    "A lei atribui o ato a quem o praticou, o delegado, e não ao delegante.",
+    "O art. 12 permite delegar mesmo a quem não seja hierarquicamente subordinado.",
+    "A lei não exige confirmação. O ato deve apenas mencionar que foi praticado por delegação.",
+    "O art. 14, § 3º, diz que as decisões por delegação consideram-se editadas pelo delegado."
+   ],
+   "pegadinhas": [
+    "orgao",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Descubra a quem a lei atribui a autoria: a quem passou ou a quem recebeu a tarefa.",
+   "macete": "Na delegação, o ato é de quem assina.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um superintendente federal quer chamar para si, por algumas semanas, a decisão de um caso que pertence a um setor hierarquicamente inferior. Não há regra especial sobre o assunto. Pela Lei 9.784/1999, essa avocação é:",
+   "alternativas": [
+    "permitida em caráter excepcional e temporário, por motivo relevante justificado.",
+    "permitida em caráter permanente, bastando a vontade do superior hierárquico.",
+    "proibida em qualquer caso, porque a competência é sempre irrenunciável.",
+    "permitida em caráter excepcional e temporário, sem necessidade de justificar."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, arts. 11 e 15",
+   "trecho": "em caráter excepcional e por motivos relevantes devidamente justificados, a avocação temporária",
+   "explicacao": "Avocar interfere na competência de outro órgão, por isso a lei cerca a medida de cuidados. O caminho é só de cima para baixo: do superior para o órgão hierarquicamente inferior.",
+   "comentarios": [
+    "São as exigências do art. 15: caráter excepcional, motivo relevante justificado e duração temporária.",
+    "O art. 15 fala em avocação temporária e pede motivos relevantes devidamente justificados.",
+    "A competência é irrenunciável, mas o art. 11 ressalva a delegação e a avocação legalmente admitidas.",
+    "Excepcional e temporária ela é, mas a lei exige motivos relevantes devidamente justificados."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "verbo"
+   ],
+   "dica": "Pense se tirar a decisão do setor competente é rotina e o que a lei cobra do superior para isso.",
+   "macete": "Avocar: exceção, por um tempo, com justificativa e de órgão inferior.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um agente competente apurou uma infração real e usou o procedimento correto, mas aplicou ao comerciante uma penalidade que a lei proíbe. Segundo a Lei 4.717/1965, quando o resultado do ato viola a lei, o defeito está no elemento:",
+   "alternativas": [
+    "motivo.",
+    "competência.",
+    "objeto.",
+    "forma."
+   ],
+   "correta": "C",
+   "base": "Lei 4.717/1965, art. 2º, c, e parágrafo único, c",
+   "trecho": "a ilegalidade do objeto ocorre quando o resultado do ato importa em violação de lei, regulamento ou outro ato normativo",
+   "explicacao": "Objeto é o que o ato produz no mundo: aqui, a penalidade. O enunciado vai limpando os outros elementos, um por um, até sobrar o que está errado.",
+   "comentarios": [
+    "A infração aconteceu de verdade, então o fato que serviu de base existe. O defeito está no efeito produzido.",
+    "O enunciado diz que o agente era competente. Haveria esse defeito se o ato não coubesse a ele.",
+    "A lei define a ilegalidade do objeto como o caso em que o resultado do ato importa violação de lei.",
+    "O procedimento foi o correto. Vício de forma é a falta ou falha de formalidade indispensável."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Elimine os elementos que o próprio enunciado diz estarem em ordem.",
+   "macete": "Objeto: o que o ato faz. Motivo: por que faz.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Uma servidora federal descobriu defeito em um ato antigo. O defeito tem conserto, e não há lesão ao interesse público nem prejuízo a terceiros. Pela Lei 9.784/1999, a própria Administração:",
+   "alternativas": [
+    "deverá revogar o ato, por existir defeito desde a sua origem.",
+    "poderá convalidar o ato, em decisão que mostre essas condições.",
+    "só poderá convalidar o ato se houver autorização do Judiciário.",
+    "poderá convalidar o ato, mesmo que a medida prejudique terceiros."
+   ],
+   "correta": "B",
+   "base": "Lei 9.784/1999, art. 55",
+   "trecho": "os atos que apresentarem defeitos sanáveis poderão ser convalidados pela própria Administração",
+   "explicacao": "Convalidar é consertar o ato e aproveitar o que ele já produziu. São três condições: defeito sanável, nenhuma lesão ao interesse público e nenhum prejuízo a terceiros.",
+   "comentarios": [
+    "Revogar serve para ato legal que deixou de ser conveniente. Defeito leva a anular ou, se sanável, a convalidar.",
+    "O art. 55 permite convalidar quando o defeito é sanável e a decisão evidencia a falta de lesão e de prejuízo.",
+    "O art. 55 diz que a convalidação é feita pela própria Administração.",
+    "A ausência de prejuízo a terceiros é condição da lei. Se houver prejuízo, não cabe convalidar."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Diferencie consertar, desfazer por ilegalidade e desfazer por conveniência.",
+   "macete": "Convalida se tem conserto e não prejudica ninguém.",
+   "conferido": true
+  }
+ ]
+}

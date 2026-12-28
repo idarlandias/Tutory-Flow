@@ -1,0 +1,403 @@
+{
+ "chave": "quiz-mbst-v-semaforica",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Manual V: sinalização semafórica",
+ "assunto": "MBST V - Sinalizacao semaforica",
+ "rotulo": "Manuais de sinalização",
+ "fonte": {
+  "nome": "Manual Brasileiro de Sinalização de Trânsito, Volume V, Contran, 2022",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/arquivos-senatran/docs/copy_of___05___MBST_Vol._V___Sinalizacao_Semaforica.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O semáforo por fora",
+   "pontos": [
+    {
+     "texto": "Três focos na ordem vermelho, amarelo e verde: de cima para baixo na vertical, da esquerda para a direita na horizontal.",
+     "base": "Manual V, item 2.2.2"
+    },
+    {
+     "texto": "O anteparo é preto fosco. É obrigatório no semáforo projetado sobre a via e opcional na coluna simples.",
+     "base": "Manual V, item 2.5.1"
+    },
+    {
+     "texto": "O semáforo deve vir acompanhado de linha de retenção.",
+     "base": "Manual V, item 2.3"
+    }
+   ]
+  },
+  {
+   "titulo": "Quando instalar",
+   "pontos": [
+    {
+     "texto": "Referência na travessia de pedestres: 4 atropelamentos em 3 anos ou 2 em 12 meses. Entre veículos: 7 colisões com vítimas em 3 anos ou 3 em 12 meses.",
+     "base": "Manual V, item 3.2"
+    },
+    {
+     "texto": "Só entram na conta os sinistros que o semáforo poderia evitar.",
+     "base": "Manual V, item 3.2"
+    },
+    {
+     "texto": "Semáforo sem justificativa traz mais sinistros, atrasos, desrespeito, descrédito e gasto público desnecessário.",
+     "base": "Manual V, tabela 4.5"
+    }
+   ]
+  },
+  {
+   "titulo": "Como ele funciona",
+   "pontos": [
+    {
+     "texto": "Semiatuado: detectores só nas aproximações da via secundária. Totalmente atuado: detectores em todas as aproximações.",
+     "base": "Manual V, item 4.2.1"
+    },
+    {
+     "texto": "Tempo parcial não é amarelo piscante. No tempo parcial, as luzes ficam todas apagadas em certos períodos, com placa de advertência A-14.",
+     "base": "Manual V, itens 3.3 e 3.4"
+    },
+    {
+     "texto": "Rede aberta é o controle em corredor. Rede fechada é o controle em área.",
+     "base": "Manual V, item 4.2.2"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "No semáforo horizontal, de que lado fica o vermelho?",
+   "verso": "À esquerda. A ordem é vermelho, amarelo e verde, da esquerda para a direita.",
+   "base": "Manual V, item 2.2.2"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é a cor do anteparo?",
+   "verso": "Preta fosca.",
+   "base": "Manual V, item 2.5.1"
+  },
+  {
+   "id": "c03",
+   "frente": "O que são movimentos divergentes?",
+   "verso": "Os que saem da mesma aproximação e têm destinos diferentes.",
+   "base": "Manual V, item 3.1.1"
+  },
+  {
+   "id": "c04",
+   "frente": "Onde ficam os detectores no controle totalmente atuado?",
+   "verso": "Em todas as aproximações.",
+   "base": "Manual V, item 4.2.1"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é grupo de movimentos?",
+   "verso": "O conjunto de movimentos da mesma aproximação que recebem juntos o direito de passagem.",
+   "base": "Manual V, item 4.1"
+  },
+  {
+   "id": "c06",
+   "frente": "O que faz o controlador semafórico?",
+   "verso": "Comanda as trocas das indicações luminosas dos grupos focais.",
+   "base": "Manual V, item 2.5.3"
+  },
+  {
+   "id": "c07",
+   "frente": "O que é a defasagem?",
+   "verso": "O parâmetro que define quando começa o verde de um estágio em cada interseção da rede.",
+   "base": "Manual V, item 4.1"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em um cruzamento, um carro vem da rua norte e vira para a avenida. Outro carro já vem pela avenida e segue em frente. Os dois chegam ao mesmo destino. Segundo o Volume V do Manual Brasileiro de Sinalização de Trânsito, esses movimentos são classificados como:",
+   "alternativas": [
+    "divergentes.",
+    "convergentes.",
+    "interceptantes.",
+    "não interceptantes."
+   ],
+   "correta": "B",
+   "base": "Manual V, item 3.1.1",
+   "trecho": "são movimentos que têm origem em diferentes aproximações e possuem mesmo destino",
+   "explicacao": "Convergir é chegar ao mesmo lugar. O manual olha para dois dados: a origem e o destino. Origens diferentes com mesmo destino formam movimentos convergentes, e a banca inverte com os divergentes.",
+   "comentarios": [
+    "Divergentes saem da mesma aproximação e vão para destinos diferentes. No caso, ocorre o oposto.",
+    "Têm origem em aproximações diferentes e o mesmo destino, exatamente como no caso narrado.",
+    "Interceptantes vêm de aproximações diferentes e apenas se cruzam, sem terminar no mesmo destino.",
+    "Nesse tipo, as trajetórias não se encontram em nenhum ponto da área de conflito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Olhe dois dados de cada carro: de onde vem e para onde vai. O nome do movimento sai dessa comparação.",
+   "macete": "Convergente termina junto, divergente começa junto, interceptante só se cruza."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma cidade vai instalar um semáforo em suporte projetado sobre a pista e outro em coluna simples, ao lado da via. Conforme o Volume V do Manual, o anteparo, placa que fica atrás do grupo focal, deve ser:",
+   "alternativas": [
+    "amarelo e obrigatório nos dois casos.",
+    "preto fosco e opcional nos dois casos.",
+    "amarelo e obrigatório só na coluna simples.",
+    "preto fosco e obrigatório só no suporte projetado."
+   ],
+   "correta": "D",
+   "base": "Manual V, item 2.5.1",
+   "trecho": "Em semáforo instalado em suporte projetado sobre a via deve ser utilizado anteparo.",
+   "explicacao": "O anteparo melhora o contraste das luzes com o fundo. Por isso é preto fosco e obrigatório onde o semáforo fica suspenso sobre a via. Na coluna simples, o uso é opcional.",
+   "comentarios": [
+    "A cor é preta fosca, e na coluna simples o uso do anteparo é opcional.",
+    "A cor confere, mas no suporte projetado sobre a via o anteparo deve ser utilizado.",
+    "Nem a cor nem o caso conferem. A obrigação é do suporte projetado sobre a via.",
+    "O manual fixa a cor preta fosca, exige o anteparo no suporte projetado e o deixa opcional na coluna."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "O anteparo destaca as luzes contra o fundo. Pense na cor que faz isso e em qual dos dois suportes o fundo costuma ser o céu.",
+   "macete": "Anteparo é preto fosco: obrigatório no projetado, opcional na coluna."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um semáforo de veículos foi montado na posição horizontal, com os três focos lado a lado. De acordo com o Volume V do Manual, da esquerda para a direita, os focos devem ficar na ordem:",
+   "alternativas": [
+    "vermelho, amarelo e verde.",
+    "verde, amarelo e vermelho.",
+    "amarelo, vermelho e verde.",
+    "vermelho, verde e amarelo."
+   ],
+   "correta": "A",
+   "base": "Manual V, item 2.2.2",
+   "trecho": "de cima para baixo quando vertical, e da esquerda para a direita quando horizontal",
+   "explicacao": "Posição e sequência são coisas diferentes. A posição é vermelho, amarelo e verde. A sequência em que acendem é verde, amarelo e vermelho, e a banca aproveita essa confusão.",
+   "comentarios": [
+    "O manual mantém a ordem dos focos: de cima para baixo na vertical e da esquerda para a direita na horizontal.",
+    "Essa é a sequência em que as luzes acendem, e não a posição dos focos no semáforo.",
+    "O amarelo fica sempre no meio dos três focos, entre o vermelho e o verde.",
+    "O vermelho está no lugar próprio, mas o amarelo e o verde aparecem trocados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Não confunda a posição dos focos com a sequência em que acendem. Pense no semáforo vertical tombado para o lado.",
+   "macete": "Semáforo deitado: o vermelho vai para a esquerda, e o amarelo segue no meio."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Moradores pedem um semáforo em uma travessia onde pedestres vêm sendo atropelados. O técnico conta só os atropelamentos que o semáforo poderia evitar. Pelo Volume V do Manual, os números de referência desse critério são:",
+   "alternativas": [
+    "7 atropelamentos em 3 anos ou 3 nos últimos 12 meses.",
+    "4 atropelamentos em 12 meses ou 2 nos últimos 3 anos.",
+    "4 atropelamentos em 3 anos ou 2 nos últimos 12 meses.",
+    "10 atropelamentos em 5 anos ou 5 nos últimos 12 meses."
+   ],
+   "correta": "C",
+   "base": "Manual V, item 3.2.1",
+   "trecho": "é igual a 4, observado ao longo dos últimos 3 anos, ou 2 atropelamentos nos últimos 12 meses",
+   "explicacao": "Para pedestres, a referência é 4 em três anos ou 2 em doze meses. Para colisões com vítimas, é 7 em três anos ou 3 em doze meses. A banca troca um par pelo outro.",
+   "comentarios": [
+    "Esses números são os do critério de colisões com vítimas entre veículos.",
+    "Os períodos estão trocados. O número maior vale para o período maior, de três anos.",
+    "São as referências do manual para sinistros evitáveis na travessia de pedestres.",
+    "O manual não usa período de cinco anos nesse critério. Ele trabalha com três anos e doze meses."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Há um par de números para pedestres e outro, maior, para colisões com vítimas. O número maior acompanha o período maior.",
+   "macete": "Pedestre: 4 em 3 anos ou 2 em 12 meses. Colisão com vítima: 7 em 3 anos ou 3 em 12 meses."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma conversão à direita sempre liberada, o órgão usa o chamado grupo focal veicular direção livre. Segundo o Volume V do Manual, ele é constituído somente:",
+   "alternativas": [
+    "pelo foco amarelo intermitente.",
+    "pelo foco vermelho com seta.",
+    "pelos focos vermelho e verde.",
+    "pelo foco verde com seta."
+   ],
+   "correta": "D",
+   "base": "Manual V, item 2.2.2",
+   "trecho": "O grupo focal veicular direção livre é constituído somente pelo foco verde com seta.",
+   "explicacao": "Se o movimento está sempre liberado, não há o que alternar. Por isso, o grupo tem apenas o foco verde com seta. Os outros conjuntos de focos têm outras funções no manual.",
+   "comentarios": [
+    "O amarelo intermitente compõe o semáforo de advertência, e não o de direção livre.",
+    "Vermelho com seta proíbe o movimento indicado. A direção livre, ao contrário, permite.",
+    "Vermelho e verde formam o grupo focal de pedestres, sem o foco amarelo.",
+    "O grupo focal direção livre tem um único foco: o verde com a seta do movimento permitido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "lista",
+    null
+   ],
+   "dica": "O movimento está sempre liberado. Pergunte que luzes fariam falta e quais nunca acenderiam.",
+   "macete": "Direção livre: um foco só, verde e com seta."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma avenida movimentada, o verde fica aberto o tempo todo e só é interrompido quando um carro chega pela rua secundária e é percebido pelo sistema. Conforme o Volume V do Manual, esse é o controle semiatuado, em que os detectores ficam:",
+   "alternativas": [
+    "nas aproximações da via secundária.",
+    "nas aproximações da via principal.",
+    "em todas as aproximações da interseção.",
+    "na central, sem detectores em campo."
+   ],
+   "correta": "A",
+   "base": "Manual V, item 4.2.1",
+   "trecho": "implantados nas aproximações da via secundária",
+   "explicacao": "Semi quer dizer parte: só a via secundária tem detectores. No totalmente atuado, todas as aproximações têm. A banca troca o local dos detectores.",
+   "comentarios": [
+    "No semiatuado, a via principal mantém o verde até a detecção de veículo na via secundária.",
+    "A via principal já tem o verde contínuo. Quem precisa ser percebida é a via secundária.",
+    "Detectores em todas as aproximações caracterizam o controle totalmente atuado.",
+    "O semiatuado depende de detectores em campo. O controle sem detectores é o de tempo fixo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Uma via já tem o verde o tempo todo. Pense em qual delas precisa avisar que chegou alguém.",
+   "macete": "Semiatuado: detector só na secundária. Totalmente atuado: detector em todas."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um semáforo perto de uma escola opera normalmente nos horários de entrada e de saída dos alunos. Nos outros períodos do dia, fica com todas as luzes apagadas, e há placa de advertência no local. Pelo Volume V do Manual, essa é a operação em:",
+   "alternativas": [
+    "amarelo intermitente.",
+    "tempo parcial.",
+    "tempo fixo.",
+    "rede fechada."
+   ],
+   "correta": "B",
+   "base": "Manual V, item 3.4",
+   "trecho": "opera normalmente em determinados períodos",
+   "explicacao": "Operação em tempo parcial é ligar o semáforo só em parte do dia e deixá-lo apagado no resto. A placa de advertência acompanha para que o condutor não estranhe. O nome parecido com tempo fixo serve de armadilha.",
+   "comentarios": [
+    "No amarelo intermitente há luz piscando. No caso narrado, todas as luzes ficam apagadas.",
+    "O manual define assim: opera em certos períodos e fica apagado em outros, com placa de advertência.",
+    "Tempo fixo é tipo de controle com plano calculado antes. Não significa luz apagada.",
+    "Rede fechada é estratégia de coordenação de uma área com vários semáforos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare luz piscando com luz apagada e repare em quantas horas do dia o semáforo trabalha.",
+   "macete": "Apagado fora do horário é tempo parcial. Piscando amarelo é intermitente."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um vereador defende instalar semáforos em todos os cruzamentos do bairro, sem estudo. O técnico explica os impactos da implantação não justificada, listados no Volume V do Manual. Assinale a alternativa INCORRETA sobre esses impactos.",
+   "alternativas": [
+    "Pode haver aumento da ocorrência de sinistros de trânsito.",
+    "Pode haver imposição de atrasos excessivos aos usuários.",
+    "Pode haver aumento da credibilidade da sinalização.",
+    "Pode haver indução ao desrespeito da sinalização."
+   ],
+   "correta": "C",
+   "base": "Manual V, tabela 4.5",
+   "trecho": "Descrédito em relação à sinalização",
+   "explicacao": "Semáforo parado sem ninguém passando ensina o condutor a desrespeitar. Por isso o manual fala em descrédito. A credibilidade aparece entre os efeitos da implantação justificada.",
+   "comentarios": [
+    "O manual lista esse aumento entre os impactos da implantação não justificada.",
+    "O atraso excessivo está na lista do manual para o semáforo sem justificativa.",
+    "Essa é a afirmação falsa. O semáforo sem justificativa causa descrédito, e não mais credibilidade.",
+    "O manual cita o desrespeito provocado pela ociosidade na operação do semáforo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense no que sente o motorista parado no vermelho sem ninguém cruzando e em como ele passa a ver aquele semáforo.",
+   "macete": "Semáforo sem necessidade gera descrédito, atraso, desrespeito e mais sinistros."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Na programação de um cruzamento, a engenheira Quitéria define a sequência completa dos estágios, cuja duração é a soma dos tempos de todos eles. No vocabulário do Volume V do Manual, isso é:",
+   "alternativas": [
+    "a defasagem.",
+    "o entreverdes.",
+    "o grupo focal.",
+    "o ciclo."
+   ],
+   "correta": "D",
+   "base": "Manual V, item 4.1",
+   "trecho": "a sequência completa dos estágios de uma sinalização semafórica",
+   "explicacao": "Ciclo é a volta inteira, com todos os estágios. O estágio é um pedaço dela, e o entreverdes é um trecho ainda menor. Procure no enunciado a palavra completa.",
+   "comentarios": [
+    "Defasagem define o momento de início do verde em cada interseção que integra uma rede.",
+    "Entreverdes é só o intervalo entre o fim de um verde e o início do verde seguinte.",
+    "Grupo focal é o conjunto de focos, a parte física, e não uma medida de tempo.",
+    "O manual define o ciclo como a sequência completa dos estágios de uma sinalização semafórica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Procure o nome da volta inteira, e não o de um intervalo, de um atraso ou de uma peça.",
+   "macete": "Ciclo é a volta toda, estágio é uma parte dela, entreverdes é a troca entre os verdes."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma cidade quer coordenar os semáforos de uma única avenida, para o fluxo passar por vários cruzamentos seguidos com menos paradas. Conforme o Volume V do Manual, a estratégia que privilegia a circulação em uma via, também chamada de controle em corredor, é a:",
+   "alternativas": [
+    "rede aberta.",
+    "rede fechada.",
+    "de controle isolado.",
+    "de controle local."
+   ],
+   "correta": "A",
+   "base": "Manual V, item 4.2.2",
+   "trecho": "controle em corredor",
+   "explicacao": "Aberta lembra uma linha, o corredor de uma avenida. Fechada lembra uma malha, a área de um bairro. Sem coordenação nenhuma, o controle é isolado.",
+   "comentarios": [
+    "A rede aberta privilegia a circulação em uma via ou percurso e é conhecida como controle em corredor.",
+    "A rede fechada busca melhorar o desempenho de uma região e é chamada de controle em área.",
+    "No controle isolado, cada interseção funciona de forma independente, sem coordenação.",
+    "Controle local diz onde a programação é feita, no próprio controlador. Não é coordenação de avenida."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Imagine o desenho: uma linha com começo e fim ou uma malha que cobre um bairro.",
+   "macete": "Rede aberta é corredor, rede fechada é área."
+  }
+ ]
+}

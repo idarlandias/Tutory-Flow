@@ -1,0 +1,607 @@
+{
+ "chave": "quiz-pt-interpretacao-idib",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Interpretação de textos: ideia, inferência e intenção",
+ "assunto": "Compreensao e interpretacao de textos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "UFRGS, Cadernos do IL: artigo sobre inferência na leitura. Os textos de apoio são originais",
+  "url": "https://seer.ufrgs.br/cadernosdoil/article/download/24908/15015",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Como ler para acertar",
+   "pontos": [
+    {
+     "texto": "Leia o texto inteiro antes de marcar. Pergunte: de que ele fala e o que afirma sobre isso? A resposta é a ideia central.",
+     "base": "Ideia central"
+    },
+    {
+     "texto": "Informação explícita pode ser aplicada a um caso. Confira condições como “desde que” e “até”: elas decidem a questão.",
+     "base": "Informação explícita"
+    },
+    {
+     "texto": "Na inferência, aponte a frase que serve de prova. Palavras como “por isso” e “então” mostram a ligação entre os fatos.",
+     "base": "Inferência"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem fala e para quê",
+   "pontos": [
+    {
+     "texto": "Em artigo de opinião, separe a voz do autor da voz que ele cita. “Costuma-se dizer” e “há quem responda” anunciam ideia alheia.",
+     "base": "Tese e contra-argumento"
+    },
+    {
+     "texto": "Na crônica, um fato pequeno serve para falar de algo maior. O final costuma ficar subentendido.",
+     "base": "Intenção do autor"
+    }
+   ]
+  },
+  {
+   "titulo": "Pronomes e palavras no contexto",
+   "pontos": [
+    {
+     "texto": "Troque o pronome pela palavra que você acha que ele retoma. Se a frase perder o sentido, o referente é outro.",
+     "base": "Referência"
+    },
+    {
+     "texto": "Um numeral ou adjetivo pode aparecer sozinho porque o substantivo foi omitido: “o quinto conserto... no segundo”.",
+     "base": "Elipse"
+    },
+    {
+     "texto": "O sentido mais conhecido da palavra costuma ser a armadilha. Vale o sentido que cabe naquela frase.",
+     "base": "Sentido no contexto"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é a diferença entre extrapolar e reduzir?",
+   "verso": "Extrapolar é dizer mais do que o texto. Reduzir é tratar um detalhe como se fosse o assunto todo.",
+   "base": "Interpretação"
+  },
+  {
+   "id": "c02",
+   "frente": "O que a expressão “há quem diga” costuma anunciar?",
+   "verso": "A opinião de outra pessoa, que o autor em geral vai contestar.",
+   "base": "Contra-argumento"
+  },
+  {
+   "id": "c03",
+   "frente": "O enunciado traz “depreende-se”. O que procurar?",
+   "verso": "Uma conclusão que não está escrita, mas que se prova com pistas do texto.",
+   "base": "Inferência"
+  },
+  {
+   "id": "c04",
+   "frente": "Como descobrir o que um pronome retoma?",
+   "verso": "Volte à frase anterior, troque o pronome pela palavra candidata e veja se o sentido fecha.",
+   "base": "Referência"
+  },
+  {
+   "id": "c05",
+   "frente": "“Não defendo que se multe cada vaso” é o mesmo que ser contra toda multa?",
+   "verso": "Não. A frase nega só o caso extremo. Dizer que o autor é contra toda multa é extrapolar.",
+   "base": "Extrapolação"
+  },
+  {
+   "id": "c06",
+   "frente": "O número está igual ao do texto. A alternativa está certa?",
+   "verso": "Só se ele medir a mesma coisa. A banca mantém o número e troca aquilo que foi contado.",
+   "base": "Informação explícita"
+  },
+  {
+   "id": "c07",
+   "frente": "O que é a tese de um texto de opinião?",
+   "verso": "É a ideia que o autor defende e que os argumentos sustentam.",
+   "base": "Tese"
+  }
+ ],
+ "textos": {
+  "t1": "Carga e descarga com hora marcada\n\nA partir do dia 3, a Rua do Comércio, no bairro Boa Hora, terá horário definido para carga e descarga. Os caminhões poderão parar em frente às lojas das 5h às 8h e das 19h às 22h. Fora desses períodos, as vagas voltam a ser de uso geral, com permanência de até uma hora.\n\nA mudança nasceu de uma contagem feita pela equipe de trânsito durante duas semanas. Os agentes anotaram que, nas manhãs de segunda a sexta, quase metade das paradas em fila dupla era de veículos de entrega. Sem lugar livre junto ao meio-fio, os motoristas descarregavam no meio da pista, e os ônibus que vinham atrás precisavam esperar ou invadir a faixa contrária.\n\nOs lojistas foram ouvidos antes da decisão. Parte deles temia ficar sem mercadoria, já que muitas lojas só têm funcionários a partir das 7h30. Por isso, o primeiro período, que no projeto terminava às 7h, ganhou mais uma hora. Também ficou acertado que entregas pequenas, feitas por motocicleta, continuam liberadas em qualquer horário, desde que a moto use as vagas próprias.\n\nNos primeiros trinta dias, os agentes vão orientar os condutores. Ao fim desse prazo, uma nova contagem dirá se a fila dupla diminuiu. Se ela persistir, a equipe pretende estudar a criação de vagas exclusivas para entrega nas ruas vizinhas.",
+  "t2": "O guarda-chuva\n\nO guarda-chuva da minha avó morava atrás da porta da cozinha. Digo morava porque tinha endereço, hábitos e um certo gênio. Abria quando queria, fechava quando ninguém pedia e, em dia de vento, virava do avesso por pura implicância.\n\nNuma tarde de janeiro, ela me mandou levá-lo ao conserto. Fui contrariado. Na feira, um novo custava menos que a passagem de ida e volta. Argumentei com números, que é como os netos argumentam. Ela ouviu até o fim, ajeitou o lenço e respondeu que eu tinha feito a conta certa da coisa errada.\n\nA oficina ficava numa porta estreita, entre uma farmácia e uma loja de celulares. Seu Anselmo examinou as varetas como um médico examina um pulso. Cobrou pouco, demorou muito e, enquanto trabalhava, contou que aquele era o quinto conserto. No segundo, disse ele, minha avó ainda vinha de braço dado com meu avô.\n\nVoltei a pé, embora o ônibus passasse vazio. Em casa, pendurei o guarda-chuva no lugar com um cuidado que nunca tive com coisa alguma. Minha avó olhou, não disse nada e foi passar café.\n\nHoje ele mora atrás da minha porta. Continua abrindo quando quer. Na semana passada, meu filho perguntou por que não compramos um novo. Cheguei a preparar uma resposta, mas achei melhor procurar os sapatos dele: era cedo ainda, e a oficina ficava longe.",
+  "t3": "O quintal de cada um\n\nA calçada é o primeiro meio de transporte de uma cidade. Antes do carro, do ônibus e da bicicleta, todos somos pedestres, ainda que seja só até o portão. É curioso, então, que ela receba tão pouca atenção de quem planeja, de quem fiscaliza e, sobretudo, de quem a usa.\n\nCostuma-se dizer que o problema é de dinheiro. Não me convence. Boa parte dos obstáculos que enfrento no caminho do trabalho existe porque alguém gastou, e não porque alguém deixou de gastar. Alguém pagou pela rampa de garagem que vira degrau, pelo canteiro que toma a passagem, pela placa de propaganda plantada no meio do piso. Falta menos verba do que cerimônia: trata-se o espaço de todos como quintal de cada um.\n\nHá quem responda que ninguém morre por desviar de um vaso. Talvez quem diga isso nunca tenha empurrado um carrinho de bebê nem caminhado com uma bengala. Para uns, o desvio é um passo de lado. Para outros, é descer para a pista e disputar espaço com os carros.\n\nNão defendo que se multe cada vaso. Defendo que o morador, antes de pôr qualquer coisa na calçada, faça o trajeto de olhos fechados, ao menos na imaginação. Se tropeçar, já tem a resposta."
+ },
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a alternativa que apresenta a ideia central do texto.",
+   "texto": "t1",
+   "alternativas": [
+    "As entregas feitas por motocicleta continuam liberadas em qualquer horário na rua.",
+    "Uma rua comercial passa a ter horários de carga e descarga para conter a fila dupla.",
+    "As entregas de mercadorias passam a ser proibidas durante o dia em todo o bairro.",
+    "Os lojistas exigiram a mudança porque os ônibus atrasavam a chegada dos clientes.",
+    "Os ônibus que circulam pela rua invadem a faixa contrária por falta de fiscalização."
+   ],
+   "correta": "B",
+   "base": "Ideia central",
+   "trecho": "terá horário definido para carga e descarga",
+   "explicacao": "A ideia central precisa cobrir o texto inteiro: a medida e o problema que ela quer resolver. As erradas pegam um detalhe, ampliam o alcance ou trocam quem fez o quê.",
+   "comentarios": [
+    "É um detalhe do terceiro parágrafo, e ainda omite a condição de usar as vagas próprias. Detalhe não é ideia central.",
+    "Reúne o assunto (os horários de carga e descarga) e o motivo (a fila dupla), os dois fios que ligam o começo ao fim do texto.",
+    "Extrapola: o texto trata de uma rua, não do bairro inteiro, e a moto continua podendo entregar durante o dia.",
+    "Inverte os papéis: a mudança nasceu da contagem dos agentes. Os lojistas foram ouvidos e tinham receio dela.",
+    "O texto cita a invasão da faixa como efeito da fila dupla, não da falta de fiscalização. É redução com causa trocada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense no título e na pergunta que o texto inteiro responde: o que mudou e que problema se quer resolver?",
+   "macete": "Ideia central cobre o texto todo. Detalhe verdadeiro continua sendo só detalhe."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Segundo o texto, a contagem mostrou que, nas manhãs de segunda a sexta, os veículos de entrega respondiam por:",
+   "texto": "t1",
+   "alternativas": [
+    "mais da metade das paradas em fila dupla.",
+    "quase metade dos veículos que usavam a rua.",
+    "quase todas as paradas feitas junto ao meio-fio.",
+    "quase metade das paradas em fila dupla.",
+    "quase metade dos atrasos registrados nos ônibus."
+   ],
+   "correta": "D",
+   "base": "Informação explícita",
+   "trecho": "quase metade das paradas em fila dupla era de veículos de entrega",
+   "explicacao": "A resposta está escrita no segundo parágrafo. A troca clássica é manter o número e mudar aquilo que foi contado: paradas em fila dupla, e não veículos, vagas ou atrasos.",
+   "comentarios": [
+    "O texto diz quase metade, ou seja, um pouco menos da metade. Mais da metade é outra quantidade.",
+    "A proporção é das paradas em fila dupla, não de todo o movimento da rua. Trocou-se a base da conta.",
+    "O problema era justamente a falta de lugar no meio-fio. A contagem citada trata da fila dupla.",
+    "É o dado do segundo parágrafo: quase metade das paradas em fila dupla era de veículos de entrega.",
+    "Os ônibus precisavam esperar, mas o texto não mede atrasos. O número se refere às paradas em fila dupla."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Volte ao segundo parágrafo e confira duas coisas: a quantidade e aquilo que foi contado.",
+   "macete": "Achou o número no texto? Confira também o que ele mede."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Do terceiro parágrafo, infere-se que a consulta aos lojistas:",
+   "texto": "t1",
+   "alternativas": [
+    "levou a equipe a alterar o plano original.",
+    "serviu apenas para comunicar uma decisão pronta.",
+    "revelou o apoio unânime dos comerciantes à medida.",
+    "fez a equipe desistir de fixar horários para caminhões.",
+    "convenceu as lojas a contratar mais funcionários."
+   ],
+   "correta": "A",
+   "base": "Inferência",
+   "trecho": "Por isso, o primeiro período, que no projeto terminava às 7h, ganhou mais uma hora.",
+   "explicacao": "A palavra-chave é “Por isso”: ela liga o receio dos lojistas à mudança no horário. O texto não diz com todas as letras que o plano mudou por causa da consulta, mas a prova está ali.",
+   "comentarios": [
+    "O projeto terminava às 7h e ganhou mais uma hora por causa do receio deles. Logo, a consulta mudou o plano.",
+    "O texto afirma que eles foram ouvidos antes da decisão e que o horário mudou por causa disso.",
+    "Parte dos lojistas temia ficar sem mercadoria. Não há unanimidade no texto.",
+    "Os horários foram mantidos, das 5h às 8h e das 19h às 22h. Só o fim do primeiro período mudou.",
+    "O texto só informa a hora em que os funcionários chegam. Contratação é conclusão sem apoio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare o que estava no projeto com o que ficou valendo. O que há entre uma coisa e outra?",
+   "macete": "“Por isso” liga causa e efeito: o que vem antes provocou o que vem depois."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No trecho “Se ela persistir, a equipe pretende estudar a criação de vagas exclusivas”, o pronome “ela” retoma:",
+   "texto": "t1",
+   "alternativas": [
+    "a nova contagem.",
+    "a equipe.",
+    "a orientação.",
+    "a criação de vagas.",
+    "a fila dupla."
+   ],
+   "correta": "E",
+   "base": "Referência de pronome",
+   "trecho": "uma nova contagem dirá se a fila dupla diminuiu. Se ela persistir",
+   "explicacao": "Para achar o referente, troque o pronome pela expressão e veja se a frase fecha: se a fila dupla persistir, estudam-se novas vagas. As outras palavras femininas do trecho não combinam com o sentido.",
+   "comentarios": [
+    "A contagem é o meio de medir o resultado. Não faria sentido criar vagas porque a contagem persiste.",
+    "A equipe aparece depois do pronome e é quem vai estudar as vagas, não o que persiste.",
+    "O texto usa o verbo orientar, não esse substantivo, e a orientação tem prazo certo de trinta dias.",
+    "Essa criação é a possível consequência. O pronome aponta para a causa, que é o problema continuar.",
+    "A frase anterior termina com a dúvida sobre a diminuição da fila dupla. O que pode persistir é ela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O referente já apareceu antes. Pense no que justificaria estudar uma medida nova depois dos trinta dias.",
+   "macete": "Troque o pronome pela palavra candidata e leia de novo. Se a frase fechar, é ela."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Com base no texto, é permitido na Rua do Comércio, às 14h de uma terça-feira:",
+   "texto": "t1",
+   "alternativas": [
+    "um carro de passeio ocupar a mesma vaga a tarde inteira.",
+    "um caminhão ficar em fila dupla se a entrega for rápida.",
+    "um entregador de moto parar em vaga própria para motos.",
+    "um caminhão usar o período reservado para descarga.",
+    "um entregador de moto parar na vaga de uso geral por três horas."
+   ],
+   "correta": "C",
+   "base": "Informação explícita aplicada a um caso",
+   "trecho": "desde que a moto use as vagas próprias",
+   "explicacao": "A questão pede que você aplique as regras do texto a um horário. O detalhe que decide é a condição introduzida por “desde que”: a moto entrega a qualquer hora, mas na vaga própria.",
+   "comentarios": [
+    "Fora dos períodos de carga, a vaga é de uso geral, mas a permanência vai até uma hora.",
+    "O texto não abre exceção para entrega rápida. A fila dupla é o problema que a medida quer reduzir.",
+    "As entregas por motocicleta valem em qualquer horário, desde que a moto use as vagas próprias.",
+    "Às 14h não há período reservado: eles vão das 5h às 8h e das 19h às 22h.",
+    "A liberação da moto depende das vagas próprias, e a vaga geral tem limite de uma hora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja primeiro se 14h cai em algum dos horários reservados. Depois procure as condições do texto.",
+   "macete": "“Desde que” traz condição. Sem ela cumprida, a permissão não vale."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Ao dizer que o neto “tinha feito a conta certa da coisa errada”, a avó dá a entender que ele:",
+   "texto": "t2",
+   "alternativas": [
+    "calculou bem o preço, mas ignorou o valor afetivo do objeto.",
+    "errou a soma da passagem de ida e volta até a oficina.",
+    "acertou ao sugerir a compra, mas escolheu a feira errada.",
+    "calculou o conserto sem saber que Seu Anselmo cobrava caro.",
+    "tinha razão em tudo, embora ela não quisesse admitir."
+   ],
+   "correta": "A",
+   "base": "Sentido da expressão no contexto",
+   "trecho": "respondeu que eu tinha feito a conta certa da coisa errada",
+   "explicacao": "A frase separa duas coisas: o cálculo, que estava certo, e aquilo que foi calculado. A lembrança do avô, revelada na oficina, confirma que o objeto valia por outro motivo.",
+   "comentarios": [
+    "A conta estava certa (o novo era mais barato). O erro foi medir em dinheiro algo que valia pela lembrança.",
+    "Ela reconhece que a conta estava certa. O engano não é de aritmética.",
+    "A avó não discute o lugar da compra. Ela recusa a própria ideia de trocar o objeto.",
+    "O texto diz que ele cobrou pouco, e a fala vem antes da ida à oficina.",
+    "A expressão “da coisa errada” mostra discordância. Ela não reconhece derrota na discussão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe a fala em duas partes: o que ela elogia e o que ela corrige no neto."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O cuidado do narrador ao pendurar o guarda-chuva, no quarto parágrafo, explica-se porque ele:",
+   "texto": "t2",
+   "alternativas": [
+    "temia que as varetas recém-trocadas se soltassem.",
+    "gastara no conserto mais do que podia pagar.",
+    "soube que o objeto acompanhava a história dos avós.",
+    "queria se desculpar por ter voltado tarde para casa.",
+    "recebera da avó a ordem de tratar melhor o objeto."
+   ],
+   "correta": "C",
+   "base": "Inferência",
+   "trecho": "No segundo, disse ele, minha avó ainda vinha de braço dado com meu avô. [...] pendurei o guarda-chuva no lugar com um cuidado que nunca tive com coisa alguma",
+   "explicacao": "O texto não explica o gesto, mas mostra a ordem dos fatos: a revelação na oficina e, em seguida, o cuidado novo. Juntar essas pistas é inferir.",
+   "comentarios": [
+    "O texto não fala em varetas trocadas nem em medo de estragar. A mudança nele é afetiva.",
+    "Seu Anselmo cobrou pouco. O dinheiro deixou de ser a questão depois da conversa.",
+    "Na oficina, ouviu que a avó ia de braço dado com o avô. O gesto muda logo depois dessa descoberta.",
+    "O texto não menciona atraso nem pedido de desculpas. É palpite sem pista.",
+    "A avó só olhou e não disse nada. O cuidado partiu dele, não de uma ordem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Releia o que o narrador ouviu na oficina pouco antes de voltar para casa.",
+   "macete": "Na inferência, a resposta não está escrita, mas a pista está. Sem pista, é palpite."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Do último parágrafo, depreende-se que o narrador decidiu:",
+   "texto": "t2",
+   "alternativas": [
+    "comprar um guarda-chuva novo, como o filho sugeriu.",
+    "deixar a pergunta sem resposta, por falta de tempo.",
+    "mandar o filho sozinho ao conserto, como fez a avó.",
+    "devolver o guarda-chuva à avó, que saberia cuidar dele.",
+    "levar o filho à oficina em vez de só lhe explicar."
+   ],
+   "correta": "E",
+   "base": "Inferência",
+   "trecho": "achei melhor procurar os sapatos dele: era cedo ainda, e a oficina ficava longe",
+   "explicacao": "O final fica subentendido. As pistas são os sapatos do menino, a hora e a distância da oficina. O narrador prefere que o filho viva a experiência que ele mesmo viveu.",
+   "comentarios": [
+    "O narrador pensa na oficina, lugar de conserto, e não na compra de outro.",
+    "Ele nota que ainda era cedo, ou seja, havia tempo. A visita será a resposta.",
+    "O menino precisa que o pai procure os sapatos dele, e nada indica que iria sozinho a um lugar distante.",
+    "O objeto agora mora atrás da porta do narrador. Não há sinal de devolução.",
+    "Ele deixa a resposta de lado, procura os sapatos do menino e pensa na distância da oficina: vão os dois até lá."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Junte as pistas da última frase: os sapatos, a hora e a distância. O que elas preparam?"
+  },
+  {
+   "id": "q09",
+   "enunciado": "No trecho “No segundo, disse ele, minha avó ainda vinha de braço dado com meu avô”, os termos “segundo” e “ele” remetem, nessa ordem, a:",
+   "texto": "t2",
+   "alternativas": [
+    "guarda-chuva e meu avô.",
+    "conserto e Seu Anselmo.",
+    "conserto e meu avô.",
+    "dia e Seu Anselmo.",
+    "guarda-chuva e Seu Anselmo."
+   ],
+   "correta": "B",
+   "base": "Referência: elipse e pronome",
+   "trecho": "aquele era o quinto conserto. No segundo, disse ele",
+   "explicacao": "O numeral “segundo” vem sozinho porque o substantivo “conserto” acabou de aparecer e foi omitido. Já o pronome “ele” retoma o sujeito que contava a história, Seu Anselmo.",
+   "comentarios": [
+    "Era sempre o mesmo guarda-chuva, por isso os consertos. E o avô é citado na fala, não é quem fala.",
+    "A frase anterior fala do quinto conserto, e quem conta a história enquanto trabalha é Seu Anselmo.",
+    "O primeiro termo está certo, mas quem disse a frase foi o dono da oficina. O avô só aparece na lembrança.",
+    "O texto conta consertos, não dias: “aquele era o quinto conserto”. Só o segundo termo está certo.",
+    "Quem fala é mesmo ele, mas não houve um segundo guarda-chuva. O que se repetiu foi o conserto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure a palavra que ficou escondida depois do numeral e veja quem fala enquanto trabalha.",
+   "macete": "Numeral sozinho esconde um substantivo que já apareceu: procure na frase de trás."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A intenção principal do autor da crônica é:",
+   "texto": "t2",
+   "alternativas": [
+    "criticar as pessoas que preferem consertar a comprar produtos novos.",
+    "informar o leitor sobre o preço dos serviços de conserto nas cidades.",
+    "ensinar o passo a passo do conserto de um guarda-chuva antigo.",
+    "mostrar, por meio de um episódio familiar, como um objeto guarda afetos.",
+    "denunciar o desaparecimento das oficinas tradicionais nas cidades."
+   ],
+   "correta": "D",
+   "base": "Intenção do autor",
+   "trecho": "Hoje ele mora atrás da minha porta.",
+   "explicacao": "A crônica parte de um fato miúdo para falar de memória e afeto. As erradas trocam a emoção por crítica, informação, instrução ou denúncia, que não aparecem no texto.",
+   "comentarios": [
+    "É o contrário: o texto valoriza o conserto e termina com o narrador voltando à oficina.",
+    "O preço aparece de passagem. A crônica não reúne dados nem pretende informar valores.",
+    "Não há instruções. O exame das varetas serve à cena, não a uma lição de conserto.",
+    "O guarda-chuva passa de coisa velha a lembrança de família, e o narrador repete com o filho o que aprendeu.",
+    "Extrapola: a oficina existe e continua lá. O texto não trata do fim desse ofício."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Repare no caminho do objeto: ele começa atrás de uma porta e termina atrás de outra.",
+   "macete": "Crônica parte de um fato miúdo para falar de algo maior."
+  },
+  {
+   "id": "q11",
+   "enunciado": "A tese defendida pelo autor é que os obstáculos nas calçadas se devem, principalmente:",
+   "texto": "t3",
+   "alternativas": [
+    "ao descaso com o espaço comum.",
+    "à falta de verba para obras.",
+    "ao excesso de carros nas ruas.",
+    "à pequena quantidade de multas.",
+    "ao grande número de pedestres."
+   ],
+   "correta": "A",
+   "base": "Tese do autor",
+   "trecho": "trata-se o espaço de todos como quintal de cada um",
+   "explicacao": "A tese vem logo depois da opinião que o autor rejeita. Quando ele escreve “Costuma-se dizer” e “Não me convence”, avisa que a ideia citada não é a dele.",
+   "comentarios": [
+    "É o que resume a frase do segundo parágrafo: trata-se o espaço de todos como quintal de cada um.",
+    "É a explicação que o autor recusa. Depois de citá-la, ele diz: “Não me convence”.",
+    "Os carros aparecem como risco para quem desce à pista, e não como causa dos obstáculos.",
+    "O autor não propõe multar cada vaso. Fiscalizar é citado de passagem, sem ser a causa principal.",
+    "O texto lembra que todos somos pedestres, mas não culpa a quantidade de gente pelos obstáculos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure a posição do próprio autor, que aparece logo depois de “Não me convence”.",
+   "macete": "“Costuma-se dizer” traz a voz dos outros. A tese vem na resposta do autor."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em “Falta menos verba do que cerimônia”, a palavra “cerimônia” tem o sentido de:",
+   "texto": "t3",
+   "alternativas": [
+    "solenidade.",
+    "burocracia.",
+    "ostentação.",
+    "respeito.",
+    "fiscalização."
+   ],
+   "correta": "D",
+   "base": "Sentido de palavra no contexto",
+   "trecho": "Falta menos verba do que cerimônia: trata-se o espaço de todos como quintal de cada um.",
+   "explicacao": "Os dois-pontos anunciam a explicação. Quem age sem cerimônia age à vontade, sem consideração pelo outro. A banca põe o sentido mais conhecido da palavra para apanhar quem não volta ao trecho.",
+   "comentarios": [
+    "É o sentido mais comum da palavra, o de evento formal, mas não cabe em frase sobre o uso da calçada.",
+    "O autor não pede mais papéis nem trâmites. Ele lamenta a falta de cuidado com o outro.",
+    "Ostentar é exibir luxo. O texto não diz que falta luxo às calçadas.",
+    "O trecho seguinte explica: falta respeito pelo que é de todos, já que cada um usa a calçada como quintal.",
+    "A fiscalização é citada antes, mas a palavra em análise fala do modo de agir de cada morador."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia o que vem depois dos dois-pontos: é ali que o autor explica o que está faltando.",
+   "macete": "Dois-pontos costumam explicar o que veio antes: leia os dois lados."
+  },
+  {
+   "id": "q13",
+   "enunciado": "No terceiro parágrafo, a frase “Há quem responda que ninguém morre por desviar de um vaso” foi usada para:",
+   "texto": "t3",
+   "alternativas": [
+    "resumir a opinião que o próprio autor defende ao longo do texto.",
+    "comprovar, com um dado, que as calçadas não oferecem perigo.",
+    "apresentar uma opinião contrária, que o autor rebate em seguida.",
+    "encerrar a discussão, admitindo que o problema é pequeno.",
+    "introduzir um novo assunto, sem ligação com os obstáculos."
+   ],
+   "correta": "C",
+   "base": "Função do trecho",
+   "trecho": "Há quem responda que ninguém morre por desviar de um vaso. Talvez quem diga isso nunca tenha empurrado um carrinho de bebê",
+   "explicacao": "Citar o argumento do outro para responder a ele se chama contra-argumentação. O sinal é a expressão “Há quem responda”, seguida da resposta do autor.",
+   "comentarios": [
+    "A expressão “Há quem responda” atribui a ideia a outras pessoas. O autor pensa o oposto.",
+    "Não há dado algum, e o parágrafo mostra justamente o perigo de descer para a pista.",
+    "Ele cita a objeção e logo mostra quem sofre com o desvio: quem leva carrinho de bebê ou usa bengala.",
+    "O autor não cede: responde com exemplos de pessoas para quem o desvio é arriscado.",
+    "O vaso é um dos obstáculos. A frase continua o assunto da calçada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte de quem é a voz dessa frase e o que o autor faz logo depois de citá-la.",
+   "macete": "“Há quem diga” abre a porta para a ideia do outro. Leia a resposta que vem depois."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Em “Talvez quem diga isso nunca tenha empurrado um carrinho de bebê”, o pronome “isso” retoma a ideia de que:",
+   "texto": "t3",
+   "alternativas": [
+    "a calçada recebe pouca atenção.",
+    "ninguém morre por desviar de um vaso.",
+    "o problema das calçadas é de dinheiro.",
+    "o desvio obriga a descer para a pista.",
+    "o morador deve andar de olhos fechados."
+   ],
+   "correta": "B",
+   "base": "Referência de pronome",
+   "trecho": "Há quem responda que ninguém morre por desviar de um vaso. Talvez quem diga isso",
+   "explicacao": "O pronome “isso” costuma retomar a ideia que acabou de ser dita. Volte uma frase, troque o pronome pela ideia e confira se o sentido se mantém.",
+   "comentarios": [
+    "Essa ideia está no primeiro parágrafo e é do próprio autor, não de quem ele contesta.",
+    "É a fala citada na frase imediatamente anterior, atribuída a quem minimiza o problema.",
+    "Essa opinião foi citada no segundo parágrafo. O pronome aponta para a frase mais próxima.",
+    "Isso aparece depois do pronome e faz parte da resposta do autor, não da fala contestada.",
+    "É a proposta do último parágrafo, que vem depois e é do autor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O pronome aponta para uma fala. Releia a frase que vem imediatamente antes dele.",
+   "macete": "“Isso” em geral olha para trás: retoma a ideia que acabou de ser dita."
+  },
+  {
+   "id": "q15",
+   "enunciado": "Do último parágrafo, conclui-se que o autor:",
+   "texto": "t3",
+   "alternativas": [
+    "é contrário a qualquer tipo de multa por ocupação irregular da calçada.",
+    "recomenda que os pedestres andem de olhos fechados para treinar os sentidos.",
+    "considera impossível convencer os moradores a desocupar as calçadas.",
+    "defende que o morador peça autorização antes de colocar vasos na calçada.",
+    "aposta mais em o morador se pôr no lugar do outro do que em multar cada caso."
+   ],
+   "correta": "E",
+   "base": "Inferência",
+   "trecho": "Não defendo que se multe cada vaso. Defendo que o morador, antes de pôr qualquer coisa na calçada, faça o trajeto de olhos fechados",
+   "explicacao": "Compare “não defendo que se multe cada vaso” com “é contra qualquer multa”: a segunda frase vai além do texto. A proposta do autor é a empatia, representada pelo trajeto de olhos fechados.",
+   "comentarios": [
+    "Extrapola: ele só diz que não defende multar cada vaso. Não rejeita toda e qualquer multa.",
+    "O exercício é para o morador que vai pôr algo na calçada, e pode ser feito só na imaginação.",
+    "A proposta mostra o contrário: ele acredita que o morador pode refletir e mudar.",
+    "O texto não fala em autorização. O que vem antes de pôr o objeto é o exercício de imaginar.",
+    "Ele não defende multar cada vaso. Pede que a pessoa imagine o trajeto de quem não enxerga o obstáculo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare as duas frases que começam com “Não defendo” e “Defendo”. Meça até onde cada uma vai.",
+   "macete": "“Não defendo multar cada um” não é “sou contra toda multa”. Negar o extremo não é negar tudo."
+  }
+ ]
+}

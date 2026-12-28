@@ -1,0 +1,431 @@
+{
+ "chave": "quiz-pt-colocacao-pronominal",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Colocação e uso dos pronomes",
+ "assunto": "Colocacao pronominal",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "STJ, Manual de Padronização de Textos",
+  "url": "https://scon.stj.jus.br/docs_intranet/comunicacao/interna/Manual_atualizado.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Antes, no meio ou depois",
+   "pontos": [
+    {
+     "texto": "Pronome antes do verbo quando há palavra que atrai: negação, relativo, conjunção subordinativa, indefinido, interrogativo e advérbio sem vírgula.",
+     "base": "Próclise"
+    },
+    {
+     "texto": "Também fica antes na frase que exprime desejo (Deus te acompanhe) e na expressão em mais gerúndio (em se tratando de).",
+     "base": "Próclise em casos especiais"
+    },
+    {
+     "texto": "Com vírgula depois do advérbio, a atração acaba: Ontem, avisaram-nos.",
+     "base": "Advérbio com pausa"
+    },
+    {
+     "texto": "Se o verbo está no futuro e há negação, não cabe mesóclise: não se divulgará. Depois do futuro, o pronome nunca entra.",
+     "base": "Futuro com atração"
+    }
+   ]
+  },
+  {
+   "titulo": "Dois verbos juntos",
+   "pontos": [
+    {
+     "texto": "Com particípio, o pronome nunca vem depois dele: tinham-nos avisado, e não \"tinham avisado-nos\".",
+     "base": "Locução com particípio"
+    },
+    {
+     "texto": "Com infinitivo e negação, vale antes do auxiliar ou depois do infinitivo: não nos vai enviar, não vai enviar-nos. Não vale \"não vai-nos enviar\".",
+     "base": "Locução com infinitivo"
+    }
+   ]
+  },
+  {
+   "titulo": "Forma do pronome",
+   "pontos": [
+    {
+     "texto": "Verbo em r, s ou z perde a letra e usa lo, la: fez mais o vira fê-lo. Verbo com som nasal no fim usa no, na: puseram mais as vira puseram-nas.",
+     "base": "Formas lo e no"
+    },
+    {
+     "texto": "Diga conosco. Só use \"com nós\" se vier depois um número, todos, mesmos ou outra palavra que detalhe o grupo: com nós dois.",
+     "base": "Conosco e com nós"
+    },
+    {
+     "texto": "A preposição do verbo vem antes de cujo: o agente em cujo relato confiamos.",
+     "base": "Relativo com preposição"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Não se divulgará ou não divulgar-se-á?",
+   "verso": "Não se divulgará. A negação puxa o pronome e impede a mesóclise.",
+   "base": "Futuro com atração"
+  },
+  {
+   "id": "c02",
+   "frente": "Tinham avisado-nos existe na norma-padrão?",
+   "verso": "Não. O pronome nunca vem depois do particípio. Use tinham-nos avisado.",
+   "base": "Locução com particípio"
+  },
+  {
+   "id": "c03",
+   "frente": "Como fica \"fez o relatório\" com pronome?",
+   "verso": "Fê-lo. O z cai e entra lo.",
+   "base": "Formas lo e no"
+  },
+  {
+   "id": "c04",
+   "frente": "Como fica \"puseram as grades\" com pronome?",
+   "verso": "Puseram-nas. O som nasal no fim pede no, na, nos, nas.",
+   "base": "Formas lo e no"
+  },
+  {
+   "id": "c05",
+   "frente": "Conosco dois ou com nós dois?",
+   "verso": "Com nós dois. O número depois do pronome pede \"com nós\".",
+   "base": "Conosco e com nós"
+  },
+  {
+   "id": "c06",
+   "frente": "Por que se diz \"em se tratando de\"?",
+   "verso": "Porque a preposição em antes do gerúndio puxa o pronome para antes do verbo.",
+   "base": "Próclise com em mais gerúndio"
+  },
+  {
+   "id": "c07",
+   "frente": "Por que \"Deus te acompanhe\" tem o pronome antes do verbo?",
+   "verso": "Porque a frase exprime desejo, e esse tipo de frase pede próclise.",
+   "base": "Próclise em frase de desejo"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.",
+   "alternativas": [
+    "Em tratando-se de segurança, toda atenção é pouca.",
+    "Me disseram que a rua já foi liberada.",
+    "Nunca viu-se tanto movimento na avenida.",
+    "Em se tratando de segurança, toda atenção é pouca.",
+    "O agente que chamou-nos já foi embora."
+   ],
+   "correta": "D",
+   "base": "Próclise com em mais gerúndio",
+   "trecho": "Há exceção quando essa forma verbal vem precedida da preposição em",
+   "explicacao": "A regra geral do gerúndio é o pronome depois: tratando-se. A preposição \"em\" cria a exceção, e o pronome passa para antes. As outras frases trazem erros comuns da fala.",
+   "comentarios": [
+    "O gerúndio com a preposição \"em\" pede o pronome antes: em se tratando de segurança.",
+    "A norma-padrão não aceita pronome átono no começo da frase. O certo é \"Disseram-me\".",
+    "\"Nunca\" tem sentido negativo e puxa o pronome para antes do verbo: nunca se viu.",
+    "A preposição \"em\" antes do gerúndio puxa o pronome para antes do verbo: em se tratando.",
+    "\"Que\" é pronome relativo e puxa o pronome para antes do verbo: o agente que nos chamou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure em cada frase a palavra que puxa o pronome. Lembre também o que acontece quando há \"em\" antes do gerúndio.",
+   "macete": "Em mais gerúndio puxa o pronome: em se tratando, em se falando."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O órgão não ______ o resultado antes de sexta-feira.\"",
+   "alternativas": [
+    "nos enviará",
+    "enviar-nos-á",
+    "enviará-nos",
+    "enviar-á-nos",
+    "enviaria-nos"
+   ],
+   "correta": "A",
+   "base": "Futuro com palavra negativa: próclise",
+   "trecho": "Palavras de sentido negativo (não, nem, nunca, nada, nenhum, ninguém)",
+   "explicacao": "Futuro lembra mesóclise, e é aí que está a armadilha. Primeiro veja se há palavra que atrai. Como há \"não\", o pronome vai para antes do verbo.",
+   "comentarios": [
+    "A palavra \"não\" puxa o pronome para antes do verbo, mesmo com o verbo no futuro.",
+    "A mesóclise só cabe no futuro sem palavra que atraia o pronome. O \"não\" a impede.",
+    "A norma-padrão não aceita pronome depois de verbo no futuro. Com \"não\", ele vai para antes.",
+    "Verbo no futuro nunca recebe o pronome no fim, com ou sem negação. Com \"não\", ele vai para antes do verbo.",
+    "O futuro do pretérito também não aceita pronome depois do verbo. Com \"não\", o certo é antes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Há uma palavra negativa antes da lacuna. Pense no efeito dela, mesmo com o verbo no futuro.",
+   "macete": "Negação ganha da mesóclise: não nos enviará. E nunca há pronome depois de verbo no futuro."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.",
+   "alternativas": [
+    "Os colegas tinham avisado-nos do desvio.",
+    "Nos tinham avisado do desvio os colegas.",
+    "Os colegas tinham-nos avisado do desvio.",
+    "Os colegas não tinham-nos avisado do desvio.",
+    "Sei que os colegas tinham avisado-nos do desvio."
+   ],
+   "correta": "C",
+   "base": "Locução verbal com particípio",
+   "trecho": "Nunca, portanto, o pronome virá depois do particípio",
+   "explicacao": "Com particípio, o pronome fica antes ou depois do auxiliar, nunca depois do verbo principal. Se houver palavra que atraia, só vale antes do auxiliar.",
+   "comentarios": [
+    "O pronome nunca vem depois do particípio. O certo é \"tinham-nos avisado\".",
+    "A norma-padrão não aceita pronome átono no começo da frase, mesmo diante de verbo auxiliar.",
+    "Sem palavra que atraia, o pronome pode ligar-se ao auxiliar. O que não pode é vir depois do particípio.",
+    "O \"não\" puxa o pronome para antes do auxiliar: não nos tinham avisado.",
+    "A conjunção \"que\" puxa o pronome para antes, e o particípio nunca o aceita depois: que nos tinham avisado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja onde o pronome está em relação ao particípio e procure palavra que o puxe para antes.",
+   "macete": "Depois do particípio, pronome nunca: tinham-nos avisado, e não tinham avisado-nos."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em \"Os guardas puseram as grades na calçada\", a troca de \"as grades\" por um pronome, depois do verbo, resulta em:",
+   "alternativas": [
+    "puseram-as.",
+    "puseram-nas.",
+    "puseram-las.",
+    "puseram-lhes.",
+    "pusera-las."
+   ],
+   "correta": "B",
+   "base": "Formas no, na, nos, nas",
+   "explicacao": "O final do verbo decide a forma do pronome. Som nasal, como em puseram e põe, pede no e na. Verbo terminado em r, s ou z pede lo e la.",
+   "comentarios": [
+    "Depois de verbo terminado em som nasal, o pronome não fica sozinho: as vira nas.",
+    "O verbo termina em som nasal (-am). Nesse caso, o pronome as recebe um n e vira nas.",
+    "A forma las é usada depois de verbo terminado em r, s ou z. Puseram termina em m.",
+    "\"Lhes\" troca complemento com a preposição a. \"As grades\" é objeto direto e pede as.",
+    "O verbo não perde o m. Quem perde a última letra é o verbo terminado em r, s ou z."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Olhe o som final do verbo. É ele que decide a forma do pronome.",
+   "macete": "Final nasal pede no, na, nos, nas. Final em r, s ou z pede lo, la, los, las."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em \"O supervisor fez o relatório\", a troca de \"o relatório\" por um pronome, depois do verbo, resulta em:",
+   "alternativas": [
+    "fez-o.",
+    "fez-lo.",
+    "fê-no.",
+    "fez-lhe.",
+    "fê-lo."
+   ],
+   "correta": "E",
+   "base": "Formas lo, la, los, las",
+   "trecho": "fê-lo(s) (de fez-lo(s))",
+   "explicacao": "Verbo terminado em r, s ou z perde essa letra antes de lo, la, los, las. O Acordo Ortográfico cita o próprio exemplo de fez-lo, que se escreve fê-lo.",
+   "comentarios": [
+    "Verbo terminado em z não recebe o pronome o direto. A letra cai e entra lo.",
+    "A forma lo está certa, mas o z do verbo precisa cair antes dela.",
+    "A forma no é usada depois de som nasal, como em puseram-no. Depois de z, a forma é lo.",
+    "\"Lhe\" troca complemento com a preposição a. \"O relatório\" é objeto direto.",
+    "O z cai, o pronome o vira lo e a vogal que sobra no fim recebe acento circunflexo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O verbo termina em z. Lembre o que acontece com essa letra e com o pronome quando os dois se juntam.",
+   "macete": "R, s ou z cai e entra lo: fez mais o vira fê-lo; pagar mais o vira pagá-lo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Assinale a frase em que o pronome depois do verbo está correto, segundo a norma-padrão.",
+   "alternativas": [
+    "Ninguém avisou-nos do desvio.",
+    "Quando avisaram-nos, já era tarde.",
+    "Quem avisou-nos do desvio?",
+    "Ontem, avisaram-nos do desvio.",
+    "Já avisaram-nos do desvio."
+   ],
+   "correta": "D",
+   "base": "Advérbio com vírgula e palavras que atraem",
+   "trecho": "Havendo pausa marcada por vírgula depois do advérbio ou da locução, o pronome ficará depois do verbo",
+   "explicacao": "A mesma palavra de tempo muda tudo conforme a vírgula. Sem pausa, o advérbio atrai o pronome. Com vírgula, o verbo recomeça e o pronome vem depois.",
+   "comentarios": [
+    "\"Ninguém\" puxa o pronome para antes do verbo: ninguém nos avisou.",
+    "A conjunção \"quando\" inicia oração subordinada e puxa o pronome: quando nos avisaram.",
+    "Pergunta iniciada por palavra interrogativa pede o pronome antes do verbo: quem nos avisou?",
+    "A vírgula depois de \"ontem\" marca pausa e desfaz a atração. Por isso o pronome fica depois do verbo.",
+    "\"Já\" é advérbio sem vírgula depois. Ele puxa o pronome para antes: já nos avisaram."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Em cada frase, veja se a palavra antes do verbo puxa o pronome e se há pausa marcada entre os dois.",
+   "macete": "Advérbio sem vírgula puxa o pronome. Advérbio com vírgula solta o pronome para depois do verbo."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O supervisor irá ______ ao posto e depois falará com ______ dois sobre a escala.\"",
+   "alternativas": [
+    "conosco / nós",
+    "com nós / nós",
+    "conosco / nosco",
+    "com nós / nosco",
+    "com a gente / nos"
+   ],
+   "correta": "A",
+   "base": "Conosco e com nós",
+   "trecho": "Você vem à praia com nós duas?",
+   "explicacao": "A regra comum é conosco. Se depois vier um número ou palavra como todos, mesmos e próprios, a forma se separa: com nós dois, com nós todos.",
+   "comentarios": [
+    "Sem detalhe depois, a forma é conosco. Como o segundo pronome vem seguido de \"dois\", usa-se com nós dois.",
+    "A segunda forma está certa, mas na primeira não há número nem outra palavra que detalhe o grupo: conosco.",
+    "\"Nosco\" não se usa sozinho nem diante de número. O certo é \"com nós dois\".",
+    "As duas formas falham: sem detalhe usa-se conosco, e antes de número usa-se \"com nós\".",
+    "\"A gente\" é da fala informal, e o pronome átono \"nos\" não vem depois de preposição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare as duas lacunas: em uma delas, vem depois uma palavra que diz quantas pessoas são.",
+   "macete": "Sozinho, conosco. Com número, todos, mesmos ou próprios depois, com nós."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O agente ______ relato confiamos foi transferido.\"",
+   "alternativas": [
+    "cujo",
+    "em cujo o",
+    "em cujo",
+    "de cujo",
+    "em que o"
+   ],
+   "correta": "C",
+   "base": "Cujo com preposição",
+   "explicacao": "Dois passos resolvem: há posse (o relato é do agente), portanto cujo; e o verbo confiar pede em, portanto em cujo. Nunca há artigo depois desse pronome.",
+   "comentarios": [
+    "Falta a preposição pedida pelo verbo: confiamos em algo, portanto em cujo relato confiamos.",
+    "Depois de cujo nunca vem artigo. A concordância com relato já aparece no próprio pronome.",
+    "Confiar pede a preposição em, que vem antes do relativo. \"Cujo\" liga o relato ao dono dele, o agente.",
+    "A preposição não combina com o verbo. Quem confia, confia em algo, e não de algo.",
+    "\"Em que\" não mostra que o relato pertence ao agente. Para indicar posse, o relativo é cujo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O relato pertence ao agente. Veja qual relativo indica posse e qual preposição o verbo \"confiar\" pede.",
+   "macete": "Cujo indica posse, não aceita artigo depois e leva antes a preposição do verbo."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em \"Deus te acompanhe na viagem!\", o pronome \"te\" vem antes do verbo porque a frase:",
+   "alternativas": [
+    "traz palavra negativa.",
+    "começa por pronome relativo.",
+    "está no futuro do presente.",
+    "dá uma ordem afirmativa.",
+    "exprime um desejo."
+   ],
+   "correta": "E",
+   "base": "Próclise em frase que exprime desejo",
+   "trecho": "Usa-se também a próclise em frases optativas, exclamativas e interrogativas",
+   "explicacao": "Frases de desejo, chamadas optativas, levam o pronome para antes do verbo. A pegadinha é confundir o voto com uma ordem, que pediria o pronome depois.",
+   "comentarios": [
+    "Não há \"não\", \"nunca\" nem outra palavra de negação na frase. O motivo é o desejo expresso.",
+    "\"Deus\" é substantivo e sujeito. Não há palavra que retome outro termo, como faria um relativo.",
+    "\"Acompanhe\" está no presente do subjuntivo. O futuro seria acompanhará.",
+    "Ordem afirmativa pede o pronome depois do verbo: acompanhe-me. Aqui se faz um voto.",
+    "A frase é um voto dirigido a alguém. Esse tipo de frase pede o pronome antes do verbo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense na intenção de quem fala essa frase a uma pessoa que vai viajar.",
+   "macete": "Frase de desejo puxa o pronome: Deus te acompanhe, Deus o ouça."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O chefe não ______ a escala hoje.\"",
+   "alternativas": [
+    "vai-nos enviar",
+    "vai enviar-nos",
+    "enviará-nos",
+    "tem enviado-nos",
+    "enviou-nos"
+   ],
+   "correta": "B",
+   "base": "Locução verbal com infinitivo e palavra negativa",
+   "trecho": "Jamais lhe devo solicitar/Jamais devo solicitar-lhe",
+   "explicacao": "Com atração e infinitivo, sobram duas posições firmes: antes do auxiliar e depois do infinitivo. O pronome preso ao auxiliar por hífen é a troca que a banca oferece.",
+   "comentarios": [
+    "Palavra negativa não deixa o pronome logo depois do auxiliar. Ele fica antes do auxiliar ou depois do infinitivo.",
+    "Com \"não\" antes, o pronome ainda pode ficar depois do infinitivo. Também valeria não nos vai enviar.",
+    "Verbo no futuro não aceita pronome depois dele. Com \"não\", o certo seria não nos enviará.",
+    "O pronome nunca vem depois do particípio. Com \"não\", o certo seria não nos tem enviado.",
+    "Sem locução verbal, a negação obriga o pronome a ficar antes do verbo: não nos enviou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Com a palavra \"não\" antes, elimine primeiro as posições que o pronome nunca pode ocupar.",
+   "macete": "Com negação e infinitivo, há duas saídas: não nos vai enviar ou não vai enviar-nos."
+  }
+ ]
+}

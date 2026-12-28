@@ -1,0 +1,493 @@
+{
+ "chave": "quiz-pt-crase",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Crase: obrigatória, proibida e facultativa",
+ "assunto": "Ortografia, acentuacao e emprego da crase",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Senado Federal, Manual de Comunicação: crase",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Obrigatória",
+   "pontos": [
+    {
+     "texto": "Há crase em \"igual à que\" e \"semelhante à do\", porque há uma palavra feminina escondida. No masculino: igual ao que.",
+     "base": "Pronome demonstrativo a"
+    },
+    {
+     "texto": "Há crase com distância determinada: à distância de cem metros.",
+     "base": "Distância determinada"
+    },
+    {
+     "texto": "\"À portuguesa\" e \"à milanesa\" escondem a expressão \"à moda\".",
+     "base": "Moda subentendida"
+    },
+    {
+     "texto": "Locuções femininas têm crase: à disposição de, à procura de, à noite.",
+     "base": "Locuções femininas"
+    }
+   ]
+  },
+  {
+   "titulo": "Proibida",
+   "pontos": [
+    {
+     "texto": "Não há crase antes de esta, essa, uma (artigo), ninguém, qualquer e cada, nem antes de Vossa Senhoria.",
+     "base": "Palavras que não aceitam artigo"
+    },
+    {
+     "texto": "Casa, no sentido do próprio lar, vem sem crase. Casa de alguém tem crase.",
+     "base": "Palavra casa"
+    },
+    {
+     "texto": "Depois de desde, após, entre e para, as horas ficam sem crase: desde as seis.",
+     "base": "Horas com outra preposição"
+    }
+   ]
+  },
+  {
+   "titulo": "Facultativa e de sentido",
+   "pontos": [
+    {
+     "texto": "Antes de nome próprio de mulher, a crase é facultativa: a Marina ou à Marina.",
+     "base": "Nome de mulher"
+    },
+    {
+     "texto": "O acento pode mudar o sentido: chegou a noite, chegou à noite.",
+     "base": "Crase e sentido"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Igual a que ou igual à que ele comprou?",
+   "verso": "Igual à que. No masculino, seria \"igual ao que ele comprou\".",
+   "base": "Pronome demonstrativo a"
+  },
+  {
+   "id": "c02",
+   "frente": "Voltou a casa ou voltou à casa, no sentido do próprio lar?",
+   "verso": "Voltou a casa, sem crase. Com determinação, há crase: foi à casa do irmão.",
+   "base": "Palavra casa"
+  },
+  {
+   "id": "c03",
+   "frente": "A Vossa Senhoria leva crase?",
+   "verso": "Não. Esse pronome não aceita artigo. Já \"à senhora diretora\" leva.",
+   "base": "Pronomes de tratamento"
+  },
+  {
+   "id": "c04",
+   "frente": "Desde as seis ou desde às seis?",
+   "verso": "Desde as seis. Desde já é preposição, e sobra só o artigo.",
+   "base": "Horas"
+  },
+  {
+   "id": "c05",
+   "frente": "Por que \"à milanesa\" tem crase?",
+   "verso": "Porque está escondida a expressão \"à moda\".",
+   "base": "Moda subentendida"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual a diferença entre \"a uma colega\" e \"à uma hora\"?",
+   "verso": "No primeiro, uma é artigo indefinido, sem crase. No segundo, é numeral de hora marcada, com crase.",
+   "base": "Uma: artigo e numeral"
+  },
+  {
+   "id": "c07",
+   "frente": "À distância de dez metros: por que há crase?",
+   "verso": "Porque a distância está determinada pela medida.",
+   "base": "Distância determinada"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Leia: \"A regra deste edital é semelhante ______ do ano passado e igual ______ que vigora na capital.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "a / à",
+    "à / a",
+    "a / a",
+    "à / à",
+    "às / as"
+   ],
+   "correta": "D",
+   "base": "Crase com o pronome demonstrativo a",
+   "trecho": "Você está vestindo uma blusa igual à que eu comprei naquela liquidação.",
+   "explicacao": "A palavra regra está escondida: semelhante à (regra) do ano passado, igual à (regra) que vigora. Troque por texto: semelhante ao do ano passado, igual ao que vigora. Deu ao, há crase.",
+   "comentarios": [
+    "A primeira também tem crase: semelhante a mais a (regra) do ano passado. No masculino: ao do ano passado.",
+    "A segunda também tem crase: igual a mais a (regra) que vigora. No masculino: igual ao que vigora.",
+    "Semelhante e igual pedem a preposição a, e ela se junta ao pronome a, que substitui a palavra regra.",
+    "Semelhante a e igual a pedem preposição, e o outro a equivale a \"aquela\". As duas lacunas têm crase.",
+    "A palavra subentendida é regra, no singular. Não cabe a forma no plural."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque a palavra regra por texto e releia a frase inteira.",
+   "macete": "Igual ao que, igual à que. O teste do masculino vale também antes de que."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Leia: \"Depois do plantão, o guarda voltou ______ casa; no domingo, foi ______ casa do irmão.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "à / a",
+    "a / à",
+    "à / à",
+    "a / a",
+    "há / à"
+   ],
+   "correta": "B",
+   "base": "Crase com a palavra casa",
+   "trecho": "Vou à casa de Pedro.",
+   "explicacao": "Use a volta como teste. Venho de casa, então voltei a casa, sem crase. Venho da casa do irmão, então fui à casa do irmão, com crase. O que muda é a determinação.",
+   "comentarios": [
+    "A ordem está trocada. Quem recebe o acento é a casa determinada, a do irmão.",
+    "Casa no sentido de próprio lar não aceita artigo. Já casa do irmão está determinada e recebe crase.",
+    "Na primeira lacuna, casa é o lar de quem volta e vem sem artigo. Diz-se \"saiu de casa\", e não \"da casa\".",
+    "Na segunda lacuna, casa vem determinada: saiu da casa do irmão, foi à casa do irmão.",
+    "Há é do verbo haver e indica tempo passado ou existência. A primeira lacuna pede preposição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Monte a frase com o verbo vir: vem \"de\" casa ou vem \"da\" casa?",
+   "macete": "Casa sozinha, o próprio lar: sem crase. Casa de alguém: com crase."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Leia: \"O relatório faz menção ______ rua e também ______ avenida que alagou.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "a esta / àquela",
+    "à esta / àquela",
+    "à esta / aquela",
+    "a esta / aquela",
+    "à esta / a aquela"
+   ],
+   "correta": "A",
+   "base": "Crase com demonstrativos",
+   "explicacao": "Fazer menção pede a preposição a. Com esta e essa, ela fica sozinha: a esta rua. Com aquele, aquela e aquilo, ela se junta ao a da própria palavra: àquela avenida.",
+   "comentarios": [
+    "Esta não aceita artigo antes, e o a fica sem acento. Em aquela, a preposição se junta ao a inicial.",
+    "Antes de esta só existe a preposição, porque o demonstrativo não aceita artigo.",
+    "São dois problemas: esta não aceita crase, e menção pede preposição, que faltou em aquela.",
+    "Menção pede a preposição a. Falta juntá-la ao a inicial de aquela, o que se marca com o acento.",
+    "Esta não aceita crase. E a preposição com aquela não fica separada: as duas letras se fundem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre que um desses demonstrativos já começa pela letra a.",
+   "macete": "Esta e essa: nunca. Aquele, aquela e aquilo: sim, se houver preposição."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Assinale a frase em que o acento grave foi empregado corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "O guarda começou à orientar os pedestres da avenida.",
+    "O aviso foi entregue à dois condutores da empresa.",
+    "O supervisor pediu ajuda à ele no fim do plantão.",
+    "A equipe assistiu à um filme sobre segurança.",
+    "O bloqueio ficou à distância de cem metros da escola."
+   ],
+   "correta": "E",
+   "base": "Crase com distância determinada",
+   "trecho": "Ficou à distância de 10 metros do acidente.",
+   "explicacao": "Quando a medida vem escrita, a distância está determinada, e há crase: à distância de cem metros. Nas outras frases, a palavra seguinte não aceita o artigo a.",
+   "comentarios": [
+    "Orientar é verbo. Antes de verbo não há artigo, e o a fica sem acento.",
+    "Dois condutores é termo masculino e no plural. Só existe a preposição a.",
+    "Ele é pronome pessoal e não aceita artigo. O certo é \"a ele\".",
+    "Um é artigo e vem antes de palavra masculina. Só existe a preposição: a um filme.",
+    "A distância está determinada: cem metros. Nesse caso, há artigo, e a crase é de regra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure a frase em que a palavra feminina está determinada pelo que vem depois.",
+   "macete": "Distância com medida escrita: sempre com crase."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Na frase \"O restaurante serve bacalhau à portuguesa\", há crase porque:",
+   "alternativas": [
+    "o verbo \"servir\" pede a preposição a.",
+    "a palavra \"bacalhau\" é masculina.",
+    "está subentendida a palavra \"moda\".",
+    "\"portuguesa\" é nome próprio de lugar.",
+    "o acento é facultativo antes de adjetivo."
+   ],
+   "correta": "C",
+   "base": "Crase com moda subentendida",
+   "trecho": "Adoro bife à milanesa.",
+   "explicacao": "Expressões de modo como à portuguesa e à milanesa escondem \"à moda\". Por isso o acento aparece até antes de nome masculino, quando se quer dizer \"à moda de alguém\".",
+   "comentarios": [
+    "O verbo tem objeto direto: serve bacalhau. O acento não depende dele, e sim da expressão de modo.",
+    "O gênero da palavra anterior não influi. O que conta é o termo que vem depois do a.",
+    "A frase quer dizer \"à moda portuguesa\". O termo feminino está escondido, e a crase permanece.",
+    "Portuguesa é adjetivo que concorda com moda, palavra escondida. O nome do lugar é Portugal.",
+    "Não existe essa regra. Aqui o acento é obrigatório, por causa da expressão \"à moda\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Tente descobrir que palavra feminina caberia entre o a e \"portuguesa\".",
+   "macete": "À portuguesa, à milanesa: há um \"à moda\" escondido."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Leia: \"O convite foi enviado ______ senhora diretora e ______ Vossa Senhoria.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "a / à",
+    "à / à",
+    "a / a",
+    "à / a",
+    "há / a"
+   ],
+   "correta": "D",
+   "base": "Crase com pronomes de tratamento",
+   "trecho": "Peço a Vossa Excelência",
+   "explicacao": "Pronomes como Vossa Senhoria e Vossa Excelência não aceitam artigo, e não há crase. A palavra senhora é exceção: aceita artigo e recebe o acento.",
+   "comentarios": [
+    "A ordem está trocada. Dizemos \"a senhora chegou\", com artigo, mas \"Vossa Senhoria chegou\", sem ele.",
+    "Vossa Senhoria não aceita artigo antes. Ninguém escreve \"a Vossa Senhoria chegou\" como sujeito.",
+    "Senhora aceita artigo. No masculino, seria \"ao senhor diretor\", e isso confirma a crase.",
+    "Senhora aceita artigo: enviado à senhora. Vossa Senhoria não aceita, e resta só a preposição.",
+    "Há é forma do verbo haver. A primeira lacuna pede a preposição de \"enviado a\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Use cada expressão como sujeito e veja se ela aceita o artigo a.",
+   "macete": "Vossa Excelência e Vossa Senhoria: sem crase. Senhora: com crase."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Leia: \"A agente entregou o rádio ______ uma colega ______ uma hora da tarde.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "à / a",
+    "a / à",
+    "à / à",
+    "a / a",
+    "a / há"
+   ],
+   "correta": "B",
+   "base": "A uma e à uma hora",
+   "trecho": "O garoto entregou o envelope a uma funcionária da recepção.",
+   "explicacao": "A palavra uma tem dois papéis. Antes de colega, é artigo indefinido e não admite outro artigo. Em \"à uma hora\", é numeral e indica hora marcada, como em \"ao meio-dia\".",
+   "comentarios": [
+    "A ordem está trocada. O acento vai na hora marcada, e não antes do artigo indefinido.",
+    "Uma colega tem artigo indefinido, sem crase. Uma hora indica hora marcada, com crase.",
+    "Antes do artigo indefinido uma não cabe o artigo a. Por isso, \"a uma colega\" fica sem acento.",
+    "Hora marcada recebe crase. No masculino, \"ao meio-dia\" confirma o acento em \"à uma hora\".",
+    "Há indicaria tempo passado: há uma hora. A frase informa o momento da entrega."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja em qual lacuna \"uma\" indica quantidade de horas e em qual só apresenta alguém.",
+   "macete": "A uma pessoa, sem crase. À uma hora, com crase."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Leia: \"A rua está fechada desde ______ seis horas, e a reunião será ______ nove.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "às / às",
+    "às / as",
+    "as / às",
+    "as / as",
+    "à / às"
+   ],
+   "correta": "C",
+   "base": "Crase com horas depois de preposição",
+   "trecho": "Estive esperando por ele desde as nove da manhã.",
+   "explicacao": "Crase é a união de duas letras: a preposição a e o artigo. Desde, após, entre e para já são preposições e não deixam entrar outra. Compare com \"desde o meio-dia\", sem \"ao\".",
+   "comentarios": [
+    "Depois de desde não cabe a preposição a. Sem ela, não há fusão nem acento.",
+    "As duas estão trocadas: desde dispensa o acento, e a hora marcada exige.",
+    "Desde já é preposição, e sobra só o artigo. Na segunda, a hora marcada pede crase.",
+    "Na segunda lacuna, a hora marcada recebe crase. Compare: será ao meio-dia.",
+    "As horas estão no plural, e desde não admite a preposição a. O certo é \"desde as seis\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque as horas por \"meio-dia\" e veja se aparece \"o\" ou \"ao\".",
+   "macete": "Desde, após, entre e para: as horas ficam sem crase."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Segundo a norma-padrão, retirar o acento grave mantém a frase correta em:",
+   "alternativas": [
+    "O grupo saiu às pressas do prédio.",
+    "A reunião começa às sete horas.",
+    "A turma foi à feira de ciências.",
+    "O condutor obedeceu à sinalização.",
+    "Entreguei as chaves à Marina."
+   ],
+   "correta": "E",
+   "base": "Crase facultativa antes de nome de mulher",
+   "trecho": "Entreguei o cheque à Paula.",
+   "explicacao": "A crase é facultativa quando o artigo é opcional. Podemos dizer \"Marina chegou\" ou \"a Marina chegou\". Logo, valem \"a Marina\" e \"à Marina\".",
+   "comentarios": [
+    "Às pressas é locução feminina, e o acento é obrigatório.",
+    "Hora marcada recebe crase obrigatória. Compare: começa ao meio-dia.",
+    "Ir pede a preposição, e feira aceita artigo. No masculino: foi ao mercado.",
+    "Obedecer pede a preposição a, e sinalização aceita artigo. No masculino: obedeceu ao sinal.",
+    "Antes de nome próprio de mulher, o artigo é opcional. Por isso a crase também é."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure a frase em que a palavra depois do a pode vir com ou sem artigo.",
+   "macete": "Facultativa em três casos: nome de mulher, possessivo feminino no singular e depois de até."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Compare as frases: I. \"Chegou a noite.\" II. \"Chegou à noite.\" É correto afirmar que:",
+   "alternativas": [
+    "em I, a noite chegou; em II, alguém chegou no período da noite.",
+    "em I, alguém chegou no período da noite; em II, a noite chegou.",
+    "as duas têm o mesmo sentido, pois o acento é facultativo.",
+    "em I, há erro, pois falta o acento grave na palavra a.",
+    "em II, há erro, pois a noite é sujeito e não leva crase."
+   ],
+   "correta": "A",
+   "base": "Crase e mudança de sentido",
+   "explicacao": "O sujeito nunca vem com preposição, por isso não leva crase. Em \"Chegou à noite\", o acento avisa que a expressão indica tempo e que o sujeito é outra pessoa.",
+   "comentarios": [
+    "Sem acento, a noite é o sujeito. Com acento, à noite é locução que indica tempo.",
+    "Os sentidos estão trocados. A locução que indica tempo é a que recebe o acento.",
+    "O acento muda o sentido. À noite, locução de tempo, tem crase obrigatória.",
+    "A frase está certa: a noite chegou. Antes de sujeito, há só o artigo.",
+    "Em II, o sujeito é outro, oculto. À noite indica quando essa pessoa chegou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte, em cada frase, quem ou o que chegou.",
+   "macete": "À noite, à tarde: tempo, com crase. A noite como sujeito: sem crase."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Assinale a frase em que falta o acento grave, segundo a norma-padrão.",
+   "alternativas": [
+    "O serviço não interessa a ninguém do bairro.",
+    "A oficina vendeu as peças a prazo.",
+    "O prêmio foi entregue a diretora da escola.",
+    "O curso é aberto a qualquer pessoa.",
+    "O aviso foi enviado a cada equipe."
+   ],
+   "correta": "C",
+   "base": "Crase obrigatória: teste do masculino",
+   "explicacao": "Troque diretora por diretor: foi entregue ao diretor. Apareceu ao, então o feminino pede crase. Ninguém, qualquer e cada não aceitam artigo, e prazo é masculino.",
+   "comentarios": [
+    "Ninguém é pronome indefinido e não aceita artigo. O a é só preposição.",
+    "Prazo é palavra masculina. Não cabe o artigo a, e a frase está correta.",
+    "Entregue a alguém mais a diretora: no masculino, \"ao diretor\". Logo, deve ser \"à diretora\".",
+    "Qualquer não aceita artigo antes. A frase está correta sem acento.",
+    "Cada não aceita artigo, mesmo com palavra feminina depois. A frase está correta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque a palavra depois do a por uma masculina e procure o \"ao\".",
+   "macete": "Ninguém, qualquer, cada e toda: sem crase."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Leia: \"O guincho ficou ______ disposição da equipe, que saiu ______ procura do dono do carro e foi ______ pé até a praça.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "à / a / a",
+    "a / à / a",
+    "à / à / à",
+    "à / à / a",
+    "a / a / à"
+   ],
+   "correta": "D",
+   "base": "Crase em locuções",
+   "explicacao": "Locução formada com palavra feminina recebe crase: à disposição de, à procura de, à espera de. Com palavra masculina, não: a pé, a cavalo, a prazo.",
+   "comentarios": [
+    "À procura de é locução feminina e leva acento, do mesmo modo que à espera de.",
+    "À disposição de é locução com palavra feminina. O acento é obrigatório.",
+    "Pé é palavra masculina: diz-se \"o pé\". Por isso, \"a pé\" fica sem acento.",
+    "À disposição de e à procura de são locuções femininas. Pé é palavra masculina e não admite crase.",
+    "Está tudo trocado: as locuções femininas pedem acento, e a palavra masculina não."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra o gênero da palavra principal de cada expressão.",
+   "macete": "Locução feminina, com crase. Locução masculina, sem crase: a pé, a cavalo."
+  }
+ ]
+}

@@ -1,0 +1,399 @@
+{
+ "chave": "quiz-res-810-sinistrados",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Veículos sinistrados e danos (Res. Contran 810/2020, exceto art. 14)",
+ "assunto": "Res. CONTRAN 810/2020 (exceto art. 14)",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 810/2020, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8102020.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Como o agente classifica",
+   "pontos": [
+    {
+     "texto": "Junto com o BAT, o agente marca pequena, média ou grande monta e anexa imagens das duas laterais, da frente e da traseira.",
+     "base": "Res. 810/2020, art. 3º"
+    },
+    {
+     "texto": "O item que não pôde ser avaliado, marcado NA, conta como danificado.",
+     "base": "Res. 810/2020, art. 3º, § 4º"
+    },
+    {
+     "texto": "Em combinação de veículos, cada unidade registrada tem análise própria.",
+     "base": "Res. 810/2020, art. 2º, § 7º"
+    }
+   ]
+  },
+  {
+   "titulo": "Média e grande monta",
+   "pontos": [
+    {
+     "texto": "Com a restrição lançada, o veículo não circula em via pública. Sem conserto, o dono providencia a baixa.",
+     "base": "Res. 810/2020, arts. 5º, § 2º, e 7º, § 6º"
+    },
+    {
+     "texto": "Depois do desbloqueio, a palavra Sinistrado ou a sigla DMM fica no CRV/CLA até a baixa definitiva, mesmo com transferência.",
+     "base": "Res. 810/2020, art. 7º, § 3º"
+    },
+    {
+     "texto": "Grande monta: veículo irrecuperável, com baixa. CSV e vistoria são da média monta, e a banca mistura os dois.",
+     "base": "Res. 810/2020, arts. 7º e 8º"
+    }
+   ]
+  },
+  {
+   "titulo": "Recurso do proprietário",
+   "pontos": [
+    {
+     "texto": "O recurso pede a categoria imediatamente inferior, com laudo de engenheiro e o veículo nas mesmas condições de depois do acidente.",
+     "base": "Res. 810/2020, art. 9º, I e II"
+    },
+    {
+     "texto": "Se o órgão pedir o veículo e o dono não apresentar, o recurso é indeferido. Se o órgão se calar além do prazo, há aprovação tácita.",
+     "base": "Res. 810/2020, art. 9º, §§ 2º e 5º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que significa um item marcado NA no relatório de avarias?",
+   "verso": "Não avaliado. Ele conta como danificado.",
+   "base": "Res. 810/2020, art. 3º, § 4º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quais imagens do veículo vão anexadas ao BAT?",
+   "verso": "Laterais direita e esquerda, frente e traseira.",
+   "base": "Res. 810/2020, art. 3º, § 1º"
+  },
+  {
+   "id": "c03",
+   "frente": "O veículo com restrição por média monta pode circular?",
+   "verso": "Não. A circulação em via pública é proibida enquanto durar a restrição.",
+   "base": "Res. 810/2020, art. 5º, § 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "Até quando a anotação Sinistrado ou DMM fica no documento?",
+   "verso": "Até a baixa definitiva do veículo.",
+   "base": "Res. 810/2020, art. 7º, § 3º"
+  },
+  {
+   "id": "c05",
+   "frente": "O que acontece com o veículo de grande monta?",
+   "verso": "É classificado como irrecuperável e tem o registro baixado.",
+   "base": "Res. 810/2020, art. 8º"
+  },
+  {
+   "id": "c06",
+   "frente": "O recurso pode reduzir a classificação em quantos degraus?",
+   "verso": "Um só: vai para a categoria imediatamente inferior.",
+   "base": "Res. 810/2020, art. 9º"
+  },
+  {
+   "id": "c07",
+   "frente": "Veículo que era transportado e sofreu dano no caminho segue a Resolução 810?",
+   "verso": "Sim, com relatório de avarias separado.",
+   "base": "Res. 810/2020, art. 13"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Depois de uma colisão, o agente Otoniel preenche o relatório de avarias. Um dos componentes ficou preso sob a carga e não pôde ser verificado, então ele marcou o item como não avaliado, com a sigla NA. Conforme a Resolução Contran 810/2020, na avaliação geral do veículo esse componente deve ser considerado:",
+   "alternativas": [
+    "sem dano, até prova em contrário do proprietário.",
+    "excluído da soma, por falta de informação.",
+    "danificado, para fins de segurança no trânsito.",
+    "pendente, até nova avaliação feita pela seguradora."
+   ],
+   "correta": "C",
+   "base": "Res. 810/2020, art. 3º, §§ 3º e 4º",
+   "trecho": "um componente assinalado como não avaliado (\"NA\") deve ser considerado como danificado",
+   "explicacao": "O item NA conta como danificado e pesa na classificação final. Isso protege a segurança do trânsito, porque a peça pode estar comprometida. A pegadinha é achar que o que não foi visto fica fora da conta.",
+   "comentarios": [
+    "A regra é o oposto: na dúvida, por segurança no trânsito, o item não avaliado conta como danificado.",
+    "O item marcado NA entra na soma junto com os itens danificados. Ele não é descartado.",
+    "O art. 3º, § 4º, manda considerar como danificado o componente assinalado como não avaliado.",
+    "A Resolução não transfere essa avaliação para a seguradora nem deixa o item em aberto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    null,
+    "orgao"
+   ],
+   "dica": "A dúvida sobre uma peça deve pesar a favor de quem: do dono do carro ou da segurança de todos?",
+   "macete": "NA no relatório conta como dano. Na dúvida, vale a segurança."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Ao registrar um sinistro com dois carros, a agente Marinalva separou as imagens que vão junto com o boletim. Não havia nenhum impedimento para fotografar os veículos. De acordo com a Resolução Contran 810/2020, devem ser anexadas imagens:",
+   "alternativas": [
+    "das laterais direita e esquerda, da frente e da traseira do veículo.",
+    "da frente e da traseira do veículo, com as placas visíveis.",
+    "apenas das partes danificadas do veículo, em plano fechado.",
+    "das laterais, da frente, da traseira e do motor do veículo."
+   ],
+   "correta": "A",
+   "base": "Res. 810/2020, art. 3º, § 1º",
+   "trecho": "imagens das laterais direita e esquerda, da frente e da traseira do veículo acidentado",
+   "explicacao": "São quatro imagens: lateral direita, lateral esquerda, frente e traseira. Se alguma não puder ser feita, a falta precisa ser justificada. A banca corta um lado ou acrescenta um item que a norma não pede.",
+   "comentarios": [
+    "O art. 3º, § 1º, pede os quatro lados do veículo acidentado, salvo impossibilidade justificada.",
+    "Faltam as duas laterais. A lista da Resolução inclui os quatro lados do veículo.",
+    "O boletim pede imagens de todos os lados, e não só do dano. A palavra apenas restringe a regra.",
+    "O motor não está na lista. São as laterais direita e esquerda, a frente e a traseira."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "palavra",
+    "lista"
+   ],
+   "dica": "Pense no veículo como uma caixa vista de fora, na altura dos olhos, e conte os lados.",
+   "macete": "Foto do sinistrado: duas laterais, frente e traseira."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O carro de Hermínio sofreu dano de média monta e já tem a restrição administrativa lançada no cadastro. Ele ainda não consertou o veículo, mas o motor funciona e ele pretende usá-lo para trabalhar. Enquanto durar a restrição, segundo a Resolução Contran 810/2020, o veículo:",
+   "alternativas": [
+    "pode circular, desde que só dentro do Município.",
+    "não pode circular nas vias públicas.",
+    "pode circular durante o dia, com velocidade reduzida.",
+    "não pode circular em rodovias, mas pode em vias urbanas."
+   ],
+   "correta": "B",
+   "base": "Res. 810/2020, art. 5º, § 2º; CTB, art. 230, VIII",
+   "trecho": "é proibida a circulação do veículo nas vias públicas",
+   "explicacao": "Com a restrição lançada, o veículo não circula em via pública, e quem descumpre responde pelo art. 230, VIII, do CTB. Só depois do conserto, da inspeção e do desbloqueio ele volta a rodar.",
+   "comentarios": [
+    "O art. 5º, § 2º, proíbe a circulação nas vias públicas e não abre exceção por Município.",
+    "O art. 5º, § 2º, proíbe a circulação enquanto a restrição administrativa estiver no cadastro.",
+    "A Resolução não prevê horário nem velocidade especial para veículo com a restrição lançada.",
+    "A proibição alcança as vias públicas em geral, e não só as rodovias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "verbo",
+    "lista"
+   ],
+   "dica": "A restrição só sai depois do conserto, da inspeção e do desbloqueio. Pergunte o que ela impede até lá.",
+   "macete": "Média monta com restrição: carro parado até o desbloqueio."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Tarcísio consertou seu carro, que tinha dano de média monta, conseguiu o desbloqueio e recebeu novo documento. Ele quer vender o veículo e pergunta sobre a anotação de sinistro. Pela Resolução Contran 810/2020, a palavra Sinistrado ou a sigla DMM no CRV/CLA:",
+   "alternativas": [
+    "sai do documento na primeira transferência de propriedade.",
+    "sai do documento depois de cinco anos sem novo sinistro.",
+    "fica só no cadastro interno e não aparece no documento.",
+    "permanece no documento até a baixa definitiva do veículo."
+   ],
+   "correta": "D",
+   "base": "Res. 810/2020, art. 7º, § 3º",
+   "trecho": "até a baixa definitiva do veículo",
+   "explicacao": "O campo observações traz o número do CSV e a palavra Sinistrado ou a sigla DMM. A anotação segue com o veículo em qualquer transferência, até a baixa definitiva. Isso protege quem compra.",
+   "comentarios": [
+    "A anotação acompanha o veículo mesmo após a transferência de propriedade, de Município ou de Estado.",
+    "A Resolução não prevê prazo para apagar a anotação. Ela só termina com a baixa definitiva.",
+    "A anotação vai no campo observações do CRV/CLA, com o número do CSV, e também na base nacional.",
+    "O art. 7º, § 3º, mantém a anotação mesmo após transferências, até a baixa definitiva do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "A anotação existe para avisar quem compra. Pense se ela cumpriria essa função caso sumisse em uma venda.",
+   "macete": "DMM no documento é para a vida toda do veículo: só acaba com a baixa definitiva."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma capotagem, o relatório de avarias apontou dano de grande monta em um automóvel. O proprietário não apresentou recurso. De acordo com a Resolução Contran 810/2020, o órgão executivo de trânsito que registra o veículo deve:",
+   "alternativas": [
+    "classificar o veículo como irrecuperável, com a baixa do registro.",
+    "manter o bloqueio até a apresentação do CSV pelo dono.",
+    "liberar o veículo após vistoria e prova do conserto.",
+    "reclassificar o dano como de média monta após 90 dias."
+   ],
+   "correta": "A",
+   "base": "Res. 810/2020, art. 8º",
+   "trecho": "deve ser classificado como “irrecuperável” pelo órgão executivo de trânsito",
+   "explicacao": "Grande monta leva à classificação de irrecuperável e à baixa do registro. Conserto, CSV e vistoria são o caminho da média monta. A banca mistura os dois procedimentos.",
+   "comentarios": [
+    "O art. 8º manda classificar como irrecuperável, e o registro é baixado.",
+    "O CSV serve para desbloquear o veículo com dano de média monta, e não o de grande monta.",
+    "Esse caminho é o da média monta. Na grande monta, o veículo não volta a circular.",
+    "Os 90 dias são o prazo para o dono recorrer. Sem recurso, a classificação não muda sozinha."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe os dois caminhos: um para o veículo que ainda tem conserto e outro para o que não tem.",
+   "macete": "Média monta conserta e desbloqueia. Grande monta é irrecuperável e vai para a baixa."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um veículo foi classificado com dano de grande monta, sem nenhum item marcado como não avaliado. O dono, Clodoaldo, discorda e contratou um engenheiro legalmente habilitado para fazer novo laudo. Conforme a Resolução Contran 810/2020, o recurso pode pedir o reenquadramento do dano na categoria:",
+   "alternativas": [
+    "de pequena monta, se o laudo comprovar que cabe conserto.",
+    "que o engenheiro indicar no laudo, sem limite de categorias.",
+    "imediatamente inferior, que é a de média monta.",
+    "de veículo sem dano, com a exclusão do registro no BAT."
+   ],
+   "correta": "C",
+   "base": "Res. 810/2020, art. 9º, caput",
+   "trecho": "reenquadramento do dano na categoria imediatamente inferior",
+   "explicacao": "O recurso do art. 9º desce um degrau: de grande para média, ou de média para pequena. A exceção do § 6º trata de itens marcados como NA, que não existem no caso. A pegadinha é pular uma categoria.",
+   "comentarios": [
+    "Da grande monta, o recurso só desce um degrau. Pular direto para pequena monta não cabe nesse caso.",
+    "O laudo é necessário, mas a Resolução limita o pedido à categoria imediatamente inferior.",
+    "O art. 9º só permite pedir a categoria imediatamente inferior. Abaixo da grande monta está a média.",
+    "O recurso muda a classificação do dano em um degrau. Ele não apaga o boletim nem declara o veículo sem dano."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O recurso funciona como uma escada. Lembre a ordem das três categorias e quantos degraus se desce por vez.",
+   "macete": "Recurso de dano desce um degrau só: grande para média, média para pequena."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um caminhão-trator puxava dois semirreboques quando houve um tombamento. Cada unidade tem registro próprio, e os danos foram muito diferentes entre elas. Pela Resolução Contran 810/2020, a análise de danos nessa combinação de veículos deve ser feita:",
+   "alternativas": [
+    "em conjunto, valendo a classificação da unidade mais danificada.",
+    "em conjunto, pela média dos danos de todas as unidades.",
+    "somente no caminhão-trator, que é a unidade com motor.",
+    "individualmente, para cada veículo registrado."
+   ],
+   "correta": "D",
+   "base": "Res. 810/2020, art. 2º, § 7º",
+   "trecho": "a análise de danos deve ser realizada individualmente para cada veículo registrado",
+   "explicacao": "Em combinação de veículos, cada unidade registrada tem a sua classificação. O semirreboque pode ser baixado e o caminhão-trator ser recuperado, por exemplo. A troca é tratar o conjunto como um veículo só.",
+   "comentarios": [
+    "A norma não junta as unidades. Cada veículo registrado recebe sua própria análise.",
+    "Não existe média entre unidades. O art. 2º, § 7º, manda analisar cada veículo registrado.",
+    "Reboques e semirreboques também são classificados e têm anexo próprio na Resolução.",
+    "O art. 2º, § 7º, manda fazer a análise de danos individual para cada veículo registrado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null
+   ],
+   "dica": "O enunciado avisa que cada unidade tem registro próprio. Use esse dado.",
+   "macete": "Um registro, uma análise de dano. Combinação de veículos não se avalia em bloco."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Zulmira entrou com recurso contra a classificação de dano do seu carro, com todos os documentos e dentro do prazo. O órgão de trânsito do Estado não pediu a apresentação do veículo e ficou em silêncio por mais de 60 dias. Segundo a Resolução Contran 810/2020, esse silêncio significa:",
+   "alternativas": [
+    "indeferimento do recurso, com direito a novo pedido.",
+    "aprovação tácita do recurso, para todos os efeitos.",
+    "envio automático do recurso ao órgão máximo da União.",
+    "suspensão do prazo, até que o órgão se manifeste."
+   ],
+   "correta": "B",
+   "base": "Res. 810/2020, art. 9º, § 5º",
+   "trecho": "o silêncio da autoridade competente importará aprovação tácita para todos os efeitos",
+   "explicacao": "Passado o prazo de 60 dias sem resposta, o recurso é considerado aprovado. Aprovação tácita é a que vem do silêncio, sem decisão escrita. Já o indeferimento acontece quando o dono não apresenta o veículo requisitado.",
+   "comentarios": [
+    "O indeferimento está previsto quando o dono não apresenta o veículo requisitado, e não quando o órgão se cala.",
+    "O art. 9º, § 5º, diz que o silêncio da autoridade, passado o prazo, importa aprovação tácita.",
+    "A Resolução não prevê essa remessa. O efeito do silêncio é decidido no próprio art. 9º.",
+    "O prazo se suspende quando o órgão requisita o veículo ao dono. O simples silêncio não suspende nada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Pergunte quem deve sofrer com a demora do órgão: o dono, que cumpriu tudo, ou a própria autoridade.",
+   "macete": "Órgão calado por mais de 60 dias: recurso aceito. Dono que não apresenta o veículo: recurso negado."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um automóvel teve dano de média monta. O orçamento do conserto ficou alto, e o dono, Fabrício, desistiu de recuperar o veículo, que está parado no quintal. Conforme a Resolução Contran 810/2020, não havendo a recuperação do veículo, o proprietário deve:",
+   "alternativas": [
+    "providenciar a baixa do registro do veículo.",
+    "aguardar a baixa automática, depois de 90 dias.",
+    "pedir a troca da classificação para pequena monta.",
+    "renovar a restrição administrativa todos os anos."
+   ],
+   "correta": "A",
+   "base": "Res. 810/2020, art. 7º, § 6º; CTB, art. 126",
+   "trecho": "seu proprietário deve providenciar a baixa do registro",
+   "explicacao": "Na média monta há dois caminhos: consertar e pedir o desbloqueio, ou não recuperar e providenciar a baixa. A obrigação é do proprietário, e a Resolução remete ao art. 126 do CTB.",
+   "comentarios": [
+    "O art. 7º, § 6º, manda o proprietário dar baixa no registro se o veículo não for recuperado.",
+    "Não há baixa automática por prazo. Quem providencia é o proprietário.",
+    "O reenquadramento depende de laudo que mostre dano menor. Desistir do conserto não muda o dano.",
+    "A restrição não precisa de renovação. Ela dura até o desbloqueio ou a baixa do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja quem tem o dever de agir quando o veículo não vai mais rodar. O art. 126 do CTB trata do mesmo tema.",
+   "macete": "Média monta sem conserto: o próprio dono providencia a baixa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em um curso para agentes, a instrutora Cândida apresentou quatro situações e perguntou se a classificação de danos da Resolução Contran 810/2020 se aplica a elas. Sobre o alcance dessa Resolução, assinale a opção INCORRETA:",
+   "alternativas": [
+    "Aplica-se ao veículo que sofreu acidente antes de ser cadastrado.",
+    "Aplica-se ao veículo que era transportado quando sofreu o dano.",
+    "O relatório de avarias dispensa o registro completo do acidente no BAT.",
+    "Em veículo roubado e recuperado com dano, há boletim policial e BAT."
+   ],
+   "correta": "C",
+   "base": "Res. 810/2020, arts. 2º, § 5º, 11, 12 e 13",
+   "trecho": "não dispensa o registro completo do acidente no BAT",
+   "explicacao": "Avaliar o dano não substitui o boletim. O agente faz os dois: o registro completo no BAT e o relatório de avarias. As outras situações estão nos arts. 11, 12 e 13. A banca só trocou não dispensa por dispensa.",
+   "comentarios": [
+    "Está de acordo com o art. 11, que inclui os veículos acidentados antes do cadastro.",
+    "Está de acordo com o art. 13. Esse veículo tem relatório de avarias separado do que o transportava.",
+    "O art. 2º, § 5º, diz o contrário: a classificação do dano não dispensa o registro completo no boletim.",
+    "Está de acordo com o art. 12, que pede o boletim de ocorrência policial e o BAT."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Avaliar o dano e registrar o sinistro são tarefas diferentes. Pense em como a norma relaciona as duas e em que veículos ela alcança.",
+   "macete": "Relatório de avarias não substitui o boletim: o agente faz os dois."
+  }
+ ]
+}

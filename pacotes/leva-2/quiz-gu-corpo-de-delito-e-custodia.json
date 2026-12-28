@@ -1,0 +1,497 @@
+{
+ "chave": "quiz-gu-corpo-de-delito-e-custodia",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Corpo de delito e cadeia de custódia (CPP, arts. 158 a 184)",
+ "assunto": "Prova: corpo de delito, cadeia de custodia e pericias (CPP art. 158-184)",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código de Processo Penal, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Cadeia de custódia",
+   "pontos": [
+    {
+     "texto": "O agente público que reconhece um possível vestígio fica responsável por preservá-lo. Isso vale para o guarda que chega primeiro.",
+     "base": "CPP, art. 158-A, § 2º"
+    },
+    {
+     "texto": "A ordem das etapas: reconhecimento, isolamento, fixação, coleta, acondicionamento, transporte, recebimento, processamento, armazenamento e descarte.",
+     "base": "CPP, art. 158-B, I a X"
+    },
+    {
+     "texto": "Entrar em local isolado ou remover vestígio antes da liberação do perito é proibido e tratado como fraude processual.",
+     "base": "CPP, art. 158-C, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Peritos e prazos",
+   "pontos": [
+    {
+     "texto": "Um perito oficial com curso superior basta. Na falta dele, são duas pessoas idôneas com curso superior.",
+     "base": "CPP, art. 159, caput e § 1º"
+    },
+    {
+     "texto": "Laudo: no máximo 10 dias, com prorrogação em casos excepcionais, a requerimento dos peritos.",
+     "base": "CPP, art. 160, parágrafo único"
+    },
+    {
+     "texto": "Autópsia: pelo menos 6 horas depois do óbito, salvo se a evidência dos sinais de morte permitir antes.",
+     "base": "CPP, art. 162"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "A autoridade pode negar perícia desnecessária, mas não o exame de corpo de delito.",
+     "base": "CPP, art. 184"
+    },
+    {
+     "texto": "Lacre rompido não vai para o lixo. Ele fica dentro do novo recipiente.",
+     "base": "CPP, art. 158-D, § 5º"
+    },
+    {
+     "texto": "Fixação é descrever o vestígio como está no local. Acondicionamento é embalar depois da coleta.",
+     "base": "CPP, art. 158-B, III e V"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que é fixação na cadeia de custódia?",
+   "verso": "A descrição detalhada do vestígio como ele se encontra no local, ilustrável por fotografias, filmagens ou croqui.",
+   "base": "CPP, art. 158-B, III"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem deve, de preferência, fazer a coleta dos vestígios?",
+   "verso": "O perito oficial, que os encaminha à central de custódia.",
+   "base": "CPP, art. 158-C"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem pode abrir o recipiente lacrado?",
+   "verso": "O perito que vai fazer a análise e, motivadamente, pessoa autorizada.",
+   "base": "CPP, art. 158-D, § 3º"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o prazo máximo do laudo pericial?",
+   "verso": "10 dias, prorrogável em casos excepcionais, a requerimento dos peritos.",
+   "base": "CPP, art. 160, parágrafo único"
+  },
+  {
+   "id": "c05",
+   "frente": "Quanto tempo se espera, em regra, para a autópsia?",
+   "verso": "Pelo menos 6 horas depois do óbito.",
+   "base": "CPP, art. 162"
+  },
+  {
+   "id": "c06",
+   "frente": "Depois da perícia, para onde vai o material?",
+   "verso": "Volta à central de custódia e lá permanece.",
+   "base": "CPP, art. 158-F"
+  },
+  {
+   "id": "c07",
+   "frente": "O exame de corpo de delito tem dia e hora para ser feito?",
+   "verso": "Não. Pode ser feito em qualquer dia e a qualquer hora.",
+   "base": "CPP, art. 161"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A guarda municipal é a primeira a chegar a uma cena de crime. Um guarda reconhece uma cápsula no chão como elemento de interesse para a perícia. Segundo o art. 158-A, § 2º, do CPP, esse guarda:",
+   "alternativas": [
+    "deve recolher a cápsula e guardá-la até a perícia.",
+    "não tem dever algum, pois não é policial civil.",
+    "só responde pela preservação se for perito oficial.",
+    "fica responsável pela preservação da cápsula.",
+    "só responde pela preservação após ordem do delegado."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 158-A, § 2º",
+   "trecho": "fica responsável por sua preservação",
+   "explicacao": "A lei fala em agente público, sem exigir que seja perito ou policial: quem reconhece o elemento de potencial interesse fica responsável por preservá-lo. A banca tenta passar esse dever para outra pessoa ou transformar preservar em recolher.",
+   "comentarios": [
+    "O dever é preservar. A coleta é feita de preferência por perito oficial, e remover antes da liberação é proibido.",
+    "A lei usa a expressão agente público. O guarda municipal está incluído nela.",
+    "O texto não exige que o agente seja perito. Basta reconhecer o elemento como de potencial interesse.",
+    "É o que diz o § 2º: o agente público que reconhecer o elemento fica responsável por sua preservação.",
+    "A responsabilidade nasce com o reconhecimento do elemento. A lei não condiciona o dever a uma ordem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja se o dever nasce do cargo da pessoa ou do fato de ela ter notado o vestígio.",
+   "macete": "Agente público viu o vestígio, preserva o vestígio."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Antes de tocar em qualquer objeto, a perita descreve cada vestígio em detalhes, como ele se encontra na cena, e registra tudo em fotos e croqui. Na cadeia de custódia, essa etapa se chama:",
+   "alternativas": [
+    "reconhecimento.",
+    "fixação.",
+    "coleta.",
+    "processamento.",
+    "recebimento."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 158-B, III",
+   "trecho": "descrição detalhada do vestígio conforme se encontra no local de crime",
+   "explicacao": "Descrever o vestígio como está no local, com fotos, filmagens ou croqui, é a fixação. Ela vem antes da coleta, porque depois de recolher não dá para mostrar a posição original. A banca troca o nome da etapa.",
+   "comentarios": [
+    "Reconhecer é distinguir um elemento como de potencial interesse. A perita já passou dessa fase e está descrevendo.",
+    "É a definição do inciso III: descrição detalhada do vestígio conforme se encontra no local de crime.",
+    "Coletar é recolher o vestígio. No caso, ninguém tocou nos objetos ainda.",
+    "Processamento é o exame pericial em si, feito depois, com resultado formalizado em laudo.",
+    "Recebimento é o ato formal de transferência da posse do vestígio, documentado depois do transporte."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A cena ainda está intacta. A etapa serve para guardar no papel e na imagem como tudo estava.",
+   "macete": "Fixação: fixa no papel e na foto como o vestígio estava."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O vestígio chegou ao laboratório, e a posse dele foi transferida formalmente, com documento. Pela ordem do art. 158-B do CPP, a etapa seguinte é a do exame pericial em si, chamada de:",
+   "alternativas": [
+    "fixação.",
+    "acondicionamento.",
+    "armazenamento.",
+    "descarte.",
+    "processamento."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 158-B, VII e VIII",
+   "trecho": "exame pericial em si",
+   "explicacao": "Depois do recebimento, que é a transferência formal da posse, vem o processamento: o exame pericial em si, formalizado em laudo. Só depois o material é armazenado e, no fim, descartado. A banca embaralha as últimas etapas.",
+   "comentarios": [
+    "Fixação é a descrição do vestígio ainda no local de crime, bem antes do transporte.",
+    "Acondicionar é embalar cada vestígio de forma individualizada, antes do transporte.",
+    "Armazenar é guardar o material em condições adequadas, com ligação ao número do laudo. Não é examinar.",
+    "Descarte é a liberação do vestígio e fecha a lista das etapas. O exame vem antes.",
+    "O inciso VIII define processamento como o exame pericial em si, com resultado formalizado em laudo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Siga a viagem do vestígio: saiu da cena e foi entregue com documento. O que o laboratório faz com ele agora?",
+   "macete": "No fim da fila: recebe, processa, armazena, descarta."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um curioso entrou no local isolado e levou um objeto antes da liberação pelo perito responsável. O art. 158-C, § 2º, do CPP proíbe essa conduta e a trata como:",
+   "alternativas": [
+    "fraude processual.",
+    "desobediência.",
+    "prevaricação.",
+    "infração administrativa.",
+    "falso testemunho."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 158-C, § 2º",
+   "trecho": "sendo tipificada como fraude processual a sua realização",
+   "explicacao": "O § 2º proíbe entrar em locais isolados e remover vestígios antes da liberação pelo perito responsável, e diz que essa conduta é tipificada como fraude processual. A banca oferece outros crimes que também soam possíveis.",
+   "comentarios": [
+    "É a expressão usada no próprio § 2º para a entrada em local isolado e a remoção de vestígio sem liberação.",
+    "O dispositivo não usa esse nome. Ele diz que a conduta é tipificada como fraude processual.",
+    "Prevaricação é crime de funcionário público. A lei aqui aponta fraude processual, para qualquer pessoa.",
+    "A lei trata a conduta como crime, e não como simples infração punida com multa.",
+    "Falso testemunho envolve depoimento em processo. Mexer na cena do crime é fraude processual."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O próprio parágrafo dá o nome do crime. Pense no que atinge a prova que o juiz ainda vai avaliar.",
+   "macete": "Mexeu na cena antes do perito liberar: fraude processual."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Ao abrir a embalagem de um vestígio para analisá-lo, o perito rompeu o lacre. Segundo o art. 158-D, § 5º, do CPP, o lacre rompido deverá ser:",
+   "alternativas": [
+    "descartado, com anotação na ficha.",
+    "colado na capa do inquérito policial.",
+    "guardado dentro do novo recipiente.",
+    "enviado ao juiz do processo.",
+    "reaproveitado no novo recipiente."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 158-D, § 5º",
+   "trecho": "O lacre rompido deverá ser acondicionado no interior do novo recipiente.",
+   "explicacao": "O lacre rompido fica dentro do novo recipiente. Assim se consegue provar cada abertura e comparar com a ficha de acompanhamento. A banca sugere descarte ou envio a outro órgão, o que apagaria parte da história do vestígio.",
+   "comentarios": [
+    "A ficha de acompanhamento registra o rompimento, mas o lacre não é descartado. Ele fica guardado.",
+    "O lugar do lacre é junto do vestígio, no novo recipiente, e não nos autos.",
+    "É o texto do § 5º: o lacre rompido deverá ser acondicionado no interior do novo recipiente.",
+    "A lei não manda o lacre ao juiz. Ele acompanha o vestígio, no interior do novo recipiente.",
+    "Cada fechamento usa um novo lacre. O antigo é apenas guardado dentro do recipiente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "orgao",
+    "conceito"
+   ],
+   "dica": "A cadeia de custódia existe para contar a história completa do vestígio. O lacre faz parte dela.",
+   "macete": "Lacre rompido vai para dentro do novo recipiente."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Segundo o art. 158-E do CPP, a central de custódia destinada à guarda e ao controle dos vestígios deverá existir em todos os:",
+   "alternativas": [
+    "Institutos de Criminalística.",
+    "fóruns criminais.",
+    "batalhões da Polícia Militar.",
+    "distritos policiais.",
+    "Municípios com guarda municipal."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 158-E",
+   "trecho": "Todos os Institutos de Criminalística deverão ter uma central de custódia",
+   "explicacao": "A obrigação é dos Institutos de Criminalística, e a gestão da central se liga diretamente ao órgão central de perícia oficial de natureza criminal. A banca leva a central para a delegacia, o fórum ou o quartel, por serem lugares conhecidos.",
+   "comentarios": [
+    "O artigo manda que todos os Institutos de Criminalística tenham uma central de custódia para guarda e controle.",
+    "O fórum recebe o processo. A central de custódia fica na estrutura da perícia oficial.",
+    "A Polícia Militar pode isolar a cena, mas a central pertence aos Institutos de Criminalística.",
+    "A delegacia conduz o inquérito. A guarda dos vestígios é da central ligada à perícia oficial.",
+    "A lei não cria essa obrigação para o Município. O guarda preserva o vestígio, e a perícia o guarda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Separe quem investiga, quem julga e quem examina. A guarda do vestígio combina com um deles.",
+   "macete": "Central de custódia mora no Instituto de Criminalística."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em um processo criminal, o acusado quer indicar um profissional de confiança para analisar a perícia. Quanto ao assistente técnico, o art. 159, § 3º, do CPP:",
+   "alternativas": [
+    "permite a indicação só ao Ministério Público.",
+    "proíbe a indicação pelo acusado, que só faz quesitos.",
+    "obriga o acusado a indicar, sob pena de nulidade.",
+    "permite a indicação também pelo acusado.",
+    "permite a indicação só na falta de perito oficial."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 159, § 3º",
+   "trecho": "Serão facultadas ao Ministério Público, ao assistente de acusação, ao ofendido, ao querelante e ao acusado a formulação de quesitos e indicação de assistente técnico",
+   "explicacao": "O § 3º dá a faculdade de formular quesitos e indicar assistente técnico aos dois lados: Ministério Público, assistente de acusação, ofendido, querelante e acusado. A banca corta alguém da lista ou troca faculdade por obrigação.",
+   "comentarios": [
+    "A lista da lei é maior: inclui assistente de acusação, ofendido, querelante e acusado.",
+    "O acusado pode as duas coisas: formular quesitos e indicar assistente técnico.",
+    "A lei usa a palavra facultadas. Indicar assistente é um direito, e não uma obrigação.",
+    "O acusado está na lista do § 3º, junto com Ministério Público, assistente de acusação, ofendido e querelante.",
+    "A faculdade existe mesmo com perito oficial. A falta dele leva à regra das duas pessoas idôneas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "lista",
+    "verbo",
+    null,
+    "conceito"
+   ],
+   "dica": "Pense se a lei deixaria só um dos lados do processo discutir a perícia.",
+   "macete": "Quesito e assistente técnico: acusação, vítima e acusado podem."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Os peritos precisam de mais tempo para concluir um laudo complexo. De acordo com o art. 160 do CPP, o laudo pericial será elaborado no prazo máximo de:",
+   "alternativas": [
+    "10 dias, sem possibilidade de prorrogação.",
+    "30 dias, prorrogável a requerimento dos peritos.",
+    "10 dias, prorrogável a requerimento dos peritos.",
+    "10 dias, prorrogável a requerimento do acusado.",
+    "5 dias, prorrogável por ordem do delegado."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 160, parágrafo único",
+   "trecho": "no prazo máximo de 10 dias, podendo este prazo ser prorrogado, em casos excepcionais, a requerimento dos peritos",
+   "explicacao": "O prazo máximo é de 10 dias e só se prorroga em casos excepcionais, a requerimento dos peritos. São três informações para vigiar: o número, a excepcionalidade e quem pede. A banca costuma mudar uma delas.",
+   "comentarios": [
+    "O número está certo, mas a lei permite prorrogar em casos excepcionais, a requerimento dos peritos.",
+    "Trinta dias é o prazo do inquérito com indiciado solto. O laudo tem prazo máximo de 10 dias.",
+    "É o parágrafo único: 10 dias, com prorrogação em casos excepcionais, a requerimento dos peritos.",
+    "Quem requer a prorrogação são os peritos, que conhecem a dificuldade do exame.",
+    "Nem o número nem a pessoa conferem. A lei fala em 10 dias e em requerimento dos peritos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "numero",
+    null,
+    "orgao",
+    "numero"
+   ],
+   "dica": "Três dados andam juntos: a quantidade de dias, quando se pode ampliar e quem pede.",
+   "macete": "Laudo em 10 dias. Mais tempo, só em caso excepcional e a pedido do perito."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma pessoa morreu às 8 horas, em circunstância que exige autópsia. Pela regra do art. 162 do CPP, sem sinais evidentes de morte que autorizem antecipar o exame, a autópsia será feita:",
+   "alternativas": [
+    "a partir das 10 horas.",
+    "a partir das 14 horas.",
+    "a partir das 20 horas.",
+    "a partir das 8 horas do dia seguinte.",
+    "a qualquer hora, por decisão do delegado."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 162",
+   "trecho": "A autópsia será feita pelo menos seis horas depois do óbito",
+   "explicacao": "A lei manda esperar pelo menos seis horas depois do óbito. Com morte às 8 horas, o exame cabe a partir das 14 horas. Os peritos só podem antecipar se a evidência dos sinais de morte permitir, e declaram isso no auto.",
+   "comentarios": [
+    "Seriam apenas duas horas de espera. A regra é de pelo menos seis horas depois do óbito.",
+    "Oito horas mais seis dão 14 horas. É a espera mínima do art. 162, sem sinais que permitam antecipar.",
+    "Isso daria doze horas de espera. O mínimo legal é de seis horas.",
+    "Isso daria um dia inteiro. A lei fala em pelo menos seis horas depois do óbito.",
+    "A antecipação depende do julgamento dos peritos sobre os sinais de morte, e não de ordem do delegado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "orgao"
+   ],
+   "dica": "Lembre o tempo mínimo de espera e some à hora do óbito.",
+   "macete": "Autópsia: espera mínima de 6 horas, salvo sinais evidentes de morte."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Ladrões quebraram uma janela e escalaram um muro para furtar uma loja. No exame do local, além de descrever os vestígios, os peritos indicarão, segundo o art. 171 do CPP:",
+   "alternativas": [
+    "o nome dos autores e a pena aplicável ao crime.",
+    "o valor do seguro e o prejuízo da loja.",
+    "os instrumentos usados, mas nunca a época do fato.",
+    "as testemunhas do fato e os suspeitos.",
+    "os instrumentos, os meios e a época do fato."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 171",
+   "trecho": "indicarão com que instrumentos, por que meios e em que época presumem ter sido o fato praticado",
+   "explicacao": "No furto com destruição ou rompimento de obstáculo, ou por meio de escalada, os peritos descrevem os vestígios e indicam instrumentos, meios e época do fato. A banca acrescenta itens que não são tarefa de perito, como a autoria e a pena.",
+   "comentarios": [
+    "Perito não aponta pena, e a autoria é apurada pela investigação. O artigo pede instrumentos, meios e época.",
+    "A avaliação de coisas destruídas é tratada em outro artigo. O 171 pede instrumentos, meios e época.",
+    "A época faz parte da lista do art. 171, ao lado dos instrumentos e dos meios.",
+    "Ouvir testemunhas é tarefa da autoridade policial. O perito trabalha com os vestígios.",
+    "O artigo manda indicar com que instrumentos, por que meios e em que época presumem ter sido o fato praticado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "dica": "Pense no que o exame de uma janela quebrada consegue revelar sobre o modo como o crime foi feito.",
+   "macete": "Obstáculo rompido: com que instrumento, por que meio e em que época."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Vítima de lesão corporal passa por novo exame para verificar se ficou incapaz para as ocupações habituais por mais de 30 dias, o que torna a lesão grave. Pelo art. 168, § 2º, do CPP, o exame complementar deverá ser feito logo que decorra o prazo de 30 dias, contado:",
+   "alternativas": [
+    "da data do primeiro exame.",
+    "da data do registro da ocorrência.",
+    "da data do crime.",
+    "da data da alta hospitalar.",
+    "da data da denúncia."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 168, § 2º",
+   "trecho": "deverá ser feito logo que decorra o prazo de 30 dias, contado da data do crime",
+   "explicacao": "O exame complementar serve para confirmar se a incapacidade passou de 30 dias. Por isso ele é feito logo que se completa esse prazo, contado da data do crime. A banca troca o ponto de partida da contagem.",
+   "comentarios": [
+    "O primeiro exame pode ter sido feito dias depois. A lei conta o prazo da data do crime.",
+    "O registro na delegacia não muda o tempo da lesão. A contagem parte da data do crime.",
+    "É o marco do § 2º, porque é nesse dia que a incapacidade começa.",
+    "A alta vem depois do início da incapacidade. O prazo corre da data do crime.",
+    "A denúncia é ato do Ministério Público e pode vir muito depois. O prazo começa na data do crime."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O exame quer saber por quanto tempo a lesão atrapalhou a vítima. Pense em quando esse tempo começa.",
+   "macete": "Lesão grave pelos 30 dias: conta da data do crime."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Durante o inquérito, o investigado pede uma perícia que em nada ajuda a esclarecer os fatos. Conforme o art. 184 do CPP, a autoridade policial negará a perícia desnecessária, salvo se for o caso de:",
+   "alternativas": [
+    "exame de corpo de delito.",
+    "exame grafotécnico.",
+    "reprodução simulada dos fatos.",
+    "exame de insanidade mental.",
+    "avaliação de bens furtados."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 184",
+   "trecho": "Salvo o caso de exame de corpo de delito, o juiz ou a autoridade policial negará a perícia requerida pelas partes, quando não for necessária ao esclarecimento da verdade.",
+   "explicacao": "A autoridade nega a perícia que não é necessária ao esclarecimento da verdade. A ressalva é o exame de corpo de delito, indispensável quando a infração deixa vestígios. A banca coloca outras perícias no lugar da ressalva.",
+   "comentarios": [
+    "É a única ressalva do art. 184. Esse exame não pode ser negado por desnecessidade.",
+    "A comparação de letra pode ser negada se não for necessária. Ela não está na ressalva do artigo.",
+    "A reprodução simulada é faculdade da autoridade policial, e não a exceção do art. 184.",
+    "O artigo não cita esse exame. A ressalva é só para o corpo de delito.",
+    "A avaliação de coisas tem regra própria. O art. 184 ressalva apenas o exame de corpo de delito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Volte ao começo do capítulo das perícias: um dos exames tem ali tratamento mais rigoroso que os outros.",
+   "macete": "Perícia inútil se nega. Corpo de delito, não."
+  }
+ ]
+}

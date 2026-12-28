@@ -1,0 +1,399 @@
+{
+ "chave": "quiz-mbst-iv-horizontal",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Manual IV: sinalização horizontal",
+ "assunto": "MBST IV - Sinalizacao horizontal",
+ "rotulo": "Manuais de sinalização",
+ "fonte": {
+  "nome": "Manual Brasileiro de Sinalização de Trânsito, Volume IV, Contran, portal do DNIT",
+  "url": "https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-04-mbst-vol-iv-sinaliza_347_343o-horizontal_f.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Traço que manda e traço que orienta",
+   "pontos": [
+    {
+     "texto": "Linha contínua que divide faixas regulamenta: proíbe ultrapassar e transpor. Seccionada ou tracejada só ordena o fluxo, sem poder de regulamentação.",
+     "base": "Manual IV, item 4.1"
+    },
+    {
+     "texto": "A cor preta só cria contraste com o pavimento, principalmente no concreto. Não é propriamente uma cor de sinalização.",
+     "base": "Manual IV, item 3.4.2"
+    }
+   ]
+  },
+  {
+   "titulo": "Marcas transversais",
+   "pontos": [
+    {
+     "texto": "Ficam atravessadas na pista: retenção (LRE), redução de velocidade (LRV), Dê a preferência (LDP), faixa de pedestres (FTP) e áreas de cruzamento e de conflito.",
+     "base": "Manual IV, capítulo 5"
+    },
+    {
+     "texto": "A linha de Dê a preferência é branca e tracejada. Acompanha a placa R-2 e o triângulo pintado no chão.",
+     "base": "Manual IV, LDP"
+    },
+    {
+     "texto": "As linhas de estímulo à redução de velocidade são brancas. O uso não deve ser generalizado, para não perder a eficácia.",
+     "base": "Manual IV, LRV"
+    }
+   ]
+  },
+  {
+   "titulo": "Canalização, vagas e inscrições",
+   "pontos": [
+    {
+     "texto": "Linha de canalização e zebrado seguem a mesma regra de cor: branca para fluxos do mesmo sentido, amarela para sentidos opostos.",
+     "base": "Manual IV, LCA e ZPA"
+    },
+    {
+     "texto": "Delimitação e controle têm três marcas: LPP amarela, MVE amarela e MER branca. A MER é a vaga regulamentada.",
+     "base": "Manual IV, capítulo 7"
+    },
+    {
+     "texto": "Setas, símbolos e legendas são inscrições. A legenda PARE reforça a placa R-1.",
+     "base": "Manual IV, capítulo 8"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual a cor da linha de canalização entre fluxos do mesmo sentido?",
+   "verso": "Branca. Entre sentidos opostos, é amarela.",
+   "base": "Manual IV, LCA"
+  },
+  {
+   "id": "c02",
+   "frente": "O que a seta MOF avisa?",
+   "verso": "Que é preciso mudar de faixa, por estreitamento ou obstrução da pista.",
+   "base": "Manual IV, MOF"
+  },
+  {
+   "id": "c03",
+   "frente": "Como é o símbolo dos serviços de saúde no chão?",
+   "verso": "Uma cruz vermelha dentro de um círculo branco.",
+   "base": "Manual IV, SAS"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é a extensão mínima das linhas da faixa zebrada?",
+   "verso": "3,00 m. O recomendado é 4,00 m.",
+   "base": "Manual IV, FTP-1"
+  },
+  {
+   "id": "c05",
+   "frente": "Linha branca seccionada tem poder de regulamentação?",
+   "verso": "Não. Ela só ordena os movimentos do mesmo sentido.",
+   "base": "Manual IV, item 4.1"
+  },
+  {
+   "id": "c06",
+   "frente": "Que placa trabalha junto com a linha de Dê a preferência?",
+   "verso": "A R-2, Dê a preferência.",
+   "base": "Manual IV, LDP"
+  },
+  {
+   "id": "c07",
+   "frente": "Para que serve a cor preta na sinalização horizontal?",
+   "verso": "Para dar contraste entre a marca e o pavimento.",
+   "base": "Manual IV, item 3.4.2"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um trecho de avenida recebe linhas de canalização para dividir o fluxo antes de uma ilha. De um lado e do outro da ilha, os veículos seguem no mesmo sentido. Conforme o Volume IV do Manual Brasileiro de Sinalização de Trânsito, essas linhas devem ser:",
+   "alternativas": [
+    "amarelas.",
+    "vermelhas.",
+    "brancas.",
+    "azuis."
+   ],
+   "correta": "C",
+   "base": "Manual IV, LCA",
+   "trecho": "quando direciona fluxo de mesmo sentido",
+   "explicacao": "A regra das cores vale também para a canalização. Mesmo sentido pede branco e sentidos opostos pedem amarelo. O detalhe que decide está no enunciado: os dois lados seguem juntos.",
+   "comentarios": [
+    "A linha de canalização amarela é para fluxos de sentidos opostos, o que não ocorre no caso.",
+    "A cor vermelha é usada em ciclovias, ciclofaixas e na cruz dos serviços de saúde.",
+    "A linha de canalização é branca quando direciona fluxos de mesmo sentido, como no caso.",
+    "O azul serve de base para o símbolo das vagas de pessoas com deficiência."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repare no sentido dos veículos dos dois lados da ilha. A cor depende só disso.",
+   "macete": "Mesmo sentido, branco. Sentidos opostos, amarelo."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Perto de uma curva acentuada, foram pintadas no chão várias linhas brancas paralelas, atravessadas na pista, com espaçamento que varia até o início da curva. Pelo Volume IV do Manual, esse conjunto de linhas serve para:",
+   "alternativas": [
+    "induzir o condutor a reduzir a velocidade.",
+    "indicar o ponto exato em que se deve parar.",
+    "delimitar a área destinada aos pedestres.",
+    "separar os fluxos que vêm em sentidos opostos."
+   ],
+   "correta": "A",
+   "base": "Manual IV, LRV",
+   "trecho": "é um conjunto de linhas paralelas que, pelo efeito visual, induz o condutor a reduzir a velocidade",
+   "explicacao": "São as linhas de estímulo à redução de velocidade, a LRV. O efeito é visual, sem criar ponto de parada. O manual recomenda não generalizar o uso, para manter a eficácia.",
+   "comentarios": [
+    "É a função da LRV: pelo efeito visual, o conjunto de linhas leva o condutor a reduzir.",
+    "Essa é a função da linha de retenção, que é uma linha única no limite de parada.",
+    "A área de travessia é marcada pela faixa de pedestres, que também regulamenta a prioridade.",
+    "Separar sentidos opostos é papel de marcas longitudinais amarelas, não de linhas atravessadas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "São várias linhas, e o espaço entre elas muda até a curva. Pense no efeito que isso causa em quem dirige.",
+   "macete": "Várias linhas atravessadas antes da curva: tire o pé. Uma linha só, contínua: ponto de parar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em uma aproximação com a placa R-2, a equipe vai pintar no chão a linha de Dê a preferência. De acordo com o Volume IV do Manual, essa linha é:",
+   "alternativas": [
+    "branca e contínua.",
+    "amarela e contínua.",
+    "amarela, com traços e espaços iguais.",
+    "branca, com traços e espaços iguais."
+   ],
+   "correta": "D",
+   "base": "Manual IV, LDP",
+   "trecho": "Esta linha deve ter medidas de traço e espaçamento (intervalo entre traços) iguais",
+   "explicacao": "A linha de Dê a preferência acompanha a R-2 e é formada por traços brancos. O tracejado combina com a ordem da placa, que só exige parar se for necessário. A linha contínua fica para a retenção.",
+   "comentarios": [
+    "A cor confere, mas o traçado não. Linha branca contínua e atravessada é a de retenção.",
+    "Nem a cor nem o traçado conferem. A marca é branca, com traços e espaços iguais.",
+    "O traçado confere, mas a cor não. As marcas de retenção e de preferência são brancas.",
+    "A LDP é branca, com traços e espaçamentos iguais, de 0,50 m como medida recomendada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A R-2 só exige a parada se for preciso. Veja que tipo de traço combina com essa ordem e que cor têm as marcas de parada.",
+   "macete": "Parar é linha cheia, dar a preferência é linha tracejada. As duas são brancas."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um candidato revisa a classificação das marcas pintadas no pavimento. Segundo o Volume IV do Manual, a linha de retenção e a faixa de travessia de pedestres pertencem ao grupo das marcas:",
+   "alternativas": [
+    "longitudinais.",
+    "transversais.",
+    "de canalização.",
+    "de delimitação e controle de estacionamento."
+   ],
+   "correta": "B",
+   "base": "Manual IV, item 3.9 e capítulo 5",
+   "trecho": "ordenam os deslocamentos frontais dos veículos e disciplinam os deslocamentos de pedestres",
+   "explicacao": "Marca transversal é a que atravessa a pista e ordena os deslocamentos de frente. Retenção e faixa de pedestres são os exemplos mais lembrados. A banca costuma jogá-las no grupo das longitudinais.",
+   "comentarios": [
+    "As longitudinais separam e ordenam as correntes de tráfego ao longo da via, como as linhas divisórias.",
+    "O capítulo das transversais reúne a linha de retenção, a faixa de pedestres e outras marcas atravessadas.",
+    "A canalização orienta fluxos com a linha de canalização e o zebrado de área não utilizável.",
+    "Esse grupo reúne as marcas de vaga, de parada de veículos específicos e de proibição junto à guia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Imagine a posição dessas marcas em relação ao caminho do carro: ao longo dele ou cortando a frente dele?",
+   "macete": "Marca que corta a frente do carro é transversal: retenção, preferência e faixa de pedestres."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Dois colegas discutem quais linhas pintadas no chão têm poder de regulamentação, isto é, criam proibição. Conforme o Volume IV do Manual, assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "As linhas amarelas contínuas têm poder de regulamentação.",
+    "As linhas brancas contínuas entre faixas de mesmo sentido têm poder de regulamentação.",
+    "As linhas amarelas seccionadas apenas ordenam os sentidos opostos.",
+    "As linhas brancas seccionadas têm poder de regulamentação."
+   ],
+   "correta": "D",
+   "base": "Manual IV, item 4.1",
+   "trecho": "As marcas longitudinais brancas, seccionadas ou tracejadas, não têm poder de regulamentação",
+   "explicacao": "O que dá poder de regulamentação é o traço contínuo, e não a cor. Linha seccionada, branca ou amarela, só ordena o fluxo. A afirmação falsa deu à linha tracejada um poder que ela não tem.",
+   "comentarios": [
+    "O manual dá esse poder às longitudinais amarelas contínuas, simples ou duplas.",
+    "Elas proíbem ultrapassagem e transposição entre as faixas. Portanto, regulamentam.",
+    "O manual diz que elas não têm poder de regulamentação e apenas ordenam os movimentos.",
+    "Essa é a afirmação falsa. As brancas seccionadas só ordenam os movimentos do mesmo sentido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja se o poder de proibir vem da cor ou do tipo de traço e aplique a mesma regra a cada frase.",
+   "macete": "Linha contínua proíbe. Linha seccionada só organiza. Vale para a branca e para a amarela."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma pista de concreto muito claro recebeu faixas brancas com um contorno preto. Um aluno conclui que o preto é mais uma cor de sinalização, com significado próprio. Pelo Volume IV do Manual, a cor preta é utilizada para:",
+   "alternativas": [
+    "proporcionar contraste entre a marca e o pavimento.",
+    "demarcar obstáculos transversais, como a lombada.",
+    "delimitar áreas de estacionamento regulamentado.",
+    "indicar os trechos em que a parada é proibida."
+   ],
+   "correta": "A",
+   "base": "Manual IV, item 3.4.2",
+   "trecho": "Proporcionar contraste entre a marca viária/inscrição e o pavimento",
+   "explicacao": "O preto existe para a marca aparecer melhor, principalmente em pavimento de concreto. Ele não dá ordem ao condutor. As funções trocadas pertencem ao amarelo e ao branco.",
+   "comentarios": [
+    "O manual dá ao preto só essa função e registra que ele não é propriamente uma cor de sinalização.",
+    "Obstáculo transversal à pista é demarcado em amarelo, segundo o padrão de cores do manual.",
+    "As vagas regulamentadas são delimitadas em branco. O preto não cria área de estacionamento.",
+    "Espaço proibido para estacionamento ou parada é delimitado em amarelo, e não em preto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no problema do pavimento claro e no que o contorno escuro resolve ali.",
+   "macete": "O preto não dá ordem nenhuma: só faz a marca aparecer."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma pista de três faixas vai ficar com duas por causa de um estreitamento. Antes do ponto, há no chão uma seta que avisa a necessidade de sair da faixa. Segundo o Volume IV do Manual, essa inscrição é a:",
+   "alternativas": [
+    "seta indicativa de movimento em curva (IMC).",
+    "seta de mudança obrigatória de faixa (MOF).",
+    "seta de posicionamento na pista (PEM).",
+    "linha de continuidade (LCO)."
+   ],
+   "correta": "B",
+   "base": "Manual IV, MOF",
+   "trecho": "A MOF indica a necessidade de mudança de faixa em virtude de estreitamento ou obstrução da pista",
+   "explicacao": "São três setas com funções próximas. A MOF trata da faixa que acaba ou está obstruída, a PEM organiza a posição para o movimento e a IMC avisa a curva. Estreitamento é a palavra que decide.",
+   "comentarios": [
+    "A IMC avisa curva acentuada ou movimento circular. Não trata de perda de faixa.",
+    "A MOF indica mudança de faixa por estreitamento ou obstrução da pista, exatamente como no caso.",
+    "A PEM mostra em que faixa se posicionar para cada movimento, como virar ou seguir em frente.",
+    "A LCO é marca longitudinal que dá continuidade visual a outras linhas. Não é seta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Três setas parecidas: uma para a curva, uma para se posicionar e uma para a faixa que acaba. Leia de novo o motivo do aviso.",
+   "macete": "MOF, faixa que acaba. PEM, posição para o movimento. IMC, curva."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Na frente de um hospital, há vagas reservadas para serviços de saúde, com um símbolo pintado no chão. De acordo com o Volume IV do Manual, esse símbolo é formado por:",
+   "alternativas": [
+    "uma cruz branca em um quadrado azul.",
+    "uma cruz branca em um círculo vermelho.",
+    "uma cruz vermelha em um círculo branco.",
+    "uma cruz vermelha em um quadrado amarelo."
+   ],
+   "correta": "C",
+   "base": "Manual IV, SAS",
+   "trecho": "Este símbolo é composto por uma cruz vermelha inscrita em um círculo branco.",
+   "explicacao": "O símbolo SAS é a cruz vermelha dentro do círculo branco. A troca mais comum inverte as duas cores ou usa o fundo azul da vaga de pessoa com deficiência.",
+   "comentarios": [
+    "O quadrado de fundo azul pertence ao símbolo da vaga de pessoa com deficiência.",
+    "As cores estão invertidas. A cruz é vermelha e o círculo é branco.",
+    "É a descrição do símbolo SAS, usado para reservar vagas aos serviços de saúde.",
+    "A cor da cruz confere, mas o fundo do símbolo é um círculo branco, e não um quadrado amarelo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre da cor que o manual reserva para a cruz da saúde e do formato que fica em volta dela.",
+   "macete": "Saúde no chão: cruz vermelha em círculo branco. O quadrado azul é da pessoa com deficiência."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma avenida tem duas faixas no mesmo sentido, separadas por uma linha branca contínua (LMS-1). O condutor Aderaldo cruza essa linha para ultrapassar o carro da frente. Conforme o Volume IV do Manual, a manobra é:",
+   "alternativas": [
+    "permitida, porque a linha branca só organiza as faixas do mesmo sentido.",
+    "permitida, porque só a linha amarela proíbe a ultrapassagem.",
+    "proibida, porque a linha indica fluxos de sentidos opostos.",
+    "proibida, porque a linha contínua veda a ultrapassagem e a transposição."
+   ],
+   "correta": "D",
+   "base": "Manual IV, item 4.1 e LMS-1",
+   "trecho": "têm poder de regulamentação de proibição de ultrapassagem e transposição",
+   "explicacao": "Branca contínua entre faixas do mesmo sentido proíbe ultrapassar e mudar de faixa naquele trecho. Quem permite é a branca seccionada. O examinador aposta na ideia de que só o amarelo proíbe.",
+   "comentarios": [
+    "Só organiza o fluxo a linha branca seccionada. A contínua regulamenta uma proibição.",
+    "A cor não decide isso. A branca contínua entre faixas também proíbe ultrapassar e transpor.",
+    "A manobra é mesmo proibida, mas o motivo não é esse. Branco separa fluxos do mesmo sentido.",
+    "A linha branca contínua entre faixas de mesmo sentido regulamenta essas duas proibições."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "O condutor cruzou a linha. Pergunte o que pesa mais aqui: a cor ou o tipo de traço.",
+   "macete": "LMS-1, branca contínua: nem ultrapassa nem troca de faixa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A prefeitura vai pintar uma faixa de pedestres zebrada e quer saber a extensão das linhas, medida que corresponde à largura da travessia para quem anda. Pelo Volume IV do Manual, a extensão mínima e a recomendada são, nessa ordem:",
+   "alternativas": [
+    "3,00 m e 4,00 m.",
+    "2,00 m e 3,00 m.",
+    "4,00 m e 5,00 m.",
+    "1,60 m e 3,00 m."
+   ],
+   "correta": "A",
+   "base": "Manual IV, FTP-1",
+   "trecho": "A extensão mínima das linhas é de 3,00 m",
+   "explicacao": "A faixa zebrada tem linhas com pelo menos 3,00 m de extensão, e o recomendado é 4,00 m. A banca troca o mínimo pelo recomendado ou usa medida de outra marca.",
+   "comentarios": [
+    "Para a faixa zebrada, o manual fixa mínimo de 3,00 m e recomenda 4,00 m.",
+    "O mínimo é maior que 2,00 m. O valor de 3,00 m é o mínimo, e não o recomendado.",
+    "O valor de 4,00 m é o recomendado, e não o mínimo exigido pelo manual.",
+    "A medida de 1,60 m aparece na distância até a linha de retenção, não na extensão da faixa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "São dois valores próximos: o piso e o ideal. A ordem do pedido importa.",
+   "macete": "Faixa zebrada: no mínimo 3 metros, de preferência 4."
+  }
+ ]
+}

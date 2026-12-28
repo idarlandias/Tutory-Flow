@@ -1,0 +1,518 @@
+{
+ "chave": "quiz-di-licitacoes-fases-e-modalidades",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Licitações: modalidades, fases e contratação direta (Lei 14.133/2021)",
+ "assunto": "Licitacoes e contratos administrativos",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 14.133/2021, Planalto, e manual de licitações do TCU",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Prazos e modalidades",
+   "pontos": [
+    {
+     "texto": "O prazo do edital conta em dias úteis. Por menor preço ou maior desconto: 8 para bens, 10 para serviços comuns e obras comuns, 25 para serviços e obras especiais.",
+     "base": "Lei 14.133/2021, art. 55, I e II"
+    },
+    {
+     "texto": "No diálogo competitivo há dois prazos: ao menos 25 dias úteis para manifestar interesse e ao menos 60 dias úteis para as propostas finais.",
+     "base": "Lei 14.133/2021, art. 32, § 1º, I e VIII"
+    },
+    {
+     "texto": "O leilão pode ser conduzido por leiloeiro oficial ou servidor designado. Não tem cadastro prévio nem fase de habilitação.",
+     "base": "Lei 14.133/2021, art. 31"
+    }
+   ]
+  },
+  {
+   "titulo": "Julgamento e encerramento",
+   "pontos": [
+    {
+     "texto": "Em técnica e preço, a proposta técnica pesa no máximo 70%. O maior retorno econômico só serve para contrato de eficiência.",
+     "base": "Lei 14.133/2021, arts. 36, § 2º, e 39"
+    },
+    {
+     "texto": "Revogar a licitação exige fato superveniente comprovado. Na anulação e na revogação, os interessados são ouvidos antes.",
+     "base": "Lei 14.133/2021, art. 71, §§ 2º e 3º"
+    }
+   ]
+  },
+  {
+   "titulo": "Contratação direta e venda de bens",
+   "pontos": [
+    {
+     "texto": "Licitação deserta ou sem proposta válida gera dispensa, se a tentativa tiver menos de 1 ano e as condições do edital forem mantidas.",
+     "base": "Lei 14.133/2021, art. 75, III"
+    },
+    {
+     "texto": "Fornecedor exclusivo é inexigibilidade, mas a preferência por marca não serve de prova. Na notória especialização, é vedado subcontratar.",
+     "base": "Lei 14.133/2021, art. 74, §§ 1º e 4º"
+    },
+    {
+     "texto": "Imóvel público: avaliação, autorização legislativa e leilão. Móvel: avaliação e leilão. A lei lista casos em que a licitação é dispensada.",
+     "base": "Lei 14.133/2021, art. 76"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é o prazo mínimo do edital para serviço comum por menor preço?",
+   "verso": "10 dias úteis.",
+   "base": "Lei 14.133/2021, art. 55, II, a"
+  },
+  {
+   "id": "c02",
+   "frente": "Quantos membros tem, no mínimo, a comissão de contratação?",
+   "verso": "3 membros, que respondem solidariamente, salvo divergência fundamentada e registrada em ata.",
+   "base": "Lei 14.133/2021, art. 8º, § 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "Como se chama o agente que conduz o pregão?",
+   "verso": "Pregoeiro.",
+   "base": "Lei 14.133/2021, art. 8º, § 5º"
+  },
+  {
+   "id": "c04",
+   "frente": "Quem pode ver o orçamento sigiloso?",
+   "verso": "Os órgãos de controle interno e externo. Para eles o sigilo não prevalece.",
+   "base": "Lei 14.133/2021, art. 24, I"
+  },
+  {
+   "id": "c05",
+   "frente": "Que critério de julgamento o modo de disputa fechado não aceita sozinho?",
+   "verso": "Menor preço e maior desconto.",
+   "base": "Lei 14.133/2021, art. 56, § 1º"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o teto da garantia de proposta?",
+   "verso": "1% do valor estimado da contratação.",
+   "base": "Lei 14.133/2021, art. 58, § 1º"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual é o primeiro critério de desempate?",
+   "verso": "Disputa final entre os licitantes empatados.",
+   "base": "Lei 14.133/2021, art. 60, I"
+  },
+  {
+   "id": "c08",
+   "frente": "Quem responde pela contratação direta indevida feita com dolo?",
+   "verso": "O contratado e o agente público responsável, solidariamente.",
+   "base": "Lei 14.133/2021, art. 73"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma Prefeitura vai licitar a compra de cones e coletes refletivos para os agentes de trânsito. O critério de julgamento será o menor preço. Pela Lei 14.133/2021, contado da divulgação do edital, o prazo mínimo para apresentar propostas e lances é de:",
+   "alternativas": [
+    "10 dias úteis.",
+    "8 dias úteis.",
+    "15 dias úteis.",
+    "25 dias úteis."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, art. 55, I, a",
+   "trecho": "8 (oito) dias úteis, quando adotados os critérios de julgamento de menor preço ou de maior desconto",
+   "explicacao": "O prazo depende de duas coisas: o que se compra e o critério de julgamento. Para bens por menor preço, é o menor prazo da lista. A banca usa prazos verdadeiros de outros incisos.",
+   "comentarios": [
+    "Esse é o prazo mínimo de serviços comuns e de obras e serviços comuns de engenharia, por menor preço ou maior desconto. Aqui se compram bens.",
+    "O art. 55, I, a, fixa 8 dias úteis para aquisição de bens por menor preço ou maior desconto.",
+    "Esse prazo vale para bens quando o critério não é menor preço nem maior desconto, e também para o maior lance.",
+    "Esse prazo é o de serviços especiais e de obras e serviços especiais de engenharia, por menor preço ou maior desconto."
+   ],
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Separe duas informações do caso: se é bem ou serviço, e qual é o critério de julgamento.",
+   "macete": "Menor preço ou maior desconto: bem 8, serviço comum 10, serviço especial 25. Sempre em dias úteis.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um Município busca uma solução inovadora de semáforos inteligentes e escolheu o diálogo competitivo. Encerrada a fase de diálogo, vai abrir a fase competitiva para os licitantes pré-selecionados. O prazo para apresentarem as propostas não pode ser inferior a:",
+   "alternativas": [
+    "25 dias úteis.",
+    "35 dias úteis.",
+    "8 dias úteis.",
+    "60 dias úteis."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 32, § 1º, VIII",
+   "trecho": "abrir prazo, não inferior a 60 (sessenta) dias úteis, para todos os licitantes pré-selecionados",
+   "explicacao": "O diálogo competitivo tem dois prazos próprios: um para manifestar interesse, no início, e outro para a proposta final. A banca troca um pelo outro.",
+   "comentarios": [
+    "Esse é o prazo mínimo do começo do procedimento, para a manifestação de interesse em participar. O caso já está na fase competitiva.",
+    "Esse prazo está no art. 55, para técnica e preço ou melhor técnica. Ele não rege a fase competitiva do diálogo.",
+    "Esse é o prazo mais curto da lei, para comprar bens por menor preço ou maior desconto. O diálogo tem regra própria.",
+    "O art. 32, § 1º, VIII, exige prazo não inferior a 60 dias úteis para as propostas da fase competitiva."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Veja em que momento do diálogo o caso está: na entrada ou na proposta final.",
+   "macete": "Diálogo competitivo: 25 dias úteis para entrar, 60 dias úteis para propor.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma Prefeitura vai contratar um projeto técnico complexo e adotou o critério de técnica e preço. O setor de compras quer saber qual peso a proposta técnica pode ter na nota final. Segundo a Lei 14.133/2021, a valoração da proposta técnica será de:",
+   "alternativas": [
+    "no máximo 70%.",
+    "no mínimo 70%.",
+    "no máximo 50%.",
+    "exatamente 60%."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, art. 36, § 2º",
+   "trecho": "na proporção máxima de 70% (setenta por cento) de valoração para a proposta técnica",
+   "explicacao": "Em técnica e preço, as duas propostas são pontuadas e ponderadas. A técnica pode pesar mais que o preço, mas até um teto fixado em lei.",
+   "comentarios": [
+    "O art. 36, § 2º, limita a proposta técnica à proporção máxima de 70% da pontuação.",
+    "O número existe na lei, mas como teto. A banca trocou o limite máximo por um piso.",
+    "A lei não impõe divisão igual entre técnica e preço. O teto da parte técnica é maior que a metade.",
+    "A lei não fixa percentual único. Ela só estabelece um limite máximo, e o edital define a proporção."
+   ],
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Repare na palavra que vem antes do número: ela diz se é teto, piso ou valor fixo.",
+   "macete": "Técnica e preço: a técnica pesa até 70, então o preço nunca pesa menos de 30.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "O pátio municipal está cheio de motos apreendidas, já liberadas para venda. O Município decidiu fazer leilão e designou um servidor para conduzi-lo. Sobre esse procedimento, a Lei 14.133/2021 estabelece que o leilão:",
+   "alternativas": [
+    "exigirá registro cadastral prévio, mas não terá fase de habilitação.",
+    "só poderá ser conduzido por leiloeiro oficial, contratado por pregão.",
+    "não exigirá registro cadastral prévio nem terá fase de habilitação.",
+    "terá edital divulgado apenas em local de grande circulação de pessoas."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 31, caput e §§ 2º a 4º",
+   "trecho": "O leilão não exigirá registro cadastral prévio, não terá fase de habilitação",
+   "explicacao": "No leilão quem compra paga à administração, por isso a lei simplifica a participação. O condutor pode ser leiloeiro oficial ou servidor designado.",
+   "comentarios": [
+    "A lei dispensa as duas exigências. O registro cadastral prévio também não é pedido no leilão.",
+    "O caput do art. 31 aceita leiloeiro oficial ou servidor designado pela autoridade competente.",
+    "É a regra do art. 31, § 4º: sem cadastro prévio e sem habilitação, para ampliar a participação.",
+    "O edital vai para sítio eletrônico oficial e, além disso, é afixado em local de ampla circulação na sede."
+   ],
+   "pegadinhas": [
+    "verbo",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "Pense em quem paga a quem no leilão e no que a administração precisaria verificar.",
+   "macete": "Leilão: sem cadastro, sem habilitação, com maior lance.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma licitação de serviços especiais, a Prefeitura quer substituir o agente de contratação por uma comissão de contratação. A secretária pergunta como formar o grupo e quem responde pelos atos. Segundo a Lei 14.133/2021, a comissão terá, no mínimo:",
+   "alternativas": [
+    "2 membros, que respondem solidariamente, salvo quem registrar em ata divergência fundamentada.",
+    "3 membros, que respondem solidariamente, salvo quem registrar em ata divergência fundamentada.",
+    "3 membros, e só o presidente responde pelos atos praticados em nome da comissão.",
+    "5 membros, que respondem de forma individual, cada um pelos atos que praticar."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, art. 8º, § 2º",
+   "trecho": "ressalvado o membro que expressar posição individual divergente fundamentada e registrada em ata",
+   "explicacao": "O agente de contratação responde sozinho pelos próprios atos. A comissão, possível em bens ou serviços especiais, responde em conjunto. Quem discorda se protege registrando a divergência.",
+   "comentarios": [
+    "Dois é o mínimo de servidores da comissão que apura sanção mais grave, no art. 158. Na licitação, o mínimo é 3.",
+    "O art. 8º, § 2º, traz o mínimo de 3 membros, a solidariedade e a ressalva da divergência registrada em ata.",
+    "A lei não concentra a responsabilidade no presidente. Os membros respondem solidariamente pelos atos da comissão.",
+    "Resposta individual é a regra do agente de contratação. Na comissão, o mínimo é 3, e a responsabilidade é solidária."
+   ],
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare a responsabilidade de quem decide sozinho com a de quem decide em grupo.",
+   "macete": "Agente responde só; comissão de 3 responde junta; divergente se salva na ata.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Com justificativa no processo, um Município deixou em sigilo o orçamento estimado de uma licitação. O controle interno pediu para ver o valor, e o setor de compras negou, alegando o sigilo. Pela Lei 14.133/2021, a negativa foi:",
+   "alternativas": [
+    "indevida, pois o sigilo do orçamento não prevalece para o controle interno nem para o externo.",
+    "devida, pois o sigilo do orçamento só não prevalece para o controle externo.",
+    "devida, pois o sigilo do orçamento, depois de justificado, vale para qualquer órgão.",
+    "indevida, pois a lei proíbe o sigilo do orçamento em qualquer licitação."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, art. 24, caput e I",
+   "trecho": "o sigilo não prevalecerá para os órgãos de controle interno e externo",
+   "explicacao": "O orçamento pode ficar em sigilo, com justificativa, para que os licitantes não se guiem pelo valor estimado. Quem fiscaliza, por dentro ou por fora, continua com acesso.",
+   "comentarios": [
+    "O art. 24, I, afasta o sigilo diante dos órgãos de controle interno e externo.",
+    "A lei cita os dois controles. A banca cortou o controle interno da lista.",
+    "A justificativa autoriza o sigilo perante os licitantes e o público, mas não diante dos órgãos de controle.",
+    "O caput do art. 24 admite o orçamento sigiloso, desde que haja justificativa."
+   ],
+   "pegadinhas": [
+    null,
+    "lista",
+    "palavra",
+    "verbo"
+   ],
+   "dica": "Pergunte de quem a administração quer esconder o valor e quem precisa fiscalizá-lo.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Terminada a habilitação e julgados os recursos, a autoridade superior percebe que a compra deixou de ser conveniente. Um servidor sugere revogar a licitação na mesma hora, sem ouvir ninguém. Conforme a Lei 14.133/2021, a revogação:",
+   "alternativas": [
+    "depende de fato superveniente comprovado, mas dispensa ouvir os interessados.",
+    "depende de ilegalidade insanável e de prévia manifestação dos interessados.",
+    "não é mais possível, porque a habilitação e os recursos já terminaram.",
+    "depende de fato superveniente comprovado e de prévia manifestação dos interessados."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 71, II e §§ 2º e 3º",
+   "trecho": "deverá ser resultante de fato superveniente devidamente comprovado",
+   "explicacao": "Anula-se por ilegalidade e revoga-se por conveniência. Mesmo sendo escolha da administração, a revogação precisa de um fato novo comprovado e de ouvir antes os interessados.",
+   "comentarios": [
+    "O § 3º assegura a prévia manifestação dos interessados tanto na anulação quanto na revogação.",
+    "Ilegalidade insanável leva à anulação. A revogação se funda em conveniência e oportunidade.",
+    "É nesse momento que o processo vai à autoridade superior, que pode, entre outras medidas, revogar a licitação.",
+    "O art. 71, §§ 2º e 3º, exige as duas coisas: fato superveniente comprovado e manifestação prévia dos interessados."
+   ],
+   "pegadinhas": [
+    "verbo",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre o que diferencia revogar de anular e quem pode ser prejudicado pela decisão.",
+   "macete": "Revogar licitação: fato novo provado e interessados ouvidos.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um Município fez licitação para manutenção de bicicletários, e ninguém apareceu. Agora quer contratar diretamente, por dispensa, com base na licitação deserta. Pela Lei 14.133/2021, isso é possível se a contratação mantiver todas as condições do edital e a licitação tiver sido realizada há menos de:",
+   "alternativas": [
+    "6 meses.",
+    "2 anos.",
+    "1 ano.",
+    "90 dias."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 75, III, a",
+   "trecho": "todas as condições definidas em edital de licitação realizada há menos de 1 (um) ano",
+   "explicacao": "Deserta é a licitação sem interessados. A lei permite contratar direto, mas sem mudar as condições do edital e só enquanto a tentativa for recente. A mesma regra vale quando não há propostas válidas.",
+   "comentarios": [
+    "Esse prazo não aparece no art. 75, III. O limite da lei é maior.",
+    "Passado mais de 1 ano, a licitação deserta já não serve de base para a dispensa. É preciso licitar de novo.",
+    "O art. 75, III, usa como referência licitação realizada há menos de 1 ano, com as condições do edital mantidas.",
+    "O art. 75, III, não conta em dias. O limite é bem mais longo."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "A lei só aceita como base uma tentativa de licitação ainda recente.",
+   "macete": "Deserta ou sem proposta válida: mesmas condições do edital e menos de 1 ano.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "A comissão de uma Prefeitura estuda três contratações sem licitação. Analise as afirmativas conforme a Lei 14.133/2021:\nI. Objeto que possa ser contratado por credenciamento é caso de inexigibilidade.\nII. A falta de licitantes interessados em licitação recente é caso de inexigibilidade.\nIII. A compra, pelo Município, de bens de entidade pública criada para esse fim específico, a preço de mercado, é caso de dispensa.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "B",
+   "base": "Lei 14.133/2021, arts. 74, IV, e 75, III e IX",
+   "trecho": "objetos que devam ou possam ser contratados por meio de credenciamento",
+   "explicacao": "Na inexigibilidade a competição é inviável. Na dispensa ela seria possível, mas a lei libera a contratação direta. Na licitação deserta havia chance de competir, e só faltou quem quisesse.",
+   "comentarios": [
+    "A afirmativa II troca os institutos: a licitação deserta está no art. 75, III, como caso de dispensa.",
+    "Credenciamento está no art. 74, IV, e a entidade criada para o fim específico, no art. 75, IX. A licitação deserta é dispensa.",
+    "A afirmativa II é falsa, porque a competição era possível. E a afirmativa I é verdadeira e ficou de fora.",
+    "A afirmativa II impede essa resposta: a falta de interessados gera dispensa, e não inexigibilidade."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Em cada item, pergunte se a competição seria viável ou não.",
+   "macete": "Dá para competir: dispensa. Não dá para competir: inexigibilidade.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Para comprar etilômetros sem licitação, um servidor alegou que só uma empresa vende o aparelho da marca que os agentes preferem. Aparelhos equivalentes de outras empresas atendem à necessidade. De acordo com a Lei 14.133/2021, a inexigibilidade por fornecedor exclusivo:",
+   "alternativas": [
+    "cabe, desde que a empresa apresente contrato de exclusividade daquela marca.",
+    "cabe, desde que os agentes justifiquem por escrito a preferência pela marca.",
+    "não cabe, pois a exclusividade só autoriza a dispensa de licitação.",
+    "não cabe, pois a exclusividade não pode se apoiar em preferência por marca."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 74, I e § 1º",
+   "trecho": "vedada a preferência por marca específica",
+   "explicacao": "Fornecedor exclusivo é aquele sem concorrente para o objeto de que a administração precisa. Se outros produtos atendem, existe competição e é preciso licitar.",
+   "comentarios": [
+    "O contrato prova quem vende a marca, mas não torna a competição inviável, já que outros aparelhos atendem.",
+    "Justificar a preferência não resolve. A lei veda usar a marca para sustentar a exclusividade.",
+    "Fornecedor exclusivo é, sim, caso de inexigibilidade. O problema aqui é a escolha pela marca.",
+    "O art. 74, § 1º, manda demonstrar a inviabilidade de competição e veda a preferência por marca específica."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Verifique se, no caso, a competição é realmente inviável.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Por notória especialização, um Município contratou sem licitação a engenheira Lívia Prates para um estudo técnico de tráfego. Já com o contrato assinado, ela quer repassar todo o estudo a outro escritório. Pela Lei 14.133/2021, essa subcontratação é:",
+   "alternativas": [
+    "vedada, pois o serviço cabe a quem justificou a inexigibilidade.",
+    "permitida, se o novo escritório também tiver notória especialização.",
+    "permitida, até o limite de 25% do valor do contrato assinado.",
+    "permitida, se a autoridade autorizar por escrito a substituição."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, art. 74, III e § 4º",
+   "trecho": "é vedada a subcontratação de empresas ou a atuação de profissionais distintos daqueles que tenham justificado a inexigibilidade",
+   "explicacao": "A licitação só deixou de ser exigida por causa da especialização daquela pessoa. Se outro fizer o serviço, a razão da contratação direta desaparece.",
+   "comentarios": [
+    "O art. 74, § 4º, veda subcontratar e veda a atuação de profissional distinto daquele que justificou a inexigibilidade.",
+    "A lei não abre essa exceção. A escolha foi pessoal, e trocar o profissional desfaz o motivo da contratação direta.",
+    "O limite de 25% trata de alterações do contrato. Nesse tipo de inexigibilidade, a lei veda a subcontratação.",
+    "A autorização serve para a subcontratação comum, do art. 122. Aqui existe vedação expressa."
+   ],
+   "pegadinhas": [
+    null,
+    "verbo",
+    "numero",
+    "verbo"
+   ],
+   "dica": "Pense no motivo que permitiu contratar aquela pessoa sem licitação.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um Município quer vender um terreno sem uso e um lote de mesas velhas. Não há, no caso, nenhuma hipótese de licitação dispensada. Segundo o art. 76 da Lei 14.133/2021, além do interesse público justificado e da avaliação prévia, a venda:",
+   "alternativas": [
+    "será por leilão nos dois casos, e ambas exigem autorização legislativa.",
+    "será por concorrência no terreno e por leilão no lote de mesas usadas.",
+    "será por leilão nos dois casos, mas só a do terreno exige autorização legislativa.",
+    "será por leilão nos dois casos, mas só a das mesas exige autorização legislativa."
+   ],
+   "correta": "C",
+   "base": "Lei 14.133/2021, art. 76, caput, I e II",
+   "trecho": "exigirá autorização legislativa e dependerá de licitação na modalidade leilão",
+   "explicacao": "Todo bem público vendido passa por interesse público justificado e avaliação. A modalidade é sempre o leilão. O que muda é a autorização legislativa, exigida para imóvel.",
+   "comentarios": [
+    "O inciso II, dos bens móveis, exige leilão, mas não fala em autorização legislativa.",
+    "A lei atual usa o leilão também para imóveis. A concorrência não é a modalidade do art. 76.",
+    "Pelo art. 76, I e II, imóveis e móveis vão a leilão, e a autorização legislativa é pedida para os imóveis.",
+    "A exigência está invertida: a autorização legislativa é para bens imóveis, como o terreno."
+   ],
+   "pegadinhas": [
+    "lista",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare o que a lei pede para bem imóvel e para bem móvel.",
+   "macete": "Imóvel: avaliação, lei e leilão. Móvel: avaliação e leilão.",
+   "conferido": true
+  },
+  {
+   "id": "q13",
+   "enunciado": "Em uma contratação direta indevida, ficou provado que o agente público e a empresa agiram com dolo e causaram prejuízo ao Município. Quanto ao dano ao erário, a Lei 14.133/2021 determina que:",
+   "alternativas": [
+    "o agente responda sozinho, e a empresa só devolva o lucro que obteve.",
+    "a empresa responda primeiro, e o agente, apenas de forma subsidiária.",
+    "os dois respondam em partes iguais, cada um só pela metade do dano.",
+    "os dois respondam solidariamente, sem prejuízo de outras sanções legais."
+   ],
+   "correta": "D",
+   "base": "Lei 14.133/2021, art. 73",
+   "trecho": "o contratado e o agente público responsável responderão solidariamente pelo dano causado ao erário",
+   "explicacao": "A contratação direta indevida com dolo, fraude ou erro grosseiro liga os dois lados. A banca costuma trocar solidária por subsidiária ou poupar um deles.",
+   "comentarios": [
+    "A lei coloca o contratado e o agente público juntos na obrigação de reparar o dano.",
+    "Não há ordem entre eles. A responsabilidade é solidária, e o dano pode ser cobrado de qualquer um.",
+    "Na solidariedade cada um pode ser cobrado pelo todo. A lei não divide o dano pela metade.",
+    "O art. 73 prevê responsabilidade solidária do contratado e do agente público quando há dolo, fraude ou erro grosseiro."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre a diferença entre responder junto e responder só na falta do outro.",
+   "macete": "Contratação direta indevida com dolo, fraude ou erro grosseiro: agente e empresa, solidários.",
+   "conferido": true
+  },
+  {
+   "id": "q14",
+   "enunciado": "Um servidor preparou um resumo sobre os critérios de julgamento da Lei 14.133/2021 para o curso interno da Prefeitura. Uma das frases contraria a lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "O maior retorno econômico pode ser usado em qualquer obra ou compra.",
+    "O maior lance é o critério de julgamento usado no leilão.",
+    "O maior desconto tem como referência o preço global fixado no edital.",
+    "A melhor técnica considera só as propostas técnicas ou artísticas."
+   ],
+   "correta": "A",
+   "base": "Lei 14.133/2021, arts. 33, 34, § 2º, 35 e 39",
+   "trecho": "utilizado exclusivamente para a celebração de contrato de eficiência",
+   "explicacao": "No contrato de eficiência, a empresa é paga conforme a economia que gera. Por isso o maior retorno econômico só combina com ele. A banca ampliou um critério que a lei restringe.",
+   "comentarios": [
+    "Pelo art. 39, esse critério serve exclusivamente para celebrar contrato de eficiência, e não para qualquer objeto.",
+    "O art. 33, V, traz o maior lance justamente para o caso de leilão. A frase está de acordo com a lei.",
+    "É o que diz o art. 34, § 2º. O desconto também se estende aos eventuais termos aditivos.",
+    "O art. 35 usa a palavra exclusivamente. O prêmio ou a remuneração do vencedor já vem definido no edital."
+   ],
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Relembre em que situação a lei usa cada critério de julgamento.",
+   "macete": "Maior lance é do leilão; maior retorno econômico é do contrato de eficiência.",
+   "conferido": true
+  }
+ ]
+}

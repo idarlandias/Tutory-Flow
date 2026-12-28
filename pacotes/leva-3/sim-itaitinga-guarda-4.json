@@ -1,0 +1,1726 @@
+{
+ "chave": "sim-itaitinga-guarda-4",
+ "nome": "Itaitinga, guarda municipal, simulado 4",
+ "banca": "IDIB",
+ "alternativas": 5,
+ "duracao_minutos": 240,
+ "total_de_pontos": 70,
+ "minimo_total": 35,
+ "conferido_em": "2026-12-28",
+ "tema": "guarda",
+ "aviso": "Simulado escrito em 28/12/2026 no formato do edital, com questões inéditas. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "regra": [
+  {
+   "materia": "Específicos",
+   "questoes": 20,
+   "pontos_cada": 2,
+   "minimo_de_acertos": 10
+  },
+  {
+   "materia": "Português",
+   "questoes": 15,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 8
+  },
+  {
+   "materia": "Itaitinga",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  },
+  {
+   "materia": "Lógica",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  },
+  {
+   "materia": "Informática",
+   "questoes": 5,
+   "pontos_cada": 1,
+   "minimo_de_acertos": 3
+  }
+ ],
+ "textos": {
+  "t1": "O DONO DA FILA\n\nÀs cinco e meia da manhã, quando o posto de saúde ainda é só uma luz acesa no fim da rua, a fila já tem dono. Não está no crachá nem no regulamento, mas todos sabem: quem manda ali é Seu Valdemar, setenta e um anos, camisa passada e uma prancheta sem papel.\n\nEle não organiza nada, jura. Apenas lembra. Lembra quem chegou primeiro, quem foi ao banheiro e volta já, quem guarda o lugar da vizinha que está com o filho no colo. Quando alguém tenta passar à frente, Seu Valdemar não discute: levanta a prancheta vazia, corre o dedo por uma lista que não existe e anuncia, em voz de cartório, o nome do distraído e o número do seu lugar. Nunca houve quem pedisse para ver o papel.\n\nUm dia, a direção instalou uma máquina de senhas. Era moderna, tinha visor e falava. Na primeira semana, funcionou. Na segunda, faltou bobina; na terceira, faltou energia. As pessoas, com a senha amassada na mão, voltaram a procurar com os olhos a camisa passada.\n\nPerguntei a ele por que ainda acorda tão cedo, se há dois anos não tem consulta marcada. Seu Valdemar olhou para os lados, como quem vai confessar uma infração, e respondeu baixinho: \"Em casa, meu filho, eu sou sempre o último a ser chamado\".\n\nA máquina foi consertada, e hoje as duas ordens convivem. O visor chama o número. Seu Valdemar chama a pessoa."
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "A ideia central do texto é que:",
+   "alternativas": [
+    "as máquinas de senha devem ser retiradas dos postos de saúde.",
+    "os postos de saúde deveriam abrir mais cedo para evitar filas.",
+    "a atenção de uma pessoa oferece algo que o sistema de senhas não dá.",
+    "os idosos perdem tempo em filas de que já não precisam.",
+    "a falta de regulamento torna injusto o atendimento nos postos."
+   ],
+   "gabarito": "C",
+   "comentario": "O texto compara duas formas de organizar a fila. A máquina trata cada um como número, e Seu Valdemar lembra de cada pessoa. As erradas pegam um detalhe da cena e o transformam em reclamação.",
+   "comentarios": [
+    "A máquina foi consertada e convive com Seu Valdemar. O texto não defende a retirada dela.",
+    "O horário aparece só para compor a cena. O autor não discute quando o posto deve abrir.",
+    "O final resume a oposição: o visor chama o número, e Seu Valdemar chama a pessoa.",
+    "Seu Valdemar não vê a fila como perda. É nela que ele encontra um papel e reconhecimento.",
+    "A ordem informal funciona, e as pessoas confiam nela. O texto não aponta injustiça."
+   ],
+   "dica": "Procure a ideia que passa por todos os parágrafos, e não só por um deles.",
+   "fonte": "Interpretação: ideia central cobre o texto inteiro",
+   "trecho": "O visor chama o número. Seu Valdemar chama a pessoa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 2,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Da resposta \"Em casa, meu filho, eu sou sempre o último a ser chamado\", conclui-se que Seu Valdemar vai ao posto porque:",
+   "alternativas": [
+    "ali se sente lembrado e importante, o que não ocorre em casa.",
+    "ali consegue consulta antes dos demais moradores.",
+    "a família pede que ele guarde lugar para os parentes.",
+    "a direção do posto o contratou para cuidar da fila.",
+    "em casa ninguém acorda cedo o bastante para chamá-lo."
+   ],
+   "gabarito": "A",
+   "comentario": "A resposta não fala de saúde nem de horário. Ela compara dois lugares e mostra em qual deles o personagem é notado. A leitura ao pé da letra, sobre quem o acorda, é a isca.",
+   "comentarios": [
+    "Ele opõe a casa, onde fica por último, à fila, onde todos o procuram com os olhos.",
+    "O texto informa que há dois anos ele não tem consulta marcada.",
+    "Nada no texto indica pedido da família. A frase sugere pouca atenção em casa.",
+    "O papel dele não está no crachá nem no regulamento. Não há contrato.",
+    "\"Ser chamado\" tem sentido mais amplo: ser lembrado, procurado. Não se trata de acordar."
+   ],
+   "dica": "Leia a fala junto com a pergunta que o narrador fez antes dela.",
+   "fonte": "Interpretação: inferência a partir de uma fala",
+   "trecho": "eu sou sempre o último a ser chamado",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    "conceito",
+    null
+   ]
+  },
+  {
+   "numero": 3,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "No segundo parágrafo, a frase \"Nunca houve quem pedisse para ver o papel\" mostra que as pessoas:",
+   "alternativas": [
+    "tinham medo de ser punidas por Seu Valdemar.",
+    "sabiam que a lista estava guardada na direção.",
+    "achavam que a ordem de chegada não importava.",
+    "tentavam passar à frente sem que ele percebesse.",
+    "aceitavam a palavra dele sem precisar de prova."
+   ],
+   "gabarito": "E",
+   "comentario": "A prancheta não tem papel, e a lista não existe. Se ninguém pede para ver, é porque a autoridade dele vem da confiança, e não do documento. As erradas inventam medo, indiferença ou registro oficial.",
+   "comentarios": [
+    "Ele não discute nem pune ninguém. A cena não traz ameaça.",
+    "A lista não existe em lugar nenhum. A direção não participa dessa ordem.",
+    "A ordem importava tanto que alguém cuidava dela. A frase não indica indiferença.",
+    "Quando alguém tentava, ele percebia e anunciava o lugar. A frase fala de outra coisa.",
+    "A prancheta estava vazia, e mesmo assim ninguém conferia. A confiança estava na memória dele."
+   ],
+   "dica": "Junte esse trecho com o que o parágrafo conta sobre a prancheta e a lista.",
+   "fonte": "Interpretação: inferência a partir de um detalhe da narrativa",
+   "trecho": "corre o dedo por uma lista que não existe",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 4,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "No trecho \"anuncia, em voz de cartório, o nome do distraído\", a expressão \"em voz de cartório\" sugere um modo de falar:",
+   "alternativas": [
+    "baixo e confuso.",
+    "formal e solene.",
+    "irritado e agressivo.",
+    "alegre e brincalhão.",
+    "apressado e distraído."
+   ],
+   "gabarito": "B",
+   "comentario": "A expressão transfere para a voz uma característica do lugar: no cartório, lê-se com formalidade. O humor nasce do contraste entre o tom oficial e a prancheta vazia.",
+   "comentarios": [
+    "Quem anuncia quer ser ouvido. A fala baixa aparece depois, na resposta dele ao narrador.",
+    "O cartório lembra leitura oficial de documentos. A expressão dá ao anúncio um tom sério e cerimonioso.",
+    "O texto diz que ele não discute. O tom é de autoridade, e não de briga.",
+    "A cena tem humor para o leitor, mas a voz dele imita a seriedade de um ato oficial.",
+    "Distraído é quem perdeu o lugar. Seu Valdemar está atento e fala com cerimônia."
+   ],
+   "dica": "Pense no que a palavra cartório lembra e veja como ela combina com a cena.",
+   "fonte": "Semântica: sentido figurado no contexto",
+   "trecho": "anuncia, em voz de cartório, o nome do distraído",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ]
+  },
+  {
+   "numero": 5,
+   "materia": "Português",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "De acordo com o texto, analise as assertivas.\n\nI. A máquina de senhas parou por falta de energia na segunda semana.\nII. Seu Valdemar está há dois anos sem consulta marcada.\nIII. Depois do conserto, a máquina e Seu Valdemar passaram a conviver.\n\nEstão corretas:",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "D",
+   "comentario": "O texto dá a sequência: primeira semana, funcionou; segunda, faltou bobina; terceira, faltou energia. A I troca essa ordem. A II e a III repetem informações do quarto e do quinto parágrafos.",
+   "comentarios": [
+    "Na segunda semana faltou bobina. A falta de energia foi na terceira, o que torna falsa a I.",
+    "A II é verdadeira, mas a I troca a causa: na segunda semana, o que faltou foi a bobina.",
+    "A III é verdadeira, mas a I mistura os problemas da segunda e da terceira semana.",
+    "A II está no quarto parágrafo, e a III, no último: \"hoje as duas ordens convivem\".",
+    "A I não pode entrar, porque troca a falta de bobina pela falta de energia."
+   ],
+   "dica": "Confira cada dado no texto, prestando atenção à ordem em que os fatos são contados.",
+   "fonte": "Interpretação: informação explícita",
+   "trecho": "Na segunda, faltou bobina; na terceira, faltou energia",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ]
+  },
+  {
+   "numero": 6,
+   "materia": "Português",
+   "assunto": "pt4",
+   "texto": "t1",
+   "enunciado": "Em \"Quando alguém tenta passar à frente, Seu Valdemar não discute\", a palavra \"Quando\" pode ser trocada, sem mudar o sentido, por:",
+   "alternativas": [
+    "Sempre que.",
+    "Ainda que.",
+    "Para que.",
+    "Desde que.",
+    "Assim como."
+   ],
+   "gabarito": "A",
+   "comentario": "\"Quando\", com verbos no presente que contam um hábito, equivale a \"sempre que\" ou \"toda vez que\". As erradas trazem outras relações: concessão, finalidade, início de período e comparação.",
+   "comentarios": [
+    "A frase conta um fato que se repete. \"Sempre que\" mantém a ideia de tempo e de repetição.",
+    "\"Ainda que\" indica concessão, um obstáculo que não impede o fato. Além disso, pediria outro modo verbal.",
+    "\"Para que\" indica finalidade. Ele não deixa de discutir com o objetivo de alguém furar a fila.",
+    "Com o verbo nessa forma, indicaria o começo de um período, e não cada vez que o fato acontece.",
+    "\"Assim como\" indica comparação. O trecho não compara duas ações."
+   ],
+   "dica": "Veja que relação a palavra cria entre as duas ações e procure o conector equivalente.",
+   "fonte": "Conectores: tempo com ideia de repetição",
+   "trecho": "Quando alguém tenta passar à frente",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Quando com hábito é sempre que. Ainda que é concessão. Para que é finalidade."
+  },
+  {
+   "numero": 7,
+   "materia": "Português",
+   "assunto": "pt1",
+   "enunciado": "Assinale a opção que completa a frase: \"O alarme ______ na cozinha do quartel. O cozinheiro, que guardava o arroz na ______, pediu ______ do resto do turno.\"",
+   "alternativas": [
+    "suou / despensa / dispensa",
+    "soou / dispensa / despensa",
+    "suou / dispensa / despensa",
+    "soou / dispensa / dispensa",
+    "soou / despensa / dispensa"
+   ],
+   "gabarito": "E",
+   "comentario": "São parônimos: soar (som) e suar (suor), despensa (lugar) e dispensa (liberação). A banca põe as formas certas em posições trocadas para confundir quem lê depressa.",
+   "comentarios": [
+    "Suar é transpirar. Alarme emite som, então a forma é \"soou\", de soar.",
+    "As duas últimas estão trocadas: o lugar dos mantimentos é a despensa, e a liberação é a dispensa.",
+    "As três lacunas falham: suar é transpirar, e os lugares de despensa e dispensa foram trocados.",
+    "O cômodo em que se guarda comida é a despensa, com \"e\". Dispensa é licença.",
+    "Soar é produzir som, despensa é onde se guardam alimentos, e dispensa é a licença para sair."
+   ],
+   "dica": "Uma lacuna pede som, outra pede lugar e outra pede licença. Ligue cada ideia à grafia.",
+   "fonte": "Parônimos: soar e suar, despensa e dispensa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Despensa, com e, guarda comida. Dispensa é liberação. Suar dá suor."
+  },
+  {
+   "numero": 8,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"Convém que os guardas ______ cedo, porque a ______ é longa. Quem ______ bagagem deve ir no carro de ______.\"",
+   "alternativas": [
+    "viagem / viagem / traz / trás",
+    "viajem / viajem / trás / traz",
+    "viajem / viagem / traz / trás",
+    "viagem / viajem / traz / trás",
+    "viajem / viagem / trás / traz"
+   ],
+   "gabarito": "C",
+   "comentario": "\"Viajem\" é forma do verbo viajar e guarda o j. \"Viagem\" é o substantivo, com g. \"Traz\" vem de trazer e termina em z. \"Trás\" indica lugar e leva s e acento.",
+   "comentarios": [
+    "A primeira lacuna pede o verbo viajar, no subjuntivo: \"que eles viajem\", com j.",
+    "O substantivo é \"viagem\", com g, e as duas últimas lacunas estão trocadas.",
+    "Viajem é verbo, viagem é substantivo, traz vem de trazer, e trás indica posição.",
+    "O verbo e o substantivo trocaram de lugar. Verbo com j, substantivo com g.",
+    "As duas primeiras estão certas, mas quem leva bagagem \"traz\", de trazer, e o carro é o \"de trás\"."
+   ],
+   "dica": "Descubra, em cada lacuna, se cabe um verbo, um nome ou uma palavra de lugar.",
+   "fonte": "Ortografia: viajem e viagem, traz e trás",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Eles viajem, com j de viajar. A viagem, com g. Traz é verbo; trás é lugar."
+  },
+  {
+   "numero": 9,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Assinale o grupo em que todos os verbos estão grafados corretamente.",
+   "alternativas": [
+    "analizar, paralisar, fiscalizar",
+    "analisar, paralizar, organizar",
+    "pesquizar, avisar, sinalizar",
+    "pesquisar, improvisar, sinalizar",
+    "improvizar, avisar, organizar"
+   ],
+   "gabarito": "D",
+   "comentario": "Se a palavra de origem tem s na última sílaba do radical, o verbo mantém o s: pesquisa, pesquisar. Se não tem, usa-se o sufixo -izar: sinal, sinalizar; órgão, organizar.",
+   "comentarios": [
+    "\"Analisar\" vem de análise, que já tem s. O verbo conserva essa letra.",
+    "\"Paralisar\" vem de paralisia, com s. As outras duas estão certas.",
+    "\"Pesquisar\" vem de pesquisa, com s. O z no lugar do s é o erro do grupo.",
+    "Pesquisa e improviso já têm s, e os verbos o mantêm. Sinal não tem s no fim, e o verbo leva -izar.",
+    "\"Improvisar\" vem de improviso, com s. Avisar e organizar estão corretos."
+   ],
+   "dica": "Volte à palavra que deu origem a cada verbo e veja se ela já traz a letra s.",
+   "fonte": "Ortografia: verbos em -isar e -izar",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Análise, aviso, pesquisa e improviso já têm s: o verbo também. Sinal e fiscal não têm: -izar."
+  },
+  {
+   "numero": 10,
+   "materia": "Português",
+   "assunto": "pt2",
+   "enunciado": "Assinale a frase em que o acento grave foi empregado corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "As inscrições serão feitas à partir de segunda.",
+    "A patrulha saiu às pressas e parou à beira do açude.",
+    "O instrutor explicou a regra à cada aluno novo.",
+    "Os guardas percorreram a trilha à cavalo.",
+    "O chefe entregou o rádio à ela no portão."
+   ],
+   "gabarito": "B",
+   "comentario": "Há crase em locuções formadas por palavra feminina, como \"às pressas\" e \"à beira de\". Não há antes de verbo, de palavra masculina, de \"cada\" nem de pronome pessoal, porque essas palavras não aceitam o artigo \"a\".",
+   "comentarios": [
+    "\"Partir\" é verbo, e não há artigo antes dele: \"a partir de\" não leva acento.",
+    "\"Às pressas\" e \"à beira de\" são locuções com palavra feminina, e as duas levam acento grave.",
+    "Antes de \"cada\" não há artigo. Sem artigo, fica só a preposição: \"a cada aluno\".",
+    "\"Cavalo\" é palavra masculina, e a locução \"a cavalo\" não leva acento.",
+    "Antes do pronome pessoal \"ela\" não há artigo: \"entregou o rádio a ela\"."
+   ],
+   "dica": "Teste, em cada frase, se a palavra depois do \"a\" aceita o artigo feminino.",
+   "fonte": "Crase: locuções femininas e casos proibidos",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Sem artigo, sem crase: verbo, palavra masculina, cada, ela."
+  },
+  {
+   "numero": 11,
+   "materia": "Português",
+   "assunto": "pt2",
+   "texto": "t1",
+   "enunciado": "Em \"mas todos sabem: quem manda ali é Seu Valdemar\", os dois-pontos servem para:",
+   "alternativas": [
+    "indicar que a fala de outra pessoa começou.",
+    "separar o sujeito do verbo da oração.",
+    "abrir uma lista de tarefas do personagem.",
+    "mostrar que o pensamento ficou incompleto.",
+    "apresentar o conteúdo daquilo que todos sabem."
+   ],
+   "gabarito": "E",
+   "comentario": "Os dois-pontos anunciam o que esclarece ou completa o que foi dito. No trecho, revelam o que todos sabem. A banca troca esse uso por outros do mesmo sinal, como abrir citação ou enumeração.",
+   "comentarios": [
+    "Quem fala é o próprio narrador. Não há mudança de voz nem citação nesse ponto.",
+    "O sujeito \"todos\" vem antes de \"sabem\", sem pontuação entre eles. Dois-pontos não têm essa função.",
+    "Depois do sinal vem uma afirmação só, e não uma enumeração de tarefas.",
+    "O sinal que marca ideia interrompida são as reticências. Aqui, a ideia se completa.",
+    "O verbo \"sabem\" deixa a informação em suspenso, e o trecho depois do sinal a revela."
+   ],
+   "dica": "Observe o que vem antes e o que vem depois do sinal e a relação entre as duas partes.",
+   "fonte": "Pontuação: dois-pontos antes de esclarecimento",
+   "trecho": "mas todos sabem: quem manda ali é Seu Valdemar",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 12,
+   "materia": "Português",
+   "assunto": "pt3",
+   "enunciado": "Assinale a frase correta quanto à concordância verbal, segundo a norma-padrão.",
+   "alternativas": [
+    "Bastam dois guardas para fechar a rua durante a feira.",
+    "Ainda existe muitas ruas sem placa no bairro novo.",
+    "Foi entregue ontem os coletes da equipe da noite.",
+    "Aconteceu dois acidentes na mesma curva da estrada.",
+    "A maior parte das câmeras da praça foram trocada."
+   ],
+   "gabarito": "A",
+   "comentario": "Quando o sujeito vem depois do verbo, é fácil deixar o verbo no singular por engano. Pergunte quem basta, quem existe, quem foi entregue, quem aconteceu: a resposta manda no verbo.",
+   "comentarios": [
+    "O sujeito é \"dois guardas\", no plural, e vem depois do verbo. Por isso, \"bastam\".",
+    "O verbo existir concorda com o sujeito: \"existem muitas ruas\". Só haver fica no singular nesse sentido.",
+    "O sujeito é \"os coletes\". A forma correta é \"Foram entregues ontem os coletes\".",
+    "Quem aconteceu foram \"dois acidentes\". O verbo vai ao plural: \"Aconteceram\".",
+    "O particípio não concorda com nada: seria \"foi trocada\" ou \"foram trocadas\"."
+   ],
+   "dica": "Em várias frases, o sujeito está depois do verbo. Encontre-o antes de julgar a concordância.",
+   "fonte": "Concordância verbal: sujeito posposto e expressão partitiva",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Sujeito depois do verbo continua mandando: bastam dois, existem ruas, ocorreram casos."
+  },
+  {
+   "numero": 13,
+   "materia": "Português",
+   "assunto": "pt3",
+   "enunciado": "Assinale a frase correta quanto à regência nominal, segundo a norma-padrão.",
+   "alternativas": [
+    "O depósito novo está situado à Rua do Sol.",
+    "A candidata está apta de assumir o posto.",
+    "O morador ficou alheio do debate sobre a obra.",
+    "A testemunha, residente na Rua das Acácias, chegou cedo.",
+    "A regra é passível a mudança pela Câmara."
+   ],
+   "gabarito": "D",
+   "comentario": "Residente, situado, morador e domiciliado pedem \"em\". O costume de escrever \"à Rua\" em documentos é a isca. As outras frases trocam a preposição de apto, alheio e passível.",
+   "comentarios": [
+    "\"Situado\" pede a preposição \"em\": \"situado na Rua do Sol\".",
+    "\"Apto\" pede \"a\" ou \"para\": \"apta a assumir o posto\".",
+    "\"Alheio\" pede a preposição \"a\": \"alheio ao debate\".",
+    "\"Residente\" pede a preposição \"em\", que se junta ao artigo: \"na Rua das Acácias\".",
+    "\"Passível\" pede a preposição \"de\": \"passível de mudança\"."
+   ],
+   "dica": "Para cada adjetivo, lembre a preposição que ele pede.",
+   "fonte": "Regência nominal: residente, situado, apto, alheio, passível",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Quem reside, reside em: residente na Rua, situado na Avenida."
+  },
+  {
+   "numero": 14,
+   "materia": "Português",
+   "assunto": "pt4",
+   "enunciado": "Assinale a opção que passa para a forma negativa o aviso \"Entra pela porta lateral\", mantendo o tratamento por \"tu\", segundo a norma-padrão.",
+   "alternativas": [
+    "Não entre pela porta lateral.",
+    "Não entres pela porta lateral.",
+    "Não entra pela porta lateral.",
+    "Não entras pela porta lateral.",
+    "Não entrai pela porta lateral."
+   ],
+   "gabarito": "B",
+   "comentario": "No afirmativo, \"tu\" usa \"entra\", tirado do presente do indicativo sem o s. No negativo, todas as pessoas usam o presente do subjuntivo: não entres tu, não entre você. A isca é a forma da fala, \"não entra\".",
+   "comentarios": [
+    "\"Entre\" é a forma para \"você\". O aviso original usa \"entra\", que é de \"tu\".",
+    "O imperativo negativo de \"tu\" vem do presente do subjuntivo: que tu entres, não entres.",
+    "É forma comum na fala, mas a norma-padrão não repete no negativo a forma \"entra\".",
+    "\"Entras\" é do presente do indicativo. Ele informa um fato, e não dá uma ordem.",
+    "\"Entrai\" é o imperativo afirmativo de \"vós\", e não serve para a negativa de \"tu\"."
+   ],
+   "dica": "Lembre de que tempo verbal sai o imperativo negativo.",
+   "fonte": "Imperativo afirmativo e negativo",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Tu: entra, não entres. Você: entre, não entre."
+  },
+  {
+   "numero": 15,
+   "materia": "Português",
+   "assunto": "pt5",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O temporal foi tão forte que alagou ______ cidade, do centro aos bairros. ______ morador, sem exceção, pode pedir a vistoria.\"",
+   "alternativas": [
+    "toda / Todo o",
+    "toda / Todo",
+    "toda a / Todo",
+    "toda a / Todo o",
+    "todo a / Todo"
+   ],
+   "gabarito": "C",
+   "comentario": "No singular, \"todo\" com artigo quer dizer inteiro: toda a cidade. Sem artigo, quer dizer qualquer: todo morador. As pistas da frase são \"do centro aos bairros\" e \"sem exceção\".",
+   "comentarios": [
+    "As duas estão trocadas: \"a cidade inteira\" pede artigo, e \"qualquer morador\" dispensa.",
+    "\"Toda cidade\" quer dizer \"qualquer cidade\". A frase fala de uma só, por inteiro, e pede o artigo.",
+    "\"Toda a cidade\" é a cidade inteira, e \"todo morador\" é qualquer morador.",
+    "\"Todo o morador\" seria o morador por inteiro. A ideia é \"qualquer morador\", sem artigo.",
+    "\"Todo\" precisa concordar com \"cidade\", que é feminino: \"toda a cidade\"."
+   ],
+   "dica": "Troque cada lacuna por \"inteira\" ou por \"qualquer\" e veja qual das duas faz sentido.",
+   "fonte": "Pronome indefinido todo, com e sem artigo",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Toda a cidade: a cidade inteira. Toda cidade: qualquer cidade."
+  },
+  {
+   "numero": 16,
+   "materia": "Itaitinga",
+   "assunto": "it1",
+   "enunciado": "Um calendário escolar de Itaitinga marcou uma data religiosa em 19 de março e outra em 13 de junho, dia em que terminam os festejos da cidade. As datas homenageiam, respectivamente:",
+   "alternativas": [
+    "Santo Antônio, padroeiro do Estado, e São José, padroeiro da cidade.",
+    "São José, padroeiro do Estado, e Santo Antônio, padroeiro da cidade.",
+    "São José, padroeiro da cidade, e São João, padroeiro do Estado.",
+    "São José, padroeiro da cidade, e Santo Antônio, padroeiro do Estado.",
+    "São Pedro, padroeiro do Estado, e Santo Antônio, padroeiro da cidade."
+   ],
+   "gabarito": "B",
+   "comentario": "São José é o padroeiro do Ceará, em 19 de março. Santo Antônio é o padroeiro de Itaitinga, e os festejos vão de 1º a 13 de junho. A banca pode trocar os santos ou os títulos.",
+   "comentarios": [
+    "Os santos trocaram de lugar. Em março é São José, do Estado, e em junho, Santo Antônio, da cidade.",
+    "Março é de São José, padroeiro do Ceará. Os festejos locais vão de 1º a 13 de junho, com Santo Antônio.",
+    "São José é o padroeiro do Estado. A festa que termina em 13 de junho é de Santo Antônio.",
+    "Os santos estão na ordem certa, mas os títulos foram trocados entre a cidade e o Estado.",
+    "A segunda parte está certa. Em 19 de março, porém, a data é de São José."
+   ],
+   "dica": "Confira dois pares: a data com o santo e o santo com o lugar de que ele é padroeiro.",
+   "fonte": "Prefeitura de Itaitinga, datas e festejos",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Março, São José, Estado. Junho, Santo Antônio, Itaitinga."
+  },
+  {
+   "numero": 17,
+   "materia": "Itaitinga",
+   "assunto": "it1",
+   "enunciado": "A Lei Municipal nº 678/2021 reconheceu bens culturais de Itaitinga. Entre eles, foi declarado patrimônio imaterial:",
+   "alternativas": [
+    "a Marcha para Jesus.",
+    "o Mercado Central.",
+    "a Caminhada de São José.",
+    "a tapioca de mandioca.",
+    "a Biblioteca Municipal."
+   ],
+   "gabarito": "D",
+   "comentario": "A Lei 678/2021 reconheceu a Biblioteca, o Mercado Central e a tapioca de mandioca. Só a tapioca entrou como patrimônio imaterial, porque é um saber, e não um prédio. As festas religiosas vieram em leis de 2024.",
+   "comentarios": [
+    "A Marcha também é patrimônio imaterial, mas por outra lei, a de nº 923, de 2024.",
+    "O Mercado está na Lei 678, mas como patrimônio cultural. É um prédio, e não um saber ou costume.",
+    "A Caminhada foi reconhecida pela Lei nº 924, de 2024, e não pela lei de 2021.",
+    "A lei de 2021 reconheceu a tapioca como patrimônio imaterial, ao lado da Biblioteca e do Mercado Central.",
+    "A Biblioteca está na Lei 678, mas como patrimônio cultural, e não como bem imaterial."
+   ],
+   "dica": "São dois pontos para conferir: o tipo de bem e a lei que o reconheceu.",
+   "fonte": "Lei Municipal 678/2021, ementa",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "2021: biblioteca, mercado e tapioca. 2024: marcha, caminhada e trezenas."
+  },
+  {
+   "numero": 18,
+   "materia": "Itaitinga",
+   "assunto": "it2",
+   "enunciado": "Na sessão solene de 1º de janeiro, que abre a legislatura da Câmara de Itaitinga, os eleitos vão tomar posse. Segundo a Lei Orgânica, preside essa sessão:",
+   "alternativas": [
+    "o Prefeito eleito ou, na falta dele, o Vice-Prefeito.",
+    "o Juiz Eleitoral ou, na falta dele, o promotor.",
+    "o vereador mais idoso ou, na falta dele, o mais votado.",
+    "o Presidente da legislatura anterior ou, na falta dele, o Vice.",
+    "o vereador mais votado ou, na falta dele, o mais idoso presente."
+   ],
+   "gabarito": "E",
+   "comentario": "A sessão solene acontece com qualquer número de presentes. Preside o vereador mais votado e, sem ele, o mais idoso dos presentes. A banca pode inverter os dois critérios ou chamar uma autoridade de fora da Câmara.",
+   "comentarios": [
+    "O Executivo não preside sessão da Câmara. Quem conduz a abertura é um vereador.",
+    "A Justiça Eleitoral entrega os diplomas antes. A sessão de posse é da própria Câmara.",
+    "Os critérios estão invertidos. O primeiro é o número de votos, e a idade vem depois.",
+    "A legislatura anterior terminou. A Lei Orgânica escolhe entre os eleitos para a nova.",
+    "É a ordem do art. 19: primeiro os votos, depois a idade, entre os vereadores presentes."
+   ],
+   "dica": "Lembre que a Mesa da nova legislatura ainda não foi eleita nesse momento.",
+   "fonte": "LOM, art. 19",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Posse dos vereadores: preside o mais votado; na falta, o mais idoso."
+  },
+  {
+   "numero": 19,
+   "materia": "Itaitinga",
+   "assunto": "it3",
+   "enunciado": "O Prefeito de Itaitinga deixou passar o prazo e não enviou à Câmara a proposta de orçamento para o ano seguinte. Segundo a Lei Orgânica do Município:",
+   "alternativas": [
+    "a Câmara prorroga o orçamento em vigor e corrige os valores.",
+    "o Prefeito promulga a proposta depois, na forma original.",
+    "o Tribunal de Justiça elabora a proposta de orçamento.",
+    "o Município fica sem orçamento até a proposta chegar.",
+    "a Câmara prorroga o orçamento em vigor, sem corrigir valores."
+   ],
+   "gabarito": "A",
+   "comentario": "Se o Prefeito falha, a Câmara age: continua o orçamento em vigor, com valores corrigidos. Se a Câmara falha e não devolve a proposta, o Executivo a promulga na forma original. A banca troca um caso pelo outro.",
+   "comentarios": [
+    "É a solução do art. 164: vale o orçamento do ano, prorrogado e atualizado, depois de ouvida a Comissão de Finanças.",
+    "Essa é a saída para a falha da Câmara, quando ela não devolve a proposta, no art. 165.",
+    "O Judiciário não faz o orçamento da cidade. A solução fica entre os Poderes do Município.",
+    "A Lei Orgânica evita esse vazio e manda manter o orçamento em vigor.",
+    "A prorrogação está certa, mas o texto também manda atualizar os valores."
+   ],
+   "dica": "A Lei Orgânica trata de duas omissões no orçamento. Veja de qual delas o caso fala.",
+   "fonte": "LOM, art. 164",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "orgao",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Falhou o Prefeito: orçamento velho corrigido. Falhou a Câmara: proposta nova promulgada."
+  },
+  {
+   "numero": 20,
+   "materia": "Itaitinga",
+   "assunto": "it9",
+   "enunciado": "Sem punições anteriores, um guarda municipal de Itaitinga cometeu a sua primeira infração disciplinar grave. Pelo Regimento Disciplinar Interno (Lei Municipal nº 1.005/2025), a suspensão será de:",
+   "alternativas": [
+    "1 dia.",
+    "3 dias.",
+    "5 dias.",
+    "30 dias.",
+    "90 dias."
+   ],
+   "gabarito": "C",
+   "comentario": "O Regimento gradua a suspensão. Na primeira infração média, é de um dia; na primeira grave, de cinco dias. O teto é de 90 dias. A isca é marcar o teto só porque a infração é grave.",
+   "comentarios": [
+    "Um dia é a suspensão da primeira infração média. A do caso é grave.",
+    "O Regimento não usa esse número para a primeira infração grave.",
+    "O art. 17 fixa cinco dias para a primeira infração grave e um dia para a primeira média.",
+    "O número é maior do que o previsto para a primeira vez. A lei começa com uma suspensão curta.",
+    "Noventa dias é o limite máximo de suspensão, e não o que se aplica logo na primeira grave."
+   ],
+   "dica": "Três números convivem no artigo: o da primeira média, o da primeira grave e o teto.",
+   "fonte": "Lei Municipal 1.005/2025, art. 17",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "macete": "Primeira média: 1 dia. Primeira grave: 5 dias. Teto: 90 dias."
+  },
+  {
+   "numero": 21,
+   "materia": "Lógica",
+   "assunto": "lo1",
+   "enunciado": "A negação da proposição \"Nenhum guarda faltou e algum rádio quebrou\" é:",
+   "alternativas": [
+    "Algum guarda faltou e nenhum rádio quebrou.",
+    "Algum guarda faltou ou nenhum rádio quebrou.",
+    "Todos os guardas faltaram ou nenhum rádio quebrou.",
+    "Todos os guardas faltaram e todos os rádios quebraram.",
+    "Nenhum guarda faltou ou nenhum rádio quebrou."
+   ],
+   "gabarito": "B",
+   "comentario": "Para negar uma frase com \"e\", nega-se cada parte e troca-se o conectivo por \"ou\". \"Nenhum guarda faltou\" vira \"algum guarda faltou\", e \"algum rádio quebrou\" vira \"nenhum rádio quebrou\".",
+   "comentarios": [
+    "As duas partes foram negadas, mas o conectivo ficou \"e\". Na negação, ele passa a \"ou\".",
+    "Nega-se cada parte e troca-se \"e\" por \"ou\": nenhum vira algum, e algum vira nenhum.",
+    "A negação de \"nenhum faltou\" é \"algum faltou\". Basta um guarda, e não todos.",
+    "Trocar por \"todos\" não nega nenhuma das partes, e o conectivo também não mudou.",
+    "A primeira parte foi repetida sem ser negada. Só a segunda parte e o conectivo mudaram."
+   ],
+   "dica": "Lembre como se nega uma frase com \"e\" e como se negam \"nenhum\" e \"algum\".",
+   "fonte": "~(p ∧ q) equivale a ~p ∨ ~q; negação de nenhum é algum",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Negou o \"e\", vira \"ou\". Nenhum e algum se negam; todos fica fora."
+  },
+  {
+   "numero": 22,
+   "materia": "Lógica",
+   "assunto": "lo2",
+   "enunciado": "Três caixas numeradas guardam apitos, lanternas e baterias, um tipo em cada caixa. As etiquetas dizem:\n\nCaixa 1: \"Aqui há lanternas\".\nCaixa 2: \"Aqui há baterias\".\nCaixa 3: \"Aqui não há apitos\".\n\nSabendo que as três etiquetas são falsas, as caixas 1, 2 e 3 guardam, nessa ordem:",
+   "alternativas": [
+    "lanternas, apitos e baterias.",
+    "apitos, lanternas e baterias.",
+    "baterias, apitos e lanternas.",
+    "lanternas, baterias e apitos.",
+    "baterias, lanternas e apitos."
+   ],
+   "gabarito": "E",
+   "comentario": "A etiqueta falsa mais útil é a terceira: se é mentira que não há apitos, então há. A caixa 1 não tem lanternas nem apitos, logo tem baterias. A caixa 2 fica com as lanternas, e a etiqueta dela também é falsa.",
+   "comentarios": [
+    "A etiqueta da caixa 1 seria verdadeira, e o enunciado garante que as três são falsas.",
+    "Se a etiqueta da caixa 3 é falsa, ali há apitos. Eles não podem estar na caixa 1.",
+    "A caixa 3 teria lanternas, e a etiqueta \"não há apitos\" seria verdadeira.",
+    "As etiquetas das caixas 1 e 2 seriam verdadeiras, o contrário do que se afirma.",
+    "A caixa 3 tem apitos. A caixa 1 não tem lanternas, então tem baterias. Sobram lanternas para a caixa 2."
+   ],
+   "dica": "Comece pela etiqueta que tem a palavra \"não\". Sendo falsa, o que ela afirma?",
+   "fonte": "Teste das 6 distribuições possíveis: só uma torna falsas as três etiquetas",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Negação falsa vira afirmação: comece por ela."
+  },
+  {
+   "numero": 23,
+   "materia": "Lógica",
+   "assunto": "lo3",
+   "enunciado": "Uma conta de R$ 1.200,00 foi paga com 8 meses de atraso. O contrato prevê juros simples de 1,5% ao mês sobre o valor da conta. O total pago foi de:",
+   "alternativas": [
+    "R$ 1.218,00.",
+    "R$ 1.296,00.",
+    "R$ 1.320,00.",
+    "R$ 1.344,00.",
+    "R$ 1.380,00."
+   ],
+   "gabarito": "D",
+   "comentario": "Nos juros simples, a taxa incide sempre sobre o valor inicial. Um mês gera R$ 18,00, e oito meses geram R$ 144,00. O total é 1.200 + 144 = R$ 1.344,00.",
+   "comentarios": [
+    "São os juros de um mês só, R$ 18,00. O atraso foi de oito meses.",
+    "Corresponde a 8% de juros, como se a taxa fosse de 1% ao mês.",
+    "Corresponde a 10% de juros. Com 1,5% ao mês em oito meses, a taxa total é de 12%.",
+    "São 8 × 1,5% = 12% de juros, ou R$ 144,00. Somados aos R$ 1.200,00, dão R$ 1.344,00.",
+    "Corresponde a 15% de juros, como se o atraso fosse de dez meses."
+   ],
+   "dica": "Nos juros simples, o valor dos juros é o mesmo em cada mês. Calcule um mês e siga daí.",
+   "fonte": "1.200 × 0,015 × 8 = 144; 1.200 + 144 = 1.344",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Juros simples: capital vezes taxa vezes tempo. Depois, some o capital."
+  },
+  {
+   "numero": 24,
+   "materia": "Lógica",
+   "assunto": "lo4",
+   "enunciado": "Uma equipe tem R$ 200,00 para mandar bordar coletes. A oficina cobra uma taxa fixa de R$ 35,00 mais R$ 12,00 por colete. O maior número de coletes que ela pode mandar bordar é:",
+   "alternativas": [
+    "11.",
+    "12.",
+    "13.",
+    "14.",
+    "16."
+   ],
+   "gabarito": "C",
+   "comentario": "A conta é 35 + 12n ≤ 200, o que dá 12n ≤ 165 e n ≤ 13,75. Como o número de coletes é inteiro, o maior valor é 13. Arredondar para 14 estoura o limite.",
+   "comentarios": [
+    "Com 11, o custo é 35 + 132 = 167 reais. Ainda sobra dinheiro para mais coletes.",
+    "Com 12, o custo é 35 + 144 = 179 reais. Sobram R$ 21,00, e cabe mais um.",
+    "O custo é 35 + 156 = 191 reais. Com mais um colete, passaria para R$ 203,00.",
+    "O custo seria 35 + 168 = 203 reais, acima dos R$ 200,00 disponíveis.",
+    "É o resultado de 200 ÷ 12 sem descontar a taxa fixa de R$ 35,00."
+   ],
+   "dica": "Separe primeiro a taxa que não depende da quantidade. O que sobra paga os coletes.",
+   "fonte": "(200 - 35) ÷ 12 = 13,75; maior inteiro: 13",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Orçamento com limite: tire a taxa fixa, divida e arredonde para baixo."
+  },
+  {
+   "numero": 25,
+   "materia": "Lógica",
+   "assunto": "lo5",
+   "enunciado": "Entre 5 guardas, 3 serão sorteados para um plantão. Ana e Bia estão no grupo. A probabilidade de as duas serem sorteadas é:",
+   "alternativas": [
+    "3/10.",
+    "1/5.",
+    "2/5.",
+    "3/5.",
+    "9/25."
+   ],
+   "gabarito": "A",
+   "comentario": "O total de trios é C(5, 3) = 10. Os trios que têm Ana e Bia se completam com um dos outros três guardas, ou seja, 3 trios. A probabilidade é 3/10. Outro caminho: 3/5 × 2/4 = 3/10.",
+   "comentarios": [
+    "Há C(5, 3) = 10 trios. Com Ana e Bia, falta uma vaga para os outros 3 guardas: 3 trios.",
+    "Seria 2/10. Com Ana e Bia já escolhidas, há três nomes possíveis para a última vaga, e não dois.",
+    "Seria 4/10. São 3, e não 4, os trios que trazem Ana e Bia juntas.",
+    "É a chance de uma pessoa determinada ser sorteada. A pergunta pede as duas no mesmo trio.",
+    "É 3/5 × 3/5, como se os sorteios fossem independentes. Depois de sair a primeira, as vagas diminuem."
+   ],
+   "dica": "Conte todos os trios. Depois, imagine as duas já escolhidas e veja quem pode ocupar a vaga que resta.",
+   "fonte": "C(3, 1) ÷ C(5, 3) = 3/10",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 26,
+   "materia": "Informática",
+   "assunto": "in2",
+   "enunciado": "No terminal do Ubuntu, a pasta antigos contém três arquivos. Uma servidora digitou rmdir antigos e pressionou Enter. O resultado é que:",
+   "alternativas": [
+    "a pasta e os três arquivos foram apagados.",
+    "os três arquivos foram apagados, e a pasta ficou vazia.",
+    "a pasta foi enviada para a Lixeira.",
+    "a pasta não foi removida, porque não está vazia.",
+    "a pasta mudou de nome para rmdir."
+   ],
+   "gabarito": "D",
+   "comentario": "O nome vem de \"remove directory\", ou remover pasta. Por segurança, ele só remove pasta vazia. Para apagar a pasta com tudo o que há dentro, o comando é rm com a opção -r. A banca troca os dois.",
+   "comentarios": [
+    "Esse seria o efeito de rm -r antigos. O comando rmdir não apaga pasta com conteúdo.",
+    "O comando não esvazia a pasta. Ele tenta remover a pasta, e só consegue se ela já estiver vazia.",
+    "Comandos de remoção no terminal não usam a Lixeira da área de trabalho.",
+    "O tutorial do Ubuntu avisa que o rmdir só remove pastas vazias. Com três arquivos, a pasta permanece.",
+    "Para mudar o nome, o comando é mv. O rmdir serve para remover pastas vazias."
+   ],
+   "dica": "Existem dois comandos que removem pastas no terminal. Lembre em que eles diferem.",
+   "fonte": "Ubuntu, The Linux command line for beginners",
+   "trecho": "rmdir will only delete empty folders",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "rmdir: só pasta vazia. rm -r: pasta com tudo dentro."
+  },
+  {
+   "numero": 27,
+   "materia": "Informática",
+   "assunto": "in3",
+   "enunciado": "Durante uma palestra no PowerPoint, o agente quer ver no notebook o slide atual, o próximo slide e as suas anotações, enquanto o público vê só o slide no projetor. O recurso próprio para isso é:",
+   "alternativas": [
+    "a Classificação de Slides.",
+    "o Modo de Exibição do Apresentador.",
+    "o Slide Mestre.",
+    "o Modo de Exibição de Estrutura de Tópicos.",
+    "a impressão em Folhetos."
+   ],
+   "gabarito": "B",
+   "comentario": "O Modo de Exibição do Apresentador mostra na tela do palestrante o slide atual, o próximo e as anotações. A opção fica na guia Apresentação de Slides. As outras servem para editar, padronizar ou imprimir.",
+   "comentarios": [
+    "Mostra miniaturas para reorganizar a apresentação durante a edição. Não exibe anotações ao palestrante.",
+    "Ele mostra ao palestrante o slide atual, o próximo e as anotações, sem que o público os veja.",
+    "Define o modelo de todos os slides, como fontes e logotipo. Não muda o que o palestrante vê.",
+    "Exibe o texto dos slides em forma de lista, para edição. Não serve de apoio durante a palestra.",
+    "Coloca vários slides em cada folha de papel. O agente quer apoio na tela."
+   ],
+   "dica": "Lembre em que momento e para quem serve cada um desses recursos.",
+   "fonte": "Microsoft, Modo de Exibição do Apresentador no PowerPoint",
+   "trecho": "mostra o slide atual, o próximo slide e as anotações do orador",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ]
+  },
+  {
+   "numero": 28,
+   "materia": "Informática",
+   "assunto": "in4",
+   "enunciado": "Em uma planilha do Excel, uma coluna traz o prazo, em dias, de 300 processos. O chefe quer que as células com valor menor que 5 fiquem vermelhas sozinhas, inclusive quando o número mudar. O recurso é:",
+   "alternativas": [
+    "o Filtro.",
+    "a Validação de Dados.",
+    "o Pincel de Formatação.",
+    "a Classificação crescente.",
+    "a Formatação Condicional."
+   ],
+   "gabarito": "E",
+   "comentario": "A formatação condicional fica na guia Página Inicial, grupo Estilos. Cria-se a regra \"é menor do que 5\" e escolhe-se a cor. O Excel reavalia a célula a cada mudança de valor, o que a pintura manual não faz.",
+   "comentarios": [
+    "O filtro esconde as linhas que não atendem ao critério. Ele não pinta as células nem acompanha mudanças de cor.",
+    "A validação controla o que pode ser digitado na célula. Ela não muda a cor conforme o valor.",
+    "O pincel copia a formatação uma vez. Se o valor mudar depois, a cor continua igual.",
+    "Classificar muda a ordem das linhas. A cor das células não depende disso.",
+    "Ela aplica a cor segundo uma regra, e a aparência muda quando o valor passa a atender à regra."
+   ],
+   "dica": "Lembre o que cada recurso muda na planilha: as linhas, a digitação ou a aparência.",
+   "fonte": "Microsoft, formatação condicional no Excel",
+   "trecho": "A formatação condicional poderá ajudar a tornar os padrões e tendências nos seus dados mais visíveis",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ]
+  },
+  {
+   "numero": 29,
+   "materia": "Informática",
+   "assunto": "in5",
+   "enunciado": "No Gmail, uma chefe enviou um documento em modo confidencial. Sobre esse modo, é correto afirmar que o destinatário:",
+   "alternativas": [
+    "não pode encaminhar a mensagem, mas pode fotografar a tela.",
+    "não pode encaminhar a mensagem nem fotografar a tela.",
+    "pode encaminhar a mensagem, mas não pode responder.",
+    "pode imprimir a mensagem, desde que não a encaminhe.",
+    "tem acesso garantido, porque a data de validade é fixa."
+   ],
+   "gabarito": "A",
+   "comentario": "O modo confidencial desativa encaminhar, copiar, imprimir e baixar, e permite definir validade e revogar o acesso. Não é proteção total: o destinatário ainda pode fotografar a tela. A banca explora essa falsa sensação de segurança.",
+   "comentarios": [
+    "As opções de encaminhar, copiar, imprimir e baixar ficam desativadas. O modo não impede capturas de tela nem fotos.",
+    "A primeira parte está certa. A ajuda do Gmail avisa que fotos e capturas de tela continuam possíveis.",
+    "É o encaminhamento que fica desativado. A opção inverte a proteção oferecida pelo modo.",
+    "A impressão também fica desativada, junto com copiar, baixar e encaminhar.",
+    "A remetente define a validade e pode retirar o acesso a qualquer momento."
+   ],
+   "dica": "Lembre o que a ajuda do Gmail diz que o modo bloqueia e o que ela avisa sobre os limites dele.",
+   "fonte": "Google, Ajuda do Gmail, e-mails confidenciais",
+   "trecho": "não impede capturas de tela ou fotos das mensagens",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "lista",
+    "conceito"
+   ]
+  },
+  {
+   "numero": 30,
+   "materia": "Informática",
+   "assunto": "in6",
+   "enunciado": "Um cidadão afirma que nunca autorizou o uso dos seus dados por uma empresa. A empresa, que decide sobre o tratamento, diz que tem o consentimento dele. Pela Lei nº 13.709/2018, provar que o consentimento foi obtido de acordo com a lei cabe:",
+   "alternativas": [
+    "ao titular dos dados.",
+    "ao encarregado.",
+    "ao controlador.",
+    "ao operador.",
+    "à Autoridade Nacional de Proteção de Dados."
+   ],
+   "gabarito": "C",
+   "comentario": "Quem decide sobre o tratamento é o controlador, e a lei dá a ele o ônus de provar que o consentimento foi obtido de forma correta. O titular não precisa provar o contrário. A banca troca os agentes da LGPD.",
+   "comentarios": [
+    "O cidadão não precisa provar que deixou de autorizar. A lei põe esse peso em quem decide sobre os dados.",
+    "O encarregado faz a comunicação com os titulares e com a ANPD. A lei não lhe dá esse ônus.",
+    "O art. 8º, § 2º, diz que cabe ao controlador o ônus da prova. No caso, é a empresa.",
+    "O operador trata os dados em nome do controlador. O ônus é de quem toma as decisões.",
+    "A ANPD fiscaliza e orienta. Ela não prova o consentimento no lugar da empresa."
+   ],
+   "dica": "Lembre o papel de cada agente da LGPD e compare com o da empresa do caso.",
+   "fonte": "Lei 13.709, art. 8º, § 2º",
+   "trecho": "Cabe ao controlador o ônus da prova de que o consentimento foi obtido em conformidade com o disposto nesta Lei",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "macete": "Quem decide, prova: controlador."
+  },
+  {
+   "numero": 31,
+   "materia": "Específicos",
+   "assunto": "gu1",
+   "enunciado": "A Prefeitura quer apoio da guarda municipal para coibir a ocupação irregular das calçadas. Segundo o art. 5º da Lei nº 13.022/2014, a guarda:",
+   "alternativas": [
+    "não pode atuar, porque posturas são assunto do Estado.",
+    "deve assumir sozinha a fiscalização das posturas.",
+    "só pode atuar com ordem do comando da polícia militar.",
+    "só pode atuar se houver crime na ocupação da calçada.",
+    "integra-se aos órgãos municipais e contribui na fiscalização."
+   ],
+   "gabarito": "E",
+   "comentario": "O inciso XII prevê que a guarda se integre com os demais órgãos de poder de polícia administrativa, visando a contribuir para a normatização e a fiscalização das posturas. O verbo é contribuir, e não substituir.",
+   "comentarios": [
+    "Posturas e ordenamento urbano são assuntos do Município, e a lei traz a guarda para colaborar.",
+    "A lei fala em integrar-se aos demais órgãos, e não em substituí-los.",
+    "A guarda não se subordina à polícia militar. Nesse tema, ela age com os órgãos do Município.",
+    "A tarefa é de ordenamento urbano, no campo administrativo. Não é preciso que haja crime.",
+    "É o inciso XII: atuar com esses órgãos para contribuir com as posturas e o ordenamento urbano."
+   ],
+   "dica": "Lembre o que o inciso XII do art. 5º diz sobre as posturas municipais.",
+   "fonte": "Lei 13.022, art. 5º, XII",
+   "trecho": "integrar-se com os demais órgãos de poder de polícia administrativa",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "palavra",
+    "orgao",
+    "palavra",
+    null
+   ],
+   "macete": "Posturas municipais: a guarda se integra e contribui."
+  },
+  {
+   "numero": 32,
+   "materia": "Específicos",
+   "assunto": "gu1",
+   "enunciado": "Uma guarda municipal quer criar, com a do Município vizinho, um projeto de prevenção primária à violência. De acordo com a Lei nº 13.022/2014, essas ações podem ser desenvolvidas:",
+   "alternativas": [
+    "isoladamente ou com outros órgãos, inclusive de outros Municípios.",
+    "isoladamente, pois a guarda não atua com outros Municípios.",
+    "apenas em conjunto com a polícia militar do Estado.",
+    "apenas em conjunto com órgãos da União.",
+    "somente dentro das escolas da rede municipal."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 5º, XVI, permite desenvolver ações de prevenção primária à violência, isoladamente ou em conjunto com órgãos da própria municipalidade, de outros Municípios ou das esferas estadual e federal. As erradas fecham o que a lei abriu.",
+   "comentarios": [
+    "O inciso XVI aceita as duas formas e cita órgãos do Município, de outros Municípios, do Estado e da União.",
+    "A lei prevê o trabalho conjunto, inclusive com Municípios diferentes. O \"pois\" traz um motivo falso.",
+    "A lei não limita a parceria à polícia militar. A guarda também pode agir sozinha.",
+    "A esfera federal é uma das possibilidades, ao lado da estadual e da municipal.",
+    "A atuação nas escolas está em outro inciso. A prevenção primária não ficou presa a esse lugar."
+   ],
+   "dica": "Lembre com quem o inciso XVI do art. 5º permite que a guarda trabalhe.",
+   "fonte": "Lei 13.022, art. 5º, XVI",
+   "trecho": "em conjunto com os demais órgãos da própria municipalidade, de outros Municípios ou das esferas estadual e federal",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "palavra",
+    "palavra"
+   ]
+  },
+  {
+   "numero": 33,
+   "materia": "Específicos",
+   "assunto": "gu1",
+   "enunciado": "Um Município já tinha guarda municipal quando a Lei nº 13.022/2014 foi publicada. Segundo o art. 22, a lei:",
+   "alternativas": [
+    "não se aplicou a ela, só às guardas criadas depois.",
+    "aplicou-se a ela, com dois anos para a adaptação.",
+    "aplicou-se a ela, com cinco anos para a adaptação.",
+    "aplicou-se a ela, se a Câmara Municipal aprovasse.",
+    "extinguiu essa guarda e exigiu a criação de outra."
+   ],
+   "gabarito": "B",
+   "comentario": "A Lei 13.022 vale para todas as guardas municipais existentes na data de sua publicação, que tiveram dois anos para se adaptar. A troca comum é dizer que a lei só vale para guardas novas ou mudar o prazo.",
+   "comentarios": [
+    "O artigo diz o contrário: aplica-se a todas as guardas existentes na data da publicação.",
+    "O caput alcança as guardas já existentes e fixa o prazo de dois anos para se adaptarem.",
+    "A aplicação está certa, mas o prazo de adaptação foi menor.",
+    "A lei federal não deixou a aplicação na dependência de voto da Câmara.",
+    "Não houve extinção. A lei mandou que as guardas existentes se adaptassem."
+   ],
+   "dica": "São duas perguntas: a lei alcança as guardas antigas? E qual foi o prazo de adaptação?",
+   "fonte": "Lei 13.022, art. 22, caput",
+   "trecho": "Aplica-se esta Lei a todas as guardas municipais existentes na data de sua publicação",
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "numero",
+    "orgao",
+    "conceito"
+   ],
+   "macete": "Guardas antigas também seguem a 13.022: dois anos para adaptação."
+  },
+  {
+   "numero": 34,
+   "materia": "Específicos",
+   "assunto": "gu2",
+   "enunciado": "Segundo o § 1º do art. 144 da Constituição, a polícia federal é instituída por lei como órgão:",
+   "alternativas": [
+    "temporário, mantido pela União e estruturado em carreira.",
+    "permanente, mantido pelos Estados e estruturado em carreira.",
+    "permanente, mantido pela União e formado por cargos em comissão.",
+    "permanente, mantido pela União e estruturado em carreira.",
+    "permanente, mantido pela União e subordinado ao Exército."
+   ],
+   "gabarito": "D",
+   "comentario": "O § 1º traz três marcas da polícia federal: órgão permanente, organizado e mantido pela União e estruturado em carreira. A banca mantém duas e troca a terceira. Compare palavra por palavra.",
+   "comentarios": [
+    "O texto fala em órgão permanente. A palavra trocada muda toda a natureza da instituição.",
+    "Quem organiza e mantém a polícia federal é a União, e não os Estados.",
+    "A Constituição exige estrutura em carreira, e não cargos de livre nomeação.",
+    "São as três marcas do § 1º: permanente, organizado e mantido pela União, estruturado em carreira.",
+    "As forças auxiliares do Exército são as polícias militares e os corpos de bombeiros militares."
+   ],
+   "dica": "São três características na mesma frase. Em cada opção, procure a que destoa.",
+   "fonte": "CF, art. 144, § 1º",
+   "trecho": "instituída por lei como órgão permanente, organizado e mantido pela União e estruturado em carreira",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Polícia federal: permanente, da União, em carreira."
+  },
+  {
+   "numero": 35,
+   "materia": "Específicos",
+   "assunto": "gu3",
+   "enunciado": "Quatro homens, juntos, invadiram um terreno alheio para tomar a posse dele. Não usaram violência nem ameaça. Segundo o art. 161 do Código Penal, eles:",
+   "alternativas": [
+    "não cometeram crime, porque não houve violência.",
+    "cometeram furto, porque tomaram coisa alheia.",
+    "cometeram dano, porque entraram sem permissão.",
+    "cometeram violação de domicílio, com pena em dobro.",
+    "cometeram esbulho possessório, porque eram mais de duas pessoas."
+   ],
+   "gabarito": "E",
+   "comentario": "Há esbulho possessório quando se invade terreno ou edifício alheio com violência, com grave ameaça ou com mais de duas pessoas, para tomar a posse. Um dos meios basta. Se a propriedade é particular e não há violência, só se procede mediante queixa.",
+   "comentarios": [
+    "A violência é um dos meios previstos. O concurso de mais de duas pessoas também basta.",
+    "O furto é de coisa móvel. Terreno é imóvel, e a lei tem crime próprio para a invasão.",
+    "O dano exige destruir, inutilizar ou deteriorar a coisa. O enunciado fala só de invasão.",
+    "O alvo foi a posse de um terreno, e não a entrada em casa habitada.",
+    "O § 1º, II, pune invadir terreno alheio com mais de duas pessoas, para o fim de esbulho possessório."
+   ],
+   "dica": "Leia o § 1º, II, do art. 161 e compare cada parte dele com o caso.",
+   "fonte": "CP, art. 161, § 1º, II",
+   "trecho": "mediante concurso de mais de duas pessoas, terreno ou edifício alheio, para o fim de esbulho possessório",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Esbulho: violência, grave ameaça ou mais de duas pessoas."
+  },
+  {
+   "numero": 36,
+   "materia": "Específicos",
+   "assunto": "gu3",
+   "enunciado": "Quatro pessoas, reunidas para esse fim, obrigaram um comerciante a fechar a loja, por meio de grave ameaça. Não buscavam vantagem econômica. No crime de constrangimento ilegal, essa reunião faz com que as penas sejam aplicadas:",
+   "alternativas": [
+    "pela metade, porque a culpa se divide entre elas.",
+    "em dobro, mas nunca de forma cumulativa.",
+    "cumulativamente e em dobro.",
+    "com aumento de um sexto a um terço.",
+    "sem alteração, por não haver emprego de armas."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 146, § 1º, aplica as penas cumulativamente e em dobro quando, para a execução do crime, se reúnem mais de três pessoas, ou há emprego de armas. Uma das hipóteses é suficiente. Quatro é mais de três.",
+   "comentarios": [
+    "A reunião de pessoas agrava a situação. O § 1º do art. 146 aumenta a resposta penal.",
+    "O § 1º manda aplicar as penas cumulativamente e em dobro. As duas consequências andam juntas.",
+    "O § 1º prevê esse efeito quando se reúnem mais de três pessoas para a execução, ou há emprego de armas.",
+    "A fração não aparece no art. 146. A lei fala em dobro.",
+    "As armas são outra hipótese do mesmo parágrafo. A reunião de mais de três pessoas já basta."
+   ],
+   "dica": "Lembre em que situações o § 1º do art. 146 se aplica e o efeito dele sobre as penas.",
+   "fonte": "CP, art. 146, § 1º",
+   "trecho": "As penas aplicam-se cumulativamente e em dobro",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    null,
+    "numero",
+    "conceito"
+   ],
+   "macete": "Constrangimento ilegal: mais de três pessoas ou armas, penas somadas e em dobro."
+  },
+  {
+   "numero": 37,
+   "materia": "Específicos",
+   "assunto": "gu4",
+   "enunciado": "Um homem responde por crime praticado com violência doméstica e familiar contra a companheira, com pena de poucos meses. Quanto à Lei nº 9.099/1995, dos Juizados Especiais, o art. 41 da Lei Maria da Penha determina que ela:",
+   "alternativas": [
+    "se aplica, se a pena máxima não passar de dois anos.",
+    "se aplica, se a vítima concordar.",
+    "se aplica somente ao réu primário.",
+    "não se aplica, qualquer que seja a pena prevista.",
+    "não se aplica somente se houver lesão grave."
+   ],
+   "gabarito": "D",
+   "comentario": "Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei 9.099/1995. Assim, não cabem os benefícios dela, mesmo em crime de pena baixa.",
+   "comentarios": [
+    "O art. 41 afasta a Lei 9.099 seja qual for a pena. O tamanho dela não decide a questão.",
+    "A vontade da vítima não traz de volta a Lei 9.099. A proibição é da própria lei.",
+    "A lei não faz distinção entre primário e reincidente nesse ponto.",
+    "O artigo diz \"independentemente da pena prevista\". A Lei 9.099 fica fora desses crimes.",
+    "A regra vale para os crimes com violência doméstica e familiar contra a mulher, graves ou não."
+   ],
+   "dica": "Lembre o que o art. 41 diz sobre a pena e sobre a Lei nº 9.099/1995.",
+   "fonte": "Lei 11.340, art. 41",
+   "trecho": "independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "macete": "Violência doméstica contra a mulher: Lei 9.099 fora, com pena alta ou baixa."
+  },
+  {
+   "numero": 38,
+   "materia": "Específicos",
+   "assunto": "gu4",
+   "enunciado": "Às 22 horas, um adolescente de 17 anos tentou se hospedar sozinho em uma pousada, sem documento de autorização. Conforme o art. 82 do ECA, a hospedagem:",
+   "alternativas": [
+    "é permitida, porque ele já completou 16 anos.",
+    "é proibida, salvo se autorizado ou acompanhado pelos pais ou responsável.",
+    "é proibida até os 18 anos, mesmo com autorização dos responsáveis.",
+    "é permitida, se o dono da pousada avisar logo o Conselho Tutelar.",
+    "é proibida em hotel e motel, mas livre em pousada."
+   ],
+   "gabarito": "B",
+   "comentario": "O ECA proíbe a hospedagem de criança ou adolescente em hotel, motel, pensão ou estabelecimento congênere, salvo se autorizado ou acompanhado pelos pais ou responsável. A isca é usar aqui a idade de 16 anos, da regra de viagens.",
+   "comentarios": [
+    "Os 16 anos aparecem na regra sobre viagens. Para hospedagem, a lei fala em criança ou adolescente.",
+    "É a regra do art. 82. Uma das duas condições resolve: a autorização ou a companhia.",
+    "Há exceção: a autorização ou o acompanhamento dos pais ou do responsável.",
+    "O aviso ao Conselho Tutelar não está no art. 82 e não substitui a autorização.",
+    "O artigo cita hotel, motel, pensão ou estabelecimento congênere. A pousada entra nessa lista aberta."
+   ],
+   "dica": "O ECA tem uma regra para viajar e outra para se hospedar. Não misture as duas.",
+   "fonte": "ECA, art. 82",
+   "trecho": "salvo se autorizado ou acompanhado pelos pais ou responsável",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "orgao",
+    "lista"
+   ],
+   "macete": "Hospedagem: autorizado ou acompanhado, até os 18. Viagem no país: a regra é dos 16."
+  },
+  {
+   "numero": 39,
+   "materia": "Específicos",
+   "assunto": "gu5",
+   "enunciado": "Durante uma diligência, um guarda mudou de lugar os objetos da cena, com o fim de se livrar de responsabilidade por ter agredido uma pessoa. À luz da Lei nº 13.869/2019, ele:",
+   "alternativas": [
+    "cometeu crime, punido com detenção de um a quatro anos e multa.",
+    "cometeu crime, punido com reclusão de seis a doze anos.",
+    "cometeu apenas falta disciplinar, por não ser delegado.",
+    "não cometeu crime, porque o processo ainda não existia.",
+    "só cometeria crime se a mudança prejudicasse um inocente."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 23 pune quem inova artificiosamente, no curso de diligência, investigação ou processo, o estado de lugar, coisa ou pessoa, para eximir-se de responsabilidade ou incriminar alguém. A pena é de detenção de um a quatro anos e multa.",
+   "comentarios": [
+    "O art. 23 pune inovar artificiosamente o estado de lugar, coisa ou pessoa para eximir-se de responsabilidade.",
+    "A lei usa a detenção, e não a reclusão. O tempo também está muito acima do previsto.",
+    "O guarda é agente público e pode praticar os crimes da lei. O fato não é só disciplinar.",
+    "O art. 23 alcança a mudança feita no curso de diligência, de investigação ou de processo.",
+    "A lei pune também quem quer eximir-se de responsabilidade. Não é preciso incriminar alguém."
+   ],
+   "dica": "Veja o momento, a conduta e a intenção do guarda e compare com o art. 23 da lei.",
+   "fonte": "Lei 13.869, art. 23",
+   "trecho": "Inovar artificiosamente, no curso de diligência, de investigação ou de processo, o estado de lugar, de coisa ou de pessoa",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "conceito",
+    "lista",
+    "palavra"
+   ],
+   "macete": "Mexer na cena para se livrar: art. 23, detenção de 1 a 4 anos e multa."
+  },
+  {
+   "numero": 40,
+   "materia": "Específicos",
+   "assunto": "gu5",
+   "enunciado": "Um vendedor de 23 anos, com emprego fixo e sem antecedentes, quer comprar uma arma de fogo de uso permitido para ter em casa. Ele não integra nenhum dos órgãos do art. 6º. Pelo Estatuto do Desarmamento, a compra:",
+   "alternativas": [
+    "é permitida, porque ele já completou 21 anos.",
+    "é permitida, se a arma ficar só em casa.",
+    "é permitida, com autorização da guarda municipal.",
+    "é proibida, porque só agentes públicos compram armas.",
+    "é proibida, porque ele tem menos de 25 anos."
+   ],
+   "gabarito": "E",
+   "comentario": "O art. 28 proíbe a compra de arma por quem tem menos de 25 anos, salvo integrantes das entidades que ele aponta no art. 6º. O vendedor cumpre outros requisitos, mas esbarra na idade.",
+   "comentarios": [
+    "A idade mínima do Estatuto é outra. Ter 21 anos não basta.",
+    "A regra da idade vale para adquirir a arma. O lugar em que ela ficará não muda isso.",
+    "A guarda não autoriza compra de arma. E nenhuma autorização dela afastaria a regra da idade.",
+    "Particulares podem comprar, se cumprirem os requisitos da lei. O problema do caso é outro.",
+    "O art. 28 veda ao menor de 25 anos adquirir arma de fogo, com ressalva para integrantes de certos órgãos."
+   ],
+   "dica": "Lembre os requisitos e as proibições do Estatuto para quem quer comprar uma arma.",
+   "fonte": "Lei 10.826, art. 28",
+   "trecho": "É vedado ao menor de 25 (vinte e cinco) anos adquirir arma de fogo",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    "orgao",
+    "palavra",
+    null
+   ],
+   "macete": "Comprar arma: a partir dos 25 anos, com ressalva para órgãos do art. 6º."
+  },
+  {
+   "numero": 41,
+   "materia": "Específicos",
+   "assunto": "gu5",
+   "enunciado": "Condenado por tráfico, um homem colaborou voluntariamente com a investigação e com o processo. A ajuda permitiu identificar os demais autores e recuperar parte do produto do crime. Pela Lei nº 11.343/2006, a pena dele:",
+   "alternativas": [
+    "será extinta, por causa da colaboração.",
+    "será reduzida de um sexto a um terço.",
+    "será reduzida de um terço a dois terços.",
+    "será reduzida só se todo o produto for recuperado.",
+    "não mudará, porque a lei não premia a colaboração."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 41 reduz a pena de um terço a dois terços para quem colabora voluntariamente na identificação dos demais autores ou partícipes e na recuperação total ou parcial do produto do crime. A banca muda a fração ou exige a recuperação total.",
+   "comentarios": [
+    "A colaboração do art. 41 reduz a pena, mas não a elimina.",
+    "A redução existe, mas a faixa prevista no art. 41 é maior.",
+    "É a faixa do art. 41 para quem colabora de forma voluntária com resultado útil.",
+    "A lei aceita a recuperação total ou parcial do produto do crime.",
+    "O art. 41 prevê a redução para o indiciado ou acusado que colabora voluntariamente."
+   ],
+   "dica": "Lembre a faixa de redução do art. 41 e os resultados que a colaboração precisa trazer.",
+   "fonte": "Lei 11.343, art. 41",
+   "trecho": "O indiciado ou acusado que colaborar voluntariamente com a investigação policial",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "lista",
+    "conceito"
+   ],
+   "macete": "Colaborou no tráfico: menos um terço a dois terços."
+  },
+  {
+   "numero": 42,
+   "materia": "Específicos",
+   "assunto": "gu6",
+   "enunciado": "Sem intenção, mas por negligência, um funcionário de uma obra destruiu parte do acervo de um museu protegido por lei. Segundo o art. 62 da Lei nº 9.605/1998, a conduta:",
+   "alternativas": [
+    "não é crime, porque faltou a intenção de destruir.",
+    "é crime, com a mesma pena da destruição intencional.",
+    "é crime, com pena maior que a da destruição intencional.",
+    "é crime, com pena menor que a da destruição intencional.",
+    "é infração administrativa, sem pena de prisão."
+   ],
+   "gabarito": "D",
+   "comentario": "Destruir arquivo, registro, museu ou biblioteca protegidos é crime do art. 62, com reclusão de um a três anos e multa. Se o crime for culposo, a pena cai para seis meses a um ano de detenção, sem prejuízo da multa.",
+   "comentarios": [
+    "O parágrafo único do art. 62 prevê a forma culposa. A falta de intenção não afasta o crime.",
+    "A forma culposa tem pena própria, menor que a da conduta intencional.",
+    "A lei faz o contrário: a pena da negligência é a mais leve das duas.",
+    "Na forma culposa, a pena é de seis meses a um ano de detenção. Na dolosa, reclusão de um a três anos.",
+    "O fato está entre os crimes contra o patrimônio cultural, com pena privativa de liberdade."
+   ],
+   "dica": "O art. 62 tem um caput e um parágrafo único. Lembre o que o parágrafo diz sobre a forma culposa.",
+   "fonte": "Lei 9.605, art. 62, II e parágrafo único",
+   "trecho": "Se o crime for culposo, a pena é de seis meses a um ano de detenção",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "macete": "Museu e arquivo protegidos: com intenção, reclusão; sem intenção, detenção."
+  },
+  {
+   "numero": 43,
+   "materia": "Específicos",
+   "assunto": "gu7",
+   "enunciado": "Para dar aparência oficial a folhetos de venda, um comerciante usou, sem autorização, o logotipo da Prefeitura. Quanto ao art. 296 do Código Penal, que trata da falsificação de selo ou sinal público, ele:",
+   "alternativas": [
+    "não responde, porque o logotipo não é selo público.",
+    "responde pelas mesmas penas da falsificação.",
+    "responde pela metade das penas da falsificação.",
+    "responde só se tiver fabricado o logotipo.",
+    "responde só se for funcionário público."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 296, § 1º, III, pune com as mesmas penas quem altera, falsifica ou faz uso indevido de marcas, logotipos, siglas ou símbolos de órgãos da Administração Pública. Não é preciso fabricar nada: o uso indevido já conta.",
+   "comentarios": [
+    "O § 1º, III, inclui marcas, logotipos, siglas e outros símbolos de órgãos públicos.",
+    "Fazer uso indevido de logotipo de órgão da Administração leva às mesmas penas do caput.",
+    "O § 1º fala em \"mesmas penas\". Não há redução para o uso indevido.",
+    "A lei pune quem altera, falsifica ou faz uso indevido. O uso, sozinho, já basta.",
+    "Qualquer pessoa pode cometer o crime. Ser funcionário que se prevalece do cargo aumenta a pena."
+   ],
+   "dica": "Lembre os objetos e as condutas que o § 1º do art. 296 acrescentou ao caput.",
+   "fonte": "CP, art. 296, § 1º, III",
+   "trecho": "faz uso indevido de marcas, logotipos, siglas ou quaisquer outros símbolos",
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "numero",
+    "lista",
+    "palavra"
+   ],
+   "macete": "Selo, sinal, logotipo ou sigla de órgão público: usar sem poder já é crime."
+  },
+  {
+   "numero": 44,
+   "materia": "Específicos",
+   "assunto": "gu8",
+   "enunciado": "Foi proposta uma ação de impugnação de mandato eletivo. De acordo com o art. 14, § 11, da Constituição, essa ação:",
+   "alternativas": [
+    "tramita em segredo de justiça, e o autor responde se ela for temerária.",
+    "tramita em segredo de justiça, e o autor nunca responde por ela.",
+    "é pública, e o autor responde se ela for temerária.",
+    "é pública, para que os eleitores acompanhem o processo.",
+    "tramita em segredo só se o eleito fizer o pedido."
+   ],
+   "gabarito": "A",
+   "comentario": "A ação de impugnação de mandato tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé. O segredo protege a apuração, e a responsabilidade evita acusações sem base.",
+   "comentarios": [
+    "O § 11 junta os dois pontos: o segredo e a responsabilidade por ação temerária ou de manifesta má-fé.",
+    "O segredo está certo, mas o autor responde se a ação for temerária ou de má-fé.",
+    "A responsabilidade está certa, mas a tramitação é em segredo de justiça.",
+    "O texto constitucional escolheu o segredo de justiça para essa ação.",
+    "O segredo vem da própria Constituição e não depende de pedido."
+   ],
+   "dica": "Há dois pontos para conferir: se o processo é aberto e o que acontece com quem acusa sem base.",
+   "fonte": "CF, art. 14, § 11",
+   "trecho": "tramitará em segredo de justiça, respondendo o autor, na forma da lei, se temerária ou de manifesta má-fé",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Impugnação de mandato: em segredo, e com risco para quem acusa de má-fé."
+  },
+  {
+   "numero": 45,
+   "materia": "Específicos",
+   "assunto": "di1",
+   "enunciado": "Em um processo regido pela Lei nº 9.784/1999, um interessado vem recorrendo a cada decisão. Se não houver lei com outra regra, o recurso administrativo tramitará, no máximo, por:",
+   "alternativas": [
+    "uma instância administrativa.",
+    "duas instâncias administrativas.",
+    "quatro instâncias administrativas.",
+    "três instâncias administrativas.",
+    "tantas instâncias quantas o órgão tiver."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 57 diz que o recurso administrativo tramitará no máximo por três instâncias administrativas, salvo disposição legal diversa. A ressalva só vale quando uma lei traz outra regra, o que o enunciado afastou.",
+   "comentarios": [
+    "Com uma instância só, não haveria a quem recorrer. A lei permite subir mais.",
+    "O limite do art. 57 é maior do que esse. Duas ainda deixam um degrau.",
+    "O número passa do limite do art. 57, que só pode mudar por disposição legal diversa.",
+    "É o limite do art. 57, salvo disposição legal diversa.",
+    "A lei fixou um teto, justamente para que o processo tenha fim."
+   ],
+   "dica": "Lembre o que o art. 57 diz sobre a tramitação do recurso e a ressalva que ele traz.",
+   "fonte": "Lei 9.784, art. 57",
+   "trecho": "O recurso administrativo tramitará no máximo por três instâncias administrativas",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "macete": "Recurso administrativo federal: até três instâncias."
+  },
+  {
+   "numero": 46,
+   "materia": "Específicos",
+   "assunto": "di2",
+   "enunciado": "Um Prefeito quer aumentar o vencimento dos servidores por decreto, para ganhar tempo. Segundo o art. 37, X, da Constituição, a remuneração dos servidores públicos:",
+   "alternativas": [
+    "pode ser alterada por decreto do chefe do Executivo.",
+    "pode ser alterada por portaria do Secretário de Administração.",
+    "pode ser alterada por acordo coletivo com o sindicato.",
+    "somente pode ser alterada por emenda à Constituição.",
+    "somente pode ser alterada por lei específica."
+   ],
+   "gabarito": "E",
+   "comentario": "A remuneração dos servidores somente poderá ser fixada ou alterada por lei específica, observada a iniciativa privativa em cada caso. O Prefeito pode propor o projeto, mas a Câmara precisa aprová-lo. A pressa não troca a lei por decreto.",
+   "comentarios": [
+    "Decreto não serve para isso. O inciso X exige lei, e ainda uma lei específica.",
+    "Portaria é ato interno. Ela não cria nem aumenta remuneração.",
+    "A negociação pode existir, mas a mudança depende de lei específica.",
+    "A exigência é de lei específica. Não é preciso emendar a Constituição para reajustar vencimentos.",
+    "O inciso X diz que a remuneração só pode ser fixada ou alterada por lei específica, respeitada a iniciativa de cada Poder."
+   ],
+   "dica": "Lembre o instrumento que o inciso X exige para mexer na remuneração.",
+   "fonte": "CF, art. 37, X",
+   "trecho": "somente poderão ser fixados ou alterados por lei específica",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Mexeu em remuneração de servidor: lei específica."
+  },
+  {
+   "numero": 47,
+   "materia": "Específicos",
+   "assunto": "di3",
+   "enunciado": "Uma servidora tinha a guarda do livro oficial de ocorrências, em razão do cargo, e o inutilizou de propósito. Não buscava benefício nem queria prejudicar alguém, e o fato não constitui crime mais grave. A conduta corresponde ao crime de:",
+   "alternativas": [
+    "peculato.",
+    "prevaricação.",
+    "inutilização de livro ou documento.",
+    "violação de sigilo funcional.",
+    "emprego irregular de verbas públicas."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 314 pune o funcionário que extravia livro oficial ou documento de que tem a guarda em razão do cargo, ou que o sonega ou inutiliza, total ou parcialmente. A pista decisiva é a guarda em razão do cargo.",
+   "comentarios": [
+    "No peculato, o funcionário se apropria de um bem ou o desvia em proveito de alguém. Ela só inutilizou o livro.",
+    "A prevaricação é retardar, omitir ou praticar ato de ofício para satisfazer interesse ou sentimento pessoal.",
+    "O art. 314 pune quem extravia, sonega ou inutiliza livro oficial de que tem a guarda em razão do cargo.",
+    "Esse crime é revelar fato sigiloso conhecido pelo cargo. Nada foi revelado no caso.",
+    "O crime trata de dar a verbas ou rendas destino diverso do previsto em lei. Não envolve livros."
+   ],
+   "dica": "Compare a conduta do caso com o verbo de cada crime.",
+   "fonte": "CP, art. 314",
+   "trecho": "de que tem a guarda em razão do cargo; sonegá-lo ou inutilizá-lo, total ou parcialmente",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Livro oficial sob a guarda do servidor: perdeu de propósito, escondeu ou inutilizou, art. 314."
+  },
+  {
+   "numero": 48,
+   "materia": "Específicos",
+   "assunto": "di4",
+   "enunciado": "Presa preventivamente por furto simples, uma gestante pediu a prisão domiciliar. O crime não teve violência nem grave ameaça e não atingiu filho ou dependente dela. Conforme o art. 318-A do CPP, a prisão preventiva:",
+   "alternativas": [
+    "será mantida, porque a gravidez não altera a prisão.",
+    "será substituída por prisão domiciliar.",
+    "será substituída somente depois do parto.",
+    "será substituída somente se ela pagar fiança.",
+    "será extinta, com liberdade sem nenhuma condição."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 318-A diz que a preventiva da gestante, ou da mãe ou responsável por crianças ou pessoas com deficiência, será substituída por domiciliar. São dois requisitos: crime sem violência ou grave ameaça e não cometido contra filho ou dependente.",
+   "comentarios": [
+    "A lei prevê a substituição para a gestante quando os dois requisitos estão presentes.",
+    "Sem violência ou grave ameaça e sem crime contra filho ou dependente, a lei manda substituir.",
+    "O artigo protege a mulher já na gestação. Não é preciso esperar o nascimento.",
+    "A fiança não é condição do art. 318-A. Os requisitos se referem ao crime cometido.",
+    "A medida troca o lugar da prisão, que passa a ser a residência. Não é liberdade plena."
+   ],
+   "dica": "Lembre os requisitos do art. 318-A e confira cada um no enunciado.",
+   "fonte": "CPP, art. 318-A, I e II",
+   "trecho": "será substituída por prisão domiciliar",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Gestante ou mãe: domiciliar, se não houve violência nem crime contra o filho."
+  },
+  {
+   "numero": 49,
+   "materia": "Específicos",
+   "assunto": "di5",
+   "enunciado": "Uma lei temporária tornou crime certa conduta durante seis meses. Um homem a praticou no quarto mês, e o julgamento só ocorreu depois do fim da lei. De acordo com o art. 3º do Código Penal, a lei temporária:",
+   "alternativas": [
+    "não se aplica, porque já tinha perdido a vigência.",
+    "não se aplica, salvo se o réu confessar.",
+    "aplica-se ao fato praticado durante a sua vigência.",
+    "aplica-se só se outra lei a prorrogar.",
+    "aplica-se também aos fatos posteriores ao seu fim."
+   ],
+   "gabarito": "C",
+   "comentario": "A lei excepcional ou temporária, embora decorrido o período de sua duração, aplica-se ao fato praticado durante sua vigência. Sem isso, bastaria atrasar o processo para escapar da punição.",
+   "comentarios": [
+    "O art. 3º foi feito para esse caso: a lei vale para o fato mesmo depois de terminado o seu tempo.",
+    "A confissão não decide qual lei se aplica. O que importa é a data do fato.",
+    "O fato é do quarto mês, dentro dos seis meses. A lei continua a reger o que ocorreu nesse período.",
+    "Não é preciso prorrogação. A própria regra do Código garante a aplicação ao fato antigo.",
+    "Fatos posteriores já não são alcançados. A regra olha para o que aconteceu durante a vigência."
+   ],
+   "dica": "Compare três datas: a do fato, a do fim da lei e a do julgamento.",
+   "fonte": "CP, art. 3º",
+   "trecho": "aplica-se ao fato praticado durante sua vigência",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "macete": "Lei temporária acabou, mas o fato foi na vigência: ela ainda pune."
+  },
+  {
+   "numero": 50,
+   "materia": "Específicos",
+   "assunto": "di6",
+   "enunciado": "Ao tratar do exame do local do crime, o art. 164 do Código de Processo Penal determina que os cadáveres serão sempre:",
+   "alternativas": [
+    "fotografados na posição em que forem encontrados.",
+    "fotografados depois de levados ao necrotério.",
+    "fotografados somente se a família autorizar.",
+    "desenhados à mão, sem uso de fotografia.",
+    "cobertos e removidos antes de qualquer registro."
+   ],
+   "gabarito": "A",
+   "comentario": "Os cadáveres serão sempre fotografados na posição em que forem encontrados, bem como, na medida do possível, as lesões externas e os vestígios deixados no local. Por isso, quem chega primeiro não deve mexer na cena.",
+   "comentarios": [
+    "O artigo manda registrar a posição original e, na medida do possível, as lesões externas e os vestígios.",
+    "A remoção desfaz a posição do corpo. O registro deve mostrar como ele foi encontrado.",
+    "O registro é dever da perícia. O artigo não pede autorização da família.",
+    "A lei exige a fotografia. Esquemas e desenhos podem acompanhar o laudo, mas não a substituem aqui.",
+    "Remover antes do registro faz perder informação do local. A lei quer a posição preservada em imagem."
+   ],
+   "dica": "Lembre o que a perícia precisa registrar no local e em que momento.",
+   "fonte": "CPP, art. 164",
+   "trecho": "serão sempre fotografados na posição em que forem encontrados",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "conceito",
+    "conceito"
+   ]
+  }
+ ]
+}

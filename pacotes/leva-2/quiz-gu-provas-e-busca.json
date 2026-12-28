@@ -1,0 +1,500 @@
+{
+ "chave": "quiz-gu-provas-e-busca",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Provas em geral e busca e apreensão (CPP, arts. 155 a 157 e 240 a 250)",
+ "assunto": "Busca e apreensao (CPP art. 240 ao 250)",
+ "tambem": [
+  "Prova: disposicoes gerais (CPP art. 155 ao 157)"
+ ],
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código de Processo Penal, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Prova: o que o juiz pode usar",
+   "pontos": [
+    {
+     "texto": "A decisão não pode se apoiar exclusivamente nos elementos da investigação. Ficam ressalvadas as provas cautelares, não repetíveis e antecipadas.",
+     "base": "CPP, art. 155"
+    },
+    {
+     "texto": "Fonte independente é a que, sozinha e pelos caminhos normais da investigação, levaria ao fato objeto da prova.",
+     "base": "CPP, art. 157, § 2º"
+    },
+    {
+     "texto": "A prova ilícita sai do processo e, depois da decisão preclusa, é inutilizada por ordem judicial.",
+     "base": "CPP, art. 157, caput e § 3º"
+    }
+   ]
+  },
+  {
+   "titulo": "Busca em casa",
+   "pontos": [
+    {
+     "texto": "Casa pede fundadas razões. Pessoa pede fundada suspeita.",
+     "base": "CPP, art. 240, §§ 1º e 2º"
+    },
+    {
+     "texto": "Morador ausente não impede a busca. Um vizinho, se houver e estiver presente, é intimado a assistir.",
+     "base": "CPP, art. 245, § 4º"
+    },
+    {
+     "texto": "No fim, os executores lavram auto circunstanciado e o assinam com duas testemunhas presenciais.",
+     "base": "CPP, art. 245, § 7º"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "Quarto ocupado de hotel ou pensão e escritório fechado ao público seguem as regras da busca em casa.",
+     "base": "CPP, art. 246"
+    },
+    {
+     "texto": "Quem está seguindo a pessoa ou a coisa pode entrar em território alheio, até em outro Estado, e se apresenta à autoridade local antes ou depois.",
+     "base": "CPP, art. 250"
+    },
+    {
+     "texto": "Documento com o defensor do acusado não se apreende, salvo se for elemento do corpo de delito.",
+     "base": "CPP, art. 243, § 2º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O juiz pode condenar só com o que está no inquérito?",
+   "verso": "Não exclusivamente, salvo provas cautelares, não repetíveis e antecipadas.",
+   "base": "CPP, art. 155"
+  },
+  {
+   "id": "c02",
+   "frente": "A quem cabe provar uma alegação?",
+   "verso": "A quem a fizer.",
+   "base": "CPP, art. 156"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a expressão da lei para a busca domiciliar?",
+   "verso": "Fundadas razões.",
+   "base": "CPP, art. 240, § 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é a expressão da lei para a busca pessoal?",
+   "verso": "Fundada suspeita.",
+   "base": "CPP, art. 240, § 2º"
+  },
+  {
+   "id": "c05",
+   "frente": "O que o mandado de busca deve indicar sobre a casa?",
+   "verso": "A casa, o mais precisamente possível, e o nome do proprietário ou morador.",
+   "base": "CPP, art. 243, I"
+  },
+  {
+   "id": "c06",
+   "frente": "Nada foi encontrado na busca. Quem a sofreu tem direito a quê?",
+   "verso": "A saber os motivos da diligência, se o requerer.",
+   "base": "CPP, art. 247"
+  },
+  {
+   "id": "c07",
+   "frente": "Como a busca em casa habitada deve ser feita?",
+   "verso": "De modo que não moleste os moradores mais do que o indispensável para o êxito da diligência.",
+   "base": "CPP, art. 248"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um réu foi condenado, e a sentença cita apenas depoimentos colhidos no inquérito, sem nenhuma prova cautelar, não repetível ou antecipada. À luz do art. 155 do CPP, essa decisão:",
+   "alternativas": [
+    "é válida, porque o juiz aprecia a prova livremente.",
+    "contraria a lei, por se apoiar só no inquérito.",
+    "contraria a lei, que proíbe citar o inquérito.",
+    "é válida, se o delegado confirmar o relatório.",
+    "é válida, se o crime for de menor gravidade."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 155",
+   "trecho": "não podendo fundamentar sua decisão exclusivamente nos elementos informativos colhidos na investigação",
+   "explicacao": "A lei proíbe a decisão apoiada exclusivamente nos elementos da investigação. Eles podem ser usados junto com a prova produzida em contraditório, mas não sozinhos. A palavra que decide é exclusivamente.",
+   "comentarios": [
+    "A apreciação é livre, mas recai sobre a prova produzida em contraditório judicial. Só o inquérito não basta.",
+    "O art. 155 impede fundamentar a decisão exclusivamente nos elementos informativos colhidos na investigação.",
+    "A lei não proíbe citar o inquérito. Ela proíbe usá-lo como base exclusiva da decisão.",
+    "A confirmação do relatório não cria contraditório. A decisão continuaria baseada só na investigação.",
+    "O artigo não faz diferença por gravidade do crime. A regra vale para toda decisão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare se a sentença usou outra prova além do que veio da fase policial.",
+   "macete": "Inquérito ajuda a decidir, mas não decide sozinho."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em um processo criminal, é preciso provar que a vítima era casada com o réu. O CPP adota a livre apreciação da prova, mas manda observar as restrições da lei civil somente quanto:",
+   "alternativas": [
+    "ao valor dos bens furtados.",
+    "à confissão do acusado.",
+    "à prova por testemunhas.",
+    "ao lugar do crime.",
+    "ao estado das pessoas."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 155, parágrafo único",
+   "trecho": "Somente quanto ao estado das pessoas serão observadas as restrições estabelecidas na lei civil.",
+   "explicacao": "O parágrafo único traz uma única exceção: o estado das pessoas, como casamento, idade e parentesco. Nesses pontos valem as restrições da lei civil, que pede, por exemplo, a certidão. A banca põe outros temas no lugar.",
+   "comentarios": [
+    "O valor de bens pode ser provado por avaliação ou por outros meios. A restrição civil não alcança esse ponto.",
+    "A confissão é avaliada junto com as outras provas do processo penal. Ela não segue as restrições da lei civil.",
+    "A testemunha é admitida no processo penal sem as restrições civis. A exceção da lei é o estado das pessoas.",
+    "O lugar do crime se prova por qualquer meio lícito. A restrição da lei civil não trata dele.",
+    "O parágrafo único usa a palavra somente e cita o estado das pessoas, que inclui o casamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Casamento, idade e parentesco têm algo em comum. Procure o nome que a lei dá a isso.",
+   "macete": "Estado das pessoas: prova-se como manda a lei civil."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O art. 157 do CPP admite a prova derivada da ilícita quando ela puder ser obtida por fonte independente. Considera-se fonte independente aquela que:",
+   "alternativas": [
+    "foi obtida por agente diferente do que violou a lei.",
+    "foi confirmada depois por uma testemunha.",
+    "por si só, pelos trâmites de praxe, levaria ao fato.",
+    "foi autorizada pelo juiz depois de colhida.",
+    "foi aceita pela defesa sem impugnação."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 157, § 2º",
+   "trecho": "aquela que por si só, seguindo os trâmites típicos e de praxe, próprios da investigação ou instrução criminal, seria capaz de conduzir ao fato objeto da prova",
+   "explicacao": "O que torna a fonte independente é a capacidade de chegar ao fato por si só, pelos trâmites típicos e de praxe. Não basta vir de outra pessoa nem ser confirmada depois. A banca troca essa ideia por autoria diferente ou por autorização.",
+   "comentarios": [
+    "Trocar o agente não quebra a ligação com a prova ilícita. O que conta é chegar ao fato por si só.",
+    "A confirmação posterior não apaga a origem. A lei exige um caminho próprio, capaz de levar ao fato.",
+    "É a definição do § 2º: por si só, seguindo os trâmites típicos, seria capaz de conduzir ao fato objeto da prova.",
+    "Autorização posterior não aparece no artigo. O critério é a capacidade própria de levar ao fato.",
+    "O silêncio da defesa não define a fonte independente. A lei olha para o caminho da investigação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Imagine que a prova ilícita nunca existiu. A outra fonte ainda chegaria ao mesmo lugar?",
+   "macete": "Fonte independente chega ao fato sozinha, pelo caminho normal."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O juiz declarou ilícita uma gravação e mandou retirá-la dos autos. A decisão ficou preclusa, isto é, não pode mais ser discutida. Segundo o art. 157, § 3º, do CPP, essa prova será:",
+   "alternativas": [
+    "inutilizada por decisão judicial, e as partes podem acompanhar.",
+    "inutilizada pelo delegado, sem aviso às partes.",
+    "guardada na central de custódia até o fim da pena.",
+    "devolvida à pessoa que fez a gravação.",
+    "mantida em autos separados, para consulta do tribunal em caso de recurso."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 157, § 3º",
+   "trecho": "esta será inutilizada por decisão judicial, facultado às partes acompanhar o incidente",
+   "explicacao": "Primeiro a prova sai do processo, o chamado desentranhamento. Preclusa essa decisão, ela é inutilizada por decisão judicial, e as partes podem acompanhar. A banca sugere devolução ou guarda, que manteriam viva a prova proibida.",
+   "comentarios": [
+    "É o texto do § 3º: a prova será inutilizada por decisão judicial, facultado às partes acompanhar o incidente.",
+    "A inutilização depende de decisão judicial, e a lei faculta às partes acompanhar.",
+    "A lei não manda guardar a prova declarada inadmissível. Ela será inutilizada.",
+    "Devolver manteria a prova circulando. O destino previsto na lei é a inutilização.",
+    "O artigo não prevê autos separados. Depois da preclusão, a prova é inutilizada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que a lei quer evitar com uma prova que nunca mais poderá ser usada.",
+   "macete": "Prova ilícita: sai dos autos e, depois da preclusão, é inutilizada."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Sobre a justificativa exigida pelo art. 240 do CPP para cada tipo de busca, é correto afirmar que a lei fala em:",
+   "alternativas": [
+    "fundada suspeita para a casa e fundadas razões para a pessoa.",
+    "fundada suspeita para as duas.",
+    "prova plena para a casa e fundada suspeita para a pessoa.",
+    "fundadas razões para a casa e fundada suspeita para a pessoa.",
+    "flagrante para a casa e ordem judicial para a pessoa."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 240, §§ 1º e 2º",
+   "trecho": "Proceder-se-á à busca domiciliar, quando fundadas razões a autorizarem",
+   "explicacao": "Para a casa, a lei usa fundadas razões. Para a pessoa, fundada suspeita de que alguém oculte consigo arma proibida ou certos objetos. As expressões são parecidas, e a banca vive de invertê-las.",
+   "comentarios": [
+    "As expressões foram invertidas. A casa pede fundadas razões, e a pessoa pede fundada suspeita.",
+    "A fundada suspeita aparece só na busca pessoal. Para a casa, a lei exige fundadas razões.",
+    "A lei não exige prova plena para a busca, porque ela serve justamente para achar provas.",
+    "O § 1º liga fundadas razões à busca domiciliar, e o § 2º liga fundada suspeita à busca pessoal.",
+    "A casa admite busca por ordem judicial, sem flagrante. A busca pessoal pode até dispensar mandado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Duas expressões parecidas, dois espaços diferentes. Uma protege o corpo, a outra protege o lar.",
+   "macete": "Casa: fundadas razões. Pessoa: fundada suspeita."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Durante a busca no escritório do defensor do acusado, a equipe encontrou uma carta do cliente. Pelo art. 243, § 2º, do CPP, a apreensão de documento em poder do defensor:",
+   "alternativas": [
+    "é permitida, se houver mandado de busca.",
+    "é permitida, se for útil à acusação.",
+    "é proibida, sem nenhuma exceção.",
+    "é proibida, salvo ordem do delegado que preside o inquérito.",
+    "é proibida, salvo se for elemento do corpo de delito."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 243, § 2º",
+   "trecho": "Não será permitida a apreensão de documento em poder do defensor do acusado, salvo quando constituir elemento do corpo de delito.",
+   "explicacao": "A regra protege a defesa: documento em poder do defensor não se apreende. Só há uma ressalva, quando o documento constituir elemento do corpo de delito. A banca amplia a ressalva ou apaga a proteção.",
+   "comentarios": [
+    "O mandado não afasta a proteção. A apreensão só cabe se o documento for elemento do corpo de delito.",
+    "A utilidade não basta. A ressalva é o documento constituir elemento do corpo de delito.",
+    "Existe uma exceção escrita na lei: o documento que constitui elemento do corpo de delito.",
+    "O delegado não pode criar exceção. A única da lei é o elemento do corpo de delito.",
+    "O § 2º veda a apreensão e abre só essa ressalva, para o documento que integra o corpo de delito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    "orgao",
+    null
+   ],
+   "dica": "A regra protege o trabalho da defesa. Lembre se a lei deixou alguma ressalva e de que tipo de documento ela fala.",
+   "macete": "Papel com o defensor não se apreende, salvo se for corpo de delito."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma equipe cumpre, de dia, mandado de busca em uma casa. No curso da diligência, decide revistar um homem que está na sala. Sobre a revista, o art. 244 do CPP diz que ela:",
+   "alternativas": [
+    "exige outro mandado, com o nome do homem.",
+    "independe de mandado próprio.",
+    "só é possível se ele for preso antes.",
+    "só é possível se ele for o dono da casa.",
+    "exige autorização escrita do Ministério Público."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 244",
+   "trecho": "ou quando a medida for determinada no curso de busca domiciliar",
+   "explicacao": "O art. 244 dispensa mandado para a busca pessoal em três situações: prisão, fundada suspeita de arma proibida ou de objetos do crime e medida determinada no curso de busca domiciliar. O caso é o da terceira. A banca costuma esquecer essa hipótese.",
+   "comentarios": [
+    "A busca pessoal independe de mandado quando determinada no curso de busca domiciliar.",
+    "O artigo inclui a medida determinada no curso de busca domiciliar entre os casos que dispensam mandado.",
+    "A prisão é uma das hipóteses, mas não a única. A busca domiciliar em curso também dispensa mandado.",
+    "A lei não limita a revista ao proprietário. O que importa é a busca domiciliar em curso.",
+    "O Ministério Público não autoriza revista. O próprio Código a dispensa de mandado nesse caso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "palavra",
+    "orgao"
+   ],
+   "dica": "Liste as situações em que o Código trata da revista em pessoa e veja se o caso entra em alguma delas.",
+   "macete": "Revista sem mandado: prisão, fundada suspeita ou no curso de busca em casa."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Com mandado judicial, uma equipe chega de dia a uma casa para fazer busca e não encontra nenhum morador. Uma vizinha está em frente ao portão. Pelo art. 245 do CPP, a equipe:",
+   "alternativas": [
+    "fará a busca e intimará a vizinha a assistir.",
+    "deverá voltar quando houver um morador.",
+    "fará a busca, sem ninguém de fora presente.",
+    "precisará de novo mandado para arrombar a porta.",
+    "só entrará se a vizinha autorizar."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 245, § 4º",
+   "trecho": "devendo, neste caso, ser intimado a assistir à diligência qualquer vizinho, se houver e estiver presente",
+   "explicacao": "A ausência dos moradores não impede a busca. Aplicam-se as regras de arrombamento e de força contra coisas, e um vizinho, se houver e estiver presente, é intimado a assistir. A banca faz parecer que a ausência suspende tudo.",
+   "comentarios": [
+    "Com os moradores ausentes, a busca é feita e qualquer vizinho presente é intimado a assistir à diligência.",
+    "A ausência não suspende o cumprimento do mandado. A lei prevê a busca com a casa vazia.",
+    "Havendo vizinho presente, a lei manda intimá-lo a assistir. A equipe não pode dispensar esse cuidado.",
+    "O próprio artigo permite o arrombamento nesse caso. Não se pede outro mandado.",
+    "A vizinha assiste à diligência, mas não autoriza nada. A autorização já veio do juiz."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Veja o que a ausência do morador muda na diligência e quem pode garantir a lisura dela.",
+   "macete": "Casa vazia: a busca segue, e o vizinho presente assiste."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Terminada a busca domiciliar, os executores devem registrar o que foi feito. Segundo o art. 245, § 7º, do CPP, eles lavrarão:",
+   "alternativas": [
+    "relatório simples, assinado só pelo chefe da equipe.",
+    "auto circunstanciado, com uma testemunha presencial.",
+    "auto circunstanciado, com duas testemunhas presenciais.",
+    "auto circunstanciado, com duas testemunhas de caráter.",
+    "ata em cartório, com a assinatura do morador."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 245, § 7º",
+   "trecho": "os executores lavrarão auto circunstanciado, assinando-o com duas testemunhas presenciais",
+   "explicacao": "Finda a diligência, os executores lavram auto circunstanciado e o assinam com duas testemunhas presenciais. A banca muda o número de testemunhas ou aceita quem não viu a busca.",
+   "comentarios": [
+    "A lei pede auto circunstanciado, isto é, detalhado, com assinatura também de testemunhas.",
+    "O número da lei é outro: duas testemunhas presenciais assinam com os executores.",
+    "É o § 7º: os executores lavram o auto e o assinam com duas testemunhas presenciais.",
+    "As testemunhas precisam ser presenciais, ou seja, ter visto a diligência acontecer.",
+    "A lei não fala em cartório nem exige a assinatura do morador. Ela pede auto e duas testemunhas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O registro precisa ser detalhado. Lembre quantas pessoas assinam com os executores e que ligação elas têm com a diligência.",
+   "macete": "Fim da busca: auto circunstanciado e duas testemunhas que estavam lá."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A polícia quer fazer busca no quarto de uma pensão onde Severino está hospedado. O dono da pensão diz que ali não é casa e que basta a autorização dele. De acordo com o art. 246 do CPP, o quarto:",
+   "alternativas": [
+    "é local público, livre para busca a qualquer hora.",
+    "só é protegido se Severino morar ali há mais de um ano.",
+    "pode ser revistado com a autorização do dono da pensão.",
+    "segue as mesmas regras da busca em casa.",
+    "não pode ser revistado nem com mandado."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 246",
+   "trecho": "em aposento ocupado de habitação coletiva",
+   "explicacao": "O art. 246 estende as regras da busca domiciliar ao aposento ocupado de habitação coletiva e ao compartimento não aberto ao público onde alguém exerce profissão. O quarto ocupado protege o hóspede, e não o dono do prédio. A banca se apoia na ideia comum de casa.",
+   "comentarios": [
+    "Quarto ocupado não é local público. A lei o trata como a casa para fins de busca.",
+    "O Código não exige tempo de moradia. Basta que o aposento esteja ocupado.",
+    "O consentimento protege quem ocupa o quarto. O dono da pensão não decide por Severino.",
+    "O aposento ocupado de habitação coletiva está no art. 246, que manda aplicar as regras do artigo anterior.",
+    "A proteção é a mesma da casa, e a casa pode ser revistada com mandado, durante o dia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    null,
+    "palavra"
+   ],
+   "dica": "Pergunte quem tem a intimidade protegida ali: o dono do prédio ou quem ocupa o quarto.",
+   "macete": "Quarto ocupado de pensão ou hotel vale como casa."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Feita a busca em uma casa, a coisa procurada não foi encontrada. O morador quer saber por que a polícia esteve ali. Pelo art. 247 do CPP, os motivos da diligência serão comunicados:",
+   "alternativas": [
+    "ao morador, se ele o requerer.",
+    "ao morador, mesmo sem pedido, em 24 horas.",
+    "somente ao Ministério Público.",
+    "somente se a busca for declarada ilegal.",
+    "a ninguém, porque a investigação é sigilosa."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 247",
+   "trecho": "os motivos da diligência serão comunicados a quem tiver sofrido a busca, se o requerer",
+   "explicacao": "Quando nada é encontrado, a lei dá a quem sofreu a busca o direito de conhecer os motivos, mas ele precisa requerer. A banca transforma o pedido em comunicação automática ou nega a informação.",
+   "comentarios": [
+    "O artigo manda comunicar os motivos a quem tiver sofrido a busca, se o requerer.",
+    "Não há prazo de 24 horas nem comunicação automática. A lei exige o requerimento.",
+    "O destinatário é quem sofreu a busca. A lei não reserva a informação ao Ministério Público.",
+    "A comunicação não depende de ilegalidade. Basta que nada tenha sido encontrado e que haja requerimento.",
+    "O sigilo não afasta este direito. O art. 247 manda comunicar os motivos a quem requerer."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "orgao",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "É um direito de quem passou pela busca sem resultado. Veja se ele acontece sozinho ou se alguém tem de pedir.",
+   "macete": "Busca sem resultado: quem sofreu pede e recebe os motivos."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Agentes seguem, sem interrupção, um veículo que leva objetos roubados e cruzam a divisa com outro Estado. Segundo o art. 250 do CPP, para apreender os objetos eles:",
+   "alternativas": [
+    "devem parar, porque a divisa do Estado encerra a diligência.",
+    "podem seguir, mas só depois de avisar a autoridade local.",
+    "podem seguir e se apresentam à autoridade local antes ou depois.",
+    "podem seguir, sem se apresentar a ninguém.",
+    "podem seguir só com carta precatória."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 250",
+   "trecho": "poderão penetrar no território de jurisdição alheia, ainda que de outro Estado",
+   "explicacao": "Quem vai no seguimento de pessoa ou coisa pode entrar em território de jurisdição alheia, ainda que de outro Estado. A apresentação à autoridade local vem antes ou depois da diligência, conforme a urgência. A banca exige aviso prévio em todos os casos.",
+   "comentarios": [
+    "A lei permite entrar em território de jurisdição alheia, ainda que de outro Estado, no seguimento da coisa.",
+    "O aviso prévio não é obrigatório sempre. A apresentação pode ser antes ou depois, conforme a urgência.",
+    "É o art. 250: a apresentação ocorre antes da diligência ou após, conforme a urgência desta.",
+    "A entrada é permitida, mas os agentes devem se apresentar à competente autoridade local.",
+    "A precatória serve para pedir ato a outro juízo. No seguimento da coisa, a lei dispensa essa espera."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A coisa está em fuga. Lembre o que a lei diz sobre a divisa e sobre o momento de procurar a autoridade do lugar.",
+   "macete": "No seguimento, atravessa até divisa de Estado e se apresenta antes ou depois."
+  }
+ ]
+}

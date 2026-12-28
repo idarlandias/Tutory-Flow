@@ -1,0 +1,403 @@
+{
+ "chave": "quiz-ctb-registro-licenciamento-escolares",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Registro, licenciamento, escolares e motofrete (CTB, arts. 120 a 139-B)",
+ "assunto": "Registro, licenciamento e conducao de escolares (art. 120-139)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Registro e débitos",
+   "pontos": [
+    {
+     "texto": "Compra: 30 dias para o novo certificado. Mudança de Município, categoria ou característica: providência imediata.",
+     "base": "CTB, art. 123, § 1º"
+    },
+    {
+     "texto": "Débitos impedem a emissão de novo certificado, mesmo que a infração seja de outra pessoa.",
+     "base": "CTB, art. 128"
+    },
+    {
+     "texto": "Débitos não impedem a baixa do registro. O § 2º foi incluído em 2022.",
+     "base": "CTB, art. 126, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Licenciamento",
+   "pontos": [
+    {
+     "texto": "O primeiro é feito junto com o registro. Depois, é anual.",
+     "base": "CTB, arts. 130 e 131, § 1º"
+    },
+    {
+     "texto": "O porte do certificado é dispensado se a fiscalização consegue consultar o sistema.",
+     "base": "CTB, art. 133, parágrafo único"
+    },
+    {
+     "texto": "Carroça e bicicleta seguem a lei municipal. O ciclomotor saiu dessa lista em 2015.",
+     "base": "CTB, art. 129"
+    }
+   ]
+  },
+  {
+   "titulo": "Escolar, aluguel e motofrete",
+   "pontos": [
+    {
+     "texto": "Escolar: nunca mais alunos do que a capacidade do fabricante. O condutor tem mais de 21 anos e categoria D.",
+     "base": "CTB, arts. 137 e 138"
+    },
+    {
+     "texto": "Veículo de aluguel depende de autorização do poder público concedente.",
+     "base": "CTB, art. 135"
+    },
+    {
+     "texto": "Motofrete: gás de cozinha e água mineral só com side-car. Combustível é proibido.",
+     "base": "CTB, art. 139-A, § 2º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Débitos do veículo impedem a baixa do registro?",
+   "verso": "Não. Eles impedem a expedição de novo certificado, mas não a baixa.",
+   "base": "CTB, arts. 126, § 2º, e 128"
+  },
+  {
+   "id": "c02",
+   "frente": "Mudei de Município. Qual é o prazo para o novo certificado?",
+   "verso": "As providências são imediatas.",
+   "base": "CTB, art. 123, II e § 1º"
+  },
+  {
+   "id": "c03",
+   "frente": "Quando é feito o primeiro licenciamento?",
+   "verso": "Junto com o registro.",
+   "base": "CTB, art. 131, § 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Onde fica a autorização do veículo escolar?",
+   "verso": "Afixada na parte interna, em local visível, com a lotação permitida.",
+   "base": "CTB, art. 137"
+  },
+  {
+   "id": "c05",
+   "frente": "O ciclomotor ainda segue a lei municipal de registro do art. 129?",
+   "verso": "Não. O artigo trata só de propulsão humana e tração animal.",
+   "base": "CTB, art. 129"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem autoriza o táxi para fins de registro como aluguel?",
+   "verso": "O poder público concedente.",
+   "base": "CTB, art. 135"
+  },
+  {
+   "id": "c07",
+   "frente": "Que carga perigosa ou em galão o motofrete pode levar?",
+   "verso": "Gás de cozinha e galões de água mineral, com o auxílio de side-car.",
+   "base": "CTB, art. 139-A, § 2º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Lívia morava em Jaguaribe e se mudou de vez para Iguatu. O carro continua registrado no Município antigo. Uma amiga disse que basta esperar o próximo licenciamento. Segundo o art. 123 do CTB, Lívia deve:",
+   "alternativas": [
+    "comunicar o novo endereço em até 30 dias, e nada mais",
+    "providenciar novo Certificado de Registro em até 60 dias",
+    "providenciar novo Certificado de Registro, de imediato",
+    "aguardar o licenciamento anual para mudar o endereço"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 123, II e § 1º",
+   "trecho": "sendo que nos demais casos as providências deverão ser imediatas",
+   "explicacao": "O art. 123 separa dois casos. Na compra, o prazo é de 30 dias. Na mudança de Município, de característica ou de categoria, a providência é imediata. Mudança de casa no mesmo Município só pede comunicação.",
+   "comentarios": [
+    "Essa é a regra para mudança dentro do mesmo Município. Lívia mudou de Município.",
+    "O novo certificado é exigido, mas as providências são imediatas. Sessenta dias é o prazo do vendedor, no art. 134.",
+    "A mudança de Município exige novo certificado, e nesse caso as providências são imediatas.",
+    "O CTB não deixa esperar o licenciamento. A mudança de Município pede novo certificado de imediato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "Trocar de Município não é o mesmo que trocar de rua, nem o mesmo que comprar o carro. Cada caso tem o seu tempo.",
+   "macete": "Comprou: 30 dias. Mudou de Município, de característica ou de categoria: na hora."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um carro teve perda total e foi considerado irrecuperável. O dono quer pedir a baixa do registro, mas há multas e tributos em aberto vinculados ao veículo. Pelo texto atual do art. 126 do CTB, esses débitos:",
+   "alternativas": [
+    "não impedem a baixa do registro",
+    "impedem a baixa até a quitação",
+    "impedem a baixa só se forem multas",
+    "são perdoados com o pedido de baixa"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 126, § 2º, incluído pela Lei 14.440/2022",
+   "trecho": "A existência de débitos fiscais ou de multas de trânsito e ambientais vinculadas ao veículo não impede a baixa do registro",
+   "explicacao": "Compare dois artigos. Para dar baixa, os débitos não impedem, segundo o art. 126, § 2º. Para expedir novo certificado de registro, os débitos impedem, segundo o art. 128. A banca troca um pelo outro.",
+   "comentarios": [
+    "É o que diz o § 2º do art. 126, incluído em 2022. O débito continua existindo, mas não trava a baixa.",
+    "O § 2º do art. 126 diz o contrário. Quem exige a quitação é a emissão de novo certificado, no art. 128.",
+    "O texto fala em débitos fiscais e em multas de trânsito e ambientais. Nenhum deles impede a baixa.",
+    "A lei não perdoa a dívida. Ela só diz que o débito não impede a baixa do registro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "verbo",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Dar baixa é encerrar o registro. Emitir certificado novo é continuar. A lei trata os débitos de modo diferente em cada caso.",
+   "macete": "Débito trava o certificado novo, mas não trava a baixa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Rogério comprou um carro usado e pediu a transferência. O sistema mostrou multas de trânsito cometidas pelo antigo dono e ainda não pagas. Rogério alega que não foi ele quem cometeu as infrações. Segundo o art. 128 do CTB, o novo certificado:",
+   "alternativas": [
+    "será expedido, pois as multas são do antigo dono",
+    "será expedido, pois só os tributos impedem a emissão",
+    "não será expedido só se houver multa gravíssima",
+    "não será expedido enquanto houver esses débitos"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 128",
+   "trecho": "Não será expedido novo Certificado de Registro de Veículo enquanto houver débitos fiscais e de multas de trânsito e ambientais, vinculadas ao veículo, independentemente da responsabilidade",
+   "explicacao": "O débito segue o veículo na hora de emitir o novo certificado. Não adianta provar que outra pessoa cometeu a infração. Por isso o comprador deve consultar os débitos antes de fechar o negócio.",
+   "comentarios": [
+    "A lei diz independentemente da responsabilidade pelas infrações. O débito está ligado ao veículo.",
+    "O texto cita débitos fiscais e também multas de trânsito e ambientais.",
+    "A natureza da infração não importa. Qualquer multa vinculada ao veículo e não paga impede a emissão.",
+    "O art. 128 trava a emissão pelos débitos vinculados ao veículo, seja quem for o responsável pela infração."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "palavra",
+    "palavra",
+    null
+   ],
+   "dica": "A pergunta não é quem cometeu a infração. É a que a dívida está ligada.",
+   "macete": "A dívida segue o veículo, não importa quem errou."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Célia comprou seu primeiro carro novo e vai registrá-lo. Ela pergunta quando deve fazer o primeiro licenciamento, já que os seguintes serão anuais. Conforme o art. 131, § 1º, do CTB, o primeiro licenciamento será feito:",
+   "alternativas": [
+    "até 30 dias depois do registro do veículo",
+    "simultaneamente ao registro do veículo",
+    "no exercício seguinte ao do registro",
+    "antes do registro, na própria loja"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 131, § 1º",
+   "trecho": "O primeiro licenciamento será feito simultaneamente ao registro",
+   "explicacao": "O registro é feito uma vez e muda quando muda o dono, o Município, a categoria ou a característica. O licenciamento é anual. Só o primeiro licenciamento acontece junto com o registro.",
+   "comentarios": [
+    "Não há esse intervalo. Os 30 dias são do art. 123, para o comprador transferir a propriedade.",
+    "O § 1º do art. 131 junta os dois atos. O primeiro licenciamento acompanha o registro.",
+    "No exercício seguinte vem o segundo licenciamento. O primeiro é feito junto com o registro.",
+    "O CTB não antecipa o licenciamento para a loja. Ele é simultâneo ao registro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no carro zero que ainda não tem documento. Quantas idas ao órgão de trânsito a lei exige para começar?",
+   "macete": "Primeiro licenciamento, junto com o registro. Depois, todo ano."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma blitz, Heitor está sem o certificado de licenciamento, e o celular dele descarregou. O agente consegue acessar o sistema informatizado e vê que o veículo está licenciado. Segundo o art. 133 do CTB, o porte do documento, nesse caso:",
+   "alternativas": [
+    "é dispensado, pois o sistema permite a verificação",
+    "é obrigatório, sem nenhuma exceção no Código",
+    "é dispensado apenas para motocicletas e motonetas",
+    "é obrigatório, mas só nas rodovias federais"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 133, parágrafo único",
+   "trecho": "O porte será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado",
+   "explicacao": "A regra é portar o certificado de licenciamento anual. A exceção é a consulta ao sistema informatizado no momento da fiscalização, para verificar se o veículo está licenciado. A mesma lógica vale para a CNH, no art. 159.",
+   "comentarios": [
+    "O parágrafo único do art. 133 dispensa o porte quando a fiscalização pode consultar o sistema.",
+    "O porte é a regra, mas há exceção. O acesso ao sistema na hora da fiscalização dispensa o documento.",
+    "A dispensa não separa tipo de veículo. O que conta é o acesso ao sistema informatizado.",
+    "O CTB não divide a regra por tipo de via. A exceção é o acesso ao sistema."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "palavra",
+    "palavra"
+   ],
+   "dica": "Pense para que serve o documento na blitz. E se o agente já conseguiu essa informação de outro jeito?",
+   "macete": "Sistema acessível na hora, porte dispensado. Vale para o licenciamento e para a CNH."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Seu Raimundo usa uma carroça para trabalhar em Jaguaribe e quer saber quem define as regras de registro e licenciamento dela. Pelo art. 129 do CTB, o registro e o licenciamento de veículos de propulsão humana e de tração animal obedecem:",
+   "alternativas": [
+    "à legislação estadual do domicílio do proprietário",
+    "à mesma regra dos veículos automotores, no Estado",
+    "à legislação municipal do domicílio do proprietário",
+    "à resolução do Contran, igual em todo o país"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 129",
+   "trecho": "obedecerão à regulamentação estabelecida em legislação municipal do domicílio ou residência de seus proprietários",
+   "explicacao": "Carroça e bicicleta seguem a lei do Município. Fique atento: o texto antigo incluía o ciclomotor nessa lista, e a Lei 13.154/2015 o retirou. Se a prova puser ciclomotor no art. 129, está errado.",
+   "comentarios": [
+    "A competência indicada no art. 129 é municipal. O Estado cuida do registro dos veículos automotores.",
+    "A regra dos automotores está no art. 120. Tração animal e propulsão humana têm artigo próprio, o 129.",
+    "O art. 129 deixa a carroça e a bicicleta com a lei do Município onde mora o proprietário.",
+    "O art. 129 remete à legislação municipal, que pode variar de um Município para outro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Carroça e bicicleta são assunto local. Qual lei fica mais perto de quem as usa?",
+   "macete": "Propulsão humana e tração animal: lei do Município. Automotor: órgão executivo do Estado."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um motorista quer usar o carro como táxi e pedir o emplacamento de característica comercial. O órgão de trânsito pede um documento que ele ainda não tem. Segundo o art. 135 do CTB, para registro e licenciamento como veículo de aluguel, ele precisa de autorização:",
+   "alternativas": [
+    "do sindicato da categoria",
+    "do Conselho Nacional de Trânsito",
+    "do fabricante do veículo usado",
+    "do poder público concedente"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 135",
+   "trecho": "deverão estar devidamente autorizados pelo poder público concedente",
+   "explicacao": "O veículo de aluguel de passageiros só recebe registro, licenciamento e placa comercial com autorização do poder público concedente. A regra alcança as linhas regulares e qualquer serviço remunerado.",
+   "comentarios": [
+    "O sindicato representa a categoria, mas não concede o serviço. O art. 135 pede o poder público concedente.",
+    "O Contran é órgão normativo e não autoriza cada táxi. Quem autoriza é o poder público concedente.",
+    "O fabricante não participa dessa autorização. O serviço depende do poder público que o concede.",
+    "É o que exige o art. 135 para os veículos de aluguel usados em serviço remunerado de passageiros."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Táxi é um serviço remunerado que alguém delega. Procure quem delega.",
+   "macete": "Veículo de aluguel: antes da placa comercial, autorização de quem concede o serviço."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma van escolar tem capacidade de fábrica para quinze passageiros. Em um dia de chuva, a dona quer levar dezessete alunos, com autorização escrita dos pais. Segundo o art. 137 do CTB, essa condução é:",
+   "alternativas": [
+    "permitida, desde que os pais tenham autorizado por escrito",
+    "proibida, pois passa da capacidade fixada pelo fabricante",
+    "permitida, desde que o trajeto seja curto e urbano",
+    "proibida, exceto se houver um monitor a bordo"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 137",
+   "trecho": "sendo vedada a condução de escolares em número superior à capacidade estabelecida pelo fabricante",
+   "explicacao": "O art. 137 traz duas regras. A autorização fica afixada na parte interna, em local visível, com a lotação permitida. E o número de alunos nunca passa da capacidade do fabricante.",
+   "comentarios": [
+    "A autorização dos pais não muda o limite. A lei proíbe passar da capacidade do fabricante.",
+    "O art. 137 veda levar escolares em número superior à capacidade estabelecida pelo fabricante.",
+    "O art. 137 não abre exceção para trajeto curto ou urbano.",
+    "A presença de monitor não autoriza o excesso. O limite é a capacidade estabelecida pelo fabricante."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "verbo",
+    "conceito"
+   ],
+   "dica": "O limite de alunos tem uma referência técnica. Autorização de terceiro muda essa referência?",
+   "macete": "Escolar: a lotação do fabricante é o teto, sem exceção."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma escola vai contratar motorista para o transporte dos alunos e conferiu os requisitos do art. 138 do CTB. Na lista feita pela secretaria, um dos itens está em desacordo com a lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "O condutor deve ser habilitado na categoria D.",
+    "O condutor deve ser aprovado em curso especializado.",
+    "O condutor não pode ter mais de uma gravíssima em 12 meses.",
+    "O condutor deve ter idade superior a dezoito anos."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 138, I",
+   "trecho": "ter idade superior a vinte e um anos",
+   "explicacao": "O condutor de escolares precisa de idade superior a 21 anos, categoria D, curso especializado e no máximo uma infração gravíssima em 12 meses. O texto antigo barrava também a infração grave, e a banca ainda explora isso.",
+   "comentarios": [
+    "O item repete o inciso II do art. 138. A categoria exigida é a D.",
+    "O item repete o inciso V. O curso segue a regulamentação do Contran.",
+    "O item segue o inciso IV, na redação da Lei 14.071/2020. O limite é uma infração gravíssima no período.",
+    "A idade exigida é superior a vinte e um anos. É o item em desacordo com o art. 138, I."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Confira os itens um a um: idade, categoria, infrações e curso. Levar crianças pede mais do que a habilitação comum.",
+   "macete": "Condutor escolar: mais de 21 anos, categoria D, curso e no máximo uma gravíssima em 12 meses."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um motoboy cadastrado no motofrete recebeu pedidos de entrega de vários produtos. Ele quer saber o que pode levar na motocicleta, já que o CTB proíbe transportar combustíveis, inflamáveis, tóxicos e galões. A exceção do art. 139-A, § 2º, é para:",
+   "alternativas": [
+    "gás de cozinha e galões de água mineral, com side-car",
+    "gás de cozinha e galões de água mineral, sem side-car",
+    "gás de cozinha e galões de gasolina, com side-car",
+    "qualquer produto inflamável, em baú fechado"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 139-A, § 2º",
+   "trecho": "com exceção do gás de cozinha e de galões contendo água mineral, desde que com o auxílio de side-car",
+   "explicacao": "A regra é a proibição. A exceção tem dois produtos e uma condição: gás de cozinha e galões de água mineral, com o auxílio de side-car. A banca tira o side-car ou troca a água por combustível.",
+   "comentarios": [
+    "São os dois produtos liberados pelo § 2º, e a condição é usar o auxílio de side-car.",
+    "Os produtos estão certos, mas falta a condição. A lei exige o auxílio de side-car.",
+    "Gasolina é combustível e continua proibida. O galão liberado é o de água mineral.",
+    "O baú fechado não libera inflamável. A exceção é fechada: gás de cozinha e água mineral, com side-car."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "lista",
+    "lista"
+   ],
+   "dica": "A exceção tem produtos certos e uma condição de transporte. Confira as duas partes.",
+   "macete": "Motofrete: gás de cozinha e água mineral, só com side-car."
+  }
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "chave": "quiz-gu-eca",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Estatuto da Criança e do Adolescente (Lei 8.069/1990)",
+ "assunto": "Lei 8.069/1990 - Estatuto da Crianca e do Adolescente",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Lei 8.069/1990 (ECA) compilada, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Proteção",
+   "pontos": [
+    {
+     "texto": "Quem completa 12 anos já é adolescente: a criança vai até doze anos incompletos.",
+     "base": "ECA, art. 2º"
+    },
+    {
+     "texto": "Suspeita já basta para comunicar castigo físico ou maus-tratos ao Conselho Tutelar.",
+     "base": "ECA, art. 13"
+    },
+    {
+     "texto": "Menor de 16 anos viaja para fora da comarca sem autorização judicial se estiver com ascendente ou colateral maior, até o terceiro grau, com parentesco provado por documento.",
+     "base": "ECA, art. 83, § 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Ato infracional",
+   "pontos": [
+    {
+     "texto": "A apreensão é comunicada na hora ao juiz e à família ou à pessoa indicada pelo adolescente.",
+     "base": "ECA, art. 107"
+    },
+    {
+     "texto": "Antes do processo, a remissão é do Ministério Público e exclui o processo. Depois de iniciado, é do juiz e suspende ou extingue o processo.",
+     "base": "ECA, art. 126"
+    },
+    {
+     "texto": "Internação por descumprir medida anterior dura no máximo três meses. Nas outras hipóteses, o limite geral é de três anos.",
+     "base": "ECA, arts. 121, § 3º, e 122, § 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "Castigo físico usa a força e causa sofrimento físico ou lesão. Tratamento cruel ou degradante humilha, ameaça gravemente ou ridiculariza.",
+     "base": "ECA, art. 18-A"
+    },
+    {
+     "texto": "Decisão do Conselho Tutelar só é revista pelo juiz, e a pedido de quem tenha legítimo interesse.",
+     "base": "ECA, art. 137"
+    },
+    {
+     "texto": "Apreender sem flagrante e sem ordem escrita do juiz é crime, e não simples falha do serviço.",
+     "base": "ECA, art. 230"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Até que idade a pessoa é criança para o ECA?",
+   "verso": "Até doze anos incompletos. Dos doze aos dezoito, é adolescente.",
+   "base": "ECA, art. 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "A partir de que idade a pessoa pode adotar?",
+   "verso": "A partir de 18 anos, com pelo menos dezesseis anos a mais que o adotando.",
+   "base": "ECA, art. 42, caput e § 3º"
+  },
+  {
+   "id": "c03",
+   "frente": "Criança pode se hospedar em hotel sem os pais?",
+   "verso": "Não, salvo se estiver autorizada ou acompanhada pelos pais ou responsável.",
+   "base": "ECA, art. 82"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o prazo máximo da internação antes da sentença?",
+   "verso": "Quarenta e cinco dias.",
+   "base": "ECA, art. 108"
+  },
+  {
+   "id": "c05",
+   "frente": "Quais medidas não podem acompanhar a remissão?",
+   "verso": "A semiliberdade e a internação.",
+   "base": "ECA, art. 127"
+  },
+  {
+   "id": "c06",
+   "frente": "Em que casos cabe a internação?",
+   "verso": "Violência ou grave ameaça a pessoa, reiteração em infrações graves e descumprimento reiterado e injustificável de medida anterior.",
+   "base": "ECA, art. 122"
+  },
+  {
+   "id": "c07",
+   "frente": "Adolescente internado pode ficar incomunicável?",
+   "verso": "Não. Em nenhum caso haverá incomunicabilidade.",
+   "base": "ECA, art. 124, § 1º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "João completa doze anos hoje e pergunta a um guarda se ainda é considerado criança. Segundo o art. 2º do ECA, João é:",
+   "alternativas": [
+    "criança, pois a adolescência começa aos treze anos completos.",
+    "criança, pois é preciso ter quatorze anos para mudar de fase.",
+    "adolescente, situação que se mantém até os vinte e um anos.",
+    "adolescente, pois essa fase começa aos dez anos completos.",
+    "adolescente, pois a criança tem até doze anos incompletos."
+   ],
+   "correta": "E",
+   "base": "ECA, art. 2º",
+   "trecho": "a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade",
+   "explicacao": "A palavra que decide é incompletos: no dia do aniversário de doze anos, já é adolescente. Isso muda a consequência do ato infracional, porque criança só recebe medida de proteção.",
+   "comentarios": [
+    "O marco da lei são os doze anos completos, e não os treze.",
+    "Quatorze anos é a idade ligada ao trabalho, não à divisão entre criança e adolescente.",
+    "A adolescência termina aos dezoito. Dos dezoito aos vinte e um, o ECA só se aplica em casos expressos.",
+    "A pessoa de dez ou onze anos ainda é criança para o ECA. A mudança ocorre aos doze.",
+    "Ao completar doze anos, a pessoa deixa de ser criança. A adolescência vai dos doze aos dezoito anos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Repare na palavra do art. 2º que vem logo depois da idade. Ela decide o que acontece no dia do aniversário.",
+   "macete": "Criança: até 12 anos incompletos. Fez 12, já é adolescente, até os 18."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um agente leva à força um adolescente de 14 anos que apenas estava sentado na praça, sem flagrante de ato infracional nem ordem judicial. Pelo ECA, essa apreensão é:",
+   "alternativas": [
+    "regular, se ele for levado ao Conselho Tutelar no mesmo dia.",
+    "crime, com detenção de seis meses a dois anos.",
+    "infração administrativa, punida somente com multa.",
+    "crime, com reclusão de dois a quatro anos.",
+    "regular, se os pais forem avisados em até 24 horas."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 230",
+   "trecho": "Privar a criança ou o adolescente de sua liberdade, procedendo à sua apreensão sem estar em flagrante de ato infracional",
+   "explicacao": "O adolescente só perde a liberdade em flagrante ou por ordem escrita e fundamentada do juiz (art. 106). Fora disso, quem apreende comete crime. Não existe apreensão para averiguação.",
+   "comentarios": [
+    "O destino não corrige a apreensão. Faltou a base legal: flagrante ou ordem escrita do juiz.",
+    "O art. 230 pune quem priva criança ou adolescente de liberdade sem flagrante e sem ordem escrita do juiz.",
+    "A conduta está entre os crimes do ECA, com pena de detenção, e não entre as infrações administrativas.",
+    "É crime, mas a pena do art. 230 é de detenção de seis meses a dois anos.",
+    "Avisar a família é dever em toda apreensão legal, e não transforma em legal a que não tem fundamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "conceito",
+    "numero",
+    "verbo"
+   ],
+   "dica": "O adolescente só perde a liberdade em dois casos. Veja se algum deles aparece na cena e o que ocorre quando não há nenhum.",
+   "macete": "Apreender sem flagrante e sem ordem do juiz é crime: detenção de 6 meses a 2 anos."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma professora nota marcas no braço de um aluno de 8 anos e suspeita de maus-tratos em casa, mas não tem certeza. De acordo com o art. 13 do ECA, o caso:",
+   "alternativas": [
+    "deve ser comunicado ao Conselho Tutelar, depois de laudo médico.",
+    "pode ser comunicado ao Conselho Tutelar, se a direção concordar.",
+    "deve ser comunicado ao Conselho Tutelar, mesmo sendo só suspeita.",
+    "deve ser comunicado apenas à família, para preservar o aluno.",
+    "pode ser arquivado na escola, até que surjam novas marcas."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 13",
+   "trecho": "Os casos de suspeita ou confirmação de castigo físico, de tratamento cruel ou degradante e de maus-tratos",
+   "explicacao": "A banca troca suspeita por confirmação e deve por pode. O texto da lei traz suspeita ou confirmação e a expressão obrigatoriamente comunicados.",
+   "comentarios": [
+    "A lei não exige laudo nem confirmação. A suspeita já obriga a comunicar.",
+    "A comunicação é obrigatória. Não depende de escolha da direção da escola.",
+    "O artigo fala em casos de suspeita ou confirmação e torna a comunicação obrigatória.",
+    "O destinatário previsto na lei é o Conselho Tutelar, sem prejuízo de outras providências legais.",
+    "Esperar novas marcas descumpre o dever de comunicar a suspeita ao Conselho Tutelar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "verbo",
+    null,
+    "orgao",
+    "verbo"
+   ],
+   "dica": "Veja se o artigo pede certeza e se a escola pode escolher o que fazer.",
+   "macete": "Suspeita já obriga: maus-tratos vão ao Conselho Tutelar."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O ECA garante a crianças e adolescentes o direito de serem educados sem castigo físico. Para essa lei, castigo físico é a ação disciplinar ou punitiva:",
+   "alternativas": [
+    "com uso da força física, que cause sofrimento físico ou lesão.",
+    "com ou sem força física, que humilhe, ameace ou ridicularize.",
+    "com uso da força física, desde que cause lesão comprovada.",
+    "sem uso da força física, como a retirada de um brinquedo.",
+    "com uso da força física, somente se praticada pelos pais."
+   ],
+   "correta": "A",
+   "base": "ECA, art. 18-A, parágrafo único, I",
+   "trecho": "ação de natureza disciplinar ou punitiva aplicada com o uso da força física",
+   "explicacao": "São dois conceitos vizinhos: o castigo físico age sobre o corpo e o tratamento cruel ou degradante age sobre a dignidade. A banca troca as definições.",
+   "comentarios": [
+    "É a definição do art. 18-A. Basta o sofrimento físico, mesmo que não fique lesão.",
+    "Humilhar, ameaçar gravemente e ridicularizar são marcas do tratamento cruel ou degradante.",
+    "A lesão é uma das possibilidades. O sofrimento físico, sozinho, já caracteriza o castigo.",
+    "Sem força física não há castigo físico. Tirar um brinquedo não entra na definição da lei.",
+    "A regra também alcança responsáveis, agentes públicos e outras pessoas encarregadas de cuidar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "lista",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "A lei traz dois conceitos vizinhos: um atinge o corpo, o outro atinge a dignidade.",
+   "macete": "Castigo físico: força mais sofrimento ou lesão. Cruel ou degradante: humilha, ameaça gravemente ou ridiculariza."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Pedro, de 15 anos, vai viajar com a tia, irmã da mãe dele e maior de idade, para outro Estado. O parentesco está comprovado por documento. Segundo o ECA, a autorização judicial é:",
+   "alternativas": [
+    "exigida, pois só a companhia do pai ou da mãe a dispensa.",
+    "exigida, pois ele ainda não completou dezesseis anos.",
+    "dispensada, pois quem tem mais de doze anos viaja sozinho.",
+    "dispensada, pois a tia é colateral maior até o terceiro grau.",
+    "dispensada, somente se o Conselho Tutelar autorizar a viagem."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 83, § 1º, b, 1",
+   "trecho": "de ascendente ou colateral maior, até o terceiro grau, comprovado documentalmente o parentesco",
+   "explicacao": "Tio e tia são colaterais de terceiro grau. Avós também servem, por serem ascendentes. Quem não é parente precisa de autorização expressa do pai, da mãe ou do responsável.",
+   "comentarios": [
+    "A lei também aceita outros ascendentes, colaterais maiores até o terceiro grau e pessoa autorizada.",
+    "A idade de Pedro faz a regra valer, mas a companhia da tia é uma das exceções.",
+    "Antes dos dezesseis anos, viajar desacompanhado para fora da comarca exige autorização, salvo exceções.",
+    "O art. 83, § 1º, dispensa a autorização se o menor de 16 anos está com esse parente, provado por documento.",
+    "O Conselho Tutelar não participa dessa regra. Bastam a companhia e o documento do parentesco."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "numero",
+    "numero",
+    null,
+    "orgao"
+   ],
+   "dica": "Conte o grau de parentesco entre tia e sobrinho e lembre até onde a lei aceita parente como acompanhante.",
+   "macete": "Menor de 16 viaja no Brasil sem juiz com ascendente ou colateral maior até o 3º grau, provado por documento."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Marcos, de 10 anos, vai ao exterior só com o pai, e a mãe ficará no Brasil. Pelo art. 84 do ECA, a autorização judicial é dispensada se a mãe:",
+   "alternativas": [
+    "autorizar por mensagem de celular enviada ao pai.",
+    "autorizar expressamente, em documento com firma reconhecida.",
+    "comparecer ao aeroporto e não se opuser ao embarque.",
+    "assinar um termo perante o Conselho Tutelar da cidade.",
+    "tiver sido avisada da viagem com trinta dias de antecedência."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 84, II",
+   "trecho": "autorizado expressamente pelo outro através de documento com firma reconhecida",
+   "explicacao": "Para o exterior a regra é mais rígida: ou vão os dois pais, ou um deles com autorização do outro. A firma reconhecida é o detalhe que a banca retira.",
+   "comentarios": [
+    "A lei pede autorização expressa em documento com firma reconhecida. A mensagem não atende.",
+    "É a exigência do art. 84, II, para a viagem ao exterior na companhia de um dos pais.",
+    "A ausência de oposição não basta. A autorização precisa ser expressa e documentada.",
+    "O artigo não prevê termo no Conselho Tutelar, e sim documento com firma reconhecida.",
+    "Ser avisada é diferente de autorizar. O artigo também não prevê esse prazo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "orgao",
+    "numero"
+   ],
+   "dica": "Para fora do país a regra é mais formal. Pense em como provar a vontade de quem ficou.",
+   "macete": "Exterior com um só dos pais: o outro autoriza em documento com firma reconhecida."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um adolescente é apreendido em flagrante de ato infracional. Além da família ou da pessoa que ele indicar, a apreensão e o local onde ele se encontra serão comunicados, incontinenti:",
+   "alternativas": [
+    "ao Conselho Tutelar do Município.",
+    "ao Ministério Público estadual.",
+    "à direção da escola do adolescente.",
+    "à secretaria de assistência social.",
+    "à autoridade judiciária competente."
+   ],
+   "correta": "E",
+   "base": "ECA, art. 107",
+   "trecho": "à autoridade judiciária competente e à família do apreendido ou à pessoa por ele indicada",
+   "explicacao": "São dois avisos imediatos. Deixar a autoridade policial de fazê-los é crime (art. 231). Desde logo também se examina a possibilidade de liberação do adolescente.",
+   "comentarios": [
+    "O Conselho não está na lista do art. 107, que cita a autoridade judiciária e a família.",
+    "O Ministério Público atua depois, na apuração. A comunicação imediata do art. 107 é ao juiz.",
+    "Avisar a escola não está previsto e exporia o adolescente sem necessidade.",
+    "Esse órgão não aparece no artigo. A comunicação imediata tem dois destinos: o juiz e a família.",
+    "O art. 107 manda avisar na hora o juiz e a família do apreendido ou a pessoa por ele indicada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Pense em quem pode verificar logo se a apreensão foi legal.",
+   "macete": "Apreendeu adolescente, avisa na hora dois destinos: o juiz e a família, ou a pessoa que ele indicar."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Antes da sentença, o juiz determina a internação de um adolescente. Segundo o ECA, essa internação dura no máximo:",
+   "alternativas": [
+    "45 dias, e a decisão se baseia em prova definitiva de autoria e materialidade.",
+    "30 dias, e a decisão se baseia em indícios suficientes de autoria e materialidade.",
+    "45 dias, e a decisão se baseia em indícios suficientes de autoria e materialidade.",
+    "90 dias, e a decisão pode ser tomada sem demonstrar a necessidade da medida.",
+    "180 dias, e a decisão se baseia no pedido da autoridade policial."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 108 e parágrafo único",
+   "trecho": "A decisão deverá ser fundamentada e basear-se em indícios suficientes de autoria e materialidade",
+   "explicacao": "Quarenta e cinco dias é o número da internação provisória. O parágrafo único ainda exige decisão fundamentada, indícios suficientes e a necessidade imperiosa da medida.",
+   "comentarios": [
+    "O prazo está certo, mas a lei pede indícios suficientes. A prova completa é discutida no processo.",
+    "O fundamento está certo, mas o prazo máximo é de quarenta e cinco dias.",
+    "É o texto do art. 108: quarenta e cinco dias e decisão fundamentada em indícios suficientes.",
+    "O prazo é menor, e a lei exige demonstrar a necessidade imperiosa da internação.",
+    "Seis meses é o prazo de reavaliação da internação após a sentença, não o da internação provisória."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "A medida é provisória. Pense no tempo que combina com isso e no grau de prova possível antes da sentença.",
+   "macete": "Internação antes da sentença: 45 dias no máximo, com indícios suficientes e decisão fundamentada."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Apreendido em flagrante, um adolescente apresenta documento de identidade válido. Conforme o art. 109 do ECA, submetê-lo a identificação compulsória nos órgãos policiais é:",
+   "alternativas": [
+    "possível só para confrontação, se houver dúvida fundada.",
+    "possível sempre, por fazer parte da rotina de apreensão.",
+    "possível sempre que o ato infracional for grave.",
+    "proibido, mesmo que haja dúvida fundada sobre a identidade.",
+    "possível só com autorização escrita dos pais."
+   ],
+   "correta": "A",
+   "base": "ECA, art. 109",
+   "trecho": "salvo para efeito de confrontação, havendo dúvida fundada",
+   "explicacao": "O artigo tem regra e exceção. A regra protege quem já se identificou, e a exceção pede duas coisas: finalidade de confrontação e dúvida fundada.",
+   "comentarios": [
+    "A regra é não identificar de novo quem já é civilmente identificado. A dúvida fundada é a exceção.",
+    "A lei proíbe tratar isso como rotina quando o adolescente já tem identificação civil.",
+    "A gravidade do ato não é critério. O que autoriza é a dúvida fundada sobre a identidade.",
+    "A proibição não é absoluta: a confrontação é permitida quando há dúvida fundada.",
+    "A autorização dos pais não aparece no artigo. O critério é a dúvida fundada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "palavra",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "O artigo tem uma regra e uma exceção. Procure a frase que respeita as duas.",
+   "macete": "Já identificado, não se identifica de novo, salvo para confrontar quando há dúvida fundada."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um adolescente em liberdade assistida descumpre a medida de forma reiterada e injustificável. Com base nesse motivo, o ECA prevê que a internação é:",
+   "alternativas": [
+    "possível, por até três anos, decretada pelo juiz.",
+    "proibida, pois não houve violência nem grave ameaça.",
+    "possível, por até seis meses, decretada pelo Ministério Público.",
+    "possível, por no máximo três meses, decretada pelo juiz.",
+    "automática, sem necessidade de processo ou de nova decisão."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 122, III e § 1º",
+   "trecho": "não poderá ser superior a 3 (três) meses",
+   "explicacao": "O art. 122 tem três hipóteses de internação, e só a do descumprimento tem o limite curto. A banca costuma aplicar a ela o prazo geral de três anos.",
+   "comentarios": [
+    "Três anos é o limite geral da internação. Para o descumprimento de medida, são três meses.",
+    "A violência ou grave ameaça é só uma das três hipóteses de internação do art. 122.",
+    "O Ministério Público não decreta internação, e o prazo máximo nesse caso é de três meses.",
+    "É a hipótese do art. 122, III. O § 1º limita o prazo a três meses e exige decisão judicial.",
+    "A lei exige decisão judicial, depois do devido processo legal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "lista",
+    "orgao",
+    null,
+    "verbo"
+   ],
+   "dica": "O ECA tem três motivos para internar, e um deles tem limite próprio, diferente do geral.",
+   "macete": "Internação por descumprir medida: até 3 meses. Limite geral da internação: 3 anos."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Um adolescente recebe a medida de prestação de serviços à comunidade. O ECA determina que as tarefas sejam gratuitas e cumpridas:",
+   "alternativas": [
+    "por no mínimo seis meses, com no máximo oito horas por semana.",
+    "por até seis meses, com no máximo oito horas por semana.",
+    "por até seis meses, com no máximo vinte horas por semana.",
+    "por até um ano, com no máximo oito horas por semana.",
+    "por até três meses, com no máximo oito horas por dia."
+   ],
+   "correta": "B",
+   "base": "ECA, art. 117 e parágrafo único",
+   "trecho": "jornada máxima de oito horas semanais",
+   "explicacao": "O serviço não pode atrapalhar a escola nem o trabalho, por isso a jornada é curta. A banca troca o máximo de seis meses pelo mínimo de seis meses da liberdade assistida.",
+   "comentarios": [
+    "Mínimo de seis meses é a regra da liberdade assistida. Aqui, seis meses é o máximo.",
+    "O art. 117 limita o período a seis meses, e o parágrafo único limita a jornada a oito horas semanais.",
+    "O período está certo, mas a jornada semanal não pode passar de oito horas.",
+    "A jornada está certa, mas o período não pode exceder seis meses.",
+    "As oito horas são por semana, e não por dia, e o período pode ir até seis meses."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "O serviço não pode atrapalhar a escola nem o trabalho. Cuidado com a regra parecida da liberdade assistida.",
+   "macete": "Serviço à comunidade: até 6 meses e 8 horas por semana. Liberdade assistida: no mínimo 6 meses."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Antes de iniciado o procedimento judicial para apurar ato infracional, a remissão, como forma de exclusão do processo, pode ser concedida:",
+   "alternativas": [
+    "pela autoridade judiciária.",
+    "pela autoridade policial.",
+    "pelo Conselho Tutelar do Município em que ele mora.",
+    "pela Defensoria Pública.",
+    "pelo representante do Ministério Público."
+   ],
+   "correta": "E",
+   "base": "ECA, art. 126",
+   "trecho": "o representante do Ministério Público poderá conceder a remissão, como forma de exclusão do processo",
+   "explicacao": "O momento define quem concede e qual é o efeito. Antes do procedimento: Ministério Público e exclusão do processo. Depois: juiz e suspensão ou extinção.",
+   "comentarios": [
+    "O juiz concede a remissão depois de iniciado o procedimento, e o efeito é suspender ou extinguir o processo.",
+    "A polícia apura e encaminha o adolescente, mas não concede remissão.",
+    "O Conselho Tutelar é órgão não jurisdicional e não concede remissão.",
+    "A Defensoria defende o adolescente. A remissão antes do processo cabe ao Ministério Público.",
+    "O art. 126 dá essa atribuição ao Ministério Público antes do início do procedimento judicial."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "O momento decide quem concede. Pense em quem escolhe se leva ou não o caso ao juiz.",
+   "macete": "Antes do processo, o Ministério Público exclui. Depois, o juiz suspende ou extingue."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Os pais de uma criança não concordam com uma decisão do Conselho Tutelar. Segundo o ECA, essa decisão somente pode ser revista:",
+   "alternativas": [
+    "pelo prefeito, por ser o Conselho um órgão do Município.",
+    "pelo Ministério Público, de ofício ou a pedido dos pais.",
+    "pela autoridade judiciária, a pedido de quem tenha legítimo interesse.",
+    "pela autoridade judiciária, de ofício, a qualquer tempo.",
+    "pelo Conselho Municipal dos Direitos da Criança e do Adolescente, por recurso."
+   ],
+   "correta": "C",
+   "base": "ECA, art. 137",
+   "trecho": "somente poderão ser revistas pela autoridade judiciária a pedido de quem tenha legítimo interesse",
+   "explicacao": "O Conselho Tutelar é autônomo, por isso só o juiz revê o que ele decide. A segunda parte da regra, o pedido de quem tem interesse, é a que a banca apaga.",
+   "comentarios": [
+    "O Conselho integra a administração local, mas é autônomo. O prefeito não revê as decisões dele.",
+    "O Ministério Público pode levar o caso ao juiz, mas não revê a decisão por conta própria.",
+    "É o texto do art. 137: só o juiz revê, e alguém com legítimo interesse precisa pedir.",
+    "A autoridade está certa, mas a lei exige pedido de quem tenha legítimo interesse.",
+    "Esse conselho cuida da política de atendimento e não é instância de recurso do Conselho Tutelar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "conceito",
+    "orgao"
+   ],
+   "dica": "O Conselho é autônomo. Pense em quem pode rever o que ele decide e se age sozinho ou provocado.",
+   "macete": "Decisão do Conselho Tutelar: só o juiz revê, e só se alguém com legítimo interesse pedir."
+  },
+  {
+   "id": "q14",
+   "enunciado": "O ECA proíbe conduzir em compartimento fechado de veículo policial o adolescente a quem se atribua ato infracional, quando o transporte ocorrer:",
+   "alternativas": [
+    "sem a presença dos pais ou de um advogado dentro do próprio veículo policial.",
+    "por um ato praticado sem violência, já que nos atos graves não há restrição.",
+    "com menor de quatorze anos, já que acima dessa idade não há restrição.",
+    "em condições que atentem contra a dignidade ou tragam risco à integridade dele.",
+    "por mais de uma hora, já que em trajetos curtos não há restrição."
+   ],
+   "correta": "D",
+   "base": "ECA, art. 178",
+   "trecho": "em compartimento fechado de veículo policial, em condições atentatórias à sua dignidade",
+   "explicacao": "A regra interessa direto ao trabalho da guarda. O texto fala em condições atentatórias à dignidade ou que impliquem risco à integridade física ou mental, sob pena de responsabilidade.",
+   "comentarios": [
+    "A lei não exige pais nem advogado na viatura. O foco são as condições do transporte.",
+    "A gravidade do ato não afasta a proteção, que vale para qualquer ato infracional.",
+    "A proteção vale para todo adolescente, sem distinção por idade.",
+    "O art. 178 protege a dignidade e a integridade física ou mental do adolescente transportado.",
+    "O artigo não mede o tempo do trajeto. O que importa são as condições do transporte."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "A regra protege a pessoa transportada. Pense no que esse tipo de compartimento pode causar a ela.",
+   "macete": "Compartimento fechado de viatura: proibido quando fere a dignidade ou traz risco à integridade."
+  }
+ ]
+}

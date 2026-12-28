@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-di-acao-penal",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Ação penal (CPP, arts. 24 a 62, e CP, arts. 100 a 106)",
+ "assunto": "Acao penal: especies",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código de Processo Penal, arts. 24 a 62, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem move a ação",
+   "pontos": [
+    {
+     "texto": "A ação penal é pública, salvo quando a lei diz expressamente que é privada.",
+     "base": "CP, art. 100"
+    },
+    {
+     "texto": "Crime contra o patrimônio ou interesse da União, do Estado ou do Município é sempre de ação pública.",
+     "base": "CPP, art. 24, § 2º"
+    },
+    {
+     "texto": "Na ação subsidiária, o Ministério Público continua presente e pode retomar a ação se o querelante for negligente.",
+     "base": "CPP, art. 29"
+    }
+   ]
+  },
+  {
+   "titulo": "Prazos e marcos",
+   "pontos": [
+    {
+     "texto": "A vítima pode voltar atrás na representação até o oferecimento da denúncia. O marco não é o recebimento pelo juiz.",
+     "base": "CPP, art. 25"
+    },
+    {
+     "texto": "Queixa ou representação: 6 meses, contados do dia em que se sabe quem é o autor. Na violência doméstica e familiar contra a mulher, são 12 meses.",
+     "base": "CPP, art. 38"
+    },
+    {
+     "texto": "Denúncia: 5 dias com réu preso e 15 com réu solto, contados de quando o Ministério Público recebe os autos.",
+     "base": "CPP, art. 46"
+    }
+   ]
+  },
+  {
+   "titulo": "Como a ação privada acaba",
+   "pontos": [
+    {
+     "texto": "Renúncia vem antes da queixa, não depende de aceitação e se estende a todos os autores.",
+     "base": "CPP, art. 49"
+    },
+    {
+     "texto": "Perdão vem depois da queixa, aproveita a todos e não vale para quem recusa.",
+     "base": "CPP, art. 51"
+    },
+    {
+     "texto": "Perempção pune o descuido do querelante: processo parado por 30 dias seguidos, por exemplo.",
+     "base": "CPP, art. 60"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem pode oferecer a queixa se a vítima morre?",
+   "verso": "O cônjuge, o ascendente, o descendente ou o irmão.",
+   "base": "CPP, art. 31"
+  },
+  {
+   "id": "c02",
+   "frente": "O querelado intimado do perdão fica em silêncio por três dias. O que acontece?",
+   "verso": "O silêncio importa aceitação do perdão.",
+   "base": "CPP, art. 58"
+  },
+  {
+   "id": "c03",
+   "frente": "O Ministério Público pode desistir da ação penal?",
+   "verso": "Não. O art. 42 do CPP proíbe a desistência.",
+   "base": "CPP, art. 42"
+  },
+  {
+   "id": "c04",
+   "frente": "Até quando se admite o perdão do ofendido?",
+   "verso": "Até passar em julgado a sentença condenatória. Depois disso, não é mais admissível.",
+   "base": "CP, art. 106, § 2º"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual o prazo do Ministério Público para aditar a queixa?",
+   "verso": "3 dias, contados do recebimento dos autos.",
+   "base": "CPP, art. 46, § 2º"
+  },
+  {
+   "id": "c06",
+   "frente": "O que a denúncia ou a queixa deve conter?",
+   "verso": "O fato criminoso com suas circunstâncias, a qualificação do acusado, a classificação do crime e, quando necessário, as testemunhas.",
+   "base": "CPP, art. 41"
+  },
+  {
+   "id": "c07",
+   "frente": "Quando começa a decadência na ação privada subsidiária?",
+   "verso": "No dia em que se esgota o prazo para o oferecimento da denúncia.",
+   "base": "CPP, art. 38"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Vítima de ameaça em uma briga de vizinhos, Joel representou contra o autor. O Ministério Público já ofereceu a denúncia, mas o juiz ainda não a recebeu. Joel quer voltar atrás. Pelo art. 25 do CPP, a representação:",
+   "alternativas": [
+    "pode ser retirada, pois a denúncia ainda não foi recebida pelo juiz.",
+    "pode ser retirada a qualquer tempo, até o fim do processo.",
+    "não pode ser retirada, pois é irretratável desde que foi feita.",
+    "não pode ser retirada, pois a denúncia já foi oferecida.",
+    "pode ser retirada, se o autor da ameaça concordar por escrito."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 25; CP, art. 102",
+   "trecho": "A representação será irretratável, depois de oferecida a denúncia",
+   "explicacao": "Oferecer é ato do Ministério Público. Receber é ato do juiz e vem depois. A banca troca uma palavra pela outra para alargar o prazo da vítima.",
+   "comentarios": [
+    "O marco da lei é o oferecimento, feito pelo Ministério Público, e não o recebimento, feito pelo juiz.",
+    "A lei fixa um limite. A vítima perde essa possibilidade quando a denúncia é oferecida.",
+    "A vítima pode voltar atrás por algum tempo. A representação só se torna irretratável depois de oferecida a denúncia.",
+    "Depois de oferecida a denúncia, a representação é irretratável, mesmo que o juiz ainda não a tenha recebido.",
+    "A concordância do autor importa no perdão da ação privada. A retratação da representação não depende dele."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repare em qual ato já aconteceu: o do promotor ou o do juiz.",
+   "macete": "Ofereceu a denúncia, acabou a retratação.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em janeiro, a honra de Vanderlei foi ofendida por mensagens anônimas, em crime que só se processa por queixa. Ele só descobriu quem era o autor em maio. Não há violência doméstica. O prazo de decadência para a queixa é de:",
+   "alternativas": [
+    "6 meses, contados do dia em que o crime ocorreu.",
+    "6 meses, contados do dia em que ele soube quem é o autor.",
+    "12 meses, contados do dia em que ele soube quem é o autor.",
+    "3 meses, contados do registro da ocorrência na delegacia.",
+    "30 dias, contados do fim do inquérito policial."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 38",
+   "trecho": "dentro do prazo de seis meses, contado do dia em que vier a saber quem é o autor do crime",
+   "explicacao": "São dois dados para guardar: o número e o ponto de partida. A banca acerta um e troca o outro. Na ação privada subsidiária, a contagem começa quando se esgota o prazo da denúncia.",
+   "comentarios": [
+    "O número está certo, mas o início não. A contagem parte do dia em que a vítima soube quem é o autor.",
+    "É a regra geral do art. 38 do CPP. Sem conhecer o autor, a vítima não tem contra quem oferecer a queixa.",
+    "O prazo de 12 meses é para crimes no âmbito de violência doméstica e familiar contra a mulher.",
+    "Esse prazo não existe nessa regra, e o registro da ocorrência não dá início à contagem.",
+    "Trinta dias aparecem em outra regra, a da perempção. A decadência da queixa tem prazo e início próprios."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Confira duas coisas: o tamanho do prazo e o dia em que ele começa.",
+   "macete": "Decadência: 6 meses de quando se sabe quem é o autor.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Preso em flagrante no dia 2, Cláudio continuou preso durante o inquérito, e o Ministério Público recebeu os autos no dia 10. Pela regra geral do art. 46 do CPP, o prazo para oferecer a denúncia é de:",
+   "alternativas": [
+    "5 dias, contados da data em que o Ministério Público recebeu os autos.",
+    "5 dias, contados da data da prisão em flagrante.",
+    "10 dias, contados da data em que o Ministério Público recebeu os autos.",
+    "15 dias, contados da data em que o Ministério Público recebeu os autos.",
+    "3 dias, contados da conclusão do relatório do delegado."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 46",
+   "trecho": "estando o réu preso, será de 5 dias, contado da data em que o órgão do Ministério Público receber os autos do inquérito policial",
+   "explicacao": "Preso tem prazo menor, porque a demora pesa mais para quem está sem liberdade. Além do número, a prova cobra o início: o dia em que os autos chegam ao Ministério Público.",
+   "comentarios": [
+    "Com o réu preso, são 5 dias. O prazo parte do recebimento dos autos do inquérito pelo Ministério Público.",
+    "O número é esse, mas o início é outro. A prisão conta para o prazo do inquérito, e não para o da denúncia.",
+    "Dez dias é o prazo geral para terminar o inquérito com indiciado preso. A denúncia tem prazo menor.",
+    "Quinze dias é o prazo para réu solto ou afiançado. Cláudio está preso.",
+    "Três dias é o prazo para o Ministério Público aditar a queixa. A denúncia segue outra regra."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Não confunda o prazo da polícia com o prazo do promotor.",
+   "macete": "Denúncia: preso 5, solto 15, sempre a partir dos autos.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Dois homens, juntos, cometeram contra Mirtes um crime de ação penal privada. Antes de oferecer a queixa, ela declarou por escrito que renunciava a processar um deles, que era seu amigo. Pelo CPP, a renúncia:",
+   "alternativas": [
+    "vale só para o amigo, e a queixa segue contra o outro.",
+    "só vale para o amigo se ele a aceitar em três dias.",
+    "não tem efeito, pois a queixa é obrigatória para a vítima.",
+    "só tem efeito depois de homologada pelo Ministério Público.",
+    "estende-se a todos os autores do crime."
+   ],
+   "correta": "E",
+   "base": "CPP, arts. 48 e 49",
+   "trecho": "A renúncia ao exercício do direito de queixa, em relação a um dos autores do crime, a todos se estenderá",
+   "explicacao": "É o princípio da indivisibilidade. Ou a vítima processa todos os autores conhecidos, ou não processa nenhum. Isso evita que a ação privada seja usada como vingança ou favor.",
+   "comentarios": [
+    "A ação privada é indivisível. A vítima não escolhe processar um autor e poupar o outro.",
+    "A aceitação é exigida no perdão, que ocorre depois de iniciada a ação. A renúncia não depende dela.",
+    "Na ação privada, a vítima decide se quer processar. Quem está obrigado a agir é o Ministério Público, na ação pública.",
+    "A lei não exige homologação. O Ministério Público vela pela indivisibilidade, mas a renúncia é ato da vítima.",
+    "O art. 49 do CPP diz que a renúncia em relação a um dos autores a todos se estende."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "Pense se a vítima pode escolher quem vai responder pelo mesmo crime.",
+   "macete": "Renunciou a um, renunciou a todos.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em ação penal privada já em curso contra três querelados, o querelante perdoou um deles. Os três foram informados: dois aceitaram e um recusou, porque queria provar a sua inocência. De acordo com o CPP, o perdão:",
+   "alternativas": [
+    "só beneficia aquele que foi citado pelo querelante.",
+    "beneficia os três, inclusive o que o recusou.",
+    "beneficia os dois que aceitaram, mas não o que recusou.",
+    "fica sem efeito para todos, pois um dos três recusou.",
+    "é proibido depois de iniciada a ação penal privada."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 51; CP, art. 106",
+   "trecho": "O perdão concedido a um dos querelados aproveitará a todos, sem que produza, todavia, efeito em relação ao que o recusar",
+   "explicacao": "Renúncia vem antes da queixa e não depende de aceitação. Perdão vem depois e depende. Os dois se estendem a todos os autores, mas o perdão respeita quem prefere continuar no processo para provar sua inocência.",
+   "comentarios": [
+    "O perdão dado a um dos querelados aproveita a todos. Só fica de fora quem o recusa.",
+    "O perdão é bilateral, isto é, depende de aceitação. Para quem recusa, ele não produz efeito.",
+    "O perdão se estende a todos os querelados, sem produzir efeito em relação ao que o recusar.",
+    "A recusa só vale para quem recusou. Ela não prejudica os demais querelados.",
+    "É nesse momento que o perdão existe. Ele só deixa de ser admitido depois do trânsito em julgado da condenação."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare perdão e renúncia: um deles precisa da concordância do outro lado.",
+   "macete": "Perdão: vale para todos, menos para quem recusa.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em um crime que só se processa por queixa, a querelante deixou o processo parado, sem promover o andamento dele, por 40 dias seguidos. Conforme o art. 60 do CPP, ocorre:",
+   "alternativas": [
+    "decadência, pois a querelante perdeu o prazo de seis meses.",
+    "renúncia tácita, pois a querelante mostrou desinteresse.",
+    "perdão tácito, que depende de aceitação do querelado.",
+    "perempção, pois o processo ficou parado por 30 dias seguidos ou mais.",
+    "nenhum efeito, pois a perempção só ocorre após 60 dias."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 60, I",
+   "trecho": "o querelante deixar de promover o andamento do processo durante 30 dias seguidos",
+   "explicacao": "Perempção é o castigo pela falta de cuidado do querelante com a própria ação. Também ocorre se ele falta sem motivo a ato em que devia estar, ou se não pede a condenação nas alegações finais.",
+   "comentarios": [
+    "A decadência atinge o direito de oferecer a queixa. Aqui a ação já tinha começado.",
+    "A renúncia ocorre antes da queixa. Abandonar a ação já iniciada tem outro nome e outra regra.",
+    "A lei trata a paralisação do processo de forma própria, sem exigir aceitação do querelado.",
+    "Deixar de promover o andamento durante 30 dias seguidos torna perempta a ação. Foram 40 dias.",
+    "O prazo de 60 dias é para os sucessores continuarem a ação quando o querelante morre ou fica incapaz."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "numero"
+   ],
+   "dica": "Veja em que fase o processo estava e de quem era o dever de levá-lo adiante.",
+   "macete": "Perempção: 30 dias parado, 60 para os sucessores assumirem.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um crime atingiu o patrimônio de um Município, e o prefeito quer saber quem moverá a ação penal. Pelo art. 24, § 2º, do CPP, seja qual for o crime, nesse caso a ação penal será:",
+   "alternativas": [
+    "privada, movida pelo prefeito.",
+    "pública, movida pelo Ministério Público.",
+    "privada, movida pelo procurador do Município.",
+    "privada subsidiária da pública.",
+    "popular, aberta a qualquer cidadão."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 24, § 2º",
+   "trecho": "quando praticado em detrimento do patrimônio ou interesse da União, Estado e Município, a ação penal será pública",
+   "explicacao": "A regra evita que a punição dependa da vontade de um administrador. Se a vítima é a União, o Estado ou o Município, a titularidade é do Ministério Público.",
+   "comentarios": [
+    "A lei escolheu outro caminho. O interesse atingido é de todos, e quem acusa é o Ministério Público.",
+    "O interesse atingido é de toda a coletividade. A lei inclui também a União e o Estado na mesma regra.",
+    "O advogado público defende o Município em outros processos. A ação penal, nesse caso, cabe ao Ministério Público.",
+    "Essa ação só aparece quando o Ministério Público não age no prazo legal. Não é a regra para esses crimes.",
+    "A ação popular é instrumento cível para anular atos lesivos. Não serve para acusar alguém de crime comum."
+   ],
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em quem é atingido quando o bem lesado é de todos.",
+   "macete": "Bem público atingido: ação pública.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "O Ministério Público perdeu o prazo da denúncia, e a vítima ofereceu queixa subsidiária. Depois, ela abandonou o processo por descuido. Segundo o art. 29 do CPP, o Ministério Público:",
+   "alternativas": [
+    "poderá retomar a ação como parte principal.",
+    "nada poderá fazer, pois perdeu a titularidade da ação.",
+    "deverá pedir a perempção da ação penal subsidiária.",
+    "só poderá recorrer da sentença, sem outros poderes.",
+    "poderá desistir da ação, por falta de interesse da vítima."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 29",
+   "trecho": "no caso de negligência do querelante, retomar a ação como parte principal",
+   "explicacao": "Na subsidiária, a vítima entra porque o Ministério Público demorou, mas o crime não muda de natureza. Por isso ele acompanha tudo e pode reassumir. A banca tenta aplicar aqui a perempção, que é da ação só privada.",
+   "comentarios": [
+    "No caso de negligência do querelante, a lei permite que o Ministério Público retome a ação. O crime continua de ação pública.",
+    "A demora não retira a titularidade. A lei mantém para ele vários poderes dentro da ação subsidiária.",
+    "A perempção é própria dos casos em que somente se procede mediante queixa. Aqui o crime é de ação pública.",
+    "Ele também pode aditar a queixa, repudiá-la com denúncia substitutiva, fornecer provas e intervir em todos os termos.",
+    "O art. 42 do CPP proíbe o Ministério Público de desistir da ação penal."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "lista",
+    "conceito"
+   ],
+   "dica": "Lembre que o crime, na origem, é de ação pública. Isso mudou com a demora?",
+   "macete": "Subsidiária abandonada volta para o Ministério Público.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Muito abalada, Ruth foi à delegacia e contou em voz alta, sem trazer nada escrito, que queria a punição do autor de um crime de ação pública condicionada. Sobre o direito de representação, o art. 39 do CPP permite que ele seja exercido:",
+   "alternativas": [
+    "só por escrito, com assinatura reconhecida em cartório.",
+    "só pessoalmente, sem possibilidade de procurador.",
+    "por declaração oral, mas feita apenas ao juiz.",
+    "só por petição de advogado dirigida ao Ministério Público.",
+    "por declaração escrita ou oral, inclusive à autoridade policial."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 39, caput e § 1º",
+   "trecho": "mediante declaração, escrita ou oral, feita ao juiz, ao órgão do Ministério Público, ou à autoridade policial",
+   "explicacao": "A representação é simples de propósito. O que importa é a vontade clara da vítima de ver o autor processado. A lei aceita três destinatários e duas formas.",
+   "comentarios": [
+    "A lei aceita a declaração oral. Nesse caso, a autoridade a reduz a termo, isto é, põe por escrito.",
+    "A lei admite procurador com poderes especiais. O exercício não é apenas pessoal.",
+    "A declaração oral vale, mas pode ser feita também ao Ministério Público ou à autoridade policial.",
+    "A representação não exige advogado. A própria vítima pode declarar sua vontade na delegacia.",
+    "O texto cita declaração escrita ou oral, feita ao juiz, ao órgão do Ministério Público ou à autoridade policial."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    "orgao",
+    "palavra",
+    null
+   ],
+   "dica": "A lei quis facilitar a vida da vítima. Pense na forma e em quem pode receber.",
+   "macete": "Representação: escrita ou oral, ao juiz, ao promotor ou ao delegado.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Vítima de crime de ação privada, Plínio recebeu do autor uma indenização pelo dano sofrido. Ainda dentro do prazo, quer oferecer a queixa. Pelo art. 104, parágrafo único, do Código Penal, o recebimento da indenização:",
+   "alternativas": [
+    "implica renúncia tácita ao direito de queixa.",
+    "implica perdão do ofendido, que extingue a ação.",
+    "não implica renúncia tácita ao direito de queixa.",
+    "impede a queixa, se o valor cobriu todo o dano.",
+    "suspende o prazo da queixa até o pagamento total."
+   ],
+   "correta": "C",
+   "base": "CP, art. 104, parágrafo único",
+   "trecho": "não a implica, todavia, o fato de receber o ofendido a indenização do dano causado pelo crime",
+   "explicacao": "Renúncia tácita é a que se percebe pela conduta, quando a vítima faz algo incompatível com a vontade de processar. A indenização é direito dela e não conta como desistência, pela regra do Código Penal.",
+   "comentarios": [
+    "A lei diz o contrário de forma expressa. Receber a reparação não mostra vontade de desistir do processo.",
+    "O perdão supõe ação em andamento e depende de aceitação. No caso, a queixa nem foi oferecida.",
+    "A renúncia tácita exige ato incompatível com a vontade de processar. A lei ressalva o recebimento da indenização.",
+    "O valor pago não muda a regra. A lei não distingue indenização total ou parcial.",
+    "O prazo de decadência não para por causa do pagamento. A lei não prevê essa suspensão."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte se aceitar a reparação de um dano mostra que a pessoa desistiu de processar.",
+   "macete": "Receber indenização não é renunciar à queixa.",
+   "conferido": true
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-lo-proposicoes-e-negacao",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Proposições, negação e equivalência, rodada 2",
+ "assunto": "Raciocinio logico e nocoes de logica",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, A Linguagem dos Teoremas, Parte I",
+  "url": "https://portaldaobmep.impa.br/uploads/material_teorico/cag55n75xyko.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Negar em etapas",
+   "pontos": [
+    {
+     "texto": "Ache o conectivo principal, negue por ele e só depois entre nos parênteses.",
+     "base": "Método"
+    },
+    {
+     "texto": "Negação de se p, então (q e r): p, e não q ou não r. A primeira parte fica como está.",
+     "base": "Negação da condicional"
+    },
+    {
+     "texto": "Negação do se, e somente se: um ou outro, mas não os dois. Negar as duas partes devolve a mesma frase.",
+     "base": "Negação da bicondicional"
+    },
+    {
+     "texto": "Todo vira algum não. Algum vira nenhum. Nunca troque todo por nenhum ao negar.",
+     "base": "Quantificadores"
+    }
+   ]
+  },
+  {
+   "titulo": "Equivaler",
+   "pontos": [
+    {
+     "texto": "Contrapositiva com e no começo: ao inverter e negar, o e vira ou.",
+     "base": "(p ∧ q) → r equivale a ~r → (~p ∨ ~q)"
+    },
+    {
+     "texto": "P somente se q é o mesmo que se p, então q. O que vem depois de somente se é necessário.",
+     "base": "Condição necessária"
+    },
+    {
+     "texto": "Nenhum A é B é o mesmo que todo A é não B.",
+     "base": "Quantificadores"
+    }
+   ]
+  },
+  {
+   "titulo": "Argumentos",
+   "pontos": [
+    {
+     "texto": "Válido é o argumento em que não dá para ter premissas verdadeiras e conclusão falsa.",
+     "base": "Validade"
+    },
+    {
+     "texto": "O ou comum aceita os dois casos juntos. Só o ou, ou exclui um deles.",
+     "base": "Disjunção"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é a negação de p se, e somente se q?",
+   "verso": "Ou p, ou q, mas não ambos.",
+   "base": "Bicondicional"
+  },
+  {
+   "id": "c02",
+   "frente": "Como se escreve p somente se q com se, então?",
+   "verso": "Se p, então q.",
+   "base": "Condição necessária"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a negação de nenhum agente faltou?",
+   "verso": "Pelo menos um agente faltou.",
+   "base": "Quantificadores"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é a negação de algum fiscal não assinou?",
+   "verso": "Todo fiscal assinou.",
+   "base": "Quantificadores"
+  },
+  {
+   "id": "c05",
+   "frente": "De se p, então q e se q, então r, o que se conclui?",
+   "verso": "Se p, então r.",
+   "base": "Cadeia de condicionais"
+  },
+  {
+   "id": "c06",
+   "frente": "Há obra ou há desvio. Sei que há obra. Posso negar o desvio?",
+   "verso": "Não. O ou comum permite os dois juntos.",
+   "base": "Disjunção inclusiva"
+  },
+  {
+   "id": "c07",
+   "frente": "O que é uma contingência?",
+   "verso": "A proposição que é verdadeira em algumas linhas e falsa em outras.",
+   "base": "Tabela-verdade"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A negação de \"O alarme toca se, e somente se, o portão está aberto\" é logicamente equivalente a:",
+   "alternativas": [
+    "O alarme não toca se, e somente se, o portão não está aberto.",
+    "O alarme toca, e o portão está aberto.",
+    "Ou o alarme toca, ou o portão está aberto, mas não ambos.",
+    "Se o alarme toca, então o portão não está aberto.",
+    "O alarme não toca, e o portão não está aberto."
+   ],
+   "correta": "C",
+   "base": "Negação da bicondicional",
+   "trecho": "p ↔ q é V com valores iguais; a negação é V com valores diferentes: V F e F V",
+   "explicacao": "O se, e somente se é verdadeiro quando as duas partes têm o mesmo valor. A negação é verdadeira quando os valores são diferentes, e isso é o ou exclusivo. Negar as duas partes não nega a frase.",
+   "comentarios": [
+    "Negar as duas partes mantém a mesma tabela-verdade. Essa frase equivale à original, e não à negação dela.",
+    "Essa é uma das situações em que a frase original é verdadeira. A negação precisa contrariar a original.",
+    "A original pede valores iguais. A negação é o ou exclusivo, que pede valores diferentes.",
+    "Essa frase é verdadeira quando o alarme não toca e o portão está fechado, caso em que a original também é.",
+    "Aqui as duas partes têm o mesmo valor, e a frase original é verdadeira. A negação pede valores diferentes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Faça a tabela de quatro linhas da frase original e troque todos os valores da última coluna.",
+   "macete": "Se, e somente se: valores iguais. Negação: um ou outro, mas não os dois."
+  },
+  {
+   "id": "q02",
+   "enunciado": "A negação de \"Se a ponte cede, então a via é interditada e o trânsito é desviado\" é:",
+   "alternativas": [
+    "Se a ponte cede, então a via não é interditada ou o trânsito não é desviado.",
+    "A ponte cede, a via não é interditada e o trânsito não é desviado.",
+    "A ponte não cede, e a via não é interditada ou o trânsito não é desviado.",
+    "A ponte cede, e a via não é interditada ou o trânsito não é desviado.",
+    "Se a ponte não cede, então a via não é interditada e o trânsito não é desviado."
+   ],
+   "correta": "D",
+   "base": "Negação da condicional e lei de De Morgan",
+   "trecho": "~[p → (q ∧ r)] equivale a p ∧ (~q ∨ ~r)",
+   "explicacao": "São duas negações, uma dentro da outra. Primeiro, a condicional: mantém o começo, usa e, nega o fim. Depois, o fim é um e, cuja negação troca o conectivo por ou.",
+   "comentarios": [
+    "A negação da condicional não é outra condicional. Falta trocar o se, então por e.",
+    "A primeira parte está mantida, mas a negação de um e pede ou. Basta que uma das duas medidas falte.",
+    "A primeira parte da condicional deve ser mantida, e não negada.",
+    "Mantém a primeira parte, troca o se, então por e, e nega a segunda parte trocando o e por ou.",
+    "Negar os dois lados e manter o se, então não produz a negação. Essa é outra condicional."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Trabalhe em duas etapas: primeiro o conectivo principal, depois o conectivo que está dentro da segunda parte.",
+   "macete": "Negar o se, então: mantém a primeira, põe e, nega a segunda."
+  },
+  {
+   "id": "q03",
+   "enunciado": "A proposição \"Se o condutor é habilitado e o veículo está licenciado, então a viagem continua\" é logicamente equivalente a:",
+   "alternativas": [
+    "Se a viagem não continua, então o condutor não é habilitado ou o veículo não está licenciado.",
+    "Se a viagem não continua, então o condutor não é habilitado e o veículo não está licenciado.",
+    "Se o condutor não é habilitado ou o veículo não está licenciado, então a viagem não continua.",
+    "Se a viagem continua, então o condutor é habilitado e o veículo está licenciado.",
+    "O condutor é habilitado, o veículo está licenciado, e a viagem não continua."
+   ],
+   "correta": "A",
+   "base": "Contrapositiva com conjunção",
+   "trecho": "(p ∧ q) → r equivale a ~r → (~p ∨ ~q)",
+   "explicacao": "A contrapositiva inverte a ordem e nega os dois lados. Como o primeiro lado é composto por e, a negação dele usa ou. A banca costuma acertar a inversão e errar esse conectivo.",
+   "comentarios": [
+    "Inverte a ordem e nega os dois lados. A negação do e troca o conectivo por ou.",
+    "A ordem está certa, mas a negação de um e precisa virar ou. Basta que uma das duas condições falhe.",
+    "Os lados foram negados sem inverter a ordem. Essa troca não preserva o sentido.",
+    "A ordem foi invertida sem negar. A volta simples não é equivalente à frase original.",
+    "Essa é a negação da frase, e não uma equivalente. Ela descreve o único caso em que a original é falsa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre a troca que mantém a tabela-verdade de uma condicional e cuide do conectivo que está dentro da primeira parte.",
+   "macete": "Volta negando. E, se houver e lá dentro, ele vira ou."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A negação de \"Todo guarda fez o curso e algum agente faltou\" é:",
+   "alternativas": [
+    "Nenhum guarda fez o curso ou nenhum agente faltou.",
+    "Algum guarda não fez o curso e nenhum agente faltou.",
+    "Algum guarda não fez o curso ou algum agente não faltou.",
+    "Nenhum guarda fez o curso e nenhum agente faltou.",
+    "Algum guarda não fez o curso ou nenhum agente faltou."
+   ],
+   "correta": "E",
+   "base": "Negação de quantificadores e lei de De Morgan",
+   "trecho": "~(todo G fez ∧ algum A faltou) equivale a (algum G não fez) ∨ (nenhum A faltou)",
+   "explicacao": "A frase tem três pontos a negar: o todo, o algum e o conectivo. Todo vira algum não, algum vira nenhum e o e vira ou. Se um deles ficar sem troca, a negação está errada.",
+   "comentarios": [
+    "A negação de todo não é nenhum. Basta que um guarda não tenha feito o curso.",
+    "As duas partes foram bem negadas, mas o conectivo ficou igual. A negação do e usa ou.",
+    "A segunda parte está errada: a negação de algum agente faltou é nenhum agente faltou.",
+    "Há dois erros: todo foi negado com nenhum, e o conectivo não virou ou.",
+    "Todo vira algum não, algum vira nenhum, e o e vira ou. São as três trocas pedidas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "palavra",
+    "palavra",
+    null
+   ],
+   "dica": "Conte quantas palavras da frase precisam mudar: há dois quantificadores e um conectivo.",
+   "macete": "Todo vira algum não. Algum vira nenhum. O e vira ou."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Considere três proposições simples diferentes, p, q e r. Na tabela-verdade de (p e q) ou (não r), o número de linhas em que o resultado é VERDADEIRO é:",
+   "alternativas": [
+    "3",
+    "5",
+    "4",
+    "6",
+    "7"
+   ],
+   "correta": "B",
+   "base": "Tabela-verdade com 2³ = 8 linhas",
+   "trecho": "r falsa: 4 linhas; r verdadeira com p e q verdadeiras: 1 linha; 4 + 1 = 5",
+   "explicacao": "São 8 linhas. Quando r é falsa, não r é verdadeira e o ou já está garantido: 4 linhas. Quando r é verdadeira, só resta p e q, que é verdadeira em 1 linha. O total é 5.",
+   "comentarios": [
+    "Esse é o número de linhas falsas. O enunciado pede as verdadeiras, que são o resto das 8 linhas.",
+    "São 4 linhas em que r é falsa e mais 1 em que r é verdadeira com p e q verdadeiras.",
+    "Foram contadas só as linhas em que r é falsa. Falta aquela em que p, q e r são verdadeiras.",
+    "A linha em que p e q são verdadeiras e r é falsa foi contada duas vezes: 4 + 2.",
+    "Esse resultado seria do ou entre três proposições simples soltas, que só falha em uma linha."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe as 8 linhas em dois grupos, pelo valor de r, e conte cada grupo.",
+   "macete": "No ou, comece pela parte mais fácil de satisfazer e depois some o que falta, sem repetir linha."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Sendo p e q proposições simples, é uma contradição, ou seja, é falsa em todas as linhas da tabela-verdade:",
+   "alternativas": [
+    "p → (p ou q)",
+    "p e não (p ou q)",
+    "(p e q) ou (não p)",
+    "(p e q) → q",
+    "(p → q) ou (q → p)"
+   ],
+   "correta": "B",
+   "base": "Tautologia, contradição e contingência",
+   "trecho": "p ∧ ~(p ∨ q): nas quatro linhas o resultado é F",
+   "explicacao": "Para ser contradição, tem de dar falso sempre. Em p e não (p ou q), a primeira parte exige p verdadeira, e a segunda exige p falsa. As duas não podem acontecer juntas.",
+   "comentarios": [
+    "É uma tautologia: se p é verdadeira, p ou q também é. Nunca ocorre o caso verdadeiro e falso.",
+    "A segunda parte só é verdadeira quando p é falsa. Então as duas partes nunca são verdadeiras juntas.",
+    "É uma contingência: dá verdadeiro quando p é falsa e dá falso quando p é verdadeira e q é falsa.",
+    "É uma tautologia: se p e q é verdadeira, q também é. O resultado é verdadeiro em todas as linhas.",
+    "É uma tautologia: pelo menos uma das duas condicionais é verdadeira em qualquer linha."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Monte a tabela de quatro linhas de cada expressão e olhe a última coluna.",
+   "macete": "Sempre V: tautologia. Sempre F: contradição. Mistura: contingência."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Considere verdadeiras as premissas:\nI. Ou Lia dirige a viatura, ou Davi dirige a viatura.\nII. Se Davi dirige, então a viatura sai da garagem às 6h.\nIII. A viatura não sai da garagem às 6h.\nÉ correto concluir que:",
+   "alternativas": [
+    "Davi dirige, e Lia não dirige.",
+    "Lia não dirige, e Davi não dirige.",
+    "Lia e Davi dirigem a viatura.",
+    "Davi dirige, se Lia também dirige.",
+    "Lia dirige, e Davi não dirige."
+   ],
+   "correta": "E",
+   "base": "Argumento com condicional e disjunção exclusiva",
+   "trecho": "De q → r com ~r vem ~q; de ou p, ou q com ~q vem p",
+   "explicacao": "Comece pela premissa mais simples, a III. Ela derruba a segunda parte da condicional, e por isso Davi não dirige. Como exatamente um dos dois dirige, resta Lia.",
+   "comentarios": [
+    "Se Davi dirigisse, a viatura sairia às 6h, o que a premissa III nega.",
+    "A premissa I exige que exatamente um dos dois dirija. Os dois de fora contraria essa premissa.",
+    "O ou exclusivo da premissa I não permite os dois ao mesmo tempo.",
+    "Lia dirige, mas Davi não. A frase seria falsa, porque a primeira parte vale e a segunda não.",
+    "A viatura não saiu às 6h, então Davi não dirige. Pelo ou exclusivo, quem dirige é Lia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Parta da frase que não tem conectivo. Ela destrava a condicional.",
+   "macete": "Negou o então, negue o se. Depois use o ou para achar quem sobrou."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Assinale o argumento VÁLIDO, isto é, aquele em que a conclusão decorre obrigatoriamente das premissas.",
+   "alternativas": [
+    "Se há obra, há desvio. Há desvio. Logo, há obra.",
+    "Se há obra, há desvio. Não há obra. Logo, não há desvio.",
+    "Se há obra, há desvio. Se há desvio, há atraso. Logo, se há obra, há atraso.",
+    "Há obra ou há desvio. Há obra. Logo, não há desvio.",
+    "Se há obra, há desvio. Se há desvio, há atraso. Logo, se há atraso, há obra."
+   ],
+   "correta": "C",
+   "base": "Validade de argumentos",
+   "trecho": "De p → q e q → r conclui-se p → r",
+   "explicacao": "No argumento válido, não existe caso com premissas verdadeiras e conclusão falsa. A cadeia de condicionais passa nesse teste. Os demais raciocínios caem com um contraexemplo simples, como um desvio causado por acidente.",
+   "comentarios": [
+    "O desvio pode ter outra causa. Afirmar a segunda parte da condicional não garante a primeira.",
+    "Sem obra, o desvio ainda pode ocorrer por outro motivo. Negar a primeira parte não nega a segunda.",
+    "As condicionais se encadeiam: a segunda parte de uma é a primeira parte da outra.",
+    "O ou comum permite as duas coisas juntas. Saber que há obra não exclui o desvio.",
+    "A cadeia só vale no sentido de ida. O atraso pode ter outra causa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Teste cada conclusão com um contraexemplo: imagine um desvio ou um atraso com outra causa.",
+   "macete": "A cadeia do se, então anda para a frente: de p para q, de q para r. Nunca volta sozinha."
+  },
+  {
+   "id": "q09",
+   "enunciado": "A frase \"O veículo é liberado somente se o condutor apresenta o documento\" é equivalente a:",
+   "alternativas": [
+    "Se o condutor apresenta o documento, então o veículo é liberado.",
+    "Se o veículo não é liberado, então o condutor não apresenta o documento.",
+    "O veículo é liberado, e o condutor apresenta o documento.",
+    "Se o veículo é liberado, então o condutor apresenta o documento.",
+    "Se o veículo é liberado, então o condutor não apresenta o documento."
+   ],
+   "correta": "D",
+   "base": "Condição necessária: p somente se q",
+   "trecho": "p somente se q equivale a p → q",
+   "explicacao": "Em p somente se q, a parte q é condição necessária. Por isso ela vai para o lugar do então. A isca é ler somente se como um se comum e inverter a ordem.",
+   "comentarios": [
+    "A ordem foi invertida. Apresentar o documento é necessário, mas a frase não diz que basta.",
+    "Negar os dois lados sem inverter equivale à volta da condicional, e não à frase dada.",
+    "A frase original não afirma que houve liberação. Ela só diz o que é preciso para haver.",
+    "O que vem depois de somente se é a condição necessária e ocupa o lugar do então.",
+    "A segunda parte foi negada, o que muda o sentido. A liberação exige a apresentação do documento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte o que é indispensável na frase. Essa parte fica no fim da condicional.",
+   "macete": "Se marca a suficiente. Somente se marca a necessária, que vai para o então."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A frase \"Nenhum motorista da equipe é fumante\" é logicamente equivalente a:",
+   "alternativas": [
+    "Todo motorista da equipe é não fumante.",
+    "Toda pessoa que não é motorista da equipe é fumante.",
+    "Algum motorista da equipe não é fumante.",
+    "Todo não fumante é motorista da equipe.",
+    "Nem todo motorista da equipe é fumante."
+   ],
+   "correta": "A",
+   "base": "Quantificadores: nenhum A é B",
+   "trecho": "Nenhum A é B equivale a todo A é não B",
+   "explicacao": "Nenhum A é B coloca os círculos separados. É o mesmo que dizer que todo A está fora de B. Algum não é nem todo são afirmações mais fracas, que deixam espaço para exceções.",
+   "comentarios": [
+    "Dizer que nenhum é fumante é dizer que todos estão fora do grupo dos fumantes.",
+    "A frase original nada diz sobre quem não é motorista da equipe.",
+    "Essa frase aceita que outros motoristas fumem. A original exclui todos eles.",
+    "Há não fumantes que não dirigem na equipe. A original não fala de todos os não fumantes.",
+    "Nem todo quer dizer que pelo menos um não é. Outros ainda poderiam ser fumantes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Desenhe dois círculos e veja se eles se tocam. Depois procure a frase que faz o mesmo desenho.",
+   "macete": "Nenhum A é B: todo A fica fora de B."
+  }
+ ]
+}

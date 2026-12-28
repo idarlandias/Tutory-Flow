@@ -1,0 +1,395 @@
+{
+ "chave": "quiz-pt-tipos-e-generos",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Tipos e gêneros textuais",
+ "assunto": "Tipos e generos textuais",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Tipologia textual",
+  "url": "https://www.todamateria.com.br/tipologia-textual/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Tipo: o modo de organizar",
+   "pontos": [
+    {
+     "texto": "Narrativo conta fatos no tempo. Descritivo retrata. Expositivo explica sem opinar. Argumentativo defende opinião. Injuntivo orienta a fazer.",
+     "base": "Tipologia textual"
+    },
+    {
+     "texto": "O assunto não decide o tipo. Um texto sobre bicicleta pode narrar, descrever, opinar ou instruir. Olhe para os verbos e para a intenção.",
+     "base": "Tipologia textual"
+    },
+    {
+     "texto": "Os tipos se misturam. Marque o que predomina: se a história se mantém sem os adjetivos, é narração.",
+     "base": "Predominância"
+    }
+   ]
+  },
+  {
+   "titulo": "Gênero: a forma que circula",
+   "pontos": [
+    {
+     "texto": "Notícia informa, em terceira pessoa e sem opinião. Crônica parte do cotidiano, com olhar pessoal.",
+     "base": "Gêneros jornalísticos"
+    },
+    {
+     "texto": "Editorial traz a opinião do veículo e não costuma ter assinatura individual. Artigo de opinião em geral é assinado.",
+     "base": "Gêneros argumentativos"
+    },
+    {
+     "texto": "Charge comenta com ironia um fato atual. Cartum trata de situações que valem em qualquer época.",
+     "base": "Charge e cartum"
+    }
+   ]
+  },
+  {
+   "titulo": "Gêneros oficiais",
+   "pontos": [
+    {
+     "texto": "Edital divulga avisos e regras ao público. Ofício é correspondência oficial com destinatário. Ata registra reunião. Requerimento é pedido ao poder público.",
+     "base": "Correspondência oficial"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Tipo ou gênero: o que é a receita culinária?",
+   "verso": "Gênero. O tipo que predomina nela é o injuntivo.",
+   "base": "Tipo e gênero"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é a diferença entre texto expositivo e argumentativo?",
+   "verso": "O expositivo informa e explica sem tomar partido. O argumentativo defende uma opinião.",
+   "base": "Tipologia textual"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem opina no editorial?",
+   "verso": "O próprio veículo de comunicação. Por isso, ele não costuma ter assinatura individual.",
+   "base": "Editorial"
+  },
+  {
+   "id": "c04",
+   "frente": "O que separa a charge do cartum?",
+   "verso": "O tempo. A charge depende de um fato atual. O cartum trata de situações atemporais.",
+   "base": "Charge e cartum"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é o lide da notícia?",
+   "verso": "O parágrafo inicial, que reúne as informações principais: o quê, quem, quando, onde, como e por quê.",
+   "base": "Notícia"
+  },
+  {
+   "id": "c06",
+   "frente": "Edital ou ofício: qual se dirige ao público em geral?",
+   "verso": "O edital. O ofício é correspondência oficial com destinatário certo.",
+   "base": "Gêneros oficiais"
+  },
+  {
+   "id": "c07",
+   "frente": "Que verbo entrega o texto injuntivo?",
+   "verso": "O verbo no imperativo ou com valor de ordem ou conselho: verifique, misture, não use.",
+   "base": "Tipo injuntivo"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Leia o trecho, retirado do caderno de um desenhista: “A praça é pequena e quadrada. Tem quatro bancos de madeira clara, um coreto baixo, de telhas gastas, e uma mangueira enorme, cuja sombra cobre metade do chão de pedra”. Quanto ao tipo textual, predomina no trecho a:",
+   "alternativas": [
+    "narração.",
+    "argumentação.",
+    "injunção.",
+    "descrição."
+   ],
+   "correta": "D",
+   "base": "Tipo descritivo",
+   "trecho": "descrever uma pessoa, um objeto, um local, um acontecimento",
+   "explicacao": "Marcas da descrição: muitos adjetivos e verbos de estado, como ser e ter, sem passagem de tempo. É como uma fotografia feita com palavras.",
+   "comentarios": [
+    "Para narrar, seria preciso uma sequência de fatos com personagens. Aqui, o tempo não passa.",
+    "O autor não defende opinião nem tenta convencer o leitor. Ele retrata a praça.",
+    "Não há ordem, conselho nem instrução ao leitor. Os verbos apenas apresentam o lugar.",
+    "O trecho retrata um lugar, com tamanho, cores e materiais. Nada acontece: só se mostra como a praça é."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Observe se o tempo passa no trecho ou se ele fica parado, como em uma fotografia.",
+   "macete": "Narrar é filme: o tempo passa. Descrever é foto: a cena fica parada."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em uma cartilha sobre circulação, lê-se: “Rotatória é a interseção em que os veículos se deslocam em círculo, no mesmo sentido, ao redor de uma ilha central. O desenho reduz os pontos em que as trajetórias se cruzam”. Pelo modo como apresenta o assunto, o trecho é predominantemente:",
+   "alternativas": [
+    "injuntivo, pois ensina a dirigir na rotatória.",
+    "expositivo, pois define e explica um assunto.",
+    "narrativo, pois mostra veículos em movimento.",
+    "argumentativo, pois defende o uso da rotatória."
+   ],
+   "correta": "B",
+   "base": "Tipo expositivo",
+   "trecho": "apresenta informações sobre determinado assunto",
+   "explicacao": "O assunto não define o tipo: o que define é o modo de tratá-lo. Falar de trânsito pode ser expor, narrar, opinar ou instruir. Aqui, o autor define e explica.",
+   "comentarios": [
+    "O texto injuntivo diria o que fazer, como em “reduza a velocidade”. O trecho não dirige instrução a ninguém.",
+    "O trecho traz a definição e uma informação sobre a rotatória, sem opinião e sem ordem ao leitor.",
+    "Os veículos aparecem em uma explicação geral. Não há fato, personagem nem momento determinado.",
+    "O trecho informa um efeito do desenho, mas não opina nem procura convencer o leitor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Olhe para o verbo que abre o trecho e pergunte se há ordem, história ou opinião.",
+   "macete": "Expor explica sem tomar partido. Argumentar defende um lado."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Quatro textos sobre bicicleta foram colados no mural de uma escola. O texto injuntivo é aquele que procura levar o leitor a fazer algo, com orientações, conselhos ou ordens. Assinale a alternativa que traz um trecho desse tipo.",
+   "alternativas": [
+    "“Verifique os freios, ajuste o banco e acenda a luz traseira antes de sair.”",
+    "“Aquela bicicleta vermelha tinha o banco rasgado e um sino de som rouco.”",
+    "“Na volta da feira, Jonas furou o pneu, sentou na calçada e começou a rir.”",
+    "“A bicicleta deveria ser prioridade, porque ocupa pouco espaço e não polui.”"
+   ],
+   "correta": "A",
+   "base": "Tipo injuntivo",
+   "trecho": "pretende instruir ou ensinar alguém a fazer algo",
+   "explicacao": "O imperativo é a marca mais visível. Cuidado com “deveria”: ele expressa a opinião do autor sobre um tema, e não uma instrução para quem lê.",
+   "comentarios": [
+    "Os verbos no imperativo (verifique, ajuste, acenda) orientam o leitor passo a passo.",
+    "É descrição: mostra as características do objeto, sem dizer o que o leitor deve fazer.",
+    "É narração: há personagem, lugar e fatos em sequência.",
+    "É argumentação: defende uma opinião e apresenta razões. Não dá uma instrução ao leitor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Procure o trecho em que o autor fala diretamente com quem lê. Olhe para os verbos.",
+   "macete": "Injuntivo orienta: verbo de ordem, conselho ou instrução."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Leia: “O ônibus era velho e cheirava a chuva. Neide entrou, contou as moedas e sentou perto do motorista. Duas paradas depois, um menino de olhos muito pretos lhe devolveu a carteira que ela nem sabia ter perdido”. Sobre a organização do trecho, é correto afirmar que ele é predominantemente:",
+   "alternativas": [
+    "descritivo, porque caracteriza o ônibus e o menino.",
+    "expositivo, porque informa como é a viagem de ônibus.",
+    "narrativo, com passagens descritivas a serviço da história.",
+    "argumentativo, porque defende a honestidade das crianças."
+   ],
+   "correta": "C",
+   "base": "Predominância de tipo",
+   "trecho": "contar uma história incluindo tempo, espaço e personagens envolvidos",
+   "explicacao": "Um texto pode misturar tipos. Vale o que predomina. Pergunte: se eu tirar as características, ainda resta uma história? Se resta, é narração.",
+   "comentarios": [
+    "Há descrição, mas ela ocupa pouco espaço. O que organiza o trecho é a sequência de acontecimentos.",
+    "O trecho conta um caso particular, com personagem. Não explica um assunto de modo geral.",
+    "Os fatos se sucedem no tempo: entrou, contou, sentou, devolveu. A descrição do ônibus e do menino só apoia a cena.",
+    "O leitor pode tirar uma lição, mas o autor não apresenta opinião nem argumentos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Tire do trecho as características do ônibus e do menino. O que ainda sobra?",
+   "macete": "Tipo misturado: vale o que predomina, não o que aparece de passagem."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Leia o começo de um texto: “Uma árvore caiu sobre a Rua das Acácias na madrugada desta quinta-feira e bloqueou o trânsito por três horas. Ninguém se feriu. Equipes da prefeitura liberaram a via às 6h”. Pelas características de linguagem e de conteúdo, o texto pertence ao gênero:",
+   "alternativas": [
+    "crônica.",
+    "notícia.",
+    "editorial.",
+    "ofício."
+   ],
+   "correta": "B",
+   "base": "Gênero notícia",
+   "trecho": "é um texto informativo e impessoal, sem teor opinativo",
+   "explicacao": "O parágrafo que abre a notícia e reúne as informações principais se chama lide. Terceira pessoa e ausência de opinião confirmam o gênero.",
+   "comentarios": [
+    "A crônica traria um olhar pessoal sobre o fato, com linguagem mais livre. Aqui, só há informação direta.",
+    "O parágrafo inicial responde o quê, onde, quando e com que resultado, em linguagem objetiva e sem opinião.",
+    "O editorial apresentaria a opinião do jornal. O trecho não julga nem defende nada.",
+    "O ofício é correspondência oficial, com destinatário e assunto. O texto se dirige ao público em geral."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja se o texto traz alguma opinião e se ele responde o quê, onde e quando.",
+   "macete": "Lide: o começo da notícia, com o quê, quem, quando, onde, como e por quê."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um jornal publicou, sem assinatura, um texto que diz: “Este jornal entende que a reforma do terminal não pode esperar mais um ano. Adiar a obra é transferir o custo para quem já espera de pé, sob o sol”. O texto é um exemplo de:",
+   "alternativas": [
+    "artigo de opinião, pois traz a visão de um colaborador.",
+    "notícia, pois informa o público sobre a obra do terminal.",
+    "carta do leitor, pois reclama de um serviço da cidade.",
+    "editorial, pois traz o posicionamento do próprio veículo."
+   ],
+   "correta": "D",
+   "base": "Gênero editorial",
+   "trecho": "gênero textual jornalístico que apresenta o posicionamento de um veículo de comunicação sobre determinado assunto",
+   "explicacao": "Editorial e artigo de opinião são argumentativos. A diferença está em quem fala: no editorial, o veículo; no artigo, um autor que assina.",
+   "comentarios": [
+    "O artigo costuma ser assinado, e a opinião é do autor. Aqui, quem opina é o jornal.",
+    "A notícia é impessoal. O trecho toma partido e apresenta um argumento contra o adiamento.",
+    "A carta do leitor é escrita por quem lê o jornal. O texto fala em nome do próprio jornal.",
+    "A expressão “Este jornal entende” e a falta de assinatura mostram que a opinião é do veículo de comunicação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte em nome de quem o texto fala. A primeira expressão do trecho ajuda.",
+   "macete": "Editorial: opinião do jornal. Artigo: opinião de quem assina."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Na véspera, a câmara de uma cidade havia adiado pela quinta vez a votação sobre o conserto de uma ponte. Ao lado dessa notícia, o jornal publicou um desenho: vereadores atravessam o rio a nado, e um deles diz “Vamos deixar a ponte para amanhã”. Por comentar com ironia um fato do momento, o desenho é:",
+   "alternativas": [
+    "uma charge.",
+    "um cartum.",
+    "um verbete.",
+    "uma fábula."
+   ],
+   "correta": "A",
+   "base": "Gênero charge",
+   "trecho": "O elemento de tempo é a principal diferença entre charge e cartum.",
+   "explicacao": "Charge e cartum usam desenho e humor. A pergunta que resolve é: preciso conhecer um fato recente para entender? Se sim, é charge.",
+   "comentarios": [
+    "É crítica com imagem e ironia, ligada a um acontecimento da atualidade e publicada junto da notícia.",
+    "O cartum trata de situações atemporais, que valem em qualquer época. O desenho depende da votação da véspera.",
+    "O verbete define uma palavra ou assunto em dicionário ou enciclopédia. O desenho critica um fato.",
+    "A fábula é uma narrativa com lição moral, em geral com animais. Aqui, há sátira a um fato político."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense se o desenho faria sentido para quem não soubesse o que aconteceu na véspera.",
+   "macete": "Charge depende da notícia do momento. Cartum vale em qualquer época."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No mural da prefeitura foi afixado o seguinte texto: “O Município torna público que estarão abertas, de 2 a 20 de março, as inscrições para a escolha de instrutores voluntários, conforme as regras a seguir”. O documento que divulga oficialmente esse tipo de convocação, com prazos e regras, é:",
+   "alternativas": [
+    "o ofício.",
+    "a ata.",
+    "o edital.",
+    "o requerimento."
+   ],
+   "correta": "C",
+   "base": "Gêneros oficiais: edital",
+   "trecho": "Ato escrito oficial que inclui aviso, determinação ou citação",
+   "explicacao": "Olhe para quem escreve e para quem lê. Do poder público para todos: edital. De autoridade para destinatário certo: ofício. Do cidadão que pede: requerimento.",
+   "comentarios": [
+    "O ofício é correspondência entre autoridades, ou delas com particulares. Tem destinatário certo.",
+    "A ata registra o que ocorreu e o que se decidiu em uma reunião. O texto anuncia algo que ainda vai ocorrer.",
+    "O edital é o ato escrito oficial que leva ao público avisos e regras. “Torna público” é fórmula típica dele.",
+    "No requerimento, o interessado pede algo ao poder público. Aqui, é o poder público que anuncia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja quem escreve e quem lê: o texto sai do poder público e vai para quem?",
+   "macete": "Edital fala a todos, ofício tem destinatário, ata registra reunião, requerimento pede."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Durante uma aula, a turma ligou cada gênero ao tipo textual que nele costuma predominar. Uma das ligações foi corrigida pela professora. Assinale a alternativa que traz a associação INCORRETA.",
+   "alternativas": [
+    "Manual de instruções: tipo injuntivo.",
+    "Verbete de enciclopédia: tipo injuntivo.",
+    "Fábula: tipo narrativo.",
+    "Artigo de opinião: tipo argumentativo."
+   ],
+   "correta": "B",
+   "base": "Tipo e gênero, comando INCORRETA",
+   "trecho": "Expositivo: seminários, palestras, conferências, enciclopédia, verbetes de dicionários",
+   "explicacao": "O comando pede a associação que não serve. Verbete não manda fazer nada: ele define. Gênero é a forma do texto, e tipo é o modo de organizar o que se diz.",
+   "comentarios": [
+    "A ligação serve: o manual orienta o leitor, passo a passo, a montar ou usar algo.",
+    "O verbete informa e explica um assunto. O tipo que predomina nele é o expositivo, por isso é a ligação corrigida.",
+    "A ligação serve: a fábula conta uma história curta, com personagens e desfecho.",
+    "A ligação serve: o autor defende um ponto de vista e usa argumentos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O comando pede a ligação errada. Pergunte se o gênero manda, conta, explica ou opina.",
+   "macete": "Verbete explica, manual orienta, fábula conta, artigo opina."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Leia: “Todo dia, às cinco, o vizinho rega a calçada. Não tem planta nenhuma ali. Um dia perguntei o que ele esperava colher, e ele disse: conversa. Desde então, também desço às cinco, com um copo d’água, para ajudar na lavoura”. Texto curto em prosa, com um caso do cotidiano, linguagem simples e olhar pessoal, é característico:",
+   "alternativas": [
+    "da notícia.",
+    "do relatório.",
+    "da resenha.",
+    "da crônica."
+   ],
+   "correta": "D",
+   "base": "Gênero crônica",
+   "trecho": "as crônicas tratam de acontecimentos corriqueiros do cotidiano",
+   "explicacao": "Um fato pequeno, visto de um jeito pessoal, em linguagem simples: é a receita da crônica. A imagem da “lavoura” de conversa reforça o olhar do cronista.",
+   "comentarios": [
+    "A notícia usa terceira pessoa e evita o olhar pessoal. O trecho é subjetivo e brinca com a palavra lavoura.",
+    "O relatório descreve atividades de forma objetiva, para prestar contas. Não teria esse tom afetivo.",
+    "A resenha apresenta e avalia uma obra, como livro ou filme. Nenhuma obra é comentada no trecho.",
+    "Um fato corriqueiro vira reflexão leve, contada em primeira pessoa e em tom de conversa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Um fato pequeno, em primeira pessoa e com humor leve. Onde você costuma ler textos assim?",
+   "macete": "Crônica: fato pequeno do dia a dia com olhar pessoal."
+  }
+ ]
+}

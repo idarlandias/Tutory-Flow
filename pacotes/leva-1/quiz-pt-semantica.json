@@ -1,0 +1,493 @@
+{
+ "chave": "quiz-pt-semantica",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Sentido das palavras: sinônimos, antônimos, homônimos e parônimos",
+ "assunto": "Semantica: sentido dos vocabulos e campos semanticos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "TJSC, Dicas de português: emprego de parônimos",
+  "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Relações de sentido",
+   "pontos": [
+    {
+     "texto": "Sinônimos se aproximam, antônimos se opõem. O sinônimo precisa caber na frase e manter o grau: mitigar é atenuar, não eliminar.",
+     "base": "Sinonímia e antonímia"
+    },
+    {
+     "texto": "Hiperônimo é a palavra geral (árvore). Hipônimo é a específica (ipê). Teste: todo ipê é uma árvore.",
+     "base": "Hiperonímia e hiponímia"
+    },
+    {
+     "texto": "Campo de sentido reúne palavras de uma mesma área, como vacina, febre e curativo. Procure a palavra que destoa.",
+     "base": "Campo semântico"
+    }
+   ]
+  },
+  {
+   "titulo": "Palavras parecidas ou iguais",
+   "pontos": [
+    {
+     "texto": "Homófonas têm o mesmo som e grafia diferente (censo e senso). Homógrafas têm a mesma grafia e som diferente (colher). Perfeitas são iguais em tudo (cedo).",
+     "base": "Homônimos"
+    },
+    {
+     "texto": "Parônimos são só parecidos: deferir (atender) e diferir (ser diferente); aferir (avaliar) e auferir (obter); delatar (denunciar) e dilatar (estender).",
+     "base": "Parônimos"
+    }
+   ]
+  },
+  {
+   "titulo": "Uma palavra, vários sentidos",
+   "pontos": [
+    {
+     "texto": "Polissemia é uma palavra com vários sentidos: cobrir um colega, cobrir um prejuízo, cobrir um percurso. O contexto escolhe.",
+     "base": "Polissemia"
+    },
+    {
+     "texto": "Denotação é o sentido literal. Conotação é o figurado. A água ferve de verdade; a reunião ferve por comparação.",
+     "base": "Denotação e conotação"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Deferir ou diferir: qual é o verbo de quem aceita um pedido?",
+   "verso": "Deferir. Diferir é ser diferente, discordar ou adiar.",
+   "base": "Parônimos"
+  },
+  {
+   "id": "c02",
+   "frente": "Aferir ou auferir: qual se usa para medir a pressão do pneu?",
+   "verso": "Aferir, que é avaliar, medir. Auferir é obter, como em auferir lucro.",
+   "base": "Parônimos"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a diferença entre homófono e homógrafo?",
+   "verso": "Homófono tem o mesmo som e outra grafia. Homógrafo tem a mesma grafia e outro som.",
+   "base": "Homônimos"
+  },
+  {
+   "id": "c04",
+   "frente": "Hiperônimo é a palavra geral ou a específica?",
+   "verso": "A geral. Veículo é hiperônimo de carro, e carro é hipônimo de veículo.",
+   "base": "Hiperônimo"
+  },
+  {
+   "id": "c05",
+   "frente": "Censo ou senso: qual é o recenseamento?",
+   "verso": "Censo. Senso é juízo, como em bom senso.",
+   "base": "Homônimos"
+  },
+  {
+   "id": "c06",
+   "frente": "Emergir ou imergir: quem vem à tona?",
+   "verso": "Emerge quem vem à tona. Imerge quem afunda.",
+   "base": "Parônimos"
+  },
+  {
+   "id": "c07",
+   "frente": "Como saber se uma palavra está em sentido figurado?",
+   "verso": "Pergunte se a cena pode acontecer ao pé da letra. Se não pode, o sentido é figurado.",
+   "base": "Conotação"
+  },
+  {
+   "id": "c08",
+   "frente": "Mitigar é o mesmo que eliminar?",
+   "verso": "Não. Mitigar é atenuar, diminuir. Eliminar é acabar por completo.",
+   "base": "Sinonímia"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a alternativa que completa corretamente a frase: “A chefia ______ o pedido e liberou a folga, embora as datas ______ das que constavam na escala”.",
+   "alternativas": [
+    "diferiu / deferissem",
+    "deferiu / deferissem",
+    "diferiu / diferissem",
+    "diferia / deferiam",
+    "deferiu / diferissem"
+   ],
+   "correta": "E",
+   "base": "Parônimos: deferir e diferir",
+   "trecho": "Deferir: atender, anuir ao que se pede. Diferir: distinguir-se, divergir",
+   "explicacao": "Pense no substantivo: deferimento é a aceitação do pedido, e diferença vem de diferir. Uma letra muda o sentido da frase inteira.",
+   "comentarios": [
+    "Os dois verbos foram trocados. Assim, a frase diria que as datas atendiam a um pedido.",
+    "O primeiro verbo serve, mas datas não deferem nada. Elas diferem, isto é, são diferentes.",
+    "O segundo verbo serve, mas diferir um pedido seria adiá-lo. Como a folga foi liberada, a chefia deferiu.",
+    "Além da troca dos verbos, a forma “deferiam” não acompanha “embora”, que pede o subjuntivo.",
+    "Deferir é atender ao que se pede. Diferir, aqui, é ser diferente. O pedido foi aceito, e as datas não coincidiam."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense nos substantivos: deferimento e diferença. Qual combina com pedido e qual combina com datas?",
+   "macete": "Deferir dá deferimento: pedido aceito. Diferir dá diferença: coisas que não são iguais."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Assinale a frase em que a palavra entre aspas foi empregada de acordo com o seu sentido.",
+   "alternativas": [
+    "O júri decidiu “absorver” o réu por falta de provas.",
+    "A equipe mediu o “comprimento” da faixa com uma trena.",
+    "O mergulhador “imergiu” à superfície para respirar.",
+    "Os recenseadores fizeram o “senso” dos moradores do bairro.",
+    "O buquê de jasmins deixou a sala “flagrante” por horas."
+   ],
+   "correta": "B",
+   "base": "Parônimos e homônimos",
+   "trecho": "Comprimento (extensão) e cumprimento (saudação)",
+   "explicacao": "São pares que diferem por uma ou duas letras: comprimento e cumprimento, absolver e absorver, emergir e imergir, censo e senso, flagrante e fragrante. Pense no sentido antes de olhar a grafia.",
+   "comentarios": [
+    "Absorver é aspirar, sugar. Quem perdoa ou inocenta absolve.",
+    "Comprimento, com “o”, é extensão, exatamente o que se mede com uma trena.",
+    "Imergir é afundar. Quem vem à tona emerge.",
+    "Senso é juízo, como em bom senso. O recenseamento da população é o censo.",
+    "Flagrante é evidente ou visto no ato. O que é perfumado é fragrante."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia o sentido da frase antes da grafia. Troque a palavra por um sinônimo e veja se ele cabe.",
+   "macete": "Emerge quem sai, imerge quem afunda. Censo conta gente, senso é juízo. Fragrante cheira."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Na frase “O relatório da vistoria ficou prolixo, e a coordenadora pediu outra versão”, o antônimo de “prolixo” é:",
+   "alternativas": [
+    "extenso.",
+    "confuso.",
+    "detalhado.",
+    "conciso.",
+    "cansativo."
+   ],
+   "correta": "D",
+   "base": "Antonímia",
+   "explicacao": "O enunciado pede antônimo, mas as erradas trazem palavras próximas do sentido de prolixo. É o descuido mais comum: ler rápido e marcar um sinônimo.",
+   "comentarios": [
+    "Aproxima-se do sentido de prolixo, em vez de se opor a ele. Um texto prolixo costuma ser extenso.",
+    "Um texto longo pode ficar confuso, mas confusão não é o contrário de excesso de palavras.",
+    "Detalhar em excesso faz parte da ideia de prolixo. Não há oposição entre as duas palavras.",
+    "Prolixo é o texto que se alonga demais. O contrário é conciso, que diz o necessário em poucas palavras.",
+    "É um efeito possível do texto prolixo sobre o leitor, não o seu oposto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Atenção ao comando: ele pede o contrário. Pense em um texto que se alonga demais.",
+   "macete": "Prolixo fala demais. Conciso diz o necessário em poucas palavras."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Assinale a alternativa em que as duas palavras são homônimas homófonas, ou seja, têm a mesma pronúncia e grafias diferentes.",
+   "alternativas": [
+    "concertar e consertar",
+    "delatar e dilatar",
+    "tráfego e tráfico",
+    "cavaleiro e cavalheiro",
+    "colher (verbo) e colher (talher)"
+   ],
+   "correta": "A",
+   "base": "Homônimos homófonos",
+   "trecho": "Homófonos: mesma pronúncia, grafias diferentes",
+   "explicacao": "Leia em voz alta. Se o som é idêntico e a escrita muda, são homófonas. Se o som é só parecido, são parônimas. Se a escrita é igual e o som muda, são homógrafas.",
+   "comentarios": [
+    "As duas soam igual e se escrevem de modo diferente: concertar é harmonizar, consertar é reparar.",
+    "São parônimas: parecidas, mas com som diferente. Delatar é denunciar, dilatar é estender.",
+    "São parônimas. A pronúncia muda no fim: trânsito de veículos em uma, comércio ilegal na outra.",
+    "São parônimas, pois “l” e “lh” têm sons diferentes: um anda a cavalo, o outro é gentil.",
+    "É o caso oposto: mesma grafia e pronúncias diferentes. São homógrafas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia cada par em voz alta e repare se o som muda em alguma sílaba.",
+   "macete": "Homófona: mesmo som. Homógrafa: mesma grafia. Parônima: só parecida."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Na frase “Durante o almoço, um colega cobriu o guarda no posto da praça”, o verbo “cobrir” tem o mesmo sentido que em:",
+   "alternativas": [
+    "A neblina cobriu a estrada logo depois do amanhecer.",
+    "O seguro cobriu o prejuízo causado pela enchente.",
+    "Quando a recepcionista adoeceu, Tadeu a cobriu por uma semana.",
+    "Uma repórter do jornal cobriu a abertura do festival.",
+    "O ciclista cobriu os dez quilômetros em meia hora."
+   ],
+   "correta": "C",
+   "base": "Polissemia",
+   "trecho": "A polissemia é a multiplicidade de significados de uma palavra.",
+   "explicacao": "O mesmo verbo tem vários sentidos, e o contexto escolhe um. Troque por um sinônimo: “substituiu o guarda” e “a substituiu” funcionam. Nas outras frases, a troca não faz sentido.",
+   "comentarios": [
+    "Aqui, cobrir é encobrir, esconder da vista. Ninguém substitui ninguém.",
+    "Aqui, cobrir é pagar, compensar uma despesa ou perda.",
+    "Nos dois casos, cobrir é substituir alguém por um tempo no trabalho.",
+    "Aqui, cobrir é acompanhar um acontecimento para dar a notícia.",
+    "Aqui, cobrir é percorrer uma distância. O complemento é o trajeto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Descubra o que o colega fez pelo guarda e troque o verbo por outro de mesmo sentido em cada frase.",
+   "macete": "Palavra com vários sentidos: troque por um sinônimo e veja em qual frase ele também serve."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Assinale a frase em que o verbo “ferver” foi empregado em sentido conotativo (figurado).",
+   "alternativas": [
+    "A água ferveu em poucos minutos na chaleira.",
+    "O leite ferveu e transbordou da panela.",
+    "O caldo ferveu antes de receber o tempero.",
+    "A reunião ferveu depois da proposta de mudança.",
+    "O café ferveu e perdeu boa parte do aroma."
+   ],
+   "correta": "D",
+   "base": "Conotação e denotação",
+   "trecho": "Conotação: emprego do sentido subjetivo, figurado das palavras e expressões",
+   "explicacao": "Pergunte se a cena pode acontecer ao pé da letra. Água, leite, caldo e café fervem. Reunião só ferve por comparação com a agitação do líquido quente.",
+   "comentarios": [
+    "É o sentido próprio: o líquido entrou em ebulição por causa do calor.",
+    "É uma cena real de cozinha, com o verbo em sentido literal.",
+    "O caldo é líquido e ferve de fato. O sentido é denotativo.",
+    "Uma reunião não entra em ebulição. O verbo indica agitação e discussão acalorada.",
+    "Descreve o que aconteceu com a bebida aquecida. Não há sentido figurado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Em cada frase, pergunte se aquilo pode mesmo acontecer no fogo.",
+   "macete": "Denotação é o sentido do dicionário. Conotação é o sentido figurado."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Leia: “A prefeitura plantou ipês, cajueiros e mangueiras na praça. As árvores foram regadas durante todo o verão”. Em relação a “ipês”, “cajueiros” e “mangueiras”, a palavra “árvores” é um:",
+   "alternativas": [
+    "hipônimo.",
+    "hiperônimo.",
+    "sinônimo.",
+    "antônimo.",
+    "parônimo."
+   ],
+   "correta": "B",
+   "base": "Hiperônimo e hipônimo",
+   "trecho": "quando uma palavra possui um sentido que engloba um conjunto de outras palavras",
+   "explicacao": "Hiper lembra o maior, e hipo, o menor. Usar o termo geral para retomar os específicos também evita repetição e dá coesão ao texto.",
+   "comentarios": [
+    "Hipônimos são os nomes específicos, ou seja, ipês, cajueiros e mangueiras. A relação foi invertida.",
+    "Tem sentido mais amplo e engloba os três nomes. É a palavra geral que retoma as específicas.",
+    "Árvore não significa o mesmo que ipê: todo ipê é árvore, mas nem toda árvore é ipê.",
+    "Antônimos têm sentidos opostos. Aqui, uma palavra inclui as outras.",
+    "Parônimos se parecem no som e na escrita. Essas palavras não se parecem na forma."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Use o teste “todo ipê é uma...” e pense se a palavra pedida é a geral ou a específica.",
+   "macete": "Hiper é o maior, o geral. Hipo é o menor, o específico."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Assinale a sequência organizada do sentido mais amplo para o mais específico.",
+   "alternativas": [
+    "coruja, ave, animal",
+    "ave, animal, coruja",
+    "animal, coruja, ave",
+    "coruja, asa, pena",
+    "animal, ave, coruja"
+   ],
+   "correta": "E",
+   "base": "Hiperônimo e hipônimo",
+   "trecho": "É a relação entre palavras em que uma delas é mais específica dentro de um grupo ou categoria.",
+   "explicacao": "Teste com a frase “todo X é um Y”. Toda coruja é ave, toda ave é animal. Se a frase não funciona, como em “toda asa é uma coruja”, a relação não é de hiponímia.",
+   "comentarios": [
+    "A relação existe, mas está na ordem contrária: do mais específico para o mais amplo.",
+    "Animal é mais amplo que ave, portanto deveria vir no começo da sequência.",
+    "O par final está invertido: ave é mais ampla que coruja e deveria aparecer antes.",
+    "Asa e pena são partes da coruja, e não tipos dela. Parte e todo é outra relação.",
+    "Toda coruja é ave, e toda ave é animal. A sequência vai do hiperônimo geral ao hipônimo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Faça o teste “todo X é um Y” entre as palavras e comece pelo grupo que contém os outros.",
+   "macete": "Se “todo X é um Y” funciona, Y é o mais amplo."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Assinale a alternativa em que todas as palavras pertencem à mesma área de sentido, a da saúde.",
+   "alternativas": [
+    "vacina, febre, curativo, enfermeira",
+    "vacina, alvará, curativo, enfermeira",
+    "vacina, febre, andaime, enfermeira",
+    "safra, febre, curativo, enfermeira",
+    "vacina, febre, curativo, semáforo"
+   ],
+   "correta": "A",
+   "base": "Campo de sentido",
+   "trecho": "conjunto de palavras pertencentes a uma mesma área de conhecimento",
+   "explicacao": "Palavras de uma mesma área formam um campo. Muitas provas o chamam de campo semântico, e alguns autores, de campo lexical. Basta achar a palavra que destoa.",
+   "comentarios": [
+    "As quatro palavras se ligam ao cuidado com a saúde: prevenção, sintoma, tratamento e profissional.",
+    "Alvará é uma licença dada por autoridade. A palavra é da área administrativa ou jurídica.",
+    "Andaime é a estrutura usada em obras. Pertence à área da construção.",
+    "Safra é a colheita de um período. Pertence à área da agricultura.",
+    "Semáforo é um sinal que organiza o fluxo de veículos. Pertence à área do trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Passe palavra por palavra e pergunte se ela apareceria em uma conversa de posto de saúde.",
+   "macete": "Campo de sentido: ache a palavra que destoa e risque a lista inteira."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em “O plano reúne medidas para mitigar os efeitos da estiagem”, o verbo “mitigar” pode ser substituído, sem mudança de sentido, por:",
+   "alternativas": [
+    "eliminar.",
+    "investigar.",
+    "atenuar.",
+    "intensificar.",
+    "divulgar."
+   ],
+   "correta": "C",
+   "base": "Sinonímia no contexto",
+   "explicacao": "A armadilha é “eliminar”, que combina com a frase, mas diz mais do que ela. Sinônimo no contexto precisa manter também o grau da ideia.",
+   "comentarios": [
+    "Eliminar é acabar por completo. Mitigar só diminui, e essa diferença de grau muda o sentido.",
+    "Investigar é procurar conhecer. O plano quer reduzir os efeitos, não estudá-los.",
+    "Mitigar é tornar mais brando, diminuir a intensidade. Atenuar diz o mesmo.",
+    "É o contrário: intensificar é tornar mais forte, e mitigar é abrandar.",
+    "Divulgar é tornar conhecido. Não tem relação com reduzir os efeitos da estiagem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Cuidado com o grau: a palavra trocada não pode dizer mais nem menos do que a original.",
+   "macete": "Mitigar é abrandar. Quem mitiga diminui, mas não acaba com o problema."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Analise o emprego dos parônimos nas frases.\nI. O contador resolveu delatar o esquema de notas falsas.\nII. A comissão decidiu dilatar o prazo de entrega dos documentos.\nIII. O frentista parou para auferir a pressão dos pneus.\nEstá correto o que se apresenta em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "Parônimos: delatar, dilatar, aferir, auferir",
+   "trecho": "Aferir (avaliar) / auferir (obter); Delatar (denunciar) / dilatar (estender)",
+   "explicacao": "Aferir combina com medida, como em aferir a balança. Auferir combina com ganho, como em auferir renda. A letra “u” separa os dois.",
+   "comentarios": [
+    "A frase III falha: auferir é obter, como em auferir lucro. E a frase II está adequada.",
+    "A frase III usa auferir no lugar de aferir, e a frase I, deixada de fora, está adequada.",
+    "A frase II está adequada, mas a I também está: delatar é o mesmo que denunciar.",
+    "Delatar é denunciar, e dilatar é estender. Na frase III, medir a pressão é aferir, não auferir.",
+    "A frase III não serve: quem avalia ou mede afere. Auferir significa obter."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense em cada verbo com seu complemento comum: esquema, prazo, pressão. Qual par não combina?",
+   "macete": "Aferir é medir. Auferir é obter ganho, como em auferir lucro."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Observe a palavra “cedo” nas frases “Cheguei cedo ao posto” e “Eu cedo meu lugar na fila”. A relação entre as duas ocorrências é de:",
+   "alternativas": [
+    "homonímia perfeita.",
+    "paronímia.",
+    "sinonímia.",
+    "homofonia com grafias diferentes.",
+    "homografia com pronúncias diferentes."
+   ],
+   "correta": "A",
+   "base": "Homônimos perfeitos",
+   "trecho": "Homônimos perfeitos: mesma grafia e mesma pronúncia",
+   "explicacao": "Compare forma e som. Iguais nos dois, com sentidos distintos: homônimos perfeitos. Uma palavra é advérbio, e a outra vem do verbo ceder.",
+   "comentarios": [
+    "Mesma grafia, mesma pronúncia e sentidos diferentes: advérbio de tempo em uma, verbo ceder na outra.",
+    "Parônimos são apenas parecidos na escrita e no som. Aqui, a forma é idêntica.",
+    "Sinônimos têm sentidos próximos. Chegar cedo e ceder o lugar não se aproximam em sentido.",
+    "O som é igual, mas a grafia também é. Homófonas como censo e senso mudam na escrita.",
+    "A grafia é igual, mas a pronúncia não muda. Isso acontece com colher, verbo, e colher, talher."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare três coisas nas duas frases: a escrita, o som e o sentido da palavra.",
+   "macete": "Mesma escrita, mesmo som e outro sentido: homônimos perfeitos."
+  }
+ ]
+}

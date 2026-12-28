@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-lo-problemas-e-estatistica",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Problemas e estatística",
+ "assunto": "Resolucao de problemas",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Medidas de Posição (média, moda e mediana)",
+  "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/9qz47th3e7ksc.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Média, moda e mediana",
+   "pontos": [
+    {
+     "texto": "Para juntar grupos, transforme cada média em soma. Depois divida pelo total de pessoas.",
+     "base": "Média de grupos"
+    },
+    {
+     "texto": "Em tabela de frequência, acumule as quantidades até chegar ao meio da lista.",
+     "base": "Mediana"
+    },
+    {
+     "texto": "Valor extremo muda a média. A mediana só muda se o valor do meio mudar.",
+     "base": "Valor extremo"
+    }
+   ]
+  },
+  {
+   "titulo": "Tabelas e misturas",
+   "pontos": [
+    {
+     "texto": "Maior aumento em número pode não ser o maior em porcentagem. Compare com o valor inicial.",
+     "base": "Leitura de tabela"
+    },
+    {
+     "texto": "Mistura de preços é média ponderada: dinheiro total dividido pelo peso total.",
+     "base": "Mistura"
+    },
+    {
+     "texto": "Ao colocar água, a quantidade do produto fica igual, e só o total aumenta.",
+     "base": "Diluição"
+    }
+   ]
+  },
+  {
+   "titulo": "Idades e lógica",
+   "pontos": [
+    {
+     "texto": "Quando o tempo anda, anda para todos. Com duas pessoas, a soma muda o dobro dos anos.",
+     "base": "Idades"
+    },
+    {
+     "texto": "Verdades e mentiras: ache frases contrárias. Em cada par, uma é verdadeira e a outra é falsa.",
+     "base": "Verdades e mentiras"
+    },
+    {
+     "texto": "Associação: monte a tabela e marque o que cada pista proíbe.",
+     "base": "Associação lógica"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Como se acha a soma quando se conhece a média?",
+   "verso": "Multiplica-se a média pela quantidade de valores.",
+   "base": "Média"
+  },
+  {
+   "id": "c02",
+   "frente": "Uma lista tem 30 valores. Quais posições formam a mediana?",
+   "verso": "A 15ª e a 16ª, em ordem.",
+   "base": "Mediana"
+  },
+  {
+   "id": "c03",
+   "frente": "Daqui a 4 anos, quanto aumenta a soma das idades de 3 pessoas?",
+   "verso": "12 anos.",
+   "base": "Idades"
+  },
+  {
+   "id": "c04",
+   "frente": "Em 5 litros a 20%, quantos litros são do produto?",
+   "verso": "1 litro.",
+   "base": "Mistura"
+  },
+  {
+   "id": "c05",
+   "frente": "Quando uma lista não tem moda?",
+   "verso": "Quando nenhum valor se repete mais que os outros.",
+   "base": "Moda"
+  },
+  {
+   "id": "c06",
+   "frente": "O preço da mistura pode passar do preço mais caro?",
+   "verso": "Não. Ele fica entre o menor e o maior.",
+   "base": "Média ponderada"
+  },
+  {
+   "id": "c07",
+   "frente": "Duas pessoas dizem frases contrárias. Quantas dizem a verdade?",
+   "verso": "Exatamente uma.",
+   "base": "Verdades e mentiras"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um curso tem 30 alunos no turno da manhã e 20 no da noite. A média das notas da manhã foi 6,0, e a média das 50 notas juntas foi 6,8. A média das notas do turno da noite foi:",
+   "alternativas": [
+    "7,6",
+    "8,0",
+    "7,2",
+    "6,4",
+    "8,5"
+   ],
+   "correta": "B",
+   "base": "Média de grupos de tamanhos diferentes",
+   "trecho": "50 × 6,8 = 340; 30 × 6 = 180; 340 - 180 = 160; 160 ÷ 20 = 8",
+   "explicacao": "Troque médias por somas. O total de pontos menos os pontos da manhã dá os pontos da noite. Depois divida pelos 20 alunos. A média geral fica mais perto do grupo maior.",
+   "comentarios": [
+    "Seria a resposta se os turnos tivessem o mesmo número de alunos: 2 × 6,8 - 6. Os pesos são 30 e 20.",
+    "A soma geral é 340, e a da manhã, 180. Sobram 160 pontos para 20 alunos, média 8,0.",
+    "Nesse caso, a soma geral seria 180 + 144 = 324, e a média das 50 notas daria menos de 6,8.",
+    "É a média entre 6,0 e 6,8. A nota da noite precisa ficar acima da média geral, para puxá-la para cima.",
+    "Nesse caso, a soma geral seria 180 + 170 = 350, e a média das 50 notas daria 7,0."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Média escondida se resolve com soma: calcule quantos pontos cada grupo somou.",
+   "macete": "Soma = média × quantidade. Junte somas, nunca médias."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Durante 20 dias, um posto anotou o número de ocorrências por dia: em 4 dias houve 0; em 6 dias houve 1; em 5 dias houve 2; em 3 dias houve 3; e em 2 dias houve 4. A mediana do número de ocorrências por dia é:",
+   "alternativas": [
+    "1",
+    "2",
+    "1,65",
+    "1,5",
+    "4"
+   ],
+   "correta": "D",
+   "base": "Mediana em tabela de frequência",
+   "trecho": "4 + 6 = 10, logo o 10º valor é 1 e o 11º é 2; (1 + 2) ÷ 2 = 1,5",
+   "explicacao": "Com 20 dias, a mediana é a média do 10º e do 11º valores em ordem. Os quatro primeiros são 0, os seis seguintes são 1, e o 11º já é 2. Por isso a mediana é 1,5.",
+   "comentarios": [
+    "Essa é a moda, o valor que mais se repete. A mediana depende do 10º e do 11º dias em ordem.",
+    "É o valor do meio na lista 0, 1, 2, 3, 4. A mediana olha os 20 dias, e não os cinco valores diferentes.",
+    "Essa é a média, 33 ÷ 20. O enunciado pede a mediana.",
+    "Em ordem, o 10º dia teve 1 ocorrência e o 11º teve 2. A média dos dois é 1,5.",
+    "É o valor do meio entre as quantidades de dias, 2, 3, 4, 5 e 6. A pergunta é sobre ocorrências."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Vá somando as quantidades de dias até chegar ao meio da lista de 20.",
+   "macete": "Tabela: acumule as quantidades de dias e ache os dois do meio."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O número de sinistros por bairro, no primeiro e no segundo semestres, foi: Centro, 24 e 18; Norte, 20 e 27; Sul, 16 e 20; Leste, 10 e 15; Oeste, 12 e 17. O maior aumento percentual ocorreu no bairro:",
+   "alternativas": [
+    "Leste.",
+    "Norte.",
+    "Oeste.",
+    "Sul.",
+    "Centro."
+   ],
+   "correta": "A",
+   "base": "Leitura de tabela e variação percentual",
+   "trecho": "Leste: 5 ÷ 10 = 50%; Oeste: 5 ÷ 12 = 41,7%; Norte: 7 ÷ 20 = 35%; Sul: 4 ÷ 16 = 25%",
+   "explicacao": "Aumento percentual compara a diferença com o valor inicial. O bairro Norte cresceu mais em número, mas partiu de uma base maior. O Leste partiu de 10 e cresceu metade disso.",
+   "comentarios": [
+    "Subiu 5 sobre 10, o que dá 50%. É o maior aumento em relação ao ponto de partida.",
+    "Teve o maior aumento em número, 7 sinistros. Mas 7 sobre 20 são 35%.",
+    "Subiu 5 sobre 12, cerca de 41,7%. Fica abaixo do bairro que partiu de 10.",
+    "Subiu 4 sobre 16, o que dá 25%. É o menor aumento entre os bairros que cresceram.",
+    "Teve o maior número no primeiro semestre, mas caiu de 24 para 18. Houve redução de 25%."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    null,
+    "conceito"
+   ],
+   "dica": "Não olhe só a diferença. Compare cada diferença com o valor do primeiro semestre.",
+   "macete": "Maior aumento em número nem sempre é o maior em porcentagem. Divida pelo valor antigo."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um de cinco colegas deixou o portão aberto. Eles disseram:\nAna: \"Foi Davi.\"\nBia: \"Não fui eu.\"\nCaio: \"Foi Eva.\"\nDavi: \"Não fui eu.\"\nEva: \"Não fui eu.\"\nSabe-se que exatamente dois deles disseram a verdade. Quem deixou o portão aberto foi:",
+   "alternativas": [
+    "Ana.",
+    "Caio.",
+    "Davi.",
+    "Eva.",
+    "Bia."
+   ],
+   "correta": "E",
+   "base": "Verdades e mentiras",
+   "trecho": "Hipótese Bia: Ana F, Bia F, Caio F, Davi V, Eva V, ou seja, 2 verdadeiras; nas demais hipóteses há 3",
+   "explicacao": "Teste um culpado por vez e conte as frases verdadeiras. Há um atalho: Ana e Davi se contradizem, e Caio e Eva também. Cada par tem uma verdade, o que já dá duas. Então Bia mentiu, e foi ela.",
+   "comentarios": [
+    "Nesse caso, Bia, Davi e Eva diriam a verdade. Seriam três frases verdadeiras, e só pode haver duas.",
+    "Nesse caso, Bia, Davi e Eva diriam a verdade. Seriam três frases verdadeiras, e só pode haver duas.",
+    "Nesse caso, Ana, Bia e Eva diriam a verdade. Seriam três frases verdadeiras.",
+    "Nesse caso, Bia, Caio e Davi diriam a verdade. Seriam três frases verdadeiras.",
+    "Se foi Bia, só Davi e Eva dizem a verdade. É o único caso com exatamente duas frases verdadeiras."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure pares de frases que se contradizem. Em cada par, exatamente uma é verdadeira.",
+   "macete": "Duas frases contrárias: uma é V e a outra é F. Conte os pares antes de testar os nomes."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Há 6 anos, a idade de Rosa era o quádruplo da idade de Tiago. Hoje, a soma das duas idades é 52 anos. A idade de Rosa hoje é:",
+   "alternativas": [
+    "32 anos",
+    "14 anos",
+    "38 anos",
+    "44 anos",
+    "40 anos"
+   ],
+   "correta": "C",
+   "base": "Problema de idades",
+   "trecho": "52 - 2 × 6 = 40; 40 ÷ 5 = 8; Tiago: 8 + 6 = 14; Rosa: 32 + 6 = 38",
+   "explicacao": "Volte 6 anos: cada um perde 6, então a soma cai 12 e fica 40. Naquela época, Rosa tinha 4 partes e Tiago tinha 1. Cada parte vale 8. Depois traga as idades de volta para hoje.",
+   "comentarios": [
+    "Essa era a idade de Rosa há 6 anos, 4 × 8. Falta somar os 6 anos que passaram.",
+    "Essa é a idade de Tiago hoje. O enunciado pede a de Rosa.",
+    "Há 6 anos, a soma era 40: 32 de Rosa e 8 de Tiago. Hoje Rosa tem 32 + 6 = 38.",
+    "Aqui os 6 anos foram somados duas vezes às idades antigas de Rosa: 32 + 12.",
+    "Essa era a soma das duas idades há 6 anos, 52 - 12. Ela ainda precisa ser dividida entre os dois."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Quando o tempo volta, ele volta para as duas pessoas. Ajuste a soma antes de dividir.",
+   "macete": "Idades: o tempo passa para todos. Com duas pessoas, a soma muda em dobro."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um balde tem 12 litros de uma solução de limpeza com 10% de cloro. Para que a concentração caia para 4%, a quantidade de água que se deve acrescentar é de:",
+   "alternativas": [
+    "18 litros",
+    "30 litros",
+    "6 litros",
+    "12 litros",
+    "28 litros"
+   ],
+   "correta": "A",
+   "base": "Mistura com diluição",
+   "trecho": "12 × 0,10 = 1,2; 1,2 ÷ 0,04 = 30; 30 - 12 = 18",
+   "explicacao": "Ao colocar água, a quantidade de cloro continua a mesma. Só o total aumenta. Descubra em que volume 1,2 litro vale 4% e desconte os 12 litros que já estavam no balde.",
+   "comentarios": [
+    "O cloro é 1,2 litro e não muda. Para ele ser 4%, o total deve ser 30 litros. Faltam 18 de água.",
+    "Esse é o volume final da solução. Já havia 12 litros no balde.",
+    "Com 18 litros no total, o cloro ainda seria cerca de 6,7%. É preciso diluir mais.",
+    "Dobrar o volume reduz a concentração à metade, 5%. Falta mais água para chegar a 4%.",
+    "Com 40 litros no total, a concentração cairia para 3%, abaixo do que se pede."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte o que não muda quando se acrescenta água. A conta parte daí.",
+   "macete": "Diluir: o soluto fica igual e o total cresce. Tire o volume que já havia."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma oficina misturou 8 kg de tinta de R$ 15,00 o quilo com 12 kg de tinta de R$ 20,00 o quilo. O preço de custo de cada quilo da mistura é de:",
+   "alternativas": [
+    "R$ 17,50",
+    "R$ 17,00",
+    "R$ 18,00",
+    "R$ 19,00",
+    "R$ 35,00"
+   ],
+   "correta": "C",
+   "base": "Mistura de preços e média ponderada",
+   "trecho": "8 × 15 + 12 × 20 = 360; 360 ÷ 20 = 18",
+   "explicacao": "Some o que se gastou e divida pelo total de quilos. A quantidade de cada tinta funciona como peso. O resultado fica entre os dois preços, mais perto do que entrou em maior quantidade.",
+   "comentarios": [
+    "Essa é a média simples de 15 e 20. Há mais tinta da cara, então o preço fica mais perto de 20.",
+    "Os pesos foram trocados: 12 kg da barata e 8 kg da cara. O enunciado diz o contrário.",
+    "São R$ 120,00 da primeira e R$ 240,00 da segunda. R$ 360,00 divididos por 20 kg dão R$ 18,00.",
+    "Com esse preço, os 20 kg custariam R$ 380,00. O gasto foi de R$ 360,00.",
+    "É a soma dos dois preços. O preço da mistura fica sempre entre o menor e o maior."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Calcule o gasto total antes de pensar no preço de cada quilo.",
+   "macete": "Preço da mistura = dinheiro total dividido pelo peso total."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Igor, Paula e Rute usam, cada um, um veículo diferente (moto, carro ou bicicleta) e trabalham em turnos diferentes (manhã, tarde ou noite). Rute usa bicicleta. Paula trabalha de manhã. Quem usa moto trabalha à noite. É correto afirmar que:",
+   "alternativas": [
+    "Paula usa moto e trabalha de manhã.",
+    "Rute usa bicicleta e trabalha à noite.",
+    "Igor usa carro e trabalha à tarde.",
+    "Igor usa moto e trabalha à noite.",
+    "Igor usa moto e trabalha à tarde."
+   ],
+   "correta": "D",
+   "base": "Associação lógica",
+   "trecho": "Igor: moto, noite; Paula: carro, manhã; Rute: bicicleta, tarde",
+   "explicacao": "Monte uma tabela com três linhas. A bicicleta é de Rute. A moto é da noite, e Paula é da manhã, então Paula fica com o carro. Sobra a moto para Igor, à noite, e a tarde para Rute.",
+   "comentarios": [
+    "Quem usa moto trabalha à noite. Paula é da manhã, então a moto não é dela.",
+    "O turno da noite é de quem usa moto. Rute usa bicicleta e fica com a tarde.",
+    "O carro ficou com Paula, porque a moto é da noite e a bicicleta é de Rute.",
+    "Rute tem a bicicleta, e Paula, da manhã, não pode ter a moto. A moto é de Igor, no turno da noite.",
+    "O veículo está certo, mas o turno não. A frase dada liga a moto ao turno da noite."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Faça uma tabela de pessoas, veículos e turnos e marque o que cada frase proíbe.",
+   "macete": "Tabela de sim e não: cada sim elimina o resto da linha e da coluna."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em seis dias, uma equipe fez 8, 3, 10, 2, 8 e 5 atendimentos. Sobre esses dados, analise:\nI. A moda é 8.\nII. A mediana é 6,5.\nIII. A média é maior que a mediana.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "B",
+   "base": "Média, moda e mediana",
+   "trecho": "Em ordem: 2, 3, 5, 8, 8, 10; mediana (5 + 8) ÷ 2 = 6,5; média 36 ÷ 6 = 6; moda 8",
+   "explicacao": "Primeiro ponha em ordem: 2, 3, 5, 8, 8, 10. São seis valores, então a mediana é a média do terceiro e do quarto. Sem ordenar, os do meio seriam 10 e 2, e a conta daria 6, um valor errado.",
+   "comentarios": [
+    "O item II também está certo: em ordem, os valores do meio são 5 e 8, e a média deles é 6,5.",
+    "A moda é 8, a mediana é 6,5 e a média é 6. Como 6 é menor que 6,5, o item III falha.",
+    "O item III falha: a média é 36 ÷ 6 = 6, menor que a mediana. E o item II está certo.",
+    "O item I está certo, porque 8 é o único valor repetido. E o item III falha.",
+    "O item III falha: a média é 6, e a mediana é 6,5."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ordene a lista antes de procurar o meio e confira a soma antes de comparar.",
+   "macete": "Moda repete, mediana fica no meio, média divide a soma."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Os salários de cinco servidores são R$ 1.800,00, R$ 1.900,00, R$ 2.000,00, R$ 2.100,00 e R$ 2.200,00. Se só o maior salário passar para R$ 7.200,00, é correto afirmar que:",
+   "alternativas": [
+    "a média aumenta R$ 1.000,00, e a mediana não muda.",
+    "a média aumenta R$ 5.000,00, e a mediana não muda.",
+    "a média e a mediana aumentam R$ 1.000,00 cada uma.",
+    "a média não muda, e a mediana aumenta R$ 1.000,00.",
+    "a média e a mediana continuam iguais às de antes."
+   ],
+   "correta": "A",
+   "base": "Efeito de valor extremo",
+   "trecho": "(7.200 - 2.200) ÷ 5 = 1.000; mediana antes e depois: 2.000",
+   "explicacao": "A média usa todos os valores, por isso sente qualquer mudança. A mediana olha só a posição do meio. Como o maior salário continua sendo o maior, a ordem não muda, e a mediana fica em R$ 2.000,00.",
+   "comentarios": [
+    "Os R$ 5.000,00 a mais, divididos por 5, somam R$ 1.000,00 à média. O valor do meio continua R$ 2.000,00.",
+    "O aumento de R$ 5.000,00 é de um salário só. Na média, ele se divide por 5.",
+    "A média aumenta esse valor, mas a mediana depende do salário do meio, que continua igual.",
+    "Os papéis foram trocados. Um valor extremo mexe na média e não mexe no valor do meio.",
+    "A soma dos salários cresceu, então a média cresce também. Só a mediana fica igual."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Pense em qual das duas medidas usa todos os valores e qual usa só a posição.",
+   "macete": "Valor extremo puxa a média e deixa a mediana quieta."
+  }
+ ]
+}

@@ -1,0 +1,429 @@
+{
+ "chave": "quiz-gu-desarmamento",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Estatuto do Desarmamento (Lei 10.826/2003)",
+ "assunto": "Lei 10.826/2003 - Estatuto do Desarmamento",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Lei 10.826/2003 (Estatuto do Desarmamento) compilada, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Registro",
+   "pontos": [
+    {
+     "texto": "O Sinarm fica no Ministério da Justiça, no âmbito da Polícia Federal, e atua em todo o território nacional.",
+     "base": "Lei 10.826, art. 1º"
+    },
+    {
+     "texto": "Quem expede o certificado de registro é a Polícia Federal, com autorização do Sinarm antes. Arma de uso restrito é registrada no Comando do Exército.",
+     "base": "Lei 10.826, arts. 3º e 5º, § 1º"
+    },
+    {
+     "texto": "Para comprar arma: declarar efetiva necessidade e provar idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica.",
+     "base": "Lei 10.826, art. 4º"
+    }
+   ]
+  },
+  {
+   "titulo": "Porte e guarda municipal",
+   "pontos": [
+    {
+     "texto": "O porte da guarda depende de formação em ensino de atividade policial e de fiscalização e controle interno, com supervisão do Ministério da Justiça.",
+     "base": "Lei 10.826, art. 6º, § 3º"
+    },
+    {
+     "texto": "Integrante de guarda que comete porte ilegal, disparo ou crime mais grave com arma tem a pena aumentada da metade.",
+     "base": "Lei 10.826, art. 20, I"
+    },
+    {
+     "texto": "A autorização de porte do art. 10 perde a eficácia de forma automática se a pessoa for abordada embriagada.",
+     "base": "Lei 10.826, art. 10, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "Em casa sem registro é posse irregular, com detenção. Na rua sem autorização é porte ilegal, com reclusão.",
+     "base": "Lei 10.826, arts. 12 e 14"
+    },
+    {
+     "texto": "O disparo é crime mesmo com arma registrada e porte em dia. Ele cede lugar se a finalidade era praticar outro crime.",
+     "base": "Lei 10.826, art. 15"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Onde fica o Sinarm?",
+   "verso": "No Ministério da Justiça, no âmbito da Polícia Federal, com atuação em todo o território nacional.",
+   "base": "Lei 10.826, art. 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "Onde é registrada a arma de uso restrito?",
+   "verso": "No Comando do Exército.",
+   "base": "Lei 10.826, art. 3º, parágrafo único"
+  },
+  {
+   "id": "c03",
+   "frente": "O certificado de registro autoriza andar armado?",
+   "verso": "Não. Autoriza manter a arma em casa ou no local de trabalho de que a pessoa é titular ou responsável legal.",
+   "base": "Lei 10.826, art. 5º"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o prazo da empresa de segurança para comunicar furto de arma?",
+   "verso": "As primeiras 24 horas depois do fato, com ocorrência policial e aviso à Polícia Federal.",
+   "base": "Lei 10.826, art. 13, parágrafo único"
+  },
+  {
+   "id": "c05",
+   "frente": "Fornecer arma de graça a adolescente é crime?",
+   "verso": "Sim, com a pena do art. 16: reclusão de 3 a 6 anos e multa.",
+   "base": "Lei 10.826, art. 16, § 1º, V"
+  },
+  {
+   "id": "c06",
+   "frente": "Quanto aumenta a pena do comércio ilegal se a arma for de uso restrito?",
+   "verso": "Aumenta da metade. A regra também vale para o tráfico internacional de arma.",
+   "base": "Lei 10.826, art. 19"
+  },
+  {
+   "id": "c07",
+   "frente": "É permitido vender réplica que se confunda com arma?",
+   "verso": "Não. A exceção é para instrução, adestramento ou coleção de usuário autorizado.",
+   "base": "Lei 10.826, art. 26"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O Sistema Nacional de Armas (Sinarm), segundo o art. 1º do Estatuto do Desarmamento, é instituído:",
+   "alternativas": [
+    "no Ministério da Defesa, no âmbito do Exército.",
+    "no Ministério da Justiça, no âmbito da Força Nacional.",
+    "no Ministério da Justiça, no âmbito da Polícia Federal.",
+    "na Presidência da República, no âmbito da Abin.",
+    "nas secretarias de segurança, no âmbito de cada Estado."
+   ],
+   "correta": "C",
+   "base": "Lei 10.826/2003, art. 1º",
+   "trecho": "instituído no Ministério da Justiça, no âmbito da Polícia Federal, tem circunscrição em todo o território nacional",
+   "explicacao": "O Sinarm é o cadastro nacional de armas. A banca troca a Polícia Federal pelo Exército, que tem outro papel: registrar as armas de uso restrito.",
+   "comentarios": [
+    "O Exército cuida das armas de uso restrito. O Sinarm fica no Ministério da Justiça.",
+    "O Ministério está certo, mas o Sinarm funciona no âmbito da Polícia Federal.",
+    "É a posição que o art. 1º dá ao Sinarm, que atua em todo o território nacional.",
+    "A Abin aparece na lei entre os órgãos com porte, não como sede do sistema de armas.",
+    "O sistema é nacional e único, instituído em órgão federal, e não dividido por Estado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "É um cadastro nacional de armas. Separe quem cuida dele de quem cuida das armas de uso restrito.",
+   "macete": "O Sinarm fica no Ministério da Justiça, no âmbito da Polícia Federal."
+  },
+  {
+   "id": "q02",
+   "enunciado": "O registro de arma de fogo é obrigatório. Conforme o parágrafo único do art. 3º do Estatuto do Desarmamento, as armas de uso restrito são registradas:",
+   "alternativas": [
+    "no Comando do Exército.",
+    "na Polícia Federal.",
+    "na Polícia Civil do Estado.",
+    "no Ministério da Justiça.",
+    "na Força Nacional de Segurança."
+   ],
+   "correta": "A",
+   "base": "Lei 10.826/2003, art. 3º, parágrafo único",
+   "trecho": "As armas de fogo de uso restrito serão registradas no Comando do Exército",
+   "explicacao": "Uso permitido vai com a Polícia Federal, e uso restrito vai com o Exército. A banca inverte os dois órgãos.",
+   "comentarios": [
+    "O parágrafo único do art. 3º reserva ao Comando do Exército o registro das armas de uso restrito.",
+    "A Polícia Federal expede o certificado de registro das armas de uso permitido.",
+    "A Polícia Civil não registra arma pelo Estatuto. O controle é feito por órgãos federais.",
+    "O Sinarm está ligado a esse Ministério, mas a arma de uso restrito é registrada no Exército.",
+    "A Força Nacional aparece na lei entre os órgãos com direito ao porte, não como órgão de registro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Uso permitido e uso restrito vão para órgãos diferentes. Pense em quem controla armamento mais pesado.",
+   "macete": "Arma de uso permitido: Polícia Federal. Arma de uso restrito: Comando do Exército."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Para adquirir arma de fogo de uso permitido, além de declarar a efetiva necessidade, o interessado precisa, segundo o art. 4º do Estatuto do Desarmamento:",
+   "alternativas": [
+    "comprovar filiação a clube ou entidade de tiro.",
+    "apresentar autorização escrita do Comando do Exército.",
+    "comprovar que já foi vítima de crime violento.",
+    "comprovar capacidade técnica e aptidão psicológica.",
+    "comprovar a conclusão do ensino médio."
+   ],
+   "correta": "D",
+   "base": "Lei 10.826/2003, art. 4º, III",
+   "trecho": "comprovação de capacidade técnica e de aptidão psicológica para o manuseio de arma de fogo",
+   "explicacao": "Os requisitos são: idoneidade, ocupação lícita e residência certa, capacidade técnica e aptidão psicológica. A banca inclui exigências que parecem razoáveis, mas não estão na lei.",
+   "comentarios": [
+    "A filiação a clube não está entre os requisitos gerais do art. 4º para comprar arma.",
+    "A autorização de compra de arma de uso permitido é expedida pelo Sinarm.",
+    "A lei pede a declaração de efetiva necessidade, sem exigir que a pessoa já tenha sido vítima.",
+    "É o requisito do inciso III, que trata da capacidade para manusear a arma.",
+    "Escolaridade não é requisito para comprar arma. A lei cobra idoneidade, ocupação, residência e aptidão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "orgao",
+    "lista",
+    null,
+    "lista"
+   ],
+   "dica": "Fique com o que a lei pede a qualquer interessado, e não com exigência que só parece razoável.",
+   "macete": "Para comprar arma: necessidade, idoneidade, ocupação lícita, residência certa, capacidade técnica e aptidão psicológica."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Segundo o art. 5º, § 1º, do Estatuto do Desarmamento, o certificado de registro de arma de fogo é expedido:",
+   "alternativas": [
+    "pela Polícia Civil, com autorização prévia do Sinarm.",
+    "pela Polícia Federal, com autorização prévia do Sinarm.",
+    "pela Polícia Federal, sem necessidade de autorização.",
+    "pelo Sinarm, com autorização prévia do juiz criminal.",
+    "pelo Comando do Exército, com autorização do Sinarm."
+   ],
+   "correta": "B",
+   "base": "Lei 10.826/2003, art. 5º, § 1º",
+   "trecho": "será expedido pela Polícia Federal e será precedido de autorização do Sinarm",
+   "explicacao": "São dois papéis em sequência: o Sinarm autoriza e a Polícia Federal expede. A mesma dupla aparece no art. 10, na autorização de porte.",
+   "comentarios": [
+    "A autorização do Sinarm está certa, mas quem expede o certificado é a Polícia Federal.",
+    "O § 1º diz que a Polícia Federal expede o certificado e que antes vem a autorização do Sinarm.",
+    "O órgão está certo, mas o certificado é precedido de autorização do Sinarm.",
+    "O Sinarm autoriza e a Polícia Federal expede. Não há participação do juiz.",
+    "O Exército cuida do registro das armas de uso restrito, e não expede esse certificado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "verbo",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "São dois passos em sequência. Veja se há aval antes da expedição e quem faz cada parte.",
+   "macete": "O Sinarm autoriza, a Polícia Federal expede."
+  },
+  {
+   "id": "q05",
+   "enunciado": "O porte de arma das guardas municipais depende da formação dos integrantes em estabelecimento de ensino de atividade policial. O art. 6º, § 3º, do Estatuto do Desarmamento exige também a existência de:",
+   "alternativas": [
+    "população mínima de 50 mil habitantes no Município.",
+    "convênio de armamento com a polícia militar do Estado.",
+    "lei estadual que autorize o uso de arma pelos guardas.",
+    "supervisão direta e exclusiva do Comando do Exército.",
+    "mecanismos de fiscalização e de controle interno."
+   ],
+   "correta": "E",
+   "base": "Lei 10.826/2003, art. 6º, § 3º",
+   "trecho": "à existência de mecanismos de fiscalização e de controle interno",
+   "explicacao": "Formação, fiscalização e controle interno, com supervisão do Ministério da Justiça. A regra combina com a Lei 13.022, que manda ter corregedoria em toda guarda que usa arma de fogo.",
+   "comentarios": [
+    "Os limites por população foram derrubados pelo STF e não condicionam o porte da guarda.",
+    "A lei não condiciona o porte da guarda a convênio com a polícia militar.",
+    "As condições estão na lei federal e no regulamento. Não se exige lei estadual.",
+    "A supervisão citada no § 3º é a do Ministério da Justiça, e não a do Exército.",
+    "É a segunda condição do § 3º, ao lado da formação, com supervisão do Ministério da Justiça."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Pense no que ajuda a evitar o mau uso da arma dentro da própria guarda.",
+   "macete": "Porte da guarda: formação, fiscalização e controle interno, com supervisão do Ministério da Justiça."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um cidadão com autorização de porte expedida pela Polícia Federal é abordado armado e em estado de embriaguez. Pelo art. 10, § 2º, do Estatuto do Desarmamento, a autorização:",
+   "alternativas": [
+    "fica suspensa por trinta dias.",
+    "perde a eficácia após condenação.",
+    "perde automaticamente a eficácia.",
+    "continua válida, com multa ao portador.",
+    "perde a eficácia só na segunda abordagem."
+   ],
+   "correta": "C",
+   "base": "Lei 10.826/2003, art. 10, § 2º",
+   "trecho": "perderá automaticamente sua eficácia caso o portador dela seja detido ou abordado em estado de embriaguez",
+   "explicacao": "A regra também vale para quem está sob efeito de substâncias químicas ou alucinógenas. A palavra que decide é automaticamente.",
+   "comentarios": [
+    "Não há suspensão com prazo. O efeito previsto é a perda automática da eficácia.",
+    "A lei não espera condenação. O efeito é automático com a detenção ou abordagem.",
+    "A lei usa a palavra automaticamente. A embriaguez na abordagem já basta para perder a autorização.",
+    "A lei não troca a perda da autorização por multa.",
+    "Não é preciso repetir a conduta. Uma abordagem em estado de embriaguez é suficiente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "verbo",
+    null,
+    "verbo",
+    "palavra"
+   ],
+   "dica": "Veja se a lei espera processo, repetição ou prazo para agir nesse caso.",
+   "macete": "Armado e embriagado: a autorização de porte perde a eficácia na hora, sem esperar processo."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma pistola é furtada de uma empresa de transporte de valores. Para não responder pelo crime do art. 13, parágrafo único, do Estatuto do Desarmamento, o diretor responsável deve registrar ocorrência e comunicar o furto à Polícia Federal nas primeiras:",
+   "alternativas": [
+    "24 horas depois do fato.",
+    "12 horas depois do fato.",
+    "48 horas depois do fato.",
+    "72 horas depois do fato.",
+    "36 horas depois do fato."
+   ],
+   "correta": "A",
+   "base": "Lei 10.826/2003, art. 13, parágrafo único",
+   "trecho": "nas primeiras 24 (vinte quatro) horas depois de ocorrido o fato",
+   "explicacao": "A pena é a mesma da omissão de cautela: detenção de 1 a 2 anos e multa. A comunicação tem dois destinos: o registro na polícia e o aviso à Polícia Federal.",
+   "comentarios": [
+    "O parágrafo único do art. 13 fixa 24 horas e exige as duas providências.",
+    "O prazo da lei é o dobro disso, contado do momento em que ocorreu o fato.",
+    "Quarenta e oito horas é o prazo do art. 25, para o juiz enviar arma apreendida ao Exército.",
+    "Esse prazo não está no artigo. A lei exige comunicação bem mais rápida.",
+    "A lei não usa esse número. A comunicação deve ocorrer dentro do primeiro dia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "São duas providências no mesmo prazo. Não confunda com o prazo do juiz para mandar arma apreendida ao Exército.",
+   "macete": "Arma sumiu na empresa: 24 horas para registrar ocorrência e avisar a Polícia Federal."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Para comemorar um gol, um homem com arma registrada e porte em dia atira para o alto em uma rua habitada. Pelo Estatuto do Desarmamento, ele comete:",
+   "alternativas": [
+    "disparo de arma de fogo, com detenção de 1 a 3 anos e multa.",
+    "disparo de arma de fogo, com reclusão de 2 a 4 anos e multa.",
+    "omissão de cautela, com detenção de 1 a 2 anos e multa.",
+    "posse irregular de arma, com detenção de 1 a 3 anos e multa.",
+    "nenhum crime, pois a arma é registrada e ele tem o porte."
+   ],
+   "correta": "B",
+   "base": "Lei 10.826/2003, art. 15",
+   "trecho": "Disparar arma de fogo ou acionar munição em lugar habitado ou em suas adjacências",
+   "explicacao": "O disparo é crime mesmo sem ferir ninguém e mesmo com a documentação em dia. Se a intenção fosse atingir alguém, a discussão passaria para outro crime.",
+   "comentarios": [
+    "O crime está certo, mas a pena é de reclusão, de 2 a 4 anos, e multa.",
+    "O art. 15 pune o disparo em lugar habitado ou em via pública, se a finalidade não era outro crime.",
+    "Esse crime é deixar a arma ao alcance de menor de 18 anos ou de pessoa com deficiência mental.",
+    "A arma está registrada, e o fato ocorreu na rua. O problema foi o disparo.",
+    "Registro e porte não autorizam disparar em lugar habitado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "conceito",
+    "verbo"
+   ],
+   "dica": "Documento em dia resolve a posse e o porte. Veja se resolve também o que ele fez na rua.",
+   "macete": "Disparo tem a mesma pena do porte ilegal de arma permitida: reclusão de 2 a 4 anos e multa."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Durante uma ocorrência, descobre-se que um morador guarda em casa um revólver de uso permitido, com numeração visível, que nunca foi registrado. Pelo Estatuto do Desarmamento, a conduta é:",
+   "alternativas": [
+    "porte ilegal, com reclusão de 2 a 4 anos e multa.",
+    "posse de arma restrita, com reclusão de 3 a 6 anos e multa.",
+    "omissão de cautela, com detenção de 1 a 2 anos e multa.",
+    "infração administrativa, com apreensão da arma e multa.",
+    "posse irregular, com detenção de 1 a 3 anos e multa."
+   ],
+   "correta": "E",
+   "base": "Lei 10.826/2003, art. 12",
+   "trecho": "no interior de sua residência ou dependência desta, ou, ainda no seu local de trabalho",
+   "explicacao": "O lugar define o crime: dentro de casa é posse, com detenção; na rua é porte, com reclusão. A banca troca o nome e a espécie da pena ao mesmo tempo.",
+   "comentarios": [
+    "O porte ilegal ocorre fora de casa ou do local de trabalho de que a pessoa é titular ou responsável.",
+    "A arma é de uso permitido e tem numeração visível. O art. 16 não se aplica.",
+    "O caso não fala em arma deixada ao alcance de menor ou de pessoa com deficiência mental.",
+    "Manter arma sem registro em casa é crime, e não simples infração administrativa.",
+    "O art. 12 trata da arma de uso permitido mantida em casa ou no trabalho em desacordo com a lei."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Dois dados definem o crime: o lugar onde a arma está e o tipo da arma.",
+   "macete": "Em casa é posse, com detenção de 1 a 3 anos. Na rua é porte, com reclusão de 2 a 4 anos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um integrante de guarda municipal é condenado por porte ilegal de arma de fogo de uso permitido. Pelo art. 20 do Estatuto do Desarmamento, a pena:",
+   "alternativas": [
+    "aumenta de um terço, por ele integrar órgão citado no art. 6º.",
+    "é aplicada em dobro, por ele integrar órgão citado no art. 6º.",
+    "não se altera, pois o cargo só importa no processo disciplinar.",
+    "aumenta da metade, por ele integrar órgão citado no art. 6º.",
+    "aumenta da metade, mas só se ele for reincidente específico."
+   ],
+   "correta": "D",
+   "base": "Lei 10.826/2003, art. 20, I",
+   "trecho": "forem praticados por integrante dos órgãos e empresas referidas nos arts. 6º, 7º e 8º desta Lei",
+   "explicacao": "O aumento vale para os arts. 14 a 18 e tem duas causas separadas: integrar órgão ou empresa dos arts. 6º a 8º ou ser reincidente específico. A posse irregular do art. 12 fica de fora.",
+   "comentarios": [
+    "O motivo está certo, mas a fração fixada no art. 20 é a metade.",
+    "O aumento previsto é da metade. Aplicar em dobro seria somar a pena inteira.",
+    "O cargo pesa também na pena: a lei trata com mais rigor quem integra os órgãos do art. 6º.",
+    "As guardas municipais estão no art. 6º, e o art. 20, I, aumenta da metade a pena de seus integrantes.",
+    "A reincidência específica é outra causa do mesmo artigo. Uma delas já é suficiente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "verbo",
+    null,
+    "palavra"
+   ],
+   "dica": "O art. 20 traz mais de uma causa de aumento. Veja se cada uma vale sozinha e qual é a fração.",
+   "macete": "Integrante de guarda nos crimes dos arts. 14 a 18: pena aumentada da metade."
+  }
+ ]
+}
