@@ -785,6 +785,30 @@ O servico sobe com `min-instances=0`: dorme sem uso, nao gasta, e a primeira vis
 depois de um tempo parado leva ~3-5s para acordar. Na nuvem a URL e publica, entao
 `TUTORY_SENHA` deixa de ser opcional — e a unica barreira.
 
+### Entrar com a conta Google (opcional)
+
+A senha continua valendo. Com tres variaveis a mais no `.env.deploy`, a tela `/entrar`
+ganha o botao "Entrar com Google", e so os e-mails da lista entram:
+
+```
+TUTORY_GOOGLE_CLIENT_ID=....apps.googleusercontent.com
+TUTORY_GOOGLE_CLIENT_SECRET=...
+TUTORY_GOOGLE_EMAILS=voce@gmail.com
+```
+
+Faltando qualquer uma das tres, o app pede so a senha, como antes. Para criar o id e o
+segredo: Google Cloud Console > APIs e servicos > Credenciais > Criar credenciais >
+ID do cliente OAuth > Aplicativo da Web. Em "URIs de redirecionamento autorizados"
+entra o endereco do app seguido de `/entrar/google/volta` (um por endereco em uso).
+Se o console pedir a tela de consentimento, basta o tipo Externo com o seu e-mail
+como usuario de teste.
+
+Quem entra, pelo Google ou pela senha, leva um cookie de sessao assinado que dura 30
+dias; `/sair` encerra. Tirar um e-mail da lista ou trocar a senha derruba as sessoes
+abertas. `TUTORY_SESSAO_SEGREDO` e opcional: vazio, a assinatura deriva da senha e do
+segredo do Google. O repositorio e publico, entao e-mail, id e segredo ficam so no
+`.env.deploy`. `tests/test_entrar_google.py` cobre o fluxo sem falar com o Google.
+
 ### O que estava preso ao SQLite
 
 - `func.date()` nao existe no Postgres. Mas `CAST(x AS DATE)` tambem nao serve no

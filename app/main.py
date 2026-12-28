@@ -37,7 +37,8 @@ from app.routers import (
     tarefas,
     trilha,
 )
-from app.security import BasicAuthMiddleware
+from app.routers import entrar
+from app.security import BasicAuthMiddleware, Google
 from app.services import conteudo, licoes, pacotes
 from app.services import simulado as provas
 from app.services.seed import importar_pasta
@@ -99,10 +100,17 @@ app = FastAPI(title="Tutory-Flow", lifespan=lifespan)
 
 if settings.protegido:
     # so entra quando TUTORY_SENHA existe — em localhost o app segue aberto
-    app.add_middleware(
-        BasicAuthMiddleware, usuario=settings.usuario, senha=settings.senha
+    google = Google.de(
+        settings.google_client_id, settings.google_client_secret,
+        settings.google_emails, settings.sessao_segredo, settings.senha,
     )
+    app.add_middleware(
+        BasicAuthMiddleware, usuario=settings.usuario, senha=settings.senha, google=google
+    )
+    app.include_router(entrar.criar(settings.usuario, settings.senha, google))
     log.info("Autenticacao HTTP Basic ativa para o usuario '%s'", settings.usuario)
+    if google:
+        log.info("Entrada pelo Google ligada para %d conta(s)", len(google.emails))
 elif settings.sem_senha and settings.senha:
     log.warning(
         "TUTORY_SEM_SENHA ligado: autenticacao desativada. "
