@@ -17,14 +17,14 @@
 </header>
 <div class="centro">
   <div class="controles" style="margin-top: 14px">{{ velocidade() }}</div>
-  {% import "partials/vigencia.html" as vig with context %}
-  {{ vig.da_aula(conteudo.chave) }}
   {% if erradas %}
   <section class="secao" style="margin-top: 18px"><h2>O que você errou</h2>
-    <ul class="perdas">{% for e in erradas %}<li><span class="nao">{{ ico('refazer') }}</span><span class="cresce"><b>{{ e.alternativas[e.correta] | textoprova }}</b><span class="fraco">{{ e.explicacao }} {{ e.base }}.</span></span></li>{% endfor %}</ul>
+    <ul class="perdas">{% for e in erradas %}<li><span class="nao">{{ ico('refazer') }}</span><span class="cresce"><span class="fraco">{{ e.enunciado | replace('**', '') | truncate(150) }}</span><b>{{ e.alternativas[e.correta] | textoprova }}</b><span class="fraco">{{ e.explicacao }} {{ e.base }}.</span></span></li>{% endfor %}</ul>
   </section>
   {% endif %}
   <h2 class="secao">Resumo do assunto</h2>
+  {% import "partials/vigencia.html" as vig with context %}
+  {{ vig.da_aula(conteudo.chave) }}
   <div id="resumo">
     {% for secao in conteudo.resumo %}
     <section class="bloco"><h3>{{ secao.titulo|pt }}</h3>

@@ -3,7 +3,7 @@
    volta, ao fim da licao e aos quizzes da sessao. Sem JavaScript funciona:
    e um formulario com radios e tres botoes. #}
 {% block titulo %}{{ titulo }} · Tutory-Flow{% endblock %}
-{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, a_conferir %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, ver_dica, decorar, a_conferir %}
 {% from "partials/desenhos.html" import desenho %}
 {% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
 {% block tema %}{{ tema.chave }}{% endblock %}
@@ -34,6 +34,7 @@
     {{ enunciado(item.enunciado) }}
     {% import "partials/vigencia.html" as vig with context %}
     {% if item.chave.startswith('q:') %}{{ vig.etiqueta(item.chave[2:]) }}{% endif %}
+    {% if not respondida %}{{ ver_dica(item.dica) }}{% endif %}
   </div>
 </header>
 
@@ -63,7 +64,7 @@
     <p class="vem">{{ ico('refazer') }} Acertou {{ 'no chute' if certeza == 0 else 'em dúvida' }}. Ainda não conta como sabido, por isso volta.</p>
     {% endif %}
     <div class="cabeca"><h2>Por quê</h2>{{ ouvir('#comentario') }}</div>
-    <div class="corpo" id="comentario"><p>{{ item.explicacao }}</p></div>
+    <div class="corpo" id="comentario"><p>{{ item.explicacao }}</p>{{ decorar(item.macete) }}</div>
     {% if item.trecho %}<blockquote class="trecho">"{{ item.trecho }}"</blockquote>{% endif %}
     {% if item.chave.startswith('q:') %}{{ vig.resposta(item.chave[2:]) }}{% endif %}
     {% if not item.conferido %}{{ a_conferir(item.motivo) }}{% endif %}

@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 from collections import Counter
+from dataclasses import replace
 from datetime import date, timedelta
 
 import pytest
@@ -249,3 +250,29 @@ def test_pergunta_funciona_sem_javascript(cliente):
     form = html[html.index("<form"):html.index("</form>")]
     assert form.count('type="radio" name="posicao"') == 4 and form.count("required") == 4
     assert re.findall(r'name="certeza" value="(\d)"', form) == ["0", "1", "2"]
+
+
+def test_dica_vem_antes_e_a_pegadinha_e_o_macete_depois(cliente, banco, monkeypatch):
+    chave = acervo.por_chave("ctb-normas-de-circulacao").questoes[0].chave
+    velha = acervo.questao(chave)
+    errada = next(i for i in range(len(velha.letras)) if velha.letras[i] != velha.correta)
+    nova = replace(velha, dica="Pense em quem já está dentro.", macete="Entrou primeiro, sai primeiro.",
+                   pegadinhas=tuple("verbo" if i == errada else "" for i in range(len(velha.letras))))
+    monkeypatch.setattr(acervo, "questao", lambda c: nova if c == chave else None)
+    voltas.registrar(banco, f"q:{chave}", False, 1, "quiz", hoje=date.today() - timedelta(days=1))
+    banco.commit()
+    antes = cliente.get("/voltas").text
+    assert "Ver dica" in antes and nova.dica in antes and "Para decorar" not in antes and "Verbo trocado" not in antes
+    alvo = re.search(r'action="(/voltas/\d+)"', antes).group(1)
+    vista = re.search(r'name="vista" value="(\d+)"', antes).group(1)
+    depois = cliente.post(alvo, data={"posicao": errada, "certeza": 2, "vista": vista}).text
+    assert "Verbo trocado" in depois and nova.macete in depois and "Ver dica" not in depois
+
+
+def test_hoje_nao_mostra_o_quiz_da_sessao_como_outro_quiz(cliente, banco):
+    destino = cliente.post("/sessao", data={"minutos": 50}).url.path
+    assert destino.startswith("/sessao/prova/")
+    prova = banco.get(ProvaEstudo, int(destino.rsplit("/", 1)[1]))
+    cliente.post(destino, data={"ordem": 1, "posicao": 0, "certeza": 2})
+    html = cliente.get("/").text
+    assert "Continuar o quiz" not in html and f"/estudo/prova/{prova.id}" not in html

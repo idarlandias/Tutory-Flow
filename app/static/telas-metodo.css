@@ -150,8 +150,5 @@ html[data-tema="claro"] { --ramo: #075985; }
 .dose th:first-child, .dose td:first-child { padding-left: 0; font-weight: 600; text-align: left; white-space: normal; }
 
 @media (max-width: 374px) {
-  .certeza .tres-b { grid-template-columns: 1fr 1fr; }
-  .certeza button.cheio { grid-column: 1 / -1; order: -1; }
-  .tem-certeza { padding-bottom: 250px; }
   .escada svg { width: 78px; }
 }

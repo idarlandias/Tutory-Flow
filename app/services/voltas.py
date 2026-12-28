@@ -129,6 +129,9 @@ class Item:
     desenho: dict | None = None
     conferido: bool = True
     motivo: str = ""
+    dica: str = ""  # antes de responder
+    macete: str = ""  # depois de responder
+    pegadinhas: tuple[str, ...] = ()  # o que a banca trocou, por alternativa
 
 
 def chave_da_questao(questao_chave: str) -> str:
@@ -150,7 +153,8 @@ def da_questao(q) -> Item:
         correta=q.letras.index(q.correta), comentarios=q.comentarios or ("",) * len(q.alternativas),
         explicacao=q.explicacao, base=q.base, origem=dono.titulo if dono else "",
         tema=temas.do_conteudo(dono).chave if dono else "padrao", texto=q.texto, trecho=q.trecho,
-        conferido=q.conferido, motivo=q.motivo,
+        conferido=q.conferido, motivo=q.motivo, dica=q.dica, macete=q.macete,
+        pegadinhas=tuple(acervo.PEGADINHAS.get(q.pegadinha(letra), "") for letra in q.letras),
     )
 
 
@@ -161,7 +165,7 @@ def da_ideia(licao: Licao, ident: str, pergunta: Pergunta) -> Item:
         chave=chave_da_ideia(licao, ident), enunciado=pergunta.enunciado, alternativas=pergunta.alternativas,
         correta=pergunta.correta, comentarios=pergunta.comentarios, explicacao=" ".join(ideia.claro),
         base=lei.base, origem=licao.nome, tema=licao.tema, trecho=lei.texto if len(lei.texto) <= 420 else "",
-        desenho=pergunta.desenho,
+        desenho=pergunta.desenho, macete=ideia.macete["frase"] if ideia.macete else "",
     )
 
 

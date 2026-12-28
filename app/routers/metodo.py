@@ -48,6 +48,7 @@ def _tela_da_questao(request: Request, item, *, acao: str, sair: str, titulo: st
     ordem = ordem if ordem is not None else _ordem(item.chave, item)
     alternativas = [
         {"posicao": p, "letra": LETRAS[i], "texto": item.alternativas[p], "comentario": item.comentarios[p],
+         "pegadinha": item.pegadinhas[p] if item.pegadinhas else "",
          "certa": p == item.correta, "marcada": p == r}
         for i, p in enumerate(ordem)
     ]
