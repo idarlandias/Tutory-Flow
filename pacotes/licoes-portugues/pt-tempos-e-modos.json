@@ -1,0 +1,866 @@
+{
+ "chave": "pt-tempos-e-modos",
+ "nome": "Tempos e modos: quando e com que certeza",
+ "promessa": "Olhar o fim do verbo e saber quando a coisa aconteceu e se quem fala garante, supõe ou manda.",
+ "assunto": "Emprego de tempos e modos dos verbos",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 214,
+ "fonte": {
+  "nome": "Ciberdúvidas da Língua Portuguesa (Iscte): respostas sobre tempos, modos e condição",
+  "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/preterito-perfeito-vs-imperfeito/4842",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "foto-ou-filme",
+   "titulo": "Parou é foto, parava é filme",
+   "tente": {
+    "caso": "Duas frases sobre o mesmo guarda: \"O guarda apitou na esquina.\" e \"O guarda apitava na esquina.\"",
+    "enunciado": "Qual delas mostra um costume ou uma cena em andamento, sem dizer que acabou?",
+    "alternativas": [
+     "\"O guarda apitava na esquina.\"",
+     "\"O guarda apitou na esquina.\"",
+     "As duas, porque as duas falam do passado."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "O fim em -ava deixa a cena aberta. Você vê o guarda apitando e não sabe quando parou.",
+     "Apitou é fato fechado. Começou e terminou.",
+     "As duas são passado, mas só uma deixa a cena aberta."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O pretérito perfeito fecha o fato. O pretérito imperfeito deixa o fato aberto, como costume ou como cena de fundo.",
+     "Os dois falam do passado. Muda o jeito de olhar. Parou é uma foto do fato inteiro. Parava é um filme que ainda está rodando.",
+     "Por isso uma história usa os dois juntos. O imperfeito pinta o fundo, e o perfeito traz o que aconteceu."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Chovia forte é o filme de fundo, no imperfeito. O ônibus parou é o fato que acontece no meio dele, no perfeito.",
+     "blocos": [
+      {
+       "texto": "Chovia forte",
+       "papel": "filme: fundo, imperfeito",
+       "tom": "quase"
+      },
+      {
+       "texto": "quando",
+       "papel": "junta os dois"
+      },
+      {
+       "texto": "o ônibus",
+       "papel": "quem parou"
+      },
+      {
+       "texto": "parou",
+       "papel": "foto: fato fechado, perfeito",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 4,
+      "nome": "é o fundo de"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "No imperfeito, verbo em -ar termina em -ava: parava, apitava. Verbo em -er e -ir termina em -ia: vendia, saía. Quatro fogem, junto com os filhos deles: ser, era; ter, tinha; vir, vinha; pôr, punha.",
+      "marcar": [
+       "-ava",
+       "-ia",
+       "era",
+       "tinha",
+       "vinha",
+       "punha"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Com vós, a prova tenta assustar: orientáveis é imperfeito, orientastes é perfeito, orientaríeis é futuro do pretérito e orientásseis é subjuntivo.",
+      "marcar": [
+       "orientáveis é imperfeito"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Chovia forte",
+     "para": "Choveu forte",
+     "aviso": "Com choveu, a chuva vira um fato encerrado e deixa de ser o fundo. A banca faz a troca e diz que o sentido é o mesmo."
+    },
+    "macete": {
+     "frase": "Cabe \"costumava\" ou \"estava fazendo\"? É imperfeito, o filme rodando. Com ser, estar e ficar, veja se a situação já durava."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "A oficina",
+      "trecho": "Todo sábado, seu Valdir abria a oficina às sete, varria a calçada e ligava o rádio. Num sábado de junho, a porta emperrou."
+     },
+     "enunciado": "As formas \"abria\", \"varria\" e \"ligava\" estão no pretérito imperfeito porque indicam ações que",
+     "alternativas": [
+      "aconteceram uma única vez no passado.",
+      "vieram antes de outra ação passada.",
+      "se repetiam como costume no passado.",
+      "dependiam de uma condição no passado."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Quem aconteceu uma vez foi a porta que emperrou, e aí o verbo é perfeito.",
+      "Isso seria o mais-que-perfeito, como abrira ou tinha aberto.",
+      "\"Todo sábado\" mostra a repetição. É o costume dele.",
+      "Condição pediria abriria, varreria e ligaria."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o verbo indica fato passado e concluído.",
+     "alternativas": [
+      "A placa ficava perto do portão da escola.",
+      "O agente anotou a placa do caminhão azul.",
+      "A rua alagava nos meses de muita chuva.",
+      "O fiscal passava pela feira bem cedinho."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Ficava é situação aberta, sem começo nem fim marcados.",
+      "Anotou é a foto do fato inteiro. É o pretérito perfeito.",
+      "Alagava é o que se repetia naqueles meses.",
+      "Passava é costume."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O semáforo estava verde quando a bicicleta entrou na avenida\", a forma \"estava\" mostra uma situação que",
+     "alternativas": [
+      "ainda ia ocorrer naquela avenida.",
+      "começou depois que a bicicleta entrou.",
+      "terminou antes de a bicicleta entrar.",
+      "já durava quando a bicicleta entrou."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo está no passado, não no futuro.",
+      "O sinal já estava verde no momento da entrada.",
+      "O verde não tinha acabado. Ele acompanha a entrada.",
+      "O verde era o fundo da cena. A entrada da bicicleta é o fato que acontece nele."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Assinale a alternativa em que o verbo está no pretérito imperfeito do indicativo.",
+     "alternativas": [
+      "Vós orientáveis os pedestres.",
+      "Vós orientaríeis os pedestres.",
+      "Vós orientásseis os pedestres.",
+      "Vós orientastes os pedestres."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "É o par de eu orientava. O -va virou -ve antes do -is.",
+      "É futuro do pretérito, o par de eu orientaria.",
+      "É imperfeito do subjuntivo, o par de se eu orientasse.",
+      "É pretérito perfeito, o par de eu orientei."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passado-do-passado",
+   "titulo": "O passado que veio antes do passado",
+   "tente": {
+    "caso": "Um vizinho conta: \"Quando a ambulância chegou, o motorista já saíra do carro.\"",
+    "enunciado": "O que aconteceu primeiro?",
+    "alternativas": [
+     "A chegada da ambulância.",
+     "Os dois fatos, juntos.",
+     "A saída do motorista."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Quando ela chegou, a saída já tinha acontecido.",
+     "Saíra não marca fatos juntos. Marca o que veio antes.",
+     "Saíra é o mesmo que tinha saído. O fato é mais antigo do que a chegada."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O mais-que-perfeito é o passado do passado: o que já tinha acontecido quando outro fato passado aconteceu.",
+     "Ele tem duas roupas com o mesmo valor. Saíra, em uma palavra só, e tinha saído ou havia saído, com ajudante. Na rua usamos a segunda. A prova gosta de perguntar a primeira.",
+     "Cuidado com o plural. Saíram pode ser perfeito ou mais-que-perfeito, porque a forma é igual. Quem decide é o sentido da frase: se for o de tinham saído, é o passado do passado."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Linha do tempo. Primeiro o motorista saíra, ou tinha saído. Depois a ambulância chegou. Por último, hoje, o vizinho conta a história.",
+     "itens": [
+      {
+       "nome": "O motorista saíra",
+       "detalhe": "ou tinha saído: passado do passado"
+      },
+      {
+       "nome": "A ambulância chegou",
+       "detalhe": "passado, o ponto de referência"
+      },
+      {
+       "nome": "O vizinho conta",
+       "detalhe": "hoje, no momento da fala"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Em uma palavra: parara, vendera, saíra, fora, pusera. Com ajudante: tinha parado, havia vendido, tinha saído, tinha ido, havia posto.",
+      "marcar": [
+       "Em uma palavra",
+       "Com ajudante"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "tinha saído",
+     "para": "tem saído",
+     "aviso": "Tem saído fala de algo que vem se repetindo até agora: ele tem saído cedo. Só o ajudante muda, e o fato sai do passado antigo."
+    },
+    "macete": {
+     "frase": "Terminou em -ra e cabe \"já tinha\"? É o passado do passado."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Marta chegou ao ponto às seis e dez. O ônibus passara às seis."
+     },
+     "enunciado": "No texto, a forma \"passara\" indica um fato",
+     "alternativas": [
+      "posterior à chegada de Marta ao ponto.",
+      "anterior à chegada de Marta ao ponto.",
+      "simultâneo à chegada de Marta ao ponto.",
+      "incerto, que talvez nem tenha ocorrido."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Seis horas vem antes de seis e dez.",
+      "Passara é igual a tinha passado. Marta chegou depois e perdeu o ônibus.",
+      "Os horários são diferentes, e o verbo confirma a ordem.",
+      "O texto afirma o fato. O mais-que-perfeito do indicativo não põe dúvida nele."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O entregador estacionara na calçada antes da chegada do agente\", a forma \"estacionara\" pode ser trocada, sem mudar o sentido, por",
+     "alternativas": [
+      "tem estacionado.",
+      "teria estacionado.",
+      "terá estacionado.",
+      "tinha estacionado."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Tem estacionado seria algo que se repete até hoje.",
+      "Teria estacionado põe o fato como hipótese ou boato.",
+      "Terá estacionado leva o verbo para o futuro.",
+      "São as duas formas do mesmo tempo, o mais-que-perfeito."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a frase em que o portão fechou primeiro e Caio chegou depois.",
+     "alternativas": [
+      "O portão já fechara quando Caio chegou.",
+      "Caio já chegara quando o portão fechou.",
+      "O portão fechou assim que Caio chegou.",
+      "O portão fechava no momento em que Caio chegou."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Fechara é tinha fechado. O portão veio antes.",
+      "Quem está no passado mais antigo aqui é Caio.",
+      "\"Assim que\" mostra que a chegada veio primeiro.",
+      "Fechava mostra o portão ainda se fechando, e não já fechado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vai-foi-iria",
+   "titulo": "Saíram, sairão, sairiam",
+   "tente": {
+    "caso": "Três avisos no mural da escola: \"Os alunos saíram.\" \"Os alunos sairão.\" \"Os alunos sairiam.\"",
+    "enunciado": "Qual deles garante uma saída que ainda vai acontecer?",
+    "alternativas": [
+     "\"Os alunos saíram.\"",
+     "\"Os alunos sairão.\"",
+     "\"Os alunos sairiam.\""
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Já saíram. O fato está no passado.",
+     "É o futuro do presente. Quem escreveu afirma que vai acontecer.",
+     "Sairiam deixa um \"se\" no ar. Não garante a saída."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Saíram já foi. Sairão ainda vai. Sairiam depende de algo ou não está garantido.",
+     "Leia em voz alta: em saíram a força cai no í, e em sairão ela cai no fim. Escrever -am no lugar de -ão troca o futuro pelo passado.",
+     "O final -ria também serve de freio em notícia. A obra teria atrasado quer dizer: contaram isso, eu não garanto."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três finais. Saíram já aconteceu. Sairão vai acontecer, e quem fala afirma. Sairiam depende de algo, é futuro visto do passado ou é informação sem garantia.",
+     "lados": [
+      {
+       "titulo": "Saíram",
+       "tom": "",
+       "itens": [
+        "Já aconteceu.",
+        "A força da voz está no í."
+       ]
+      },
+      {
+       "titulo": "Sairão",
+       "tom": "ok",
+       "itens": [
+        "Vai acontecer, e quem fala afirma.",
+        "A força da voz está no fim."
+       ]
+      },
+      {
+       "titulo": "Sairiam",
+       "tom": "quase",
+       "itens": [
+        "Depende: sairiam, se a chuva parasse.",
+        "Futuro visto do passado: ela disse que sairiam.",
+        "Sem garantia: eles teriam saído."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Fato: a obra atrasou. Previsão: a obra atrasará. Hipótese: sem os tijolos, a obra atrasaria. Boato ou notícia sem confirmação: a obra teria atrasado.",
+      "marcar": [
+       "atrasou",
+       "atrasará",
+       "atrasaria",
+       "teria atrasado"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a obra teria atrasado",
+     "para": "a obra atrasou com certeza",
+     "aviso": "A banca lê o -ria como certeza ou como dever. Ele é hipótese ou informação que quem escreve não assume."
+    },
+    "macete": {
+     "frase": "Saíram já foi, sairão ainda vai. Na notícia, teria sem condição por perto vale \"dizem que\"."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O poste",
+      "trecho": "Um poste caiu nesta madrugada. O vento teria derrubado também a placa da esquina. Uma equipe vai hoje ao local para conferir."
+     },
+     "enunciado": "A forma \"teria derrubado\" mostra que a queda da placa por causa do vento é",
+     "alternativas": [
+      "um fato que o autor confirma.",
+      "um dever que a equipe não cumpriu.",
+      "uma informação sem confirmação.",
+      "um fato marcado para depois da visita."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Se confirmasse, ele escreveria derrubou, como escreveu caiu.",
+      "O verbo não fala de obrigação de ninguém.",
+      "A equipe ainda vai conferir. O autor conta sem assumir.",
+      "A queda, se ocorreu, já ocorreu. O que vem depois é a conferência."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Com uma passarela, os alunos chegariam à escola sem cruzar a rodovia\", a forma \"chegariam\" indica",
+     "alternativas": [
+      "algo que os alunos já fazem.",
+      "algo que os alunos devem fazer.",
+      "algo que os alunos fizeram antes.",
+      "algo que depende da passarela."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Se já fizessem, seria chegam.",
+      "O verbo não manda em ninguém. A banca costuma trocar hipótese por dever.",
+      "Passado seria chegaram ou chegavam.",
+      "\"Com uma passarela\" é a condição. Sem ela, nada feito."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Sobre as frases \"O motorista pagara a multa\" e \"O motorista pagará a multa\", é correto afirmar que",
+     "alternativas": [
+      "a primeira fala do passado, e a segunda, do futuro.",
+      "a primeira fala do futuro, e a segunda, do passado.",
+      "as duas falam do futuro, e o acento é opcional.",
+      "as duas falam do passado, e o acento é opcional."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Pagara é tinha pagado, passado do passado. Pagará, com a força no fim, é futuro.",
+      "Está invertido. O acento no fim marca o futuro.",
+      "Pagara, sem acento, não é futuro.",
+      "Pagará, com acento, não é passado."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Assinale a alternativa em que o verbo \"abrir\" mostra o futuro visto de um ponto do passado.",
+     "alternativas": [
+      "A diretora diz que abrirá o portão mais cedo.",
+      "A diretora disse que abriria o portão mais cedo.",
+      "A diretora disse que abriu o portão mais cedo.",
+      "A diretora disse que abrira o portão mais cedo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Aqui o ponto de partida é o presente, diz. Por isso, abrirá.",
+      "Ela falou no passado, e a abertura viria depois da fala. É o futuro do pretérito.",
+      "Abriu é fato já concluído quando ela falou.",
+      "Abrira é tinha aberto, anterior à fala."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "modos",
+   "titulo": "Afirma, supõe ou manda",
+   "tente": {
+    "caso": "Três frases sobre a mesma porta: \"Você fecha a porta.\" \"Talvez você feche a porta.\" \"Feche a porta.\"",
+    "enunciado": "Em qual delas quem fala só supõe, sem afirmar nem mandar?",
+    "alternativas": [
+     "\"Feche a porta.\"",
+     "\"Você fecha a porta.\"",
+     "\"Talvez você feche a porta.\""
+    ],
+    "correta": "C",
+    "comentarios": [
+     "É ordem ou pedido. O verbo está no imperativo.",
+     "É afirmação. O verbo está no indicativo.",
+     "O talvez põe dúvida, e o verbo vai para o subjuntivo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O modo mostra a atitude de quem fala: o indicativo afirma, o subjuntivo supõe ou deseja, o imperativo manda, pede ou aconselha.",
+     "O subjuntivo costuma vir puxado por outra palavra: talvez, embora, caso, para que, tomara que, espero que.",
+     "A mesma forma troca de modo conforme a frase. Em \"Feche a porta\", é imperativo. Em \"Espero que você feche a porta\", é subjuntivo, porque é desejo. Cuidado: sairiam também supõe, mas é do indicativo."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três atitudes. Indicativo afirma: a chuva para às seis. Subjuntivo supõe ou deseja: tomara que a chuva pare. Imperativo manda, pede ou aconselha: pare na faixa.",
+     "lados": [
+      {
+       "titulo": "Indicativo",
+       "tom": "ok",
+       "itens": [
+        "Afirma como fato.",
+        "A chuva para às seis."
+       ]
+      },
+      {
+       "titulo": "Subjuntivo",
+       "tom": "quase",
+       "itens": [
+        "Supõe, deseja, põe em dúvida.",
+        "Tomara que a chuva pare."
+       ]
+      },
+      {
+       "titulo": "Imperativo",
+       "tom": "",
+       "itens": [
+        "Manda, pede ou aconselha.",
+        "Pare antes da faixa."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Com você, o imperativo pega emprestada a forma do subjuntivo: pare, venda, abra. Para proibir, também: não pare, não venda, não abra.",
+      "marcar": [
+       "pega emprestada a forma do subjuntivo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Talvez você feche a porta",
+     "para": "Com certeza você fecha a porta",
+     "aviso": "Fecha afirma, feche supõe. Uma vogal no fim muda o modo, e a banca cobra o que isso muda no sentido."
+    },
+    "macete": {
+     "frase": "É, talvez seja, seja: afirmei, supus, mandei."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que há verbo no modo subjuntivo.",
+     "alternativas": [
+      "O agente orienta os turistas na praça.",
+      "Siga por esta rua até o posto de saúde.",
+      "A loja abrirá as portas no domingo.",
+      "Espero que a chuva passe antes das seis."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Orienta afirma um fato. É indicativo.",
+      "Siga orienta quem ouve. É imperativo.",
+      "Abrirá afirma um fato futuro. É indicativo.",
+      "Passe vem puxado por \"espero que\". É desejo, e não fato."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No aviso \"Reduza a velocidade\", o verbo está no modo",
+     "alternativas": [
+      "imperativo, porque orienta o motorista a agir.",
+      "indicativo, porque afirma que ele já reduziu.",
+      "subjuntivo, porque mostra dúvida sobre a via.",
+      "indicativo, porque conta o que ele costuma fazer."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O aviso quer uma ação de quem lê. É o modo da ordem e do conselho.",
+      "Já reduziu seria outra forma, reduziu.",
+      "Não há dúvida nem desejo. Há uma ordem.",
+      "O costume seria reduz."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Compare: \"Procuro a rua que tem saída para a praia\" e \"Procuro uma rua que tenha saída para a praia\". Na segunda frase, o verbo \"tenha\" indica que quem fala",
+     "alternativas": [
+      "já conhece a rua e esqueceu o nome.",
+      "não tem em mente uma rua certa.",
+      "manda abrir uma rua para a praia.",
+      "passa por essa rua todos os dias."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Rua conhecida pede tem, como na primeira frase.",
+      "O subjuntivo mostra a rua como possibilidade. Qualquer uma com saída para a praia serve.",
+      "Não há ordem a ninguém. O verbo não está no imperativo.",
+      "Se fosse a rua de todos os dias, seria uma rua certa, e o verbo seria tem."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pares",
+   "titulo": "Os verbos que andam em par",
+   "tente": {
+    "caso": "O mecânico deixou um recado incompleto: \"Se você ______ antes, eu faria o serviço hoje.\"",
+    "enunciado": "Qual forma completa o recado na norma-padrão?",
+    "alternativas": [
+     "avisará",
+     "avisar",
+     "avisasse"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Depois desse \"se\" de condição, o verbo não fica no futuro em -rá.",
+     "Avisar puxaria farei ou faço: se você avisar, eu farei.",
+     "Faria pede o par em -sse. Se você avisasse, eu faria."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O verbo depois do \"se\" e o verbo da outra parte andam em par: -sse com -ria, -r com -rá.",
+     "Se eu tivesse tempo, faria o curso: não tenho, estou só imaginando. Se eu tiver tempo, farei o curso: pode acontecer.",
+     "Na conversa, muita gente diz fazia no lugar de faria. Na questão de norma-padrão, fique com o par completo."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Dois pares. Se eu tivesse tempo, no -sse, pede faria o curso, no -ria. Se eu tiver tempo, no -r, pede farei o curso, no futuro.",
+     "blocos": [
+      {
+       "texto": "Se eu tivesse tempo,",
+       "papel": "-sse: imaginação",
+       "tom": "quase"
+      },
+      {
+       "texto": "faria o curso.",
+       "papel": "-ria: hipótese",
+       "tom": "quase"
+      },
+      {
+       "texto": "Se eu tiver tempo,",
+       "papel": "-r: pode acontecer",
+       "tom": "ok"
+      },
+      {
+       "texto": "farei o curso.",
+       "papel": "futuro: previsão",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "puxa o par em -ria"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Se chovesse, a feira mudaria de lugar. Se chover, a feira mudará de lugar. No segundo par também cabe o presente: se chover, a feira muda de lugar.",
+      "marcar": [
+       "chovesse",
+       "mudaria",
+       "chover",
+       "mudará"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "faria o curso",
+     "para": "farei o curso",
+     "aviso": "A banca casa -sse com futuro certo: se eu tivesse tempo, farei. O par quebrou, e a frase sai da norma-padrão."
+    },
+    "macete": {
+     "frase": "-sse chama -ria, -r chama -rá."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que os tempos verbais combinam segundo a norma-padrão.",
+     "alternativas": [
+      "Se a chuva parasse, o jogo começará.",
+      "Se a chuva parar, o jogo começasse.",
+      "Se a chuva parou, o jogo começasse.",
+      "Se a chuva parasse, o jogo começaria."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Parasse pede começaria.",
+      "Parar pede começará ou começa.",
+      "Começasse não serve de resultado nessa frase.",
+      "-sse com -ria. É o par da hipótese."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase segundo a norma-padrão: \"Se o pedestre ______ na faixa, o carro ______.\"",
+     "alternativas": [
+      "esperar / parará",
+      "esperasse / parará",
+      "espere / parasse",
+      "esperar / pararia"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "-r com -rá. É o par do que pode acontecer.",
+      "Esperasse é hipótese e pede pararia.",
+      "Nenhum dos dois forma par com o \"se\" nessa frase.",
+      "Esperar abre uma possibilidade real e pede parará."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A frase \"Se tivermos verba, faremos a ciclovia\" passa a tratar a verba como hipótese distante em",
+     "alternativas": [
+      "Quando tivermos verba, faremos a ciclovia.",
+      "Se tivéssemos verba, faríamos a ciclovia.",
+      "Como tivemos verba, fizemos a ciclovia.",
+      "Já que temos verba, fazemos a ciclovia."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Quando deixa a verba mais certa, e não mais distante.",
+      "-sse com -ria leva a ideia para o campo da imaginação.",
+      "Aqui a verba já veio. É fato passado.",
+      "Aqui a verba existe. É fato presente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quando-eu-vir",
+   "titulo": "Quando eu vir, quando ele puser",
+   "tente": {
+    "caso": "Recado no quadro da garagem, com o verbo ver: \"Quando você ______ o fiscal, me avise.\"",
+    "enunciado": "Qual forma completa o recado na norma-padrão?",
+    "alternativas": [
+     "ver",
+     "vier",
+     "vir"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "É o que se ouve na rua, mas ver é só o nome do verbo.",
+     "Vier é do verbo vir: quando você vier aqui.",
+     "Eles viram, corte o -am, sobra vir. É a forma do verbo ver."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Depois de \"se\" e \"quando\" com ideia de futuro, o verbo vai para o futuro do subjuntivo, e em alguns verbos essa forma é diferente do nome.",
+     "Com parar e vender ninguém erra: quando eu parar, quando eu vender. O perigo mora em ver, vir, pôr, ter, fazer e nos filhos deles, como manter e intervir.",
+     "O truque: diga a frase com eles, no passado, e corte o -am. Eles viram, vir. Eles vieram, vier. Eles puseram, puser."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Pegue puseram, a forma de eles no passado. Corte o -am do fim. Sobra puser: quando ele puser.",
+     "parcelas": [
+      {
+       "valor": "puseram",
+       "nome": "eles, no passado, do verbo pôr"
+      },
+      {
+       "valor": "corte -am",
+       "nome": "tire o fim da palavra"
+      }
+     ],
+     "total": {
+      "valor": "puser",
+      "nome": "quando ele puser"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Viram: quando eu vir. Vieram: quando eu vier. Puseram: quando eu puser. Tiveram: quando eu tiver. Fizeram: quando eu fizer. Mantiveram: quando eu mantiver. Intervieram: quando eu intervier.",
+      "marcar": [
+       "quando eu vir.",
+       "quando eu vier.",
+       "quando eu puser.",
+       "quando eu mantiver."
+      ]
+     }
+    ],
+    "troca": {
+     "de": "quando eu puser",
+     "para": "quando eu pôr",
+     "aviso": "A banca põe o nome do verbo no lugar da forma certa, porque é assim que muita gente fala."
+    },
+    "macete": {
+     "frase": "Eles puseram, corte o -am: puser. Vale para todos."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o verbo está de acordo com a norma-padrão.",
+     "alternativas": [
+      "Quando ele pôr a placa no lugar, avise a equipe.",
+      "Se você ver o buraco na pista, desvie com calma.",
+      "Quando eles manterem a fila, abra o portão.",
+      "Se você vir o buraco na pista, desvie com calma."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Eles puseram, puser. O certo é quando ele puser.",
+      "Eles viram, vir. O certo é se você vir.",
+      "Eles mantiveram, mantiver. O certo é quando eles mantiverem.",
+      "É o verbo ver no futuro do subjuntivo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase com os verbos vir e ver, nesta ordem: \"Quando Ana ______ à cidade e ______ o novo parque, vai gostar.\"",
+     "alternativas": [
+      "vier / vir",
+      "vir / ver",
+      "vir / vier",
+      "vier / ver"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Eles vieram, vier. Eles viram, vir.",
+      "Trocou as duas pelo nome do verbo.",
+      "Está invertido. Vir é a forma do verbo ver, e vier é a do verbo vir.",
+      "A primeira está certa, mas ver tem de virar vir."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que corrige a frase \"Se o agente intervir cedo, a fila anda\".",
+     "alternativas": [
+      "Se o agente interver cedo, a fila anda.",
+      "Se o agente intervisse cedo, a fila anda.",
+      "A frase já está de acordo com a norma-padrão.",
+      "Se o agente intervier cedo, a fila anda."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo é intervir, filho de vir, e não de ver.",
+      "Essa forma não existe. Filho de vir faz interviesse, e o par ainda quebraria.",
+      "Intervir é filho de vir e precisa mudar, como vier.",
+      "Eles intervieram, corte o -am, sobra intervier."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O verbo diz quando e com que certeza",
+  "ramos": [
+   {
+    "titulo": "Passado",
+    "folhas": [
+     "Parou é **foto**: fato fechado",
+     "Parava é **filme**: costume ou fundo",
+     "Parara, tinha parado: o passado do **passado**"
+    ]
+   },
+   {
+    "titulo": "Para a frente",
+    "folhas": [
+     "Saíram já foi, **sairão** ainda vai",
+     "Sairiam **depende** de algo",
+     "Teria saído: **dizem que**, sem garantia"
+    ]
+   },
+   {
+    "titulo": "Modo",
+    "folhas": [
+     "**Indicativo** afirma",
+     "**Subjuntivo** supõe ou deseja",
+     "**Imperativo** manda ou aconselha"
+    ]
+   },
+   {
+    "titulo": "Pares",
+    "folhas": [
+     "-sse chama **-ria**: se eu tivesse, faria",
+     "-r chama **-rá**: se eu tiver, farei"
+    ]
+   },
+   {
+    "titulo": "Depois de quando",
+    "folhas": [
+     "Ver vira **vir**",
+     "Vir vira **vier**",
+     "Pôr vira **puser**"
+    ]
+   }
+  ]
+ }
+}

@@ -79,12 +79,20 @@ def _na_sessao(db: Session, tipo: str, chave: str = "") -> tuple[SessaoMetodo, i
     return None
 
 
+def _por_materia(itens: list[dict]) -> list[tuple[str, list[dict]]]:
+    """A lista em blocos, na ordem em que a materia aparece."""
+    grupos: dict[str, list[dict]] = {}
+    for i in itens:
+        grupos.setdefault(i["licao"].tema, []).append(i)
+    return [(temas.TEMAS[t].nome, x) for t, x in grupos.items()]
+
+
 @router.get("/licoes", response_class=HTMLResponse)
 def indice(request: Request, db: Session = Depends(get_db)):
     feitas = metodo.situacao(db).licoes_feitas
     itens = [{"licao": x, "feita": x.chave in feitas} for x in licoes.todas()]
     return templates.TemplateResponse(request, "licoes.html", {
-        "itens": itens, "feitas": sum(i["feita"] for i in itens),
+        "itens": itens, "grupos": _por_materia(itens), "feitas": sum(i["feita"] for i in itens),
         "tema": temas.TEMAS[next((i["licao"].tema for i in itens if not i["feita"]), "transito")],
         "proxima": next((i["licao"] for i in itens if not i["feita"]), None),
     })
@@ -302,7 +310,7 @@ def volta_corrigida(volta_id: int, request: Request, r: int = Query(..., ge=0), 
 # ------------------------------------------------------------------ sessao
 PORQUES = {
     "voltas": "O que você errou ou acertou sem certeza volta em outro dia. É o que mais segura na memória.",
-    "licao": "Um caso, uma tentativa, a regra em português claro e a letra da lei.",
+    "licao": "Um caso, uma tentativa, a regra em português claro e o desenho.",
     "exatas": "Três contas com desenho: uma pronta, e você assume o resto aos poucos.",
     "resumo": "Agora sim, leia ou ouça só para tapar o que você errou.",
     "quiz": "Dez questões sem consultar, com o porquê de cada alternativa.",

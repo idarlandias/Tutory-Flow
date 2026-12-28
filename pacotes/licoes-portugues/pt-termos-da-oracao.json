@@ -1,0 +1,817 @@
+{
+ "chave": "pt-termos-da-oracao",
+ "nome": "Termos da oração: quem é quem",
+ "promessa": "Olhar um pedaço da frase e dizer o nome do papel dele, sem cair na troca que a banca faz.",
+ "assunto": "Termos da oracao, coordenacao e subordinacao",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 210,
+ "fonte": {
+  "nome": "Iva Svobodová, Sintaxe da língua portuguesa (Universidade Masaryk, 2014), cap. 4, Período simples",
+  "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131325.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "sujeito",
+   "titulo": "O sujeito que se escondeu atrás do verbo",
+   "tente": {
+    "caso": "\"Faltaram ao treino dois guardas do turno da noite.\"",
+    "enunciado": "Qual é o sujeito de \"faltaram\"?",
+    "alternativas": [
+     "\"Ao treino\"",
+     "\"Dois guardas do turno da noite\"",
+     "Nenhum, porque nada vem antes do verbo"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "É aquilo a que eles faltaram. Começa com preposição e não manda no verbo.",
+     "Quem faltou? Dois guardas do turno da noite. O sujeito está depois do verbo, e o verbo foi para o plural por causa dele.",
+     "O sujeito pode vir depois do verbo. A posição não decide."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O sujeito é quem manda no verbo, esteja antes ou depois dele.",
+     "Ache o verbo e pergunte \"quem?\" ou \"o quê?\" antes dele: quem apareceu? Depois ponha a frase na ordem comum: \"Dois cavalos soltos apareceram na esquina.\"",
+     "O primeiro pedaço da frase engana. Se ele começa com preposição, como \"em\", \"de\", \"para\" ou \"à\", procure o sujeito em outro lugar."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Na esquina é lugar. Apareceram é o verbo. Dois cavalos soltos, no fim da frase, é o sujeito, e manda no verbo, que está no plural.",
+     "blocos": [
+      {
+       "texto": "Na esquina",
+       "papel": "lugar, não manda",
+       "tom": "quase"
+      },
+      {
+       "texto": "apareceram",
+       "papel": "verbo no plural",
+       "tom": "foco"
+      },
+      {
+       "texto": "dois cavalos soltos",
+       "papel": "sujeito",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 3,
+      "para": 2,
+      "nome": "manda em"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "O verbo acompanha o sujeito. Mude o número do termo e veja se o verbo muda junto: \"Apareceu um cavalo.\" \"Apareceram dois cavalos.\" Mudou, é o sujeito.",
+      "marcar": [
+       "O verbo acompanha o sujeito",
+       "Mude o número"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "dois cavalos soltos",
+     "para": "objeto direto de \"apareceram\"",
+     "aviso": "Termo depois do verbo parece objeto. A banca conta com isso. Faça a pergunta antes de olhar a posição."
+    },
+    "macete": {
+     "frase": "Mudou o número e o verbo mexeu? Achou o sujeito."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Chegaram ao porto da cidade, de madrugada, os barcos da vila\", o sujeito é",
+     "alternativas": [
+      "ao porto da cidade",
+      "de madrugada",
+      "os barcos da vila",
+      "da vila"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É o lugar da chegada, e começa com preposição.",
+      "É o tempo da chegada.",
+      "Quem chegou? Os barcos da vila. Se fosse um barco só, o verbo seria \"chegou\".",
+      "É um pedaço do sujeito. Diz de onde são os barcos."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Falta uma lâmpada no poste da praça\", o termo \"uma lâmpada\" exerce a função de",
+     "alternativas": [
+      "objeto direto",
+      "predicativo",
+      "adjunto adverbial",
+      "sujeito"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo muda com o termo: faltam duas lâmpadas. Objeto não faz isso.",
+      "Predicativo dá qualidade ou estado. \"Uma lâmpada\" é o que falta.",
+      "Não diz onde nem quando. O lugar é \"no poste da praça\".",
+      "O que falta? Uma lâmpada. Com duas, o verbo vira \"faltam\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que o termo citado é o sujeito da oração.",
+     "alternativas": [
+      "Em \"Voltou cedo a ambulância\", o termo \"a ambulância\".",
+      "Em \"O padeiro abriu a loja\", o termo \"a loja\".",
+      "Em \"À tarde o porteiro descansa\", o termo \"à tarde\".",
+      "Em \"A vizinha gosta de café\", o termo \"de café\"."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Quem voltou? A ambulância. O sujeito está no fim da frase.",
+      "Quem abriu foi o padeiro. \"A loja\" é o que ele abriu, objeto direto.",
+      "Diz quando. Quem descansa é o porteiro.",
+      "Completa \"gosta\", com preposição. Quem gosta é a vizinha."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sem-sujeito",
+   "titulo": "Oculto, indeterminado ou nenhum",
+   "tente": {
+    "caso": "\"Havia dez carros no pátio.\" Repare que o verbo está no singular.",
+    "enunciado": "Qual é o sujeito dessa oração?",
+    "alternativas": [
+     "\"Dez carros\", que vem depois do verbo.",
+     "\"Ele\", que está escondido na frase.",
+     "Nenhum. A oração não tem sujeito."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Se fosse o sujeito, o verbo iria para o plural. \"Dez carros\" é objeto direto.",
+     "Não existe um \"ele\" que \"havia\" os carros.",
+     "\"Haver\" no sentido de existir não tem sujeito, e por isso fica no singular."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Sujeito que não aparece pode estar escondido, desconhecido ou não existir.",
+     "Oculto: o verbo ou a frase vizinha entrega quem é. Indeterminado: alguém fez, e a frase não diz quem. O verbo vem na terceira pessoa do plural, sem ninguém citado antes, ou com \"se\", como em \"precisa-se de pedreiro\". Sem preposição é outro caso: em \"vende-se casa\", o sujeito é \"casa\".",
+     "Sem sujeito: fenômeno da natureza, \"haver\" no sentido de existir e \"fazer\" com tempo ou clima. Com esses, o verbo fica no singular. \"Ser\" com horas também não tem sujeito, mas varia: \"São duas horas.\" Cuidado: \"existir\" tem sujeito, como em \"Existem vagas\"."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "O sujeito não aparece. Se o verbo ou a frase vizinha entrega quem é, sujeito oculto. Se alguém fez e a frase não diz quem, indeterminado. Se ninguém faz a ação, oração sem sujeito.",
+     "pergunta": "O sujeito não aparece. Quem é?",
+     "saidas": [
+      {
+       "quando": "Dá para saber",
+       "entao": "Sujeito oculto",
+       "exemplo": "Chegamos cedo. Quem? Nós.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Alguém, sem dizer quem",
+       "entao": "Sujeito indeterminado",
+       "exemplo": "Levaram minha bicicleta. Precisa-se de pedreiro.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Ninguém",
+       "entao": "Oração sem sujeito",
+       "exemplo": "Choveu. Há vagas. Faz dois anos.",
+       "tom": ""
+      }
+     ]
+    },
+    "troca": {
+     "de": "Havia dez carros",
+     "para": "Haviam dez carros",
+     "aviso": "Quem acha que \"dez carros\" é o sujeito põe o verbo no plural. \"Haver\" no sentido de existir fica no singular."
+    },
+    "macete": {
+     "frase": "Dá para dizer quem? Oculto. Só dá para dizer \"alguém\"? Indeterminado. Nem isso? Sem sujeito."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Esquecemos a chave no carro\", o sujeito é",
+     "alternativas": [
+      "indeterminado, porque não está escrito.",
+      "oculto, porque o verbo indica \"nós\".",
+      "inexistente, porque ninguém fez a ação.",
+      "simples, representado por \"a chave\"."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Não estar escrito não basta. O verbo entrega quem é.",
+      "A terminação \"mos\" aponta para \"nós\". Dá para saber quem esqueceu.",
+      "Alguém esqueceu: nós.",
+      "\"A chave\" é o que foi esquecido, objeto direto."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a oração não tem sujeito.",
+     "alternativas": [
+      "Faz muito frio na serra em julho.",
+      "Existem duas vagas naquela oficina.",
+      "Sumiram as chaves do depósito.",
+      "Deixaram um bilhete na portaria."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Fazer\" indicando clima ou tempo não tem sujeito e fica no singular.",
+      "\"Existir\" tem sujeito: duas vagas. Por isso o verbo está no plural.",
+      "O que sumiu? As chaves do depósito. É o sujeito, depois do verbo.",
+      "Alguém deixou, e a frase não diz quem. O sujeito é indeterminado."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Alguém começa uma conversa assim: \"Bateram no portão de madrugada.\" O sujeito dessa oração é",
+     "alternativas": [
+      "oculto, porque o verbo indica \"nós\".",
+      "inexistente, como em \"choveu de madrugada\".",
+      "simples, representado por \"no portão\".",
+      "indeterminado, porque não se diz quem bateu."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Com \"nós\", o verbo seria \"batemos\".",
+      "Bater é ação de alguém. Chover não é.",
+      "É o lugar da batida, com preposição.",
+      "Verbo na terceira pessoa do plural, sem ninguém citado antes. Alguém bateu, e não se sabe quem."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: em \"Precisa-se de motorista com experiência\", o sujeito é \"motorista\".",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "\"De motorista\" tem preposição e completa o verbo. É objeto indireto. O \"se\" deixa o sujeito indeterminado.",
+      "Quem precisa? A frase não diz. O sujeito é indeterminado, e \"de motorista\" é objeto indireto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "objetos",
+   "titulo": "Objeto direto, indireto ou predicativo",
+   "tente": {
+    "caso": "\"A oficina trocou o pneu.\" E também: \"A oficina parece nova.\"",
+    "enunciado": "Qual termo dá uma qualidade ao sujeito?",
+    "alternativas": [
+     "\"O pneu\", na primeira frase.",
+     "\"Trocou\", na primeira frase.",
+     "\"Nova\", na segunda frase."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "\"O pneu\" recebe a ação de trocar. É objeto direto.",
+     "É o verbo. Ele conta o que a oficina fez.",
+     "\"Nova\" diz como é a oficina e combina com ela no feminino. É predicativo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Objeto completa o que o verbo pede; predicativo diz como o sujeito é ou está.",
+     "O direto vem, em regra, sem preposição: \"viu a placa\". O indireto vem com preposição pedida pelo verbo: \"precisa de ajuda\".",
+     "\"Me\", \"te\" e \"nos\" servem para os dois. Ponha um nome no lugar: \"me viu\", viu o João, direto. \"Me entregou\", entregou ao João, indireto."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Objeto direto: o fiscal viu a placa, viu isso. Objeto indireto: o fiscal precisa de ajuda, precisa disso. Predicativo: o fiscal está cansado, com verbo que só liga.",
+     "lados": [
+      {
+       "titulo": "Objeto direto",
+       "tom": "ok",
+       "itens": [
+        "O fiscal viu a placa.",
+        "Teste: viu isso."
+       ]
+      },
+      {
+       "titulo": "Objeto indireto",
+       "tom": "quase",
+       "itens": [
+        "O fiscal precisa de ajuda.",
+        "Teste: precisa disso."
+       ]
+      },
+      {
+       "titulo": "Predicativo",
+       "tom": "",
+       "itens": [
+        "O fiscal está cansado.",
+        "Teste: verbo que só liga, como ser, estar, ficar e parecer."
+       ]
+      }
+     ]
+    },
+    "troca": {
+     "de": "parece nova",
+     "para": "objeto direto de \"parece\"",
+     "aviso": "A palavra vem logo depois do verbo, sem preposição, e a banca a chama de objeto. Mas \"parece\" não é ação. \"Nova\" é qualidade da oficina."
+    },
+    "macete": {
+     "frase": "Ache o sujeito primeiro. No que sobrou: cabe \"isso\"? Direto. Cabe \"disso\", \"nisso\" ou \"a isso\"? Indireto. É qualidade? Predicativo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Os alunos pintaram o muro da escola\", o termo \"o muro da escola\" exerce a função de",
+     "alternativas": [
+      "sujeito",
+      "objeto indireto",
+      "predicativo do sujeito",
+      "objeto direto"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Quem pintou foram os alunos.",
+      "Não há preposição pedida pelo verbo. O \"da\" está dentro do termo e se liga a \"muro\".",
+      "O termo não diz como os alunos são.",
+      "Pintaram o quê? O muro da escola. Os alunos pintaram isso."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A calçada ficou escorregadia\", o termo \"escorregadia\" exerce a função de",
+     "alternativas": [
+      "predicativo do sujeito",
+      "objeto direto",
+      "adjunto adverbial de modo",
+      "objeto indireto"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Ficou\" liga a calçada a um estado, e a palavra combina com ela no feminino.",
+      "\"Ficou\" não é ação que a calçada faz em alguma coisa.",
+      "Não diz onde, quando nem como algo foi feito. Diz como a calçada está.",
+      "Não há preposição nem verbo que peça complemento."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O mecânico me entregou o recibo\", o pronome \"me\" exerce a função de",
+     "alternativas": [
+      "sujeito",
+      "objeto direto",
+      "predicativo do sujeito",
+      "objeto indireto"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Quem entregou foi o mecânico.",
+      "O que ele entregou foi o recibo. Esse é o objeto direto.",
+      "\"Me\" não dá qualidade a ninguém.",
+      "Ponha um nome: entregou o recibo ao João. Apareceu a preposição, então é indireto."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em qual oração há objeto indireto?",
+     "alternativas": [
+      "O porteiro fechou o portão.",
+      "O porteiro confia no vizinho.",
+      "O porteiro continua doente.",
+      "O porteiro acordou cedo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Fechou o quê? O portão, sem preposição. É objeto direto.",
+      "Confia em quem? No vizinho. O termo traz a preposição que o verbo pede.",
+      "\"Doente\" é o estado do porteiro. É predicativo.",
+      "\"Cedo\" diz quando. É adjunto adverbial."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nominal",
+   "titulo": "Completa o nome ou só caracteriza?",
+   "tente": {
+    "caso": "Compare \"a lavagem do carro\" com \"o pneu do carro\".",
+    "enunciado": "Em qual delas o carro recebe uma ação?",
+    "alternativas": [
+     "Em \"a lavagem do carro\".",
+     "Em \"o pneu do carro\".",
+     "Nas duas, porque \"do carro\" se repete."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Lavagem vem de lavar. Lavaram o carro. Ele recebe a ação, e o termo completa o nome.",
+     "Pneu é coisa, e não ação. \"Do carro\" só diz de que é o pneu.",
+     "As palavras se repetem, a função não. Olhe o nome que vem antes."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Complemento nominal completa um nome de sentido incompleto; adjunto adnominal só caracteriza.",
+     "Se o nome vem de um verbo, desfaça: \"a lavagem do carro\", lavaram o carro. O termo recebe a ação: complemento. Se o nome é coisa, como pneu, porta ou caderno, o termo é adjunto.",
+     "Quando o termo pratica a ação, como em \"a decisão do juiz\", a tradição escolar diz adjunto, e há autores que discordam. Aqui ficamos nos casos claros."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Que nome vem antes da preposição? Se é ação e o termo a recebe, complemento nominal. Se é adjetivo, complemento nominal. Se é coisa e o termo diz tipo, matéria ou dono, adjunto adnominal.",
+     "pergunta": "Que nome vem antes da preposição?",
+     "saidas": [
+      {
+       "quando": "Ação que o termo recebe",
+       "entao": "Complemento nominal",
+       "exemplo": "a lavagem do carro: lavaram o carro",
+       "tom": "ok"
+      },
+      {
+       "quando": "Um adjetivo",
+       "entao": "Complemento nominal",
+       "exemplo": "útil à cidade, cheio de areia",
+       "tom": "ok"
+      },
+      {
+       "quando": "Uma coisa",
+       "entao": "Adjunto adnominal",
+       "exemplo": "o pneu do carro, a porta de vidro",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Completam: a compra do terreno, a derrubada da árvore, contrário à mudança. Caracterizam: a porta de vidro, o caderno da aluna, a feira de domingo.",
+      "marcar": [
+       "a compra do terreno",
+       "contrário à mudança",
+       "a porta de vidro",
+       "o caderno da aluna"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a lavagem do carro",
+     "para": "a mesma função de \"o pneu do carro\"",
+     "aviso": "A preposição igual engana. A banca pede o termo com a mesma função e oferece vários com \"de\". Compare os nomes, e não a preposição."
+    },
+    "macete": {
+     "frase": "Vire verbo: lavagem, lavaram o carro. Deu certo? Completa."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o termo iniciado por preposição é complemento nominal.",
+     "alternativas": [
+      "a janela de madeira",
+      "a chave do portão",
+      "a demolição do muro",
+      "a loja de roupas"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Janela é coisa. \"De madeira\" diz a matéria. É adjunto adnominal.",
+      "Chave é coisa. \"Do portão\" diz qual chave. É adjunto adnominal.",
+      "Demoliram o muro. O muro recebe a ação, e o termo completa \"demolição\".",
+      "Loja é coisa. \"De roupas\" diz o tipo. É adjunto adnominal."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Os moradores são favoráveis à obra\", o termo \"à obra\" exerce a função de",
+     "alternativas": [
+      "objeto indireto",
+      "complemento nominal",
+      "adjunto adnominal",
+      "adjunto adverbial"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Objeto indireto completa verbo. Aqui o termo completa o adjetivo \"favoráveis\".",
+      "Favoráveis a quê? À obra. O termo completa o adjetivo.",
+      "O adjunto adnominal se liga a substantivo. \"Favoráveis\" é adjetivo.",
+      "O termo não diz onde, quando nem como."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"A placa de metal caiu na calçada\", o termo \"de metal\" exerce a função de",
+     "alternativas": [
+      "complemento nominal",
+      "objeto indireto",
+      "predicativo do sujeito",
+      "adjunto adnominal"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Placa é coisa e tem sentido completo. Não há ação que o metal receba.",
+      "O termo se liga ao nome \"placa\", e não ao verbo \"caiu\".",
+      "Está colado no nome, sem verbo de ligação no meio.",
+      "Diz de que é feita a placa. Caracteriza o nome."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adverbial",
+   "titulo": "Onde, quando, como, por quê",
+   "tente": {
+    "caso": "\"O carteiro leu a carta na portaria.\"",
+    "enunciado": "Qual pedaço informa o lugar?",
+    "alternativas": [
+     "\"A carta\"",
+     "\"O carteiro\"",
+     "\"Na portaria\""
+    ],
+    "correta": "C",
+    "comentarios": [
+     "É o que ele leu. Objeto direto.",
+     "É quem leu. Sujeito.",
+     "Leu onde? Na portaria. É circunstância de lugar."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O adjunto adverbial conta a circunstância: onde, quando, como, por quê, com quem.",
+     "Ele pode ser uma palavra, como \"ontem\", ou um grupo com preposição, como \"por causa da areia\". O tamanho não importa.",
+     "Não confunda com o objeto indireto, que também tem preposição. O objeto responde ao que o verbo pede: precisa de quê? O adjunto responde à circunstância: caiu onde?"
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O ciclista, sujeito. Caiu, verbo. Na ponte diz onde. Ontem diz quando. Por causa da areia diz por quê. Os três são adjuntos adverbiais.",
+     "blocos": [
+      {
+       "texto": "O ciclista",
+       "papel": "sujeito",
+       "tom": "ok"
+      },
+      {
+       "texto": "caiu",
+       "papel": "verbo",
+       "tom": "foco"
+      },
+      {
+       "texto": "na ponte",
+       "papel": "onde: lugar",
+       "tom": "quase"
+      },
+      {
+       "texto": "ontem",
+       "papel": "quando: tempo",
+       "tom": "quase"
+      },
+      {
+       "texto": "por causa da areia",
+       "papel": "por quê: causa",
+       "tom": "quase"
+      }
+     ],
+     "liga": {
+      "de": 3,
+      "para": 2,
+      "nome": "dá a circunstância de"
+     }
+    },
+    "troca": {
+     "de": "na ponte",
+     "para": "objeto indireto de \"caiu\"",
+     "aviso": "Preposição sozinha não decide. \"Na ponte\" responde a \"onde?\". O objeto indireto completa o verbo, como em \"precisa de ajuda\"."
+    },
+    "macete": {
+     "frase": "Respondeu onde, quando, como ou por quê? Adverbial."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O motorista dirigiu com cuidado\", o termo \"com cuidado\" indica circunstância de",
+     "alternativas": [
+      "modo",
+      "companhia",
+      "causa",
+      "lugar"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Dirigiu como? Com cuidado, isto é, cuidadosamente.",
+      "Companhia seria \"com o filho\". Cuidado não é pessoa que acompanha.",
+      "O termo não dá a razão de dirigir.",
+      "O termo não diz onde ele dirigiu."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o termo citado é adjunto adverbial.",
+     "alternativas": [
+      "Em \"O time precisa de reforço\", o termo \"de reforço\".",
+      "Em \"A loja fechou por falta de luz\", o termo \"por falta de luz\".",
+      "Em \"A caixa de papelão grosso rasgou\", o termo \"de papelão grosso\".",
+      "Em \"A estrada parece segura\", o termo \"segura\"."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Precisa de quê? O verbo pede o termo. É objeto indireto.",
+      "Fechou por quê? Por falta de luz. É circunstância de causa.",
+      "Caracteriza o nome \"caixa\". É adjunto adnominal.",
+      "É qualidade da estrada, com verbo de ligação. É predicativo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Durante a reforma, os alunos estudaram no ginásio\", os termos \"durante a reforma\" e \"no ginásio\" indicam, nessa ordem,",
+     "alternativas": [
+      "lugar e tempo",
+      "causa e lugar",
+      "modo e tempo",
+      "tempo e lugar"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "As circunstâncias são essas, mas a ordem está invertida.",
+      "A frase diz quando estudaram ali. \"Durante\" marca tempo.",
+      "\"No ginásio\" responde a \"onde?\", e não a \"quando?\".",
+      "Quando? Durante a reforma. Onde? No ginásio."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aposto-vocativo",
+   "titulo": "Fala do nome ou fala com ele?",
+   "tente": {
+    "caso": "Frase 1: \"Marcos, o porteiro saiu.\" Frase 2: \"Marcos, o porteiro, saiu.\"",
+    "enunciado": "Em qual delas alguém está falando com Marcos?",
+    "alternativas": [
+     "Na frase 1, com uma vírgula.",
+     "Na frase 2, com duas vírgulas.",
+     "Nas duas, porque o nome vem na frente."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Marcos é chamado e recebe a notícia. Quem saiu foi o porteiro. É vocativo.",
+     "Aqui a frase fala de Marcos. Ele é o porteiro, e foi ele que saiu.",
+     "A posição é a mesma, mas a segunda vírgula muda o papel do nome."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Vocativo chama a pessoa com quem se fala; aposto explica um nome da frase.",
+     "O vocativo e o aposto que explica vêm separados por vírgula, e por isso a banca troca um pelo outro. Esse aposto também pode vir entre parênteses ou depois de dois-pontos. Há ainda o aposto que só dá o nome, sem vírgula: \"o porteiro Marcos\".",
+     "O vocativo fica fora da oração: não é sujeito nem objeto. O aposto fica ao lado do nome e diz quem ou o que ele é."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Vocativo: Marcos, o porteiro saiu. Falo com Marcos, e cabe um ó antes do nome. Aposto: Marcos, o porteiro, saiu. Falo de Marcos, e cabe que é antes do trecho.",
+     "lados": [
+      {
+       "titulo": "Vocativo: chama",
+       "tom": "quase",
+       "itens": [
+        "Marcos, o porteiro saiu.",
+        "Falo com Marcos. Outra pessoa saiu.",
+        "Teste: cabe \"ó Marcos\"."
+       ]
+      },
+      {
+       "titulo": "Aposto: explica",
+       "tom": "ok",
+       "itens": [
+        "Marcos, o porteiro, saiu.",
+        "Falo de Marcos. Ele saiu.",
+        "Teste: cabe \"que é o porteiro\"."
+       ]
+      }
+     ]
+    },
+    "troca": {
+     "de": "Marcos, o porteiro saiu",
+     "para": "Marcos, o porteiro, saiu",
+     "aviso": "Uma vírgula a mais, e o chamado vira o assunto da frase. Conte as vírgulas antes de dar o nome."
+    },
+    "macete": {
+     "frase": "Cabe \"ó\"? Vocativo. Cabe \"que é\"? Aposto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Vizinhos, a rua será fechada amanhã\", o termo \"vizinhos\" exerce o papel de",
+     "alternativas": [
+      "sujeito",
+      "aposto",
+      "vocativo",
+      "predicativo"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O que será fechado é a rua. O sujeito é \"a rua\".",
+      "Não há nome antes para ele explicar.",
+      "A frase fala com os vizinhos. Cabe \"ó vizinhos\".",
+      "Não dá qualidade nem estado ao sujeito."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O fusca, carro preferido do meu avô, ainda funciona\", o trecho entre vírgulas é",
+     "alternativas": [
+      "vocativo",
+      "objeto direto",
+      "adjunto adverbial",
+      "aposto"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Ninguém chama o fusca. A frase fala dele.",
+      "O verbo \"funciona\" não pede objeto, e o trecho se liga ao nome.",
+      "Não diz onde, quando nem como.",
+      "Explica o nome \"fusca\". Cabe \"que é o carro preferido do meu avô\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em qual alternativa há vocativo?",
+     "alternativas": [
+      "Espere mais um pouco, motorista.",
+      "Rita, a nova diretora, chegou cedo.",
+      "Bem cedo, os barcos saíram para o mar.",
+      "A Rua do Sol, antiga feira, virou praça."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Quem fala se dirige ao motorista. O vocativo pode vir no fim da frase.",
+      "\"A nova diretora\" explica quem é Rita. É aposto.",
+      "\"Bem cedo\" diz quando. É adjunto adverbial.",
+      "\"Antiga feira\" explica o que era a rua. É aposto."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"O morador mais antigo do prédio (um ex-marinheiro) ganhou uma festa\", o trecho entre parênteses exerce a função de",
+     "alternativas": [
+      "adjunto adverbial",
+      "aposto",
+      "objeto direto",
+      "vocativo"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Não indica tempo, lugar, modo nem causa.",
+      "Diz quem é o morador mais antigo. Os parênteses fazem o papel das duas vírgulas.",
+      "O que ele ganhou foi uma festa. Esse é o objeto direto.",
+      "Ninguém fala com o morador. A frase fala dele."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Quem é quem na oração",
+  "ramos": [
+   {
+    "titulo": "Sujeito",
+    "folhas": [
+     "**Manda** no verbo, antes ou depois",
+     "**Oculto**: o verbo entrega quem é",
+     "**Indeterminado**: alguém, sem dizer quem",
+     "**Sem sujeito**: chover, haver, fazer"
+    ]
+   },
+   {
+    "titulo": "Depois do verbo",
+    "folhas": [
+     "**Direto**: cabe \"isso\"",
+     "**Indireto**: cabe \"disso\"",
+     "**Predicativo**: qualidade do sujeito"
+    ]
+   },
+   {
+    "titulo": "Ligado a um nome",
+    "folhas": [
+     "**Complemento** nominal: completa ação ou adjetivo",
+     "**Adjunto** adnominal: caracteriza a coisa"
+    ]
+   },
+   {
+    "titulo": "Circunstância",
+    "folhas": [
+     "**Adverbial**: onde, quando, como, por quê"
+    ]
+   },
+   {
+    "titulo": "Entre vírgulas",
+    "folhas": [
+     "**Aposto**: cabe \"que é\"",
+     "**Vocativo**: cabe \"ó\""
+    ]
+   }
+  ]
+ }
+}

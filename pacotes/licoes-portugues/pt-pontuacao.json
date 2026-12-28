@@ -1,0 +1,848 @@
+{
+ "chave": "pt-pontuacao",
+ "nome": "Pontuação: por que a vírgula está ali",
+ "promessa": "Dizer em cinco segundos o motivo de cada vírgula, e reconhecer a vírgula que não pode existir.",
+ "assunto": "Pontuacao",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 207,
+ "fonte": {
+  "nome": "Manual de Comunicação do Senado Federal, verbetes Vírgula, Adjunto adverbial deslocado e Travessão",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/virgula",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "proibida",
+   "titulo": "O corredor sem vírgula",
+   "tente": {
+    "caso": "O relatório diz: \"Os motoristas daquela linha, chegaram depois das oito.\"",
+    "enunciado": "O que está errado na frase?",
+    "alternativas": [
+     "A vírgula separou o sujeito do verbo.",
+     "Faltou uma vírgula depois de \"chegaram\".",
+     "Faltou uma vírgula depois de \"motoristas\"."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Quem chegou? Os motoristas daquela linha. Entre essa resposta e o verbo não entra uma vírgula sozinha.",
+     "A vírgula que já existe continuaria separando o sujeito do verbo.",
+     "\"Daquela linha\" diz quais são os motoristas. Faz parte do sujeito e não se separa dele assim."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Entre o sujeito e o verbo, e entre o verbo e o complemento, não entra uma vírgula sozinha.",
+     "Faça três perguntas: quem fez, fez o quê, a quem. As respostas formam um corredor. Se há uma vírgula sozinha no meio dele, a frase está errada.",
+     "O ouvido engana, porque a gente respira depois de um sujeito comprido. Pausa para respirar não é motivo de vírgula."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Os motoristas daquela linha, sujeito. Entregaram, verbo. O relatório, objeto direto. Ao fiscal, objeto indireto. Os quatro pedaços seguem juntos, sem vírgula entre eles.",
+     "blocos": [
+      {
+       "texto": "Os motoristas daquela linha",
+       "papel": "sujeito: quem fez",
+       "tom": "ok"
+      },
+      {
+       "texto": "entregaram",
+       "papel": "verbo",
+       "tom": "foco"
+      },
+      {
+       "texto": "o relatório",
+       "papel": "complemento: o quê",
+       "tom": "ok"
+      },
+      {
+       "texto": "ao fiscal",
+       "papel": "complemento: a quem",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "segue sem vírgula até"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Não se separa por vírgula o sujeito do verbo, por mais comprido que seja o sujeito. Também não se separa o verbo do seu objeto direto ou indireto.",
+      "marcar": [
+       "o sujeito do verbo",
+       "por mais comprido",
+       "o verbo do seu objeto"
+      ],
+      "base": "Manual de Comunicação do Senado, verbete Vírgula"
+     }
+    ],
+    "troca": {
+     "de": "Os motoristas daquela linha entregaram",
+     "para": "Os motoristas daquela linha, entregaram",
+     "aviso": "A banca estica o sujeito para a vírgula parecer natural. Ache o verbo e veja se ela caiu logo antes dele."
+    },
+    "macete": {
+     "frase": "Sujeito, verbo e complemento andam de mãos dadas. Vírgula sozinha não passa no meio."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que a vírgula está empregada corretamente.",
+     "alternativas": [
+      "Os alunos da escola nova, plantaram árvores na praça.",
+      "Os alunos da escola nova plantaram, árvores na praça.",
+      "Na semana passada, os alunos novos plantaram árvores.",
+      "Os alunos, da escola nova plantaram árvores na praça."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Separou o sujeito, \"os alunos da escola nova\", do verbo \"plantaram\".",
+      "Separou o verbo do objeto direto. Plantaram o quê? Árvores.",
+      "A vírgula separa a informação de tempo que veio para a frente. Sujeito, verbo e objeto seguem juntos.",
+      "Uma vírgula sozinha cortou o sujeito ao meio e o afastou do verbo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em qual alternativa a vírgula separa, de modo errado, o verbo do seu complemento?",
+     "alternativas": [
+      "No fim da tarde, o guarda devolveu a chave ao porteiro.",
+      "O guarda, no fim da tarde, devolveu a chave ao porteiro.",
+      "O guarda do portão, devolveu a chave ao porteiro.",
+      "O guarda do portão devolveu, a chave ao porteiro."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A vírgula separa a informação de tempo que está na frente. Está correta.",
+      "As duas vírgulas isolam o trecho que entrou no meio. Está correta.",
+      "Há erro, mas é outro. A vírgula separa o sujeito do verbo.",
+      "Devolveu o quê? A chave. A vírgula caiu entre o verbo e o objeto direto."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"O aumento das passagens de ônibus do bairro, preocupa os moradores\", a vírgula está correta porque o sujeito é longo.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O tamanho não muda a regra. O que preocupa? O aumento das passagens de ônibus do bairro. É o sujeito, e o verbo vem logo depois.",
+      "Sujeito longo continua sendo sujeito. A vírgula ficou entre ele e o verbo \"preocupa\"."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deslocado",
+   "titulo": "O pedaço que mudou de lugar",
+   "tente": {
+    "caso": "\"O túnel ficou fechado durante a noite inteira.\" Agora leia: \"Durante a noite inteira, o túnel ficou fechado.\"",
+    "enunciado": "Por que a segunda frase ganhou uma vírgula?",
+    "alternativas": [
+     "Porque o sujeito da frase ficou longe do verbo.",
+     "Porque a frase ficou mais longa que a primeira.",
+     "Porque a informação de tempo veio para a frente."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "\"O túnel\" continua colado em \"ficou\".",
+     "As duas têm as mesmas palavras. O que mudou foi a ordem.",
+     "\"Durante a noite inteira\" diz quando. O lugar comum dele é o fim. Veio para a frente, e a vírgula marca a mudança."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O pedaço que diz quando, onde ou por quê veio para a frente da frase? A vírgula marca a mudança.",
+     "A ordem comum é: quem fez, o que fez e, no fim, a circunstância. O nome que a prova usa para esse pedaço fora do lugar é adjunto adverbial deslocado, ou antecipado.",
+     "Se o pedaço que veio para a frente tem verbo, é uma oração adverbial, e a vírgula também entra: \"Quando a chuva parou, o trânsito andou.\""
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Depois da chuva forte de ontem é o tempo e veio para a frente. A vírgula marca a mudança. Depois vêm a prefeitura, sujeito, fechou, verbo, e o túnel, objeto direto.",
+     "blocos": [
+      {
+       "texto": "Depois da chuva forte de ontem",
+       "papel": "adjunto adverbial de tempo",
+       "tom": "quase"
+      },
+      {
+       "texto": ",",
+       "papel": "marca a mudança",
+       "tom": "foco"
+      },
+      {
+       "texto": "a prefeitura",
+       "papel": "sujeito",
+       "tom": "ok"
+      },
+      {
+       "texto": "fechou",
+       "papel": "verbo",
+       "tom": "ok"
+      },
+      {
+       "texto": "o túnel",
+       "papel": "objeto direto",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 5,
+      "nome": "na ordem comum, viria depois de"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Adjunto adverbial longo na frente: com vírgula. Curto, de até três palavras: a vírgula é opcional (\"Ontem choveu\" ou \"Ontem, choveu\"). Oração adverbial antes da principal: com vírgula.",
+      "marcar": [
+       "longo na frente",
+       "a vírgula é opcional",
+       "Oração adverbial antes da principal"
+      ],
+      "base": "Manuais do Senado (Adjunto adverbial deslocado) e do TSE"
+     }
+    ],
+    "troca": {
+     "de": "Depois da chuva forte de ontem",
+     "para": "aposto, sujeito ou oração adjetiva",
+     "aviso": "A vírgula está certa, e a banca troca o nome do motivo. Pergunte o que o pedaço informa. Aqui ele diz quando."
+    },
+    "macete": {
+     "frase": "Leve o pedaço para o fim. A frase diz o mesmo, e ele responde quando, onde ou por quê? Estava deslocado."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Na rua estreita atrás do mercado, os caminhões descarregam cedo\", a vírgula se justifica porque separa",
+     "alternativas": [
+      "o sujeito composto do verbo da oração.",
+      "um aposto que explica o nome \"caminhões\".",
+      "uma oração adjetiva que restringe \"rua\".",
+      "um adjunto adverbial de lugar deslocado."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O sujeito é \"os caminhões\". Ele tem um núcleo só e vem depois da vírgula.",
+      "O trecho não diz o que são os caminhões. Diz onde eles descarregam.",
+      "Não há verbo nesse trecho, e sem verbo não existe oração.",
+      "Descarregam onde? Na rua estreita atrás do mercado. O lugar veio para a frente."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a vírgula separa uma oração adverbial colocada antes da principal.",
+     "alternativas": [
+      "Quando o ônibus chegou, a fila já dobrava a esquina.",
+      "O ônibus da tarde, velho e lento, quebrou na ladeira.",
+      "O motorista abriu a porta, desceu e chamou o guincho.",
+      "Passageiros, aguardem o próximo ônibus na calçada."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Quando o ônibus chegou\" tem verbo, diz o tempo e veio antes da principal.",
+      "As vírgulas isolam um trecho no meio, e ele não tem verbo.",
+      "A vírgula separa ações em sequência do mesmo motorista.",
+      "\"Passageiros\" é o chamado. Não tem verbo nem circunstância."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Qual frase está pontuada corretamente?",
+     "alternativas": [
+      "Embora o sinal estivesse verde o motorista, esperou o pedestre.",
+      "Embora o sinal estivesse verde, o motorista esperou o pedestre.",
+      "Embora o sinal estivesse verde, o motorista, esperou o pedestre.",
+      "Embora, o sinal estivesse verde o motorista esperou o pedestre."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A vírgula caiu entre o sujeito \"o motorista\" e o verbo \"esperou\".",
+      "A oração com \"embora\" veio antes, e a vírgula marca o fim dela.",
+      "A primeira vírgula está certa. A segunda separa o sujeito do verbo.",
+      "A vírgula cortou a oração logo depois do \"embora\" e faltou no fim dela."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "par",
+   "titulo": "Duas vírgulas ou nenhuma",
+   "tente": {
+    "caso": "Frase 1: \"Os agentes que chegaram cedo ganharam café.\" Frase 2: \"Os agentes, que chegaram cedo, ganharam café.\"",
+    "enunciado": "Qual delas diz que todos os agentes chegaram cedo?",
+    "alternativas": [
+     "A frase 1, sem vírgulas.",
+     "As duas, porque as palavras são iguais.",
+     "A frase 2, com vírgulas."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Sem vírgulas, o trecho separa um grupo. A frase fala só dos que chegaram cedo.",
+     "As palavras são iguais, mas as vírgulas mudam o tamanho do grupo.",
+     "Com vírgulas, o trecho é um comentário sobre os agentes de quem se fala. Todos chegaram cedo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O trecho que interrompe a frase fica entre duas vírgulas: uma abre, a outra fecha.",
+     "Vale para o aposto, que explica um nome, para o \"segundo fulano\" no meio da frase e para expressões como \"ou seja\", \"aliás\" e \"por exemplo\".",
+     "No trecho com \"que\", o par muda o sentido. Com vírgulas, ele explica e vale para todos. Sem vírgulas, ele restringe e fala de uma parte."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Sem vírgulas, os agentes que chegaram cedo são uma parte do grupo, e a frase só fala dela. Com vírgulas, todos os agentes chegaram cedo e todos ganharam café.",
+     "lados": [
+      {
+       "titulo": "Sem vírgulas: restringe",
+       "tom": "quase",
+       "itens": [
+        "Os agentes que chegaram cedo ganharam café.",
+        "Uma parte chegou cedo.",
+        "A frase só fala dessa parte."
+       ]
+      },
+      {
+       "titulo": "Com vírgulas: explica",
+       "tom": "ok",
+       "itens": [
+        "Os agentes, que chegaram cedo, ganharam café.",
+        "Todos chegaram cedo.",
+        "Todos ganharam café."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Rita, a motorista da linha, sorriu. O prazo, segundo o aviso, termina hoje. A reunião, aliás, já acabou.",
+      "marcar": [
+       "a motorista da linha",
+       "segundo o aviso",
+       "aliás"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Os agentes que chegaram cedo",
+     "para": "Os agentes, que chegaram cedo,",
+     "aviso": "A banca diz que pôr ou tirar as vírgulas não altera o sentido. Altera: de uma parte para todos."
+    },
+    "macete": {
+     "frase": "Vírgula de trecho no meio é como sapato: anda em par. Abriu, feche."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Dona Célia, moradora mais antiga da rua, plantou as mangueiras\", as vírgulas isolam",
+     "alternativas": [
+      "um vocativo que chama a moradora.",
+      "um adjunto adverbial de lugar.",
+      "os itens de uma enumeração.",
+      "um aposto que explica o nome."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Ninguém está falando com Dona Célia. A frase fala dela.",
+      "O trecho diz quem ela é, e não onde algo aconteceu.",
+      "Há um trecho só, e não uma lista.",
+      "\"Moradora mais antiga da rua\" diz quem é Dona Célia. É aposto e vem entre duas vírgulas."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o trecho intercalado está pontuado corretamente.",
+     "alternativas": [
+      "O novo semáforo, segundo a prefeitura, funciona desde ontem.",
+      "O novo semáforo, segundo a prefeitura funciona desde ontem.",
+      "O novo semáforo segundo a prefeitura, funciona desde ontem.",
+      "O novo semáforo segundo, a prefeitura, funciona desde ontem."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Segundo a prefeitura\" entrou no meio, com uma vírgula para abrir e outra para fechar.",
+      "A vírgula abriu e não fechou.",
+      "A vírgula fechou o que ninguém abriu.",
+      "O par cortou o trecho. \"Segundo\" faz parte dele."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Leia: \"Os ônibus que têm ar-condicionado vão para a linha da praia.\" Com vírgulas depois de \"ônibus\" e de \"ar-condicionado\", a frase passaria a dizer que",
+     "alternativas": [
+      "apenas uma parte dos ônibus tem ar-condicionado.",
+      "todos os ônibus de que se fala têm ar-condicionado.",
+      "os ônibus sem ar-condicionado também vão à praia.",
+      "os ônibus vão à praia para ganhar ar-condicionado."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Esse é o sentido da frase sem vírgulas.",
+      "Entre vírgulas, o trecho explica e vale para o grupo inteiro.",
+      "Com vírgulas, a frase nem supõe ônibus sem ar no grupo.",
+      "Nada na frase indica finalidade."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"A reunião será na quinta, aliás, na sexta\", o termo entre vírgulas serve para",
+     "alternativas": [
+      "chamar a atenção de uma pessoa.",
+      "explicar quem marcou a reunião.",
+      "corrigir o que se acabou de dizer.",
+      "indicar o lugar da reunião."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Chamar alguém é papel do vocativo. \"Aliás\" não chama ninguém.",
+      "A frase não cita quem marcou.",
+      "Era quinta, passou a sexta. \"Aliás\" retifica, e expressão assim fica entre vírgulas.",
+      "A frase fala de dias, e não de lugar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dois-pontos",
+   "titulo": "Dois-pontos: lá vem",
+   "tente": {
+    "caso": "\"A feira mudou de lugar: a praça está em obra.\"",
+    "enunciado": "O que os dois-pontos anunciam?",
+    "alternativas": [
+     "A explicação da mudança.",
+     "A fala do dono de uma barraca.",
+     "A lista dos lugares da feira."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Por que mudou? Porque a praça está em obra. A segunda parte explica a primeira.",
+     "Ninguém falou. São palavras de quem escreveu a frase.",
+     "Não há itens em fila. Vem uma frase só."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Os dois-pontos avisam que vem algo: uma explicação, uma lista ou as palavras de alguém.",
+     "Para dar o nome certo, leia só o que vem depois do sinal. Itens em fila formam enumeração. Uma razão ou um esclarecimento é explicação. Palavras de alguém são fala ou citação."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunta: o que vem depois dos dois-pontos? Itens em fila, enumeração. As palavras de alguém, fala ou citação. Um esclarecimento, explicação.",
+     "pergunta": "O que vem depois dos dois-pontos?",
+     "saidas": [
+      {
+       "quando": "Itens em fila",
+       "entao": "Enumeração",
+       "exemplo": "Leve três coisas: água, boné e protetor.",
+       "tom": "ok"
+      },
+      {
+       "quando": "As palavras de alguém",
+       "entao": "Fala ou citação",
+       "exemplo": "O guarda avisou: \"A ponte está fechada.\"",
+       "tom": "quase"
+      },
+      {
+       "quando": "Um esclarecimento",
+       "entao": "Explicação",
+       "exemplo": "A rua ficou vazia: era feriado.",
+       "tom": ""
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Os dois-pontos introduzem citação, enumeração, explicação, síntese ou consequência do que se disse antes.",
+      "marcar": [
+       "citação",
+       "enumeração",
+       "explicação"
+      ],
+      "base": "Manual de revisão do TSE"
+     }
+    ],
+    "troca": {
+     "de": "enumeração",
+     "para": "explicação",
+     "aviso": "As duas moram lado a lado nas alternativas. Se há itens em fila, é enumeração. Se cabe um \"porque\", é explicação."
+    },
+    "macete": {
+     "frase": "Itens em fila: enumeração. Cabe \"porque\": explicação. Voz de alguém: citação."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O agente anotou três dados: placa, cor e modelo\", os dois-pontos",
+     "alternativas": [
+      "introduzem a fala direta do agente.",
+      "introduzem uma enumeração dos dados.",
+      "indicam a causa daquela anotação.",
+      "isolam um chamado feito ao leitor."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O agente anotou. A frase não reproduz palavras ditas por ele.",
+      "Placa, cor e modelo são itens em fila e dizem quais são os três dados.",
+      "Os itens dizem o que foi anotado, e não o motivo.",
+      "Não há vocativo na frase."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em qual alternativa os dois-pontos introduzem a fala de alguém?",
+     "alternativas": [
+      "O resultado foi claro: a faixa nova funcionou.",
+      "Na mochila havia pouco: caderno, lápis e lanche.",
+      "A estrada estava perigosa: chovia desde cedo.",
+      "A diretora abriu a porta e pediu: \"Entrem já.\""
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A segunda parte esclarece qual foi o resultado.",
+      "Vem uma lista do que havia na mochila.",
+      "Vem a razão do perigo.",
+      "O verbo \"pediu\" e as aspas mostram que são as palavras dela."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Cheguei tarde ao trabalho: o pneu furou na ponte\", os dois-pontos podem ser trocados, sem mudar o sentido, por vírgula seguida de",
+     "alternativas": [
+      "portanto",
+      "porque",
+      "embora",
+      "mas"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "\"Portanto\" faria do pneu furado o resultado do atraso. É o contrário.",
+      "O pneu furado é a razão do atraso, e \"porque\" mantém essa ligação.",
+      "\"Embora\" diria que o pneu furado não atrapalhou.",
+      "\"Mas\" criaria uma oposição que a frase não tem."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "isola-cita",
+   "titulo": "Travessão, parênteses e aspas",
+   "tente": {
+    "caso": "\"O ônibus da manhã (lotado desde o terminal) quebrou na avenida.\" Você quer tirar os parênteses e manter a ideia.",
+    "enunciado": "O que pode entrar no lugar deles?",
+    "alternativas": [
+     "Duas vírgulas, uma de cada lado do trecho.",
+     "Uma vírgula, só depois de \"terminal\".",
+     "Dois-pontos, logo antes de \"lotado\"."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "As vírgulas também isolam o comentário, e isolam em par, como os parênteses. Dois travessões também serviriam.",
+     "Uma vírgula sozinha ficaria entre o sujeito e o verbo.",
+     "O trecho ficaria sem fechamento, e o verbo \"quebrou\" perderia a ligação com o ônibus."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Travessões e parênteses isolam um comentário. As aspas mostram as palavras de alguém ou uma palavra fora do uso comum.",
+     "Dois travessões fazem o trabalho de duas vírgulas ou de dois parênteses. Se o comentário está no meio da frase, abriu, tem de fechar com o mesmo sinal.",
+     "Sozinho, o travessão abre a fala em um diálogo ou destaca o fim da frase. As aspas também marcam ironia."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O carro reserva, abre travessão, um modelo bem antigo, fecha travessão, pegou na primeira tentativa. O travessão que abre precisa do travessão que fecha.",
+     "blocos": [
+      {
+       "texto": "O carro reserva",
+       "papel": "sujeito",
+       "tom": "ok"
+      },
+      {
+       "texto": "—",
+       "papel": "começa o comentário",
+       "tom": "foco"
+      },
+      {
+       "texto": "um modelo bem antigo",
+       "papel": "comentário",
+       "tom": "quase"
+      },
+      {
+       "texto": "—",
+       "papel": "termina o comentário",
+       "tom": "foco"
+      },
+      {
+       "texto": "pegou na primeira tentativa",
+       "papel": "a frase continua",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 2,
+      "para": 4,
+      "nome": "só fica completo com"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Travessão: isola um trecho, abre a fala no diálogo ou destaca o fim da frase. Parênteses: guardam explicação, data, sigla ou comentário. Aspas: marcam citação, ironia ou palavra em destaque.",
+      "marcar": [
+       "isola um trecho",
+       "abre a fala",
+       "explicação, data, sigla ou comentário",
+       "citação, ironia"
+      ],
+      "base": "Manual de Redação da Presidência, itens 10.1, 10.4 e 10.5; manuais do Senado e do TSE"
+     }
+    ],
+    "troca": {
+     "de": "— um modelo bem antigo —",
+     "para": "— um modelo bem antigo,",
+     "aviso": "A banca abre com um sinal e fecha com outro, ou esquece de fechar. Os dois lados do comentário usam o mesmo sinal."
+    },
+    "macete": {
+     "frase": "Parênteses cochicham, travessões falam alto, aspas emprestam a voz de outro."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"A oficina (aberta desde 1998) fica ao lado da escola\", os parênteses",
+     "alternativas": [
+      "marcam a fala do dono da oficina.",
+      "indicam uma ironia de quem escreve.",
+      "acrescentam uma informação à frase.",
+      "separam os itens de uma enumeração."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A frase não reproduz palavras de ninguém.",
+      "O dado é neutro, uma data. E ironia se marca com aspas.",
+      "A data de abertura é um dado a mais. Sem ela, a frase continua inteira.",
+      "Há um dado só, e não uma lista."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em qual alternativa as aspas reproduzem a fala de alguém?",
+     "alternativas": [
+      "Que \"rapidez\": o conserto levou seis meses.",
+      "Na oficina, \"macaco\" é o que levanta o carro.",
+      "A palavra \"calçada\" se escreve com cedilha.",
+      "O cobrador respondeu: \"O troco está certo.\""
+     ],
+     "correta": "D",
+     "comentarios": [
+      "As aspas marcam ironia. Seis meses não é rapidez.",
+      "As aspas destacam um termo usado com sentido próprio da oficina.",
+      "As aspas destacam a palavra de que se fala.",
+      "O verbo \"respondeu\" e os dois-pontos anunciam as palavras do cobrador."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A frase \"O mapa novo, feito pelos alunos, está na parede da escola\" continua correta se as duas vírgulas forem trocadas por",
+     "alternativas": [
+      "dois travessões, nos mesmos lugares.",
+      "um travessão só, depois de \"novo\".",
+      "dois-pontos, depois de \"novo\" e de \"alunos\".",
+      "uma vírgula só, depois de \"alunos\"."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O travessão duplo isola o comentário como as duas vírgulas.",
+      "O comentário abriria e não fecharia.",
+      "Dois-pontos anunciam o que vem. Eles não abrem e fecham um comentário.",
+      "Sobraria uma vírgula sozinha entre o sujeito e o verbo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antes-do-e",
+   "titulo": "Vírgula antes do \"e\": olhe quem faz",
+   "tente": {
+    "caso": "\"O sinal abriu, e a moto saiu na frente.\"",
+    "enunciado": "Por que essa vírgula antes do \"e\" é aceita?",
+    "alternativas": [
+     "Porque todo \"e\" pede uma vírgula antes.",
+     "Porque a frase é uma lista de itens.",
+     "Porque cada parte tem o seu sujeito."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Na maioria das frases o \"e\" vem sem vírgula, como em \"abriu e fechou\".",
+     "São duas ações completas, e não itens em fila.",
+     "Quem abriu foi o sinal. Quem saiu foi a moto. Sujeitos diferentes aceitam a vírgula."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Antes do \"e\", veja quem faz cada ação: mudou o sujeito, a vírgula pode entrar.",
+     "Se o sujeito é o mesmo, a regra é não usar. Há autores que aceitam por ênfase, mas na prova siga a regra.",
+     "Na lista, a vírgula separa os itens e o \"e\" fecha a fila: \"pão, leite e café\". Ações em fila sem conectivo também levam vírgula: \"Freou, desceu, olhou.\""
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunta: o que o e está ligando? Ações do mesmo sujeito, sem vírgula antes do e. Ações de sujeitos diferentes, a vírgula pode entrar. Itens de uma lista, vírgula entre os itens e o e fecha.",
+     "pergunta": "O que o \"e\" está ligando?",
+     "saidas": [
+      {
+       "quando": "Ações do mesmo sujeito",
+       "entao": "Sem vírgula antes do \"e\"",
+       "exemplo": "O fiscal parou e anotou a placa.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Sujeitos diferentes",
+       "entao": "A vírgula pode entrar",
+       "exemplo": "O fiscal parou, e o motorista desceu do carro.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Itens de uma lista",
+       "entao": "Vírgula entre os itens, e o \"e\" fecha",
+       "exemplo": "O fiscal anotou a placa, a cor e o modelo.",
+       "tom": ""
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Orações ligadas por \"e\" com sujeitos diferentes: a vírgula pode entrar. Ela também aparece quando o \"e\" se repete ou vale \"mas\": \"Correu, e não alcançou o ônibus.\"",
+      "marcar": [
+       "sujeitos diferentes",
+       "se repete",
+       "vale \"mas\""
+      ],
+      "base": "Cunha e Cintra, citados pelo Ciberdúvidas; Manual de revisão do TSE"
+     }
+    ],
+    "troca": {
+     "de": "a vírgula pode entrar",
+     "para": "a vírgula é proibida antes de \"e\"",
+     "aviso": "A frase categórica é a armadilha. Existem casos aceitos, e o mais cobrado é o de sujeitos diferentes."
+    },
+    "macete": {
+     "frase": "Outro fez? A vírgula pode. O mesmo fez? Em regra, sem vírgula, salvo se o \"e\" vale \"mas\" ou se repete."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"A ponte fechou, e os carros deram a volta\", a vírgula antes do \"e\" se justifica porque",
+     "alternativas": [
+      "as orações têm o mesmo sujeito.",
+      "as orações têm sujeitos diferentes.",
+      "o \"e\" liga itens de uma enumeração.",
+      "a segunda oração explica um nome."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O primeiro sujeito é \"a ponte\", e o segundo é \"os carros\".",
+      "A ponte fechou. Os carros deram a volta. Cada verbo tem o seu sujeito.",
+      "O \"e\" liga duas orações completas, com verbo.",
+      "A segunda oração conta outro fato. Ela não diz o que é a ponte."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a enumeração está pontuada corretamente.",
+     "alternativas": [
+      "A mochila tinha lápis caderno, régua e borracha.",
+      "A mochila tinha, lápis, caderno, régua e borracha.",
+      "A mochila, tinha lápis, caderno, régua e borracha.",
+      "A mochila tinha lápis, caderno, régua e borracha."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Faltou a vírgula entre \"lápis\" e \"caderno\".",
+      "A primeira vírgula separa o verbo do complemento.",
+      "A primeira vírgula separa o sujeito do verbo.",
+      "Vírgula entre os itens, e o \"e\" fecha a lista."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"O mecânico abriu o motor, limpou as peças, trocou o óleo\", as vírgulas separam orações em sequência, sem conectivo entre elas.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "São três verbos e três orações: abriu, limpou, trocou. Nenhum conectivo liga uma à outra, e a vírgula faz a separação.",
+      "Conte os verbos: abriu, limpou, trocou. São três orações em fila, sem \"e\" nem outro conectivo."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Toda vírgula tem motivo",
+  "ramos": [
+   {
+    "titulo": "Proibida",
+    "folhas": [
+     "Entre o **sujeito** e o verbo",
+     "Entre o verbo e o **complemento**"
+    ]
+   },
+   {
+    "titulo": "Veio para a frente",
+    "folhas": [
+     "**Adjunto adverbial** deslocado",
+     "**Oração adverbial** antes da principal",
+     "Curtinho na frente: vírgula **opcional**"
+    ]
+   },
+   {
+    "titulo": "Par de vírgulas",
+    "folhas": [
+     "**Aposto** explica o nome",
+     "Com vírgulas, vale para **todos**",
+     "Sem vírgulas, só uma **parte**"
+    ]
+   },
+   {
+    "titulo": "Dois-pontos",
+    "folhas": [
+     "Itens em fila: **enumeração**",
+     "Cabe \"porque\": **explicação**",
+     "Voz de alguém: **citação**"
+    ]
+   },
+   {
+    "titulo": "Outros sinais",
+    "folhas": [
+     "**Travessão** duplo vale por duas vírgulas",
+     "**Parênteses** guardam um dado a mais",
+     "**Aspas**: fala, ironia ou destaque"
+    ]
+   },
+   {
+    "titulo": "Antes do \"e\"",
+    "folhas": [
+     "**Sujeitos diferentes**: a vírgula pode",
+     "Mesmo sujeito: em regra, **sem** vírgula"
+    ]
+   }
+  ]
+ }
+}

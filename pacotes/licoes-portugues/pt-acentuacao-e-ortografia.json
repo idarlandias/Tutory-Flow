@@ -1,0 +1,878 @@
+{
+ "chave": "pt-acentuacao-e-ortografia",
+ "nome": "Acento e grafia: a regra de cada um",
+ "promessa": "Achar a sílaba forte, dizer por que a palavra leva acento e não cair no hífen nem nos porquês.",
+ "assunto": "Ortografia, acentuacao e emprego da crase",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 205,
+ "fonte": {
+  "nome": "Acordo Ortográfico (Decreto 6.583/2008), Manual de Comunicação do Senado e Manual de Revisão do TSE",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/D6583.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "silaba-forte",
+   "titulo": "Ache a sílaba forte antes da regra",
+   "tente": {
+    "caso": "Trânsito, máximo e ônibus levam acento pela mesma razão.",
+    "enunciado": "Qual palavra entra no mesmo grupo?",
+    "alternativas": [
+     "número",
+     "imóvel",
+     "jacaré"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "A força está em nú, a terceira de trás para a frente. É o mesmo lugar de trân, má e ô.",
+     "A força está em mó, a penúltima. O acento vem do l no fim.",
+     "A força está em ré, a última. O acento vem do e no fim."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Antes de pensar na regra, ache a sílaba mais forte, contando de trás para a frente.",
+     "Última forte: oxítona, como jacaré. Penúltima forte: paroxítona, como túnel. Antepenúltima forte: proparoxítona, como trânsito.",
+     "Duas palavras seguem a mesma regra quando a força está no mesmo lugar e o motivo do acento é o mesmo. Na proparoxítona a busca acaba ali, porque todas levam acento."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Trân-si-to, contada de trás para a frente. To é a última, si é a penúltima e trân é a antepenúltima. A força está em trân, então a palavra é proparoxítona.",
+     "blocos": [
+      {
+       "texto": "TRÂN",
+       "papel": "antepenúltima, a forte",
+       "tom": "foco"
+      },
+      {
+       "texto": "si",
+       "papel": "penúltima"
+      },
+      {
+       "texto": "to",
+       "papel": "última"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Proparoxítona: todas levam acento. Oxítona: leva quando termina em a, as, e, es, o, os, em, ens, ou nos ditongos abertos éi, éu, ói. Paroxítona: depende de como a palavra termina.",
+      "marcar": [
+       "Proparoxítona",
+       "Oxítona",
+       "Paroxítona"
+      ],
+      "base": "Acordo Ortográfico, Bases VIII, IX e XI"
+     }
+    ],
+    "troca": {
+     "de": "Proparoxítona",
+     "para": "Paroxítona",
+     "aviso": "A banca acerta a palavra e troca o nome do grupo. Quem lê depressa não vê o pedaço pro. Conte as sílabas de novo."
+    },
+    "macete": {
+     "frase": "Chame a palavra como quem chama alguém do outro lado da rua. A sílaba que você estica é a forte."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que as três palavras são acentuadas pela mesma regra de \"trânsito\".",
+     "alternativas": [
+      "lâmpada, café, sábado",
+      "número, túnel, câmera",
+      "máquina, sábado, árvore",
+      "médico, herói, plástico"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Café é oxítona terminada em e. As outras duas são proparoxítonas.",
+      "Túnel é paroxítona terminada em l. As outras duas são proparoxítonas.",
+      "Má-qui-na, sá-ba-do, ár-vo-re. Nas três, a força está na antepenúltima.",
+      "Herói é oxítona com ditongo aberto. As outras duas são proparoxítonas."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A palavra \"semáforo\" leva acento porque é",
+     "alternativas": [
+      "paroxítona, e as que terminam em o levam acento.",
+      "proparoxítona, e todas desse grupo levam acento.",
+      "oxítona, e as que terminam em o levam acento.",
+      "paroxítona, e as que têm quatro sílabas levam acento."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A força está em má, a antepenúltima. E paroxítona terminada em o, em regra, não leva acento.",
+      "Se-má-fo-ro. A força está na terceira sílaba de trás para a frente.",
+      "Seria oxítona se a força estivesse em ro, a última sílaba.",
+      "Não existe regra pelo número de sílabas, e a força está em má, a antepenúltima."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: \"jacaré\" e \"médico\" são acentuadas pela mesma regra.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Jacaré é oxítona terminada em e. Médico é proparoxítona. São dois motivos diferentes.",
+      "A força está na última de jacaré e na antepenúltima de médico. Os motivos são diferentes."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fim-da-paroxitona",
+   "titulo": "Penúltima forte? Olhe o fim",
+   "tente": {
+    "caso": "Túneis leva acento: a força está na penúltima sílaba e a palavra termina em ditongo, duas vogais juntas na mesma sílaba.",
+    "enunciado": "Qual palavra leva acento pela mesma regra?",
+    "alternativas": [
+     "açúcar",
+     "júri",
+     "fáceis"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A força também está na penúltima, mas o fim é r.",
+     "A força também está na penúltima, mas o fim é i sozinho.",
+     "Fá-ceis. Penúltima forte e ei no fim, igual a tú-neis."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem decide o acento da paroxítona é o fim da palavra.",
+     "Se a questão diz \"paroxítona terminada em ditongo\", confira as duas partes: a força na penúltima e duas vogais juntas na última sílaba.",
+     "História e série têm dois nomes. Muita prova as explica como paroxítonas terminadas em ditongo. O Acordo as chama de proparoxítonas aparentes. Procure entre as alternativas qual dos dois nomes a questão usou."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Se a força está na penúltima, olhe o fim. Ditongo leva acento. L, n, r, x e ps levam. I, us, um e ã levam. A, e, o, em e ens, em regra, não levam.",
+     "pergunta": "A força está na penúltima. Como a palavra termina?",
+     "saidas": [
+      {
+       "quando": "Em ditongo",
+       "entao": "Leva acento",
+       "exemplo": "fáceis, túneis, jóquei, órgão",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em l, n, r, x ou ps",
+       "entao": "Leva acento",
+       "exemplo": "túnel, hífen, açúcar, tórax, bíceps",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em i, us, um ou ã",
+       "entao": "Leva acento",
+       "exemplo": "júri, vírus, álbum, órfã",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em a, e, o, em ou ens",
+       "entao": "Em regra, não leva",
+       "exemplo": "mesa, verde, carro, item, jovens, hifens",
+       "tom": "nao"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Hífen leva acento, porque termina em n. Hifens não leva, porque termina em ens. Item e itens também ficam sem acento.",
+      "marcar": [
+       "Hífen",
+       "Hifens",
+       "Item e itens"
+      ],
+      "base": "Acordo Ortográfico, Base IX"
+     }
+    ],
+    "troca": {
+     "de": "Hifens",
+     "para": "Hífens",
+     "aviso": "A palavra tinha acento no singular e a mão repete no plural. O fim mudou, então a regra mudou junto."
+    },
+    "macete": {
+     "frase": "RouXiNoL canta com acento: paroxítona terminada em R, X, N ou L.",
+     "letras": [
+      {
+       "letra": "R",
+       "vale": "açúcar, repórter"
+      },
+      {
+       "letra": "X",
+       "vale": "tórax"
+      },
+      {
+       "letra": "N",
+       "vale": "hífen"
+      },
+      {
+       "letra": "L",
+       "vale": "túnel, fácil"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"imóveis\", o acento se justifica porque a palavra é",
+     "alternativas": [
+      "paroxítona terminada em hiato.",
+      "proparoxítona terminada em ditongo.",
+      "oxítona terminada em ditongo.",
+      "paroxítona terminada em ditongo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "No fim, e e i ficam na mesma sílaba. Isso é ditongo.",
+      "Seria proparoxítona se a força estivesse no i. Ela está em mó.",
+      "Seria oxítona se a força estivesse em veis. Ela está em mó.",
+      "I-mó-veis. A força está na penúltima, e o fim é ei, com s."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que todas as palavras estão corretas quanto à acentuação.",
+     "alternativas": [
+      "órfã, repórter, túnel",
+      "ítem, álbum, açúcar",
+      "jóvens, tórax, vírus",
+      "hífens, fácil, júri"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "As três são paroxítonas, com fim em ã, r e l. Esses fins pedem acento.",
+      "Item termina em em e, sendo paroxítona, não leva acento.",
+      "Jovens termina em ens e não leva acento.",
+      "Hifens termina em ens e não leva acento."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a palavra acentuada pela mesma regra de \"açúcar\".",
+     "alternativas": [
+      "lâmpada",
+      "jóquei",
+      "jacaré",
+      "repórter"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É proparoxítona. A força está na antepenúltima.",
+      "É paroxítona, mas o motivo é o ditongo no fim.",
+      "É oxítona terminada em e.",
+      "Penúltima forte e r no fim, igual a a-çú-car."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hiato-ou-ditongo",
+   "titulo": "Saúde, herói, ideia: três casos",
+   "tente": {
+    "caso": "Saúde se separa assim: sa-ú-de. O u é forte e fica sozinho na sílaba.",
+    "enunciado": "Qual palavra leva acento pela mesma regra?",
+    "alternativas": [
+     "herói",
+     "fácil",
+     "país"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "He-rói. O o e o i ficam juntos na mesma sílaba. É ditongo.",
+     "É paroxítona terminada em l.",
+     "Pa-ís. O i é forte e fica na sílaba só com o s. É a mesma regra."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Separe a palavra em sílabas e veja se as duas vogais vizinhas ficam juntas ou se afastam.",
+     "Se elas se afastam, é hiato. O i ou o u forte leva acento quando fica sozinho na sílaba, ou só com s: saída, baú, país.",
+     "Se ficam juntas, é ditongo. Éi, éu e ói abertos levam acento quando estão na última sílaba: papéis, chapéu, herói. Na penúltima, éi e ói perderam o acento: ideia, heroico."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três casos lado a lado. Sa-ú-de é hiato e leva acento. He-rói tem ditongo aberto na última sílaba e leva acento. I-dei-a tem ditongo aberto na penúltima e não leva.",
+     "lados": [
+      {
+       "titulo": "Hiato: sa-ú-de",
+       "tom": "ok",
+       "itens": [
+        "O u é forte e fica sozinho na sílaba",
+        "saída, país, baú, juízes"
+       ]
+      },
+      {
+       "titulo": "Ditongo na última: he-rói",
+       "tom": "ok",
+       "itens": [
+        "O ói fica junto, na última sílaba",
+        "papéis, anéis, chapéu"
+       ]
+      },
+      {
+       "titulo": "Ditongo na penúltima: i-dei-a",
+       "tom": "nao",
+       "itens": [
+        "O ei fica junto, mas não está na última",
+        "assembleia, jiboia, heroico"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "O i e o u fortes do hiato ficam sem acento quando dividem a sílaba com l, m, n, r ou z, ou quando vêm antes de nh: juiz, raiz, ruim, rainha. Também ficam sem ele na penúltima sílaba, depois de ditongo: feiura. No plural, juízes e raízes levam acento, porque o i fica sozinho.",
+      "marcar": [
+       "sem acento",
+       "juiz, raiz, ruim, rainha",
+       "juízes e raízes"
+      ],
+      "base": "Acordo Ortográfico, Bases VIII, IX e X"
+     }
+    ],
+    "troca": {
+     "de": "juiz",
+     "para": "juíz",
+     "aviso": "Juízes tem acento e puxa a mão. No singular, o z divide a sílaba com o i: ju-iz."
+    },
+    "macete": {
+     "frase": "Bata palma por sílaba. O i ou o u forte, depois de vogal, ficou sozinho? Acento, menos antes de nh (rainha) e depois de ditongo na penúltima (feiura)."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A palavra \"saída\" leva acento porque",
+     "alternativas": [
+      "é paroxítona, e as que terminam em a levam acento.",
+      "tem i forte, em hiato, sozinho na sílaba.",
+      "tem ditongo aberto na última sílaba.",
+      "é proparoxítona, e todas desse grupo levam acento."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "É paroxítona, mas o fim em a não pede acento. Mesa não leva.",
+      "Sa-í-da. O i é forte e ficou sozinho.",
+      "A última sílaba é da. E a e i estão em sílabas separadas.",
+      "A palavra tem três sílabas, e a força está em í, a penúltima."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que as duas palavras levam acento pela regra do hiato.",
+     "alternativas": [
+      "herói e anéis",
+      "saúde e chapéu",
+      "país e café",
+      "baú e saída"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "As duas têm ditongo aberto na última sílaba.",
+      "Saúde tem hiato. Chapéu tem ditongo aberto na última sílaba.",
+      "País tem hiato. Café é oxítona terminada em e.",
+      "Ba-ú e sa-í-da. Nas duas, a vogal forte fica sozinha."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que todas as palavras estão escritas corretamente.",
+     "alternativas": [
+      "juiz, raiz, rainha",
+      "juíz, raiz, saída",
+      "juiz, raíz, saúde",
+      "juiz, raiz, raínha"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Em juiz e raiz, o z divide a sílaba com o i. Em rainha, o i vem antes de nh.",
+      "Juiz não leva acento. O i divide a sílaba com o z.",
+      "Raiz não leva acento. O i divide a sílaba com o z.",
+      "Rainha não leva acento. O i vem antes de nh."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "caiu-ou-ficou",
+   "titulo": "O acento que caiu e o que ficou",
+   "tente": {
+    "caso": "Um cartaz antigo da escola diz: \"Os alunos lêem o aviso antes do vôo.\"",
+    "enunciado": "Como ficam as duas palavras hoje?",
+    "alternativas": [
+     "leem e vôo",
+     "leem e voo",
+     "lêem e voo"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O oo também perdeu o circunflexo.",
+     "Os dois circunflexos caíram com o Acordo.",
+     "O eem também perdeu o circunflexo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O Acordo tirou o acento de alguns grupos de palavras. O resto continua como era.",
+     "Caiu em oo e em eem: voo, enjoo, leem, veem. Caiu no ei e no oi abertos da penúltima sílaba: ideia, jiboia. Caiu no para do verbo parar.",
+     "Ficou em pôde, que é passado, em pôr, que é verbo, e no plural eles têm e eles vêm. Ficou também em herói e papéis, com ditongo na última sílaba."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "De um lado, o que perdeu o acento: voo, leem, ideia, para, feiura. Do outro, o que continua: herói, têm, pôde, pôr, saúde.",
+     "lados": [
+      {
+       "titulo": "Perdeu o acento",
+       "tom": "nao",
+       "itens": [
+        "voo, enjoo, perdoo",
+        "leem, veem, creem, deem",
+        "ideia, plateia, jiboia",
+        "ele para (verbo parar), pelo, polo",
+        "feiura, baiuca"
+       ]
+      },
+      {
+       "titulo": "Continua com acento",
+       "tom": "ok",
+       "itens": [
+        "herói, papéis, chapéu",
+        "eles têm, eles vêm, eles mantêm",
+        "ele pôde (passado)",
+        "vou pôr (verbo)",
+        "saúde, país, saída"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Os fiscais leem o aviso. A ideia é boa. O ônibus para na praça. Ontem ele não pôde vir. Os guardas têm reunião.",
+      "marcar": [
+       "leem",
+       "ideia",
+       "para",
+       "pôde",
+       "têm"
+      ],
+      "base": "Acordo Ortográfico, Bases VIII, IX e X"
+     }
+    ],
+    "troca": {
+     "de": "leem",
+     "para": "lêem",
+     "aviso": "A forma antiga ainda está em placas e livros velhos, e o olho aceita. A banca também faz o contrário e tira o acento de pôde e de têm."
+    },
+    "macete": {
+     "frase": "Dois iguais se seguram sozinhos: oo e ee não precisam de chapéu."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A palavra \"enjoo\" é escrita sem acento porque",
+     "alternativas": [
+      "é monossílabo, e nenhum monossílabo leva acento.",
+      "é verbo, e os verbos perderam o acento com o Acordo.",
+      "é oxítona, e nenhuma oxítona terminada em o leva acento.",
+      "o Acordo eliminou o circunflexo que havia em oo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "En-jo-o tem três sílabas. E há monossílabo com acento, como pé.",
+      "Verbo não perdeu acento em bloco. Pôr e pôde continuam com ele.",
+      "A força está em jo, a penúltima. E oxítona em o leva acento, como cipó.",
+      "É o mesmo caso de voo e perdoo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a frase em que a acentuação está correta.",
+     "alternativas": [
+      "O ônibus pára em frente à escola.",
+      "A platéia aplaudiu os alunos.",
+      "Os guardas têm uma reunião hoje.",
+      "Os motoristas vêem a placa de longe."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O verbo parar perdeu o acento. Hoje se escreve para.",
+      "Plateia tem ei aberto na penúltima sílaba, sem acento.",
+      "Guardas é plural. O circunflexo de têm continua.",
+      "O circunflexo de eem caiu. Hoje se escreve veem."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Complete: \"Ontem o agente não ___ ir à reunião, mas hoje ele ___.\"",
+     "alternativas": [
+      "pôde / pode",
+      "pode / pôde",
+      "pôde / pôde",
+      "pode / pode"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Ontem é passado, com circunflexo. Hoje é presente, sem acento.",
+      "Está trocado. Ontem pede o passado, e hoje pede o presente.",
+      "A segunda lacuna fala de hoje. É presente, sem acento.",
+      "A primeira lacuna fala de ontem. É passado e pede circunflexo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hifen",
+   "titulo": "Hífen: olhe as duas letras do encontro",
+   "tente": {
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Mini mais saia. O encontro é de i com s. Falta saber como se escreve.",
+     "parcelas": [
+      {
+       "valor": "mini",
+       "nome": "termina em vogal"
+      },
+      {
+       "valor": "saia",
+       "nome": "começa por s"
+      }
+     ],
+     "total": {
+      "valor": "?",
+      "nome": "como se escreve?"
+     },
+     "tom": "quase"
+    },
+    "caso": "Uma loja vai escrever no cartaz a palavra formada por mini e saia.",
+    "enunciado": "Como ela se escreve?",
+    "alternativas": [
+     "mini-saia",
+     "minissaia",
+     "minisaia"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "É a forma antiga. Vogal com s junta e dobra o s.",
+     "O prefixo termina em vogal e a palavra começa por s. Junta e dobra.",
+     "Faltou dobrar. Um s só, entre vogais, teria som de z."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Olhe duas letras: a última do prefixo e a primeira da palavra.",
+     "Letras iguais ficam separadas pelo hífen: micro-ondas, inter-regional. Vogais diferentes se juntam: autoescola, semiaberto.",
+     "Vogal com r ou s junta e dobra a letra: contrarregra, antissocial. Antes de h, em regra, entra o hífen: anti-herói."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Micro termina em o e ondas começa por o. As letras são iguais, então o hífen separa: micro-ondas.",
+     "parcelas": [
+      {
+       "valor": "micro",
+       "nome": "termina em o"
+      },
+      {
+       "valor": "ondas",
+       "nome": "começa por o"
+      }
+     ],
+     "total": {
+      "valor": "micro-ondas",
+      "nome": "letras iguais: o hífen separa"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Fogem do encontro de letras: sub pede hífen também antes de r (sub-região). Co e re se juntam mesmo com letra igual: cooperar, reeleição. Pré, pós e pró, com acento, pedem hífen: pré-escolar. Pre, sem acento, se junta: preencher, predeterminado. Ex e vice pedem hífen: ex-aluno, vice-diretor.",
+      "marcar": [
+       "sub-região",
+       "cooperar, reeleição",
+       "pré-escolar",
+       "preencher, predeterminado"
+      ],
+      "base": "Acordo Ortográfico, Base XVI; nota da ABL (re, pre); Manual do TSE (sub antes de r)"
+     }
+    ],
+    "troca": {
+     "de": "sub-região",
+     "para": "subregião",
+     "aviso": "A banca tira o hífen de onde ele é preciso e põe onde não cabe, como em anti-social e semi-aberto."
+    },
+    "macete": {
+     "frase": "Letra igual briga: hífen no meio. Letra diferente se abraça: tudo junto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que as duas palavras estão corretas quanto ao uso do hífen.",
+     "alternativas": [
+      "anti-social e super-homem",
+      "semi-aberto e sub-reitor",
+      "micro-ondas e infra-estrutura",
+      "sub-região e inter-regional"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Vogal com s junta e dobra: antissocial. Super-homem está certo.",
+      "Vogais diferentes se juntam: semiaberto. Sub-reitor está certo.",
+      "Vogais diferentes se juntam: infraestrutura. Micro-ondas está certo.",
+      "Sub pede hífen antes de r, e inter termina na mesma letra que começa regional."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "soma",
+      "descricao": "Auto mais retrato. O encontro é de o com r.",
+      "parcelas": [
+       {
+        "valor": "auto",
+        "nome": "termina em vogal"
+       },
+       {
+        "valor": "retrato",
+        "nome": "começa por r"
+       }
+      ],
+      "total": {
+       "valor": "?",
+       "nome": "qual é a grafia?"
+      },
+      "tom": "quase"
+     },
+     "enunciado": "Da união de \"auto\" com \"retrato\", resulta a palavra",
+     "alternativas": [
+      "auto-retrato.",
+      "autoretrato.",
+      "autorretrato.",
+      "auto retrato."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É a forma antiga. O hífen caiu entre vogal e r.",
+      "Faltou dobrar. Com um r só, o som mudaria.",
+      "O prefixo termina em vogal e a palavra começa por r. Junta e dobra.",
+      "O prefixo não fica solto. Aqui ele se junta à palavra."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que todas as palavras estão escritas corretamente.",
+     "alternativas": [
+      "cooperar, reeleição, pré-escolar",
+      "co-operar, reeleição, pré-escolar",
+      "cooperar, re-eleição, pré-escolar",
+      "cooperar, reeleição, preescolar"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Co e re se juntam mesmo com letra igual. Pré com acento pede hífen.",
+      "Co se junta: cooperar.",
+      "Re se junta: reeleição.",
+      "Em pré-escolar o prefixo é forte, tem acento e pede hífen."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "porques",
+   "titulo": "Os quatro porquês pela troca",
+   "tente": {
+    "caso": "O chefe pergunta: \"___ você chegou tarde?\" O funcionário responde: \"Cheguei tarde ___ o ônibus quebrou.\"",
+    "enunciado": "Qual par completa a conversa?",
+    "alternativas": [
+     "Porque / por que",
+     "Por que / por que",
+     "Por que / porque"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Está invertido. A pergunta usa separado, e a causa usa junto.",
+     "Na resposta cabe já que. Aí é junto: porque.",
+     "Na pergunta cabe por que motivo. Na resposta cabe já que."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Troque a palavra pelo sentido. O que couber no lugar escolhe a grafia.",
+     "Por que, separado, vale por que motivo, mesmo sem ponto de interrogação: quero saber por que ele saiu. Também vale pelo qual: o caminho por que passei. No fim da frase, ganha acento: por quê.",
+     "Porque, junto, dá a causa e vale já que. O porquê, junto e com acento, é um nome: vale o motivo e costuma vir com o ou um."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Veja o que cabe no lugar. Por que motivo: separado. Por que motivo no fim da frase: separado com acento. Já que: junto. O motivo: junto com acento.",
+     "pergunta": "O que cabe no lugar dele?",
+     "saidas": [
+      {
+       "quando": "Por que motivo",
+       "entao": "Por que: separado, sem acento",
+       "exemplo": "Quero saber por que a rua fechou.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Por que motivo, no fim",
+       "entao": "Por quê: separado, com acento",
+       "exemplo": "A rua fechou por quê?",
+       "tom": "ok"
+      },
+      {
+       "quando": "Já que, pois",
+       "entao": "Porque: junto, sem acento",
+       "exemplo": "A rua fechou porque o cano estourou.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Motivo, razão",
+       "entao": "Porquê: junto, com acento",
+       "exemplo": "Ninguém contou o porquê do atraso.",
+       "tom": "ok"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Quero saber por que a rua fechou. A rua fechou porque o cano estourou. A rua fechou por quê? Ninguém contou o porquê.",
+      "marcar": [
+       "por que",
+       "porque",
+       "por quê",
+       "porquê"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Quero saber por que a rua fechou",
+     "para": "Quero saber porque a rua fechou",
+     "aviso": "Sem o ponto de interrogação, a pergunta se esconde. Se cabe por que motivo, é separado."
+    },
+    "macete": {
+     "frase": "Veio o ou um na frente? É nome: junto e de chapéu, o porquê."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase em que a grafia do porquê está correta.",
+     "alternativas": [
+      "Você sabe porque o semáforo apagou?",
+      "O semáforo apagou por que faltou energia.",
+      "A reunião foi adiada porquê?",
+      "Queremos entender o porquê da demora."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Cabe por que motivo. É separado: por que.",
+      "Cabe já que. É junto: porque.",
+      "No fim da pergunta, é separado e com acento: por quê.",
+      "Vem depois de o e vale motivo. É nome: junto e com acento."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Os moradores perguntaram por que a feira mudou de dia\", a forma \"por que\" está correta porque",
+     "alternativas": [
+      "equivale a por que motivo, em pergunta indireta.",
+      "equivale a já que, na explicação de uma causa.",
+      "equivale a o motivo, como nome depois de verbo.",
+      "equivale a pelo qual, referindo-se aos moradores."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "A pergunta existe, mas sem o ponto de interrogação.",
+      "Já que daria a causa. A frase quer saber a causa.",
+      "O nome seria o porquê, com o artigo na frente.",
+      "Pelo qual retomaria um nome logo antes. Aqui o que vem antes é um verbo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Complete: \"Você faltou ontem ___?\" \"Faltei ___ estava com febre.\"",
+     "alternativas": [
+      "por que / porque",
+      "por quê / porque",
+      "porque / por que",
+      "por quê / por que"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "No fim da pergunta, o que ganha acento: por quê.",
+      "No fim da pergunta, separado e com acento. Na causa, junto.",
+      "A pergunta pede separado, e a causa pede junto.",
+      "Na segunda lacuna cabe já que. É junto: porque."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Primeiro a sílaba forte, depois a regra",
+  "ramos": [
+   {
+    "titulo": "Sílaba forte",
+    "folhas": [
+     "**Última**: oxítona, jacaré",
+     "**Penúltima**: paroxítona, túnel",
+     "**Antepenúltima**: proparoxítona, trânsito. **Todas** levam"
+    ]
+   },
+   {
+    "titulo": "Paroxítona: olhe o fim",
+    "folhas": [
+     "**R, X, N, L**: o rouxinol",
+     "Em **ditongo**: túneis, fáceis",
+     "Em **ens**, sem acento: hifens, jovens"
+    ]
+   },
+   {
+    "titulo": "Vogais vizinhas",
+    "folhas": [
+     "Afastadas: **hiato**, sa-ú-de, pa-ís",
+     "Juntas na **última**: he-rói, chapéu",
+     "Juntas na penúltima: **sem acento**, ideia"
+    ]
+   },
+   {
+    "titulo": "Caiu ou ficou",
+    "folhas": [
+     "Caiu: **voo**, **leem**, ele **para**",
+     "Ficou: **pôde**, **pôr**, eles **têm**"
+    ]
+   },
+   {
+    "titulo": "Hífen",
+    "folhas": [
+     "Letra **igual** separa: micro-ondas",
+     "Vogal com r ou s **dobra**: minissaia",
+     "**Sub** com r separa: sub-região"
+    ]
+   },
+   {
+    "titulo": "Porquês",
+    "folhas": [
+     "Por que **motivo**: separado",
+     "**Já que**: porque, junto",
+     "No **fim**: por quê",
+     "**O motivo**: o porquê"
+    ]
+   }
+  ]
+ }
+}

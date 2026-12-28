@@ -1,0 +1,814 @@
+{
+ "chave": "pt-figuras-e-reescrita",
+ "nome": "Figuras e reescrita sem mudar o sentido",
+ "promessa": "Dar o nome certo à figura com um teste rápido e achar a reescrita que não mexe no sentido.",
+ "assunto": "Figuras de linguagem e reescrita de frases",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 215,
+ "fonte": {
+  "nome": "Ciberdúvidas (Iscte), E-Dicionário de Termos Literários (Univ. Nova de Lisboa) e Manual de Redação da Presidência, 3ª ed.",
+  "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/algumas-figuras-de-estilo/14744",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "metafora-ou-comparacao",
+   "titulo": "Tem uma palavra avisando que compara?",
+   "tente": {
+    "caso": "Duas frases sobre a saída da aula: \"O corredor é um formigueiro.\" e \"O corredor fica como um formigueiro.\"",
+    "enunciado": "O que a segunda frase tem de diferente?",
+    "alternativas": [
+     "Ela fala de formigas de verdade no corredor.",
+     "Ela diz o contrário do que a primeira diz.",
+     "Ela usa uma palavra que avisa a comparação."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Nas duas, o formigueiro é imagem. Ninguém viu formiga.",
+     "As duas dizem a mesma coisa, que há muito movimento.",
+     "O \"como\" avisa que vem comparação. A primeira faz a mesma aproximação sem avisar."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Comparação e metáfora aproximam coisas parecidas. Com uma palavra que avisa (como, tal, qual), é comparação. Sem aviso, é metáfora.",
+     "Na metáfora, uma coisa vira a outra: o corredor é um formigueiro. O que passa de uma para a outra é um traço em comum, aqui o movimento.",
+     "A prova também pergunta o que a metáfora quer dizer. Ache o traço em comum e largue a leitura ao pé da letra."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Corredor e formigueiro são coisas diferentes. O que elas têm em comum, o movimento, é o sentido da metáfora.",
+     "parcelas": [
+      {
+       "valor": "corredor",
+       "nome": "do que a frase fala"
+      },
+      {
+       "valor": "formigueiro",
+       "nome": "a imagem que ela usa"
+      }
+     ],
+     "total": {
+      "valor": "movimento",
+      "nome": "o traço em comum, que é a resposta"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Comparação: a sala ficou fria como uma geladeira. Metáfora: a sala é uma geladeira. Mas cuidado, nem todo como compara. Em como choveu, a aula acabou, ele indica causa.",
+      "marcar": [
+       "Comparação",
+       "Metáfora",
+       "nem todo como compara"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "O corredor é um formigueiro",
+     "para": "O corredor está cheio de insetos",
+     "aviso": "A banca lê a figura ao pé da letra, ou exagera a leitura. Fique no traço em comum."
+    },
+    "macete": {
+     "frase": "Aproximou duas coisas com \"como\"? Comparação. Aproximou sem avisar? Metáfora."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que há metáfora.",
+     "alternativas": [
+      "A praça é o coração do bairro.",
+      "A avenida ficou vazia como um deserto.",
+      "A ponte é a mais antiga da cidade.",
+      "O carro azul é tão rápido quanto o preto."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Praça não tem coração. O traço em comum é ser o centro da vida do bairro, e nada avisa a comparação.",
+      "O \"como\" avisa. É comparação.",
+      "É informação literal, sem figura.",
+      "É comparação comum entre dois carros, sem imagem nenhuma."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a palavra \"como\" introduz uma comparação.",
+     "alternativas": [
+      "Como choveu, a feira acabou mais cedo.",
+      "Fiz a curva como o instrutor mandou.",
+      "Perguntei como se chega ao posto.",
+      "O menino correu como um raio até o portão."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Aqui cabe \"já que\". É causa.",
+      "Aqui cabe \"conforme\". É conformidade.",
+      "Aqui cabe \"de que maneira\". É modo, em uma pergunta indireta.",
+      "O menino e o raio têm em comum a rapidez. É comparação."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O aviso colado na porta foi um balde de água fria para a turma\", a expressão \"balde de água fria\" quer dizer que o aviso",
+     "alternativas": [
+      "molhou o papel e a porta.",
+      "tirou o ânimo da turma.",
+      "refrescou um dia de calor.",
+      "acalmou uma briga da turma."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Leitura ao pé da letra. Não há água na cena.",
+      "Água fria corta o entusiasmo de repente. É o traço em comum.",
+      "Também é leitura literal, só que simpática.",
+      "A frase não fala de briga. Essa informação foi inventada."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gente-grande-perto",
+   "titulo": "Gente, grande ou perto?",
+   "tente": {
+    "caso": "Uma frase sobre o fim do turno: \"O apito, cansado, pediu para ir embora.\"",
+    "enunciado": "Que figura aparece quando um apito fica cansado e pede alguma coisa?",
+    "alternativas": [
+     "Personificação",
+     "Metonímia",
+     "Hipérbole"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Cansar e pedir são coisas de gente. O apito virou pessoa.",
+     "Metonímia troca um nome por outro ligado a ele. Aqui o apito é o próprio apito.",
+     "Não há exagero. Há um objeto agindo como gente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Faça três perguntas: a coisa virou gente? A frase exagerou? Um nome entrou no lugar de outro que anda perto dele?",
+     "Virou gente, é personificação. Exagerou além do que se acredita, é hipérbole. Um nome entrou no lugar do vizinho, é metonímia.",
+     "Não confunda metonímia com metáfora. Em tomei dois copos, o copo não se parece com a água, ele carrega a água. Metáfora é semelhança, metonímia é ligação."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunte o que aconteceu com a palavra. Agiu como gente, personificação. Exagerou, hipérbole. Trocou por um nome ligado a ele, metonímia. Virou outra coisa parecida, metáfora.",
+     "pergunta": "O que aconteceu com a palavra?",
+     "saidas": [
+      {
+       "quando": "Agiu como gente",
+       "entao": "Personificação",
+       "exemplo": "O vento bateu palmas na janela.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Exagerou",
+       "entao": "Hipérbole",
+       "exemplo": "Já avisei um milhão de vezes.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Trocou pelo que anda perto",
+       "entao": "Metonímia",
+       "exemplo": "Comi dois pratos no almoço.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Virou algo parecido",
+       "entao": "Metáfora",
+       "exemplo": "A sala é uma geladeira.",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Metonímia troca o que guarda pelo que está dentro: tomei dois copos. Troca a parte pela pessoa: faltam braços na obra. Troca o efeito pela causa: vive do suor do rosto, isto é, do trabalho. A parte pelo todo também se chama sinédoque, que muitos tratam como um tipo de metonímia.",
+      "marcar": [
+       "tomei dois copos",
+       "faltam braços na obra",
+       "vive do suor do rosto"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "tomei dois copos",
+     "para": "copo e água se parecem",
+     "aviso": "A banca chama de metáfora o que é metonímia. Pergunte se há semelhança. Se há só ligação, é metonímia."
+    },
+    "macete": {
+     "frase": "Gente, grande, perto.",
+     "letras": [
+      {
+       "letra": "Gente",
+       "vale": "personificação, a coisa age como pessoa"
+      },
+      {
+       "letra": "Grande",
+       "vale": "hipérbole, o exagero de propósito"
+      },
+      {
+       "letra": "Perto",
+       "vale": "metonímia, o nome do vizinho"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que há personificação.",
+     "alternativas": [
+      "As folhas secas cobriram toda a calçada.",
+      "Esperei uma eternidade pelo ônibus.",
+      "O relógio da praça bocejava de sono.",
+      "Bebi uma garrafa inteira no treino."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Folha cobrir calçada é fato literal.",
+      "É exagero. Trata-se de hipérbole.",
+      "Bocejar de sono é coisa de gente, e quem faz isso é um relógio.",
+      "Bebeu a água, e não a garrafa. É metonímia."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Chorei um rio quando vendi a bicicleta\", a figura que dá força à frase é a",
+     "alternativas": [
+      "personificação, porque o rio chora como gente.",
+      "hipérbole, porque o choro foi exagerado.",
+      "metonímia, porque o rio passava perto dali.",
+      "ironia, porque quem fala estava contente."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Quem chora é a pessoa. O rio mede o choro.",
+      "Ninguém chora um rio. O exagero mostra o tamanho da tristeza.",
+      "A frase não fala de um rio de verdade.",
+      "Nada na frase indica alegria."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que há metonímia.",
+     "alternativas": [
+      "O portão gemeu quando o vento bateu.",
+      "A fila do posto tinha mil quilômetros.",
+      "O quarto é um forno em dia de sol.",
+      "Faltaram braços para carregar os tijolos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Portão que geme age como gente. É personificação.",
+      "É exagero. Trata-se de hipérbole.",
+      "Quarto e forno se parecem no calor. É metáfora.",
+      "Os braços estão no lugar dos trabalhadores. É a parte pela pessoa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ironia",
+   "titulo": "Quando a fala briga com o fato",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O elevador",
+     "trecho": "O elevador do prédio está parado há quatro meses. Na reunião, dona Célia, que mora no nono andar, disse ao síndico: \"Parabéns pela rapidez do conserto.\""
+    },
+    "caso": "A questão pede o sentido da fala de dona Célia.",
+    "enunciado": "O que ela quis dizer?",
+    "alternativas": [
+     "Que o conserto está demorando.",
+     "Que o conserto terminou depressa.",
+     "Que o conserto ficou caro demais."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Quatro meses parado não é rapidez. Ela elogia para criticar.",
+     "É a leitura ao pé da letra. O elevador continua parado.",
+     "O texto não fala de preço. O que briga com a fala são os quatro meses."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ironia é dizer uma coisa para o outro entender outra, em geral o contrário.",
+     "Quem entrega a ironia é a situação. Compare a fala com o fato. Se os dois brigam, a fala é crítica ou brincadeira, e não elogio.",
+     "Ironia não é mentira. Quem mente quer que você acredite. Quem ironiza quer que você perceba."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O elevador",
+     "trecho": "O elevador do prédio está parado há quatro meses. Na reunião, dona Célia, que mora no nono andar, disse ao síndico: \"Parabéns pela rapidez do conserto.\"",
+     "marcas": [
+      {
+       "palavra": "parado há quatro meses",
+       "tom": "ok"
+      },
+      {
+       "palavra": "Parabéns pela rapidez do conserto",
+       "tom": "quase"
+      }
+     ],
+     "julga": [
+      {
+       "como": "conclui",
+       "marca": 1,
+       "frase": "Dona Célia critica a demora.",
+       "nota": "O fato desmente a palavra rapidez."
+      },
+      {
+       "como": "contradiz",
+       "marca": 2,
+       "frase": "Dona Célia elogia o síndico.",
+       "nota": "Leu a fala e esqueceu o fato."
+      }
+     ]
+    },
+    "troca": {
+     "de": "Parabéns pela rapidez do conserto",
+     "para": "um elogio sincero ao síndico",
+     "aviso": "A errada pega a fala ao pé da letra ou diz que ela serve para suavizar. O efeito aqui é criticar."
+    },
+    "macete": {
+     "frase": "Fala e fato brigaram? Procure a ironia."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que a fala é irônica.",
+     "alternativas": [
+      "Ao ver a rua limpa, Davi disse: \"Que trabalho bem feito.\"",
+      "Com o pneu furado, Davi disse: \"Preciso de um borracheiro.\"",
+      "Após três horas na fila, Davi disse: \"Que atendimento ligeiro.\"",
+      "Ao contar o troco, Davi disse: \"Aqui faltam dois reais.\""
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A rua está limpa mesmo. A fala combina com o fato.",
+      "É o que ele precisa de verdade.",
+      "Três horas não é ligeiro. A fala briga com o fato.",
+      "É a informação literal do que ele contou."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O asfalto",
+      "trecho": "O asfalto novo da rua durou três semanas. \"Obra para a vida toda\", comentou o borracheiro, olhando os buracos."
+     },
+     "enunciado": "A fala do borracheiro tem o efeito de",
+     "alternativas": [
+      "elogiar a duração do asfalto.",
+      "criticar a duração do asfalto.",
+      "elogiar o preço do asfalto.",
+      "criticar o preço do asfalto."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Seria elogio se o asfalto estivesse inteiro. Ele fala olhando os buracos.",
+      "Três semanas contra a vida toda. A fala briga com o fato, e o contraste é a crítica.",
+      "O texto não diz quanto a obra custou.",
+      "A crítica existe, mas o alvo é outro. O fato que desmente a fala são as três semanas."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "A sala estava varrida, com as cadeiras no lugar. Ao entrar, a professora disse: \"Que sala arrumada.\""
+     },
+     "enunciado": "Certo ou errado: a fala da professora é um exemplo de ironia.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A sala estava mesmo arrumada. Fala e fato combinam, e a frase é literal.",
+      "Não há choque entre a fala e o fato. É um elogio simples."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antitese-ou-paradoxo",
+   "titulo": "Opostos lado a lado ou no mesmo lugar?",
+   "tente": {
+    "caso": "Frase 1: \"Uns têm pressa; outros andam lentos.\" Frase 2: \"A fila andava com uma pressa lenta.\"",
+    "enunciado": "Em qual delas os opostos estão na mesma coisa, ao mesmo tempo?",
+    "alternativas": [
+     "Na frase 1.",
+     "Nas duas.",
+     "Na frase 2."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Cada oposto está em um grupo de pessoas. Dá para acontecer.",
+     "Na primeira, os opostos ficam separados, um em cada grupo.",
+     "A mesma fila tem pressa e é lenta. Parece impossível, e essa é a graça."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Antítese põe opostos lado a lado. Paradoxo põe opostos na mesma coisa, ao mesmo tempo, e a frase parece impossível.",
+     "Uns têm pressa, outros andam lentos: isso acontece todo dia. Pressa lenta não acontece, e é por isso que faz pensar.",
+     "Oximoro é o paradoxo curtinho, com as palavras quase coladas. Há autores que separam os dois nomes. Para achar qualquer um deles, procure opostos que se excluem."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Antítese: os opostos ficam um de cada lado, e a cena é possível. Paradoxo, ou oximoro: os opostos caem na mesma coisa, e a cena parece impossível.",
+     "lados": [
+      {
+       "titulo": "Antítese",
+       "tom": "ok",
+       "itens": [
+        "Um oposto de cada lado.",
+        "Dá para acontecer.",
+        "De dia, barulho; de noite, silêncio."
+       ]
+      },
+      {
+       "titulo": "Paradoxo ou oximoro",
+       "tom": "quase",
+       "itens": [
+        "Os dois opostos na mesma coisa.",
+        "Parece impossível.",
+        "Um silêncio barulhento."
+       ]
+      }
+     ]
+    },
+    "troca": {
+     "de": "Uns têm pressa; outros andam lentos",
+     "para": "isso é um oximoro",
+     "aviso": "Contraste sozinho não faz oximoro. A banca põe um contraste leve no meio dos impossíveis para ver se você percebe."
+    },
+    "macete": {
+     "frase": "Achou opostos? Se dá para acontecer, é antítese. Se parece impossível, é paradoxo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que há paradoxo.",
+     "alternativas": [
+      "O irmão mais velho é alto, e o mais novo é baixo.",
+      "Ontem choveu muito, e hoje o dia está seco.",
+      "Na subida a moto perde força, e na descida ganha.",
+      "O barulho mudo da casa não deixava Rita dormir."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Um oposto em cada irmão. É antítese.",
+      "Um oposto em cada dia. É antítese.",
+      "Um oposto em cada trecho. Dá para acontecer.",
+      "Barulho e mudo caem na mesma coisa. Parece impossível."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que há antítese.",
+     "alternativas": [
+      "Na cidade há barulho; no sítio, silêncio.",
+      "A ladeira da minha rua é uma parede.",
+      "O farol piscou para a moça, curioso.",
+      "Carreguei uma tonelada de livros hoje."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Barulho e silêncio, cada um em um lugar. São opostos lado a lado.",
+      "É metáfora. O traço em comum é ser muito inclinada.",
+      "Farol curioso age como gente. É personificação.",
+      "É exagero. Trata-se de hipérbole."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que NÃO há oximoro.",
+     "alternativas": [
+      "Vivia uma solidão cheia de companhia.",
+      "Guardava um segredo público na gaveta.",
+      "Esperou a nota com uma calma nervosa.",
+      "Morava longe do centro e perto da praia."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Solidão e companhia se excluem, e estão no mesmo momento.",
+      "Segredo e público se excluem, e estão na mesma coisa.",
+      "Calma e nervosa se excluem, e estão na mesma pessoa.",
+      "Longe de um lugar e perto de outro. Dá para acontecer, e nada se contradiz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conector",
+   "titulo": "Muda a palavra, fica a relação",
+   "tente": {
+    "caso": "A questão pede a reescrita que não muda o sentido desta frase: \"Choveu muito, mas o túnel não alagou.\"",
+    "enunciado": "Qual você marcaria?",
+    "alternativas": [
+     "Como choveu muito, o túnel não alagou.",
+     "Embora tenha chovido muito, o túnel não alagou.",
+     "Choveu muito; por isso, o túnel não alagou."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Agora a chuva virou a causa de não alagar.",
+     "A chuva continua sendo o obstáculo que não impediu o fato. A oposição ficou.",
+     "Agora o túnel seco virou consequência da chuva."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Na reescrita, a palavra pode mudar. A relação entre as ideias, não.",
+     "Antes de ler as alternativas, dê nome à relação: oposição, causa, conclusão, condição ou finalidade. Finalidade é o objetivo e pede \"para que\" ou \"a fim de que\". Depois procure a frase que guarda a mesma relação.",
+     "Mas e embora trocam de lado. O mas fica na parte que vence. O embora fica na parte do obstáculo e leva o verbo para o subjuntivo."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunte que relação liga as duas ideias. Oposição: mas, porém. Concessão: embora, conquanto. Causa: porque, já que, porquanto. Conclusão: portanto, logo, por isso. Condição: se, caso.",
+     "pergunta": "Que relação liga as duas ideias?",
+     "saidas": [
+      {
+       "quando": "Uma não impediu a outra",
+       "entao": "Oposição: mas, porém. Concessão: embora, conquanto",
+       "exemplo": "Embora chovesse, houve feira.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Uma é o motivo",
+       "entao": "Causa: porque, já que, visto que, porquanto",
+       "exemplo": "Não houve feira porque choveu.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Uma é o resultado",
+       "entao": "Conclusão: portanto, logo, por isso",
+       "exemplo": "Choveu; por isso, não houve feira.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Uma depende da outra",
+       "entao": "Condição: se, caso",
+       "exemplo": "Se chover, não haverá feira.",
+       "tom": "ok"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Dois nomes parecidos, duas relações. Conquanto vale embora. Porquanto vale porque.",
+      "marcar": [
+       "Conquanto vale embora",
+       "Porquanto vale porque"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Conquanto vale embora",
+     "para": "Conquanto vale porque",
+     "aviso": "Na prova, porquanto aparece como isca de conquanto. O som é quase o mesmo, e a relação é outra."
+    },
+    "macete": {
+     "frase": "Porquanto começa com por, de porque. Conquanto é o outro, o embora."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a reescrita que mantém o sentido de \"Saiu cedo porque queria pegar o primeiro ônibus\".",
+     "alternativas": [
+      "Saiu cedo, embora quisesse pegar o primeiro ônibus.",
+      "Saiu cedo, mas queria pegar o primeiro ônibus.",
+      "Se quisesse pegar o primeiro ônibus, sairia cedo.",
+      "Como queria pegar o primeiro ônibus, saiu cedo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Embora faz do desejo um obstáculo. A relação era de causa.",
+      "Mas cria oposição onde havia motivo.",
+      "O \"se\" transforma o fato em hipótese.",
+      "No começo da frase, \"como\" indica causa. O motivo e o fato são os mesmos."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Conquanto a rua estivesse escura, ninguém se perdeu\", a palavra \"Conquanto\" pode ser trocada, sem mudar o sentido, por",
+     "alternativas": [
+      "Embora",
+      "Porquanto",
+      "Desde que",
+      "Para que"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O escuro era o obstáculo, e mesmo assim ninguém se perdeu.",
+      "Porquanto indica causa. O escuro não ajudou ninguém.",
+      "Desde que, com esse verbo, indica condição: só se a rua estivesse escura.",
+      "Para que indica finalidade."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a reescrita que mantém o sentido de \"Os agentes fecharam a rua para que a corrida passasse\".",
+     "alternativas": [
+      "Os agentes fecharam a rua assim que a corrida passou.",
+      "Os agentes fecharam a rua embora a corrida passasse.",
+      "Os agentes fecharam a rua a fim de que a corrida passasse.",
+      "Os agentes fecharam a rua porque a corrida já tinha passado."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Assim que marca tempo, e a rua só fecharia depois da corrida.",
+      "Embora cria um obstáculo que não havia.",
+      "Para que e a fim de que dizem o objetivo.",
+      "Aqui a corrida vem antes e vira causa. No original, ela é o objetivo de fechar a rua."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lugar-na-frase",
+   "titulo": "O lugar do \"só\" muda quem fez",
+   "tente": {
+    "caso": "Frase 1: \"Só Bia trouxe o capacete.\" Frase 2: \"Bia trouxe só o capacete.\"",
+    "enunciado": "Qual delas afirma que ninguém mais trouxe capacete?",
+    "alternativas": [
+     "A frase 1.",
+     "A frase 2.",
+     "As duas."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "O só está colado em Bia. O limite é ela, e mais ninguém.",
+     "Aqui o limite é o que ela trouxe. Dos outros, a frase não fala.",
+     "O só mudou de vizinho, e o sentido mudou junto."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Só, apenas e somente limitam quem está ao lado, em geral a palavra que vem logo depois. Mudou o lugar, mudou o sentido.",
+     "\"Só Bia trouxe o capacete\": mais ninguém. \"Bia trouxe só o capacete\": mais nada. As palavras são as mesmas, e a informação é outra. Quando o só vem antes do verbo, como em \"Bia só trouxe o capacete\", o limite costuma cair no que vem depois: ela não trouxe mais nada.",
+     "Já o pedaço que diz quando ou onde costuma passear pela frase sem estragar o sentido. De manhã, Bia trouxe o capacete é igual a Bia trouxe o capacete de manhã."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Em Só Bia trouxe o capacete, a palavra só está antes de Bia e limita Bia: mais ninguém trouxe.",
+     "blocos": [
+      {
+       "texto": "Só",
+       "papel": "limita o vizinho",
+       "tom": "foco"
+      },
+      {
+       "texto": "Bia",
+       "papel": "ela, e mais ninguém",
+       "tom": "ok"
+      },
+      {
+       "texto": "trouxe",
+       "papel": "verbo"
+      },
+      {
+       "texto": "o capacete.",
+       "papel": "o que ela trouxe"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "limita"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Ordem direta: quem faz, o verbo, o complemento e, no fim, a circunstância. Os fiscais abriram a rua na segunda-feira.",
+      "marcar": [
+       "Os fiscais",
+       "abriram",
+       "a rua",
+       "na segunda-feira"
+      ],
+      "base": "Manual de Redação da Presidência, 3ª ed., item 11.1"
+     }
+    ],
+    "troca": {
+     "de": "Só Bia trouxe o capacete",
+     "para": "Bia trouxe só o capacete",
+     "aviso": "Nenhuma palavra entrou nem saiu. O só andou, e a frase passou a dizer outra coisa."
+    },
+    "macete": {
+     "frase": "Só limita o vizinho, em geral o da frente. Colado em quem faz, limita quem faz. Antes do verbo, olhe o resto da frase."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase que afirma que o agente não multou nenhum outro veículo.",
+     "alternativas": [
+      "Só o agente multou a moto.",
+      "O próprio agente multou a moto.",
+      "O agente multou só a moto.",
+      "Até o agente multou a moto."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Aqui o limite é quem multou. Ninguém mais fez isso.",
+      "A frase destaca quem multou, sem falar de outros veículos.",
+      "O só está colado em a moto. Foi ela, e nenhum outro veículo.",
+      "Até inclui o agente entre os que multaram."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a frase \"Na segunda-feira, abriram a rua nova os operários\" está na ordem direta.",
+     "alternativas": [
+      "Abriram os operários a rua nova na segunda-feira.",
+      "Os operários abriram a rua nova na segunda-feira.",
+      "A rua nova os operários abriram na segunda-feira.",
+      "Os operários, na segunda-feira, abriram a rua nova."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O verbo veio antes de quem faz.",
+      "Quem faz, verbo, complemento e tempo no fim. É a ordem direta.",
+      "O complemento veio para o começo.",
+      "O tempo entrou no meio, entre quem faz e o verbo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a reescrita que mantém o sentido de \"Apenas os moradores pagaram a reforma\".",
+     "alternativas": [
+      "Os moradores pagaram apenas a reforma.",
+      "Nem os moradores pagaram a reforma.",
+      "Os moradores também pagaram a reforma.",
+      "Ninguém além dos moradores pagou a reforma."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O apenas mudou de vizinho. Agora o limite é o que foi pago.",
+      "Nem nega o pagamento. A frase original afirma.",
+      "Também põe outros pagadores na conta.",
+      "O limite continua nos moradores, com outras palavras."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Dê nome à figura e guarde o sentido",
+  "ramos": [
+   {
+    "titulo": "Coisas parecidas",
+    "folhas": [
+     "**Comparação**: avisa com como",
+     "**Metáfora**: não avisa"
+    ]
+   },
+   {
+    "titulo": "Gente, grande, perto",
+    "folhas": [
+     "**Personificação**: age como gente",
+     "**Hipérbole**: exagera",
+     "**Metonímia**: troca pelo vizinho"
+    ]
+   },
+   {
+    "titulo": "Opostos",
+    "folhas": [
+     "**Antítese**: um de cada lado",
+     "**Paradoxo**: na mesma coisa, impossível"
+    ]
+   },
+   {
+    "titulo": "Ironia",
+    "folhas": [
+     "A fala **briga** com o fato"
+    ]
+   },
+   {
+    "titulo": "Reescrita",
+    "folhas": [
+     "Guarde a **relação** entre as ideias",
+     "Conquanto é **embora**",
+     "Porquanto é **porque**",
+     "Veja o vizinho do **só**"
+    ]
+   }
+  ]
+ }
+}

@@ -104,9 +104,46 @@
 </svg>
 {%- endmacro %}
 
+{# A cerca: o texto e o terreno cercado e a bola e a frase da alternativa. Certa
+   e a bola que fica dentro, ou presa a algo que esta dentro. #}
+{% macro cerca(como) -%}
+<svg viewBox="0 0 76 56" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<rect x="6" y="8" width="{{ 64 if como in ('contradiz', 'troca') else 44 }}" height="40" rx="7" fill="#ffffff" stroke="#12303a" stroke-width="3"/>
+{%- if como not in ('contradiz', 'troca') %}<path d="M14 18h28M14 28h28M14 38h18" stroke="#b9c7cb" stroke-width="3" stroke-linecap="round"/>{% endif -%}
+{%- if como == 'dito' -%}
+<circle cx="28" cy="28" r="13" fill="#0c7a45"/><path d="M21.5 28.5l4.5 4.5 8.5 -9" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+{%- elif como == 'conclui' -%}
+<circle cx="20" cy="28" r="6" fill="#0c7a45"/><path d="M26 28h22" stroke="#0c7a45" stroke-width="5"/><circle cx="59" cy="28" r="13" fill="#0c7a45"/><path d="M52.5 28.5l4.5 4.5 8.5 -9" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+{%- elif como == 'extrapola' -%}
+<circle cx="61" cy="28" r="12" fill="#c2261f"/><path d="M57 24l8 8M65 24l-8 8" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+{%- elif como == 'reduz' -%}
+<rect x="6" y="8" width="44" height="40" rx="7" fill="#12303a" opacity=".55"/><circle cx="18" cy="19" r="9" fill="#ffc52e" stroke="#12303a" stroke-width="3"/>
+{%- elif como == 'contradiz' -%}
+<path d="M15 21h34" stroke="#0c7a45" stroke-width="6" stroke-linecap="round"/><path d="M47 11l15 10 -15 10z" fill="#0c7a45"/><path d="M61 37H27" stroke="#c2261f" stroke-width="6" stroke-linecap="round"/><path d="M29 29l-14 8 14 8z" fill="#c2261f"/>
+{%- else -%}
+<path d="M14 18h48M14 38h34" stroke="#b9c7cb" stroke-width="4" stroke-linecap="round"/><path d="M14 28h10M54 28h8" stroke="#b9c7cb" stroke-width="4" stroke-linecap="round"/><rect x="28" y="20" width="22" height="16" rx="5" fill="#c2261f"/><path d="M33 28h12" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+{%- endif -%}
+</svg>
+{%- endmacro %}
+
+{# texto curto com os trechos que decidem marcados; embaixo, o carimbo de cada frase #}
+{% macro texto_marcado(d) -%}
+<div class="papel">
+  {% if d.titulo %}<b>{{ d.titulo }}</b>{% endif %}
+  <p>{% for p in d.partes %}{% if p.marca %}<mark class="{{ p.tom }}">{% if d.julga %}{% set w = p.texto.split(' ', 1) %}<span class="junto"><i>{{ p.marca }}</i>{{ w[0] }}</span>{{ ' ' ~ w[1] if w | length > 1 }}{% else %}{{ p.texto }}{% endif %}</mark>{% else %}{{ p.texto }}{% endif %}{% endfor %}</p>
+</div>
+{% if d.julga %}
+<ul class="julga">
+  {% for j in d.julga %}
+  <li class="{{ j.tom }}">{{ cerca(j.como) }}<span><em>{{ j.carimbo }}{% if j.marca %}, <span class="junto">trecho {{ j.marca }}</span>{% endif %}</em><b>{{ j.frase }}</b>{% if j.nota %}<small>{{ j.nota }}</small>{% endif %}</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+{%- endmacro %}
+
 {% macro desenho(d) -%}
 {% if d %}
-<figure class="desenho d-{{ d.tipo }}" role="group" aria-label="{{ d.descricao }}">
+<figure class="desenho d-{{ d.tipo }}" role="group" aria-label="{{ (d.titulo or 'Texto marcado') if d.tipo == 'texto' else d.descricao }}">
 {% if d.tipo == 'cruzamento' %}{{ cruzamento(d) }}
 {% elif d.tipo == 'pista' %}{{ pista(d) }}
 {% elif d.tipo == 'placas' %}
@@ -117,6 +154,16 @@
   <div class="lados{{ ' tres' if d.lados | length > 2 }}">{% for l in d.lados %}<div class="{{ l.tom }}"><b>{{ l.titulo }}</b><ul>{% for x in l.itens %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endfor %}</div>
 {% elif d.tipo == 'ordem' %}
   <ol class="escada">{% for i in d.itens %}<li>{% if i.veiculo %}<svg viewBox="-46 -30 92 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="-46" y="-30" width="92" height="60" rx="14" fill="#5f727a"/><g transform="rotate(90)">{{ veiculo(i.veiculo, ['#2f7fd1', '#ffc52e', '#e8695f', '#7a5bd0'][loop.index0 % 4]) }}</g></svg>{% else %}<i>{{ loop.index }}</i>{% endif %}<span><b>{{ i.nome }}</b>{% if i.detalhe %}<small>{{ i.detalhe }}</small>{% endif %}</span></li>{% endfor %}</ol>
+{% elif d.tipo == 'texto' %}{{ texto_marcado(d) }}
+{% elif d.tipo == 'frase' %}
+  <ul class="blocos">{% for b in d.blocos %}<li class="{{ b.tom }}{{ ' sinal' if b.texto | length < 3 }}"><b>{{ b.texto }}</b>{% if b.papel %}<small>{{ b.papel }}</small>{% endif %}</li>{% endfor %}</ul>
+  {% if d.liga %}<p class="liga"><b>{{ d.liga.de }}</b><span>{{ d.liga.nome }}</span><b>{{ d.liga.para }}</b></p>{% endif %}
+{% elif d.tipo == 'soma' %}
+  <p class="conta-soma{{ ' longa' if (d.parcelas | map(attribute='valor') | join | length) + d.total.valor | length > 9 }}" aria-hidden="true">{% for p in d.parcelas %}{% if not loop.first %}<i>+</i>{% endif %}<b>{{ p.valor }}</b>{% endfor %}<i>=</i><b class="{{ d.tom }}">{{ d.total.valor }}</b></p>
+  <ul class="parcelas">{% for p in d.parcelas %}<li><b>{{ p.valor }}</b> {{ p.nome }}</li>{% endfor %}<li class="{{ d.tom }}"><b>{{ d.total.valor }}</b> {{ d.total.nome }}</li></ul>
+{% elif d.tipo == 'decisao' %}
+  <p class="pergunta-d">{{ d.pergunta }}</p>
+  <ul class="saidas">{% for s in d.saidas %}<li class="{{ s.tom }}"><em>{{ s.quando }}</em><span><b>{{ s.entao }}</b>{% if s.exemplo %}<small>{{ s.exemplo }}</small>{% endif %}</span></li>{% endfor %}</ul>
 {% else %}
   <p class="numerao"><b>{{ d.valor }}</b><span>{{ d.nome }}</span></p>
 {% endif %}

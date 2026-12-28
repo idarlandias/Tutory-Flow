@@ -1,0 +1,649 @@
+{
+ "chave": "pt-crase",
+ "nome": "Crase: a conta de dois as",
+ "promessa": "Decidir a crase com uma conta e um teste, sem decorar lista.",
+ "assunto": "Ortografia, acentuacao e emprego da crase",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 11,
+ "ordem": 209,
+ "fonte": {
+  "nome": "Manual de Comunicação do Senado Federal, verbete Crase, e lições de crase da escola do TRF da 3ª Região",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/crase",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "conta",
+   "titulo": "Crase é a soma de dois as",
+   "tente": {
+    "caso": "Uma placa na entrada da escola diz: \"Obedeça à sinalização\".",
+    "enunciado": "Por que esse a leva acento?",
+    "alternativas": [
+     "Porque sinalização é palavra feminina, e toda feminina pede acento no a.",
+     "Porque o verbo pede a preposição a, e a palavra aceita o artigo a.",
+     "Porque o acento dá força ao aviso e destaca a palavra seguinte."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ser feminina é só metade da conta. Em \"Leia a sinalização\" não há crase, e a palavra é a mesma.",
+     "Quem obedece obedece a alguma coisa. A preposição encontra o artigo de a sinalização, e os dois viram um só.",
+     "Crase não é ênfase. É o encontro de dois as."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Crase é o encontro de dois as. Falta um deles, não há acento.",
+     "O primeiro a é a preposição, e quem pede é a palavra de antes: obedecer a, referir-se a, ir a, acesso a.",
+     "O segundo é o artigo, e quem aceita é a palavra de depois: a sinalização, a escola, a prefeitura."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Preposição a, pedida por obedecer, mais artigo a, de a sinalização, é igual a um a com acento grave.",
+     "parcelas": [
+      {
+       "valor": "a",
+       "nome": "preposição, que obedecer pede"
+      },
+      {
+       "valor": "a",
+       "nome": "artigo, de a sinalização"
+      }
+     ],
+     "total": {
+      "valor": "à",
+      "nome": "um a só, com acento: obedeça à sinalização"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Leia a sinalização: quem lê lê alguma coisa, sem preposição, então só há o artigo. Obedeça à sinalização: quem obedece obedece a alguma coisa, então há os dois.",
+      "marcar": [
+       "Leia a sinalização",
+       "Obedeça à sinalização"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Leia a sinalização",
+     "para": "Leia à sinalização",
+     "aviso": "A palavra de depois é a mesma. Quem mudou foi o verbo, e ler não pede preposição."
+    },
+    "macete": {
+     "frase": "Um a de quem vem antes, um a de quem vem depois. Só com os dois tem crase."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que a crase está correta.",
+     "alternativas": [
+      "O agente anotou à placa do carro parado na calçada.",
+      "O agente observou à travessia dos alunos na faixa.",
+      "O agente se referiu à travessia dos alunos na faixa.",
+      "O agente conferiu à validade da carteira do motorista."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Quem anota anota alguma coisa. Falta a preposição.",
+      "Quem observa observa alguma coisa. Falta a preposição.",
+      "Quem se refere se refere a alguma coisa, e travessia aceita o artigo. Conta fechada.",
+      "Quem confere confere alguma coisa. Falta a preposição."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Os moradores têm acesso à praça pela rua nova\", a crase se justifica porque",
+     "alternativas": [
+      "acesso pede a preposição a, e praça aceita o artigo a.",
+      "o verbo ter pede a preposição a antes do complemento.",
+      "toda indicação de lugar pede o acento grave no a.",
+      "o acento separa o complemento do adjunto de lugar."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O nome também pede preposição. Acesso a alguma coisa, mais a praça.",
+      "Quem tem tem alguma coisa. O verbo ter não pede a preposição aqui.",
+      "Lugar não basta. Em \"A praça fica longe\" não há crase.",
+      "Quem separa termos é a vírgula. A crase só mostra o encontro de dois as."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Qual verbo pode ocupar o espaço em \"O morador ____ à reunião de ontem\" sem mudar o acento?",
+     "alternativas": [
+      "gravou",
+      "organizou",
+      "elogiou",
+      "compareceu"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Quem grava grava alguma coisa. Ficaria a reunião, sem acento.",
+      "Quem organiza organiza alguma coisa. Ficaria a reunião, sem acento.",
+      "Quem elogia elogia alguma coisa. Ficaria a reunião, sem acento.",
+      "Quem comparece comparece a algum lugar. O verbo traz a preposição."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teste-do-ao",
+   "titulo": "Troque por uma masculina: virou ao?",
+   "tente": {
+    "caso": "Você ficou em dúvida e tem cinco segundos.",
+    "enunciado": "Que troca decide se há crase em \"O aluno voltou a escola\"?",
+    "alternativas": [
+     "Trocar escola por colégio e ver se aparece ao: voltou ao colégio.",
+     "Trocar escola por escolas e ver se o a também vai para o plural.",
+     "Trocar voltou por voltará e ver se o a continua igual na frase."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Apareceu ao, que é preposição mais artigo. Então o certo é voltou à escola.",
+     "O plural não mostra se há preposição e artigo.",
+     "O tempo do verbo não muda a preposição que ele pede."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Troque a palavra feminina por uma masculina parecida. Se aparecer ao, há crase.",
+     "O ao mostra a conta inteira: a preposição a e o artigo o. Apareceu só o ou só a, faltou um dos dois. O teste vale quando a palavra de antes pede a preposição, como em voltou à escola. Expressões prontas, como à vista e à mão, têm acento e fogem dele.",
+     "Com nome de lugar, use a volta: volto da Bahia, então vou à Bahia. Volto de Fortaleza, então vou a Fortaleza. Só vale com verbo que pede a, como ir e viajar. Visitei a Bahia fica sem acento."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Troque a palavra feminina por uma masculina. Se virar ao, há crase: à escola, ao colégio. Se virar só o, não há: pintou a escola, pintou o colégio. Se virar só a, também não há: assistiu a filmes, assistiu a palestras.",
+     "pergunta": "Trocou por uma palavra masculina. O que apareceu?",
+     "saidas": [
+      {
+       "quando": "ao",
+       "entao": "Tem crase",
+       "exemplo": "Voltou ao colégio. Voltou à escola.",
+       "tom": "ok"
+      },
+      {
+       "quando": "só o",
+       "entao": "Sem crase, é só artigo",
+       "exemplo": "Pintou o colégio. Pintou a escola.",
+       "tom": "nao"
+      },
+      {
+       "quando": "só a",
+       "entao": "Sem crase, é só preposição",
+       "exemplo": "Assistiu a filmes. Assistiu a palestras.",
+       "tom": "nao"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Volto da Bahia, vou à Bahia. Volto de Fortaleza, vou a Fortaleza. Volto da Fortaleza da minha infância, vou à Fortaleza da minha infância.",
+      "marcar": [
+       "vou à Bahia",
+       "vou a Fortaleza",
+       "vou à Fortaleza da minha infância"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "vou a Fortaleza",
+     "para": "vou à Fortaleza",
+     "aviso": "Nome de cidade sozinho costuma dispensar o artigo. A crase aparece quando a cidade ganha uma característica."
+    },
+    "macete": {
+     "frase": "Vou a, volto da: crase há. Vou a, volto de: crase para quê?"
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o acento grave foi usado corretamente.",
+     "alternativas": [
+      "A equipe viajou à Fortaleza para o curso de trânsito.",
+      "A equipe viajou à Bahia para o curso de trânsito.",
+      "A equipe viajou à Natal para o curso de trânsito.",
+      "A equipe viajou à Jaguaribe para o curso de trânsito."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Volto de Fortaleza. Sem artigo, sem crase.",
+      "Volto da Bahia. Há artigo, e viajar pede a preposição a.",
+      "Volto de Natal. Sem artigo, sem crase.",
+      "Volto de Jaguaribe. Sem artigo, sem crase."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na frase \"O fiscal entregou a chave a secretária\", onde deve haver crase?",
+     "alternativas": [
+      "Só no a antes de chave.",
+      "Nos dois, chave e secretária.",
+      "Só no a antes de secretária.",
+      "Em nenhum dos dois."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Entregou o cadeado. É só artigo.",
+      "Antes de chave é só artigo. Troque por cadeado e aparece só o.",
+      "Entregou o cadeado ao secretário. O ao aparece no segundo, então é à secretária.",
+      "O segundo a vira ao com secretário. Ali falta o acento."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"A prefeitura reformou a ponte\", falta o acento grave no a antes de ponte.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Troque por viaduto: reformou o viaduto. Apareceu só o, então é só artigo.",
+      "Reformou o viaduto. Sem ao, não há crase."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proibida",
+   "titulo": "Onde o artigo não cabe",
+   "tente": {
+    "caso": "Quatro avisos da oficina: a partir de segunda, venda a prazo, passeio a pé, falar a uma atendente.",
+    "enunciado": "Em quantos deles o a leva acento grave?",
+    "alternativas": [
+     "Em nenhum",
+     "Só em um",
+     "Em três"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Partir é verbo, prazo e pé são masculinas, e uma já é artigo. Em nenhum cabe outro a.",
+     "Em nenhum dos quatro cabe o artigo a.",
+     "Em nenhum dos quatro cabe o artigo a."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Se a palavra de depois não aceita o artigo a, a conta não fecha e não há crase.",
+     "As bancas repetem as mesmas: verbo no infinitivo, palavra masculina, uma, qualquer, cada, toda, ela, esta, essa, quem.",
+     "Vale também para a no singular antes de plural: a palestras, a pessoas. Se houvesse artigo, seria às."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Sem crase antes de verbo, como a partir; de masculina, como a pé e a prazo; de uma, qualquer, cada e ela; e de plural quando o a está no singular, como a pessoas.",
+     "lados": [
+      {
+       "titulo": "Verbo e masculina",
+       "tom": "nao",
+       "itens": [
+        "a partir de hoje",
+        "a prazo",
+        "a pé"
+       ]
+      },
+      {
+       "titulo": "Já vem ocupada",
+       "tom": "nao",
+       "itens": [
+        "a uma aluna",
+        "a qualquer hora",
+        "a cada dia",
+        "a ela",
+        "a pessoas idosas"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Não há crase antes de verbo no infinitivo, de palavra masculina, de pronome pessoal e de palavra de sentido indefinido, como uma, qualquer, cada e toda: a partir de hoje, a pé, a ela, a qualquer hora. Uma só leva acento em hora marcada: à uma hora. Exceção que cai pouco: antes de palavra masculina, quando há uma feminina escondida, como em salto à (moda de) Luís XV.",
+      "marcar": [
+       "verbo no infinitivo",
+       "palavra masculina",
+       "pronome pessoal",
+       "sentido indefinido"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a partir de hoje",
+     "para": "à partir de hoje",
+     "aviso": "É a troca mais comum em cartaz e em prova. Partir é verbo, e verbo não tem artigo."
+    },
+    "macete": {
+     "frase": "Antes de verbo e de macho, crase eu não acho."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que a ausência do acento grave está correta.",
+     "alternativas": [
+      "O aluno voltou a escola depois do almoço.",
+      "A turma compareceu a audiência de ontem.",
+      "A atendente se dirigiu a moradora da frente.",
+      "O guarda deu a informação a uma moradora."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Voltou ao colégio. Falta o acento: à escola.",
+      "Compareceu ao encontro. Falta o acento: à audiência.",
+      "Dirigiu-se ao morador da frente. Falta o acento: à moradora.",
+      "Uma já é artigo, e antes dela não cabe outro. A frase está certa sem acento."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a crase está correta.",
+     "alternativas": [
+      "O radar começou à funcionar na semana passada.",
+      "O posto atende à qualquer pessoa da cidade.",
+      "O prêmio foi entregue à diretora da escola.",
+      "O pagamento pode ser feito à prazo na loja."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Funcionar é verbo no infinitivo. Não aceita artigo.",
+      "Qualquer tem sentido indefinido e não aceita o artigo.",
+      "Entregue ao diretor. Apareceu ao, então é à diretora.",
+      "Prazo é palavra masculina."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O curso é destinado a pessoas com deficiência\", não há crase porque",
+     "alternativas": [
+      "pessoas está no plural, e palavra no plural não aceita crase.",
+      "destinado é adjetivo, e adjetivo não pede preposição.",
+      "pessoas é palavra de dois gêneros e não aceita artigo.",
+      "o a está no singular, o que mostra que ali não há o artigo as."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O plural aceita crase, como em \"às pessoas da fila\". O que não há aqui é o artigo.",
+      "Destinado pede preposição: destinado a alguém.",
+      "Pessoa é feminina e aceita artigo, a pessoa.",
+      "Com artigo seria \"às pessoas\". O a sozinho é só a preposição."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aquela",
+   "titulo": "Aquele também entra na conta",
+   "tente": {
+    "caso": "O agente aponta a rua e diz: \"Dirija-se àquele portão\".",
+    "enunciado": "Portão é palavra masculina. O acento está certo?",
+    "alternativas": [
+     "Não, porque antes de palavra masculina não há crase.",
+     "Não, porque pronome demonstrativo recusa o acento.",
+     "Sim, porque o a da preposição se junta ao a de aquele."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A conta aqui é com o a que abre a palavra aquele, e não com um artigo antes de portão.",
+     "Este e esse recusam, porque não começam com a. Aquele começa.",
+     "Quem se dirige se dirige a algum lugar. A preposição a encosta no a inicial de aquele."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Aquele, aquela e aquilo já começam com a. Se a palavra de antes pede a preposição a, os dois as se juntam.",
+     "Por isso aqui o gênero não importa: àquele portão, àquela rua, àquilo.",
+     "O teste é trocar por este: se aparecer a este, há crase. Dirija-se a este portão, dirija-se àquele portão."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Preposição a, pedida por dirigir-se, mais o a inicial de aquele, é igual a àquele, com acento.",
+     "parcelas": [
+      {
+       "valor": "a",
+       "nome": "preposição, que dirigir-se pede"
+      },
+      {
+       "valor": "aquele",
+       "nome": "já começa com a"
+      }
+     ],
+     "total": {
+      "valor": "àquele",
+      "nome": "dirija-se àquele portão"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Refiro-me a este aviso, refiro-me àquele aviso. Li este aviso, li aquele aviso.",
+      "marcar": [
+       "a este aviso",
+       "àquele aviso",
+       "li aquele aviso"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "li aquele aviso",
+     "para": "li àquele aviso",
+     "aviso": "Troque por este. Li este aviso não tem o a solto, então não há crase."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o acento grave está correto.",
+     "alternativas": [
+      "O motorista não viu àquela placa no fim da rua.",
+      "O motorista não leu àquele aviso no fim da rua.",
+      "O motorista não tirou àquilo do meio da rua.",
+      "O motorista não obedeceu àquela placa no fim da rua."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Viu esta placa, sem a solto. Fica aquela placa.",
+      "Leu este aviso, sem a solto. Fica aquele aviso.",
+      "Tirou isto, sem a solto. Fica aquilo.",
+      "Obedeceu a esta placa. Há preposição, e ela se junta ao a de aquela."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O prêmio foi dado àquela turma\", o acento grave indica a junção",
+     "alternativas": [
+      "da preposição a com o a inicial do pronome aquela.",
+      "do artigo a com o a inicial do pronome aquela.",
+      "da preposição a com o artigo a que vem antes de turma.",
+      "do artigo a com a preposição pedida pelo nome turma."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Dado a alguém. A preposição encosta no a de aquela.",
+      "Antes de aquela não vai artigo. Quem se junta ao pronome é a preposição.",
+      "Entre aquela e turma não há artigo.",
+      "Turma não pede preposição aqui. Quem pede é dado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "locucoes",
+   "titulo": "Às vezes, à noite, às oito",
+   "tente": {
+    "caso": "O cartaz da escola diz: \"Reunião de pais às oito horas\".",
+    "enunciado": "Troque oito horas por meio-dia: reunião ao meio-dia. O que essa troca mostra?",
+    "alternativas": [
+     "Que o acento depende de a reunião ser de manhã ou de tarde.",
+     "Que hora exata tem artigo, já que em ao meio-dia ele aparece.",
+     "Que o acento em às é só um costume de cartaz e pode sair."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O turno não muda a conta.",
+     "Ao meio-dia tem preposição e artigo. Às oito horas tem os mesmos dois.",
+     "O acento é obrigatório na hora marcada."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Expressão feminina pronta de tempo, modo ou lugar costuma levar o acento: à noite, às pressas, à direita, às vezes. Cuidado com distância: sem medida, manuais como o do STJ deixam sem acento (ensino a distância). Com medida, leva: à distância de 200 metros.",
+     "Hora marcada também: às oito, à uma. Confira trocando por meio-dia, e aparece ao.",
+     "Cuidado com \"daqui a uma hora\" e \"há uma hora\". A primeira é tempo que falta, só com preposição. A segunda é tempo que passou, com o verbo haver."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Às oito: hora marcada, com crase. A uma hora daqui: tempo ou distância que falta, sem crase. Há uma hora: tempo que passou, com h.",
+     "itens": [
+      {
+       "valor": "às",
+       "nome": "hora marcada",
+       "detalhe": "Chego às oito."
+      },
+      {
+       "valor": "a",
+       "nome": "tempo que falta",
+       "detalhe": "Chego daqui a uma hora."
+      },
+      {
+       "valor": "há",
+       "nome": "tempo que passou",
+       "detalhe": "Cheguei há uma hora."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Com acento: às vezes, à noite, à tarde, às claras, às pressas, à direita, à esquerda, às oito horas. Sem acento: a pé, a cavalo, a prazo, de segunda a sexta.",
+      "marcar": [
+       "às vezes",
+       "às pressas",
+       "às oito horas",
+       "de segunda a sexta"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "de segunda a sexta",
+     "para": "de segunda à sexta",
+     "aviso": "O de veio sem artigo, então o a também vem sem. Com artigo nos dois, seria da segunda à sexta aula."
+    },
+    "macete": {
+     "frase": "Vira ao meio-dia? A hora tem crase."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o emprego do acento grave está correto.",
+     "alternativas": [
+      "A feira funciona de segunda à sexta no centro.",
+      "A feira fica à cinco quilômetros daqui.",
+      "A feira abre às seis horas e fecha ao meio-dia.",
+      "A feira começa daqui à uma hora no centro."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "De sem artigo, a sem artigo: de segunda a sexta.",
+      "Quilômetros é palavra masculina.",
+      "Abre ao meio-dia, abre às seis. Hora marcada tem artigo.",
+      "Daqui a uma hora é tempo que falta. Uma, aqui, já ocupa o lugar do artigo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que NÃO deveria haver acento grave.",
+     "alternativas": [
+      "O ônibus virou à direita na rua da escola.",
+      "O agente às vezes trabalha no domingo.",
+      "O semáforo fica apagado à noite naquela rua.",
+      "O garoto volta da escola à pé todo dia."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Expressão feminina de lugar. O acento está certo.",
+      "Expressão feminina de tempo. O acento está certo.",
+      "Expressão feminina de tempo. O acento está certo.",
+      "Pé é palavra masculina. O certo é a pé."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Complete: \"O radar foi instalado ____ dois anos e será revisado daqui ____ uma semana\".",
+     "alternativas": [
+      "há / a",
+      "a / à",
+      "à / há",
+      "há / à"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Dois anos já passaram, então é haver. A semana ainda falta, então é só preposição.",
+      "O primeiro é tempo que passou, com o verbo haver. No segundo, uma não aceita outro artigo.",
+      "As duas trocadas. O que passou pede há.",
+      "O primeiro está certo. Em daqui a uma semana, uma não é hora marcada, e não há crase."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: antes de possessivo feminino, como em \"Referiu-se a minha proposta\", o acento grave é facultativo.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Antes de minha, tua e sua no singular, o artigo é opcional. Referiu-se a minha proposta e referiu-se à minha proposta valem as duas.",
+      "O artigo antes de possessivo é opcional, e o acento acompanha. As duas formas são aceitas."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Dois as viram um",
+  "ramos": [
+   {
+    "titulo": "A conta",
+    "folhas": [
+     "**preposição** de quem vem antes",
+     "**artigo** de quem vem depois"
+    ]
+   },
+   {
+    "titulo": "O teste",
+    "folhas": [
+     "Virou **ao** com masculina? Tem crase",
+     "Volto **da**, vou à. Volto **de**, vou a"
+    ]
+   },
+   {
+    "titulo": "Sem crase",
+    "folhas": [
+     "Antes de **verbo**: a partir",
+     "Antes de **masculina**: a pé, a prazo",
+     "Antes de **uma**, qualquer, cada, ela"
+    ]
+   },
+   {
+    "titulo": "Com crase",
+    "folhas": [
+     "**àquele**, àquela, àquilo, se couber a este",
+     "**às** oito, à noite, às vezes"
+    ]
+   },
+   {
+    "titulo": "Tempo",
+    "folhas": [
+     "**há** uma hora: passou",
+     "daqui **a** uma hora: falta"
+    ]
+   }
+  ]
+ }
+}

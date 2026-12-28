@@ -1,0 +1,824 @@
+{
+ "chave": "pt-coesao",
+ "nome": "Coesão: as palavras que ligam",
+ "promessa": "Descobrir para onde o conector leva a frase e a quem o pronome se refere, com um teste rápido.",
+ "assunto": "Estrutura textual: coesao, coerencia e progressao tematica",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 13,
+ "ordem": 204,
+ "fonte": {
+  "nome": "Manual de Comunicação do Senado e Ciberdúvidas da Língua Portuguesa, com exemplos escritos para esta lição",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/este-esse-esta-essa-isto-isso",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "rumo",
+   "titulo": "O conector é a placa da estrada",
+   "tente": {
+    "caso": "Falta uma palavra nesta frase: \"Choveu a noite toda; ______, a feira aconteceu.\" Quem escreveu quer mostrar surpresa: esperava-se que a chuva atrapalhasse.",
+    "enunciado": "Qual palavra cabe na lacuna?",
+    "alternativas": [
+     "portanto",
+     "porém",
+     "porque"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "\"Portanto\" diria que a feira aconteceu como resultado da chuva.",
+     "A segunda parte vai contra o que se esperava. \"Porém\" avisa essa virada.",
+     "\"Porque\" diria que a feira foi o motivo da chuva."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O conector avisa para onde a frase vai.",
+     "\"Porém\" vira ao contrário. \"Portanto\" chega ao resultado. \"Porque\" volta ao motivo. \"Caso\" põe uma condição. \"Para que\" mostra o objetivo.",
+     "Leia as duas partes e descubra a relação entre elas antes de olhar as alternativas. A segunda parte contraria, é resultado, dá o motivo, põe condição ou é a meta?"
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Cinco placas. Mas vira ao contrário. Logo chega ao resultado. Pois volta ao motivo. Se põe condição. Para aponta a meta.",
+     "itens": [
+      {
+       "valor": "mas",
+       "nome": "vira ao contrário",
+       "detalhe": "porém, contudo, no entanto"
+      },
+      {
+       "valor": "logo",
+       "nome": "chega ao resultado",
+       "detalhe": "portanto, por isso"
+      },
+      {
+       "valor": "pois",
+       "nome": "volta ao motivo",
+       "detalhe": "porque, já que, visto que"
+      },
+      {
+       "valor": "se",
+       "nome": "põe condição",
+       "detalhe": "caso, desde que, contanto que"
+      },
+      {
+       "valor": "para",
+       "nome": "aponta a meta",
+       "detalhe": "para que, a fim de que"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "A ponte caiu, mas a balsa funciona. A ponte caiu; portanto, vamos de balsa. Vamos de balsa porque a ponte caiu. Vamos de balsa se a ponte fechar. Vamos de balsa para que você conheça o rio.",
+      "marcar": [
+       "mas",
+       "portanto",
+       "porque",
+       "se",
+       "para que"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a noite toda; ______, a feira",
+     "para": "a noite toda; portanto, a feira",
+     "aviso": "\"Porém\" e \"portanto\" ocupam o mesmo lugar e levam a mesma pontuação. Os dois soam bem. O que separa um do outro é a relação entre as partes."
+    },
+    "macete": {
+     "frase": "Mas vira, logo chega, pois volta, se condiciona, para aponta."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O radar quebrou; portanto, os agentes foram para a avenida\", a palavra \"portanto\" indica",
+     "alternativas": [
+      "oposição",
+      "condição",
+      "finalidade",
+      "conclusão"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Nada foi contrariado. Os agentes foram porque o radar quebrou.",
+      "O radar já quebrou. Não há hipótese na frase.",
+      "O radar não quebrou com o objetivo de levar agentes à avenida.",
+      "A segunda parte é o resultado da primeira. Cabe \"por isso\"."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A prefeitura fechou a rua para que as crianças brincassem\", a expressão \"para que\" indica",
+     "alternativas": [
+      "finalidade",
+      "causa",
+      "consequência",
+      "oposição"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Brincar era o objetivo de fechar a rua. Cabe \"a fim de que\".",
+      "Causa pediria \"porque\", com um fato que veio antes.",
+      "Consequência pediria \"de modo que\", com o efeito já ocorrido. Aqui há uma intenção.",
+      "As duas partes vão na mesma direção."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a palavra ou expressão que completa a frase com ideia de oposição: \"O candidato saiu cedo de casa; ______, chegou atrasado.\"",
+     "alternativas": [
+      "por isso",
+      "portanto",
+      "no entanto",
+      "por exemplo"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "\"Por isso\" faria do atraso um resultado de sair cedo.",
+      "\"Portanto\" também indica resultado, e a frase pede uma virada.",
+      "Quem sai cedo costuma chegar na hora. A segunda parte contraria a expectativa.",
+      "\"Por exemplo\" anuncia um caso do que foi dito. Não opõe nada."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"Já que a ponte está fechada, vamos pela balsa\", a expressão \"já que\" indica",
+     "alternativas": [
+      "tempo",
+      "causa",
+      "condição",
+      "conclusão"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "\"Já\" sozinho pode indicar tempo. \"Já que\" vale \"porque\".",
+      "A ponte fechada é o motivo de ir pela balsa. Cabe \"visto que\".",
+      "A ponte está fechada de fato. Condição seria \"se a ponte fechar\".",
+      "A conclusão é ir pela balsa. O \"já que\" está na parte do motivo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "concessao",
+   "titulo": "O obstáculo que não segurou",
+   "tente": {
+    "caso": "Leia: \"Conquanto a pista estivesse seca, o motorista reduziu.\" A questão pede uma palavra de mesmo sentido para o começo da frase.",
+    "enunciado": "Qual cabe no lugar de \"Conquanto\"?",
+    "alternativas": [
+     "Embora",
+     "Porque",
+     "Contanto que"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "A pista seca era razão para não reduzir, e mesmo assim ele reduziu. Isso é \"embora\".",
+     "Pista seca não é motivo para reduzir. Quem vale \"porque\" é \"porquanto\".",
+     "\"Contanto que\" põe condição, e aqui os dois fatos já aconteceram."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Concessão é um obstáculo que não segurou o fato.",
+     "\"Mas\" e \"embora\" falam do mesmo choque. \"Mas\" fica na parte que vence. \"Embora\" fica no obstáculo, que perde, e pede o verbo no subjuntivo: embora chovesse.",
+     "\"Conquanto\" vale \"embora\". \"Porquanto\" vale \"porque\". Elas rimam, e é por isso que a banca põe uma perto da outra."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três palavras parecidas. Conquanto é concessão, vale embora. Porquanto é causa, vale porque. Contanto que é condição, vale desde que.",
+     "lados": [
+      {
+       "titulo": "Conquanto: obstáculo",
+       "tom": "ok",
+       "itens": [
+        "Vale: embora, ainda que",
+        "Conquanto chovesse, a feira abriu."
+       ]
+      },
+      {
+       "titulo": "Porquanto: motivo",
+       "tom": "quase",
+       "itens": [
+        "Vale: porque, já que",
+        "A feira fechou, porquanto chovia."
+       ]
+      },
+      {
+       "titulo": "Contanto que: condição",
+       "itens": [
+        "Vale: desde que, caso",
+        "A feira abre, contanto que não chova."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Oposição: mas, porém, contudo, todavia, no entanto. Concessão: embora, ainda que, mesmo que, conquanto, com verbo no subjuntivo. Apesar de também é concessão, com nome ou infinitivo: apesar da chuva, apesar de chover.",
+      "marcar": [
+       "Oposição",
+       "Concessão",
+       "Apesar de"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Conquanto a pista",
+     "para": "Porquanto a pista",
+     "aviso": "Mudou o começo da palavra e o obstáculo virou motivo. Leia a palavra inteira, letra por letra."
+    },
+    "macete": {
+     "frase": "PORquanto, PORque. CONquanto, CONcessão. Contanto QUE pede \"que\", como desde QUE: é condição."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Embora o sinal estivesse verde, a ciclista parou\", a oração iniciada por \"Embora\" apresenta",
+     "alternativas": [
+      "o motivo que levou a ciclista a parar.",
+      "a condição para a ciclista poder parar.",
+      "um fato que não impediu a ciclista de parar.",
+      "o resultado de a ciclista ter parado."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Sinal verde não é motivo para parar. É o contrário.",
+      "O sinal já estava verde, e ela já parou. Não há hipótese.",
+      "O verde convidava a seguir, e mesmo assim ela parou. É concessão.",
+      "O sinal já estava verde antes de ela parar."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que mantém o sentido de \"Ainda que o prazo seja curto, vou recorrer\".",
+     "alternativas": [
+      "Porquanto o prazo é curto, vou recorrer.",
+      "Contanto que o prazo seja curto, vou recorrer.",
+      "Já que o prazo é curto, vou recorrer.",
+      "Conquanto o prazo seja curto, vou recorrer."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "\"Porquanto\" vale \"porque\". O prazo curto viraria o motivo.",
+      "\"Contanto que\" vale \"desde que\". O prazo curto viraria condição.",
+      "\"Já que\" indica causa. O prazo curto viraria o motivo.",
+      "\"Conquanto\" e \"ainda que\" são concessivas. O prazo atrapalha, mas não segura."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que mantém o sentido de \"Estava cansado, mas terminou a ronda\".",
+     "alternativas": [
+      "Embora estivesse cansado, terminou a ronda.",
+      "Estava cansado porque terminou a ronda.",
+      "Estava cansado, portanto terminou a ronda.",
+      "Caso estivesse cansado, terminaria a ronda."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O cansaço é o obstáculo, e a ronda terminada é o que vence. O sentido é o mesmo.",
+      "Aqui a ronda causa o cansaço. Na frase original, ela acontece apesar dele.",
+      "Terminar a ronda não é resultado do cansaço.",
+      "O cansaço virou hipótese. Na frase original, ele é fato."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"A rua foi interditada, porquanto o muro ameaçava cair\", a palavra \"porquanto\" pode ser trocada, sem mudança de sentido, por",
+     "alternativas": [
+      "embora",
+      "porque",
+      "contanto que",
+      "para que"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O muro não era obstáculo para a interdição. Quem vale \"embora\" é \"conquanto\".",
+      "O muro prestes a cair é o motivo da interdição.",
+      "\"Contanto que\" põe condição, e a rua já foi interditada.",
+      "Ninguém interditou a rua com o objetivo de o muro cair."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dois-valores",
+   "titulo": "A mesma palavra, outro caminho",
+   "tente": {
+    "caso": "Compare: \"Como a rua alagou, mudei o caminho\" e \"Mudei o caminho como o agente orientou\".",
+    "enunciado": "O \"como\" tem o mesmo valor nas duas frases?",
+    "alternativas": [
+     "Sim. Nas duas, ele mostra o motivo da mudança de caminho.",
+     "Sim. Nas duas, ele compara uma ação com outra ação.",
+     "Não. Na primeira cabe \"já que\"; na segunda, \"conforme\"."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Na primeira, sim. Na segunda, ele diz que a mudança seguiu a orientação.",
+     "Nenhuma das duas compara. Uma dá o motivo, a outra diz o que foi seguido.",
+     "Já que a rua alagou, mudei. Mudei conforme o agente orientou. Dois valores."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Não decore o conector: troque. O valor é o da palavra que cabe no lugar dele sem mudar o sentido. Com \"como\", teste \"conforme\" antes da comparação.",
+     "\"Desde que\" indica tempo quando conta um fato: moro aqui desde que casei. Indica condição quando o verbo vai para o subjuntivo: vá, desde que volte cedo.",
+     "\"Já\" costuma ser tempo: já saiu. No começo da oração, pode marcar contraste: Ana foi; já Rui ficou."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Que palavra cabe no lugar de como? Já que, é causa. Conforme, é conformidade. Igual a, é comparação.",
+     "pergunta": "O que cabe no lugar de \"como\"?",
+     "saidas": [
+      {
+       "quando": "\"Já que\"",
+       "entao": "Causa",
+       "exemplo": "Como faltou luz, saímos. Já que faltou luz, saímos.",
+       "tom": "ok"
+      },
+      {
+       "quando": "\"Conforme\"",
+       "entao": "Conformidade",
+       "exemplo": "Fiz como combinamos. Fiz conforme combinamos.",
+       "tom": "quase"
+      },
+      {
+       "quando": "\"Igual a\"",
+       "entao": "Comparação",
+       "exemplo": "Ele corre como um atleta. Corre igual a um atleta."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Pois antes do verbo explica: leve o casaco, pois esfriou. Pois depois do verbo conclui: estudou muito; está, pois, preparado. Enquanto pode ser tempo: espere enquanto anoto a placa. E pode ser contraste: o pai é calmo, enquanto o filho é agitado.",
+      "marcar": [
+       "Pois antes do verbo",
+       "Pois depois do verbo",
+       "tempo",
+       "contraste"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Como a rua alagou",
+     "para": "\"Como\" de comparação",
+     "aviso": "A banca oferece o valor mais famoso da palavra. \"Como\" lembra comparação, \"já\" lembra tempo. Faça a troca e veja se o famoso cabe."
+    },
+    "macete": {
+     "frase": "Trocou e coube? O valor é o da palavra nova."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que \"como\" indica conformidade.",
+     "alternativas": [
+      "Como faltou água, a escola fechou.",
+      "O menino grita como um locutor.",
+      "Como estava frio, levei o casaco.",
+      "Preenchi a ficha como o edital manda."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Já que faltou água, a escola fechou. É causa.",
+      "Compara o grito do menino com o de um locutor. É comparação.",
+      "Já que estava frio, levei o casaco. É causa.",
+      "Conforme o edital manda. Ele seguiu uma regra: é conformidade."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Você pode usar a quadra, desde que devolva a chave\", a expressão \"desde que\" indica",
+     "alternativas": [
+      "condição",
+      "tempo",
+      "causa",
+      "oposição"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Usar a quadra depende de devolver a chave. Cabe \"contanto que\".",
+      "Tempo seria \"desde que devolveu\", com um fato já ocorrido.",
+      "Devolver a chave não é o motivo de usar a quadra. É a exigência.",
+      "Nada é contrariado. Uma parte depende da outra."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O irmão mais velho dirige bem; já o mais novo tem medo do volante\", a palavra \"já\"",
+     "alternativas": [
+      "indica que o medo começou há pouco tempo.",
+      "marca um contraste entre os dois irmãos.",
+      "mostra o motivo do medo do mais novo.",
+      "indica que a ação precisa ser imediata."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Seria assim em \"o mais novo já tem medo\". Aqui, antes de \"o mais novo\", o papel é outro.",
+      "Um dirige bem, o outro tem medo. Cabe \"por sua vez\".",
+      "A frase não conta por que ele tem medo.",
+      "Seria assim em \"venha já\". Aqui não há ordem nem pressa."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"A obra terminou; a rua está, pois, liberada\", a palavra \"pois\" pode ser trocada, sem mudança de sentido, por",
+     "alternativas": [
+      "porque",
+      "embora",
+      "contanto que",
+      "portanto"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "\"Pois\" vale \"porque\" quando vem antes do verbo. Aqui ele vem depois.",
+      "Não há obstáculo. A rua foi liberada por causa do fim da obra.",
+      "Não há condição. A obra já terminou.",
+      "Vem depois do verbo e entre vírgulas. Fecha o raciocínio: é conclusão."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "referente",
+   "titulo": "Puxe a linha do pronome",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "trecho": "A diretora emprestou o rádio ao porteiro, que já tinha o próprio crachá e o próprio colete, e pediu que ele o devolvesse no fim do turno."
+    },
+    "caso": "A questão destaca o \"o\" de \"o devolvesse\" e pergunta a que ele se refere.",
+    "enunciado": "O que você marcaria?",
+    "alternativas": [
+     "Ao crachá",
+     "Ao colete",
+     "Ao rádio"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O crachá já era do porteiro. Ninguém devolve o que é seu.",
+     "É o nome mais perto do pronome, e aí está a isca. O colete já era do porteiro.",
+     "Devolver o quê? O que foi emprestado. O rádio está mais longe, mas é o nome que cabe no lugar do pronome."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O pronome é uma pipa: a linha dele vai até um nome.",
+     "Primeiro corte por gênero e número. \"Ela\" não puxa nome masculino, e \"eles\" não puxa um nome no singular. Depois ponha o nome no lugar do pronome e releia.",
+     "O nome mais perto pode não ser o dono. A banca põe outra palavra no caminho para segurar seu olho."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "As chaves do carro sumiram, e o dono as procurou. O pronome as, feminino plural, passa por carro e vai até chaves.",
+     "blocos": [
+      {
+       "texto": "As chaves",
+       "papel": "feminino, plural: combina",
+       "tom": "ok"
+      },
+      {
+       "texto": "do carro",
+       "papel": "masculino: não combina",
+       "tom": "nao"
+      },
+      {
+       "texto": "sumiram,",
+       "papel": ""
+      },
+      {
+       "texto": "e o dono",
+       "papel": "quem procura"
+      },
+      {
+       "texto": "as",
+       "papel": "pronome",
+       "tom": "foco"
+      },
+      {
+       "texto": "procurou."
+      }
+     ],
+     "liga": {
+      "de": 5,
+      "para": 1,
+      "nome": "vale por"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Retomar é apontar para trás: a palavra vale por algo que já apareceu. Anunciar é apontar para a frente: a palavra vale por algo que ainda vem. A prova chama a primeira de anáfora e a segunda de catáfora.",
+      "marcar": [
+       "Retomar",
+       "Anunciar",
+       "anáfora",
+       "catáfora"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Para trocar um trecho por pronome, siga a palavra principal dele: guardou a caixa de pregos, guardou-a. Quem manda é caixa, não pregos.",
+      "marcar": [
+       "siga a palavra principal"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "As chaves",
+     "para": "do carro",
+     "aviso": "A palavra que fica no caminho entre o pronome e o dono vira alternativa. Confira gênero e número antes de marcar."
+    },
+    "macete": {
+     "frase": "O pronome é a pipa. Puxe a linha até achar a mão."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "As alunas fizeram um mapa da feira para o lugar do cartaz que a chuva estragou. No dia seguinte, elas o penduraram no corredor, entre o quadro e o relógio."
+     },
+     "enunciado": "Em \"elas o penduraram\", o pronome \"o\" retoma",
+     "alternativas": [
+      "cartaz",
+      "quadro",
+      "relógio",
+      "mapa"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Combina no gênero, mas a chuva estragou o cartaz. O que foi para a parede entrou no lugar dele.",
+      "O quadro aparece depois do pronome e já estava no corredor. Serve de referência para o lugar.",
+      "O relógio já estava na parede. O texto cita o relógio para dizer onde elas penduraram a peça nova.",
+      "Penduraram o mapa, feito para o lugar do cartaz. Combina no gênero, no número e no sentido."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na frase \"O porteiro guardou a caixa de documentos\", trocando \"a caixa de documentos\" por um pronome, o resultado correto é",
+     "alternativas": [
+      "O porteiro guardou-a.",
+      "O porteiro guardou-os.",
+      "O porteiro guardou-o.",
+      "O porteiro guardou-as."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "A palavra principal é \"caixa\", feminina e no singular.",
+      "Esse combina com \"documentos\", que só diz o que há na caixa.",
+      "\"Caixa\" é feminino. O \"o\" não combina.",
+      "Há uma caixa só. O plural é de \"documentos\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O depósito e a garagem já foram pintados. Faltam o posto da praia e a guarita da ponte. Ambos vão receber tinta nova em maio."
+     },
+     "enunciado": "A palavra \"Ambos\" se refere",
+     "alternativas": [
+      "ao depósito e à garagem.",
+      "ao posto e à guarita.",
+      "à garagem e à guarita.",
+      "ao depósito e ao posto."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Esses dois já foram pintados. A tinta de maio é para os que faltam.",
+      "São os dois que ainda não foram pintados. Um masculino e um feminino dão \"ambos\".",
+      "A garagem já foi pintada. E dois femininos dariam \"ambas\".",
+      "O posto ainda vai ser pintado, mas o depósito já foi."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: em \"O chefe pediu uma coisa: paciência\", a expressão \"uma coisa\" anuncia o que vem depois.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Uma coisa\" ganha sentido depois dos dois-pontos. Ela aponta para a frente.",
+      "Procure antes dela o que seria essa coisa. Não há. A resposta vem depois: paciência."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esse-este",
+   "titulo": "Esse já passou, este ainda vem",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "trecho": "O radar da avenida foi desligado. ______ mudança já divide os moradores."
+    },
+    "caso": "Falta o demonstrativo no texto. Veja para que lado ele aponta.",
+    "enunciado": "Qual forma o Manual de Comunicação do Senado recomenda na lacuna?",
+    "alternativas": [
+     "Esta",
+     "Aquela",
+     "Essa"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A recomendação é guardar \"esta\" para o que ainda vai ser dito. A mudança já foi contada.",
+     "\"Aquela\" serve para o mais distante de dois nomes citados. Aqui há um fato só.",
+     "Que mudança? O radar desligado, contado na primeira frase. Para retomar, a recomendação é \"essa\"."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No texto, \"esse\" retoma o que já foi dito, e \"este\" anuncia o que vai ser dito.",
+     "Com dois nomes citados, o par é outro: \"este\" fica com o último, e \"aquele\" fica com o primeiro.",
+     "Há autores que aceitam \"este\" também para retomar. Na prova, siga essa regra e procure para que lado a palavra aponta."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O bairro pediu isto: uma lombada. Esse pedido demorou. Isto anuncia a lombada, que vem depois. Esse pedido retoma o que já foi dito.",
+     "blocos": [
+      {
+       "texto": "O bairro pediu"
+      },
+      {
+       "texto": "isto:",
+       "papel": "anuncia: olha para a frente",
+       "tom": "quase"
+      },
+      {
+       "texto": "uma lombada.",
+       "papel": "o que foi pedido",
+       "tom": "ok"
+      },
+      {
+       "texto": "Esse pedido",
+       "papel": "retoma: olha para trás",
+       "tom": "foco"
+      },
+      {
+       "texto": "demorou."
+      }
+     ],
+     "liga": {
+      "de": 4,
+      "para": 3,
+      "nome": "retoma"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Retomam: esse, essa, isso, nesse, dessa. Anunciam: este, esta, isto, neste, desta.",
+      "marcar": [
+       "Retomam",
+       "Anunciam"
+      ],
+      "base": "Manual de Comunicação do Senado"
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Dois nomes: comprei uma moto e um carro; este é novo, aquela é usada. Este é o carro, o último citado. Aquela é a moto, a primeira.",
+      "marcar": [
+       "este é novo",
+       "aquela é usada"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Esse pedido",
+     "para": "palavra que anuncia o que vem depois",
+     "aviso": "A questão mostra um \"esse\" que retoma e diz que ele anuncia, ou que aponta para fora do texto. Se a informação está na frase de trás, é retomada."
+    },
+    "macete": {
+     "frase": "eSSe tem o SS de paSSado. esTe tem o T de fuTuro.",
+     "letras": [
+      {
+       "letra": "SS",
+       "vale": "esse, passado: já foi dito"
+      },
+      {
+       "letra": "T",
+       "vale": "este, futuro: ainda vai ser dito"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "A prefeitura podou as árvores da praça e reformou os bancos. Depois, trocou as lâmpadas. Essa medida reduziu a conta de energia e abriu caminho para outra: a instalação de câmeras."
+     },
+     "enunciado": "No texto, a expressão \"Essa medida\" refere-se",
+     "alternativas": [
+      "à poda das árvores.",
+      "à troca das lâmpadas.",
+      "à reforma dos bancos.",
+      "à instalação de câmeras."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A poda está na primeira frase, antes das lâmpadas. E o efeito citado é na conta de energia.",
+      "É o que acabou de ser dito, e é o que mexe com a conta de energia.",
+      "A reforma está na primeira frase, antes das lâmpadas. E banco reformado não reduz conta de energia.",
+      "As câmeras vêm depois e são \"outra\" medida. \"Essa\" olha para trás."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o demonstrativo anuncia o que ainda vai ser dito.",
+     "alternativas": [
+      "Faltou água, e isso atrasou a obra.",
+      "Ele chega tarde. Esse hábito é antigo.",
+      "O ônibus quebrou. Esse problema é comum.",
+      "O lema da equipe é este: calma no trânsito."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "\"Isso\" retoma a falta de água, que já foi dita.",
+      "\"Esse hábito\" retoma o costume de chegar tarde.",
+      "\"Esse problema\" retoma a quebra do ônibus.",
+      "O lema vem depois dos dois-pontos. \"Este\" aponta para a frente."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Perto da escola, já havia um teatro e uma quadra. Em março, a cidade abriu uma biblioteca e uma pista de skate. Esta fica no centro; aquela, perto do rio."
+     },
+     "enunciado": "De acordo com o texto, fica perto do rio",
+     "alternativas": [
+      "o teatro.",
+      "a pista de skate.",
+      "a biblioteca.",
+      "a quadra."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O teatro fica perto da escola. E \"aquela\" é feminino.",
+      "A pista é a última citada, retomada por \"Esta\". Ela fica no centro.",
+      "\"Aquela\" retoma o primeiro dos dois lugares abertos em março, o mais distante: biblioteca.",
+      "Combina no gênero, mas o texto já disse onde ela fica: perto da escola."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Leia a relação, depois a palavra",
+  "ramos": [
+   {
+    "titulo": "Rumo",
+    "folhas": [
+     "Mas, porém, no entanto: **oposição**",
+     "Logo, portanto: **conclusão**",
+     "Porque, já que: **causa**",
+     "Se, caso, contanto que: **condição**",
+     "Para que, a fim de que: **finalidade**"
+    ]
+   },
+   {
+    "titulo": "Obstáculo",
+    "folhas": [
+     "**Conquanto** vale embora",
+     "**Porquanto** vale porque"
+    ]
+   },
+   {
+    "titulo": "Dois valores",
+    "folhas": [
+     "Como: já que ou **conforme**",
+     "Desde que: tempo ou **condição**",
+     "Pois **depois** do verbo conclui",
+     "Já, antes de quem faz: pode ser **contraste**"
+    ]
+   },
+   {
+    "titulo": "Pronome",
+    "folhas": [
+     "Corte por **gênero** e número",
+     "Ponha o **nome** no lugar e releia"
+    ]
+   },
+   {
+    "titulo": "No texto",
+    "folhas": [
+     "**Esse** retoma o que passou",
+     "**Este** anuncia o que vem",
+     "Dois nomes: este é o **último**, aquele é o primeiro"
+    ]
+   }
+  ]
+ }
+}

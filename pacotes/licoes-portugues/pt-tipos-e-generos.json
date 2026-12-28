@@ -1,0 +1,866 @@
+{
+ "chave": "pt-tipos-e-generos",
+ "nome": "Que texto é este?",
+ "promessa": "Bater o olho em um texto e dizer o tipo, o gênero e para que ele foi escrito.",
+ "assunto": "Tipos e generos textuais",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 216,
+ "fonte": {
+  "nome": "L. C. Travaglia, Tipologia textual e ensino de língua (Domínios de Lingu@gem, UFU, 2018), e Ciberdúvidas (Iscte), textos de imprensa",
+  "url": "https://seer.ufu.br/index.php/dominiosdelinguagem/article/view/41612",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "conta-ou-mostra",
+   "titulo": "Conta o que houve ou mostra como é?",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A sala de espera",
+     "trecho": "A sala de espera é estreita e clara. Tem seis cadeiras azuis encostadas na parede, um relógio que parou às três e um vaso de planta que alguém esqueceu perto da janela."
+    },
+    "caso": "A questão pergunta que tipo de texto é esse. Comece pelo que ele faz.",
+    "enunciado": "O que esse texto faz?",
+    "alternativas": [
+     "Conta o que aconteceu na sala.",
+     "Mostra como a sala é.",
+     "Explica para que a sala serve."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "\"Parou\" e \"esqueceu\" são detalhes do relógio e do vaso. Nenhum fato puxa outro.",
+     "Estreita, clara, cadeiras azuis, relógio parado. É um retrato em palavras, uma descrição.",
+     "O texto diz o que há na sala, e não qual é a função dela."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Narrar é contar o que aconteceu. Descrever é mostrar como a coisa é.",
+     "Na narração o tempo anda, e um fato vem depois do outro. Na descrição o tempo para, e você poderia trocar a ordem dos detalhes sem estragar.",
+     "O verbo dá pista. A narração gosta de ação: abriu, correu, caiu. A descrição gosta de ser, estar e ter, com muitas características."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O portão abriu e os alunos correram contam fatos, é narração. Era uma quadra antiga, de piso rachado, mostra como a quadra é, é descrição.",
+     "blocos": [
+      {
+       "texto": "Às sete o portão abriu.",
+       "papel": "conta: um fato",
+       "tom": "ok"
+      },
+      {
+       "texto": "Os alunos correram para a quadra.",
+       "papel": "conta: outro fato, depois",
+       "tom": "ok"
+      },
+      {
+       "texto": "Era uma quadra antiga,",
+       "papel": "mostra: como ela é",
+       "tom": "quase"
+      },
+      {
+       "texto": "de piso rachado.",
+       "papel": "mostra: mais um detalhe",
+       "tom": "quase"
+      }
+     ]
+    },
+    "troca": {
+     "de": "Era uma quadra antiga",
+     "para": "isso é narração, porque está no passado",
+     "aviso": "Verbo no passado não basta para narrar. Era, nessa frase, mostra a quadra, e nada acontece."
+    },
+    "macete": {
+     "frase": "Pergunte \"e depois?\". Andou, é narração. Parou, é descrição."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Caio perdeu o ônibus das seis. Voltou para casa e pegou a bicicleta do irmão, azul, velha, de selim rasgado. Vinte minutos depois, entrou na sala antes do professor."
+     },
+     "enunciado": "Quanto ao tipo textual, predomina no texto a sequência",
+     "alternativas": [
+      "narrativa.",
+      "descritiva.",
+      "injuntiva.",
+      "argumentativa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Perdeu, voltou, pegou, entrou. Um fato puxa o outro, e o tempo anda.",
+      "Azul, velha e de selim rasgado mostram a bicicleta, mas é uma parada curta. A história segue depois dela.",
+      "O texto não diz ao leitor o que fazer. Ele conta o que Caio fez.",
+      "Não há opinião defendida nem motivo para convencer."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O novo fiscal era baixo, de bigode ralo e voz mansa. Usava um boné verde desbotado, andava devagar e tinha as mãos grossas de quem já foi pedreiro."
+     },
+     "enunciado": "Quanto ao tipo textual, predomina no texto a sequência",
+     "alternativas": [
+      "narrativa, pois conta a chegada do fiscal.",
+      "expositiva, pois explica a função do fiscal.",
+      "argumentativa, pois defende a escolha do fiscal.",
+      "descritiva, pois traça o retrato do fiscal."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A chegada não é contada. O passado de \"era\", \"usava\" e \"tinha\" mostra como ele é, sem um fato depois do outro.",
+      "Nada é dito sobre o que um fiscal faz no trabalho.",
+      "Voz mansa e boné verde são características. Ninguém tenta convencer o leitor de que a escolha foi boa.",
+      "Altura, bigode, voz, boné, jeito de andar e mãos. É um retrato."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que traz um trecho narrativo.",
+     "alternativas": [
+      "A ponte é de madeira, estreita e sem corrimão.",
+      "Lave bem as mãos antes de mexer na comida.",
+      "O menino tropeçou, derrubou o balde e correu.",
+      "A água é um líquido sem cor, sem cheiro e sem gosto."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Mostra como a ponte é. É descrição.",
+      "Diz o que fazer. É injunção.",
+      "Três fatos, um depois do outro.",
+      "Explica como é a água em geral. Nada acontece."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "explica-defende-manda",
+   "titulo": "Explica, defende ou manda?",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "Em frente ao portão",
+     "trecho": "Toda escola merece uma faixa elevada no portão. Ela faz o carro reduzir e deixa a criança à vista do motorista. Pintar o chão não basta."
+    },
+    "caso": "O texto fala de faixa elevada. Falta saber com que intenção.",
+    "enunciado": "O que o autor está fazendo?",
+    "alternativas": [
+     "Defendendo o uso da faixa elevada.",
+     "Ensinando a usar a faixa elevada.",
+     "Explicando o que é a faixa elevada."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "\"Merece\" e \"não basta\" são julgamento. As outras frases são os motivos.",
+     "Nenhuma frase diz ao pedestre ou ao motorista como agir.",
+     "O texto não define a faixa nem diz como ela é."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Expor é explicar sem tomar partido. Argumentar é defender uma ideia. Injunção é dizer ao leitor o que fazer.",
+     "O assunto pode ser o mesmo nos três. O que muda é a intenção: que você saiba, que você concorde ou que você faça.",
+     "Muita prova usa a palavra dissertativo. O dissertativo-expositivo explica. O dissertativo-argumentativo defende uma opinião."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "O mesmo assunto em três tipos. Expositivo: saiba que a faixa elevada fica na altura da calçada. Argumentativo: concorde que toda escola merece uma. Injuntivo: atravesse pela faixa elevada.",
+     "lados": [
+      {
+       "titulo": "Expositivo",
+       "tom": "ok",
+       "itens": [
+        "Quer que você saiba.",
+        "Conceito, dado, exemplo.",
+        "A faixa elevada fica na altura da calçada."
+       ]
+      },
+      {
+       "titulo": "Argumentativo",
+       "tom": "quase",
+       "itens": [
+        "Quer que você concorde.",
+        "Opinião e motivo.",
+        "Toda escola merece uma faixa elevada."
+       ]
+      },
+      {
+       "titulo": "Injuntivo",
+       "tom": "",
+       "itens": [
+        "Quer que você faça.",
+        "Ordem, conselho, passo a passo.",
+        "Atravesse pela faixa elevada."
+       ]
+      }
+     ]
+    },
+    "troca": {
+     "de": "Toda escola merece uma faixa elevada",
+     "para": "texto expositivo, porque fala de faixa elevada",
+     "aviso": "A banca olha o assunto e esquece a intenção. Merece é julgamento. Onde alguém defende um lado, há argumentação."
+    },
+    "macete": {
+     "frase": "Teste três começos: \"saiba que\", \"concorde que\" ou \"faça\". O que couber melhor dá o tipo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O airbag é uma bolsa que se enche de gás quando o carro sofre uma batida forte. Um sensor percebe o choque, e a bolsa abre em uma fração de segundo. Ela amortece o corpo, mas não substitui o cinto de segurança."
+     },
+     "enunciado": "O texto é predominantemente",
+     "alternativas": [
+      "injuntivo.",
+      "expositivo.",
+      "narrativo.",
+      "argumentativo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O cinto é citado, mas nenhuma frase manda o leitor usar.",
+      "Diz o que é o airbag e como ele age, sem defender um lado.",
+      "A batida é uma situação geral, que vale para qualquer carro. Não é um fato contado.",
+      "Amortecer o corpo e não substituir o cinto são informações. O autor não pede que você concorde com uma opinião."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O chuveiro parou de esquentar? Desligue a chave geral. Espere cinco minutos, porque a peça de dentro fica quente. Retire a tampa e veja se há fio solto. Na dúvida, chame um eletricista."
+     },
+     "enunciado": "O texto é predominantemente",
+     "alternativas": [
+      "expositivo, pois explica o defeito do chuveiro.",
+      "narrativo, pois conta o conserto do chuveiro.",
+      "argumentativo, pois defende a troca do chuveiro.",
+      "injuntivo, pois orienta quem mexe no chuveiro."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O texto não diz qual é o defeito. A única explicação, a da peça quente, serve para justificar uma ordem.",
+      "Ninguém consertou nada ainda. O leitor é quem vai agir.",
+      "Trocar o aparelho nem é assunto do texto.",
+      "Desligue, espere, retire, veja, chame. Cada verbo pede uma ação ao leitor."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Bicicletário é o lugar próprio para guardar bicicletas. Toda escola devia ter um. O aluno chega mais disposto, a rua da frente fica com menos carros, e o custo é pequeno perto do benefício. Deixar a ideia para depois é perder tempo."
+     },
+     "enunciado": "O texto é predominantemente",
+     "alternativas": [
+      "descritivo.",
+      "expositivo.",
+      "argumentativo.",
+      "narrativo."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A rua com menos carros aparece como motivo, e não como retrato do lugar.",
+      "A definição ocupa a primeira frase e prepara o terreno. O resto do texto vende a ideia.",
+      "\"Toda escola devia ter um\" é a opinião. Vêm três motivos e um fecho que empurra para a ação.",
+      "Nenhum fato é contado. O bicicletário ainda é uma proposta."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tipo-ou-genero",
+   "titulo": "Tipo é o jeito, gênero é o texto pronto",
+   "tente": {
+    "caso": "Uma questão mistura quatro palavras: narração, bilhete, descrição e receita.",
+    "enunciado": "Quais delas dão nome a gêneros textuais?",
+    "alternativas": [
+     "Bilhete e receita.",
+     "Narração e descrição.",
+     "As quatro palavras."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Você pode receber um bilhete e seguir uma receita. São textos prontos, que circulam.",
+     "Essas são tipos, jeitos de organizar o texto.",
+     "Duas são tipos e duas são gêneros. A mistura é a armadilha."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Tipo é o jeito de organizar o texto, e são poucos. Gênero é o texto pronto que circula na vida, e são muitos.",
+     "Bilhete, receita, notícia, ata, cartaz, conto: cada um tem um uso na vida. São gêneros.",
+     "Um gênero costuma puxar um tipo. A receita puxa o injuntivo, e o conto puxa o narrativo. A banca monta o par e troca um dos lados."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunte se dá para receber, publicar ou pendurar um texto com esse nome. Se dá, é gênero, como bilhete, notícia e cartaz. Se é só o jeito de escrever, é tipo, como narração e descrição.",
+     "pergunta": "Dá para receber, publicar ou pendurar um texto com esse nome?",
+     "saidas": [
+      {
+       "quando": "Sim",
+       "entao": "Gênero: o texto pronto, com um uso",
+       "exemplo": "Bilhete, notícia, receita, cartaz, conto, ata.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Não, é só um jeito",
+       "entao": "Tipo: o modo de organizar",
+       "exemplo": "Narração, descrição, exposição, argumentação, injunção.",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Gênero e o tipo que costuma mandar nele. Conto: narrativo. Receita e manual: injuntivo. Verbete de dicionário: expositivo. Artigo de opinião: argumentativo. Classificado de venda: descritivo.",
+      "marcar": [
+       "Conto: narrativo",
+       "Receita e manual: injuntivo",
+       "Verbete de dicionário: expositivo",
+       "Artigo de opinião: argumentativo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Receita e manual: injuntivo",
+     "para": "Receita e manual: descritivo",
+     "aviso": "A banca lembra a lista de ingredientes e chama de descrição. O que comanda é o modo de fazer."
+    },
+    "macete": {
+     "frase": "Os tipos formam NADEI. Bilhete, notícia e receita ficam de fora: são gêneros.",
+     "letras": [
+      {
+       "letra": "N",
+       "vale": "narrativo"
+      },
+      {
+       "letra": "A",
+       "vale": "argumentativo"
+      },
+      {
+       "letra": "D",
+       "vale": "descritivo"
+      },
+      {
+       "letra": "E",
+       "vale": "expositivo"
+      },
+      {
+       "letra": "I",
+       "vale": "injuntivo"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa que traz somente gêneros textuais.",
+     "alternativas": [
+      "Conto, descrição e notícia.",
+      "Bilhete, argumentação e cartaz.",
+      "Ofício, receita e crônica.",
+      "Narração, injunção e exposição."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Descrição é tipo.",
+      "Argumentação é tipo.",
+      "Os três circulam prontos, cada um com o seu uso.",
+      "Os três são tipos."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que liga corretamente o gênero ao tipo que costuma predominar nele.",
+     "alternativas": [
+      "Manual de instruções e tipo narrativo.",
+      "Artigo de opinião e tipo argumentativo.",
+      "Verbete de dicionário e tipo injuntivo.",
+      "Conto de aventura e tipo expositivo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O manual diz o que fazer. É injuntivo.",
+      "Opinião com motivos para convencer. O par está certo.",
+      "O verbete explica o que a palavra quer dizer. É expositivo.",
+      "O conto conta uma história. É narrativo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: notícia, bilhete e receita são exemplos de tipos textuais.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Os três são gêneros. Tipos são narrativo, argumentativo, descritivo, expositivo e injuntivo.",
+      "São gêneros, textos prontos que circulam com um uso."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem-manda",
+   "titulo": "O tipo que manda no texto inteiro",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A gaveta",
+     "trecho": "Faltava uma hora para a prova. Lia procurou a identidade na bolsa, no bolso, na estante. Restava a gaveta, funda, cheia de contas velhas, pilhas e botões. Embaixo de um baralho, o documento apareceu."
+    },
+    "caso": "O texto mistura jeitos de escrever. Descubra qual deles comanda.",
+    "enunciado": "Que tipo manda no texto inteiro?",
+    "alternativas": [
+     "O descritivo",
+     "O injuntivo",
+     "O narrativo"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Funda, cheia de contas velhas, pilhas e botões: isso mostra a gaveta. É uma parada no caminho, e a história segue depois dela.",
+     "O texto não diz a ninguém o que fazer.",
+     "Procurou, restava a gaveta, apareceu. O texto existe para contar essa busca."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Um texto pode misturar tipos. Vale o que comanda o texto inteiro, e não o trecho que chamou a sua atenção.",
+     "Pergunte o que o texto veio fazer. Os outros tipos trabalham para esse. Uma história pode entrar só para servir de exemplo a uma opinião.",
+     "Não conte linhas. Um artigo pode gastar metade do espaço com um caso e, mesmo assim, ter vindo para convencer."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A calçada",
+     "trecho": "Ontem, meu vizinho tropeçou na calçada da padaria e perdeu o dia de trabalho. Calçada não é detalhe: é a rua de quem anda a pé. O bairro precisa consertar as suas.",
+     "marcas": [
+      {
+       "palavra": "meu vizinho tropeçou na calçada",
+       "tom": "quase"
+      },
+      {
+       "palavra": "Calçada não é detalhe",
+       "tom": "ok"
+      },
+      {
+       "palavra": "O bairro precisa consertar as suas",
+       "tom": "ok"
+      }
+     ],
+     "julga": [
+      {
+       "como": "conclui",
+       "marca": 3,
+       "frase": "O texto veio defender o conserto das calçadas.",
+       "nota": "É argumentativo. O tombo serve de exemplo."
+      },
+      {
+       "como": "reduz",
+       "marca": 1,
+       "frase": "O texto veio contar um tombo.",
+       "nota": "Ficou só com a primeira frase."
+      }
+     ]
+    },
+    "troca": {
+     "de": "meu vizinho tropeçou na calçada",
+     "para": "texto narrativo, porque começa com uma história",
+     "aviso": "A história na abertura é a isca. Leia até o fim e veja a serviço de quem ela está."
+    },
+    "macete": {
+     "frase": "Quem manda é o motivo, não o tamanho."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Na segunda, esperei o ônibus por cinquenta minutos. Na terça, por quarenta. Não é azar, é falta de ônibus. O bairro dobrou de tamanho e continua com os mesmos três ônibus. Está na hora de pôr mais."
+     },
+     "enunciado": "O texto é predominantemente",
+     "alternativas": [
+      "narrativo, pois conta a espera pelo ônibus.",
+      "descritivo, pois mostra o estado do ônibus.",
+      "expositivo, pois explica o trajeto do ônibus.",
+      "argumentativo, pois defende mais ônibus."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A espera abre o texto, mas serve de prova para o que vem depois.",
+      "Nada é dito sobre como o ônibus é por dentro ou por fora.",
+      "O caminho que o ônibus faz não aparece.",
+      "\"É falta de ônibus\" é a opinião, e \"está na hora de pôr mais\" é a proposta. A espera é o exemplo."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O instrutor desceu da moto e apontou para a frente. \"Olhe longe, solte a embreagem devagar e respire\", disse. Rui respirou, soltou tudo de uma vez e foi parar no canteiro."
+     },
+     "enunciado": "O texto é predominantemente",
+     "alternativas": [
+      "narrativo.",
+      "injuntivo.",
+      "expositivo.",
+      "descritivo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Desceu, apontou, disse, soltou, foi parar. As ordens estão dentro da história.",
+      "Olhe, solte e respire aparecem na fala do instrutor, dirigida a Rui. O texto veio contar a cena.",
+      "A embreagem é citada, e não explicada.",
+      "Ninguém diz como é a moto, o lugar ou o instrutor."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Sobre os tipos textuais, é correto afirmar que",
+     "alternativas": [
+      "cada texto traz um único tipo, do começo ao fim.",
+      "um trecho descritivo torna descritivo o texto inteiro.",
+      "o tipo do texto é o que ocupa o maior número de linhas.",
+      "um texto pode reunir vários tipos, e um deles comanda."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A mistura é comum. O conto que descreve um lugar continua conto.",
+      "O trecho trabalha para o texto. Ele não muda o conjunto.",
+      "Conta a finalidade, e não o tamanho.",
+      "É o que se chama de tipo predominante."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finalidade",
+   "titulo": "O que o autor quer de mim?",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "No mural do prédio",
+     "trecho": "A campanha do agasalho vai até sexta. Entregue roupas limpas na portaria, das oito às cinco. Cobertor também serve. A quem já trouxe, o nosso obrigado."
+    },
+    "caso": "A questão pede a finalidade do texto do mural.",
+    "enunciado": "Para que ele foi escrito, acima de tudo?",
+    "alternativas": [
+     "Para agradecer as roupas doadas.",
+     "Para pedir roupas aos moradores.",
+     "Para oferecer roupas aos moradores."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O obrigado vem no fim, em uma frase. As outras três cuidam do que ainda falta chegar.",
+     "\"Entregue roupas limpas\" é o pedido. Prazo, lugar e horário ajudam o morador a atender.",
+     "A roupa vai do morador para a portaria, e não o contrário."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Finalidade é o que o autor espera de você depois da leitura: que saiba, que concorde, que faça ou que se divirta.",
+     "Informar, convencer, orientar ou pedir e divertir são os nomes que a prova usa. Um texto pode fazer mais de um, e a questão quer o principal.",
+     "A errada traz uma finalidade bonita que o texto não tem, como conscientizar, ou só um pedaço do que ele faz."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunte o que o autor espera de você quando terminar de ler. Que eu saiba, informar. Que eu concorde, convencer. Que eu faça, orientar ou pedir. Que eu sorria, divertir.",
+     "pergunta": "O que o autor espera de mim quando eu terminar de ler?",
+     "saidas": [
+      {
+       "quando": "Que eu saiba",
+       "entao": "Informar",
+       "exemplo": "A biblioteca abrirá aos sábados.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Que eu concorde",
+       "entao": "Convencer",
+       "exemplo": "A biblioteca merece abrir aos sábados.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Que eu faça",
+       "entao": "Orientar ou pedir",
+       "exemplo": "Para pegar um livro, leve um documento.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Que eu sorria",
+       "entao": "Divertir",
+       "exemplo": "Devolvi o livro. A traça já tinha lido.",
+       "tom": "ok"
+      }
+     ]
+    },
+    "troca": {
+     "de": "Entregue roupas limpas na portaria",
+     "para": "levar o morador a refletir sobre a pobreza",
+     "aviso": "A finalidade inventada soa nobre, mas nenhuma frase do texto sustenta. Fique com o que ele pede."
+    },
+    "macete": {
+     "frase": "Saiba, concorde, faça, sorria."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "A biblioteca do bairro vai abrir aos sábados a partir de março, das nove às treze horas. O prazo de empréstimo continua o mesmo, de quinze dias."
+     },
+     "enunciado": "A finalidade principal do texto é",
+     "alternativas": [
+      "convencer o morador a usar a biblioteca.",
+      "ensinar o morador a usar a biblioteca.",
+      "informar o morador sobre a biblioteca.",
+      "consultar o morador sobre a biblioteca."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O texto não dá vantagem nem faz convite. Ele só passa os dados.",
+      "O empréstimo é citado, mas nenhum passo é explicado.",
+      "Dia, mês, horário e prazo. Ele quer que o leitor saiba.",
+      "Nada é perguntado. A abertura aos sábados já está decidida."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Meu despertador e eu temos um acordo: ele me chama às seis, e eu finjo que não é comigo. Às sete, ele desiste. Às oito, quem levanta correndo sou eu."
+     },
+     "enunciado": "A finalidade principal do texto é",
+     "alternativas": [
+      "orientar o leitor sobre a hora de acordar.",
+      "convencer o leitor a mudar a hora de acordar.",
+      "informar o leitor sobre a hora de acordar.",
+      "divertir o leitor com a hora de acordar."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Não há conselho nenhum. Quem fala conta a própria trapalhada.",
+      "O texto não pede mudança a ninguém e não dá motivo para ela.",
+      "Seis, sete e oito são partes da piada, e não um dado que o leitor precise saber.",
+      "Acordo com despertador e aparelho que desiste são brincadeira. A graça é o objetivo."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Uma vez por semana, o carro pode ficar na garagem. Você economiza, anda um pouco mais e ajuda a rua a ficar mais calma. Que tal começar nesta sexta?"
+     },
+     "enunciado": "A finalidade principal do texto é convencer o leitor a",
+     "alternativas": [
+      "usar o carro em menos dias.",
+      "dirigir com mais calma na rua.",
+      "estacionar mais longe do destino.",
+      "dividir as despesas do carro."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O carro na garagem uma vez por semana é a proposta. As três vantagens e o convite empurram para ela.",
+      "A calma da rua é uma vantagem de deixar o carro parado. O texto não fala do jeito de dirigir.",
+      "Andar um pouco mais é resultado de sair sem o carro, e não de parar longe.",
+      "A economia vem de não usar o carro naquele dia. Ninguém divide conta no texto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jornal",
+   "titulo": "Notícia relata, artigo defende, crônica conversa",
+   "tente": {
+    "caso": "Um texto do jornal começa assim: \"A chuva de ontem alagou quatro ruas do centro e fechou duas escolas, segundo a Defesa Civil.\"",
+    "enunciado": "Que gênero tem essa cara?",
+    "alternativas": [
+     "Artigo de opinião",
+     "Notícia",
+     "Crônica"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Falta a opinião de quem assina.",
+     "O que houve, quando, onde e quem informou. É relato de um fato recente.",
+     "Falta o olhar pessoal de um autor sobre a cena."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O mesmo fato vira textos diferentes. A notícia relata, o artigo de opinião defende uma posição, a crônica parte do dia a dia para conversar com o leitor.",
+     "Na notícia, procure o quê, quem, quando e onde. No artigo, a opinião de quem assina. Na crônica, a cena comum tratada com humor, emoção ou reflexão.",
+     "A reportagem é parente da notícia e costuma ir mais fundo, com entrevistas e contexto. A fronteira entre as duas nem sempre é clara."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "A mesma chuva em três gêneros. Notícia: a chuva alagou quatro ruas ontem. Artigo de opinião: a cidade precisa limpar os bueiros antes da chuva. Crônica: choveu, e a rua virou o rio que meu avô prometia.",
+     "lados": [
+      {
+       "titulo": "Notícia",
+       "tom": "ok",
+       "itens": [
+        "Relata um fato recente.",
+        "A chuva alagou quatro ruas ontem."
+       ]
+      },
+      {
+       "titulo": "Artigo de opinião",
+       "tom": "quase",
+       "itens": [
+        "Defende a posição de quem assina.",
+        "A cidade precisa limpar os bueiros antes da chuva."
+       ]
+      },
+      {
+       "titulo": "Crônica",
+       "tom": "",
+       "itens": [
+        "Olhar pessoal sobre o dia a dia.",
+        "Choveu, e a rua virou o rio que meu avô prometia."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Dois textos dão opinião no jornal. O artigo de opinião traz a posição de quem assina. O editorial traz a posição do próprio jornal.",
+      "marcar": [
+       "a posição de quem assina",
+       "a posição do próprio jornal"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a posição do próprio jornal",
+     "para": "a posição de um leitor convidado",
+     "aviso": "A banca troca o dono da opinião. No editorial, quem fala é o jornal."
+    },
+    "macete": {
+     "frase": "Notícia relata, artigo debate, crônica bate papo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Ontem, às seis da tarde, meu vizinho regou a calçada outra vez. Não há planta ali, só cimento. Perguntei o motivo. \"É para a rua descansar\", ele disse. Entrei em casa cansado e com inveja do cimento."
+     },
+     "enunciado": "Pelas características, o texto é",
+     "alternativas": [
+      "uma notícia.",
+      "um artigo de opinião.",
+      "um editorial.",
+      "uma crônica."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Há dia e hora, mas o fato é miúdo e quem conta fala da própria inveja. A notícia relata sem entrar na cena.",
+      "Quem assina não defende posição nem dá motivos para o leitor concordar.",
+      "Editorial traz a posição do jornal. Aqui fala uma pessoa, sobre a própria rua.",
+      "Uma cena pequena do dia a dia, um narrador que participa dela e um fecho com humor."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Na semana passada, a rotatória da entrada do bairro deu lugar a um semáforo. Foi um erro. A rotatória obriga todos a reduzir, funciona sem energia e custa menos. O semáforo resolve a pressa de uma rua e cria fila nas outras três."
+     },
+     "enunciado": "Pelas características, o texto é próprio de",
+     "alternativas": [
+      "uma notícia.",
+      "um manual.",
+      "um artigo de opinião.",
+      "um verbete."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A troca é relatada na primeira frase. Dali em diante, o texto julga o que foi feito.",
+      "O texto não ensina ninguém a passar pela rotatória nem pelo semáforo.",
+      "\"Foi um erro\" é a posição. Reduzir, funcionar sem energia e custar menos são os motivos.",
+      "Rotatória não é definida. É defendida."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que traz um trecho próprio de notícia.",
+     "alternativas": [
+      "Um caminhão quebrou na ponte às sete horas de ontem e parou o trânsito.",
+      "Misture a farinha aos poucos, até a massa soltar da mão.",
+      "Quem inventou a segunda-feira não tinha despertador nem filho pequeno.",
+      "O clube erra ao fechar a quadra justamente nos fins de semana."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O que houve, onde, a que horas e quando, sem opinião.",
+      "Diz o que fazer. É trecho de receita.",
+      "É brincadeira com o dia a dia, com cara de crônica.",
+      "Erra é julgamento. É trecho de artigo de opinião."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O que este texto veio fazer?",
+  "ramos": [
+   {
+    "titulo": "Tipos (NADEI)",
+    "folhas": [
+     "**Narrativo**: conta o que houve",
+     "**Argumentativo**: defende uma ideia",
+     "**Descritivo**: mostra como é",
+     "**Expositivo**: explica sem tomar partido",
+     "**Injuntivo**: diz o que fazer"
+    ]
+   },
+   {
+    "titulo": "Tipo ou gênero",
+    "folhas": [
+     "**Tipo** é o jeito, e são poucos",
+     "**Gênero** é o texto pronto, e são muitos"
+    ]
+   },
+   {
+    "titulo": "Texto misturado",
+    "folhas": [
+     "Quem manda é o **motivo**, não o tamanho"
+    ]
+   },
+   {
+    "titulo": "Finalidade",
+    "folhas": [
+     "Informar: que eu **saiba**",
+     "Convencer: que eu **concorde**",
+     "Orientar ou pedir: que eu **faça**",
+     "Divertir: que eu **sorria**"
+    ]
+   },
+   {
+    "titulo": "No jornal",
+    "folhas": [
+     "**Notícia** relata o fato",
+     "**Artigo** defende, e alguém assina",
+     "**Editorial**: fala o jornal",
+     "**Crônica**: olhar pessoal do dia a dia"
+    ]
+   }
+  ]
+ }
+}

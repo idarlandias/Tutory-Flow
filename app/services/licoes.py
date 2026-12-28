@@ -12,6 +12,10 @@ Uma licao tem de 3 a 7 ideias. Cada ideia segue a mesma ordem:
              outras sao as que voltam nos dias seguintes.
 No fim, um mapa: completo na primeira vez, com buracos quando volta.
 
+Licao de Portugues (`materia: portugues`) segue a mesma ordem, mas nao tem lei:
+no lugar de `lei` vem `regra`, com o nome certo na tela (a regra, no texto,
+exemplos), e a troca da banca pode sair do texto que esta no desenho ou no caso.
+
 O texto da lei nao e digitado: `artigo` e `onde` apontam para app/leis, e o app
 busca o dispositivo inteiro. So lei que ainda nao esta em app/leis vem em
 `texto`, com `base`. Arquivo com defeito impede o app de subir; pacote do banco
@@ -39,6 +43,17 @@ LACUNA = re.compile(r"\*\*(.+?)\*\*")
 VEICULOS = ("carro", "moto", "bicicleta", "onibus", "caminhao", "viatura", "ambulancia", "bonde", "pedestre")
 LADOS = ("sul", "norte", "leste", "oeste")
 TONS = ("", "ok", "quase", "nao")
+MATERIAS = ("lei", "portugues")
+NOMES_DA_REGRA = ("A regra", "No texto", "Exemplos")
+# o que uma frase faz com o texto: (tom, carimbo na tela)
+JULGA = {
+    "dito": ("ok", "Está no texto"),
+    "conclui": ("ok", "Dá para concluir"),
+    "extrapola": ("nao", "Foi além do texto"),
+    "reduz": ("nao", "Pegou só um pedaço"),
+    "contradiz": ("nao", "Diz o contrário"),
+    "troca": ("nao", "Trocou a peça"),
+}
 
 
 class LicaoInvalida(ConteudoInvalido):
@@ -67,6 +82,11 @@ class TrechoDeLei:
     # (texto, destacado, nivel do dispositivo): juntar os textos de um
     # dispositivo devolve o dispositivo inteiro
     linhas: tuple[tuple[tuple[tuple[str, bool], ...], int], ...]
+    nome: str = "Na letra da lei"
+
+    @property
+    def rotulo(self) -> str:
+        return f"{self.nome}: {self.base}" if self.base else self.nome
 
     @property
     def texto(self) -> str:
@@ -111,6 +131,7 @@ class Licao:
     ramos: tuple[Ramo, ...]
     aviso: str = ""
     do_banco: bool = False
+    materia: str = "lei"
     _ideia: dict[str, Ideia] = field(default_factory=dict, compare=False, repr=False)
 
     @property
@@ -166,8 +187,10 @@ def _desenho(bruto, onde: str) -> dict | None:
         return None
     if not isinstance(bruto, dict):
         raise LicaoInvalida(f"{onde}: desenho deve ser um objeto")
-    tipo = _um_de(bruto.get("tipo"), ("cruzamento", "pista", "placas", "regua", "compara", "ordem", "numero"),
-                  f"{onde}.tipo")
+    tipo = _um_de(bruto.get("tipo"), ("cruzamento", "pista", "placas", "regua", "compara", "ordem", "numero",
+                                      "texto", "frase", "soma", "decisao"), f"{onde}.tipo")
+    if tipo == "texto":  # o proprio texto e a descricao
+        return _desenho_de_texto(bruto, onde)
     d: dict = {"tipo": tipo, "descricao": _texto(bruto.get("descricao"), f"{onde}.descricao", 300)}
     if tipo == "cruzamento":
         d["forma"] = _um_de(bruto.get("forma", "cruz"), ("cruz", "rotatoria", "rodovia", "lote"), f"{onde}.forma")
@@ -221,10 +244,73 @@ def _desenho(bruto, onde: str) -> dict | None:
              "veiculo": _um_de(i.get("veiculo", ""), ("",) + VEICULOS, f"{onde}.veiculo")}
             for i in _lista(bruto.get("itens"), f"{onde}.itens", 2, 6)
         ]
+    elif tipo == "frase":
+        d["blocos"] = [
+            {"texto": _texto(str(i.get("texto", "")), f"{onde}.texto", 44), "papel": " ".join(str(i.get("papel", "")).split())[:34],
+             "tom": _um_de(i.get("tom", ""), TONS + ("foco",), f"{onde}.tom")}
+            for i in _lista(bruto.get("blocos"), f"{onde}.blocos", 2, 8)
+        ]
+        d["liga"] = _liga(bruto.get("liga"), d["blocos"], f"{onde}.liga")
+    elif tipo == "soma":
+        d["parcelas"] = [_parcela(i, f"{onde}.parcelas") for i in _lista(bruto.get("parcelas"), f"{onde}.parcelas", 2, 3)]
+        d["total"] = _parcela(bruto.get("total"), f"{onde}.total")
+        d["tom"] = _um_de(bruto.get("tom", "ok"), TONS, f"{onde}.tom")
+    elif tipo == "decisao":
+        d["pergunta"] = _texto(bruto.get("pergunta"), f"{onde}.pergunta", 100)
+        d["saidas"] = [
+            {"quando": _texto(str(i.get("quando", "")), f"{onde}.quando", 26), "entao": _texto(i.get("entao"), f"{onde}.entao", 70),
+             "exemplo": " ".join(str(i.get("exemplo", "")).split())[:110], "tom": _um_de(i.get("tom", ""), TONS, f"{onde}.tom")}
+            for i in _lista(bruto.get("saidas"), f"{onde}.saidas", 2, 4)
+        ]
     else:
         d["valor"] = _texto(str(bruto.get("valor", "")), f"{onde}.valor", 12)
         d["nome"] = _texto(bruto.get("nome"), f"{onde}.nome", 80)
     return d
+
+
+def _parcela(bruto, onde: str) -> dict:
+    if not isinstance(bruto, dict):
+        raise LicaoInvalida(f"{onde}: esperava valor e nome")
+    return {"valor": _texto(str(bruto.get("valor", "")), f"{onde}.valor", 12), "nome": _texto(bruto.get("nome"), f"{onde}.nome", 70)}
+
+
+def _liga(bruto, blocos: list[dict], onde: str) -> dict | None:
+    """Quem manda em quem na frase: do bloco `de` para o bloco `para` (1 = primeiro)."""
+    if bruto is None:
+        return None
+    de, para = bruto.get("de"), bruto.get("para")
+    if not all(isinstance(x, int) and 1 <= x <= len(blocos) for x in (de, para)) or de == para:
+        raise LicaoInvalida(f"{onde}: de e para sao numeros de blocos diferentes, a partir de 1")
+    return {"de": blocos[de - 1]["texto"], "para": blocos[para - 1]["texto"], "nome": _texto(bruto.get("nome"), f"{onde}.nome", 40)}
+
+
+def _desenho_de_texto(bruto, onde: str) -> dict:
+    """Um texto curto com os trechos que decidem marcados e numerados e, se
+    houver, frases carimbadas: o que esta no texto, o que da para concluir e o
+    que foi alem, reduziu, contradisse ou trocou."""
+    trecho = _texto(bruto.get("trecho"), f"{onde}.trecho", 800)
+    marcas = _lista(bruto.get("marcas") or [], f"{onde}.marcas", 0, 4)
+    tons, palavras = {}, []
+    for m in marcas:
+        palavra = _texto(m.get("palavra"), f"{onde}.palavra", 200)
+        palavras.append(palavra)
+        tons[palavra] = _um_de(m.get("tom", ""), TONS, f"{onde}.tom")
+    partes = [
+        {"texto": texto, "marca": palavras.index(texto) + 1 if forte else 0, "tom": tons.get(texto, "") if forte else ""}
+        for texto, forte in _destacar(trecho, palavras, onde, "nao esta no trecho")
+    ]
+    julga = []
+    for i in _lista(bruto.get("julga") or [], f"{onde}.julga", 0, 5):
+        como = _um_de(i.get("como"), tuple(JULGA), f"{onde}.como")
+        marca = i.get("marca", 0)
+        if not isinstance(marca, int) or not 0 <= marca <= len(palavras):
+            raise LicaoInvalida(f"{onde}: marca {marca!r} nao existe no trecho")
+        julga.append({"como": como, "tom": JULGA[como][0], "carimbo": JULGA[como][1], "marca": marca,
+                      "frase": _texto(i.get("frase"), f"{onde}.frase", 150), "nota": " ".join(str(i.get("nota", "")).split())[:140]})
+    titulo = " ".join(str(bruto.get("titulo", "")).split())[:50]
+    fala = [f"{titulo}." if titulo else "", trecho] + [f"{j['carimbo']}: {j['frase']} {j['nota']}" for j in julga]
+    return {"tipo": "texto", "titulo": titulo, "trecho": trecho, "partes": partes, "julga": julga,
+            "descricao": " ".join(x for x in fala if x).strip()}
 
 
 def _pergunta(bruto, onde: str, com_desenho: bool = False) -> Pergunta:
@@ -248,14 +334,14 @@ def _pergunta(bruto, onde: str, com_desenho: bool = False) -> Pergunta:
     )
 
 
-def _destacar(texto: str, marcar: list[str], onde: str) -> tuple[tuple[str, bool], ...]:
+def _destacar(texto: str, marcar: list[str], onde: str, falta: str = "nao esta no texto da lei") -> tuple[tuple[str, bool], ...]:
     """Parte o texto nas palavras a destacar. Palavra que nao esta no texto,
     letra por letra, e erro: seria destacar o que a lei nao diz."""
     cortes: list[tuple[int, int]] = []
     for palavra in marcar:
         i = texto.find(palavra)
         if i < 0:
-            raise LicaoInvalida(f"{onde}: {palavra!r} nao esta no texto da lei")
+            raise LicaoInvalida(f"{onde}: {palavra!r} {falta}")
         cortes.append((i, i + len(palavra)))
     cortes.sort()
     saida, fim = [], 0
@@ -314,13 +400,29 @@ def _lei(bruto, onde: str) -> TrechoDeLei:
     return TrechoDeLei(base, tuple(linhas))
 
 
-def _troca(bruto, lei: tuple[TrechoDeLei, ...], onde: str) -> dict | None:
+def _regra(bruto, onde: str) -> TrechoDeLei:
+    """O lugar da lei numa licao de Portugues: a regra, com exemplos nossos."""
+    if not isinstance(bruto, dict):
+        raise LicaoInvalida(f"{onde}: esperava nome, texto e marcar")
+    texto = _texto(bruto.get("texto"), f"{onde}.texto", 900)
+    marcar = [str(m) for m in bruto.get("marcar") or []]
+    return TrechoDeLei(" ".join(str(bruto.get("base", "")).split())[:120], ((_destacar(texto, marcar, onde, "nao esta no texto da regra"), 0),),
+                       _um_de(bruto.get("nome", NOMES_DA_REGRA[0]), NOMES_DA_REGRA, f"{onde}.nome"))
+
+
+def _escrito(desenho: dict | None) -> str:
+    """As palavras que o aluno ve no desenho de texto ou de frase."""
+    if not desenho:
+        return ""
+    return desenho.get("trecho", "") or " ".join(b["texto"] for b in desenho.get("blocos", ()))
+
+
+def _troca(bruto, visto: str, onde: str, falta: str) -> dict | None:
     if bruto is None:
         return None
     de = _texto(bruto.get("de"), f"{onde}.de", 90)
-    junto = " ".join(t.texto for t in lei).lower()
-    if de.lower() not in junto:
-        raise LicaoInvalida(f"{onde}.de: {de!r} nao esta no texto da lei mostrado")
+    if de.lower() not in visto.lower():
+        raise LicaoInvalida(f"{onde}.de: {de!r} {falta}")
     return {"de": de, "para": _texto(bruto.get("para"), f"{onde}.para", 90),
             "aviso": _texto(bruto.get("aviso"), f"{onde}.aviso", 260)}
 
@@ -335,14 +437,27 @@ def _macete(bruto, onde: str) -> dict | None:
     return {"frase": _texto(bruto.get("frase"), f"{onde}.frase", 160), "letras": letras}
 
 
-def _ideia(bruto, onde: str) -> Ideia:
+def _ideia(bruto, onde: str, materia: str = "lei") -> Ideia:
     ident = str(bruto.get("id") or "")
     if not CHAVE_VALIDA.match(ident):
         raise LicaoInvalida(f"{onde}: id invalido ({ident!r})")
     onde = f"{onde} ({ident})"
     tente = bruto.get("tente") or {}
     entenda = bruto.get("entenda") or {}
-    lei = tuple(_lei(x, f"{onde}.lei[{i}]") for i, x in enumerate(_lista(entenda.get("lei"), f"{onde}.lei", 1, 3)))
+    desenho = _desenho(entenda.get("desenho"), f"{onde}.entenda.desenho")
+    pergunta = _pergunta(tente, f"{onde}.tente", com_desenho=True)
+    caso = _texto(tente.get("caso"), f"{onde}.tente.caso", 420)
+    if materia == "portugues":
+        if entenda.get("lei"):
+            raise LicaoInvalida(f"{onde}: licao de portugues nao tem lei; use regra")
+        lei = tuple(_regra(x, f"{onde}.regra[{i}]") for i, x in enumerate(_lista(entenda.get("regra") or [], f"{onde}.regra", 0, 3)))
+        if not lei and not desenho:
+            raise LicaoInvalida(f"{onde}: precisa de regra ou de desenho")
+        visto = " ".join([*(t.texto for t in lei), _escrito(desenho), _escrito(pergunta.desenho), caso])
+        falta = "nao esta na regra, no desenho nem no caso"
+    else:
+        lei = tuple(_lei(x, f"{onde}.lei[{i}]") for i, x in enumerate(_lista(entenda.get("lei"), f"{onde}.lei", 1, 3)))
+        visto, falta = " ".join(t.texto for t in lei), "nao esta no texto da lei mostrado"
     perguntas = tuple(
         _pergunta(p, f"{onde}.perguntas[{i}]", com_desenho=True)
         for i, p in enumerate(_lista(bruto.get("perguntas"), f"{onde}.perguntas", 2, 6))
@@ -352,12 +467,12 @@ def _ideia(bruto, onde: str) -> Ideia:
     return Ideia(
         ident=ident,
         titulo=_texto(bruto.get("titulo"), f"{onde}.titulo", 70),
-        tente=_pergunta(tente, f"{onde}.tente", com_desenho=True),
-        caso=_texto(tente.get("caso"), f"{onde}.tente.caso", 420),
+        tente=pergunta,
+        caso=caso,
         claro=tuple(_texto(c, f"{onde}.claro", LIMITE_CLARO) for c in _lista(entenda.get("claro"), f"{onde}.claro", 1, 3)),
-        desenho=_desenho(entenda.get("desenho"), f"{onde}.entenda.desenho"),
+        desenho=desenho,
         lei=lei,
-        troca=_troca(entenda.get("troca"), lei, f"{onde}.troca"),
+        troca=_troca(entenda.get("troca"), visto, f"{onde}.troca", falta),
         macete=_macete(entenda.get("macete"), f"{onde}.macete"),
         perguntas=perguntas,
     )
@@ -384,7 +499,8 @@ def montar(dados: dict, nome: str, do_banco: bool = False) -> Licao:
     chave = str(dados.get("chave", ""))
     if not CHAVE_VALIDA.match(chave) or len(chave) > 60:
         raise LicaoInvalida(f"{nome}: chave invalida ({chave!r})")
-    ideias = tuple(_ideia(x, f"{nome}: ideias[{i}]") for i, x in enumerate(_lista(dados.get("ideias"), f"{nome}: ideias", *IDEIAS)))
+    materia = _um_de(dados.get("materia", "lei"), MATERIAS, f"{nome}: materia")
+    ideias = tuple(_ideia(x, f"{nome}: ideias[{i}]", materia) for i, x in enumerate(_lista(dados.get("ideias"), f"{nome}: ideias", *IDEIAS)))
     if len({i.ident for i in ideias}) != len(ideias):
         raise LicaoInvalida(f"{nome}: id de ideia repetido")
     mapa = dados.get("mapa") or {}
@@ -428,6 +544,7 @@ def montar(dados: dict, nome: str, do_banco: bool = False) -> Licao:
         ramos=ramos,
         aviso=" ".join(str(dados.get("aviso", "")).split()),
         do_banco=do_banco,
+        materia=materia,
         _ideia={i.ident: i for i in ideias},
     )
 
