@@ -33,24 +33,10 @@
 </section>
 
 <div class="centro tela">
-  <div id="agora" class="sobe"
-       hx-get="/fragmentos/agora?dia={{ dia }}"
-       hx-trigger="metaConcluida from:body"
-       hx-swap="innerHTML">
-    {% include "partials/agora.html" %}
-  </div>
-
-  {# No celular esta faixa repetia o anel (Hoje), o cabecalho do grafico da
-     semana (Semana) e a sequencia, que esta no cartao do anel. #}
-  <div id="resumo-dia" class="so-largo"
-       hx-get="/fragmentos/resumo-dia?dia={{ dia }}"
-       hx-trigger="metaConcluida from:body"
-       hx-swap="innerHTML">
-    {% include "partials/kpis.html" %}
-  </div>
-
+  {# Antes do botao principal: quem acabou de criar o plano ve a
+     confirmacao sem rolar a tela. #}
   {% if criado %}
-  <div class="aviso-certo">
+  <div class="aviso-certo sobe" style="margin-bottom: 62px">
     <p><b>Plano criado: {{ plano.nome|pt }}.</b> {{ criado.metas }} metas geradas
       {%- if criado.inicio and criado.fim %} de {{ criado.inicio.strftime('%d/%m/%Y') }} a {{ criado.fim.strftime('%d/%m/%Y') }}{% endif %}.</p>
     {% if criado.sobra %}<p class="quase">{{ criado.sobra }} blocos não couberam no prazo: reduza o escopo ou aumente as horas.</p>{% endif %}
@@ -61,6 +47,23 @@
     <a href="/agenda" class="b3">Ver a semana</a>
   </div>
   {% endif %}
+  <div id="agora" class="sobe"
+       hx-get="/fragmentos/agora?dia={{ dia }}"
+       hx-trigger="metaConcluida from:body"
+       hx-swap="innerHTML">
+    {% include "partials/agora.html" %}
+  </div>
+
+
+  {# No celular esta faixa repetia o anel (Hoje), o cabecalho do grafico da
+     semana (Semana) e a sequencia, que esta no cartao do anel. #}
+  <div id="resumo-dia" class="so-largo"
+       hx-get="/fragmentos/resumo-dia?dia={{ dia }}"
+       hx-trigger="metaConcluida from:body"
+       hx-swap="innerHTML">
+    {% include "partials/kpis.html" %}
+  </div>
+
 
   {% if plano.edital.data_prova is none %}
   <p class="bloco fraco">Este edital ainda não tem data de prova: o plano foi montado num horizonte de 180 dias.

@@ -63,7 +63,7 @@
 
 /* -------------------------------------------------------------- Hoje */
 .so-largo { display: none; margin-top: 14px; }
-.kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .agora-grade { display: grid; gap: 12px; }
 .agora-col { display: grid; gap: 12px; align-content: start; }
 .agora-col .bloco { margin-top: 0; }
@@ -236,8 +236,9 @@ html[data-tema="claro"] .caminho { background-image: url("/static/estrada-dia.sv
 .caderno .sema { height: 190px; width: auto; }
 .bloco.resto { padding-top: 10px; padding-bottom: 10px; }
 .bloco.resto h2 { font-size: 21px; }
-.formulario { display: grid; gap: 14px; padding: 6px 0 10px; }
-.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 14px; }
+.formulario { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; padding: 6px 0 10px; }
+.tres { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.tres > .kpi { padding: 12px 10px 12px 12px; }
 .perdas .selo2 { margin-top: 6px; }
 .perdas small { font-size: 14px; font-weight: 700; }
 .motivo { margin-top: 0; }
@@ -259,8 +260,8 @@ html[data-tema="claro"] .caminho { background-image: url("/static/estrada-dia.sv
 @media (min-width: 640px) {
   .so-largo { display: block; }
   .semana { grid-template-columns: 1fr 1fr; }
-  .formulario { grid-template-columns: 1fr 1fr; }
-  .formulario > .cx:first-child, .formulario > .cx:nth-child(n + 4), .formulario > .fraco, .formulario > .b1 { grid-column: 1 / -1; }
+  .de-erro { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .de-erro > .cx:first-child, .de-erro > .cx:nth-child(n + 4), .de-erro > .fraco, .de-erro > .b1 { grid-column: span 2; }
 }
 @media (min-width: 960px) {
   .heroi.baixo { height: 400px; }

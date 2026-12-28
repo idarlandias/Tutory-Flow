@@ -1,190 +1,160 @@
-{% extends "base.html" %}
+{% extends "visual_base.html" %}
 {% block titulo %}Desempenho · Tutory-Flow{% endblock %}
-{% block largura %}max-w-7xl 2xl:max-w-[1760px]{% endblock %}
-{% block largura_header %}max-w-7xl 2xl:max-w-[1760px]{% endblock %}
+{% from "partials/quiz.html" import ico, figura, semaforo %}
+{% from "partials/telas.html" import barra %}
+{% block cabeca %}
+  <link rel="stylesheet" href="{{ estatico('telas.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-dia.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-numeros.css') }}">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.5.0/chart.umd.min.js" defer></script>
+{% endblock %}
+{% block largura %} tela{% endblock %}
+{# o farol: abaixo do minimo do edital e vermelho; 80% e a regua do "dominado" #}
+{% set minimo = resumo.nota_minima / resumo.total_pontos if resumo.total_pontos else 0.5 %}
+{% set luz = 'a' if resumo.taxa_geral is none else ('r' if resumo.taxa_geral < minimo else ('a' if resumo.taxa_geral < 0.8 else 'g')) %}
+{% block topo_classe %}sobre {{ 'no-amarelo' if luz == 'a' else 'no-placar' }}{% endblock %}
 
-{% block conteudo %}
-<h1 class="mb-4 text-xl font-semibold">Desempenho</h1>
-
-<div class="mb-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
-  {% for rotulo, valor, extra in [
-      ('Horas estudadas', resumo.horas ~ 'h', resumo.concluidas ~ ' metas'),
-      ('Taxa de acerto', resumo.taxa_geral | pct, resumo.acertos ~ '/' ~ resumo.questoes ~ ' questoes'),
-      ('Projecao na prova',
-       (resumo.projecao_pontos ~ ' pts') if resumo.questoes else 'sem base',
-       ('+/- ' ~ resumo.projecao_margem ~ ' pts · minimo ' ~ resumo.nota_minima ~ '/' ~ resumo.total_pontos) if resumo.questoes else ('precisa de ' ~ resumo.minimo_questoes ~ ' questoes por disciplina')),
-      ('Pendencias', resumo.pendentes, resumo.atrasadas ~ ' atrasadas')] %}
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-    <p class="text-xs uppercase tracking-wide text-slate-500">{{ rotulo|pt }}</p>
-    <p class="mt-1 text-2xl font-semibold">{{ valor }}</p>
-    <p class="text-xs text-slate-500">{{ extra }}</p>
-  </div>
-  {% endfor %}
-</div>
-
-{# Simulados completos feitos no app. Tem quadro proprio porque a nota segue
-   a regra de cada prova (pontos e minimo por materia), nao a do plano. #}
-<section class="mb-6 rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-  <div class="mb-3 flex items-center justify-between gap-3">
-    <h2 class="text-sm font-semibold uppercase tracking-wide text-slate-400">Simulados completos</h2>
-    <a href="/simulado" class="inline-flex min-h-10 items-center text-sm font-semibold text-sky-400 hover:underline">Fazer simulado</a>
-  </div>
-  {% if simulados %}
-  <ul class="space-y-3">
-    {% for s in simulados %}
-    <li class="rounded-lg border border-slate-800 p-3">
-      <div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-        <a href="/simulado/prova/{{ s.id }}" class="min-w-0 font-semibold hover:underline">{{ s.nome }}</a>
-        <span class="text-sm font-bold {{ 'text-emerald-400' if s.aprovado else 'text-amber-400' }}">
-          {{ 'passou' if s.aprovado else 'não passou' }}
-        </span>
+{% block palco %}
+<section class="placar caderno painel {{ {'r': '', 'a': 'amar', 'g': 'verde'}[luz] }}">
+  <div class="centro tela">
+    <div class="linha-nota">
+      <div>
+        <h1>Desempenho</h1>
+        {% if resumo.questoes %}
+        <p class="nota">{{ resumo.taxa_geral | pct }}</p>
+        <p class="frase">de acerto: {{ resumo.acertos }} de {{ resumo.questoes }} questões</p>
+        {% else %}
+        <p class="frase">Sem base ainda: registre {{ resumo.minimo_questoes }} questões por disciplina.</p>
+        {% endif %}
       </div>
-      <p class="mt-0.5 text-sm text-slate-300">
-        <span class="font-bold">{{ '%g' | format(s.pontos) | replace('.', ',') }}</span> de {{ '%g' | format(s.total_de_pontos) }} pontos
-        (mínimo {{ '%g' | format(s.minimo_total) }})
-        &middot; {{ s.acertos }} de {{ s.total }} acertos{% if s.em_branco %}, {{ s.em_branco }} em branco{% endif %}
-      </p>
-      <p class="text-xs text-slate-400">
-        {{ s.entregue_em[8:10] }}/{{ s.entregue_em[5:7] }}/{{ s.entregue_em[:4] }} &middot; {{ s.minutos_usados | hm }} de prova
-        {% if s.automatica %}&middot; entregue pelo relógio{% endif %}
-      </p>
-      <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">
-        {% for m in s.materias %}
-        <li class="{{ 'text-slate-300' if m.passou else 'font-semibold text-amber-400' }}">
-          {{ m.materia }}: {{ m.acertos }}/{{ m.questoes }}{% if not m.passou %} (mínimo {{ m.minimo }}){% endif %}
-        </li>
+      {{ semaforo(luz) }}
+    </div>
+  </div>
+</section>
+
+<div class="centro tela">
+  <div class="tres">
+    <div class="kpi"><p class="kpi-n">{{ resumo.horas | num }}h</p><p class="fraco">estudadas em {{ resumo.concluidas }} metas</p></div>
+    <div class="kpi"><p class="kpi-n">{{ resumo.projecao_pontos | num if resumo.questoes else 'sem base' }}</p>
+      <p class="fraco">{% if resumo.questoes %}pontos projetados{% else %}para projetar a nota{% endif %}</p></div>
+    <div class="kpi"><p class="kpi-n {{ 'nao' if resumo.atrasadas }}">{{ resumo.pendentes }}</p><p class="fraco">metas a fazer, {{ resumo.atrasadas }} em atraso</p></div>
+  </div>
+  {% if resumo.questoes %}<p class="fraco sob">A projeção é de {{ resumo.projecao_pontos | num }} pontos, {{ resumo.projecao_margem | num }} para mais ou para menos. O mínimo é {{ resumo.nota_minima }} de {{ resumo.total_pontos }}.</p>{% endif %}
+
+  {# ---------- por disciplina ---------- #}
+  <section class="secao">
+    <h2>Por disciplina</h2>
+    <p class="fraco sob">O traço marca {{ (minimo * 100) | round | int }}%, a nota mínima do edital. Toque para ver peso, cobertura e projeção.</p>
+    <div class="fichas">
+      {% for d in disciplinas %}
+      <details class="ficha-materia">
+        <summary>
+          {{ figura('icone-' ~ tema_da_disciplina(d.nome).chave, '', 112) }}
+          <span class="cresce"><b>{{ d.nome|semordem|pt }}</b>
+            <span class="trilho com-traco {{ 'nao' if d.taxa is not none and d.taxa < minimo else 'ok' }}"><i style="width: {{ ((d.taxa or 0) * 100) | round(1) }}%"></i><em style="left: {{ (minimo * 100) | round(1) }}%"></em></span></span>
+          <span class="qt {{ 'fraco' if d.taxa is none else ('nao' if d.taxa < minimo else 'ok') }}">{{ d.taxa | pct if d.taxa is not none else 'sem' }}{% if d.taxa is none %}<span class="so-voz"> questões ainda</span>{% endif %}</span>
+        </summary>
+        <ul class="linhas">
+          <li><span>Acertos</span><b>{{ d.acertos }} de {{ d.questoes }}</b></li>
+          <li><span>Peso na prova</span><b>{{ d.peso | num }}</b></li>
+          <li><span>Cobertura do edital</span><b class="direita">{{ d.assuntos_feitos }} de {{ d.assuntos_total }} assuntos</b></li>
+          <li><span>Pontos projetados</span><b class="direita">
+            {%- if d.projecao_confiavel %}{{ d.pontos_projetados | num }} de {{ d.pontos | num }}, {{ d.margem | num }} para mais ou para menos
+            {%- elif d.questoes %}sem base, faltam {{ d.questoes_faltando }} questões
+            {%- else %}nenhuma questão ainda{% endif -%}
+          </b></li>
+        </ul>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
+
+  <div class="pares secao">
+    <section class="bloco">
+      <h2>Assuntos mais fracos</h2>
+      <ul class="perdas">
+        {% for a in piores %}
+        <li><span class="qt quase">{{ a.taxa | pct }}</span>
+          <span class="cresce"><b>{{ a.assunto|pt }}</b><span class="fraco">{{ a.disciplina|semordem|pt }}, {{ a.acertos }} de {{ a.questoes }}</span></span></li>
+        {% else %}
+        <li class="fraco">Nenhuma questão registrada ainda.</li>
         {% endfor %}
       </ul>
-    </li>
-    {% endfor %}
-  </ul>
-  {% else %}
-  <p class="text-sm text-slate-400">Nenhum simulado completo entregue ainda.</p>
-  {% endif %}
-</section>
+    </section>
 
-<div class="mb-6 grid gap-4 lg:grid-cols-2">
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-    <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Minutos por dia (30d)</h2>
-    <div class="h-48"><canvas id="graficoSerie"></canvas></div>
+    {# Simulados completos feitos no app. Tem quadro proprio porque a nota segue
+       a regra de cada prova (pontos e minimo por materia), nao a do plano. #}
+    <section class="bloco">
+      <h2>Simulados completos</h2>
+      {% for s in simulados %}
+      <a href="/simulado/prova/{{ s.id }}" class="feito-sim">
+        <span class="de"><b>{{ s.nome }}</b> <span class="selo2 {{ 'ok' if s.aprovado else 'nao' }}">{{ 'passou' if s.aprovado else 'não passou' }}</span></span>
+        <span class="linha-sim"><b>{{ s.pontos | num }}</b> de {{ s.total_de_pontos | num }} pontos (mínimo {{ s.minimo_total | num }}), {{ s.acertos }} de {{ s.total }} acertos{% if s.em_branco %}, {{ s.em_branco }} em branco{% endif %}</span>
+        <span class="fraco linha-sim">{{ s.entregue_em[8:10] }}/{{ s.entregue_em[5:7] }}/{{ s.entregue_em[:4] }}, {{ s.minutos_usados | hm }} de prova{% if s.automatica %}, entregue pelo relógio{% endif %}</span>
+        <span class="materias-sim">{% for m in s.materias %}<span class="{{ 'fraco' if m.passou else 'nao' }}">{{ m.materia }}: {{ m.acertos }}/{{ m.questoes }}{% if not m.passou %} (mínimo {{ m.minimo }}){% endif %}</span>{% endfor %}</span>
+      </a>
+      {% else %}
+      <p class="fraco">Nenhum simulado completo entregue ainda.</p>
+      {% endfor %}
+      <a href="/simulado" class="b2 solto">Fazer simulado</a>
+    </section>
   </div>
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-    <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Tempo por tipo</h2>
-    <div class="h-48"><canvas id="graficoTipos"></canvas></div>
-  </div>
-</div>
 
-{# grid-cols-1: sem ele a coluna unica do celular cresce ate caber a tabela
-   inteira e a tela vaza para o lado, em vez de a tabela rolar dentro do cartao #}
-<div class="grid grid-cols-1 gap-4 lg:grid-cols-3">
-<section class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-4 lg:col-span-2">
-  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Por disciplina</h2>
-  <div class="overflow-x-auto">
-    <table class="w-full text-sm">
-      <thead class="text-xs uppercase text-slate-500">
-        <tr class="text-left">
-          <th class="py-1">Disciplina</th>
-          <th class="py-1 text-center">Peso</th>
-          <th class="py-1 text-center">Acertos</th>
-          <th class="py-1 text-center">Taxa</th>
-          <th class="py-1">Cobertura do edital</th>
-          <th class="py-1 text-right">Pts proj.</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for d in disciplinas %}
-        <tr class="border-t border-slate-800">
-          <td class="py-2">
-            <span class="mr-2 inline-block h-2 w-2 rounded-full align-middle" style="background: {{ d.cor }}"></span>
-            {{ d.nome|pt }}
-          </td>
-          <td class="text-center text-slate-400">{{ d.peso }}</td>
-          <td class="text-center text-slate-400">{{ d.acertos }}/{{ d.questoes }}</td>
-          <td class="text-center {% if d.taxa and d.taxa < 0.6 %}text-amber-400{% elif d.taxa %}text-emerald-400{% endif %}">
-            {{ d.taxa | pct }}
-          </td>
-          <td class="py-2">
-            <div class="flex items-center gap-2">
-              <div class="h-1.5 w-28 overflow-hidden rounded-full bg-slate-800">
-                <div class="h-full rounded-full" style="width: {{ (d.cobertura * 100) | round }}%; background: {{ d.cor }}"></div>
-              </div>
-              <span class="text-xs text-slate-500">{{ d.assuntos_feitos }}/{{ d.assuntos_total }}</span>
-            </div>
-          </td>
-          <td class="text-right">
-            {% if d.projecao_confiavel %}
-            <span class="text-slate-300">{{ d.pontos_projetados }}</span><span class="text-slate-600">/{{ d.pontos }}</span>
-            <span class="block text-[10px] text-slate-500">+/- {{ d.margem }}</span>
-            {% elif d.questoes %}
-            <span class="text-slate-600" title="Faltam {{ d.questoes_faltando }} questões para a projeção ter base">
-              sem base
-            </span>
-            <span class="block text-[10px] text-slate-600">faltam {{ d.questoes_faltando }} q</span>
-            {% else %}
-            <span class="text-slate-600">—</span>
-            {% endif %}
-          </td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
-</section>
+  {# ESPACO RESERVADO: o bloco "que tipo de pegadinha te derruba", da tarefa do
+     quiz, entra aqui. #}
 
-<section class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Assuntos mais fracos</h2>
-  <ul class="space-y-1 text-sm">
-    {% for a in piores %}
-    {# duas linhas: com a disciplina ao lado do assunto (e sem poder encolher),
-       um nome comprido de disciplina empurrava a tela do celular para o lado #}
-    <li class="flex gap-2">
-      <span class="text-amber-400 w-12 shrink-0">{{ a.taxa | pct }}</span>
-      <span class="min-w-0 flex-1">
-        <span class="block truncate">{{ a.assunto|pt }}</span>
-        <span class="block truncate text-xs text-slate-500">{{ a.disciplina|pt }} · {{ a.acertos }}/{{ a.questoes }}</span>
-      </span>
-    </li>
-    {% else %}
-    <li class="text-slate-500">Nenhuma questão registrada ainda.</li>
-    {% endfor %}
-  </ul>
-</section>
+  <div class="pares secao">
+    <section class="bloco">
+      <h2>Minutos por dia</h2>
+      <p class="fraco">Últimos 30 dias</p>
+      <div class="grafico"><canvas id="graficoSerie" role="img" aria-label="Minutos estudados em cada um dos últimos 30 dias"></canvas></div>
+    </section>
+    <section class="bloco">
+      <h2>Tempo por tipo</h2>
+      <p class="fraco">Do que já foi estudado</p>
+      <div class="grafico"><canvas id="graficoTipos" role="img" aria-label="Divisão do tempo por tipo de estudo"></canvas></div>
+    </section>
+  </div>
 </div>
 
 <script>
-  const grid = { color: '#1e293b' };
-  const tick = { color: '#94a3b8', font: { size: 10 } };
-
-  fetch('/api/desempenho').then(r => r.json()).then(dados => {
-    new Chart(document.getElementById('graficoSerie'), {
-      type: 'bar',
-      data: {
-        labels: dados.serie.map(p => p.dia.slice(5)),
-        datasets: [{ data: dados.serie.map(p => p.minutos), backgroundColor: '#0ea5e9' }],
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: { legend: { display: false } },
-        scales: { x: { grid, ticks: tick }, y: { grid, ticks: tick } },
-      },
-    });
-
-    const tipos = dados.tipos || {};
-    new Chart(document.getElementById('graficoTipos'), {
-      type: 'doughnut',
-      data: {
-        labels: Object.keys(tipos),
-        datasets: [{
-          data: Object.values(tipos),
-          backgroundColor: ['#3b82f6', '#22c55e', '#f59e0b', '#a855f7'],
-        }],
-      },
-      options: {
-        responsive: true,
-        maintainAspectRatio: false,
-        plugins: { legend: { position: 'right', labels: { color: '#94a3b8', font: { size: 11 } } } },
-      },
+  document.addEventListener('DOMContentLoaded', function () {
+    if (typeof Chart === 'undefined') return;
+    // as cores vem das variaveis da pagina, entao os graficos seguem o tema
+    function cor(nome) { return getComputedStyle(document.body).getPropertyValue(nome).trim(); }
+    function pintar(serie, tipos) {
+      var eixo = { grid: { color: cor('--linha') }, ticks: { color: cor('--tinta2'), font: { size: 13 } } };
+      serie.data.datasets[0].backgroundColor = cor('--certo');
+      serie.options.scales = { x: eixo, y: eixo };
+      tipos.data.datasets[0].backgroundColor = ['--g-1', '--g-2', '--g-3', '--g-4'].map(cor);
+      tipos.data.datasets[0].borderColor = cor('--caixa2');
+      tipos.options.plugins.legend.labels.color = cor('--tinta');
+      serie.update('none');
+      tipos.update('none');
+    }
+    Chart.defaults.font.family = 'Overpass, system-ui, sans-serif';
+    fetch('/api/desempenho').then(r => r.json()).then(dados => {
+      const serie = new Chart(document.getElementById('graficoSerie'), {
+        type: 'bar',
+        data: {
+          labels: dados.serie.map(p => p.dia.slice(8) + '/' + p.dia.slice(5, 7)),
+          datasets: [{ data: dados.serie.map(p => p.minutos), borderRadius: 4 }],
+        },
+        options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } } },
+      });
+      const nomes = dados.tipos || {};
+      const rotulos = {{ ROTULO_TIPO | tojson }};
+      const tipos = new Chart(document.getElementById('graficoTipos'), {
+        type: 'doughnut',
+        data: { labels: Object.keys(nomes).map(t => rotulos[t] || t), datasets: [{ data: Object.values(nomes), borderWidth: 3 }] },
+        options: {
+          responsive: true, maintainAspectRatio: false,
+          plugins: { legend: { position: 'right', labels: { font: { size: 14 }, boxWidth: 14 } } },
+        },
+      });
+      pintar(serie, tipos);
+      new MutationObserver(() => pintar(serie, tipos))
+        .observe(document.documentElement, { attributes: true, attributeFilter: ['data-tema'] });
     });
   });
 </script>

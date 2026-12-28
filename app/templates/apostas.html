@@ -1,201 +1,123 @@
-{% extends "base.html" %}
-{% from "partials/selo_incidencia.html" import selo_incidencia %}
-{% block titulo %}Apostas{% endblock %}
+{% extends "visual_base.html" %}
+{% block titulo %}Apostas · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura %}
+{% from "partials/telas.html" import barra, incidencia %}
+{% block cabeca %}
+  <link rel="stylesheet" href="{{ estatico('telas.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-dia.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-numeros.css') }}">
+{% endblock %}
 
-{% block conteudo %}
-{% set confcor = {'alta': 'text-emerald-400', 'media': 'text-amber-400', 'baixa': 'text-slate-500'} %}
-{% set confbg = {'alta': 'bg-emerald-500/10 ring-emerald-500/25',
-                 'media': 'bg-amber-500/10 ring-amber-500/25',
-                 'baixa': 'bg-slate-700/20 ring-slate-600/30'} %}
+{% set CONFIANCA = {'alta': 'ok', 'media': 'quase', 'baixa': ''} %}
+{% macro aposta(a, n) %}
+<li>
+  <span class="posto">{{ n }}</span>
+  <div class="cresce"><b>{{ a.assunto.nome|pt }}</b>
+    <span class="fraco">{{ a.disciplina.nome|semordem|pt }}: {{ a.motivo|pt }}</span>
+    <span class="selos"><span class="selo2 {{ CONFIANCA[a.confianca] }}">confiança {{ a.confianca|pt }}</span>{{ incidencia(a.assunto) }}</span></div>
+  <span class="qt direita">{{ a.questoes | num }}<small>questões</small><small class="fraco">{{ a.pontos | num }} pts</small></span>
+</li>
+{% endmacro %}
 
-<div class="mb-5 flex flex-wrap items-end justify-between gap-3">
-  <div class="min-w-0">
-    <h1 class="text-xl font-bold tracking-tight">Apostas para {{ edital.data_prova.strftime('%d/%m/%Y') if edital.data_prova else 'a prova' }}</h1>
-    <p class="mt-1 text-sm text-slate-400">
-      O que a banca deve cobrar, projetado da contagem de provas anteriores.
-      {% if dias is not none and dias >= 0 %}<span class="text-slate-300">Faltam {{ dias }} dias.</span>{% endif %}
-    </p>
+{% block palco %}
+<section class="campo">
+  <div class="centro">
+    <h1>Apostas para {{ edital.data_prova.strftime('%d/%m/%Y') if edital.data_prova else 'a prova' }}</h1>
+    <p class="sub">O que a banca deve cobrar, projetado da contagem de provas anteriores.{% if dias is not none and dias >= 0 %} Faltam {{ dias }} dias.{% endif %}</p>
   </div>
-  <a href="/desempenho" class="shrink-0 text-xs text-sky-400 hover:underline">ver desempenho real &rarr;</a>
+</section>
+
+<div class="centro">
+  {# ---------- aviso de natureza: isto e previsao ---------- #}
+  <details class="conferir ritmo resto">
+    <summary><span>Isto é aposta, não gabarito. Use para a ordem de estudo, nunca para cortar assunto.</span>{{ ico('baixo') }}</summary>
+    <p>Sai de contar 412 questões de 13 provas reais da Consulpam, as 50 de trânsito lidas uma a uma.
+      A amostra de trânsito e penal tem <b>4 provas</b>; a das outras disciplinas, 13.
+      Com 4 provas, um assunto que apareceu uma vez só pode perfeitamente aparecer três vezes em Jaguaribe, ou nenhuma.</p>
+    <p>Todo assunto listado no Anexo III pode cair, e cada questão vale os mesmos 2,50.</p>
+  </details>
+
+  {# o plano da Trilha junta tres provas e nao traz a contagem: sem isto a
+     tela mostrava zeros, que leem como "nada cai" #}
+  {% if not apostas %}
+  <p class="bloco"><b>O plano ativo não tem a contagem das provas anteriores.</b> Ela foi feita para o edital da Consulpam, de Jaguaribe.
+    Aqui embaixo ficam o peso de cada disciplina e o jeito como a banca pergunta. Para ver as apostas, ative em <a href="/plano/novo">Planos</a> um plano desse edital.</p>
+  {% else %}
+  <div class="tres">
+    <div class="kpi"><p class="kpi-n">{{ cartao.apostas }}</p><p class="fraco">assuntos com 0,45 questão ou mais</p></div>
+    <div class="kpi"><p class="kpi-n">{{ (cartao.cobertura * 100) | round(0) | int }}%</p><p class="fraco">da prova: {{ cartao.questoes_cobertas | num }} das {{ cartao.total_questoes }} questões</p></div>
+    <div class="kpi"><p class="kpi-n ok">{{ cartao.pontos_alta | num }}</p><p class="fraco">pontos nos {{ cartao.apostas_alta }} de confiança alta</p></div>
+  </div>
+  <p class="{{ 'aviso-certo' if cartao.cobre_a_minima else 'conferir solto' }} minima"><b>
+    {%- if cartao.cobre_a_minima %}As apostas de confiança alta já passam da mínima de {{ cartao.nota_minima }} pontos.
+    {%- else %}Faltam {{ (cartao.nota_minima - cartao.pontos_alta) | num }} pontos para a mínima de {{ cartao.nota_minima }}.{% endif %}</b>
+    A conta supõe acertar só o que é aposta alta e errar todo o resto.</p>
+
+  {# ---------- ranking de apostas ---------- #}
+  <section class="secao">
+    <h2>O que eu apostaria, em ordem</h2>
+    <p class="fraco sob">Questões projetadas: a fatia medida do assunto na disciplina vezes as questões que o edital dá a ela.</p>
+    <ul class="perdas">{% for a in apostas[:10] %}{{ aposta(a, loop.index) }}{% endfor %}</ul>
+    {% if apostas | length > 10 %}
+    <details class="resto">
+      <summary>Ver as outras {{ apostas | length - 10 }} apostas {{ ico('baixo') }}</summary>
+      <ul class="perdas">{% for a in apostas[10:] %}{{ aposta(a, loop.index + 10) }}{% endfor %}</ul>
+    </details>
+    {% endif %}
+  </section>
+
+  {% endif %}
+
+  {# ---------- por disciplina ---------- #}
+  <section class="secao">
+    <h2>Onde estão os pontos</h2>
+    <div class="pares">
+      {% for linha in disciplinas %}
+      <article class="bloco">
+        <div class="alto-ficha">
+          {{ figura('icone-' ~ tema_da_disciplina(linha.disciplina.nome).chave, '', 104) }}
+          <div class="cresce"><h3>{{ linha.disciplina.nome|semordem|pt }}</h3><p class="fraco">{{ linha.disciplina.questoes }} questões, {{ linha.disciplina.pontos | num }} pontos</p></div>
+          <b class="qt">{{ (linha.fatia * 100) | round(0) | int }}%</b>
+        </div>
+        {{ barra(linha.fatia * 100) }}
+        {% if apostas %}<ol class="medidas miudas">
+          {% for a in linha.topo %}<li class="de"><span>{{ a.assunto.nome|pt }}</span><span class="num {{ CONFIANCA[a.confianca] }}">{{ a.questoes | num }}</span></li>{% endfor %}
+        </ol>{% endif %}
+      </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ---------- cauda longa ---------- #}
+  {% if restantes and apostas %}
+  <details class="bloco secao resto">
+    <summary><h2>Abaixo do corte: {{ restantes | length }} assuntos</h2>{{ ico('baixo') }}</summary>
+    <p class="fraco">Projeção menor que meia questão. <b>Não é "não cai"</b>: a amostra não tem tamanho para dizer. Continuam no plano. O número é em quantas provas da amostra o assunto apareceu.</p>
+    <ul class="medidas miudas">{% for a in restantes %}<li class="de"><span>{{ a.assunto.nome|pt }}</span><span class="num">{{ a.assunto.provas }}</span></li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+
+  {# ---------- padrao de forma ---------- #}
+  <section class="secao">
+    <h2>Como a banca pergunta em 2026</h2>
+    <article class="bloco leitura">
+      <h3>O comando</h3>
+      <p><b>"Assinale a alternativa CORRETA"</b> em 48% das questões. O "assinale a INCORRETA" caiu de 13 por prova em 2024 para 0 a 3 em 2025-26.
+        Ler rápido demais e responder o oposto ficou menos perigoso, mas continue conferindo o comando.</p>
+    </article>
+    <article class="bloco leitura">
+      <h3>O enunciado</h3>
+      <p>Cresceu 45% entre 2024 e 2026, de 555 para 800 caracteres. A banca contextualiza antes de perguntar, e passou a usar <b>caso concreto</b>:
+        zero em 2024, 3 a 4 por prova depois. "Carlos, 18 anos, nunca se matriculou em autoescola…"</p>
+    </article>
+    <article class="bloco leitura">
+      <h3>Português: metade é gramática presa ao texto</h3>
+      <p>Nas 3 provas de 2025-26 o desenho não variou: 10 questões de Português, cerca de 5 de interpretação e 5 no formato <em>"No trecho '…', o termo destacado…"</em>.
+        <b>A banca não pergunta regra em abstrato.</b> Ela recorta um pedaço do mesmo texto e manda você identificar dentro dele: função sintática, classe de palavra,
+        locução adverbial e conjuntiva, pronome relativo, verbo transitivo indireto, regência obrigatória, período composto, formação de palavras, figura de linguagem, sentido em contexto.</p>
+      <p class="sob">Na prática: decorar lista de regra não treina isso. Grifar termo em frase treina.</p>
+    </article>
+  </section>
+  <a href="/desempenho" class="b2 solto">Ver o desempenho real</a>
 </div>
-
-{# ---------- aviso de natureza: isto e previsao ---------- #}
-<div class="mb-5 rounded-lg border-l-4 border-amber-500 bg-slate-900/60 p-3 text-sm">
-  <p class="text-slate-300">
-    <strong class="text-amber-400">Isto é aposta, não gabarito.</strong>
-    Sai de contar 412 questões de 13 provas reais da Consulpam — as 50 de trânsito lidas uma a uma.
-    A amostra de trânsito e penal tem <strong>4 provas</strong>; a das outras disciplinas, 13.
-    Com 4 provas, um assunto que apareceu uma vez só pode perfeitamente aparecer três vezes em Jaguaribe, ou nenhuma.
-  </p>
-  <p class="mt-2 text-slate-400">
-    Use para decidir <em>ordem</em> de estudo, nunca para cortar assunto do edital.
-    Todo assunto listado no Anexo III pode cair, e cada questão vale os mesmos 2,50.
-  </p>
-</div>
-
-{# ---------- cartao de cobertura ---------- #}
-<div class="mb-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Apostas cheias</p>
-    <p class="mt-1 text-2xl font-bold tabular-nums">{{ cartao.apostas }}</p>
-    <p class="text-xs text-slate-500">assuntos com projeção &ge; 0,45 questão</p>
-  </div>
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Cobertura da prova</p>
-    <p class="mt-1 text-2xl font-bold tabular-nums">{{ (cartao.cobertura * 100) | round(0) | int }}%</p>
-    <p class="text-xs text-slate-500">{{ cartao.questoes_cobertas | round(1) }} das {{ cartao.total_questoes }} questões</p>
-  </div>
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Só nas de confiança alta</p>
-    <p class="mt-1 text-2xl font-bold tabular-nums text-emerald-400">{{ cartao.pontos_alta | round(1) }}</p>
-    <p class="text-xs text-slate-500">pontos projetados · {{ cartao.apostas_alta }} assuntos</p>
-  </div>
-  <div class="rounded-lg border p-3
-    {% if cartao.cobre_a_minima %}border-emerald-700 bg-emerald-900/20{% else %}border-amber-700 bg-amber-900/20{% endif %}">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Nota mínima ({{ cartao.nota_minima }} pts)</p>
-    <p class="mt-1 text-sm font-semibold {% if cartao.cobre_a_minima %}text-emerald-300{% else %}text-amber-300{% endif %}">
-      {% if cartao.cobre_a_minima %}
-        As apostas de confiança alta já passam da mínima
-      {% else %}
-        Faltam {{ (cartao.nota_minima - cartao.pontos_alta) | round(1) }} pts para a mínima
-      {% endif %}
-    </p>
-    <p class="mt-1 text-xs text-slate-500">acertando só o que é aposta alta, e errando todo o resto</p>
-  </div>
-</div>
-
-{# ---------- ranking de apostas ---------- #}
-<section class="mb-8">
-  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">
-    O que eu apostaria, em ordem
-  </h2>
-  <p class="mb-3 text-xs text-slate-500">
-    Questões projetadas = fatia medida do assunto na disciplina &times; questões que o edital da a ela.
-  </p>
-
-  <div class="overflow-x-auto rounded-lg border border-slate-800">
-    <table class="w-full min-w-[640px] text-sm">
-      <thead class="bg-slate-900/80 text-xs uppercase tracking-wide text-slate-500">
-        <tr>
-          <th class="px-3 py-2 text-left font-medium">assunto</th>
-          <th class="px-3 py-2 text-right font-medium">questões</th>
-          <th class="px-3 py-2 text-right font-medium">pontos</th>
-          <th class="px-3 py-2 text-left font-medium">por que</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for a in apostas %}
-        <tr class="border-t border-slate-800/80 {% if loop.index0 % 2 %}bg-slate-900/30{% endif %}">
-          <td class="px-3 py-2">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ a.disciplina.cor }}"></span>
-              <span class="font-medium">{{ a.assunto.nome|pt }}</span>
-              {{ selo_incidencia(a.assunto) }}
-            </div>
-            <p class="mt-0.5 pl-[18px] text-xs text-slate-500">{{ a.disciplina.nome|pt }}</p>
-          </td>
-          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
-            <span class="{% if a.certa %}font-bold{% else %}text-slate-400{% endif %}">{{ a.questoes | round(1) }}</span>
-          </td>
-          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums text-slate-400">{{ a.pontos | round(1) }}</td>
-          <td class="px-3 py-2">
-            <span class="rounded px-1.5 py-0.5 text-xs ring-1 {{ confbg[a.confianca] }} {{ confcor[a.confianca] }}">
-              {{ a.confianca }}
-            </span>
-            <span class="ml-1 text-xs text-slate-500">{{ a.motivo|pt }}</span>
-          </td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
-  </div>
-</section>
-
-{# ---------- por disciplina ---------- #}
-<section class="mb-8">
-  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Onde estão os pontos</h2>
-  <div class="grid gap-3 md:grid-cols-2">
-    {% for linha in disciplinas %}
-    <div class="min-w-0 rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-      <div class="flex items-baseline justify-between gap-2">
-        <h3 class="flex min-w-0 items-center gap-2 font-medium">
-          <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ linha.disciplina.cor }}"></span>
-          <span class="truncate">{{ linha.disciplina.nome|pt }}</span>
-        </h3>
-        <span class="shrink-0 text-xs tabular-nums text-slate-400">
-          {{ linha.disciplina.questoes }} q · {{ linha.disciplina.pontos }} pts
-        </span>
-      </div>
-      <div class="mt-2 h-1.5 overflow-hidden rounded bg-slate-800">
-        <div class="h-full rounded" style="width: {{ (linha.fatia * 100) | round(0) | int }}%; background: {{ linha.disciplina.cor }}"></div>
-      </div>
-      <p class="mt-1 text-xs text-slate-500">{{ (linha.fatia * 100) | round(0) | int }}% da prova</p>
-      <ol class="mt-2 space-y-1 text-sm">
-        {% for a in linha.topo %}
-        <li class="flex items-baseline justify-between gap-2">
-          <span class="min-w-0 truncate text-slate-300">{{ a.assunto.nome|pt }}</span>
-          <span class="shrink-0 tabular-nums text-xs {{ confcor[a.confianca] }}">{{ a.questoes | round(1) }} q</span>
-        </li>
-        {% endfor %}
-      </ol>
-    </div>
-    {% endfor %}
-  </div>
-</section>
-
-{# ---------- cauda longa ---------- #}
-{% if restantes %}
-<section class="mb-8">
-  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Abaixo do corte</h2>
-  <p class="mb-3 text-xs text-slate-500">
-    Projeção menor que meia questão. <strong class="text-slate-400">Não é "não cai"</strong> —
-    e "a amostra não tem tamanho para dizer". Continuam no plano.
-  </p>
-  <div class="flex flex-wrap gap-1.5">
-    {% for a in restantes %}
-    <span class="rounded border border-slate-800 bg-slate-900/40 px-2 py-1 text-xs text-slate-400">
-      {{ a.assunto.nome | truncate(46)|pt }}
-      <span class="ml-1 text-slate-600">{{ a.assunto.provas }}</span>
-    </span>
-    {% endfor %}
-  </div>
-</section>
-{% endif %}
-
-{# ---------- padrao de forma ---------- #}
-<section>
-  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">Como a banca pergunta em 2026</h2>
-  <div class="grid gap-3 md:grid-cols-2">
-    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-      <p class="text-xs uppercase tracking-wide text-slate-500">O comando</p>
-      <p class="mt-1 text-sm text-slate-300">
-        <strong>"Assinale a alternativa CORRETA"</strong> em 48% das questões.
-        O "assinale a INCORRETA" caiu de 13 por prova em 2024 para 0 a 3 em 2025-26.
-        Ler rápido demais e responder o oposto ficou menos perigoso — mas continue conferindo o comando.
-      </p>
-    </div>
-    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-      <p class="text-xs uppercase tracking-wide text-slate-500">O enunciado</p>
-      <p class="mt-1 text-sm text-slate-300">
-        Cresceu 45% entre 2024 e 2026 — de 555 para 800 caracteres.
-        A banca contextualiza antes de perguntar, e passou a usar <strong>caso concreto</strong>:
-        zero em 2024, 3 a 4 por prova depois. "Carlos, 18 anos, nunca se matriculou em autoescola…"
-      </p>
-    </div>
-    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3 md:col-span-2">
-      <p class="text-xs uppercase tracking-wide text-slate-500">Português: metade e gramática presa ao texto</p>
-      <p class="mt-1 text-sm text-slate-300">
-        Nas 3 provas de 2025-26 o desenho não variou: 10 questões de Português, ~5 de interpretação
-        e ~5 no formato <em>"No trecho '…', o termo destacado…"</em>.
-        <strong>A banca não pergunta regra em abstrato.</strong> Ela recorta um pedaço do mesmo texto
-        e manda você identificar dentro dele: função sintática, classe de palavra, locução adverbial
-        e conjuntiva, pronome relativo, verbo transitivo indireto, regência obrigatória, período
-        composto, formação de palavras, figura de linguagem, sentido em contexto.
-      </p>
-      <p class="mt-2 text-sm text-slate-400">
-        Consequência prática: decorar lista de regra não treina isso. Grifar termo em frase treina.
-      </p>
-    </div>
-  </div>
-</section>
 {% endblock %}

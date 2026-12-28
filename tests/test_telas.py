@@ -18,7 +18,9 @@ ESTATICO = BASE_DIR / "app" / "static"
 MOLDES = BASE_DIR / "app" / "templates"
 FOLHAS = sorted(ESTATICO.glob("telas*.css"))
 NOVAS = ["estudo_cartoes.html", "lei_seca.html", "lei_seca_bloco.html", "lei_seca_infracoes.html",
-         "dashboard.html", "agenda.html", "trilha.html", "erros.html"]
+         "dashboard.html", "agenda.html", "trilha.html", "erros.html",
+         "desempenho.html", "cobertura.html", "apostas.html", "cronograma.html", "concursos.html", "plano_novo.html",
+         "simulados.html", "mapa.html", "materiais.html"]
 CTB = "ctb-normas-de-circulacao"
 
 
@@ -216,3 +218,73 @@ def test_caderno_de_erros_esconde_a_anotacao_e_o_farol_muda(com_plano):
 ])
 def test_cada_disciplina_do_plano_tem_o_seu_tema(nome, tema):
     assert temas.da_disciplina(nome).chave == tema
+
+
+# ------------------------------------------------------ telas de acompanhamento
+NUMEROS = {
+    "/desempenho": "/", "/cobertura": "/", "/apostas": "/", "/plano/novo": "/", "/cronograma": "/concursos",
+    "/concursos": "/concursos", "/simulados": "/estudo", "/mapa": "/estudo", "/materiais": "/estudo",
+}
+
+
+@pytest.mark.parametrize("rota, aba", NUMEROS.items())
+def test_tela_de_numeros_abre_sem_cenario_e_com_a_aba_do_grupo(com_plano, rota, aba):
+    html = com_plano.get(rota).text
+    corpo = html[html.index("<main"):html.index("</main>")]
+    assert 'class="cena' not in corpo, "onde o numero manda nao ha cenario"
+    assert corpo.count("<h1") == 1
+    barra = html[html.index('class="barra-baixo'):]
+    assert re.search(r'href="([^"]+)" aria-current="page"', barra).group(1) == aba
+    assert "onsubmit=" not in html and "x-data" not in corpo
+
+
+def test_nenhuma_tela_usa_mais_a_base_antiga():
+    antigas = [m.name for m in MOLDES.glob("*.html") if '{% extends "base.html" %}' in m.read_text(encoding="utf-8")]
+    assert antigas == []
+
+
+def test_desempenho_guarda_os_graficos_e_o_traco_do_minimo(com_plano):
+    html = com_plano.get("/desempenho").text
+    for pedaco in ('id="graficoSerie"', 'id="graficoTipos"', "chart.umd.min.js", "/api/desempenho", "attributeFilter: ['data-tema']"):
+        assert pedaco in html, pedaco
+    assert html.count('class="ficha-materia"') == html.count('<em style="left: 50') >= 5
+    css = "".join((ESTATICO / n).read_text(encoding="utf-8") for n in ("telas-numeros.css", "visual.css"))
+    usadas = set(re.findall(r"'(--[\w-]+)'", html))
+    assert len(usadas) >= 8 and all(f"{nome}:" in css for nome in usadas), usadas
+
+
+def test_apostas_diz_quando_o_plano_nao_tem_contagem(com_plano):
+    """O plano da Trilha nao traz a contagem das provas: a tela mostrava zero
+    em tudo, que le como "nada cai"."""
+    html = com_plano.get("/apostas").text
+    assert "não tem a contagem das provas anteriores" in html and "pontos para a mínima" not in html
+    assert "não gabarito" in html and "Como a banca pergunta" in html
+
+
+def test_marcar_providencia_devolve_a_linha_e_os_dois_contadores(com_plano):
+    html = com_plano.get("/cronograma").text
+    alvo = re.search(r'hx-post="(/cronograma/item/\d+)"', html).group(1)
+    r = com_plano.post(alvo).text
+    assert 'aria-pressed="true"' in r and r.count('hx-swap-oob="true"') == 2 and 'class="feito"' in r
+    assert re.search(r'<span id="contador-\d+" hx-swap-oob="true" class="selo2">1/\d', r)
+    assert 'aria-pressed="false"' in com_plano.post(alvo).text
+
+
+def test_formularios_mandam_os_mesmos_campos(com_plano):
+    """Nome de campo trocado nao da erro: o servidor usa o padrao, calado."""
+    plano = com_plano.get("/plano/novo").text
+    for campo in ("edital_id", "data_inicio", "nome", "incluir_lei_seca", "ordem", "minimo_semanal", "revisao", "meia_teoria",
+                  "data_fim", "foco_desde", "foco_siglas", "paralela_id", "paralela_horas", "trazer_progresso",
+                  *(f"minutos_{d}" for d in ("seg", "ter", "qua", "qui", "sex", "sab", "dom"))):
+        assert f'name="{campo}"' in plano, campo
+    simulados = com_plano.get("/simulados").text
+    for campo in ("disciplina_id", "acertos", "total_questoes", "minutos", "data", "nome"):
+        assert f'name="{campo}"' in simulados, campo
+    assert re.search(r'name="acertos_\d+"', simulados) and re.search(r'name="total_\d+"', simulados)
+
+
+@pytest.mark.parametrize("valor, dito", [(55.0, "55"), (38.52, "38,5"), (None, "0"), (1234.0, "1234"), (128.8, "128,8")])
+def test_numero_de_tela_em_portugues(valor, dito):
+    from app.routers.deps import _num
+
+    assert _num(valor) == dito

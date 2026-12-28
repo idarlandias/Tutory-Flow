@@ -139,9 +139,8 @@ def test_a_pagina_carrega_o_tema_antes_de_pintar(cliente):
     """Aplicar o tema depois do body dá um flash escuro a cada navegação."""
     html = cliente.get("/cronograma").text
     pos_script = html.index("tutory-tema")
-    pos_body = html.index("<body class=")
+    pos_body = html.index("<body")
     assert pos_script < pos_body, "o tema tem que ser aplicado antes do <body>"
-    assert 'id="icone-tema"' in html
 
 
 def test_o_botao_de_tema_aparece_em_todas_as_telas(cliente):
@@ -157,20 +156,21 @@ def test_a_fonte_vai_junto_com_o_app_e_nao_depende_de_servidor_de_fora(cliente):
     tela, falha em rede ruim e avisa esse servidor de cada acesso. O arquivo
     mora em app/static, que o Dockerfile ja copia."""
     pasta = Path(BASE_DIR) / "app" / "static" / "fonts"
-    arquivo = pasta / "plus-jakarta-sans-latin.woff2"
+    visual = (Path(BASE_DIR) / "app" / "static" / "visual.css").read_text(encoding="utf-8")
+    arquivo = pasta / "overpass-latin.woff2"
     assert arquivo.read_bytes()[:4] == b"wOF2", "nao e um arquivo WOFF2"
     assert "SIL OPEN FONT LICENSE" in (pasta / "OFL.txt").read_text(encoding="utf-8"), (
         "a licenca da fonte exige que o texto dela acompanhe o arquivo"
     )
-    assert 'url("/static/fonts/plus-jakarta-sans-latin.woff2")' in CSS
+    assert 'url("/static/fonts/overpass-latin.woff2")' in visual
 
-    resposta = cliente.get("/static/fonts/plus-jakarta-sans-latin.woff2")
+    resposta = cliente.get("/static/fonts/overpass-latin.woff2")
     assert resposta.status_code == 200 and resposta.content[:4] == b"wOF2"
 
     html = cliente.get("/cronograma").text
-    assert 'href="/static/fonts/plus-jakarta-sans-latin.woff2"' in html, "falta o preload"
+    assert 'href="/static/fonts/overpass-latin.woff2"' in html, "falta o preload"
     for servidor in ("fonts.googleapis.com", "fonts.gstatic.com"):
-        assert servidor not in html and servidor not in CSS
+        assert servidor not in html and servidor not in visual
 
 
 def test_cor_propria_do_redesenho_tem_versao_clara():

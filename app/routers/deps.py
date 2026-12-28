@@ -47,6 +47,11 @@ def _pct(valor: float | None) -> str:
     return "—" if valor is None else f"{valor * 100:.0f}%"
 
 
+def _num(valor: float | None) -> str:
+    """Numero de tela, com uma casa e so quando precisa: 55.0 -> "55", 38.52 -> "38,5"."""
+    return f"{round(float(valor or 0), 1):g}".replace(".", ",")
+
+
 def _brl(valor: float | None) -> str:
     """1234.5 -> "R$ 1.234,50" (ponto no milhar, virgula no centavo)."""
     texto = f"{float(valor or 0):,.2f}"
@@ -144,6 +149,7 @@ templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm
 templates.env.filters["brl"] = _brl
+templates.env.filters["num"] = _num
 templates.env.filters["pct"] = _pct
 templates.env.filters["pt"] = _pt
 templates.env.filters["semordem"] = temas.sem_ordem
