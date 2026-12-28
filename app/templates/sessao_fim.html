@@ -1,0 +1,28 @@
+{% extends "visual_base.html" %}
+{% block titulo %}Sessão feita · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, semaforo %}
+{% from "partials/certezas.html" import certezas as quadro %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block palco %}
+<header class="placar verde">
+  <div class="centro">
+    <div class="barra-q"><a class="redondo" href="/" aria-label="Voltar para Hoje">{{ ico('x') }}</a><p class="titulo-q">Sessão de hoje</p></div>
+    <div class="linha-nota"><p class="nota menor">{{ certas }}<small> de {{ total }}</small></p>{{ semaforo('g') }}</div>
+    <h1>Sessão feita</h1>
+    <p class="frase">{% if minutos <= 240 %}{{ minutos }} {{ 'minuto' if minutos == 1 else 'minutos' }}. {% endif %}{% if voltam %}{{ voltam }} {{ 'pergunta já tem' if voltam == 1 else 'perguntas já têm' }} dia para voltar; a próxima, {{ proxima.strftime('%d/%m') }}.{% endif %}</p>
+  </div>
+</header>
+<div class="centro">
+  <section class="secao">
+    <h2>Sua certeza e o gabarito</h2>
+    {{ quadro(certezas) }}
+    {% if firmes_erradas %}<p class="vem alerta" style="margin-top: 18px">{{ ico('bandeira') }} {{ firmes_erradas }} {{ 'erro foi dito' if firmes_erradas == 1 else 'erros foram ditos' }} com certeza. Na prova, é aí que se perde ponto sem perceber.</p>{% endif %}
+  </section>
+  <div class="acoes">
+    <a class="b1" href="/">Voltar para Hoje</a>
+    <a class="b2" href="/sessao">Fazer outra sessão</a>
+  </div>
+</div>
+{% endblock %}

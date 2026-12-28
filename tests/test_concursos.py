@@ -339,7 +339,7 @@ def test_opcao_invalida_e_recusada_sem_mexer_no_plano_ativo(cliente):
 # ----------------------------------------------------------------- telas
 def test_hoje_mostra_o_que_estudar_agora_e_as_tres_provas(cliente):
     html = cliente.get("/").text
-    assert "Faça agora" in html and "Começar agora" in html
+    assert "Faça agora" in html and "Sessão de hoje" in html and "Se preferir escolher" in html
     assert "Passos do dia" in html
     for apelido in ("Jaguaribe - Trânsito", "Itaitinga - Trânsito", "Itaitinga - Guarda"):
         assert apelido in html

@@ -1,0 +1,331 @@
+chave: ultrapassagem
+nome: Ultrapassar sem errar
+promessa: Você sai sabendo por onde, onde não pode e quanto custa ultrapassar errado.
+assunto: "Normas gerais de circulacao e conduta (art. 26-67)"
+rotulo: CTB
+tema: transito
+minutos: 9
+ordem: 20
+fonte:
+  nome: Lei 9.503/1997 (CTB), Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: esquerda
+    titulo: Pela esquerda, com uma exceção
+    tente:
+      caso: Você (A) vem atrás do carro B. O B liga a seta para a esquerda e reduz para virar. A faixa da direita está livre.
+      enunciado: Você pode passar o B pela direita?
+      desenho:
+        tipo: pista
+        sentidos: um
+        descricao: Duas faixas no mesmo sentido. O carro A vem atrás do carro B, os dois na faixa da esquerda.
+        veiculos:
+          - { faixa: esquerda, pos: frente, nome: B }
+          - { faixa: esquerda, pos: atras, nome: A }
+      alternativas: ["Não, ultrapassar é sempre pela esquerda", "Sim, porque o B sinalizou que vai entrar à esquerda"]
+      correta: B
+      comentarios:
+        - A regra é a esquerda, mas a lei abre uma exceção, e é este caso.
+        - É a única exceção do inciso IX. Ele vai para a esquerda, você passa pela direita.
+    entenda:
+      claro:
+        - Ultrapasse pela esquerda. Só passe pela direita se o da frente avisou que vai entrar à esquerda.
+        - Repare no aviso. Sem a seta do outro, a exceção não existe.
+      desenho:
+        tipo: pista
+        sentidos: um
+        descricao: O carro B, com a seta ligada, entra à esquerda. O carro A passa pela faixa da direita.
+        veiculos:
+          - { faixa: esquerda, pos: meio, nome: B, estado: passa, vira: esquerda }
+          - { faixa: direita, pos: atras, nome: A, estado: passa }
+      lei:
+        - artigo: ctb-29
+          onde: IX
+          marcar: ["pela esquerda", "exceto", "entrar à esquerda"]
+      troca:
+        de: entrar à esquerda
+        para: entrar à direita
+        aviso: Se ele vai entrar à direita, você ultrapassa pela esquerda, como sempre.
+    perguntas:
+      - id: q1
+        enunciado: A ultrapassagem de outro veículo em movimento deverá ser feita pela esquerda, exceto quando o veículo a ser ultrapassado estiver
+        alternativas:
+          - em velocidade inferior à metade da máxima.
+          - sinalizando o propósito de entrar à esquerda.
+          - sinalizando o propósito de entrar à direita.
+          - parado em fila.
+        correta: B
+        comentarios:
+          - Lentidão não abre exceção no inciso IX.
+          - É a única exceção do art. 29, IX.
+          - "Lado trocado: entrando à direita, a ultrapassagem segue pela esquerda."
+          - A regra fala de veículo em movimento.
+      - id: q2
+        enunciado: "Certo ou errado: a lei admite ultrapassar pela direita quando o veículo da frente sinaliza que vai entrar à esquerda."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - "É a exceção do art. 29, IX."
+          - "A regra é a esquerda, mas esta exceção está escrita na lei."
+
+  - id: checagens
+    titulo: Três olhadas antes de sair
+    tente:
+      caso: Você (A) quer ultrapassar o B. A faixa contrária está livre. Mas o C, atrás de você, já começou a ultrapassar.
+      enunciado: O que a lei manda?
+      desenho:
+        tipo: pista
+        sentidos: dois
+        descricao: Pista de mão dupla. O carro B vai na frente, você, o A, vem atrás, e o C já está na contramão ultrapassando.
+        veiculos:
+          - { faixa: direita, pos: frente, nome: B }
+          - { faixa: direita, pos: meio, nome: A }
+          - { faixa: esquerda, pos: atras, nome: C }
+      alternativas: ["Sair primeiro, porque você está mais perto do B", "Esperar o C, que já começou"]
+      correta: B
+      comentarios:
+        - Estar mais perto não dá vez. Quem já começou a manobra termina.
+        - "É a primeira olhada: ninguém atrás pode ter começado."
+    entenda:
+      claro:
+        - Antes de ultrapassar, olhe em três lugares. Atrás, à frente e do outro lado.
+        - Só depois das três você sinaliza e sai.
+      desenho:
+        tipo: ordem
+        descricao: "Três olhadas. Atrás: alguém já começou a me ultrapassar? À frente: o da frente vai ultrapassar? Do outro lado: a faixa está livre?"
+        itens:
+          - { nome: Atrás, detalhe: "Alguém já começou a me ultrapassar?" }
+          - { nome: À frente, detalhe: "O da frente avisou que vai ultrapassar?" }
+          - { nome: Do outro lado, detalhe: "A faixa está livre na extensão que preciso?" }
+      lei:
+        - artigo: ctb-29
+          onde: [X, "X, a", "X, b", "X, c"]
+          marcar: ["antes de efetuar", "venha atrás", "quem o precede", "livre numa extensão suficiente"]
+      troca:
+        de: antes de efetuar uma ultrapassagem
+        para: durante a ultrapassagem
+        aviso: Certificar-se é antes. Sinalizar, afastar e retomar a faixa é na hora de fazer.
+      macete:
+        frase: "Atrás, à frente, do outro lado."
+    perguntas:
+      - id: q1
+        enunciado: Antes de efetuar uma ultrapassagem, todo condutor deverá certificar-se de que
+        alternativas:
+          - nenhum condutor que venha atrás haja começado uma manobra para ultrapassá-lo.
+          - o veículo da frente esteja acima da velocidade da via.
+          - não haja pedestres em nenhum ponto da via.
+          - o condutor de trás tenha autorizado a manobra.
+        correta: A
+        comentarios:
+          - É a alínea a do inciso X.
+          - Velocidade do outro não é uma das três checagens.
+          - A lei pede faixa livre em extensão suficiente, e não a via inteira.
+          - Ninguém autoriza. Você confere se ele já começou.
+      - id: q2
+        enunciado: O carro da sua frente, na mesma faixa, indicou que vai ultrapassar um terceiro. Você pode iniciar a sua ultrapassagem?
+        alternativas: ["Sim, se a faixa contrária estiver livre", "Não, porque ele indicou primeiro"]
+        correta: B
+        comentarios:
+          - Faixa livre é só uma das três condições.
+          - É a alínea b. Quem o precede não pode ter indicado o propósito de ultrapassar.
+
+  - id: ultrapassado
+    titulo: Quem é ultrapassado não acelera
+    tente:
+      caso: Você (A) roda na faixa da esquerda. Pelo espelho, percebe que o B quer ultrapassar.
+      enunciado: O que você deve fazer?
+      desenho:
+        tipo: pista
+        sentidos: um
+        descricao: Duas faixas no mesmo sentido. O carro A está na faixa da esquerda e o B vem atrás dele.
+        veiculos:
+          - { faixa: esquerda, pos: meio, nome: A }
+          - { faixa: esquerda, pos: atras, nome: B }
+      alternativas: [Continuar na esquerda e acelerar, "Ir para a direita, sem acelerar", Frear para ele desistir]
+      correta: B
+      comentarios:
+        - Acelerar é o que a lei proíbe a quem está sendo ultrapassado.
+        - "Dois deveres juntos: liberar a esquerda e não acelerar."
+        - Frear na frente dele cria o risco que a regra quer evitar.
+    entenda:
+      claro:
+        - Está na faixa da esquerda? Vá para a direita. Está em outra faixa? Fique onde está.
+        - Nos dois casos, não acelere.
+      desenho:
+        tipo: compara
+        descricao: "Na faixa da esquerda, desloque-se para a direita. Nas demais faixas, mantenha-se nela. Sempre sem acelerar."
+        lados:
+          - { titulo: Na esquerda, tom: quase, itens: [Vá para a direita, Sem acelerar] }
+          - { titulo: Nas demais, tom: ok, itens: [Fique na sua faixa, Sem acelerar] }
+      lei:
+        - artigo: ctb-30
+          onde: [caput, I, II]
+          marcar: ["deslocar-se para a faixa da direita", "manter-se naquela"]
+      troca:
+        de: manter-se naquela
+        para: deslocar-se para o acostamento
+        aviso: Nas demais faixas não se desloca para lugar nenhum. Mantém.
+    perguntas:
+      - id: q1
+        enunciado: O condutor que percebe que outro tem o propósito de ultrapassá-lo e circula pela faixa da esquerda deverá
+        alternativas:
+          - manter-se na faixa, sem acelerar a marcha.
+          - deslocar-se para a faixa da direita, sem acelerar a marcha.
+          - deslocar-se para a faixa da direita, acelerando para liberar a via.
+          - parar no acostamento.
+        correta: B
+        comentarios:
+          - Manter-se é para quem está nas demais faixas.
+          - É o inciso I do art. 30.
+          - O deslocamento é sem acelerar.
+          - Acostamento não aparece no art. 30.
+      - id: q2
+        enunciado: Os veículos mais lentos em fila devem
+        alternativas:
+          - andar o mais juntos que der, para encurtar a fila.
+          - manter distância suficiente entre si, para quem ultrapassa se intercalar.
+          - parar até todos passarem.
+        correta: B
+        comentarios:
+          - É o contrário. Juntos, ninguém consegue entrar na fila com segurança.
+          - É o parágrafo único do art. 30.
+          - A lei não manda parar.
+
+  - id: onde
+    titulo: Curva, ponte, faixa e cruzamento
+    tente:
+      caso: Pista única, mão dupla. Você está sobre uma ponte, atrás de um caminhão lento, e não há placa nem marca que permita ultrapassar.
+      enunciado: A pista contrária está livre. Pode ultrapassar?
+      alternativas: ["Sim, porque dá para ver que está livre", "Não, porque ponte é local proibido"]
+      correta: B
+      comentarios:
+        - Na ponte, enxergar bem não basta. Só a sinalização libera.
+        - Em ponte e viaduto a regra é não. A exceção é a sinalização que permite.
+    entenda:
+      claro:
+        - "Em mão dupla e pista única, não ultrapasse onde você não vê, onde não cabe desviar e onde há gente passando."
+        - A sinalização pode liberar esses trechos. No cruzamento, o artigo não traz essa exceção.
+      desenho:
+        tipo: compara
+        descricao: "Proibido, salvo sinalização que permita: curva e aclive sem visibilidade, passagem de nível, ponte, viaduto e travessia de pedestres. Proibido, sem exceção no artigo: interseção e suas proximidades."
+        lados:
+          - titulo: Só se a sinalização permitir
+            tom: quase
+            itens: [Curva e aclive sem visibilidade, Ponte e viaduto, Passagem de nível, Travessia de pedestres]
+          - titulo: O artigo não abre exceção
+            tom: nao
+            itens: [Cruzamento, Perto do cruzamento]
+      lei:
+        - artigo: ctb-32
+          onde: caput
+          marcar: ["duplo sentido de direção e pista única", "sem visibilidade suficiente", "exceto quando houver sinalização permitindo"]
+        - artigo: ctb-33
+          onde: caput
+          marcar: ["Nas interseções e suas proximidades"]
+      troca:
+        de: sem visibilidade suficiente
+        para: ainda que haja visibilidade suficiente
+        aviso: Em curva e aclive, o problema é não ver. A banca mexe nessa condição.
+    perguntas:
+      - id: q1
+        enunciado: Em vias com duplo sentido e pista única, a ultrapassagem em pontes e viadutos é
+        alternativas:
+          - livre, se houver boa visibilidade.
+          - proibida, exceto quando houver sinalização permitindo.
+          - proibida em qualquer caso.
+          - permitida só a veículos de urgência.
+        correta: B
+        comentarios:
+          - Visibilidade é condição de curva e aclive, e não de ponte.
+          - É o fim do art. 32.
+          - A própria lei traz a exceção da sinalização.
+          - O art. 32 não faz essa distinção.
+      - id: q2
+        enunciado: "Certo ou errado: nas proximidades de interseção, o condutor pode ultrapassar se não vier ninguém em sentido contrário."
+        alternativas: [Certo, Errado]
+        correta: B
+        comentarios:
+          - O art. 33 não pergunta se vem alguém.
+          - Na interseção e perto dela, não se ultrapassa.
+
+  - id: custo
+    titulo: Gravíssima, multa vezes cinco
+    tente:
+      caso: Um carro ultrapassa outro pelo acostamento. Outro ultrapassa pela contramão, onde há linha dupla contínua amarela.
+      enunciado: Qual deles comete infração gravíssima?
+      alternativas: [Só o do acostamento, Só o da contramão, Os dois]
+      correta: C
+      comentarios:
+        - O da contramão também. Os dois artigos têm a mesma natureza.
+        - O do acostamento também. Os dois artigos têm a mesma natureza.
+        - "Arts. 202 e 203: gravíssima, multa cinco vezes."
+    entenda:
+      claro:
+        - Pelo acostamento, no cruzamento, na passagem de nível ou pela contramão em lugar proibido. Tudo é gravíssima, vezes cinco.
+        - Na ultrapassagem pela contramão, quem repete em até 12 meses paga o dobro.
+      desenho:
+        tipo: numero
+        descricao: Infração gravíssima com multa cinco vezes.
+        valor: 5x
+        nome: Gravíssima, multa multiplicada por cinco
+      lei:
+        - artigo: ctb-202
+          onde: [caput, I, II, "II, infração", "II, penalidade"]
+          marcar: ["pelo acostamento", "em interseções", "gravíssima", "cinco vezes"]
+        - artigo: ctb-203
+          onde: [caput, V, "V, infração", "V, penalidade", parágrafo único]
+          marcar: ["pela contramão", "linha dupla contínua ou simples contínua amarela", "gravíssima", "cinco vezes", "em dobro", "até 12 (doze) meses"]
+      troca:
+        de: cinco vezes
+        para: dez vezes
+        aviso: Nos arts. 202 e 203 são cinco vezes. Dez é a do álcool e a de forçar passagem entre veículos em sentidos opostos, art. 191.
+    perguntas:
+      - id: q1
+        enunciado: Ultrapassar outro veículo pelo acostamento constitui infração
+        alternativas:
+          - grave, com multa.
+          - gravíssima, com multa de três vezes.
+          - gravíssima, com multa de cinco vezes.
+          - gravíssima, com multa de dez vezes.
+        correta: C
+        comentarios:
+          - A natureza é gravíssima.
+          - Três vezes é o excesso de velocidade acima de 50%.
+          - Art. 202, I.
+          - "Dez vezes é o álcool, art. 165, ou forçar passagem, art. 191. Pelo acostamento são cinco."
+      - id: q2
+        enunciado: Na infração do art. 203, ultrapassar pela contramão, a multa é aplicada em dobro em caso de reincidência no período de até
+        alternativas: [6 meses, 12 meses, 24 meses]
+        correta: B
+        comentarios:
+          - Prazo trocado.
+          - É o parágrafo único do art. 203.
+          - Prazo trocado.
+
+mapa:
+  centro: Ultrapassagem
+  ramos:
+    - titulo: Por onde
+      folhas:
+        - "A regra é pela **esquerda**"
+        - "Direita só se ele for **entrar à esquerda**"
+    - titulo: Antes de sair
+      folhas:
+        - "Olho **atrás**"
+        - "Olho **à frente**"
+        - "Olho **do outro lado**"
+    - titulo: Se eu sou ultrapassado
+      folhas:
+        - "Libero a **esquerda**"
+        - "Nunca **acelero**"
+    - titulo: Onde não pode
+      folhas:
+        - "Curva e aclive sem **visibilidade**"
+        - "Ponte, salvo se a **sinalização** permitir"
+        - "**Cruzamento** e perto dele"
+    - titulo: Quanto custa
+      folhas:
+        - "Acostamento e contramão proibida: **gravíssima**"
+        - "Nesses casos, multa vezes **cinco**"

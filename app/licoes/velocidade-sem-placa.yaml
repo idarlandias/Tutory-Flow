@@ -1,0 +1,323 @@
+chave: velocidade-sem-placa
+nome: Velocidade sem placa
+promessa: Os limites de cada via, a mínima e o que muda quando passa de 20% e de 50%.
+assunto: "Normas gerais de circulacao e conduta (art. 26-67)"
+rotulo: CTB
+tema: transito
+minutos: 9
+ordem: 30
+fonte:
+  nome: Lei 9.503/1997 (CTB), Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: vias
+    titulo: Cidade tem quatro, campo tem duas
+    tente:
+      caso: A lei divide as vias em urbanas e rurais, pela utilização.
+      enunciado: Onde entra a rodovia?
+      alternativas: [Nas vias urbanas, Nas vias rurais, É um terceiro grupo]
+      correta: B
+      comentarios:
+        - As urbanas são trânsito rápido, arterial, coletora e local.
+        - Rural são só duas, rodovias e estradas.
+        - São só dois grupos.
+    entenda:
+      claro:
+        - Na cidade são quatro, da mais rápida para a mais lenta. No campo são duas.
+        - Se a estrada aparecer na lista urbana, ou a coletora na rural, está errado.
+      desenho:
+        tipo: compara
+        descricao: "Urbanas: trânsito rápido, arterial, coletora e local. Rurais: rodovias e estradas."
+        lados:
+          - { titulo: Urbanas, itens: [Trânsito rápido, Arterial, Coletora, Local] }
+          - { titulo: Rurais, itens: [Rodovias, Estradas] }
+      lei:
+        - artigo: ctb-60
+          onde: [caput, I, "I, a", "I, b", "I, c", "I, d", II, "II, a", "II, b"]
+          marcar: ["de acordo com sua utilização", "vias urbanas", "vias rurais"]
+      troca:
+        de: de acordo com sua utilização
+        para: de acordo com sua largura
+        aviso: O critério é a utilização. Largura e pavimento não aparecem no caput.
+    perguntas:
+      - id: q1
+        enunciado: As vias rurais classificam-se em
+        alternativas:
+          - rodovias e estradas.
+          - rodovias, estradas e vias locais.
+          - vias arteriais e coletoras.
+          - rodovias e vias de trânsito rápido.
+        correta: A
+        comentarios:
+          - Art. 60, II.
+          - Via local é urbana.
+          - Arterial e coletora são urbanas.
+          - Trânsito rápido é urbana.
+      - id: q2
+        enunciado: "Certo ou errado: a via de trânsito rápido é uma via urbana."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - É a primeira da lista do art. 60, I.
+          - O nome lembra rodovia, mas a lei a põe entre as urbanas.
+
+  - id: urbanas
+    titulo: "Na cidade: 80, 60, 40, 30"
+    tente:
+      caso: Você entra numa via arterial, na cidade. Não há nenhuma placa de velocidade.
+      enunciado: Qual é a máxima?
+      alternativas: [80 km/h, 60 km/h, 40 km/h, 30 km/h]
+      correta: B
+      comentarios:
+        - Oitenta é a de trânsito rápido.
+        - Arterial, 60.
+        - Quarenta é a coletora.
+        - Trinta é a local.
+    entenda:
+      claro:
+        - Sem placa, vale o número da via. Trânsito rápido 80, arterial 60, coletora 40, local 30.
+        - Se houver placa, vale a placa, para mais ou para menos.
+      desenho:
+        tipo: placas
+        descricao: "Trânsito rápido, 80. Arterial, 60. Coletora, 40. Local, 30."
+        itens:
+          - { valor: "80", nome: Trânsito rápido }
+          - { valor: "60", nome: Arterial }
+          - { valor: "40", nome: Coletora }
+          - { valor: "30", nome: Local }
+      lei:
+        - artigo: ctb-61
+          onde: ["§ 1º", "§ 1º, I", "§ 1º, I, a", "§ 1º, I, b", "§ 1º, I, c", "§ 1º, I, d"]
+          marcar: ["Onde não existir sinalização", "oitenta", "sessenta", "quarenta", "trinta"]
+      troca:
+        de: quarenta quilômetros por hora, nas vias coletoras
+        para: sessenta quilômetros por hora, nas vias coletoras
+        aviso: Ela empurra o número de uma via para a vizinha. Diga a escada inteira antes de marcar.
+      macete:
+        frase: "Desce 20, desce 20, desce 10: 80, 60, 40, 30."
+    perguntas:
+      - id: q1
+        enunciado: Onde não existir sinalização regulamentadora, a velocidade máxima nas vias coletoras será de
+        alternativas: [30 km/h, 40 km/h, 60 km/h, 80 km/h]
+        correta: B
+        comentarios:
+          - Trinta é a via local.
+          - Art. 61, § 1º, I, c.
+          - Sessenta é a arterial.
+          - Oitenta é a de trânsito rápido.
+      - id: q2
+        enunciado: Uma via local tem placa de 40 km/h. Qual é a máxima ali?
+        alternativas: ["30 km/h, porque é via local", "40 km/h, porque vale a placa"]
+        correta: B
+        comentarios:
+          - Os 30 km/h só valem onde não há sinalização.
+          - O órgão de trânsito pode regulamentar velocidade maior ou menor, art. 61, § 2º.
+      - id: q3
+        enunciado: Qual é a sequência correta, da via de trânsito rápido até a local, sem sinalização?
+        alternativas: ["110, 80, 60, 40", "80, 60, 40, 30", "80, 60, 50, 30"]
+        correta: B
+        comentarios:
+          - 110 é de rodovia de pista dupla, para veículos leves.
+          - Desce 20, desce 20, desce 10.
+          - A coletora é 40.
+
+  - id: rurais
+    titulo: "Fora da cidade: 110, 100 e 60"
+    tente:
+      caso: Rodovia de pista simples, sem placa. Na sua frente vão um carro de passeio e um caminhão.
+      enunciado: A máxima é a mesma para os dois?
+      alternativas: ["Sim, 100 km/h para todos", "Não. Carro 100, caminhão 90"]
+      correta: B
+      comentarios:
+        - O caminhão não está na lista dos 100. Ele entra nos demais veículos.
+        - Automóvel, camioneta, caminhonete e moto vão a 100. O resto, a 90.
+    entenda:
+      claro:
+        - Pista dupla, 110. Pista simples, 100. Estrada, 60 para todos.
+        - Os números altos são de carro, camioneta, caminhonete e moto. Os demais veículos ficam em 90 nas duas rodovias.
+      desenho:
+        tipo: placas
+        descricao: "Rodovia de pista dupla, 110 para leves. Rodovia de pista simples, 100 para leves. Demais veículos, 90 nas duas. Estradas, 60 para todos."
+        itens:
+          - { valor: "110", nome: Rodovia de pista dupla, detalhe: "Carro, camioneta, caminhonete e moto" }
+          - { valor: "100", nome: Rodovia de pista simples, detalhe: "Carro, camioneta, caminhonete e moto" }
+          - { valor: "90", nome: Demais veículos, detalhe: Nas duas rodovias }
+          - { valor: "60", nome: Estradas, detalhe: Todos os veículos }
+      lei:
+        - artigo: ctb-61
+          onde: ["§ 1º, II", "§ 1º, II, a", "§ 1º, II, a, 1", "§ 1º, II, a, 2", "§ 1º, II, b", "§ 1º, II, b, 1", "§ 1º, II, b, 2", "§ 1º, II, c"]
+          marcar: ["pista dupla", "110 km/h", "pista simples", "100 km/h", "60 km/h"]
+      troca:
+        de: 100 km/h (cem quilômetros por hora) para automóveis
+        para: 110 km/h para automóveis, na pista simples
+        aviso: Ela troca o número da pista dupla com o da simples.
+      macete:
+        frase: "Pista dupla, dois uns no número: 110. Pista simples, um só: 100."
+    perguntas:
+      - id: q1
+        enunciado: Em rodovia de pista dupla sem sinalização, a velocidade máxima para motocicletas é de
+        alternativas: [90 km/h, 100 km/h, 110 km/h, 120 km/h]
+        correta: C
+        comentarios:
+          - Noventa é dos demais veículos.
+          - Cem é na pista simples.
+          - A moto está na mesma lista do automóvel.
+          - Esse número não aparece no art. 61.
+      - id: q2
+        enunciado: Nas estradas, onde não existir sinalização, a velocidade máxima é de
+        alternativas: ["60 km/h, para todos os veículos", "80 km/h para automóveis e 60 km/h para os demais", 90 km/h]
+        correta: A
+        comentarios:
+          - Art. 61, § 1º, II, c. Nas estradas a lei não separa por veículo.
+          - A separação por veículo só existe nas rodovias.
+          - Noventa é dos demais veículos nas rodovias.
+      - id: q3
+        enunciado: Um ônibus em rodovia de pista simples, sem placa, pode ir a até
+        alternativas: [80 km/h, 90 km/h, 100 km/h]
+        correta: B
+        comentarios:
+          - Não é o número da lei.
+          - Ônibus entra nos demais veículos, 90 nas duas rodovias.
+          - Cem é de automóvel, camioneta, caminhonete e moto.
+
+  - id: minima
+    titulo: A mínima é a metade
+    tente:
+      caso: Via com máxima de 60 km/h, trânsito normal, dia claro. Um carro segue a 25 na faixa da esquerda e segura todo mundo.
+      enunciado: Há infração?
+      alternativas: ["Não, devagar é sempre permitido", "Sim, está abaixo da metade da máxima"]
+      correta: B
+      comentarios:
+        - Também se multa quem anda devagar demais.
+        - A metade de 60 é 30. A 25, atrapalhando e fora da direita, é infração média.
+    entenda:
+      claro:
+        - Divida a máxima por dois. Abaixo disso, atrapalhando o trânsito, é infração média.
+        - Há duas saídas. Trânsito ou tempo que não deixam ir mais rápido, ou estar na faixa da direita.
+      desenho:
+        tipo: numero
+        descricao: A velocidade mínima não pode ser inferior à metade da máxima.
+        valor: "½"
+        nome: A metade da máxima. Via de 80, mínima de 40
+      lei:
+        - artigo: ctb-62
+          onde: caput
+          marcar: ["metade da velocidade máxima"]
+        - artigo: ctb-219
+          onde: [caput, infração]
+          marcar: ["retardando ou obstruindo o trânsito", "salvo se estiver na faixa da direita", "média"]
+      troca:
+        de: faixa da direita
+        para: faixa da esquerda
+        aviso: Quem anda devagar se protege na direita. Na esquerda, atrapalha.
+    perguntas:
+      - id: q1
+        enunciado: A velocidade mínima não poderá ser inferior
+        alternativas:
+          - a um terço da velocidade máxima estabelecida.
+          - à metade da velocidade máxima estabelecida.
+          - a 20 km/h da velocidade máxima estabelecida.
+          - a 30 km/h, em qualquer via.
+        correta: B
+        comentarios:
+          - A fração é a metade.
+          - Art. 62.
+          - A lei usa proporção, e não diferença.
+          - Não há número fixo.
+      - id: q2
+        enunciado: Transitar abaixo da metade da máxima, retardando o trânsito, é infração
+        alternativas: [leve, média, grave]
+        correta: B
+        comentarios:
+          - É média.
+          - Art. 219, média com multa.
+          - É média.
+
+  - id: excesso
+    titulo: "Excesso: os cortes são 20 e 50"
+    tente:
+      caso: Via de 60 km/h. O radar considerou 80 km/h.
+      enunciado: Passou quantos por cento da máxima, e qual a natureza?
+      alternativas: ["Até 20%, média", "Mais de 20% até 50%, grave", "Mais de 50%, gravíssima"]
+      correta: B
+      comentarios:
+        - Vinte por cento de 60 é 12. Até 72 seria média.
+        - Vinte a mais em 60 dá 33%. Fica entre 72 e 90, então é grave.
+        - Cinquenta por cento de 60 é 30. Só acima de 90.
+    entenda:
+      claro:
+        - Até 20% acima, média. Mais de 20% até 50%, grave. Mais de 50%, gravíssima.
+        - Só a terceira multiplica a multa por três e suspende o direito de dirigir.
+      desenho:
+        tipo: regua
+        descricao: "Até 20 por cento, média. Mais de 20 até 50 por cento, grave. Mais de 50 por cento, gravíssima, multa três vezes e suspensão."
+        inicio: "0"
+        marcos:
+          - { ate: "Até 20%", nome: média, tom: ok }
+          - { ate: "Até 50%", nome: grave, tom: quase }
+          - { ate: "Mais de 50%", nome: gravíssima, detalhe: Multa três vezes e suspensão, tom: nao }
+      lei:
+        - artigo: ctb-218
+          onde: [I, "I, infração", II, "II, infração", III, "III, infração", "III, penalidade"]
+          marcar: ["em até 20%", "média", "até 50%", "grave;", "em mais de 50%", "gravíssima", "três vezes", "suspensão"]
+      troca:
+        de: três vezes
+        para: cinco vezes
+        aviso: Cinco vezes é da ultrapassagem proibida. Velocidade é três.
+      macete:
+        frase: "20 e 50: média, grave, gravíssima. Três faixas, e a terceira multiplica por três."
+    perguntas:
+      - id: q1
+        enunciado: Transitar em velocidade superior à máxima em mais de 20% até 50% é infração
+        alternativas: [média, grave, gravíssima, "gravíssima, com suspensão do direito de dirigir"]
+        correta: B
+        comentarios:
+          - Média é até 20%.
+          - Art. 218, II.
+          - Gravíssima é acima de 50%.
+          - Suspensão só acima de 50%.
+      - id: q2
+        enunciado: Numa via de 100 km/h, a velocidade considerada foi 155 km/h. A penalidade é
+        alternativas:
+          - multa, sem multiplicador.
+          - multa (três vezes) e suspensão do direito de dirigir.
+          - multa (cinco vezes) e suspensão do direito de dirigir.
+        correta: B
+        comentarios:
+          - Passou de 50%, então há multiplicador.
+          - "55% acima: art. 218, III."
+          - Cinco vezes é da ultrapassagem proibida.
+      - id: q3
+        enunciado: "Certo ou errado: exceder a velocidade em exatamente 20% é infração média."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - "O inciso I diz em até 20%, então os 20% ainda são média."
+          - "Grave começa em mais de 20%."
+
+mapa:
+  centro: Velocidade sem placa
+  ramos:
+    - titulo: Na cidade
+      folhas:
+        - "Trânsito rápido **80**"
+        - "Arterial **60**"
+        - "Coletora **40**"
+        - "Local **30**"
+    - titulo: Fora da cidade
+      folhas:
+        - "Pista dupla, leves **110**"
+        - "Pista simples, leves **100**"
+        - "Demais, nas rodovias **90**"
+        - "Estradas **60**"
+    - titulo: Devagar demais
+      folhas:
+        - "A mínima é a **metade** da máxima"
+        - "Abaixo disso, infração **média**"
+    - titulo: Rápido demais
+      folhas:
+        - "Até 20%, **média**"
+        - "Mais de 20% até 50%, **grave**"
+        - "Mais de 50%, **gravíssima**, vezes **três**"

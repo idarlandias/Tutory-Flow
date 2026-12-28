@@ -1,0 +1,38 @@
+{% extends "visual_base.html" %}
+{# O passo de ler ou ouvir, quando o assunto ainda nao tem licao. #}
+{% block titulo %}{{ conteudo.titulo|pt }} · Sessão{% endblock %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}tem-folha{% endblock %}
+{% block palco %}
+<header class="campo">
+  <div class="centro">
+    <div class="barra-q"><a class="redondo" href="/sessao" aria-label="Voltar para a sessão">{{ ico('x') }}</a><p class="titulo-q">{{ conteudo.rotulo|pt }}</p>{{ ouvir('#resumo', 'Ouvir tudo') }}</div>
+    <h1 class="medio" tabindex="-1" data-foco>{{ (conteudo.titulo|pt).split(' (')[0] }}</h1>
+    <p class="sub">{% if erradas %}Comece pelo que você errou. O resto é para consultar ou ouvir.{% else %}Você não errou nenhuma. Passe o olho ou ouça, e siga.{% endif %}</p>
+  </div>
+</header>
+<div class="centro">
+  <div class="controles" style="margin-top: 14px">{{ velocidade() }}</div>
+  {% import "partials/vigencia.html" as vig with context %}
+  {{ vig.da_aula(conteudo.chave) }}
+  {% if erradas %}
+  <section class="secao" style="margin-top: 18px"><h2>O que você errou</h2>
+    <ul class="perdas">{% for e in erradas %}<li><span class="nao">{{ ico('refazer') }}</span><span class="cresce"><b>{{ e.alternativas[e.correta] | textoprova }}</b><span class="fraco">{{ e.explicacao }} {{ e.base }}.</span></span></li>{% endfor %}</ul>
+  </section>
+  {% endif %}
+  <h2 class="secao">Resumo do assunto</h2>
+  <div id="resumo">
+    {% for secao in conteudo.resumo %}
+    <section class="bloco"><h3>{{ secao.titulo|pt }}</h3>
+      <ul>{% for ponto in secao.pontos %}<li>{{ ponto.texto }}{% if ponto.base %} <span class="base">{{ ponto.base }}</span>{% endif %}</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </div>
+  {% if conteudo.aviso %}<p class="conferir" style="margin-top: 20px"><b>Atenção.</b> {{ conteudo.aviso }}</p>{% endif %}
+</div>
+<div class="folha"><div class="centro"><form method="post" action="/sessao/resumo" style="flex: 1"><button class="b1" data-segue>Seguir a sessão {{ ico('seta') }}</button></form></div></div>
+{% endblock %}

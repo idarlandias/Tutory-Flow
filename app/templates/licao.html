@@ -1,0 +1,174 @@
+{% extends "visual_base.html" %}
+{# Uma licao: tente, entenda, mapa e fim. Uma ideia por tela, com um botao so
+   na folha de baixo. A pergunta que fecha usa metodo_questao.html. #}
+{% block titulo %}{{ licao.nome }} · Lição · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura, semaforo, ouvir, velocidade %}
+{% from "partials/desenhos.html" import desenho, mapa, mapa_falado %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}tem-folha{% if tela == 'entenda' %} {{ 'acertou' if r == ideia.tente.correta else 'errou' }}{% endif %}{% endblock %}
+
+{% macro topo_da_licao() %}
+<div class="barra-q">
+  <a class="redondo" href="/licoes" aria-label="Sair da lição">{{ ico('x') }}</a>
+  <div class="passos" role="img" aria-label="Parte {{ [n, 1] | max }} de {{ licao.ideias | length + 1 }}">
+    {% for i in range(1, licao.ideias | length + 2) %}<i class="{{ 'certa' if i < n else ('agora' if i == n) }}"></i>{% endfor %}
+  </div>
+  <span class="conta" aria-hidden="true">{{ n }} de {{ licao.ideias | length + 1 }}</span>
+</div>
+{% endmacro %}
+
+{% macro seguir_com(rotulo) %}
+<div class="folha"><div class="centro"><a class="b1 vai" data-troca data-segue href="{{ seguir }}">{{ rotulo }} {{ ico('seta') }}</a></div></div>
+{% endmacro %}
+
+{% block palco %}
+{% if tela == 'tente' %}
+<header class="campo">
+  <div class="centro">
+    {{ topo_da_licao() }}
+    <div class="materia-q">
+      {{ figura('icone-' ~ tema.chave, '', 104) }}
+      <p>{{ licao.nome }}<br>Tente antes de ler</p>
+      {{ ouvir('#falado') }}
+    </div>
+    {{ desenho(ideia.tente.desenho) }}
+    <p class="caso">{{ ideia.caso }}</p>
+    <h1 class="enunciado" tabindex="-1" data-foco>{{ ideia.tente.enunciado }}</h1>
+  </div>
+</header>
+<div class="centro">
+  <form id="tentar" method="post" action="/licao/{{ licao.chave }}/ideia/{{ n }}" data-troca></form>
+  <ul class="alternativas" aria-label="Alternativas">
+    {% for p in ordem %}{% set a = ideia.tente.alternativas[p] %}
+    <li><button class="alt" form="tentar" name="posicao" value="{{ p }}"><span class="lente">{{ 'ABCDE'[loop.index0] }}</span> <span class="texto">{{ a }}</span></button></li>
+    {% endfor %}
+  </ul>
+  <p class="fraco" style="margin: 18px 0 0">Pode chutar. Não vale nota: quem tenta antes guarda melhor o que lê depois.</p>
+</div>
+<div id="falado" hidden>
+  <p>{{ ideia.tente.desenho.descricao if ideia.tente.desenho }}</p><p>{{ ideia.caso }}</p><p>{{ ideia.tente.enunciado }}</p>
+  {% for p in ordem %}<p>{{ 'ABCDE'[loop.index0] }}: {{ ideia.tente.alternativas[p] }}</p>{% endfor %}
+</div>
+
+{% elif tela == 'entenda' %}
+{% set acertou = r == ideia.tente.correta %}
+<header class="campo">
+  <div class="centro">
+    {{ topo_da_licao() }}
+    <h1 class="titulo-ideia" style="margin-top: 4px" tabindex="-1" data-foco>{{ ideia.titulo }}</h1>
+  </div>
+</header>
+<div class="centro licao-corpo">
+  <p class="veredito{{ '' if acertou else ' errou' }}" role="status">{{ ico('certo' if acertou else 'x') }}
+    <span><b>{{ 'Era isso' if acertou else 'Era outra: ' ~ ideia.tente.certa }}</b>{{ ideia.tente.comentarios[ideia.tente.correta] }}
+      {%- if not acertou %}<span class="marcou">Você marcou "{{ ideia.tente.alternativas[r] }}". {{ ideia.tente.comentarios[r] }}</span>{% endif %}</span></p>
+  {{ desenho(ideia.desenho) }}
+  <div class="claro">{% for c in ideia.claro %}<p>{{ c }}</p>{% endfor %}</div>
+  <div class="controles" style="margin-top: 14px">{{ ouvir('#falado') }}{{ velocidade() }}</div>
+  {% if ideia.macete %}
+  <section class="macete">
+    <p class="olho">Macete</p>
+    <p class="frase">{{ ideia.macete.frase }}</p>
+    {% if ideia.macete.letras %}<ul>{% for x in ideia.macete.letras %}<li><b>{{ x.letra }}</b> {{ x.vale }}</li>{% endfor %}</ul>{% endif %}
+  </section>
+  {% endif %}
+  <section class="letra-lei">
+    {% for t in ideia.lei %}
+    <p class="olho"{% if not loop.first %} style="margin-top: 14px"{% endif %}>Na letra da lei: {{ t.base }}</p>
+    <div class="lei">
+      {% for partes, nivel in t.linhas %}<p class="r{{ [nivel - t.linhas[0][1], 0] | max }}">{% for texto, forte in partes %}{% if forte %}<mark>{{ texto }}</mark>{% else %}{{ texto }}{% endif %}{% endfor %}</p>{% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+  {% if ideia.troca %}
+  <section class="banca">
+    <p class="olho">Como a banca troca</p>
+    <div class="par-troca">
+      <span>{{ ico('certo') }} {{ ideia.troca.de }}</span>
+      <span>{{ ico('x') }} {{ ideia.troca.para }}</span>
+    </div>
+    <p>{{ ideia.troca.aviso }}</p>
+  </section>
+  {% endif %}
+</div>
+<div id="falado" hidden>
+  <p>{{ ideia.titulo }}.</p>{% if ideia.desenho %}<p>{{ ideia.desenho.descricao }}</p>{% endif %}
+  {% for c in ideia.claro %}<p>{{ c }}</p>{% endfor %}
+  {% if ideia.macete %}<p>Macete: {{ ideia.macete.frase }}</p>{% endif %}
+  {% for t in ideia.lei %}<p>Na letra da lei, {{ t.base }}: {{ t.texto }}</p>{% endfor %}
+  {% if ideia.troca %}<p>Como a banca troca: em vez de "{{ ideia.troca.de }}", ela escreve "{{ ideia.troca.para }}". {{ ideia.troca.aviso }}</p>{% endif %}
+</div>
+{{ seguir_com(rotulo_seguir) }}
+
+{% elif tela in ('mapa', 'completar') %}
+<header class="campo">
+  <div class="centro">
+    {{ topo_da_licao() }}
+    <h1 class="medio" tabindex="-1" data-foco>{{ 'Tudo num mapa' if tela == 'mapa' else 'Complete o mapa' }}</h1>
+    <p class="sub">{% if tela == 'mapa' %}Olhe uma vez com calma. Quando ele voltar, vem com buracos.{% else %}Diga a palavra e toque para conferir. Se errou, toque de novo: ela fica vermelha.{% endif %}</p>
+  </div>
+</header>
+<div class="centro">
+  {{ mapa(licao, tela == 'completar') }}
+  {% if tela == 'mapa' %}
+  <div class="controles" style="margin-top: 20px">{{ ouvir('#falado', 'Ouvir o mapa') }}{{ velocidade() }}</div>
+  <div id="falado" hidden>{{ mapa_falado(licao) }}</div>
+  {% endif %}
+</div>
+{% if tela == 'mapa' %}{{ seguir_com(rotulo_seguir) }}
+{% else %}
+<form method="post" action="{{ acao }}" data-lembrar>
+  <input type="hidden" name="volta_id" value="{{ volta_id }}">
+  <div class="folha"><div class="centro" style="display: block">
+    <p data-placar class="dito" aria-live="polite"></p>
+    <div class="par">
+      <button type="button" data-nao-sei class="b2">Não sei as que faltam</button>
+      <button data-enviar disabled class="b1">Guardar</button>
+    </div>
+  </div></div>
+</form>
+<script src="{{ estatico('lei-seca.js') }}" defer></script>
+{% endif %}
+
+{% elif tela == 'mapa_feito' %}
+{% set bom = acertos >= total * 0.8 %}
+<header class="placar {{ 'verde' if bom else 'amar' }}">
+  <div class="centro">
+    <div class="barra-q"><a class="redondo" href="/licoes" aria-label="Voltar às lições">{{ ico('x') }}</a><p class="titulo-q">{{ licao.nome }}</p></div>
+    <div class="linha-nota"><p class="nota menor">{{ acertos }}<small> de {{ total }}</small></p>{{ semaforo('g' if bom else 'a') }}</div>
+    <h1>{{ 'Mapa na cabeça' if bom else 'Mapa ainda com falhas' }}</h1>
+    <p class="frase">{{ quando }}</p>
+  </div>
+</header>
+<div class="centro">{{ mapa(licao) }}</div>
+{{ seguir_com(rotulo_seguir) }}
+
+{% else %}
+{% set tudo = firmes == linhas | length %}
+<header class="placar {{ 'verde' if tudo else 'amar' }}">
+  <div class="centro">
+    <div class="barra-q"><a class="redondo" href="/licoes" aria-label="Voltar às lições">{{ ico('x') }}</a><p class="titulo-q">{{ licao.nome }}</p></div>
+    <div class="linha-nota"><p class="nota menor">{{ firmes }}<small> de {{ linhas | length }}</small></p>{{ semaforo('g' if tudo else 'a') }}</div>
+    <h1>{{ 'Lição fechada' if tudo else 'Lição feita' }}</h1>
+    <p class="frase">{{ 'Você respondeu tudo certo e com certeza.' if tudo else 'Ideias que você acertou com certeza, sem olhar.' }} O que firma é voltar em outro dia, e o app cuida disso.</p>
+  </div>
+</header>
+<div class="centro">
+  <section class="secao">
+    <h2>Quando cada ideia volta</h2>
+    <ul class="perdas">
+      {% for l in linhas %}
+      <li><span class="{{ 'ok' if l.volta.etapa else 'nao' }}">{{ ico('certo' if l.volta.etapa else 'refazer') }}</span>
+        <span class="cresce"><b>{{ l.ideia.titulo }}</b><span class="fraco">{{ l.quando }}</span></span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  <div class="acoes"><a class="b2" href="/licao/{{ licao.chave }}/mapa?lacunas=true">Completar o mapa agora</a></div>
+  <p class="fonte" style="margin: 22px 0">Texto da lei: <a href="{{ licao.fonte_url }}" target="_blank" rel="noopener">{{ licao.fonte_nome }}</a>, conferido em {{ licao.conferido_br }}.{% if licao.aviso %} {{ licao.aviso }}{% endif %}</p>
+</div>
+<div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ '/sessao/agora' if na_sessao else '/licoes' }}">{{ 'Seguir a sessão' if na_sessao else 'Ver outras lições' }} {{ ico('seta') }}</a></div></div>
+{% endif %}
+{% endblock %}

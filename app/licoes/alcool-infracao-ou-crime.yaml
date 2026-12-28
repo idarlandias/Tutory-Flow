@@ -1,0 +1,357 @@
+chave: alcool-infracao-ou-crime
+nome: "Álcool: infração ou crime"
+promessa: Os números da resolução nova, os dois sinais e o que muda quando o motorista recusa o teste.
+assunto: "Res. CONTRAN 1031/2026 - Alcoolemia e substancias psicoativas"
+rotulo: Resoluções do Contran
+tema: sinalizacao
+minutos: 10
+ordem: 60
+fonte:
+  nome: Resolução Contran 1.031/2026 e CTB
+  url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao10312026.pdf/@@display-file/file
+  conferido_em: "2026-12-28"
+aviso: A Resolução 1.031 revogou a 432/2013 em agosto de 2026. Apostila que fala em 432 está velha.
+
+ideias:
+  - id: qualquer
+    titulo: Qualquer álcool já é infração
+    tente:
+      caso: O motorista jura que tomou "só um gole". O exame de sangue acusa uma quantidade mínima.
+      enunciado: Pelo CTB, quanto álcool no sangue sujeita às penalidades do art. 165?
+      alternativas: [Qualquer concentração, "A partir de 6 decigramas por litro", "A partir de 0,34 miligrama por litro"]
+      correta: A
+      comentarios:
+        - A lei não dá cota. Qualquer concentração serve.
+        - Seis decigramas é a marca do crime.
+        - Esse é o número do crime no etilômetro.
+    entenda:
+      claro:
+        - A regra é zero. Qualquer concentração no sangue ou no ar já sujeita às penalidades.
+        - No aparelho existe uma margem de erro, e quem disciplina essa margem é o Contran.
+      desenho:
+        tipo: numero
+        descricao: Qualquer concentração de álcool sujeita o condutor às penalidades do artigo 165.
+        valor: Zero
+        nome: Não existe dose liberada para dirigir
+      lei:
+        - artigo: ctb-276
+          onde: [caput, parágrafo único]
+          marcar: ["Qualquer concentração", "margens de tolerância", "aparelho de medição"]
+      troca:
+        de: qualquer concentração de álcool
+        para: concentração superior a 6 decigramas de álcool
+        aviso: Seis decigramas separa infração de crime. Para a infração, basta qualquer quantidade.
+    perguntas:
+      - id: q1
+        enunciado: Segundo o art. 276 do CTB, sujeita o condutor às penalidades do art. 165
+        alternativas:
+          - concentração igual ou superior a 6 decigramas por litro de sangue.
+          - qualquer concentração de álcool por litro de sangue ou por litro de ar alveolar.
+          - concentração que altere visivelmente a direção.
+          - concentração acima de 0,34 miligrama por litro de ar.
+        correta: B
+        comentarios:
+          - É a marca do crime, e não da infração.
+          - É a letra do caput.
+          - A lei não exige direção anormal.
+          - Também é a marca do crime.
+      - id: q2
+        enunciado: Quem disciplina as margens de tolerância do aparelho de medição?
+        alternativas: [O Contran, O Detran de cada estado, O agente de trânsito]
+        correta: A
+        comentarios:
+          - Art. 276, parágrafo único.
+          - Órgão trocado.
+          - O agente aplica a regra, não a cria.
+
+  - id: numeros
+    titulo: "0,05 é infração, 0,34 é crime"
+    tente:
+      caso: O etilômetro marcou 0,40 miligrama por litro de ar.
+      enunciado: O que ele cometeu?
+      alternativas: [Só infração, Só crime, Infração e também crime]
+      correta: C
+      comentarios:
+        - Chegou a 0,34, também é crime.
+        - O crime não afasta a infração. As duas valem juntas.
+        - A partir de 0,34 há o crime do art. 306, e a infração do 165 continua.
+    entenda:
+      claro:
+        - No etilômetro, a medição de 0,05 já é infração. De 0,34 para cima, também é crime.
+        - No sangue, o crime começa em 6 decigramas por litro.
+      desenho:
+        tipo: regua
+        descricao: "Medição do etilômetro. A partir de 0,05, infração do artigo 165. A partir de 0,34, também crime do artigo 306. No sangue, crime a partir de 6 decigramas por litro."
+        inicio: "0"
+        marcos:
+          - { ate: "Abaixo de 0,05", nome: não autua pelo aparelho, tom: ok }
+          - { ate: "De 0,05 em diante", nome: infração, detalhe: Art. 165, tom: quase }
+          - { ate: "De 0,34 em diante", nome: infração e crime, detalhe: "Arts. 165 e 306. No sangue, 6 dg/L", tom: nao }
+      lei:
+        - base: Res. Contran 1.031/2026, art. 8º, caput e I
+          texto: "A infração prevista no art. 165 do CTB será caracterizada por: I - teste de etilômetro com medição realizada igual ou superior a 0,05 miligrama de álcool por litro de ar alveolar expirado (0,05 mg/L), da qual deve ser descontado o erro máximo admissível [...]"
+          marcar: ["infração", "igual ou superior a 0,05 miligrama"]
+        - base: Res. Contran 1.031/2026, art. 9º, I e IV
+          texto: "I - teste de etilômetro com medição realizada igual ou superior a 0,34 miligrama de álcool por litro de ar alveolar expirado (0,34 mg/L) [...]; IV - exame de sangue que apresente resultado igual ou superior a 6 decigramas de álcool por litro de sangue (6 dg/L);"
+          marcar: ["igual ou superior a 0,34 miligrama", "6 decigramas"]
+      troca:
+        de: igual ou superior a 0,34 miligrama
+        para: igual ou superior a 0,05 miligrama, no crime
+        aviso: Ela põe o número da infração na frase do crime.
+      macete:
+        frase: "0,05 pega no bolso e na carteira. 0,34 leva também à delegacia."
+    perguntas:
+      - id: q1
+        enunciado: Caracteriza o crime do art. 306 do CTB o teste de etilômetro com medição igual ou superior a
+        alternativas: ["0,05 mg/L", "0,24 mg/L", "0,34 mg/L", "0,60 mg/L"]
+        correta: C
+        comentarios:
+          - É a medição da infração.
+          - Esse número não está na resolução.
+          - Res. 1.031, art. 9º, I.
+          - Parece os 6 decigramas do sangue, mas a unidade é outra.
+      - id: q2
+        enunciado: No exame de sangue, o crime se caracteriza com resultado igual ou superior a
+        alternativas: [6 decigramas por litro, 6 miligramas por litro, 34 decigramas por litro]
+        correta: A
+        comentarios:
+          - Res. 1.031, art. 9º, IV.
+          - Unidade trocada.
+          - Mistura o número do ar com a unidade do sangue.
+      - id: q3
+        enunciado: "Certo ou errado: configurado o crime do art. 306, fica afastada a infração do art. 165."
+        alternativas: [Certo, Errado]
+        correta: B
+        comentarios:
+          - A resolução diz o contrário.
+          - O crime não afasta a infração. O condutor responde pelas duas.
+
+  - id: sinais
+    titulo: Um sinal só não basta
+    tente:
+      caso: Não há etilômetro na blitz. O agente nota apenas os olhos vermelhos do condutor.
+      enunciado: Dá para autuar pelos sinais?
+      alternativas: ["Sim, olho vermelho é sinal", "Não, é preciso pelo menos dois sinais"]
+      correta: B
+      comentarios:
+        - É um sinal, mas sozinho não comprova.
+        - Pelo menos dois, que em conjunto comprovem a situação.
+    entenda:
+      claro:
+        - Sem aparelho, o agente pode usar os sinais. Mas precisa de pelo menos dois, em conjunto.
+        - Ele descreve os sinais no auto de infração ou em termo próprio.
+      desenho:
+        tipo: numero
+        descricao: Pelo menos dois sinais de alteração da capacidade psicomotora.
+        valor: "2"
+        nome: Sinais, no mínimo, que juntos comprovem
+      lei:
+        - base: Res. Contran 1.031/2026, art. 7º, § 1º
+          texto: "Para a constatação da alteração da capacidade psicomotora deverá ser considerada a existência de pelo menos dois sinais que, em conjunto, comprovem a situação do condutor."
+          marcar: ["pelo menos dois sinais", "em conjunto"]
+      troca:
+        de: pelo menos dois sinais
+        para: pelo menos um sinal
+        aviso: Também aparece com três. O número é dois.
+    perguntas:
+      - id: q1
+        enunciado: Para constatar a alteração da capacidade psicomotora pelos sinais, deve ser considerada a existência de
+        alternativas:
+          - um sinal evidente.
+          - pelo menos dois sinais que, em conjunto, comprovem a situação.
+          - pelo menos três sinais.
+          - sinais confirmados por testemunha.
+        correta: B
+        comentarios:
+          - Um só não basta.
+          - Res. 1.031, art. 7º, § 1º.
+          - O mínimo é dois.
+          - Testemunha não é requisito do § 1º.
+      - id: q2
+        enunciado: O agente anota odor de álcool e fala alterada, que juntos comprovam a situação. Pode autuar sem etilômetro?
+        alternativas: [Sim, Não]
+        correta: A
+        comentarios:
+          - Dois sinais em conjunto. Res. 1.031, arts. 7º e 8º, III.
+          - O aparelho tem prioridade, mas os sinais também caracterizam.
+
+  - id: recusa
+    titulo: Recusou, paga igual
+    tente:
+      caso: O condutor recusa o teste. Ele tem fala alterada e desequilíbrio.
+      enunciado: Em que artigo ele é enquadrado?
+      alternativas: ["Só no 165-A, a recusa", "No 165, a embriaguez, e pode responder por crime"]
+      correta: B
+      comentarios:
+        - O 165-A é para quem recusa sem apresentar dois sinais.
+        - Com dois sinais, a recusa não esconde nada. Vale o 165, sem prejuízo do crime.
+    entenda:
+      claro:
+        - Recusou e não tem dois sinais, art. 165-A. Recusou com dois sinais, art. 165, e ainda pode ser crime.
+        - O condutor não escolhe o tipo de teste. Pedir outro também é recusa.
+      desenho:
+        tipo: compara
+        descricao: "Recusa sem dois sinais: artigo 165-A. Recusa com dois sinais ou mais: artigo 165 e, se for o caso, crime do artigo 306."
+        lados:
+          - { titulo: Sem dois sinais, tom: quase, itens: [Art. 165-A, "Recusa ao teste"] }
+          - { titulo: Com dois sinais, tom: nao, itens: [Art. 165, "Pode ser crime, art. 306"] }
+      lei:
+        - base: Res. Contran 1.031/2026, art. 8º, §§ 1º e 2º
+          texto: "§ 1º Serão aplicadas as penalidades e medidas administrativas previstas no art. 165-A do CTB ao condutor que recusar a se submeter a qualquer um dos procedimentos previstos nos incisos do caput deste artigo, desde que não estejam presentes pelo menos dois sinais de alteração da capacidade psicomotora. § 2º Estando presentes pelo menos dois sinais de alteração da capacidade psicomotora, serão aplicadas as penalidades e medidas administrativas previstas no art. 165, sem prejuízo da incidência do crime previsto no art. 306, ambos do CTB."
+          marcar: ["art. 165-A", "desde que não estejam presentes", "previstas no art. 165, sem prejuízo"]
+      troca:
+        de: desde que não estejam presentes
+        para: ainda que estejam presentes
+        aviso: Essa troca joga o caso de dois sinais no artigo errado.
+      macete:
+        frase: "A de ausência: 165-A é a recusa com ausência de sinais."
+    perguntas:
+      - id: q1
+        enunciado: O condutor que recusa o teste e apresenta pelo menos dois sinais de alteração responde
+        alternativas:
+          - apenas pelo art. 165-A.
+          - pelo art. 165, sem prejuízo do crime do art. 306.
+          - por nenhuma infração, pelo direito de não produzir prova.
+          - pelos arts. 165 e 165-A, somados.
+        correta: B
+        comentarios:
+          - O 165-A exige que não haja dois sinais.
+          - Res. 1.031, art. 8º, § 2º.
+          - A recusa tem consequência administrativa.
+          - Com dois sinais, aplica-se o 165.
+      - id: q2
+        enunciado: O agente oferece o etilômetro. O condutor diz que só aceita exame de sangue. Pela resolução, isso é
+        alternativas: ["direito dele, porque pode escolher", "recusa, porque ele não escolhe a modalidade"]
+        correta: B
+        comentarios:
+          - A resolução afasta a escolha.
+          - Res. 1.031, art. 8º, § 3º.
+
+  - id: custo
+    titulo: Dez vezes e doze meses
+    tente:
+      caso: Primeira vez que o condutor é pego dirigindo sob influência de álcool.
+      enunciado: Qual é a penalidade?
+      alternativas:
+        - Multa cinco vezes e suspensão por 6 meses
+        - Multa dez vezes e suspensão por 12 meses
+        - Multa dez vezes e cassação da CNH
+      correta: B
+      comentarios:
+        - Cinco vezes é da ultrapassagem proibida.
+        - Dez vezes e doze meses, já na primeira.
+        - Cassação não está na penalidade do art. 165.
+    entenda:
+      claro:
+        - Gravíssima, multa dez vezes e 12 meses sem dirigir. Vale para quem bebeu e para quem recusou.
+        - Repetiu em até 12 meses, a multa dobra.
+      desenho:
+        tipo: compara
+        descricao: "Artigo 165, álcool, e artigo 165-A, recusa: a mesma conta. Gravíssima, multa dez vezes e suspensão por 12 meses."
+        lados:
+          - { titulo: "165, álcool", tom: nao, itens: [Multa dez vezes, 12 meses sem dirigir] }
+          - { titulo: "165-A, recusa", tom: nao, itens: [Multa dez vezes, 12 meses sem dirigir] }
+      lei:
+        - artigo: ctb-165
+          onde: [caput, infração, penalidade, parágrafo único]
+          marcar: ["gravíssima", "dez vezes", "por 12 (doze) meses", "em dobro"]
+      troca:
+        de: por 12 (doze) meses
+        para: por 6 (seis) meses
+        aviso: O número 12 aparece duas vezes, na suspensão e na reincidência. A banca mexe em uma só.
+      macete:
+        frase: "Dez na multa, doze nos meses."
+    perguntas:
+      - id: q1
+        enunciado: A penalidade para quem dirige sob a influência de álcool é
+        alternativas:
+          - multa (cinco vezes) e suspensão do direito de dirigir por 12 meses.
+          - multa (dez vezes) e suspensão do direito de dirigir por 12 meses.
+          - multa (dez vezes) e suspensão do direito de dirigir por 6 meses.
+          - multa (três vezes) e cassação da habilitação.
+        correta: B
+        comentarios:
+          - O multiplicador é dez.
+          - Art. 165.
+          - A suspensão é de 12 meses.
+          - Três vezes é do excesso de velocidade acima de 50%.
+      - id: q2
+        enunciado: Comparando a recusa ao teste (165-A) com dirigir sob influência de álcool (165), a penalidade da recusa é
+        alternativas: [menor, igual, maior]
+        correta: B
+        comentarios:
+          - Seria um prêmio para quem recusa.
+          - Multa dez vezes e 12 meses, nos dois.
+          - É a mesma.
+
+  - id: preteste
+    titulo: O pré-teste só filtra
+    tente:
+      caso: O agente passa o aparelho de pré-teste e a luz acende. Não faz mais nenhum procedimento.
+      enunciado: Já pode autuar?
+      alternativas: [Sim, "Não, o pré-teste é só triagem"]
+      correta: B
+      comentarios:
+        - O resultado é só indicativo.
+        - Ele diz quem precisa do teste de verdade. A autuação depende desse segundo passo.
+    entenda:
+      claro:
+        - O pré-teste separa quem vai fazer o teste. Ele não prova nada sozinho.
+        - Para autuar, é preciso o procedimento de constatação. Etilômetro, sinais ou outro da resolução.
+      desenho:
+        tipo: ordem
+        descricao: "Primeiro o pré-teste, que só indica. Depois o procedimento de constatação. Só então a autuação."
+        itens:
+          - { nome: Pré-teste, detalhe: Só indica }
+          - { nome: Constatação, detalhe: Etilômetro ou dois sinais }
+          - { nome: Autuação, detalhe: Só depois da constatação }
+      lei:
+        - base: Res. Contran 1.031/2026, art. 4º, § 2º
+          texto: "O resultado obtido no pré-teste ou teste passivo possui caráter exclusivamente indicativo e não poderá ser utilizado para caracterizar a infração de trânsito, fundamentar a autuação ou imputar ao condutor a prática de infração decorrente da influência de álcool [...]"
+          marcar: ["exclusivamente indicativo", "não poderá ser utilizado"]
+      troca:
+        de: exclusivamente indicativo
+        para: conclusivo
+        aviso: Indicativo aponta. Conclusivo decide. O pré-teste só aponta.
+    perguntas:
+      - id: q1
+        enunciado: O resultado do pré-teste ou teste passivo
+        alternativas:
+          - fundamenta a autuação pelo art. 165.
+          - possui caráter exclusivamente indicativo.
+          - dispensa o teste de etilômetro.
+          - vale como recusa.
+        correta: B
+        comentarios:
+          - É o que o § 2º proíbe.
+          - Res. 1.031, art. 4º, § 2º.
+          - Ele não dispensa nada, só tria.
+          - São coisas diferentes.
+      - id: q2
+        enunciado: "Certo ou errado: o resultado do pré-teste não pode, sozinho, fundamentar a autuação."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - "Res. 1.031, art. 4º, § 2º."
+          - "Ele é só indicativo. Falta o procedimento de constatação."
+
+mapa:
+  centro: Álcool ao volante
+  ramos:
+    - titulo: Etilômetro
+      folhas:
+        - "Infração a partir de **0,05**"
+        - "Crime a partir de **0,34**"
+        - "No sangue, crime com **6** decigramas"
+    - titulo: Sem aparelho
+      folhas:
+        - "Pelo menos **dois** sinais"
+        - "O pré-teste é só **indicativo**"
+    - titulo: Recusou o teste
+      folhas:
+        - "Sem dois sinais, art. **165-A**"
+        - "Com dois sinais, art. **165**, e pode ser crime"
+    - titulo: Quanto custa
+      folhas:
+        - "Multa vezes **dez**"
+        - "Suspensão por **12** meses"

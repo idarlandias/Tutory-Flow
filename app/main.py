@@ -28,6 +28,7 @@ from app.routers import (
     mapa,
     materiais,
     metas,
+    metodo,
     paginas,
     planos,
     registros,
@@ -36,7 +37,7 @@ from app.routers import (
     trilha,
 )
 from app.security import BasicAuthMiddleware
-from app.services import conteudo, pacotes
+from app.services import conteudo, licoes, pacotes
 from app.services import simulado as provas
 from app.services.seed import importar_pasta
 
@@ -72,6 +73,7 @@ async def lifespan(app: FastAPI):
     # depois que a versao nova ja esta no ar.
     log.info("Conteudo de estudo: %d assuntos", len(conteudo.todos()))
     log.info("Simulados completos: %d provas", len(provas.todos()))
+    log.info("Licoes: %d", len(licoes.todas()))
     # Quiz que chegou pelo banco. Aqui a regra e a contraria: linha com defeito
     # fica de fora e o app sobe do mesmo jeito.
     with SessionLocal() as db:
@@ -174,4 +176,5 @@ app.include_router(trilha.router, dependencies=EM_DIA)
 app.include_router(estudo.router, dependencies=EM_DIA)
 app.include_router(simulado.router, dependencies=EM_DIA)
 app.include_router(mapa.router)
+app.include_router(metodo.router, dependencies=EM_DIA)
 app.include_router(apoio.router, dependencies=EM_DIA)

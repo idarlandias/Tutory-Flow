@@ -20,7 +20,9 @@ FOLHAS = sorted(ESTATICO.glob("telas*.css"))
 NOVAS = ["estudo_cartoes.html", "lei_seca.html", "lei_seca_bloco.html", "lei_seca_infracoes.html",
          "dashboard.html", "agenda.html", "trilha.html", "erros.html",
          "desempenho.html", "cobertura.html", "apostas.html", "cronograma.html", "concursos.html", "plano_novo.html",
-         "simulados.html", "mapa.html", "materiais.html"]
+         "simulados.html", "mapa.html", "materiais.html",
+         "licao.html", "licoes.html", "metodo.html", "metodo_questao.html", "sessao.html", "sessao_fim.html",
+         "sessao_nota.html", "sessao_resumo.html", "voltas_vazio.html"]
 CTB = "ctb-normas-de-circulacao"
 
 
@@ -159,11 +161,16 @@ def com_plano(cliente):
 
 def test_hoje_tem_um_botao_principal_que_liga_o_cronometro_da_meta(com_plano):
     html = com_plano.get("/").text
-    assert html.count('class="grande"') == 1
-    grande = html[html.index('class="grande"'):]
-    grande = grande[:grande.index("</a>")]
-    alvo = re.search(r'href="#(meta-\d+)"', grande).group(1)
-    assert "iniciar-meta" in grande and f'id="{alvo}"' in html
+    # hoje o botao grande e a sessao, e a meta fica logo abaixo com o cronometro
+    from datetime import date, timedelta
+
+    assert html.count('class="grande"') == 1 and 'class="grande" href="/sessao"' in html
+    for pagina, classe in ((html, "linha-quiz"), (com_plano.get(f"/?dia={date.today() + timedelta(days=1)}").text, "grande")):
+        i = pagina.index(f'class="{classe}" href="#meta-')
+        botao = pagina[i:pagina.index("</a>", i)]
+        alvo = re.search(r'href="#(meta-\d+)"', botao).group(1)
+        assert "iniciar-meta" in botao and f'id="{alvo}"' in pagina
+        assert pagina.count('class="grande"') == 1
     # o cronometro precisa existir antes de o Alpine procurar por ele, e o
     # fragmento recarrega sozinho quando uma meta e concluida
     ordem = [html.index(s) for s in ("htmx.min.js", "/static/app.js?v=", "alpinejs")]

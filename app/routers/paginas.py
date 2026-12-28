@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
-from app.services import concursos, estudo, quiz, stats
+from app.services import concursos, estudo, metodo, quiz, stats
 from app.services import hoje as painel_hoje
 from app.services.planner import cota_semanal, eh_minimo
 from app.routers.deps import (
@@ -107,12 +107,15 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
     total = sum(m.minutos for m in metas)
     feito = sum(m.minutos for m in metas if m.status == StatusMeta.CONCLUIDA)
     agora = painel_hoje.estudar_agora(db, metas, atrasadas)
+    sessao = metodo.para_hoje(db, plano) if alvo == date.today() else None
     return {
         "plano": plano,
         "dia": alvo,
         "hoje": date.today(),
         "agora": agora,
-        "quiz": quiz.do_inicio(db, plano, metas),
+        "sessao": sessao,
+        # com a sessao aberta, o quiz pela metade e o dela: um lugar so para continuar
+        "quiz": None if sessao and sessao["aberta"] else quiz.do_inicio(db, plano, metas),
         "passos": painel_hoje.passos_do_dia(metas, agora["meta"] if agora else None),
         "atraso": painel_hoje.atraso(atrasadas, alvo),
         "cartoes_hoje": estudo.cartoes_para_hoje(db),

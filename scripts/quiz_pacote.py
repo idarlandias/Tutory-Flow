@@ -19,7 +19,7 @@ from pathlib import Path
 
 
 def tipo_de(dados: dict) -> str:
-    return "simulado" if "duracao_minutos" in dados else "assunto"
+    return "simulado" if "duracao_minutos" in dados else "licao" if "ideias" in dados else "assunto"
 
 
 def sql_de(dados: dict) -> str:
