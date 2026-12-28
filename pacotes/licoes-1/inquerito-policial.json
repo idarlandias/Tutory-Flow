@@ -1,0 +1,889 @@
+{
+ "chave": "inquerito-policial",
+ "nome": "Inquérito policial: do começo ao arquivo",
+ "promessa": "Quem faz o inquérito começar, os prazos de 10 e 30 dias, o que a polícia deve ou pode fazer e por que delegado não arquiva.",
+ "assunto": "Inquerito policial (CPP art. 4 ao 23)",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 11,
+ "ordem": 128,
+ "fonte": {
+  "nome": "Código de Processo Penal, arts. 3º-B, 4º a 23 e 28, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Esta lição ensina o texto do CPP. No arquivamento, o art. 18 ainda fala em ordem da autoridade judiciária, e o art. 28, reescrito em 2019, leva o caso para revisão dentro do Ministério Público. O STF julgou o art. 28 na ADI 6.298 e entendeu que o Ministério Público também submete ao juiz a sua manifestação pelo arquivamento, e que o juiz pode provocar a revisão em caso de ilegalidade evidente. Os prazos de 10 e 30 dias são a regra do Código, e leis especiais trazem outros. Leia se a questão pede a letra da lei ou o STF.",
+ "ideias": [
+  {
+   "id": "comeco",
+   "titulo": "Cargo requisita, vítima requer",
+   "tente": {
+    "caso": "Um promotor recebe a notícia de um crime de ação pública. Ele escreve ao delegado para que o inquérito seja aberto.",
+    "enunciado": "Que nome o CPP dá a essa iniciativa do promotor?",
+    "alternativas": [
+     "Requisição",
+     "Requerimento",
+     "Queixa"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 5º, II. É a palavra usada para o juiz e o Ministério Público.",
+     "Requerimento é da vítima ou de quem a representa.",
+     "Queixa é a peça que inicia a ação privada na Justiça."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No crime de ação pública, o delegado pode começar sozinho, de ofício. Também pode começar porque alguém provocou.",
+     "O verbo muda com a pessoa. Juiz e Ministério Público requisitam. A vítima requer, que é pedir. Esse pedido pode ser negado, e aí cabe recurso ao chefe de Polícia.",
+     "Qualquer do povo pode comunicar o crime de ação pública, falando ou por escrito. Antes de abrir o inquérito, a autoridade verifica se a informação procede."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Quem faz o inquérito começar na ação pública. Autoridade policial: de ofício. Juiz e Ministério Público: requisitam. Vítima ou quem a representa: requer, e cabe recurso ao chefe de Polícia se for negado. Qualquer do povo pode comunicar o crime.",
+     "lados": [
+      {
+       "titulo": "Autoridade policial",
+       "itens": [
+        "Começa de ofício"
+       ]
+      },
+      {
+       "titulo": "Juiz e Ministério Público",
+       "itens": [
+        "Requisitam"
+       ]
+      },
+      {
+       "titulo": "Vítima e povo",
+       "itens": [
+        "A vítima requer. Negado, recorre ao chefe de Polícia",
+        "Qualquer do povo comunica, falando ou por escrito"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 5º, caput, I e II",
+      "texto": "Art. 5º Nos crimes de ação pública o inquérito policial será iniciado: I - de ofício; II - mediante requisição da autoridade judiciária ou do Ministério Público, ou a requerimento do ofendido ou de quem tiver qualidade para representá-lo.",
+      "marcar": [
+       "de ofício",
+       "requisição da autoridade judiciária ou do Ministério Público",
+       "requerimento do ofendido"
+      ]
+     },
+     {
+      "base": "CPP, art. 5º, §§ 2º e 3º",
+      "texto": "§ 2º Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para o chefe de Polícia. § 3º Qualquer pessoa do povo que tiver conhecimento da existência de infração penal em que caiba ação pública poderá, verbalmente ou por escrito, comunicá-la à autoridade policial, e esta, verificada a procedência das informações, mandará instaurar inquérito.",
+      "marcar": [
+       "chefe de Polícia",
+       "verbalmente ou por escrito",
+       "verificada a procedência das informações"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a requerimento do ofendido",
+     "para": "mediante requisição do ofendido",
+     "aviso": "Requisição e requerimento parecem sinônimos, mas têm donos diferentes. Olhe quem está agindo."
+    },
+    "macete": {
+     "frase": "Quem tem o cargo requisita. Quem é vítima requer."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Nos crimes de ação pública, o inquérito policial será iniciado de ofício ou",
+     "alternativas": [
+      "mediante requisição do ofendido ou a requerimento do Ministério Público.",
+      "mediante requisição de qualquer pessoa do povo ou do chefe de Polícia.",
+      "mediante requisição do Ministério Público ou a requerimento do ofendido.",
+      "mediante requerimento da autoridade judiciária ou do Ministério Público."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Os donos dos verbos foram trocados.",
+      "O povo comunica. E a lei cita juiz e Ministério Público, e não o chefe de Polícia.",
+      "Art. 5º, II. A autoridade judiciária também requisita.",
+      "Juiz e Ministério Público requisitam. Requerer é da vítima."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Do despacho que indeferir o requerimento de abertura de inquérito caberá recurso para",
+     "alternativas": [
+      "o juiz competente",
+      "o chefe de Polícia",
+      "o Ministério Público",
+      "o Tribunal de Justiça"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Troca de autoridade. O recurso fica dentro da polícia.",
+      "Art. 5º, § 2º.",
+      "Troca de autoridade. O recurso fica dentro da polícia.",
+      "Troca de autoridade. O recurso fica dentro da polícia."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: qualquer pessoa do povo que souber de infração em que caiba ação pública poderá comunicá-la à autoridade policial, verbalmente ou por escrito.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 5º, § 3º. Depois, a autoridade verifica se a informação procede.",
+      "O § 3º aceita os dois modos, falando ou por escrito."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "licenca",
+   "titulo": "Quando o inquérito espera a vítima",
+   "tente": {
+    "caso": "O delegado fica sabendo de um crime cuja ação pública depende de representação. A vítima, adulta, diz que não quer representar.",
+    "enunciado": "Ele pode abrir o inquérito mesmo assim?",
+    "alternativas": [
+     "Sim, pode abrir de ofício",
+     "Não, falta a representação",
+     "Sim, desde que avise o juiz"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "De ofício não serve quando a lei exige a representação.",
+     "Art. 5º, § 4º. Sem ela, o inquérito não poderá ser iniciado.",
+     "Aviso ao juiz não substitui a representação."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Em alguns crimes, a lei deixa a vítima escolher se quer levar o caso adiante. A representação é esse sim. Sem ele, nada de inquérito.",
+     "Nos crimes de ação privada, a porta é mais estreita. O inquérito só anda a requerimento de quem pode entrar com a ação.",
+     "Por isso, antes de responder que o delegado age de ofício, veja no enunciado qual é o tipo de ação."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Precisa da iniciativa da vítima ou de quem a representa? Ação pública que não depende de representação: não, abre até de ofício. Ação pública que depende de representação: sim, precisa da representação. Ação privada: sim, precisa do requerimento de quem pode propor a ação.",
+     "itens": [
+      {
+       "valor": "NÃO",
+       "nome": "Ação pública sem essa exigência",
+       "detalhe": "Pode abrir até de ofício"
+      },
+      {
+       "valor": "SIM",
+       "nome": "Ação pública com representação",
+       "detalhe": "Sem a representação, não começa"
+      },
+      {
+       "valor": "SIM",
+       "nome": "Ação privada",
+       "detalhe": "Só a requerimento de quem pode propor a ação"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 5º, §§ 4º e 5º",
+      "texto": "§ 4º O inquérito, nos crimes em que a ação pública depender de representação, não poderá sem ela ser iniciado. § 5º Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito a requerimento de quem tenha qualidade para intentá-la.",
+      "marcar": [
+       "depender de representação",
+       "não poderá sem ela ser iniciado",
+       "ação privada",
+       "somente",
+       "a requerimento de quem tenha qualidade para intentá-la"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não poderá sem ela ser iniciado",
+     "para": "poderá sem ela ser iniciado de ofício",
+     "aviso": "Ela usa a regra geral do começo de ofício num crime que é exceção."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Nos crimes em que a ação pública depender de representação, o inquérito policial",
+     "alternativas": [
+      "poderá ser iniciado de ofício pela autoridade policial.",
+      "poderá ser iniciado por requisição, sem a representação.",
+      "será iniciado, e a representação virá até o relatório.",
+      "não poderá ser iniciado sem a representação."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Isso vale quando a ação pública não depende de representação.",
+      "O § 4º não abre essa exceção. Falta a representação.",
+      "A representação vem antes. Sem ela o inquérito não começa.",
+      "Art. 5º, § 4º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Nos crimes de ação privada, a autoridade policial somente poderá proceder a inquérito",
+     "alternativas": [
+      "de ofício, com comunicação posterior ao ofendido.",
+      "mediante requisição do juiz ou do Ministério Público.",
+      "a requerimento de quem tenha qualidade para intentar a ação.",
+      "por comunicação verbal de qualquer pessoa do povo."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "De ofício é da ação pública.",
+      "Essa forma é a da ação pública.",
+      "Art. 5º, § 5º.",
+      "A comunicação do povo é para crime em que caiba ação pública."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "prazos",
+   "titulo": "Preso, 10 dias. Solto, 30",
+   "tente": {
+    "caso": "Um homem foi preso em flagrante e continua preso. O delegado abriu o inquérito e ouve as testemunhas.",
+    "enunciado": "Pela regra do art. 10 do CPP, em quantos dias o inquérito deve terminar?",
+    "alternativas": [
+     "5 dias",
+     "30 dias",
+     "10 dias"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Cinco dias é o prazo da denúncia com réu preso, no art. 46.",
+     "Esse é o prazo com o indiciado solto.",
+     "Art. 10. Com o indiciado preso, 10 dias."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem está preso não pode esperar tanto. Por isso o prazo é menor. Solto, com fiança ou sem ela, são 30 dias.",
+     "Na prisão preventiva, os 10 dias contam do dia em que a ordem de prisão é executada, e não do dia em que o juiz a assinou.",
+     "Os prazos podem crescer. Solto e com fato difícil, o delegado pede ao juiz a devolução dos autos, e o juiz marca o prazo. Preso, a letra do art. 3º-B fala em prorrogar uma vez, por até 15 dias. O STF admite novas prorrogações, se justificadas."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Prazo para terminar o inquérito, pelo artigo 10. Até 10 dias: indiciado preso em flagrante ou preventivamente. Até 30 dias: indiciado solto, com ou sem fiança.",
+     "inicio": "0",
+     "marcos": [
+      {
+       "ate": "Até 10 dias",
+       "nome": "Indiciado preso",
+       "detalhe": "Flagrante ou preventiva"
+      },
+      {
+       "ate": "Até 30 dias",
+       "nome": "Indiciado solto",
+       "detalhe": "Com fiança ou sem ela"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 10, caput",
+      "texto": "Art. 10. O inquérito deverá terminar no prazo de 10 dias, se o indiciado tiver sido preso em flagrante, ou estiver preso preventivamente, contado o prazo, nesta hipótese, a partir do dia em que se executar a ordem de prisão, ou no prazo de 30 dias, quando estiver solto, mediante fiança ou sem ela.",
+      "marcar": [
+       "10 dias",
+       "preso em flagrante",
+       "preso preventivamente",
+       "do dia em que se executar a ordem de prisão",
+       "30 dias, quando estiver solto"
+      ]
+     },
+     {
+      "base": "CPP, art. 10, § 3º",
+      "texto": "§ 3º Quando o fato for de difícil elucidação, e o indiciado estiver solto, a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências, que serão realizadas no prazo marcado pelo juiz.",
+      "marcar": [
+       "difícil elucidação",
+       "indiciado estiver solto",
+       "no prazo marcado pelo juiz"
+      ]
+     },
+     {
+      "base": "CPP, art. 3º-B, § 2º",
+      "texto": "§ 2º Se o investigado estiver preso, o juiz das garantias poderá, mediante representação da autoridade policial e ouvido o Ministério Público, prorrogar, uma única vez, a duração do inquérito por até 15 (quinze) dias, [...]",
+      "marcar": [
+       "estiver preso",
+       "uma única vez",
+       "até 15 (quinze) dias"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "30 dias, quando estiver solto",
+     "para": "15 dias, quando estiver solto",
+     "aviso": "Ela empresta números da denúncia. Inquérito é 10 e 30. Denúncia, no art. 46, é 5 e 15."
+    },
+    "macete": {
+     "frase": "Preso tem pressa, 10. Solto tem sobra, 30."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Pelo art. 10 do CPP, o inquérito deverá terminar no prazo de",
+     "alternativas": [
+      "10 dias, com o indiciado preso, ou 30 dias, quando estiver solto.",
+      "5 dias, com o indiciado preso, ou 15 dias, quando estiver solto.",
+      "30 dias, com o indiciado preso, ou 10 dias, quando estiver solto.",
+      "10 dias, com o indiciado preso, ou 60 dias, quando estiver solto."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 10, caput.",
+      "Esses são os prazos da denúncia, do art. 46.",
+      "Os números foram invertidos. Preso tem o prazo menor.",
+      "O prazo com o indiciado solto foi dobrado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na prisão preventiva, o prazo de 10 dias do inquérito é contado a partir do dia em que",
+     "alternativas": [
+      "o crime foi cometido.",
+      "o inquérito foi instaurado.",
+      "a ordem de prisão foi assinada.",
+      "se executar a ordem de prisão."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O art. 10 não conta do crime.",
+      "O art. 10 não conta da abertura do inquérito.",
+      "Assinar e cumprir são dias que podem ser diferentes. Vale o cumprimento.",
+      "Art. 10, caput."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Fato de difícil elucidação, com o indiciado solto. A autoridade policial poderá requerer a devolução dos autos para novas diligências, que serão realizadas",
+     "alternativas": [
+      "em mais 10 dias, sem prorrogação.",
+      "no prazo marcado pelo juiz.",
+      "em mais 30 dias, por conta da autoridade.",
+      "no prazo marcado pelo chefe de Polícia."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O § 3º não fixa número de dias.",
+      "Art. 10, § 3º.",
+      "O § 3º não fixa número, e o delegado não decide isso sozinho.",
+      "Autoridade trocada. O pedido é feito ao juiz."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deve-ou-pode",
+   "titulo": "O que o delegado deve e o que ele pode",
+   "tente": {
+    "caso": "O delegado pensa em refazer a cena do fato, com figurantes, para ver se tudo podia ter acontecido como a testemunha contou.",
+    "enunciado": "Pelo CPP, ele é obrigado a fazer essa reprodução?",
+    "alternativas": [
+     "Não, a lei diz poderá",
+     "Sim, em todo inquérito",
+     "Sim, se a vítima pedir"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 7º. É uma faculdade, com limite na moralidade e na ordem pública.",
+     "O verbo do art. 7º é poderá, e não deverá.",
+     "O pedido da vítima é atendido, ou não, a juízo da autoridade."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O art. 6º traz os deveres, porque prova perdida não volta. Ir ao local, cuidar para nada ser mexido até os peritos chegarem, apreender objetos, ouvir vítima e indiciado.",
+     "Refazer a cena é opção. E a diligência pedida pela vítima ou pelo indiciado o delegado faz ou não, a juízo dele. A exceção é o exame de corpo de delito, no art. 184.",
+     "No art. 15, indiciado menor recebe curador nomeado pela própria autoridade policial. Cuidado, porque menor de 18 anos é inimputável e segue lei especial (Código Penal, art. 27)."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "O delegado deve: ir ao local e preservar até os peritos chegarem; apreender objetos depois que os peritos liberarem; ouvir a vítima e o indiciado; nomear curador ao indiciado menor. O delegado pode: fazer a reprodução simulada; atender ou não a diligência pedida pela vítima ou pelo indiciado.",
+     "lados": [
+      {
+       "titulo": "Deve",
+       "itens": [
+        "Ir ao local e preservar até os peritos chegarem",
+        "Apreender objetos já liberados pelos peritos",
+        "Ouvir a vítima e o indiciado",
+        "Nomear curador ao indiciado menor"
+       ]
+      },
+      {
+       "titulo": "Pode",
+       "itens": [
+        "Fazer a reprodução simulada",
+        "Atender ou não o pedido de diligência"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 6º, caput, I e II",
+      "texto": "Art. 6º Logo que tiver conhecimento da prática da infração penal, a autoridade policial deverá: I - dirigir-se ao local, providenciando para que não se alterem o estado e conservação das coisas, até a chegada dos peritos criminais; II - apreender os objetos que tiverem relação com o fato, após liberados pelos peritos criminais; [...]",
+      "marcar": [
+       "deverá",
+       "até a chegada dos peritos criminais",
+       "após liberados pelos peritos criminais"
+      ]
+     },
+     {
+      "base": "CPP, art. 7º",
+      "texto": "Art. 7º Para verificar a possibilidade de haver a infração sido praticada de determinado modo, a autoridade policial poderá proceder à reprodução simulada dos fatos, desde que esta não contrarie a moralidade ou a ordem pública.",
+      "marcar": [
+       "poderá",
+       "reprodução simulada dos fatos",
+       "a moralidade ou a ordem pública"
+      ]
+     },
+     {
+      "base": "CPP, arts. 14 e 15",
+      "texto": "Art. 14. O ofendido, ou seu representante legal, e o indiciado poderão requerer qualquer diligência, que será realizada, ou não, a juízo da autoridade. [...] Art. 15. Se o indiciado for menor, ser-lhe-á nomeado curador pela autoridade policial.",
+      "marcar": [
+       "realizada, ou não, a juízo da autoridade",
+       "curador pela autoridade policial"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "após liberados pelos peritos criminais",
+     "para": "antes da chegada dos peritos criminais",
+     "aviso": "Primeiro o perito, depois a apreensão. Quem mexe antes estraga a prova."
+    },
+    "macete": {
+     "frase": "Guardar a cena, deve. Refazer a cena, pode."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A reprodução simulada dos fatos",
+     "alternativas": [
+      "deverá ser feita em todo inquérito com indiciado preso.",
+      "deverá ser feita, sempre que o ofendido a requerer por escrito.",
+      "poderá ser feita, desde que o juiz a autorize previamente.",
+      "poderá ser feita, se não contrariar a moralidade ou a ordem pública."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo é poderá, e o art. 7º não separa preso de solto.",
+      "O pedido do ofendido é atendido, ou não, a juízo da autoridade.",
+      "O art. 7º não pede autorização do juiz.",
+      "Art. 7º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A autoridade policial deverá apreender os objetos que tiverem relação com o fato",
+     "alternativas": [
+      "antes da chegada dos peritos criminais.",
+      "após autorização do Ministério Público.",
+      "após liberados pelos peritos criminais.",
+      "após a assinatura do relatório final."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Até os peritos chegarem, nada deve ser alterado.",
+      "Essa condição não está no art. 6º, II.",
+      "Art. 6º, II.",
+      "Essa condição não está no art. 6º, II."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "O indiciado requer uma diligência durante o inquérito. Pelo art. 14 do CPP, ela será",
+     "alternativas": [
+      "realizada, obrigatoriamente, pela autoridade.",
+      "recusada, por ser direito só do ofendido.",
+      "remetida ao juiz, para que decida.",
+      "realizada, ou não, a juízo da autoridade."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O art. 14 deixa a decisão com a autoridade.",
+      "O art. 14 dá esse pedido ao ofendido e também ao indiciado.",
+      "Quem decide é a autoridade policial.",
+      "Art. 14. A exceção é o exame de corpo de delito, pelo art. 184."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Pela letra do art. 15 do CPP, se o indiciado for menor, ser-lhe-á nomeado curador",
+     "alternativas": [
+      "pela autoridade judiciária.",
+      "pela autoridade policial.",
+      "pelo Ministério Público.",
+      "pelo Conselho Tutelar."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Autoridade trocada. No inquérito, o art. 15 dá isso à polícia.",
+      "Art. 15.",
+      "Autoridade trocada. O art. 15 não cita o Ministério Público.",
+      "Órgão trocado. O art. 15 não cita o Conselho Tutelar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "autos",
+   "titulo": "Sigilo, relatório e o valor do inquérito",
+   "tente": {
+    "caso": "Um rapaz pede à polícia um atestado de antecedentes para um emprego. Existe um inquérito aberto contra ele.",
+    "enunciado": "O atestado pode mencionar esse inquérito?",
+    "alternativas": [
+     "Sim, é informação pública",
+     "Sim, se o crime for grave",
+     "Não, a lei proíbe a menção"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O inquérito tem o sigilo necessário, e a lei veda essa anotação no atestado.",
+     "A lei não abre exceção pela gravidade.",
+     "Art. 20, parágrafo único."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Inquérito é apuração, e não condenação. Por isso há sigilo, na medida necessária para esclarecer o fato ou exigida pelo interesse da sociedade.",
+     "No fim, a autoridade não diz se a pessoa é culpada. Ela relata o que apurou e manda os autos ao juiz. Os instrumentos do crime vão junto.",
+     "O valor dele é servir de base para a denúncia ou a queixa. Pelo art. 155, o juiz não pode decidir exclusivamente com o que veio da investigação, ressalvadas as provas cautelares, não repetíveis e antecipadas."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "O caminho dos autos. Primeiro, a autoridade policial faz minucioso relatório do que apurou. Segundo, envia os autos ao juiz competente, com os instrumentos do crime e os objetos que interessam à prova. Terceiro, o inquérito acompanha a denúncia ou a queixa, sempre que servir de base.",
+     "itens": [
+      {
+       "nome": "Relatório",
+       "detalhe": "Minucioso, do que foi apurado"
+      },
+      {
+       "nome": "Autos ao juiz competente",
+       "detalhe": "Com os instrumentos e os objetos da prova"
+      },
+      {
+       "nome": "Denúncia ou queixa",
+       "detalhe": "O inquérito acompanha, se servir de base"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 20",
+      "texto": "Art. 20. A autoridade assegurará no inquérito o sigilo necessário à elucidação do fato ou exigido pelo interesse da sociedade. Parágrafo único. Nos atestados de antecedentes que lhe forem solicitados, a autoridade policial não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes.",
+      "marcar": [
+       "sigilo necessário à elucidação do fato",
+       "interesse da sociedade",
+       "não poderá mencionar"
+      ]
+     },
+     {
+      "base": "CPP, art. 10, § 1º",
+      "texto": "§ 1º A autoridade fará minucioso relatório do que tiver sido apurado e enviará os autos ao juiz competente.",
+      "marcar": [
+       "minucioso relatório do que tiver sido apurado",
+       "ao juiz competente"
+      ]
+     },
+     {
+      "base": "CPP, arts. 11 e 12",
+      "texto": "Art. 11. Os instrumentos do crime, bem como os objetos que interessarem à prova, acompanharão os autos do inquérito. Art. 12. O inquérito policial acompanhará a denúncia ou queixa, sempre que servir de base a uma ou outra.",
+      "marcar": [
+       "acompanharão os autos do inquérito",
+       "sempre que servir de base"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não poderá mencionar quaisquer anotações",
+     "para": "deverá mencionar todas as anotações",
+     "aviso": "O atestado é do cidadão. Inquérito aberto não entra nele."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Os instrumentos do crime, bem como os objetos que interessarem à prova,",
+     "alternativas": [
+      "ficarão na delegacia até a sentença.",
+      "serão devolvidos ao dono em 30 dias.",
+      "serão destruídos depois da perícia.",
+      "acompanharão os autos do inquérito."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O art. 11 manda que eles sigam com os autos.",
+      "Não é o destino que o art. 11 prevê.",
+      "Não é o destino que o art. 11 prevê.",
+      "Art. 11."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O inquérito policial acompanhará a denúncia ou queixa",
+     "alternativas": [
+      "em todos os casos, sem exceção.",
+      "sempre que servir de base a uma ou outra.",
+      "somente quando o indiciado estiver preso.",
+      "somente quando o ofendido o requerer."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A lei põe uma condição, que é servir de base.",
+      "Art. 12.",
+      "O art. 12 não fala em prisão.",
+      "O art. 12 não depende de pedido do ofendido."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: ao encerrar o inquérito, a autoridade policial fará relatório em que declara se o indiciado é culpado ou inocente.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O relatório conta o que foi apurado. Julgar não é tarefa da polícia.",
+      "Art. 10, § 1º. É relatório do que tiver sido apurado."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "A autoridade assegurará no inquérito o sigilo",
+     "alternativas": [
+      "necessário à elucidação do fato ou exigido pelo interesse da sociedade.",
+      "absoluto, que alcança também o juiz e o membro do Ministério Público.",
+      "determinado pelo ofendido ou exigido pelo advogado do indiciado.",
+      "necessário à proteção da polícia ou exigido pelo chefe de Polícia."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 20, caput.",
+      "A lei fala em sigilo necessário. E o próprio inquérito é enviado ao juiz.",
+      "O art. 20 não deixa a medida do sigilo com eles.",
+      "O interesse citado no art. 20 é o da sociedade."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arquivamento",
+   "titulo": "Delegado não arquiva",
+   "tente": {
+    "caso": "Depois de ouvir todo mundo, o delegado se convence de que não houve crime. Ele quer mandar arquivar os autos do inquérito.",
+    "enunciado": "Ele pode?",
+    "alternativas": [
+     "Sim, com despacho fundamentado",
+     "Sim, se a vítima concordar",
+     "Não, a lei proíbe"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Nem com fundamento. O art. 17 não abre essa porta.",
+     "A concordância da vítima não muda o art. 17.",
+     "Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem investiga não decide sozinho que o caso acabou. O delegado relata e envia.",
+     "No art. 28, ordenado o arquivamento, o Ministério Público comunica a vítima, o investigado e a polícia, e manda os autos para a instância de revisão do próprio Ministério Público. A vítima que não concordar tem 30 dias para pedir revisão.",
+     "Arquivar por falta de base não apaga o assunto. Se surgir notícia de outras provas, a polícia pode voltar a pesquisar."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Delegado: não arquiva; pode fazer novas pesquisas se tiver notícia de outras provas. Ministério Público: comunica o arquivamento à vítima, ao investigado e à polícia, e envia à revisão ministerial. Vítima: se não concordar, tem 30 dias para pedir revisão.",
+     "lados": [
+      {
+       "titulo": "Delegado",
+       "itens": [
+        "Não arquiva",
+        "Pesquisa de novo, se souber de outras provas"
+       ]
+      },
+      {
+       "titulo": "Ministério Público",
+       "itens": [
+        "Comunica vítima, investigado e polícia",
+        "Envia à revisão ministerial"
+       ]
+      },
+      {
+       "titulo": "Vítima",
+       "itens": [
+        "Não concorda? 30 dias para pedir revisão"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, arts. 16 a 18",
+      "texto": "Art. 16. O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para novas diligências, imprescindíveis ao oferecimento da denúncia. Art. 17. A autoridade policial não poderá mandar arquivar autos de inquérito. Art. 18. Depois de ordenado o arquivamento do inquérito pela autoridade judiciária, por falta de base para a denúncia, a autoridade policial poderá proceder a novas pesquisas, se de outras provas tiver notícia.",
+      "marcar": [
+       "novas diligências, imprescindíveis",
+       "não poderá mandar arquivar",
+       "novas pesquisas, se de outras provas tiver notícia"
+      ]
+     },
+     {
+      "base": "CPP, art. 28, caput",
+      "texto": "Art. 28. Ordenado o arquivamento do inquérito policial ou de quaisquer elementos informativos da mesma natureza, o órgão do Ministério Público comunicará à vítima, ao investigado e à autoridade policial e encaminhará os autos para a instância de revisão ministerial para fins de homologação, na forma da lei.",
+      "marcar": [
+       "comunicará à vítima, ao investigado e à autoridade policial",
+       "instância de revisão ministerial"
+      ]
+     },
+     {
+      "base": "CPP, art. 28, § 1º",
+      "texto": "§ 1º Se a vítima, ou seu representante legal, não concordar com o arquivamento do inquérito policial, poderá, no prazo de 30 (trinta) dias do recebimento da comunicação, submeter a matéria à revisão da instância competente do órgão ministerial, conforme dispuser a respectiva lei orgânica.",
+      "marcar": [
+       "30 (trinta) dias do recebimento da comunicação",
+       "revisão"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não poderá mandar arquivar autos de inquérito",
+     "para": "poderá mandar arquivar autos de inquérito, se faltar prova",
+     "aviso": "Ela sempre inventa um motivo bonito para o delegado arquivar. O art. 17 não aceita nenhum."
+    },
+    "macete": {
+     "frase": "Na delegacia não há gaveta de arquivo. Delegado relata e envia."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Quanto ao arquivamento, a autoridade policial",
+     "alternativas": [
+      "poderá mandar arquivar os autos, se não houver indiciado.",
+      "poderá mandar arquivar os autos, com aval do chefe de Polícia.",
+      "não poderá mandar arquivar os autos, salvo se o crime for leve.",
+      "não poderá mandar arquivar os autos do inquérito."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O art. 17 não traz essa exceção.",
+      "O art. 17 não traz essa exceção.",
+      "O art. 17 não separa crime leve de crime grave.",
+      "Art. 17."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Arquivado o inquérito por falta de base para a denúncia, a autoridade policial",
+     "alternativas": [
+      "poderá proceder a novas pesquisas, se tiver notícia de outras provas.",
+      "não poderá mais investigar o fato, por qualquer motivo.",
+      "poderá oferecer a denúncia, se o Ministério Público demorar.",
+      "deverá abrir outro inquérito, mesmo sem notícia de provas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 18.",
+      "O art. 18 permite novas pesquisas, com uma condição.",
+      "Denúncia é do Ministério Público.",
+      "A lei diz poderá, e pede notícia de outras provas."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "O Ministério Público não poderá requerer a devolução do inquérito à autoridade policial, senão para",
+     "alternativas": [
+      "correção da classificação do crime feita no relatório.",
+      "novo interrogatório do indiciado, em qualquer caso.",
+      "arquivamento dos autos pela própria autoridade policial.",
+      "novas diligências, imprescindíveis ao oferecimento da denúncia."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Não é o motivo que o art. 16 admite.",
+      "Só serviria se fosse diligência imprescindível à denúncia.",
+      "A autoridade policial não arquiva.",
+      "Art. 16."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Pelo texto do art. 28 do CPP, ordenado o arquivamento, o órgão do Ministério Público comunicará",
+     "alternativas": [
+      "à vítima, ao chefe de Polícia e à imprensa.",
+      "à vítima, ao investigado e à autoridade policial.",
+      "ao investigado, à Defensoria Pública e ao prefeito.",
+      "ao chefe de Polícia, ao investigado e à Defensoria Pública."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Falta o investigado, e a lei não cita imprensa.",
+      "Art. 28, caput.",
+      "Faltam a vítima e a autoridade policial.",
+      "Falta a vítima, e a lei não cita a Defensoria nesse ponto."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Inquérito policial",
+  "ramos": [
+   {
+    "titulo": "Começo",
+    "folhas": [
+     "Delegado: de **ofício**",
+     "Juiz e Ministério Público: **requisitam**",
+     "Vítima: **requer**",
+     "Negou? Recurso ao **chefe** de Polícia"
+    ]
+   },
+   {
+    "titulo": "Espera a vítima",
+    "folhas": [
+     "Depende de **representação**: sem ela, não começa",
+     "Ação **privada**: só a requerimento"
+    ]
+   },
+   {
+    "titulo": "Prazos do art. 10",
+    "folhas": [
+     "Preso: **10** dias",
+     "Solto: **30** dias",
+     "Preventiva: conta do dia em que se **executa** a ordem"
+    ]
+   },
+   {
+    "titulo": "Deve ou pode",
+    "folhas": [
+     "**Deve** preservar o local até os peritos",
+     "**Pode** fazer a reprodução simulada",
+     "Indiciado menor: **curador** nomeado pela polícia"
+    ]
+   },
+   {
+    "titulo": "Autos",
+    "folhas": [
+     "Sigilo **necessário**, e não absoluto",
+     "Atestado **não** menciona inquérito",
+     "Relatório do que foi **apurado**",
+     "Serve de **base** para a denúncia ou queixa"
+    ]
+   },
+   {
+    "titulo": "Arquivo",
+    "folhas": [
+     "Delegado **não** arquiva",
+     "Novas pesquisas, se souber de outras **provas**",
+     "Vítima: **30** dias para pedir revisão"
+    ]
+   }
+  ]
+ }
+}

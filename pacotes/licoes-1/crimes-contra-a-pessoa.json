@@ -1,0 +1,1131 @@
+{
+ "chave": "crimes-contra-a-pessoa",
+ "nome": "Crimes contra a pessoa",
+ "promessa": "Os pares que a prova de guarda troca, do homicídio à violação de domicílio, com o texto do Código Penal em vigor no fim de 2026.",
+ "assunto": "Crimes contra a pessoa (art. 121 ao 154)",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 12,
+ "ordem": 126,
+ "fonte": {
+  "nome": "Código Penal, arts. 121 a 154, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Este pedaço do Código Penal mudou em 2024, 2025 e 2026. Apostila que põe o feminicídio dentro do homicídio qualificado está velha.",
+ "ideias": [
+  {
+   "id": "homicidio",
+   "titulo": "O motivo reduz ou qualifica",
+   "tente": {
+    "caso": "Um homem aceita dinheiro para matar um comerciante e comete o crime.",
+    "enunciado": "Pelo art. 121 do Código Penal, esse homicídio é",
+    "alternativas": [
+     "Privilegiado",
+     "Simples",
+     "Qualificado"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Privilegiado é o que tem motivo de relevante valor ou violenta emoção.",
+     "O pagamento tira o crime da forma simples.",
+     "Art. 121, § 2º, I. Paga ou promessa de recompensa."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Olhe primeiro o motivo. Relevante valor social ou moral, ou violenta emoção logo depois de injusta provocação da vítima, permitem reduzir a pena. Os livros chamam de privilegiado.",
+     "Paga, motivo torpe, motivo fútil, traição e outros casos da lista qualificam. A pena salta para 12 a 30 anos.",
+     "Desde 2025 também qualifica o homicídio dentro de escola. Já qualificava, e continua, matar agente do art. 144 da Constituição, em serviço ou por causa da função. O § 8º desse artigo trata das guardas municipais."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Penas em anos. Homicídio culposo, detenção de 1 a 3. Homicídio simples, reclusão de 6 a 20, que pode cair de um sexto a um terço no privilegiado. Homicídio qualificado, reclusão de 12 a 30.",
+     "itens": [
+      {
+       "valor": "1-3",
+       "nome": "Culposo",
+       "detalhe": "Detenção, em anos"
+      },
+      {
+       "valor": "6-20",
+       "nome": "Simples",
+       "detalhe": "Privilegiado: pode cair de 1/6 a 1/3"
+      },
+      {
+       "valor": "12-30",
+       "nome": "Qualificado",
+       "detalhe": "Paga, motivo torpe ou fútil, traição, escola e outros"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 121, § 1º",
+      "texto": "§ 1º Se o agente comete o crime impelido por motivo de relevante valor social ou moral, ou sob o domínio de violenta emoção, logo em seguida a injusta provocação da vítima, o juiz pode reduzir a pena de um sexto a um terço.",
+      "marcar": [
+       "relevante valor social ou moral",
+       "logo em seguida a injusta provocação da vítima",
+       "um sexto a um terço"
+      ]
+     },
+     {
+      "base": "CP, art. 121, § 2º, I, II, IV, V, X e pena",
+      "texto": "I - mediante paga ou promessa de recompensa, ou por outro motivo torpe; II - por motivo futil; [...] IV - à traição, de emboscada, ou mediante dissimulação ou outro recurso que dificulte ou torne impossivel a defesa do ofendido; V - para assegurar a execução, a ocultação, a impunidade ou vantagem de outro crime: [...] X - nas dependências de instituição de ensino: [...] Pena - reclusão, de doze a trinta anos.",
+      "marcar": [
+       "paga ou promessa de recompensa",
+       "motivo torpe",
+       "motivo futil",
+       "vantagem de outro crime",
+       "instituição de ensino",
+       "doze a trinta anos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "injusta provocação da vítima",
+     "para": "qualquer provocação da vítima",
+     "aviso": "A provocação precisa ser injusta, e a reação vem logo em seguida. A banca tira um desses dois pedaços."
+    },
+    "macete": {
+     "frase": "Valor e emoção aliviam. Paga e traição qualificam."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O juiz pode reduzir a pena do homicídio de um sexto a um terço quando o agente é impelido por motivo",
+     "alternativas": [
+      "de relevante valor social ou moral.",
+      "fútil, reconhecido pelo próprio réu.",
+      "ligado a promessa de recompensa.",
+      "torpe, sem emprego de arma de fogo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 121, § 1º.",
+      "Motivo fútil qualifica, pelo § 2º, II.",
+      "Paga ou promessa de recompensa qualifica, pelo § 2º, I.",
+      "Motivo torpe qualifica, com arma ou sem arma."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Para reduzir a pena do homicídio, o domínio de violenta emoção deve vir logo em seguida a",
+     "alternativas": [
+      "qualquer provocação da vítima.",
+      "injusta provocação da vítima.",
+      "antiga desavença com a vítima.",
+      "injusta provocação de terceiro."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A provocação precisa ser injusta.",
+      "Art. 121, § 1º.",
+      "A lei exige reação logo em seguida, e não mágoa antiga.",
+      "O texto fala em provocação da vítima."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "O homicídio cometido por motivo torpe tem pena de reclusão de",
+     "alternativas": [
+      "6 a 20 anos",
+      "20 a 40 anos",
+      "8 a 14 anos",
+      "12 a 30 anos"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É a pena do homicídio simples.",
+      "É a pena do feminicídio e do vicaricídio, entre outros casos.",
+      "É a pena do abandono de incapaz com resultado morte.",
+      "Art. 121, § 2º."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: o homicídio cometido nas dependências de instituição de ensino é qualificado.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 121, § 2º, X, incluído em 2025.",
+      "A hipótese entrou na lista das qualificadoras em 2025."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "feminicidio-vicaricidio",
+   "titulo": "Feminicídio e vicaricídio",
+   "tente": {
+    "caso": "Para fazer a ex-mulher sofrer, em contexto de violência doméstica, um homem mata o pai dela.",
+    "enunciado": "Que crime é esse no Código Penal em vigor?",
+    "alternativas": [
+     "Feminicídio",
+     "Vicaricídio",
+     "Homicídio privilegiado"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "No feminicídio, quem morre é a mulher.",
+     "Art. 121-B. Mata alguém próximo com o fim de causar sofrimento à mulher.",
+     "Vingança não está entre os motivos que reduzem a pena no art. 121, § 1º."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Desde 2024 o feminicídio tem artigo só dele, o 121-A. Saiu da lista do homicídio qualificado. Em 2026 veio o vicaricídio, no 121-B.",
+     "Pergunte quem morreu e quem o autor quis atingir. No vicaricídio, morre alguém ligado à mulher, e o fim é causar a ela sofrimento, punição ou controle.",
+     "A pena básica é igual, de 20 a 40 anos. O aumento também, de um terço até a metade. Cada artigo tem a sua lista de aumentos."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Feminicídio, artigo 121-A: a vítima é a mulher, por razões da condição do sexo feminino. Vicaricídio, artigo 121-B: morre pessoa ligada à mulher, para causar a ela sofrimento, punição ou controle. Nos dois, reclusão de 20 a 40 anos.",
+     "lados": [
+      {
+       "titulo": "Feminicídio, art. 121-A",
+       "tom": "nao",
+       "itens": [
+        "A vítima é a mulher",
+        "Por razões da condição do sexo feminino",
+        "Reclusão, de 20 a 40 anos"
+       ]
+      },
+      {
+       "titulo": "Vicaricídio, art. 121-B",
+       "tom": "nao",
+       "itens": [
+        "Morre pessoa ligada à mulher",
+        "Para causar a ela sofrimento, punição ou controle",
+        "Reclusão, de 20 a 40 anos"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 121-A, caput, pena e § 1º",
+      "texto": "Art. 121-A. Matar mulher por razões da condição do sexo feminino: [...] Pena – reclusão, de 20 (vinte) a 40 (quarenta) anos. [...] § 1º Considera-se que há razões da condição do sexo feminino quando o crime envolve: [...] I – violência doméstica e familiar; [...] II – menosprezo ou discriminação à condição de mulher.",
+      "marcar": [
+       "razões da condição do sexo feminino",
+       "20 (vinte) a 40 (quarenta) anos",
+       "violência doméstica e familiar",
+       "menosprezo ou discriminação"
+      ]
+     },
+     {
+      "base": "CP, art. 121-A, § 2º, I e III",
+      "texto": "§ 2º A pena do feminicídio é aumentada de 1/3 (um terço) até a metade se o crime é praticado: [...] I – durante a gestação, nos 3 (três) meses posteriores ao parto ou se a vítima é a mãe ou a responsável por criança, adolescente ou pessoa com deficiência de qualquer idade; [...] III – na presença física ou virtual de descendente ou de ascendente da vítima;",
+      "marcar": [
+       "1/3 (um terço) até a metade",
+       "3 (três) meses posteriores ao parto",
+       "física ou virtual"
+      ]
+     },
+     {
+      "base": "CP, art. 121-B e pena",
+      "texto": "Art. 121-B. Matar descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da mulher, com o fim específico de causar-lhe sofrimento, punição ou controle, no contexto de violência doméstica e familiar. [...] Pena – reclusão, de 20 (vinte) a 40 (quarenta) anos.",
+      "marcar": [
+       "descendente, ascendente, dependente, enteado",
+       "fim específico de causar-lhe sofrimento, punição ou controle"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "pessoa sob guarda ou responsabilidade direta da mulher",
+     "para": "qualquer pessoa da rede de apoio da mulher",
+     "aviso": "Rede de apoio está na violência vicária da Lei Maria da Penha. A lista do crime de vicaricídio é menor e não traz essa expressão."
+    },
+    "macete": {
+     "frase": "No feminicídio, a mulher é a vítima. No vicaricídio, a mulher é o alvo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A pena básica do feminicídio é de reclusão de",
+     "alternativas": [
+      "12 a 30 anos",
+      "20 a 30 anos",
+      "20 a 40 anos",
+      "30 a 40 anos"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É a do homicídio qualificado, onde o feminicídio ficava antes da mudança de 2024.",
+      "O máximo foi trocado.",
+      "Art. 121-A.",
+      "O mínimo foi trocado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Há razões da condição do sexo feminino quando o crime envolve violência doméstica e familiar ou",
+     "alternativas": [
+      "vítima maior de 60 anos ou com deficiência.",
+      "motivo torpe ou fútil do autor do crime.",
+      "emprego de arma de fogo contra a vítima.",
+      "menosprezo ou discriminação à condição de mulher."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Idade e deficiência da vítima são causas de aumento, no § 2º, II.",
+      "Motivo torpe ou fútil está na lista do homicídio qualificado.",
+      "Arma não define as razões do § 1º.",
+      "Art. 121-A, § 1º, II."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A pena do feminicídio é aumentada de um terço até a metade se o crime é praticado",
+     "alternativas": [
+      "na presença virtual de descendente da vítima.",
+      "nos seis meses posteriores ao parto da vítima.",
+      "contra vítima maior de cinquenta anos de idade.",
+      "por quem já respondeu a outro processo criminal."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 121-A, § 2º, III. A presença pode ser física ou virtual.",
+      "São três meses.",
+      "A idade do § 2º, II, é maior de 60 anos.",
+      "Processo anterior não está na lista do § 2º."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "No vicaricídio, o fim específico do agente é causar à mulher",
+     "alternativas": [
+      "prejuízo patrimonial, dívida ou despejo.",
+      "sofrimento, punição ou controle.",
+      "medo, isolamento ou vigilância.",
+      "humilhação, calúnia ou difamação."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Perda de bens não é o fim descrito no artigo.",
+      "Art. 121-B, no contexto de violência doméstica e familiar.",
+      "São palavras próximas, mas o artigo usa outras três.",
+      "São ofensas, e não o fim descrito no artigo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lesao",
+   "titulo": "Lesão leve, grave e gravíssima",
+   "tente": {
+    "caso": "Depois de uma agressão, a vítima passa 45 dias sem conseguir fazer as tarefas do dia a dia. Depois se recupera por completo.",
+    "enunciado": "Essa lesão corporal é",
+    "alternativas": [
+     "Leve",
+     "Gravíssima",
+     "Grave"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Passou de 30 dias, saiu da forma leve.",
+     "Para ser gravíssima, a incapacidade teria de ser permanente e para o trabalho.",
+     "Art. 129, § 1º, I. Mais de trinta dias."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O que classifica é o resultado. Leve é a do caput. Grave é a do § 1º. A prova chama de gravíssima a do § 2º.",
+     "Compare os pares. Debilidade permanente é grave, perda é gravíssima. Aceleração de parto é grave, aborto é gravíssima.",
+     "A pena acompanha. Leve, detenção de 3 meses a 1 ano. Grave, reclusão de 1 a 5 anos. Gravíssima, reclusão de 2 a 8. Na violência doméstica do § 9º, mesmo a lesão leve tem reclusão de 2 a 5 anos."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Só pelo critério da incapacidade. Até 30 dias, leve. Mais de 30 dias para as ocupações habituais, grave. Permanente para o trabalho, gravíssima.",
+     "inicio": "Incapacidade",
+     "marcos": [
+      {
+       "ate": "Até 30 dias",
+       "nome": "Leve por este critério",
+       "detalhe": "Outro resultado pode mudar a classe",
+       "tom": "ok"
+      },
+      {
+       "ate": "Mais de 30 dias",
+       "nome": "Grave",
+       "detalhe": "Para as ocupações habituais",
+       "tom": "quase"
+      },
+      {
+       "ate": "Permanente",
+       "nome": "Gravíssima",
+       "detalhe": "Para o trabalho",
+       "tom": "nao"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 129, § 1º e pena",
+      "texto": "§ 1º Se resulta: I - Incapacidade para as ocupações habituais, por mais de trinta dias; II - perigo de vida; III - debilidade permanente de membro, sentido ou função; IV - aceleração de parto: Pena - reclusão, de um a cinco anos.",
+      "marcar": [
+       "por mais de trinta dias",
+       "perigo de vida",
+       "debilidade permanente",
+       "aceleração de parto"
+      ]
+     },
+     {
+      "base": "CP, art. 129, § 2º e pena",
+      "texto": "§ 2° Se resulta: I - Incapacidade permanente para o trabalho; II - enfermidade incuravel; III perda ou inutilização do membro, sentido ou função; IV - deformidade permanente; V - aborto: Pena - reclusão, de dois a oito anos.",
+      "marcar": [
+       "Incapacidade permanente para o trabalho",
+       "enfermidade incuravel",
+       "perda ou inutilização",
+       "deformidade permanente",
+       "aborto"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "por mais de trinta dias",
+     "para": "por mais de quinze dias",
+     "aviso": "O número é trinta, e a palavra é mais. Trinta dias exatos ainda não bastam."
+    },
+    "macete": {
+     "frase": "PIDA é grave. PEIDA, com um E a mais, é gravíssima.",
+     "letras": [
+      {
+       "letra": "P",
+       "vale": "Perigo de vida, na grave. Perda, na gravíssima"
+      },
+      {
+       "letra": "E",
+       "vale": "Enfermidade incurável, só na gravíssima"
+      },
+      {
+       "letra": "I",
+       "vale": "Incapacidade: mais de 30 dias ou permanente"
+      },
+      {
+       "letra": "D",
+       "vale": "Debilidade, na grave. Deformidade, na gravíssima"
+      },
+      {
+       "letra": "A",
+       "vale": "Aceleração de parto, na grave. Aborto, na gravíssima"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "É resultado que torna a lesão corporal grave, pelo § 1º do art. 129,",
+     "alternativas": [
+      "a deformidade permanente.",
+      "a enfermidade incurável.",
+      "a perda de membro, sentido ou função.",
+      "a debilidade permanente de membro."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Deformidade está no § 2º.",
+      "Enfermidade incurável está no § 2º.",
+      "Perda está no § 2º. No § 1º, a palavra é debilidade.",
+      "Art. 129, § 1º, III."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Pelo art. 129, § 1º, I, a incapacidade para as ocupações habituais que torna a lesão grave é a que dura",
+     "alternativas": [
+      "mais de trinta dias",
+      "mais de quinze dias",
+      "mais de sessenta dias",
+      "mais de noventa dias"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 129, § 1º, I.",
+      "Número trocado.",
+      "Número trocado.",
+      "Número trocado."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Os dois resultados estão no § 2º do art. 129, a lesão chamada de gravíssima, em",
+     "alternativas": [
+      "aceleração de parto e aborto.",
+      "perigo de vida e deformidade permanente.",
+      "enfermidade incurável e aborto.",
+      "debilidade permanente e perda do membro."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Aceleração de parto é do § 1º.",
+      "Perigo de vida é do § 1º.",
+      "Art. 129, § 2º, II e V.",
+      "Debilidade permanente é do § 1º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "socorro",
+   "titulo": "Omissão de socorro: qualquer um pode cometer",
+   "tente": {
+    "caso": "Um pedestre encontra uma pessoa ferida e caída na calçada. Ele tem telefone, mas vai embora e não avisa ninguém.",
+    "enunciado": "Ele pode responder por omissão de socorro?",
+    "alternativas": [
+     "Não, porque não foi ele que feriu",
+     "Sim, podia ao menos pedir socorro",
+     "Não, porque não é da área da saúde"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O artigo não exige que a pessoa tenha causado o ferimento.",
+     "Art. 135. Não pedir o socorro da autoridade pública também é omissão.",
+     "O artigo não exige profissão nenhuma."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A lei não pede heroísmo. Ela exige ajuda quando é possível prestar sem risco pessoal. Quem não ajuda precisa ao menos chamar a autoridade pública.",
+     "No abandono de incapaz é diferente. Ali o autor já tinha a vítima sob seu cuidado, guarda, vigilância ou autoridade.",
+     "No trânsito há regra própria. O condutor que não socorre pode responder pelo art. 304 do CTB. Se ele causou a morte ou a lesão culposa, a falta de socorro aumenta a pena desse outro crime."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Omissão de socorro, artigo 135: não precisa ter vínculo com a vítima, detenção de 1 a 6 meses ou multa. Abandono de incapaz, artigo 133: a vítima estava sob cuidado, guarda, vigilância ou autoridade do agente, reclusão de 2 a 5 anos.",
+     "lados": [
+      {
+       "titulo": "Omissão, art. 135",
+       "tom": "quase",
+       "itens": [
+        "Não exige vínculo com a vítima",
+        "Podia ajudar sem risco pessoal",
+        "Detenção, de 1 a 6 meses, ou multa"
+       ]
+      },
+      {
+       "titulo": "Abandono, art. 133",
+       "tom": "nao",
+       "itens": [
+        "Vítima sob cuidado, guarda, vigilância ou autoridade",
+        "Incapaz de se defender dos riscos",
+        "Reclusão, de 2 a 5 anos"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 135 e parágrafo único",
+      "texto": "Art. 135 - Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal, à criança abandonada ou extraviada, ou à pessoa inválida ou ferida, ao desamparo ou em grave e iminente perigo; ou não pedir, nesses casos, o socorro da autoridade pública: Pena - detenção, de um a seis meses, ou multa. Parágrafo único - A pena é aumentada de metade, se da omissão resulta lesão corporal de natureza grave, e triplicada, se resulta a morte.",
+      "marcar": [
+       "sem risco pessoal",
+       "ou não pedir",
+       "aumentada de metade",
+       "triplicada, se resulta a morte"
+      ]
+     },
+     {
+      "base": "CP, art. 133 e pena",
+      "texto": "Art. 133 - Abandonar pessoa que está sob seu cuidado, guarda, vigilância ou autoridade, e, por qualquer motivo, incapaz de defender-se dos riscos resultantes do abandono: Pena - reclusão, de 2 (dois) a 5 (cinco) anos.",
+      "marcar": [
+       "cuidado, guarda, vigilância ou autoridade",
+       "incapaz de defender-se",
+       "2 (dois) a 5 (cinco) anos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "triplicada, se resulta a morte",
+     "para": "duplicada, se resulta a morte",
+     "aviso": "Lesão grave aumenta de metade. Morte triplica. A banca cruza ou troca os dois."
+    },
+    "macete": {
+     "frase": "Lesão grave, mais metade. Morte, vezes três."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Na omissão de socorro, a pena é triplicada se da omissão resulta",
+     "alternativas": [
+      "lesão corporal grave",
+      "a internação da vítima",
+      "sequela psicológica",
+      "a morte"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Nesse caso, a pena aumenta de metade.",
+      "Não está no parágrafo único.",
+      "Não está no parágrafo único.",
+      "Art. 135, parágrafo único."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Deixar de prestar assistência à pessoa ferida e ao desamparo é crime quando era possível fazê-lo",
+     "alternativas": [
+      "sem gasto de dinheiro",
+      "com apoio de policiais",
+      "sem risco pessoal",
+      "com treinamento prévio"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Gasto não é a condição do artigo.",
+      "A lei não condiciona a ajuda à presença de policiais.",
+      "Art. 135, caput.",
+      "A lei não fala em treinamento."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Pelo caput do art. 133, a pena do abandono de incapaz é de",
+     "alternativas": [
+      "detenção, de 1 a 6 meses, ou multa.",
+      "reclusão, de 3 a 7 anos.",
+      "reclusão, de 8 a 14 anos.",
+      "reclusão, de 2 a 5 anos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É a da omissão de socorro.",
+      "É a do abandono com lesão grave, no § 1º.",
+      "É a do abandono com morte, no § 2º.",
+      "Art. 133, com a pena dada em 2025."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "honra",
+   "titulo": "Calúnia, difamação e injúria",
+   "tente": {
+    "caso": "Num grupo de mensagens, um morador escreve que o vizinho furtou a bicicleta da escola. Ele sabe que é mentira.",
+    "enunciado": "O crime contra a honra é",
+    "alternativas": [
+     "Calúnia",
+     "Difamação",
+     "Injúria"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 138. Furto é crime, e a acusação é falsa.",
+     "Na difamação, o fato ofende a reputação, mas não é crime.",
+     "Na injúria não se conta um fato. Ofende-se a dignidade ou o decoro."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Pergunte se contaram um fato. Se não contaram, só ofenderam, é injúria. Se contaram, veja se o fato é crime.",
+     "Fato definido como crime, e falso, é calúnia. Fato que só mancha a reputação é difamação. O art. 139 não exige que ele seja falso.",
+     "O meio também pesa. Presença de várias pessoas aumenta um terço. Rede social aplica a pena em triplo."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Calúnia: atribui falsamente um fato definido como crime. Difamação: atribui fato ofensivo à reputação. Injúria: ofende a dignidade ou o decoro, sem precisar de um fato.",
+     "lados": [
+      {
+       "titulo": "Calúnia",
+       "itens": [
+        "Fato definido como crime",
+        "Atribuído falsamente"
+       ]
+      },
+      {
+       "titulo": "Difamação",
+       "itens": [
+        "Fato que ofende a reputação",
+        "Não é preciso ser falso"
+       ]
+      },
+      {
+       "titulo": "Injúria",
+       "itens": [
+        "Ofende a dignidade ou o decoro",
+        "Não é preciso contar um fato"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, arts. 138, 139 e 140, caput",
+      "texto": "Art. 138 - Caluniar alguém, imputando-lhe falsamente fato definido como crime: [...] Art. 139 - Difamar alguém, imputando-lhe fato ofensivo à sua reputação: [...] Art. 140 - Injuriar alguém, ofendendo-lhe a dignidade ou o decoro:",
+      "marcar": [
+       "falsamente fato definido como crime",
+       "fato ofensivo à sua reputação",
+       "a dignidade ou o decoro"
+      ]
+     },
+     {
+      "base": "CP, art. 141, caput, III e § 2º",
+      "texto": "Art. 141 - As penas cominadas neste Capítulo aumentam-se de um terço, se qualquer dos crimes é cometido: [...] III - na presença de várias pessoas, ou por meio que facilite a divulgação da calúnia, da difamação ou da injúria. [...] § 2º Se o crime é cometido ou divulgado em quaisquer modalidades das redes sociais da rede mundial de computadores, aplica-se em triplo a pena.",
+      "marcar": [
+       "aumentam-se de um terço",
+       "na presença de várias pessoas",
+       "redes sociais",
+       "em triplo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "falsamente fato definido como crime",
+     "para": "falsamente fato ofensivo à sua reputação",
+     "aviso": "Reputação é palavra da difamação. Crime é palavra da calúnia."
+    },
+    "macete": {
+     "frase": "Calúnia conta crime. Difamação dá má fama. Injúria insulta.",
+     "letras": [
+      {
+       "letra": "C",
+       "vale": "Calúnia: crime, e falso"
+      },
+      {
+       "letra": "D",
+       "vale": "Difamação: má fama, reputação"
+      },
+      {
+       "letra": "I",
+       "vale": "Injúria: insulto, dignidade ou decoro"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Um servidor espalha que o colega não paga as dívidas que faz, fato que ofende a reputação dele, mas não é crime. A conduta configura",
+     "alternativas": [
+      "calúnia",
+      "difamação",
+      "injúria",
+      "ameaça"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Calúnia exige fato definido como crime.",
+      "Art. 139. Fato ofensivo à reputação.",
+      "Houve um fato contado, e não só um insulto.",
+      "Ninguém prometeu causar um mal."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Ofender a dignidade ou o decoro de alguém, sem lhe atribuir um fato, configura",
+     "alternativas": [
+      "calúnia",
+      "difamação",
+      "injúria",
+      "perseguição"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Calúnia atribui um crime.",
+      "Difamação atribui um fato ofensivo à reputação.",
+      "Art. 140.",
+      "Perseguição é crime contra a liberdade pessoal."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Na calúnia, o que se atribui falsamente à vítima é",
+     "alternativas": [
+      "um defeito físico ou moral",
+      "um fato ofensivo à reputação",
+      "uma dívida não paga",
+      "um fato definido como crime"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Apontar defeito, para insultar, é próprio da injúria.",
+      "É o texto da difamação.",
+      "Dívida não aparece no art. 138.",
+      "Art. 138."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Pela regra do art. 141, § 2º, o crime contra a honra cometido em rede social tem a pena",
+     "alternativas": [
+      "aplicada em triplo",
+      "aplicada em dobro",
+      "aumentada de um terço",
+      "aumentada de metade"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 141, § 2º.",
+      "Dobro é para paga ou promessa de recompensa e para o crime contra a mulher por razões da condição do sexo feminino.",
+      "Um terço é, por exemplo, na presença de várias pessoas.",
+      "Metade não aparece no art. 141."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "liberdade",
+   "titulo": "Ameaça, constrangimento e perseguição",
+   "tente": {
+    "caso": "Depois do fim do namoro, um homem passa a seguir a ex todos os dias, no trabalho e na rua, e tira o sossego dela.",
+    "enunciado": "Essa conduta configura",
+    "alternativas": [
+     "Ameaça",
+     "Perseguição",
+     "Constrangimento ilegal"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ele não prometeu causar um mal.",
+     "Art. 147-A. A marca é a repetição, que perturba a liberdade ou a privacidade.",
+     "Ele não a obrigou a fazer nem a deixar de fazer algo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ameaça promete um mal injusto e grave. Constrangimento usa violência ou grave ameaça para obrigar a pessoa a algo. Perseguição insiste, de novo e de novo.",
+     "A ameaça só anda com representação da vítima. Desde 2024 há uma exceção, a ameaça contra a mulher por razões da condição do sexo feminino.",
+     "Na perseguição, a representação é exigida e o § 3º não traz exceção."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Medo: ameaça, promete mal injusto e grave. Força: constrangimento ilegal, obriga a fazer ou a não fazer. Cerco: perseguição, repete e perturba a liberdade ou a privacidade.",
+     "itens": [
+      {
+       "valor": "Medo",
+       "nome": "Ameaça",
+       "detalhe": "Promete mal injusto e grave"
+      },
+      {
+       "valor": "Força",
+       "nome": "Constrangimento ilegal",
+       "detalhe": "Obriga a fazer ou a não fazer"
+      },
+      {
+       "valor": "Cerco",
+       "nome": "Perseguição",
+       "detalhe": "Repete, e perturba a liberdade ou a privacidade"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 147, caput e § 2º",
+      "texto": "Art. 147 - Ameaçar alguém, por palavra, escrito ou gesto, ou qualquer outro meio simbólico, de causar-lhe mal injusto e grave: [...] § 2º Somente se procede mediante representação, exceto na hipótese prevista no § 1º deste artigo.",
+      "marcar": [
+       "palavra, escrito ou gesto",
+       "mal injusto e grave",
+       "mediante representação, exceto"
+      ]
+     },
+     {
+      "base": "CP, art. 146, caput",
+      "texto": "Art. 146 - Constranger alguém, mediante violência ou grave ameaça, ou depois de lhe haver reduzido, por qualquer outro meio, a capacidade de resistência, a não fazer o que a lei permite, ou a fazer o que ela não manda:",
+      "marcar": [
+       "violência ou grave ameaça",
+       "a não fazer o que a lei permite, ou a fazer o que ela não manda"
+      ]
+     },
+     {
+      "base": "CP, art. 147-A, caput",
+      "texto": "Art. 147-A. Perseguir alguém, reiteradamente e por qualquer meio, ameaçando-lhe a integridade física ou psicológica, restringindo-lhe a capacidade de locomoção ou, de qualquer forma, invadindo ou perturbando sua esfera de liberdade ou privacidade.",
+      "marcar": [
+       "reiteradamente e por qualquer meio",
+       "liberdade ou privacidade"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "mal injusto e grave",
+     "para": "mal injusto ou grave",
+     "aviso": "É E, não OU. O mal precisa ser as duas coisas, injusto e grave."
+    },
+    "macete": {
+     "frase": "Ameaça promete. Constrangimento obriga. Perseguição insiste."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Configura ameaça prometer a alguém, por palavra, escrito ou gesto, causar-lhe mal",
+     "alternativas": [
+      "injusto ou grave",
+      "justo e grave",
+      "injusto e grave",
+      "injusto e leve"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A lei usa E. As duas qualidades juntas.",
+      "O mal prometido tem de ser injusto.",
+      "Art. 147, caput.",
+      "O mal prometido tem de ser grave."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Obrigar alguém, mediante violência, a fazer o que a lei não manda configura",
+     "alternativas": [
+      "perseguição",
+      "difamação",
+      "violação de domicílio",
+      "constrangimento ilegal"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Perseguição exige repetição.",
+      "Difamação ofende a reputação.",
+      "Não houve entrada em casa alheia.",
+      "Art. 146, caput."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "O crime de ameaça do art. 147 somente se procede mediante representação, exceto se cometido contra",
+     "alternativas": [
+      "a mulher, por razões da condição do sexo feminino.",
+      "o servidor público, em razão das funções do cargo.",
+      "a criança ou o adolescente, em qualquer situação.",
+      "a pessoa idosa, dentro ou fora da própria casa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 147, §§ 1º e 2º.",
+      "O art. 147 não traz essa exceção.",
+      "O art. 147 não traz essa exceção.",
+      "O art. 147 não traz essa exceção."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: para o crime de perseguição do art. 147-A, basta um ato isolado.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A palavra da lei é reiteradamente.",
+      "Art. 147-A. É preciso perseguir reiteradamente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "domicilio",
+   "titulo": "O que é casa e quando entrar não é crime",
+   "tente": {
+    "caso": "De madrugada, a guarnição percebe que um crime está acontecendo dentro de uma casa e entra para impedir. O dono não autorizou.",
+    "enunciado": "Pelo Código Penal, essa entrada é violação de domicílio?",
+    "alternativas": [
+     "Sim, de noite ninguém pode entrar",
+     "Sim, faltou a ordem do juiz",
+     "Não, um crime estava em andamento"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Para o crime em andamento, a lei diz a qualquer hora do dia ou da noite.",
+     "O inciso do crime em andamento não pede ordem do juiz.",
+     "Art. 150, § 3º, II."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Entrar contra a vontade do morador é crime. Permanecer também. Quem foi convidado e se recusa a sair pode responder.",
+     "Casa é mais que moradia. Vale o quarto de hotel ocupado e a sala fechada ao público onde alguém trabalha. Taverna e casa de jogo ficam fora.",
+     "São duas saídas legais no § 3º. De dia, com as formalidades, para prisão ou outra diligência. A qualquer hora, se um crime está sendo praticado ali ou está para ser."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "É casa: compartimento habitado, aposento ocupado de habitação coletiva e sala fechada ao público onde alguém trabalha. Não é casa: hospedaria aberta, menos o aposento ocupado, taverna e casa de jogo.",
+     "lados": [
+      {
+       "titulo": "É casa",
+       "tom": "ok",
+       "itens": [
+        "Qualquer compartimento habitado",
+        "Aposento ocupado, como o quarto de hotel",
+        "Sala fechada ao público onde alguém trabalha"
+       ]
+      },
+      {
+       "titulo": "Não é casa",
+       "tom": "nao",
+       "itens": [
+        "Hospedaria enquanto aberta, menos o aposento ocupado",
+        "Taverna e casa de jogo"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 150, caput e § 1º",
+      "texto": "Art. 150 - Entrar ou permanecer, clandestina ou astuciosamente, ou contra a vontade expressa ou tácita de quem de direito, em casa alheia ou em suas dependências: Pena - detenção, de um a três meses, ou multa. § 1º - Se o crime é cometido durante a noite, ou em lugar ermo, ou com o emprego de violência ou de arma, ou por duas ou mais pessoas: Pena - detenção, de seis meses a dois anos, além da pena correspondente à violência.",
+      "marcar": [
+       "Entrar ou permanecer",
+       "um a três meses, ou multa",
+       "durante a noite, ou em lugar ermo",
+       "duas ou mais pessoas",
+       "seis meses a dois anos"
+      ]
+     },
+     {
+      "base": "CP, art. 150, § 3º",
+      "texto": "§ 3º - Não constitui crime a entrada ou permanência em casa alheia ou em suas dependências: I - durante o dia, com observância das formalidades legais, para efetuar prisão ou outra diligência; II - a qualquer hora do dia ou da noite, quando algum crime está sendo ali praticado ou na iminência de o ser.",
+      "marcar": [
+       "durante o dia, com observância das formalidades legais",
+       "a qualquer hora do dia ou da noite",
+       "na iminência de o ser"
+      ]
+     },
+     {
+      "base": "CP, art. 150, §§ 4º e 5º",
+      "texto": "§ 4º - A expressão \"casa\" compreende: I - qualquer compartimento habitado; II - aposento ocupado de habitação coletiva; III - compartimento não aberto ao público, onde alguém exerce profissão ou atividade. § 5º - Não se compreendem na expressão \"casa\": I - hospedaria, estalagem ou qualquer outra habitação coletiva, enquanto aberta, salvo a restrição do n.º II do parágrafo anterior; II - taverna, casa de jogo e outras do mesmo gênero.",
+      "marcar": [
+       "aposento ocupado",
+       "não aberto ao público",
+       "enquanto aberta",
+       "taverna, casa de jogo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "compartimento não aberto ao público",
+     "para": "compartimento aberto ao público",
+     "aviso": "Some uma palavra só, o não. A sala reservada do escritório é casa. O balcão aberto a todos não entra nesse inciso."
+    },
+    "macete": {
+     "frase": "Diligência respeita o relógio. Crime em andamento, não."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Para o crime de violação de domicílio, a expressão casa compreende",
+     "alternativas": [
+      "o aposento ocupado de habitação coletiva.",
+      "a taverna e outras do mesmo gênero.",
+      "a casa de jogo, em qualquer horário.",
+      "o compartimento aberto ao público em geral."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 150, § 4º, II.",
+      "O § 5º, II, deixa a taverna de fora.",
+      "O § 5º, II, deixa a casa de jogo de fora.",
+      "O § 4º, III, fala em compartimento não aberto ao público."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A violação de domicílio passa a ter pena de detenção de seis meses a dois anos se cometida",
+     "alternativas": [
+      "na ausência do dono da casa ou da família.",
+      "em lugar ermo ou durante a noite.",
+      "por antigo morador da casa.",
+      "em prédio de apartamentos."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A ausência do dono não está no § 1º.",
+      "Art. 150, § 1º, ao lado de violência, arma e duas ou mais pessoas.",
+      "Ser antigo morador não está no § 1º.",
+      "O tipo de prédio não está no § 1º."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Pelo art. 150, § 3º, não constitui crime entrar em casa alheia, durante o dia, com observância das formalidades legais, para",
+     "alternativas": [
+      "cobrar dívida vencida do morador.",
+      "conferir denúncia feita por vizinho.",
+      "buscar objeto emprestado ao morador.",
+      "efetuar prisão ou outra diligência."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Cobrança particular não está no § 3º.",
+      "A denúncia, sozinha, não está no § 3º.",
+      "Interesse particular não está no § 3º.",
+      "Art. 150, § 3º, I."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: quem entra com permissão, mas permanece na casa contra a vontade expressa do morador, comete violação de domicílio.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 150, caput. O verbo é entrar ou permanecer.",
+      "O crime não está só na entrada. Permanecer contra a vontade também conta."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Crimes contra a pessoa",
+  "ramos": [
+   {
+    "titulo": "Homicídio",
+    "folhas": [
+     "Valor ou violenta emoção: cai de **1/6 a 1/3**",
+     "Qualificado: **12 a 30** anos",
+     "Dentro de **escola** qualifica, desde 2025"
+    ]
+   },
+   {
+    "titulo": "Feminicídio e vicaricídio",
+    "folhas": [
+     "Os dois: **20 a 40** anos",
+     "Feminicídio: morre a **mulher**",
+     "Vicaricídio: morre alguém ligado, para ela **sofrer**"
+    ]
+   },
+   {
+    "titulo": "Lesão corporal",
+    "folhas": [
+     "Grave: mais de **30** dias de incapacidade",
+     "Grave é **debilidade**, gravíssima é perda",
+     "Aceleração de parto é grave, **aborto** é gravíssima"
+    ]
+   },
+   {
+    "titulo": "Omissão e abandono",
+    "folhas": [
+     "Omissão: podia ajudar sem **risco pessoal**",
+     "Lesão grave, mais **metade**. Morte, **triplo**",
+     "Abandono: a vítima estava sob **cuidado** do autor"
+    ]
+   },
+   {
+    "titulo": "Honra",
+    "folhas": [
+     "Calúnia: fato falso que é **crime**",
+     "Difamação: fato que fere a **reputação**",
+     "Injúria: ofende **dignidade** ou decoro",
+     "Rede social: pena em **triplo**"
+    ]
+   },
+   {
+    "titulo": "Liberdade e casa",
+    "folhas": [
+     "Ameaça: mal injusto **e** grave",
+     "Perseguição: conduta **repetida**",
+     "Crime em andamento: entra a **qualquer hora**"
+    ]
+   }
+  ]
+ }
+}

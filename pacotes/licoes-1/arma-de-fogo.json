@@ -1,0 +1,838 @@
+{
+ "chave": "arma-de-fogo",
+ "nome": "Arma de fogo: posse, porte e pena",
+ "promessa": "Onde a arma está muda o crime. Veja também quem autoriza, a regra da guarda municipal e o aumento novo de 2026.",
+ "assunto": "Lei 10.826/2003 - Estatuto do Desarmamento",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 11,
+ "ordem": 140,
+ "fonte": {
+  "nome": "Lei 10.826/2003, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "onde",
+   "titulo": "Posse é em casa, porte é na rua",
+   "tente": {
+    "caso": "Um comerciante guarda na loja dele, da qual é o dono, uma arma de uso permitido em situação irregular. A arma não sai de lá.",
+    "enunciado": "Qual é o crime?",
+    "alternativas": [
+     "Porte ilegal",
+     "Posse irregular",
+     "Comércio ilegal"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ele guarda a arma na loja de que é o dono. Isso a lei chama de posse.",
+     "Art. 12. Local de trabalho conta, porque ele é o titular do estabelecimento.",
+     "Ele guarda a arma, não vende."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Pergunte primeiro onde a arma está. Dentro da casa ou do trabalho de quem responde pelo lugar, é posse.",
+     "O empregado que leva a arma para a loja do patrão não é o titular. O art. 12 não serve para ele.",
+     "A pena do porte é maior. E muda o nome, de detenção para reclusão."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Posse irregular, artigo 12: arma em casa ou no local de trabalho do titular ou responsável legal, detenção de 1 a 3 anos. Porte ilegal, artigo 14: arma levada consigo ou transportada sem autorização, reclusão de 2 a 4 anos.",
+     "lados": [
+      {
+       "titulo": "Posse, art. 12",
+       "tom": "quase",
+       "itens": [
+        "Em casa ou dependência dela",
+        "No trabalho, se titular ou responsável legal",
+        "Detenção, de 1 a 3 anos, e multa"
+       ]
+      },
+      {
+       "titulo": "Porte, art. 14",
+       "tom": "nao",
+       "itens": [
+        "Leva consigo ou transporta",
+        "Sem autorização",
+        "Reclusão, de 2 a 4 anos, e multa"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 12",
+      "texto": "Possuir ou manter sob sua guarda arma de fogo, acessório ou munição, de uso permitido, em desacordo [...] no interior de sua residência ou dependência desta, ou, ainda no seu local de trabalho, desde que seja o titular ou o responsável legal do estabelecimento ou empresa",
+      "marcar": [
+       "Possuir ou manter sob sua guarda",
+       "interior de sua residência",
+       "local de trabalho",
+       "titular ou o responsável legal"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 14",
+      "texto": "Portar, deter, adquirir, fornecer, receber, ter em depósito, transportar [...] manter sob guarda ou ocultar arma de fogo, acessório ou munição, de uso permitido, sem autorização e em desacordo com determinação legal ou regulamentar",
+      "marcar": [
+       "Portar",
+       "transportar",
+       "de uso permitido",
+       "sem autorização"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "desde que seja o titular ou o responsável legal",
+     "para": "ainda que seja simples empregado",
+     "aviso": "Local de trabalho só é posse para quem responde pelo estabelecimento."
+    },
+    "macete": {
+     "frase": "Posse pousa em casa. Porte passeia na rua."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A posse irregular de arma de uso permitido, no local de trabalho, exige que o agente seja",
+     "alternativas": [
+      "empregado registrado da empresa.",
+      "vigilante contratado do estabelecimento.",
+      "titular ou responsável legal do local.",
+      "sócio ou qualquer empregado do local."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Ser empregado não basta para o art. 12.",
+      "A lei não fala em vigilante.",
+      "Art. 12, no final.",
+      "A parte do \"qualquer empregado\" derruba a frase."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A pena da posse irregular de arma de fogo de uso permitido é de",
+     "alternativas": [
+      "detenção, de 1 a 3 anos, e multa.",
+      "reclusão, de 1 a 3 anos, e multa.",
+      "detenção, de 2 a 4 anos, e multa.",
+      "reclusão, de 2 a 4 anos, e multa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 12.",
+      "O tempo está certo, mas a posse é detenção.",
+      "O tempo é o do porte.",
+      "É a pena do porte, no art. 14."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Dirigir pela cidade com arma de uso permitido no carro, sem autorização, é conduta do crime de",
+     "alternativas": [
+      "posse irregular de arma de fogo.",
+      "omissão de cautela.",
+      "disparo de arma de fogo.",
+      "porte ilegal de arma de fogo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O carro na rua não é residência nem local de trabalho do art. 12.",
+      "Omissão de cautela é deixar menor pegar a arma.",
+      "Não houve disparo.",
+      "Art. 14. Transportar está entre os verbos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "papel",
+   "titulo": "Registro guarda, porte autoriza",
+   "tente": {
+    "caso": "Um morador tem o certificado de registro da arma em dia. Ele acha que, com esse papel, pode andar armado.",
+    "enunciado": "O certificado de registro permite isso?",
+    "alternativas": [
+     "Sim, o registro vale em todo o país",
+     "Sim, mas só dentro da cidade em que mora",
+     "Não, ele só pode manter a arma parada"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Para andar armado é preciso outra autorização, a de porte.",
+     "O registro não dá porte, nem na cidade dele.",
+     "Art. 5º. Autoriza manter a arma em casa, ou no trabalho de que ele é titular."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São dois papéis. O registro deixa manter a arma parada. O porte deixa andar com ela.",
+     "A Polícia Federal cuida dos dois, sempre com autorização do Sinarm.",
+     "Arma de uso restrito é diferente. O registro dela fica no Comando do Exército."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Registro: manter a arma em casa ou no trabalho, expedido pela Polícia Federal com autorização do Sinarm. Porte de uso permitido: andar com a arma, autorizado pela Polícia Federal após o Sinarm. Uso restrito: registro no Comando do Exército.",
+     "lados": [
+      {
+       "titulo": "Registro",
+       "itens": [
+        "Manter em casa ou no trabalho",
+        "Polícia Federal, com autorização do Sinarm"
+       ]
+      },
+      {
+       "titulo": "Porte de uso permitido",
+       "itens": [
+        "Andar com a arma",
+        "Polícia Federal, após autorização do Sinarm"
+       ]
+      },
+      {
+       "titulo": "Uso restrito",
+       "itens": [
+        "Registro no Comando do Exército"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 3º, parágrafo único",
+      "texto": "As armas de fogo de uso restrito serão registradas no Comando do Exército, na forma do regulamento desta Lei.",
+      "marcar": [
+       "uso restrito",
+       "Comando do Exército"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 5º, caput e § 1º",
+      "texto": "[...] autoriza o seu proprietário a manter a arma de fogo exclusivamente no interior de sua residência ou domicílio [...] § 1º O certificado de registro de arma de fogo será expedido pela Polícia Federal e será precedido de autorização do Sinarm.",
+      "marcar": [
+       "exclusivamente no interior de sua residência",
+       "expedido pela Polícia Federal",
+       "precedido de autorização do Sinarm"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 10",
+      "texto": "A autorização para o porte de arma de fogo de uso permitido, em todo o território nacional, é de competência da Polícia Federal e somente será concedida após autorização do Sinarm.",
+      "marcar": [
+       "competência da Polícia Federal",
+       "após autorização do Sinarm"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "é de competência da Polícia Federal",
+     "para": "é de competência da Polícia Civil",
+     "aviso": "Ela troca o órgão. Polícia Federal autoriza o porte de uso permitido, e o Exército registra a arma restrita."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A autorização para o porte de arma de uso permitido é de competência",
+     "alternativas": [
+      "do Sinarm, após autorização da Polícia Federal.",
+      "da Polícia Federal, após autorização do Sinarm.",
+      "do Comando do Exército, após ouvir o Sinarm.",
+      "da Secretaria de Segurança Pública do Estado."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A frase inverteu os papéis.",
+      "Art. 10.",
+      "O Exército aparece no registro da arma de uso restrito.",
+      "O art. 10 não dá essa competência ao Estado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "As armas de fogo de uso restrito serão registradas",
+     "alternativas": [
+      "na Polícia Federal.",
+      "na Polícia Civil do Estado.",
+      "na Secretaria Nacional de Segurança.",
+      "no Comando do Exército."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É quem expede o certificado de registro do art. 5º.",
+      "Órgão trocado.",
+      "Órgão trocado.",
+      "Art. 3º, parágrafo único."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guarda",
+   "titulo": "Guarda porta arma, seja qual for o tamanho da cidade",
+   "tente": {
+    "caso": "Um Município tem 80 mil habitantes. Um morador diz que a guarda de lá só pode ter porte se a cidade passar de 500 mil.",
+    "enunciado": "Pelo texto em vigor, o morador está certo?",
+    "alternativas": [
+     "Não, a exigência de habitantes caiu",
+     "Sim, a lei exige mais de 500 mil habitantes",
+     "Sim, ou então ser capital de Estado"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 6º, III. A página anota que essas expressões foram declaradas inconstitucionais na ADIN 5538.",
+     "Essa expressão está riscada na página da lei.",
+     "A parte das capitais também está riscada."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O porte é proibido como regra, e a guarda municipal está na lista das exceções. O texto antigo pedia capital ou cidade grande, e isso foi declarado inconstitucional.",
+     "Não é porte solto. Depende de formação funcional e segue o regulamento.",
+     "Dois parágrafos convivem na página. O § 1º fala em arma mesmo fora de serviço, sem validade nacional para a guarda. O § 7º diz que guarda de região metropolitana, como a de Itaitinga, terá porte em serviço. Leia qual deles a questão cita."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "A guarda tem: porte em qualquer tamanho de cidade, mesmo fora de serviço pelo § 1º, em serviço na região metropolitana pelo § 7º, e compra de arma antes dos 25 anos. A guarda não tem: validade nacional do porte pelo parágrafo primeiro, nem porte sem formação funcional.",
+     "lados": [
+      {
+       "titulo": "A guarda tem",
+       "tom": "ok",
+       "itens": [
+        "Porte em cidade de qualquer tamanho",
+        "§ 1º: mesmo fora de serviço",
+        "§ 7º: em região metropolitana, em serviço",
+        "Compra de arma antes dos 25 anos"
+       ]
+      },
+      {
+       "titulo": "A guarda não tem",
+       "tom": "nao",
+       "itens": [
+        "Validade nacional pelo § 1º",
+        "Porte sem formação funcional"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 6º, III, e § 3º",
+      "texto": "III - os integrantes das guardas municipais [...] e dos Municípios, nas condições estabelecidas no regulamento desta Lei; [...] § 3º A autorização para o porte de arma de fogo das guardas municipais está condicionada à formação funcional de seus integrantes em estabelecimentos de ensino de atividade policial [...]",
+      "marcar": [
+       "guardas municipais",
+       "nas condições estabelecidas no regulamento",
+       "condicionada à formação funcional"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 6º, § 1º",
+      "texto": "As pessoas previstas nos incisos I, II, III, V e VI do caput deste artigo terão direito de portar arma de fogo de propriedade particular ou fornecida pela respectiva corporação [...] mesmo fora de serviço, nos termos do regulamento [...] com validade em âmbito nacional para aquelas constantes dos incisos I, II, V e VI.",
+      "marcar": [
+       "I, II, III, V e VI",
+       "mesmo fora de serviço",
+       "com validade em âmbito nacional",
+       "I, II, V e VI."
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 6º, § 7º",
+      "texto": "Aos integrantes das guardas municipais dos Municípios que integram regiões metropolitanas será autorizado porte de arma de fogo, quando em serviço.",
+      "marcar": [
+       "regiões metropolitanas",
+       "quando em serviço"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "condicionada à formação funcional",
+     "para": "condicionada à população superior a 500 mil habitantes",
+     "aviso": "O número 500 mil era do texto antigo do inciso III, hoje riscado na página da lei."
+    },
+    "macete": {
+     "frase": "Guarda é o três. O três porta, mas não atravessa o país."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O porte de arma das guardas municipais, no § 3º do art. 6º, está condicionado",
+     "alternativas": [
+      "à população superior a 500 mil habitantes.",
+      "à formação funcional de seus integrantes.",
+      "à idade mínima de 25 anos dos integrantes.",
+      "ao tempo mínimo de 5 anos na carreira."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Era do texto antigo, declarado inconstitucional.",
+      "Art. 6º, § 3º, em estabelecimento de ensino de atividade policial.",
+      "A guarda está ressalvada do limite de idade do art. 28.",
+      "Tempo de carreira não é a condição do § 3º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em regra, é vedado adquirir arma de fogo ao menor de",
+     "alternativas": [
+      "18 anos",
+      "21 anos",
+      "25 anos",
+      "30 anos"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Dezoito anos aparece no crime de omissão de cautela.",
+      "Número trocado.",
+      "Art. 28. A guarda municipal está entre as ressalvas.",
+      "Número trocado."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: pelo § 1º do art. 6º, o porte do guarda municipal tem validade em âmbito nacional.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A validade nacional é só dos incisos I, II, V e VI.",
+      "Art. 6º, § 1º. A guarda é o inciso III, que ficou fora dessa parte."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Pelo § 7º do art. 6º, aos guardas de Municípios que integram regiões metropolitanas será autorizado porte",
+     "alternativas": [
+      "com validade em todo o país.",
+      "somente com arma particular.",
+      "após 5 anos de efetivo exercício.",
+      "quando em serviço."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Validade nacional é assunto do § 1º, e não alcança a guarda.",
+      "O § 7º não fala em arma particular.",
+      "O § 7º não pede tempo de carreira.",
+      "Art. 6º, § 7º. O § 1º é que fala em mesmo fora de serviço."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "escada",
+   "titulo": "Restrito pesa mais, proibido pesa ainda mais",
+   "tente": {
+    "caso": "A guarnição acha, em uma casa, uma arma de uso restrito sem autorização. O dono diz que é só posse, porque ela nunca saiu dali.",
+    "enunciado": "Em qual crime ele se encaixa?",
+    "alternativas": [
+     "Posse ou porte de uso restrito, do art. 16",
+     "Posse irregular de uso permitido, do art. 12",
+     "Omissão de cautela com a arma, do art. 13"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 16. Possuir e portar estão no mesmo artigo quando a arma é restrita.",
+     "O art. 12 é só para arma de uso permitido.",
+     "Omissão de cautela é deixar menor ou pessoa com deficiência mental pegar a arma."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Na arma restrita não adianta discutir se é casa ou rua. Possuir e portar dão no mesmo crime.",
+     "A pena sobe com o tipo de arma. A de uso proibido fica no topo.",
+     "Nessa escada, só a posse de arma permitida é detenção. Do porte para cima, reclusão."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Penas em anos. Posse de arma permitida, 1 a 3. Porte de arma permitida, 2 a 4. Arma de uso restrito, posse ou porte, 3 a 6. Arma de uso proibido, 4 a 12.",
+     "itens": [
+      {
+       "valor": "1-3",
+       "nome": "Posse, uso permitido",
+       "detalhe": "Art. 12, detenção"
+      },
+      {
+       "valor": "2-4",
+       "nome": "Porte, uso permitido",
+       "detalhe": "Art. 14, reclusão"
+      },
+      {
+       "valor": "3-6",
+       "nome": "Uso restrito, posse ou porte",
+       "detalhe": "Art. 16, reclusão"
+      },
+      {
+       "valor": "4-12",
+       "nome": "Uso proibido",
+       "detalhe": "Art. 16, § 2º, reclusão de 4 a 12 anos"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 16 e pena",
+      "texto": "Possuir, deter, portar, adquirir, fornecer, receber, ter em depósito, transportar, ceder, ainda que gratuitamente [...] manter sob sua guarda ou ocultar arma de fogo, acessório ou munição de uso restrito, sem autorização e em desacordo com determinação legal ou regulamentar [...] Pena – reclusão, de 3 (três) a 6 (seis) anos, e multa.",
+      "marcar": [
+       "Possuir",
+       "portar",
+       "uso restrito",
+       "3 (três) a 6 (seis) anos"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 16, § 2º",
+      "texto": "Se as condutas descritas no caput e no § 1º deste artigo envolverem arma de fogo de uso proibido, a pena é de reclusão, de 4 (quatro) a 12 (doze) anos.",
+      "marcar": [
+       "uso proibido",
+       "4 (quatro) a 12 (doze) anos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "de uso proibido, a pena é de reclusão, de 4 (quatro) a 12 (doze) anos",
+     "para": "de uso proibido, a pena é de reclusão, de 3 a 6 anos",
+     "aviso": "Restrito e proibido não são sinônimos aqui. Cada um tem a sua pena."
+    },
+    "macete": {
+     "frase": "A escada começa em 1, 2, 3, 4: posse, porte, restrito, proibido.",
+     "letras": [
+      {
+       "letra": "1",
+       "vale": "Posse de arma permitida"
+      },
+      {
+       "letra": "2",
+       "vale": "Porte de arma permitida"
+      },
+      {
+       "letra": "3",
+       "vale": "Arma de uso restrito"
+      },
+      {
+       "letra": "4",
+       "vale": "Arma de uso proibido"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Possuir, em casa e sem autorização, arma de fogo de uso restrito tem pena de",
+     "alternativas": [
+      "detenção, de 1 a 3 anos, e multa.",
+      "reclusão, de 2 a 4 anos, e multa.",
+      "reclusão, de 3 a 6 anos, e multa.",
+      "reclusão, de 4 a 12 anos."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É a da posse de arma de uso permitido.",
+      "É a do porte de arma de uso permitido.",
+      "Art. 16, caput.",
+      "É a da arma de uso proibido."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Se a conduta do art. 16 envolver arma de fogo de uso proibido, a pena é de",
+     "alternativas": [
+      "reclusão, de 4 a 12 anos.",
+      "reclusão, de 4 a 8 anos.",
+      "reclusão, de 6 a 12 anos.",
+      "detenção, de 4 a 12 anos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 16, § 2º.",
+      "O máximo é doze.",
+      "O mínimo é quatro.",
+      "O tempo está certo, mas é reclusão."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cautela",
+   "titulo": "Descuido com a arma também é crime",
+   "tente": {
+    "caso": "Um pai deixa a arma, que é registrada, na mesa da sala. O filho de 12 anos pega a arma. Ninguém se fere.",
+    "enunciado": "O pai cometeu crime?",
+    "alternativas": [
+     "Não, porque ninguém se feriu",
+     "Sim, o crime de omissão de cautela",
+     "Não, porque a arma é registrada"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O texto não fala em ferimento. Basta o menor se apoderar da arma.",
+     "Art. 13. Ele não tomou as cautelas necessárias.",
+     "O registro não dispensa o cuidado."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem tem arma responde pelo cuidado com ela. A lei protege o menor de 18 anos e a pessoa com deficiência mental.",
+     "Empresa de segurança ou de transporte de valores tem outro dever. Se uma arma some, o responsável registra a ocorrência e avisa a Polícia Federal em 24 horas."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Quando some uma arma da empresa de segurança ou de transporte de valores: registrar a ocorrência policial, comunicar à Polícia Federal, tudo nas primeiras 24 horas depois do fato.",
+     "itens": [
+      {
+       "nome": "A arma sumiu",
+       "detalhe": "perda, furto, roubo ou outro extravio"
+      },
+      {
+       "nome": "Ocorrência policial",
+       "detalhe": "o responsável pela empresa registra"
+      },
+      {
+       "nome": "Polícia Federal",
+       "detalhe": "ele também comunica"
+      },
+      {
+       "nome": "Prazo",
+       "detalhe": "primeiras 24 horas depois do fato"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 13",
+      "texto": "Deixar de observar as cautelas necessárias para impedir que menor de 18 (dezoito) anos ou pessoa portadora de deficiência mental se apodere de arma de fogo que esteja sob sua posse ou que seja de sua propriedade",
+      "marcar": [
+       "cautelas necessárias",
+       "menor de 18 (dezoito) anos",
+       "deficiência mental"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 13, parágrafo único",
+      "texto": "[...] proprietário ou diretor responsável de empresa de segurança e transporte de valores que deixarem de registrar ocorrência policial e de comunicar à Polícia Federal perda, furto, roubo ou outras formas de extravio [...] nas primeiras 24 (vinte quatro) horas depois de ocorrido o fato",
+      "marcar": [
+       "registrar ocorrência policial e de comunicar à Polícia Federal",
+       "24 (vinte quatro) horas"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "nas primeiras 24 (vinte quatro) horas",
+     "para": "nas primeiras 48 (quarenta e oito) horas",
+     "aviso": "Além do número, confira o órgão. A comunicação é à Polícia Federal."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Comete omissão de cautela quem deixa arma sua ao alcance de alguém e ela é tomada por",
+     "alternativas": [
+      "menor de 16 anos, apenas.",
+      "qualquer pessoa sem porte de arma.",
+      "menor de 21 anos ou pessoa com deficiência mental.",
+      "menor de 18 anos ou pessoa com deficiência mental."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A idade foi trocada, e falta a outra parte.",
+      "O art. 13 protege só dois grupos.",
+      "A idade foi trocada.",
+      "Art. 13, caput."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A empresa de segurança teve uma arma furtada. O responsável deve registrar a ocorrência e comunicar",
+     "alternativas": [
+      "à Polícia Federal, em 24 horas.",
+      "à Polícia Federal, em 48 horas.",
+      "ao Ministério Público, em 48 horas.",
+      "ao Comando do Exército, em 24 horas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 13, parágrafo único.",
+      "O órgão está certo, mas o prazo foi trocado.",
+      "Órgão e prazo foram trocados.",
+      "O prazo está certo, mas o órgão foi trocado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aumento",
+   "titulo": "Aumentos: metade para o guarda, 2/3 com droga",
+   "tente": {
+    "caso": "Um guarda municipal é condenado por porte ilegal de arma de uso permitido.",
+    "enunciado": "O cargo dele muda a pena?",
+    "alternativas": [
+     "Não, a pena é igual para todos",
+     "Sim, diminui, porque ele é da segurança",
+     "Sim, a pena é aumentada da metade"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O art. 20 trata de modo diferente quem é dos órgãos do art. 6º.",
+     "É o contrário. A lei cobra mais dele.",
+     "Art. 20, I. A guarda está no art. 6º."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem é dos órgãos e empresas autorizados a ter arma responde com pena maior. A metade também vale para o reincidente específico.",
+     "Desde 2026 há outro aumento, de dois terços, quando a arma se liga ao crime de drogas.",
+     "A posse do art. 12 fica fora do aumento da metade, mas entra no de dois terços."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Aumento da metade, artigo 20: integrante dos órgãos e empresas dos artigos 6º, 7º e 8º, ou reincidente específico, nos crimes dos artigos 14 a 18. Aumento de dois terços, artigo 21-A: ligação com crime de drogas, nos artigos 12, 14 e 16.",
+     "lados": [
+      {
+       "titulo": "Metade, art. 20",
+       "tom": "quase",
+       "itens": [
+        "Integrante de órgão ou empresa autorizada",
+        "Reincidente específico",
+        "Crimes dos arts. 14 a 18"
+       ]
+      },
+      {
+       "titulo": "Dois terços, art. 21-A",
+       "tom": "nao",
+       "itens": [
+        "Arma ligada ao crime de drogas",
+        "Crimes dos arts. 12, 14 e 16"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 10.826/2003, art. 20",
+      "texto": "Nos crimes previstos nos arts. 14, 15, 16, 17 e 18, a pena é aumentada da metade se: I - forem praticados por integrante dos órgãos e empresas referidas nos arts. 6º, 7º e 8º desta Lei; ou II - o agente for reincidente específico em crimes dessa natureza.",
+      "marcar": [
+       "aumentada da metade",
+       "integrante dos órgãos e empresas",
+       "reincidente específico"
+      ]
+     },
+     {
+      "base": "Lei 10.826/2003, art. 21-A",
+      "texto": "Nos crimes previstos nos arts. 12, 14 e 16 desta Lei, a pena é aumentada de 2/3 (dois terços) se o crime for praticado em concurso com crime previsto na Lei nº 11.343, de 23 de agosto de 2006, estiver diretamente ligado ao comércio ilícito de entorpecentes ou o artefato tiver sido utilizado para assegurar o sucesso da mercancia.",
+      "marcar": [
+       "arts. 12, 14 e 16",
+       "2/3 (dois terços)",
+       "comércio ilícito de entorpecentes"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a pena é aumentada da metade",
+     "para": "a pena é aumentada de um terço",
+     "aviso": "São duas frações na lei para dois motivos. Metade é por quem comete. Dois terços, pela ligação com droga."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "No porte ilegal de arma praticado por integrante de guarda municipal, a pena é",
+     "alternativas": [
+      "reduzida da metade",
+      "aumentada de um sexto",
+      "aumentada de um terço",
+      "aumentada da metade"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É aumento, e não redução.",
+      "Fração trocada.",
+      "Fração trocada.",
+      "Art. 20, I."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O aumento de dois terços do art. 21-A alcança os crimes dos arts. 12, 14 e 16 quando",
+     "alternativas": [
+      "há ligação com o comércio ilícito de drogas.",
+      "o agente é reincidente específico.",
+      "o agente é integrante da guarda municipal.",
+      "a arma não tem registro em órgão algum."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 21-A. Vale também se houver concurso com crime da Lei 11.343.",
+      "Esse é o motivo do aumento da metade, no art. 20, II.",
+      "Esse é o motivo do aumento da metade, no art. 20, I.",
+      "Falta de registro não é o motivo do art. 21-A."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: o reincidente específico tem a pena do porte ilegal aumentada da metade.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 20, II.",
+      "A reincidência específica está no inciso II do art. 20."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Estatuto do Desarmamento",
+  "ramos": [
+   {
+    "titulo": "Onde a arma está",
+    "folhas": [
+     "Em casa ou no trabalho do titular: **posse**",
+     "Levada consigo, sem autorização: **porte**"
+    ]
+   },
+   {
+    "titulo": "Quem autoriza",
+    "folhas": [
+     "Porte de uso permitido: **Polícia Federal**",
+     "Antes, autorização do **Sinarm**",
+     "Arma restrita se registra no **Exército**"
+    ]
+   },
+   {
+    "titulo": "Guarda municipal",
+    "folhas": [
+     "Porte depende de **formação** funcional",
+     "Validade nacional: **não** pelo § 1º",
+     "Limite de **25** anos não vale para a guarda"
+    ]
+   },
+   {
+    "titulo": "Penas em anos: 1, 2, 3, 4",
+    "folhas": [
+     "Posse: **1 a 3**, detenção",
+     "Porte: **2 a 4**, reclusão",
+     "Restrito: **3 a 6**",
+     "Proibido: **4 a 12**"
+    ]
+   },
+   {
+    "titulo": "Cautela",
+    "folhas": [
+     "Menor de **18** ou pessoa com deficiência mental",
+     "Empresa avisa a Polícia Federal em **24** horas"
+    ]
+   },
+   {
+    "titulo": "Aumentos",
+    "folhas": [
+     "Integrante ou reincidente específico: **metade**",
+     "Ligação com droga: **dois terços**"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,803 @@
+{
+ "chave": "maria-da-penha",
+ "nome": "Maria da Penha: o que mudou e o que cai",
+ "promessa": "Onde a lei vale, as seis formas de violência, quem afasta o agressor e os prazos. Tudo com o texto de 2026.",
+ "assunto": "Lei 11.340/2006 - Lei Maria da Penha",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 12,
+ "ordem": 80,
+ "fonte": {
+  "nome": "Lei 11.340/2006, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11340.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "A lei mudou bastante em 2026, e apostila que fala em cinco formas de violência está velha. Em agosto de 2026, no Tema 1.412, o STF decidiu que a medida protetiva vale para toda violência de gênero contra a mulher, mesmo sem vínculo doméstico, familiar ou afetivo. Esta lição ensina o texto da lei.",
+ "ideias": [
+  {
+   "id": "onde",
+   "titulo": "Não precisa morar junto",
+   "tente": {
+    "caso": "Uma mulher é ameaçada pelo ex-namorado. Os dois namoraram por um ano e nunca moraram na mesma casa.",
+    "enunciado": "A Lei Maria da Penha pode ser aplicada?",
+    "alternativas": [
+     "Não, eles nunca moraram juntos",
+     "Não, o namoro já terminou",
+     "Sim, basta a relação íntima de afeto"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Morar junto não é exigido.",
+     "A lei alcança quem conviveu, e não só quem convive.",
+     "Art. 5º, III. Independe de coabitação."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São três portas de entrada. A casa, a família e a relação íntima de afeto. Basta uma.",
+     "Na casa, não precisa ser parente. Até quem está ali de vez em quando conta.",
+     "A lei vale também para relações entre mulheres, porque independe de orientação sexual."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três portas. Unidade doméstica: convívio na casa, com ou sem vínculo familiar. Família: parentes ou quem se considera parente. Relação íntima de afeto: atual ou passada, mesmo sem morar junto.",
+     "lados": [
+      {
+       "titulo": "Casa",
+       "itens": [
+        "Com ou sem vínculo familiar",
+        "Até quem se agrega de vez em quando"
+       ]
+      },
+      {
+       "titulo": "Família",
+       "itens": [
+        "Parentes",
+        "Quem se considera parente"
+       ]
+      },
+      {
+       "titulo": "Afeto",
+       "itens": [
+        "Atual ou passado",
+        "Sem precisar morar junto"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 5º, I",
+      "texto": "no âmbito da unidade doméstica, compreendida como o espaço de convívio permanente de pessoas, com ou sem vínculo familiar, inclusive as esporadicamente agregadas",
+      "marcar": [
+       "com ou sem vínculo familiar",
+       "esporadicamente agregadas"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 5º, III",
+      "texto": "em qualquer relação íntima de afeto, na qual o agressor conviva ou tenha convivido com a ofendida, independentemente de coabitação.",
+      "marcar": [
+       "conviva ou tenha convivido",
+       "independentemente de coabitação"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "independentemente de coabitação",
+     "para": "desde que haja coabitação",
+     "aviso": "Coabitação é morar na mesma casa. A lei dispensa."
+    },
+    "macete": {
+     "frase": "CFA: casa, família, afeto. Uma porta aberta já basta.",
+     "letras": [
+      {
+       "letra": "C",
+       "vale": "Casa, a unidade doméstica"
+      },
+      {
+       "letra": "F",
+       "vale": "Família"
+      },
+      {
+       "letra": "A",
+       "vale": "Afeto"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Na relação íntima de afeto, a Lei Maria da Penha exige que o agressor",
+     "alternativas": [
+      "conviva ou tenha convivido com a ofendida.",
+      "more com a ofendida na data do fato.",
+      "seja casado ou viva em união estável com ela.",
+      "tenha vínculo familiar com a ofendida."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 5º, III, e independe de coabitação.",
+      "Coabitação é dispensada.",
+      "Namoro atual ou passado também entra.",
+      "Vínculo familiar é outra porta, a da família."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No âmbito da unidade doméstica, incluem-se as pessoas",
+     "alternativas": [
+      "com vínculo familiar, apenas.",
+      "com contrato de trabalho, apenas.",
+      "com ou sem vínculo familiar, exceto as esporádicas.",
+      "com ou sem vínculo familiar, inclusive as esporadicamente agregadas."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Sem vínculo também entra.",
+      "A lei não faz essa restrição.",
+      "As esporadicamente agregadas também entram.",
+      "Art. 5º, I."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "formas",
+   "titulo": "Agora são seis formas",
+   "tente": {
+    "caso": "Para atingir a ex-companheira, um homem agride a irmã dela, que a abriga em casa.",
+    "enunciado": "Para a Lei Maria da Penha, que forma de violência é essa?",
+    "alternativas": [
+     "Moral",
+     "Vicária",
+     "Patrimonial"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A moral é calúnia, difamação ou injúria.",
+     "Art. 7º, VI. Atinge alguém próximo para atingir a mulher.",
+     "A patrimonial recai sobre bens, documentos e recursos."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Até 2025 a lei listava cinco formas. Em 2026 entrou a sexta, a vicária. O alvo é a mulher, mas o golpe cai em um filho, um parente ou alguém da rede de apoio.",
+     "A lista tem a expressão \"entre outras\". Ela é de exemplos, não é fechada."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "As seis formas do artigo 7º: física, psicológica, sexual, patrimonial, moral e vicária. A vicária é a nova, de 2026.",
+     "itens": [
+      {
+       "nome": "Física",
+       "detalhe": "integridade ou saúde corporal"
+      },
+      {
+       "nome": "Psicológica",
+       "detalhe": "dano emocional e controle"
+      },
+      {
+       "nome": "Sexual"
+      },
+      {
+       "nome": "Patrimonial",
+       "detalhe": "bens, documentos, dinheiro"
+      },
+      {
+       "nome": "Moral",
+       "detalhe": "calúnia, difamação ou injúria"
+      },
+      {
+       "nome": "Vicária",
+       "detalhe": "atinge outra pessoa para atingir a mulher"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 7º, VI",
+      "texto": "a violência vicária, entendida como qualquer forma de violência praticada contra descendente, ascendente, dependente, enteado, parente, pessoa sob guarda ou responsabilidade direta da mulher ou pessoa de sua rede de apoio, com vistas a atingi-la.",
+      "marcar": [
+       "violência vicária",
+       "pessoa de sua rede de apoio",
+       "com vistas a atingi-la"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 7º, V",
+      "texto": "a violência moral, entendida como qualquer conduta que configure calúnia, difamação ou injúria.",
+      "marcar": [
+       "calúnia, difamação ou injúria"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "calúnia, difamação ou injúria",
+     "para": "constrangimento, humilhação e perseguição",
+     "aviso": "Ela mistura a moral com a psicológica. Moral é a dos três crimes contra a honra."
+    },
+    "macete": {
+     "frase": "Vicária lembra vice: outro sofre no lugar dela."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Reter os documentos pessoais e os instrumentos de trabalho da mulher é violência",
+     "alternativas": [
+      "moral.",
+      "psicológica.",
+      "patrimonial.",
+      "vicária."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Moral é calúnia, difamação ou injúria.",
+      "Pode causar abalo, mas a lei põe a conduta em outro inciso.",
+      "Art. 7º, IV.",
+      "Vicária atinge outra pessoa."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Entende-se por violência moral qualquer conduta que configure",
+     "alternativas": [
+      "calúnia, difamação ou injúria.",
+      "ameaça, perseguição ou insulto.",
+      "retenção de bens ou documentos.",
+      "ofensa à saúde corporal."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 7º, V.",
+      "São condutas próximas da psicológica.",
+      "É a patrimonial.",
+      "É a física."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: as formas de violência do art. 7º formam uma lista fechada.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O caput usa a expressão entre outras.",
+      "Art. 7º, caput. São formas de violência, entre outras."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "afasta",
+   "titulo": "Quem afasta: juiz, delegado, policial",
+   "tente": {
+    "caso": "Em um Município que não é sede de comarca, uma mulher corre risco. Não há delegado disponível no momento da denúncia.",
+    "enunciado": "Quem pode afastar o agressor do lar na hora?",
+    "alternativas": [
+     "Ninguém, só o juiz pode",
+     "O conselho tutelar",
+     "O policial"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A lei abriu duas saídas quando não há juiz por perto.",
+     "O conselho tutelar não está nessa lista.",
+     "Art. 12-C, III."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Pense em três degraus. Primeiro o juiz. Se a cidade não é sede de comarca, o delegado. Se nem delegado há na hora, o policial.",
+     "Quando não foi o juiz quem decidiu, ele precisa saber em 24 horas e decide se mantém, em mais 24."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Afastamento imediato do lar. Primeiro, o juiz. Segundo, o delegado, se o Município não é sede de comarca. Terceiro, o policial, se também não há delegado disponível. O juiz é comunicado em 24 horas e decide em igual prazo.",
+     "itens": [
+      {
+       "nome": "Juiz",
+       "detalhe": "autoridade judicial"
+      },
+      {
+       "nome": "Delegado",
+       "detalhe": "o Município não é sede de comarca"
+      },
+      {
+       "nome": "Policial",
+       "detalhe": "não é sede e não há delegado disponível"
+      },
+      {
+       "nome": "Juiz decide se mantém",
+       "detalhe": "comunicado em 24 horas, decide em igual prazo"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 12-C",
+      "texto": "[...] o agressor será imediatamente afastado do lar, domicílio ou local de convivência com a ofendida: I - pela autoridade judicial; II - pelo delegado de polícia, quando o Município não for sede de comarca; ou III - pelo policial, quando o Município não for sede de comarca e não houver delegado disponível no momento da denúncia.",
+      "marcar": [
+       "pela autoridade judicial",
+       "pelo delegado de polícia",
+       "pelo policial",
+       "não houver delegado disponível"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 12-C, § 1º",
+      "texto": "Nas hipóteses dos incisos II e III do caput deste artigo, o juiz será comunicado no prazo máximo de 24 (vinte e quatro) horas e decidirá, em igual prazo, sobre a manutenção ou a revogação da medida aplicada",
+      "marcar": [
+       "24 (vinte e quatro) horas",
+       "em igual prazo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "no prazo máximo de 24 (vinte e quatro) horas",
+     "para": "no prazo máximo de 48 (quarenta e oito) horas",
+     "aviso": "Quarenta e oito é o prazo do pedido de medida protetiva. Aqui são 24."
+    },
+    "macete": {
+     "frase": "JDP: juiz, delegado, policial. Só desce um degrau quando falta o de cima.",
+     "letras": [
+      {
+       "letra": "J",
+       "vale": "Juiz"
+      },
+      {
+       "letra": "D",
+       "vale": "Delegado"
+      },
+      {
+       "letra": "P",
+       "vale": "Policial"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O delegado de polícia pode afastar o agressor do lar quando",
+     "alternativas": [
+      "o juiz estiver em período de férias.",
+      "a ofendida pedir por escrito a medida.",
+      "houver concordância do Ministério Público.",
+      "o Município não for sede de comarca."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Férias não é a condição da lei.",
+      "O inciso II não exige pedido escrito.",
+      "O Ministério Público é apenas cientificado.",
+      "Art. 12-C, II."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Afastado o agressor pelo policial, o juiz será comunicado no prazo máximo de",
+     "alternativas": [
+      "12 horas",
+      "24 horas",
+      "48 horas",
+      "72 horas"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Prazo trocado.",
+      "Art. 12-C, § 1º. E decide em igual prazo.",
+      "Esse é o prazo do expediente das medidas protetivas.",
+      "Prazo trocado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medida",
+   "titulo": "Medida protetiva não depende de boletim",
+   "tente": {
+    "caso": "Uma mulher pede medida protetiva. Ela ainda não registrou boletim de ocorrência e não há inquérito.",
+    "enunciado": "O juiz pode conceder?",
+    "alternativas": [
+     "Sim, a lei dispensa o boletim",
+     "Não, precisa do boletim antes",
+     "Não, precisa ouvir o agressor antes"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 19, § 5º.",
+     "O texto diz que independe do registro de boletim.",
+     "A concessão pode ser de imediato, sem audiência das partes."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A medida existe para proteger, não para punir. Por isso ela não espera processo, inquérito, boletim nem audiência.",
+     "Ela dura enquanto durar o risco. A lei não fixa um número de meses.",
+     "O caminho normal tem dois prazos iguais. A polícia manda o pedido em 48 horas e o juiz decide em 48 horas."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "A ofendida pede. A polícia remete o pedido ao juiz em 48 horas. O juiz decide em 48 horas. A medida vale enquanto persistir o risco.",
+     "itens": [
+      {
+       "nome": "Pedido da ofendida",
+       "detalhe": "boletim não é condição"
+      },
+      {
+       "nome": "Polícia remete ao juiz",
+       "detalhe": "48 horas"
+      },
+      {
+       "nome": "Juiz decide",
+       "detalhe": "48 horas"
+      },
+      {
+       "nome": "Medida vale",
+       "detalhe": "enquanto persistir o risco"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 19, § 5º",
+      "texto": "As medidas protetivas de urgência serão concedidas independentemente da tipificação penal da violência, do ajuizamento de ação penal ou cível, da existência de inquérito policial ou do registro de boletim de ocorrência.",
+      "marcar": [
+       "independentemente",
+       "inquérito policial",
+       "boletim de ocorrência"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 19, § 6º",
+      "texto": "As medidas protetivas de urgência vigorarão enquanto persistir risco à integridade física, psicológica, sexual, patrimonial ou moral da ofendida ou de seus dependentes.",
+      "marcar": [
+       "enquanto persistir risco",
+       "ou de seus dependentes"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 12, III",
+      "texto": "remeter, no prazo de 48 (quarenta e oito) horas, expediente apartado ao juiz com o pedido da ofendida, para a concessão de medidas protetivas de urgência",
+      "marcar": [
+       "48 (quarenta e oito) horas"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "enquanto persistir risco",
+     "para": "pelo prazo máximo de seis meses",
+     "aviso": "A lei liga a medida ao risco, não ao calendário."
+    },
+    "macete": {
+     "frase": "48 da polícia, 48 do juiz. Enquanto houver risco, a medida fica."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "As medidas protetivas de urgência vigorarão",
+     "alternativas": [
+      "pelo prazo de 90 dias, prorrogável.",
+      "até o fim do inquérito policial.",
+      "até a sentença da ação penal.",
+      "enquanto persistir o risco."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A lei não fixa esse prazo.",
+      "Ela nem depende de inquérito.",
+      "Ela nem depende de ação penal.",
+      "Art. 19, § 6º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A autoridade policial deve remeter ao juiz o expediente com o pedido da ofendida no prazo de",
+     "alternativas": [
+      "48 horas",
+      "24 horas",
+      "72 horas",
+      "5 dias"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 12, III.",
+      "Vinte e quatro horas é a comunicação do afastamento do lar.",
+      "Prazo trocado.",
+      "Prazo trocado."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a medida protetiva só pode ser concedida após manifestação do Ministério Público.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A medida pode ser concedida de imediato.",
+      "Art. 19, § 1º. O Ministério Público é prontamente comunicado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "descumpriu",
+   "titulo": "Descumprir a medida: reclusão, de 2 a 5 anos",
+   "tente": {
+    "caso": "Um homem proibido de se aproximar da ex-mulher é preso em flagrante no portão dela. Ele quer pagar fiança na delegacia.",
+    "enunciado": "O delegado pode conceder a fiança?",
+    "alternativas": [
+     "Sim, porque a pena é baixa",
+     "Sim, se ele prometer não voltar",
+     "Não, só o juiz pode"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A pena subiu, e a regra da fiança é própria.",
+     "Promessa não muda quem decide.",
+     "Art. 24-A, § 2º."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Descumprir a medida é crime por si só, mesmo sem nova agressão.",
+     "A pena já foi de detenção, de 3 meses a 2 anos. Desde 2024 é reclusão de 2 a 5 anos, com multa.",
+     "Não importa se a medida veio de juiz cível ou criminal."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Descumprir medida protetiva. Antes: detenção, de 3 meses a 2 anos. Agora: reclusão, de 2 a 5 anos, e multa. No flagrante, só o juiz concede fiança.",
+     "lados": [
+      {
+       "titulo": "Texto antigo",
+       "itens": [
+        "Detenção, de 3 meses a 2 anos"
+       ]
+      },
+      {
+       "titulo": "Texto em vigor",
+       "tom": "nao",
+       "itens": [
+        "Reclusão, de 2 a 5 anos, e multa",
+        "Fiança só com o juiz"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 24-A",
+      "texto": "Descumprir decisão judicial que defere medidas protetivas de urgência previstas nesta Lei: Pena – reclusão, de 2 (dois) a 5 (cinco) anos, e multa.",
+      "marcar": [
+       "Descumprir decisão judicial",
+       "reclusão, de 2 (dois) a 5 (cinco) anos"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 24-A, § 2º",
+      "texto": "Na hipótese de prisão em flagrante, apenas a autoridade judicial poderá conceder fiança.",
+      "marcar": [
+       "apenas a autoridade judicial"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "reclusão, de 2 (dois) a 5 (cinco) anos",
+     "para": "detenção, de 3 (três) meses a 2 (dois) anos",
+     "aviso": "Essa é a pena antiga, e muita apostila ainda traz."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A pena para quem descumpre medida protetiva de urgência é de",
+     "alternativas": [
+      "detenção, de 3 meses a 2 anos.",
+      "detenção, de 2 a 5 anos, e multa.",
+      "reclusão, de 1 a 4 anos, e multa.",
+      "reclusão, de 2 a 5 anos, e multa."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É a pena antiga, trocada pela Lei 14.994/2024.",
+      "O tempo está certo, mas é reclusão.",
+      "O tempo foi trocado.",
+      "Art. 24-A."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No flagrante por descumprimento de medida protetiva, a fiança pode ser concedida",
+     "alternativas": [
+      "apenas pela autoridade judicial.",
+      "pelo delegado ou pelo juiz.",
+      "pelo Ministério Público.",
+      "pelo delegado, em até 24 horas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 24-A, § 2º.",
+      "Só o juiz.",
+      "O Ministério Público não concede fiança.",
+      "O delegado não concede nesse crime."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vedado",
+   "titulo": "Cesta básica não paga violência",
+   "tente": {
+    "caso": "Condenado por agredir a esposa, o réu pede para trocar a pena pelo pagamento de cestas básicas.",
+    "enunciado": "A lei permite?",
+    "alternativas": [
+     "Sim, se a vítima concordar",
+     "Sim, em pena de até 2 anos",
+     "Não, é vedado"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A vontade da vítima não muda a proibição.",
+     "A lei não abre exceção pelo tamanho da pena.",
+     "Art. 17."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A lei quis acabar com a ideia de que se paga e se resolve. Nada de cesta básica, nem de multa sozinha.",
+     "A lei dos juizados especiais, a 9.099, fica fora desses crimes, qualquer que seja a pena.",
+     "Desistir da representação, só na frente do juiz, em audiência marcada para isso, antes do recebimento da denúncia."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Não pode: cesta básica, prestação pecuniária, multa isolada e aplicação da Lei 9.099. Só com o juiz: renúncia à representação, em audiência própria, antes do recebimento da denúncia.",
+     "lados": [
+      {
+       "titulo": "Não pode",
+       "tom": "nao",
+       "itens": [
+        "Cesta básica ou prestação pecuniária",
+        "Multa isolada",
+        "Lei 9.099, dos juizados"
+       ]
+      },
+      {
+       "titulo": "Só com o juiz",
+       "tom": "quase",
+       "itens": [
+        "Renúncia à representação",
+        "Em audiência própria",
+        "Antes do recebimento da denúncia"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 11.340/2006, art. 17",
+      "texto": "É vedada a aplicação, nos casos de violência doméstica e familiar contra a mulher, de penas de cesta básica ou outras de prestação pecuniária, bem como a substituição de pena que implique o pagamento isolado de multa.",
+      "marcar": [
+       "vedada",
+       "cesta básica",
+       "pagamento isolado de multa"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 41",
+      "texto": "Aos crimes praticados com violência doméstica e familiar contra a mulher, independentemente da pena prevista, não se aplica a Lei nº 9.099, de 26 de setembro de 1995.",
+      "marcar": [
+       "independentemente da pena prevista",
+       "não se aplica"
+      ]
+     },
+     {
+      "base": "Lei 11.340/2006, art. 16",
+      "texto": "[...] só será admitida a renúncia à representação perante o juiz, em audiência especialmente designada com tal finalidade, antes do recebimento da denúncia e ouvido o Ministério Público.",
+      "marcar": [
+       "perante o juiz",
+       "antes do recebimento da denúncia"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "antes do recebimento da denúncia",
+     "para": "antes do oferecimento da denúncia",
+     "aviso": "Oferecer é o que o promotor faz. Receber é o que o juiz faz, e é esse o limite."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A renúncia à representação só será admitida perante o juiz, em audiência própria,",
+     "alternativas": [
+      "antes do oferecimento da denúncia.",
+      "antes do recebimento da denúncia.",
+      "até a sentença condenatória.",
+      "até o fim do inquérito policial."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "É a troca clássica. O marco é o recebimento.",
+      "Art. 16.",
+      "O limite vem bem antes.",
+      "O marco da lei não é o inquérito."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Aos crimes praticados com violência doméstica e familiar contra a mulher, a Lei 9.099/1995",
+     "alternativas": [
+      "aplica-se, se a pena for de até 2 anos.",
+      "aplica-se, se houver acordo entre as partes.",
+      "não se aplica, se a pena passar de 2 anos.",
+      "não se aplica, qualquer que seja a pena."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A pena não importa.",
+      "Acordo não muda a regra.",
+      "Não se aplica nunca, seja a pena alta ou baixa.",
+      "Art. 41."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Maria da Penha",
+  "ramos": [
+   {
+    "titulo": "Onde vale",
+    "folhas": [
+     "Casa, família e relação de **afeto**",
+     "Não precisa **morar junto**"
+    ]
+   },
+   {
+    "titulo": "Seis formas",
+    "folhas": [
+     "Física, **psicológica** e sexual",
+     "**Patrimonial** e moral",
+     "**Vicária**, a nova de 2026"
+    ]
+   },
+   {
+    "titulo": "Afastar do lar",
+    "folhas": [
+     "Juiz, depois delegado, depois **policial**",
+     "Juiz comunicado em **24** horas"
+    ]
+   },
+   {
+    "titulo": "Medida protetiva",
+    "folhas": [
+     "Polícia **48** horas, juiz 48 horas",
+     "Não depende de **boletim**",
+     "Dura enquanto houver **risco**"
+    ]
+   },
+   {
+    "titulo": "Descumpriu",
+    "folhas": [
+     "Reclusão, de **2 a 5** anos",
+     "Fiança só com o **juiz**"
+    ]
+   },
+   {
+    "titulo": "Não pode",
+    "folhas": [
+     "**Cesta básica** nem multa isolada",
+     "Lei **9.099**"
+    ]
+   }
+  ]
+ }
+}

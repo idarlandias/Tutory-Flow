@@ -1,0 +1,738 @@
+{
+ "chave": "res-940-capacete",
+ "nome": "Capacete: preso, com viseira e do tipo certo",
+ "promessa": "Quem precisa usar, o que o agente confere e qual artigo do CTB cabe em cada erro.",
+ "assunto": "Res. CONTRAN 940/2022 - Capacete de seguranca",
+ "rotulo": "Resoluções do Contran",
+ "tema": "sinalizacao",
+ "minutos": 10,
+ "ordem": 62,
+ "fonte": {
+  "nome": "Resolução Contran 940/2022 e Anexo",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/copy_of_Resolucao9402022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "solto",
+   "titulo": "Capacete solto é art. 169, sem capacete é art. 244",
+   "tente": {
+    "caso": "Um motociclista está de capacete, bem encaixado na cabeça, mas com a cinta jugular aberta.",
+    "enunciado": "Em qual artigo do CTB ele cai?",
+    "alternativas": [
+     "Art. 244, como quem está sem capacete",
+     "Em nenhum, porque ele usa o capacete",
+     "Art. 169, falta de cuidado com a segurança"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O art. 244 é para falta de capacete, capacete não encaixado ou capacete indevido.",
+     "Usar sem fixar também é infração.",
+     "Art. 5º, I. Capacete sem estar fixado pela jugular e pelo engate é art. 169."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O capacete precisa ficar preso pela cinta jugular e pelo engate, por debaixo do maxilar inferior.",
+     "Se está na cabeça mas solto, a resolução manda para o art. 169, infração leve. Se nem está na cabeça, vai para o art. 244, gravíssima.",
+     "Tamanho errado e queixeira aberta ou destravada seguem o mesmo caminho do capacete solto."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Está na cabeça, mas mal usado: jugular aberta, tamanho inadequado ou queixeira não abaixada ou travada, artigo 169, leve. Não protege: sem capacete, não encaixado ou capacete indevido, artigo 244, incisos I ou II, gravíssima.",
+     "lados": [
+      {
+       "titulo": "Art. 169, leve",
+       "tom": "quase",
+       "itens": [
+        "Jugular solta",
+        "Tamanho inadequado",
+        "Queixeira aberta ou destravada"
+       ]
+      },
+      {
+       "titulo": "Art. 244, gravíssima",
+       "tom": "nao",
+       "itens": [
+        "Sem capacete",
+        "Capacete não encaixado",
+        "Capacete indevido"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 5º, I e III",
+      "texto": "I - art. 169: quando dirigir ou conduzir passageiro sem o capacete estar devidamente fixado à cabeça pelo conjunto formado pela cinta jugular e engate, por debaixo do maxilar inferior; de tamanho inadequado ou no caso de queixeira não abaixada ou travada. [...] III - art. 244, inciso I ou II: quando dirigir ou conduzir passageiro sem o uso de capacete motociclístico, capacete não encaixado na cabeça ou uso de capacete indevido, conforme Anexo",
+      "marcar": [
+       "art. 169",
+       "devidamente fixado à cabeça",
+       "tamanho inadequado",
+       "art. 244, inciso I ou II",
+       "capacete não encaixado na cabeça",
+       "capacete indevido"
+      ]
+     },
+     {
+      "artigo": "ctb-169",
+      "onde": [
+       "caput",
+       "infração"
+      ],
+      "marcar": [
+       "leve"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "por debaixo do maxilar inferior",
+     "para": "por debaixo do maxilar superior",
+     "aviso": "É troca de uma palavra só. A cinta passa embaixo do queixo."
+    },
+    "macete": {
+     "frase": "Solto na cabeça, leve no papel. Fora da cabeça, gravíssima."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Conduzir motocicleta com capacete encaixado, mas sem fixação pela cinta jugular, é infração do",
+     "alternativas": [
+      "art. 169 do CTB.",
+      "art. 230, IX, do CTB.",
+      "art. 244, I, do CTB.",
+      "art. 244, X, do CTB."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Res. 940, art. 5º, I.",
+      "Capacete solto não é tratado como falta de equipamento do veículo.",
+      "Seria se ele estivesse sem capacete ou com ele não encaixado.",
+      "Esse é o da viseira e dos óculos."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O capacete deve estar afixado à cabeça pelo conjunto formado por",
+     "alternativas": [
+      "viseira e queixeira, por debaixo do maxilar inferior.",
+      "cinta jugular e engate, por debaixo do maxilar inferior.",
+      "cinta jugular e engate, por cima do maxilar superior.",
+      "forração interna e viseira, ajustadas ao rosto."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Viseira e queixeira não prendem o capacete.",
+      "Res. 940, art. 2º.",
+      "A cinta passa por debaixo do maxilar inferior.",
+      "A forração ajuda no ajuste, mas não é o sistema de fixação."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Triciclo e quadriciclo também, menos com cabine fechada",
+   "tente": {
+    "caso": "Passam na blitz um quadriciclo aberto e um triciclo com cabine fechada. Ninguém usa capacete.",
+    "enunciado": "Quem está errado?",
+    "alternativas": [
+     "Só quem está no quadriciclo aberto",
+     "Os dois",
+     "Nenhum, capacete é só para moto"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 1º, parágrafo único. Cabine fechada fica fora da resolução.",
+     "O triciclo com cabine fechada está fora da regra.",
+     "A lista tem cinco veículos, e não só a moto."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A regra vale para condutor e passageiro de cinco veículos. O que tira o veículo da regra é a cabine fechada."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Precisam de capacete: motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado. Ficam fora o triciclo e o quadriciclo com cabine fechada.",
+     "itens": [
+      {
+       "nome": "Motocicleta"
+      },
+      {
+       "nome": "Motoneta"
+      },
+      {
+       "nome": "Ciclomotor"
+      },
+      {
+       "nome": "Triciclo motorizado",
+       "detalhe": "com cabine fechada, não"
+      },
+      {
+       "nome": "Quadriciclo motorizado",
+       "detalhe": "com cabine fechada, não"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 1º, parágrafo único",
+      "texto": "As disposições desta Resolução não se aplicam aos triciclos com cabine fechada e quadriciclos com cabine fechada.",
+      "marcar": [
+       "não se aplicam",
+       "cabine fechada"
+      ]
+     },
+     {
+      "base": "Res. Contran 940/2022, art. 2º",
+      "texto": "É obrigatório, para circular nas vias públicas, o uso de capacete motociclístico pelo condutor e passageiro de motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado",
+      "marcar": [
+       "condutor e passageiro",
+       "motocicleta, motoneta, ciclomotor, triciclo motorizado e quadriciclo motorizado"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não se aplicam aos triciclos com cabine fechada",
+     "para": "aplicam-se aos triciclos com cabine fechada",
+     "aviso": "Procure as palavras cabine fechada. Elas mudam a resposta."
+    },
+    "macete": {
+     "frase": "Fechou a cabine, abriu mão do capacete."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A Resolução 940 NÃO se aplica",
+     "alternativas": [
+      "ao passageiro de motoneta.",
+      "ao condutor de ciclomotor.",
+      "ao quadriciclo motorizado aberto.",
+      "ao triciclo com cabine fechada."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O passageiro também usa capacete.",
+      "Ciclomotor está na lista do art. 2º.",
+      "Só o de cabine fechada fica fora.",
+      "Art. 1º, parágrafo único."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: o uso do capacete motociclístico é obrigatório para o passageiro de ciclomotor.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 2º. Condutor e passageiro, e o ciclomotor está na lista.",
+      "A regra alcança condutor e passageiro dos cinco veículos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olhos",
+   "titulo": "Óculos de sol não substitui a viseira",
+   "tente": {
+    "caso": "O capacete não tem viseira. O condutor usa óculos de sol comuns e diz que os olhos estão protegidos.",
+    "enunciado": "Isso serve?",
+    "alternativas": [
+     "Sim, mas só durante o dia",
+     "Não, sozinhos eles não valem",
+     "Sim, se tiverem proteção UV"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A proibição não depende da hora.",
+     "Art. 4º, § 2º. É proibido usar de forma singular, no lugar dos óculos de proteção.",
+     "A resolução não abre essa exceção."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ou o capacete tem viseira, ou o condutor usa óculos de proteção. Os óculos certos são os que cabem por cima dos óculos de grau ou de sol.",
+     "Com a moto rodando, a viseira fica abaixada. Com a moto parada, por qualquer motivo, ela pode subir toda."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Vale: viseira abaixada ou óculos de proteção que permitam usar por baixo óculos de grau ou de sol. Não vale sozinho: óculos de sol, óculos corretivos ou óculos de segurança do trabalho.",
+     "lados": [
+      {
+       "titulo": "Protege",
+       "tom": "ok",
+       "itens": [
+        "Viseira abaixada",
+        "Óculos de proteção próprios"
+       ]
+      },
+      {
+       "titulo": "Sozinho não vale",
+       "tom": "nao",
+       "itens": [
+        "Óculos de sol",
+        "Óculos de grau",
+        "Óculos de trabalho, EPI"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 4º, §§ 1º e 2º",
+      "texto": "§ 1º Entende-se por óculos de proteção aquele que permite ao usuário a utilização simultânea de óculos corretivos ou de sol. § 2º Fica proibido o uso de óculos de sol, óculos corretivos ou de segurança do trabalho (EPI) de forma singular, em substituição aos óculos de proteção.",
+      "marcar": [
+       "utilização simultânea",
+       "Fica proibido",
+       "de forma singular"
+      ]
+     },
+     {
+      "base": "Res. Contran 940/2022, art. 4º, § 3º, I",
+      "texto": "quando o veículo estiver imobilizado na via, independentemente do motivo, a viseira pode ser totalmente levantada, devendo ser imediatamente restabelecida à posição frontal aos olhos quando o veículo for colocado em movimento",
+      "marcar": [
+       "independentemente do motivo",
+       "totalmente levantada",
+       "imediatamente restabelecida"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a viseira pode ser totalmente levantada",
+     "para": "a viseira deve permanecer abaixada",
+     "aviso": "Abaixada é com a moto em movimento. Parada, por qualquer motivo, pode subir toda."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Com a motocicleta imobilizada no semáforo, a viseira",
+     "alternativas": [
+      "deve permanecer abaixada.",
+      "pode ser aberta só pela metade.",
+      "pode ser totalmente levantada.",
+      "só pode subir com o motor desligado."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Abaixada é a regra para o veículo em movimento.",
+      "Parado, ela pode subir toda.",
+      "Art. 4º, § 3º, I. Vale para qualquer motivo de imobilização.",
+      "A resolução não exige motor desligado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Consideram-se óculos de proteção os que",
+     "alternativas": [
+      "têm lentes escuras certificadas pelo Inmetro para sol.",
+      "substituem os óculos corretivos do próprio condutor.",
+      "atendem à norma de segurança do trabalho para o EPI.",
+      "permitem o uso simultâneo de óculos corretivos ou de sol."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Lente escura não é a definição.",
+      "Eles são usados por cima, não no lugar.",
+      "Óculos de EPI não substituem os de proteção.",
+      "Art. 4º, § 1º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "noite",
+   "titulo": "De noite, viseira cristal",
+   "tente": {
+    "caso": "São 20 horas. O motociclista usa capacete certificado, bem preso, com viseira fumê abaixada.",
+    "enunciado": "A viseira está regular?",
+    "alternativas": [
+     "Sim, porque o capacete é certificado",
+     "Sim, se ela estiver abaixada",
+     "Não, à noite só a cristal"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O capacete pode ser certificado e a viseira, errada para o horário.",
+     "Estar abaixada não resolve a cor.",
+     "Art. 4º, § 4º."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Viseira escura existe e é permitida, mas só de dia. Ela traz a frase uso exclusivo diurno.",
+     "Película é outra coisa. É proibida sempre, na viseira e nos óculos de proteção."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "De dia: viseira cristal, fumê light, fumê ou metalizada. À noite: só viseira cristal. A qualquer hora: película proibida.",
+     "lados": [
+      {
+       "titulo": "De dia",
+       "tom": "ok",
+       "itens": [
+        "Cristal",
+        "Fumê light, fumê ou metalizada"
+       ]
+      },
+      {
+       "titulo": "À noite",
+       "tom": "quase",
+       "itens": [
+        "Só cristal"
+       ]
+      },
+      {
+       "titulo": "Película",
+       "tom": "nao",
+       "itens": [
+        "Proibida a qualquer hora"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 4º, §§ 4º e 5º",
+      "texto": "§ 4º No período noturno, é obrigatório o uso de viseira no padrão cristal. § 5º É proibida a aposição de película na viseira do capacete e nos óculos de proteção.",
+      "marcar": [
+       "período noturno",
+       "padrão cristal",
+       "proibida a aposição de película"
+      ]
+     },
+     {
+      "base": "Res. Contran 940/2022, Anexo, item 2.4.3",
+      "texto": "As viseiras que não sejam do padrão cristal devem ter aplicação da seguinte orientação na sua superfície, em alto ou baixo relevo [...] USO EXCLUSIVO DIURNO",
+      "marcar": [
+       "que não sejam do padrão cristal",
+       "USO EXCLUSIVO DIURNO"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "viseira no padrão cristal",
+     "para": "viseira no padrão fumê light",
+     "aviso": "Ela oferece um meio-termo. À noite não há meio-termo."
+    },
+    "macete": {
+     "frase": "Noite escura pede viseira clara: cristal."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "No período noturno, é obrigatório o uso de viseira no padrão",
+     "alternativas": [
+      "fumê light.",
+      "cristal.",
+      "fumê.",
+      "metalizado."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Só durante o dia.",
+      "Art. 4º, § 4º.",
+      "Só durante o dia.",
+      "Só durante o dia."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A aposição de película na viseira do capacete é",
+     "alternativas": [
+      "permitida de dia, se for do tipo transparente.",
+      "permitida, desde que certificada pelo Inmetro.",
+      "proibida somente no período noturno.",
+      "proibida, assim como nos óculos de proteção."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O § 5º não faz diferença entre películas.",
+      "Não há essa exceção.",
+      "A proibição não tem horário.",
+      "Art. 4º, § 5º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conferir",
+   "titulo": "O que o agente confere, e a data de 2007",
+   "tente": {
+    "caso": "Um capacete fabricado em 2006 não tem o adesivo refletivo nas laterais. O resto está em ordem.",
+    "enunciado": "O agente pode exigir o refletivo desse capacete?",
+    "alternativas": [
+     "Sim, o refletivo vale para todos",
+     "Não, ele é anterior a agosto de 2007",
+     "Sim, mas só à noite"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A exigência tem data de corte.",
+     "Art. 3º, parágrafo único. Vale para os fabricados a partir de 1º de agosto de 2007.",
+     "A data de fabricação decide, e não o horário."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O agente olha cinco pontos. Se é certificado, se está preso, se tem refletivo, se tem selo ou etiqueta e se está inteiro.",
+     "Dois deles, o refletivo e o selo ou etiqueta, só se cobram de capacete fabricado a partir de 1º de agosto de 2007."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "O agente confere: certificação do Inmetro, capacete preso à cabeça, refletivo nas laterais e na traseira, selo ou etiqueta interna e estado geral. O refletivo e o selo só para os fabricados a partir de primeiro de agosto de 2007.",
+     "itens": [
+      {
+       "nome": "Certificado pelo Inmetro"
+      },
+      {
+       "nome": "Preso à cabeça"
+      },
+      {
+       "nome": "Refletivo",
+       "detalhe": "laterais e traseira, desde 1º/8/2007"
+      },
+      {
+       "nome": "Selo ou etiqueta interna",
+       "detalhe": "desde 1º/8/2007"
+      },
+      {
+       "nome": "Estado geral",
+       "detalhe": "avarias ou danos"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 3º, III, IV e V",
+      "texto": "III - a aposição de dispositivo retrorrefletivo de segurança nas partes laterais e traseira do capacete motociclístico [...]; IV - a existência do selo de identificação da conformidade do INMETRO, ou etiqueta interna com a logomarca do INMETRO [...]; e V - o estado geral do capacete, buscando avarias ou danos que identifiquem a sua inadequação para o uso.",
+      "marcar": [
+       "laterais e traseira",
+       "selo de identificação",
+       "ou etiqueta interna",
+       "estado geral"
+      ]
+     },
+     {
+      "base": "Res. Contran 940/2022, art. 3º, parágrafo único",
+      "texto": "Os requisitos descritos nos incisos III e IV aplicam-se aos capacetes fabricados a partir de 1º de agosto de 2007.",
+      "marcar": [
+       "incisos III e IV",
+       "1º de agosto de 2007"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "selo de identificação da conformidade do INMETRO, ou etiqueta interna",
+     "para": "selo de identificação da conformidade do INMETRO e etiqueta interna",
+     "aviso": "É um ou outro. Trocar \"ou\" por \"e\" cria uma exigência que não existe."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O retrorrefletivo e o selo ou etiqueta do Inmetro são exigidos dos capacetes fabricados a partir de",
+     "alternativas": [
+      "1º de agosto de 2007",
+      "1º de abril de 2022",
+      "1º de janeiro de 2008",
+      "26 de setembro de 2013"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 3º, parágrafo único.",
+      "É a data em que a Resolução 940 entrou em vigor.",
+      "Data trocada.",
+      "É a data da Resolução 453, que foi revogada."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na fiscalização do capacete, o agente deve observar o selo de conformidade do Inmetro",
+     "alternativas": [
+      "e a nota fiscal de compra do capacete.",
+      "e a etiqueta interna, os dois sempre juntos.",
+      "ou a etiqueta interna com a logomarca do Inmetro.",
+      "ou o laudo do fabricante, quando houver."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Nota fiscal não está no art. 3º.",
+      "Um dos dois basta.",
+      "Art. 3º, IV.",
+      "Laudo não está no art. 3º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "indevido",
+   "titulo": "Coquinho é como estar sem capacete",
+   "tente": {
+    "caso": "O condutor usa um capacete do tipo coquinho, que cobre só o alto da cabeça. Está preso e ele usa óculos de proteção.",
+    "enunciado": "Como o agente enquadra?",
+    "alternativas": [
+     "Art. 244, I, capacete indevido",
+     "Art. 244, X, falta de viseira",
+     "Art. 169, uso incorreto"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 5º, III, e Anexo, item 2.5. Equivale a não usar capacete.",
+     "Os olhos estão protegidos. O problema é o capacete.",
+     "O art. 169 é para o capacete próprio que está mal usado."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O Anexo mostra três capacetes proibidos na via pública. O coquinho, o de ciclista e o de obra.",
+     "Já o problema na viseira ou nos óculos tem artigo próprio, e a infração é média."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Capacete indevido: coquinho, ciclístico e de obra, artigo 244, incisos I ou II, gravíssima. Viseira ou óculos em falta ou irregular: artigo 244, incisos X ou XI, média. Capacete fora das especificações: artigo 230, inciso X.",
+     "lados": [
+      {
+       "titulo": "Art. 244, I ou II",
+       "tom": "nao",
+       "itens": [
+        "Coquinho",
+        "De ciclista",
+        "De obra"
+       ]
+      },
+      {
+       "titulo": "Art. 244, X ou XI",
+       "tom": "quase",
+       "itens": [
+        "Sem viseira nem óculos",
+        "Viseira ou óculos irregular"
+       ]
+      },
+      {
+       "titulo": "Art. 230, X",
+       "tom": "quase",
+       "itens": [
+        "Capacete fora das especificações"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 940/2022, art. 5º, IV",
+      "texto": "IV - art. 244, inciso X ou XI: quando dirigir ou conduzir passageiro utilizando capacete de segurança sem viseira ou óculos de proteção ou com viseira ou óculos de proteção em desacordo com Anexo.",
+      "marcar": [
+       "art. 244, inciso X ou XI",
+       "sem viseira ou óculos de proteção"
+      ]
+     },
+     {
+      "artigo": "ctb-244",
+      "onde": [
+       "X",
+       "XI",
+       "XI, infração"
+      ],
+      "marcar": [
+       "sem viseira ou óculos de proteção",
+       "média"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "art. 244, inciso X ou XI",
+     "para": "art. 244, inciso I ou II",
+     "aviso": "Falta de viseira não é falta de capacete. A primeira é média, a segunda é gravíssima."
+    },
+    "macete": {
+     "frase": "Coquinho, ciclista e construção: três que não valem na moto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Conduzir motocicleta com capacete próprio e bem preso, mas sem viseira e sem óculos de proteção, é infração",
+     "alternativas": [
+      "leve.",
+      "grave.",
+      "gravíssima.",
+      "média."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Leve é o capacete mal fixado, no art. 169.",
+      "Natureza trocada.",
+      "Gravíssima é a falta de capacete, no art. 244, I.",
+      "CTB, art. 244, X. A viseira tem inciso próprio, com infração média."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Pelo Anexo da Resolução 940, é capacete indevido, de uso proibido na via pública, o",
+     "alternativas": [
+      "integral com viseira.",
+      "ciclístico.",
+      "modular escamoteável.",
+      "aberto, tipo jet, com viseira."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Está entre os modelos certificados.",
+      "Anexo, item 2.5. Junto com o coquinho e o de obra.",
+      "Está entre os modelos certificados.",
+      "Está entre os modelos certificados."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Capacete, Res. 940",
+  "ramos": [
+   {
+    "titulo": "Quem usa",
+    "folhas": [
+     "Condutor e **passageiro** de cinco veículos",
+     "Fora da regra: triciclo e quadriciclo de **cabine fechada**"
+    ]
+   },
+   {
+    "titulo": "Preso",
+    "folhas": [
+     "Cinta **jugular** e engate, sob o maxilar inferior",
+     "Solto na cabeça: art. **169**, leve"
+    ]
+   },
+   {
+    "titulo": "Olhos",
+    "folhas": [
+     "Óculos de sol sozinhos: **proibido**",
+     "Moto parada: viseira pode subir **toda**",
+     "Noite: só viseira **cristal**",
+     "Película: **nunca**"
+    ]
+   },
+   {
+    "titulo": "O agente confere",
+    "folhas": [
+     "Selo **ou** etiqueta do Inmetro",
+     "Refletivo e selo: fabricados desde agosto de **2007**"
+    ]
+   },
+   {
+    "titulo": "Artigo certo",
+    "folhas": [
+     "Sem capacete ou indevido: art. 244, **I ou II**",
+     "Sem viseira e sem óculos: art. 244, **X ou XI**"
+    ]
+   }
+  ]
+ }
+}

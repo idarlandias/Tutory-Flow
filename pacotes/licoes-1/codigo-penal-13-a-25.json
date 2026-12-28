@@ -1,0 +1,970 @@
+{
+ "chave": "codigo-penal-13-a-25",
+ "nome": "Teoria do crime: do tentado à legítima defesa",
+ "promessa": "Quando a tentativa se pune, quem desiste a tempo, dolo e culpa, os dois erros e até onde vai a defesa.",
+ "assunto": "Tipicidade, ilicitude, culpabilidade e punibilidade",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 12,
+ "ordem": 122,
+ "fonte": {
+  "nome": "Código Penal, arts. 13 a 25, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "tentado",
+   "titulo": "Tentado: começou e foi impedido",
+   "tente": {
+    "caso": "À noite, um homem já está dentro de uma loja e começa a juntar mercadorias para furtar. A guarnição chega e o detém ali mesmo.",
+    "enunciado": "Por que esse furto ficou só na tentativa?",
+    "alternativas": [
+     "Porque ele se arrependeu antes de sair",
+     "Porque algo alheio à vontade dele o impediu",
+     "Porque a loja estava vazia naquela hora"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ele não mudou de ideia. Foi detido.",
+     "Ele começou, queria terminar e a guarnição impediu. É o art. 14, II.",
+     "Loja cheia ou vazia não separa o tentado do consumado."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No crime consumado, tudo o que a lei descreve aconteceu. No tentado, a execução começou, mas algo de fora impediu o final.",
+     "Quem tenta recebe a pena do crime consumado com um desconto, de um a dois terços. A lei pode dispor de outro modo em casos específicos."
+    ],
+    "desenho": {
+     "tipo": "numero",
+     "descricao": "Na tentativa, vale a pena do crime consumado, diminuída de um a dois terços, salvo disposição em contrário.",
+     "valor": "1/3 a 2/3",
+     "nome": "de desconto sobre a pena do crime consumado"
+    },
+    "lei": [
+     {
+      "base": "CP, art. 14, I e II",
+      "texto": "I - consumado, quando nele se reúnem todos os elementos de sua definição legal; [...] II - tentado, quando, iniciada a execução, não se consuma por circunstâncias alheias à vontade do agente.",
+      "marcar": [
+       "todos os elementos de sua definição legal",
+       "iniciada a execução",
+       "circunstâncias alheias à vontade do agente"
+      ]
+     },
+     {
+      "base": "CP, art. 14, parágrafo único",
+      "texto": "Parágrafo único - Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.",
+      "marcar": [
+       "Salvo disposição em contrário",
+       "diminuída de um a dois terços"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "circunstâncias alheias à vontade do agente",
+     "para": "circunstâncias ligadas à vontade do agente",
+     "aviso": "Se foi a vontade dele que parou o crime, o nome é outro, e a próxima ideia explica."
+    },
+    "macete": {
+     "frase": "Tentou e não deu, porque alguém ou algo se meteu."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Diz-se o crime tentado quando, iniciada a execução, não se consuma",
+     "alternativas": [
+      "por desistência voluntária do próprio agente.",
+      "por arrependimento eficaz do próprio agente.",
+      "por falta de previsão do resultado pelo agente.",
+      "por circunstâncias alheias à vontade do agente."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Quem desiste por vontade própria cai no art. 15.",
+      "Quem impede o resultado por vontade própria cai no art. 15.",
+      "A previsão do resultado não entra no conceito de tentativa.",
+      "Art. 14, II."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de",
+     "alternativas": [
+      "um a dois terços",
+      "um sexto a um terço",
+      "um terço até a metade",
+      "metade a dois terços"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 14, parágrafo único.",
+      "Essa fração é a do erro evitável sobre a ilicitude, no art. 21.",
+      "Fração trocada. O desconto vai até dois terços.",
+      "Fração trocada. O desconto começa em um terço."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Diz-se o crime consumado quando",
+     "alternativas": [
+      "o agente inicia a execução daquilo que havia planejado.",
+      "o agente obtém a vantagem que procurava com a conduta.",
+      "nele se reúnem todos os elementos de sua definição legal.",
+      "a autoridade recebe a denúncia ou a queixa."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Só com o início da execução ainda pode ser tentativa.",
+      "O art. 14 não fala em vantagem obtida.",
+      "Art. 14, I.",
+      "A denúncia é do processo, e não do conceito de crime."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "desistir",
+   "titulo": "Parou, impediu ou reparou",
+   "tente": {
+    "caso": "Sozinho numa casa vazia, um homem já separou os objetos que ia furtar. Muda de ideia, deixa tudo no lugar e vai embora. Ninguém o viu.",
+    "enunciado": "Ele responde por furto tentado?",
+    "alternativas": [
+     "Não, responde só pelo que já praticou",
+     "Sim, com a pena reduzida",
+     "Sim, com a pena do furto consumado"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Ele parou porque quis. É a desistência voluntária, do art. 15.",
+     "Na tentativa, quem impede é algo de fora. Aqui foi a vontade dele.",
+     "O furto não se consumou, e ele parou por vontade própria."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Pense no relógio do crime. Parou no meio: desistência voluntária. Já fez tudo, mas impediu o resultado: arrependimento eficaz. Nos dois casos, a pessoa responde só pelos atos já praticados.",
+     "Se o crime já se consumou, ainda há o arrependimento posterior. A pessoa repara o dano ou devolve a coisa, e a pena cai. Mas isso exige crime sem violência ou grave ameaça à pessoa e tem hora para acabar, que é o recebimento da denúncia ou da queixa."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Em ordem no tempo. Durante a execução, parar é desistência voluntária. Terminada a execução, impedir o resultado é arrependimento eficaz. Depois de consumado, reparar ou devolver até o recebimento da denúncia ou da queixa é arrependimento posterior.",
+     "itens": [
+      {
+       "nome": "Durante a execução: para",
+       "detalhe": "Desistência voluntária. Só os atos já praticados"
+      },
+      {
+       "nome": "Antes do resultado: impede",
+       "detalhe": "Arrependimento eficaz. Só os atos já praticados"
+      },
+      {
+       "nome": "Depois de consumado: repara",
+       "detalhe": "Arrependimento posterior. Pena reduzida de um a dois terços"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 15",
+      "texto": "Art. 15 - O agente que, voluntariamente, desiste de prosseguir na execução ou impede que o resultado se produza, só responde pelos atos já praticados.",
+      "marcar": [
+       "voluntariamente",
+       "desiste de prosseguir na execução",
+       "impede que o resultado se produza",
+       "só responde pelos atos já praticados"
+      ]
+     },
+     {
+      "base": "CP, art. 16",
+      "texto": "Art. 16 - Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa, até o recebimento da denúncia ou da queixa, por ato voluntário do agente, a pena será reduzida de um a dois terços.",
+      "marcar": [
+       "sem violência ou grave ameaça à pessoa",
+       "até o recebimento da denúncia ou da queixa",
+       "reduzida de um a dois terços"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "até o recebimento da denúncia",
+     "para": "até o oferecimento da denúncia",
+     "aviso": "Oferecer é ato do Ministério Público. Receber é ato do juiz, e é ele que fecha o prazo."
+    },
+    "macete": {
+     "frase": "Parou, impediu, reparou: desistência, eficaz, posterior."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O agente que, terminada a execução, impede voluntariamente que o resultado se produza",
+     "alternativas": [
+      "responde pela tentativa, com pena reduzida de um a dois terços.",
+      "responde pelo crime consumado, com pena reduzida pela metade.",
+      "só responde pelos atos já praticados.",
+      "fica isento de pena por tudo o que fez."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Na tentativa, quem impede a consumação é uma causa alheia à vontade do agente.",
+      "O resultado não se produziu, então não há consumação.",
+      "Art. 15. É o arrependimento eficaz.",
+      "Pelos atos já praticados ele ainda responde."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O arrependimento posterior, que reduz a pena de um a dois terços, exige, entre outros requisitos, que",
+     "alternativas": [
+      "o agente seja primário, tenha bons antecedentes e confesse.",
+      "o crime tenha sido cometido sem violência ou grave ameaça à pessoa.",
+      "o dano seja reparado até o oferecimento da denúncia ou da queixa.",
+      "a vítima aceite por escrito a devolução da coisa."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O art. 16 não pede primariedade nem confissão.",
+      "Art. 16. Em roubo com ameaça, por exemplo, não cabe.",
+      "A lei fala em recebimento. Uma palavra trocada.",
+      "O art. 16 pede ato voluntário do agente, e não aceite da vítima."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: na desistência voluntária, o agente responde pelo crime que pretendia cometer, na forma tentada.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O art. 15 diz que ele só responde pelos atos já praticados.",
+      "Art. 15. A tentativa pede causa alheia à vontade do agente."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "impossivel",
+   "titulo": "Crime impossível: só o que é absoluto",
+   "tente": {
+    "caso": "Uma pessoa tenta enganar o caixa com uma nota de brinquedo, com desenho infantil, incapaz de iludir quem quer que seja.",
+    "enunciado": "O meio usado nunca funcionaria. Como a lei trata essa tentativa?",
+    "alternativas": [
+     "Pune com pena reduzida",
+     "Pune como crime culposo",
+     "Não pune"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A redução é da tentativa que podia dar certo.",
+     "Ela agiu de propósito. Não é caso de culpa.",
+     "O meio é absolutamente ineficaz. É o crime impossível, do art. 17."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Se não havia a menor chance de o crime acontecer, a lei não pune a tentativa. O defeito pode estar no meio usado ou no objeto atingido.",
+     "A palavra que decide é absoluta. Se o meio só falhou naquela vez, mas podia funcionar, a ineficácia é relativa, e a tentativa se pune."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "O quanto o meio falha. Ineficácia relativa: podia funcionar, e a tentativa se pune. Ineficácia absoluta: nunca funcionaria, e não se pune a tentativa. O mesmo vale para o objeto.",
+     "inicio": "Meio eficaz",
+     "marcos": [
+      {
+       "ate": "Falha relativa",
+       "nome": "pune-se a tentativa",
+       "detalhe": "Podia ter funcionado",
+       "tom": "nao"
+      },
+      {
+       "ate": "Falha absoluta",
+       "nome": "não se pune a tentativa",
+       "detalhe": "Nunca funcionaria",
+       "tom": "ok"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 17",
+      "texto": "Art. 17 - Não se pune a tentativa quando, por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime.",
+      "marcar": [
+       "Não se pune a tentativa",
+       "ineficácia absoluta do meio",
+       "absoluta impropriedade do objeto"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "ineficácia absoluta do meio",
+     "para": "ineficácia relativa do meio",
+     "aviso": "Relativo é o que podia dar certo. Aí existe tentativa, e ela se pune."
+    },
+    "macete": {
+     "frase": "MOA: Meio ou Objeto, mas só se for Absoluto.",
+     "letras": [
+      {
+       "letra": "M",
+       "vale": "Meio, com ineficácia absoluta"
+      },
+      {
+       "letra": "O",
+       "vale": "Objeto, com impropriedade absoluta"
+      },
+      {
+       "letra": "A",
+       "vale": "Absoluta nos dois"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Não se pune a tentativa quando é impossível consumar-se o crime por",
+     "alternativas": [
+      "ineficácia relativa do meio ou relativa impropriedade do objeto.",
+      "ineficácia absoluta do meio ou relativa impropriedade do objeto.",
+      "ineficácia relativa do meio ou absoluta impropriedade do objeto.",
+      "ineficácia absoluta do meio ou absoluta impropriedade do objeto."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Com falha relativa, o crime podia acontecer.",
+      "No objeto, a impropriedade também precisa ser absoluta.",
+      "No meio, a falha também precisa ser absoluta.",
+      "Art. 17. Absoluta nos dois casos."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Para furtar, um homem tenta abrir um cofre alheio com uma ferramenta que serviria, mas que emperra naquele dia. Quanto ao crime impossível, o caso",
+     "alternativas": [
+      "não se enquadra, porque a ineficácia foi relativa.",
+      "se enquadra, porque a ferramenta falhou na hora.",
+      "não se enquadra, porque ele desistiu de abrir.",
+      "se enquadra, porque o cofre não foi aberto."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O art. 17 exige ineficácia absoluta do meio.",
+      "A falha foi daquela vez. A ferramenta podia funcionar.",
+      "Ele não desistiu. A ferramenta é que emperrou.",
+      "Não abrir o cofre pode ser só tentativa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dolo-culpa",
+   "titulo": "Dolo é a regra, culpa é a exceção",
+   "tente": {
+    "caso": "Um motorista percebe que pode atingir pessoas ao avançar sobre uma feira. Não quer ferir ninguém, mas aceita esse risco e segue.",
+    "enunciado": "Se alguém se fere, o que o Código diz sobre esse agir?",
+    "alternativas": [
+     "É culposo, porque ele não queria ferir",
+     "É doloso, porque ele assumiu o risco",
+     "Não é crime, porque ele não queria ferir"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Não querer não basta. Ele aceitou o risco do resultado.",
+     "Para a lei, assumir o risco de produzir o resultado também é dolo.",
+     "O dolo não exige querer. Assumir o risco já é dolo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O dolo tem dois caminhos. Querer o resultado ou assumir o risco de produzi-lo. Os livros chamam o segundo de dolo eventual.",
+     "A culpa tem três portas. Imprudência é fazer o que não devia, como correr na chuva. Negligência é deixar de cuidar, como não revisar o freio. Imperícia é faltar habilidade técnica.",
+     "A regra é punir quem age com dolo. A forma culposa só gera punição quando a lei prevê expressamente."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Doloso: quis o resultado ou assumiu o risco de produzi-lo. É a regra. Culposo: deu causa ao resultado por imprudência, negligência ou imperícia. Só se pune quando a lei prevê.",
+     "lados": [
+      {
+       "titulo": "Doloso",
+       "itens": [
+        "Quis o resultado",
+        "Ou assumiu o risco de produzi-lo",
+        "É a regra"
+       ]
+      },
+      {
+       "titulo": "Culposo",
+       "itens": [
+        "Imprudência, negligência ou imperícia",
+        "Só quando a lei prevê"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 18, I e II",
+      "texto": "I - doloso, quando o agente quis o resultado ou assumiu o risco de produzi-lo; [...] II - culposo, quando o agente deu causa ao resultado por imprudência, negligência ou imperícia.",
+      "marcar": [
+       "quis o resultado ou assumiu o risco de produzi-lo",
+       "imprudência, negligência ou imperícia"
+      ]
+     },
+     {
+      "base": "CP, art. 18, parágrafo único",
+      "texto": "Parágrafo único - Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente.",
+      "marcar": [
+       "Salvo os casos expressos em lei",
+       "senão quando o pratica dolosamente"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "assumiu o risco de produzi-lo",
+     "para": "deixou de prever o risco de produzi-lo",
+     "aviso": "Quem assume o risco age com dolo. Ela põe uma ideia de descuido, que é da culpa, dentro do dolo."
+    },
+    "macete": {
+     "frase": "Culpa é INI: imprudência, negligência, imperícia.",
+     "letras": [
+      {
+       "letra": "I",
+       "vale": "Imprudência: faz o que não devia"
+      },
+      {
+       "letra": "N",
+       "vale": "Negligência: deixa de cuidar"
+      },
+      {
+       "letra": "I",
+       "vale": "Imperícia: falta habilidade"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Diz-se o crime doloso quando o agente",
+     "alternativas": [
+      "deu causa ao resultado por imprudência ou negligência.",
+      "deu causa ao resultado por falta de habilidade técnica.",
+      "quis o resultado, não bastando assumir o risco.",
+      "quis o resultado ou assumiu o risco de produzi-lo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Imprudência e negligência são da culpa.",
+      "Falta de habilidade é imperícia, que é da culpa.",
+      "Assumir o risco também é dolo.",
+      "Art. 18, I."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O crime é culposo quando o agente deu causa ao resultado por",
+     "alternativas": [
+      "imprudência, negligência ou imperícia.",
+      "imprudência, indiferença ou imperícia.",
+      "imprudência, negligência ou impossibilidade.",
+      "impulsividade, negligência ou imperícia."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 18, II.",
+      "Indiferença não está na lista. O certo é negligência.",
+      "Impossibilidade não está na lista. O certo é imperícia.",
+      "Impulsividade não está na lista. O certo é imprudência."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a regra é punir o fato praticado com culpa, mesmo que a lei nada diga sobre a forma culposa.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "É o contrário. Sem previsão expressa, só se pune o dolo.",
+      "Art. 18, parágrafo único. A culpa precisa de caso expresso em lei."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "erros",
+   "titulo": "Dois erros: o fato e a regra",
+   "tente": {
+    "caso": "Na saída de uma festa, uma pessoa leva para casa um casaco igual ao seu, certa de que era o dela. Era de outro convidado.",
+    "enunciado": "Ela se enganou sobre o quê?",
+    "alternativas": [
+     "Sobre a lei, porque não sabia que furto é crime",
+     "Sobre a pessoa, porque trocou a vítima",
+     "Sobre o fato, porque achou que a coisa era sua"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Ela sabe que furtar é crime. O engano é outro.",
+     "Erro sobre a pessoa é confundir a vítima com outra. Aqui a confusão foi sobre o casaco.",
+     "Faltou saber que a coisa era alheia. É erro de tipo, e ele exclui o dolo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No erro de tipo, a pessoa não enxerga direito o fato. Sem saber o que faz, não há dolo. Pode sobrar a culpa, se a lei previr a forma culposa.",
+     "No erro de proibição, ela sabe o que faz, mas acha que é permitido. Se não dava para evitar o engano, fica isenta de pena. Se dava, a pena pode cair de um sexto a um terço.",
+     "No erro sobre a pessoa, o agente confunde alguém. Queria atacar João e ataca Pedro, achando que é João. Isso não isenta de pena, e valem as qualidades de João."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Erro de tipo: engano sobre o fato, exclui o dolo, e a culpa se pune se prevista em lei. Erro de proibição inevitável: isenta de pena. Erro de proibição evitável: a pena pode ser diminuída de um sexto a um terço.",
+     "lados": [
+      {
+       "titulo": "Erro de tipo",
+       "itens": [
+        "Engano sobre o fato",
+        "Exclui o dolo",
+        "Culpa, se prevista em lei"
+       ]
+      },
+      {
+       "titulo": "Proibição inevitável",
+       "itens": [
+        "Engano sobre ser proibido",
+        "Isenta de pena"
+       ]
+      },
+      {
+       "titulo": "Proibição evitável",
+       "itens": [
+        "Dava para saber",
+        "Pode cair de um sexto a um terço"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 20, caput",
+      "texto": "Art. 20 - O erro sobre elemento constitutivo do tipo legal de crime exclui o dolo, mas permite a punição por crime culposo, se previsto em lei.",
+      "marcar": [
+       "exclui o dolo",
+       "permite a punição por crime culposo, se previsto em lei"
+      ]
+     },
+     {
+      "base": "CP, art. 21, caput",
+      "texto": "Art. 21 - O desconhecimento da lei é inescusável. O erro sobre a ilicitude do fato, se inevitável, isenta de pena; se evitável, poderá diminuí-la de um sexto a um terço.",
+      "marcar": [
+       "inescusável",
+       "se inevitável, isenta de pena",
+       "de um sexto a um terço"
+      ]
+     },
+     {
+      "base": "CP, art. 20, § 3º",
+      "texto": "§ 3º - O erro quanto à pessoa contra a qual o crime é praticado não isenta de pena. Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime.",
+      "marcar": [
+       "não isenta de pena",
+       "as da pessoa contra quem o agente queria praticar o crime"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "exclui o dolo",
+     "para": "exclui a culpabilidade",
+     "aviso": "Erro de tipo mexe no dolo. O engano sobre ser proibido, que os livros ligam à culpabilidade, é o do art. 21."
+    },
+    "macete": {
+     "frase": "Tipo: não sei o que faço. Proibição: não sei que é proibido."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O erro sobre elemento constitutivo do tipo legal de crime",
+     "alternativas": [
+      "exclui a ilicitude, mas permite a punição pelo excesso doloso ou culposo.",
+      "isenta de pena em qualquer caso, mesmo que o agente pudesse evitá-lo.",
+      "não produz efeito, porque o desconhecimento da lei é inescusável.",
+      "exclui o dolo, mas permite a punição por crime culposo, se previsto em lei."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Ilicitude e excesso são assunto do art. 23.",
+      "O texto do art. 20 fala em excluir o dolo, e ainda permite punir a culpa.",
+      "Desconhecer a lei é outro assunto, do art. 21.",
+      "Art. 20, caput."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O erro sobre a ilicitude do fato, se evitável, poderá diminuir a pena de",
+     "alternativas": [
+      "um a dois terços",
+      "um terço até a metade",
+      "um sexto a um terço",
+      "um sexto até a metade"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Essa é a fração da tentativa e do arrependimento posterior.",
+      "Fração trocada nas duas pontas.",
+      "Art. 21, caput. Se inevitável, isenta de pena.",
+      "O teto é um terço."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Quanto ao erro sobre a pessoa contra a qual o crime é praticado, o Código Penal diz que ele",
+     "alternativas": [
+      "não isenta de pena, e valem as qualidades da pessoa visada pelo agente.",
+      "não isenta de pena, e valem as qualidades da vítima que foi atingida.",
+      "isenta de pena, desde que o agente prove quem queria atingir.",
+      "exclui o dolo e deixa apenas a punição por culpa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 20, § 3º.",
+      "A lei manda olhar a pessoa contra quem o agente queria praticar o crime.",
+      "O § 3º começa dizendo que esse erro não isenta de pena.",
+      "Excluir o dolo é efeito do erro de tipo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "necessidade",
+   "titulo": "Estado de necessidade: perigo atual",
+   "tente": {
+    "caso": "Uma enchente avança agora sobre a rua. Para tirar os filhos dali, um morador quebra o portão do vizinho, única saída possível.",
+    "enunciado": "O que justifica quebrar o portão?",
+    "alternativas": [
+     "Legítima defesa contra a enchente",
+     "Estado de necessidade",
+     "Nada, porque o portão era alheio"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Legítima defesa repele agressão injusta. Enchente é perigo, e não agressão.",
+     "Perigo atual, que ele não provocou e não podia evitar de outro modo. Art. 24.",
+     "A lei aceita sacrificar um bem quando não era razoável exigir outra atitude."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O art. 23 lista quatro situações em que não há crime. Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. Os livros chamam de excludentes de ilicitude.",
+     "No estado de necessidade há um perigo, e para salvar um direito a pessoa sacrifica outro. O perigo é atual, ela não o provocou por vontade, não havia outro jeito e não era razoável exigir que perdesse o direito salvo.",
+     "Quem tem o dever legal de enfrentar o perigo não pode alegar estado de necessidade."
+    ],
+    "desenho": {
+     "tipo": "numero",
+     "descricao": "Quatro causas em que não há crime, no artigo 23: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
+     "valor": "4",
+     "nome": "causas: necessidade, legítima defesa, dever legal e exercício de direito"
+    },
+    "lei": [
+     {
+      "base": "CP, art. 23, I a III",
+      "texto": "Art. 23 - Não há crime quando o agente pratica o fato: I - em estado de necessidade; II - em legítima defesa; III - em estrito cumprimento de dever legal ou no exercício regular de direito.",
+      "marcar": [
+       "Não há crime",
+       "estado de necessidade",
+       "legítima defesa",
+       "estrito cumprimento de dever legal",
+       "exercício regular de direito"
+      ]
+     },
+     {
+      "base": "CP, art. 24, caput",
+      "texto": "Art. 24 - Considera-se em estado de necessidade quem pratica o fato para salvar de perigo atual, que não provocou por sua vontade, nem podia de outro modo evitar, direito próprio ou alheio, cujo sacrifício, nas circunstâncias, não era razoável exigir-se.",
+      "marcar": [
+       "perigo atual",
+       "não provocou por sua vontade",
+       "nem podia de outro modo evitar",
+       "direito próprio ou alheio"
+      ]
+     },
+     {
+      "base": "CP, art. 24, § 1º",
+      "texto": "§ 1º - Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo.",
+      "marcar": [
+       "dever legal de enfrentar o perigo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "perigo atual",
+     "para": "perigo atual ou iminente",
+     "aviso": "No art. 24 o texto só diz atual. A dupla atual ou iminente é da legítima defesa, no art. 25."
+    },
+    "macete": {
+     "frase": "Necessidade nasce do perigo. Defesa nasce da agressão."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Pela letra do art. 24 do Código Penal, age em estado de necessidade quem pratica o fato para salvar direito próprio ou alheio de perigo",
+     "alternativas": [
+      "iminente, que não provocou por sua vontade.",
+      "futuro, que não podia de outro modo evitar.",
+      "atual ou iminente, ainda que o tenha provocado.",
+      "atual, que não provocou por sua vontade."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O art. 24 usa a palavra atual.",
+      "Perigo futuro ainda deixa tempo para outra saída.",
+      "São duas trocas. O texto diz atual e exclui quem provocou por vontade.",
+      "Art. 24, caput."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Não pode alegar estado de necessidade quem",
+     "alternativas": [
+      "tinha o dever legal de enfrentar o perigo.",
+      "agiu para salvar direito de outra pessoa.",
+      "não podia de outro modo evitar o perigo.",
+      "não provocou o perigo por sua vontade."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 24, § 1º.",
+      "O direito pode ser próprio ou alheio.",
+      "Isso é requisito para alegar, e não impedimento.",
+      "Isso é requisito para alegar, e não impedimento."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Pelo art. 23 do Código Penal, não há crime quando o agente pratica o fato",
+     "alternativas": [
+      "sob violenta emoção, em seguida a uma provocação.",
+      "por desconhecimento da lei que o proíbe.",
+      "em estrito cumprimento de dever legal.",
+      "por imprudência, negligência ou imperícia."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Emoção não está entre as causas do art. 23.",
+      "O art. 21 diz que o desconhecimento da lei é inescusável.",
+      "Art. 23, III.",
+      "Essas são as formas de culpa, do art. 18."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defesa",
+   "titulo": "Legítima defesa e o limite do excesso",
+   "tente": {
+    "caso": "Um homem parte para cima de um guarda, que o contém com a força necessária. O homem já está imobilizado e sem reagir, mas o guarda, por raiva, ainda o agride.",
+    "enunciado": "A legítima defesa cobre tudo o que o guarda fez?",
+    "alternativas": [
+     "Não, ele responde pelo excesso",
+     "Sim, porque ele estava em serviço",
+     "Sim, porque a agressão começou do outro lado"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 23, parágrafo único. O excesso doloso ou culposo se pune.",
+     "Estar em serviço não apaga o limite da moderação.",
+     "Ela cobre a parte necessária. Acabou a agressão, acabou a defesa."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A legítima defesa pede quatro coisas. Agressão injusta, acontecendo ou prestes a acontecer, direito seu ou de outra pessoa, e resposta moderada com os meios necessários.",
+     "Cumpridos esses requisitos, a lei inclui o agente de segurança pública que repele agressão, ou risco de agressão, a vítima mantida refém.",
+     "Passou do limite, responde pelo excesso, por dolo ou por culpa. Isso vale para as quatro causas do art. 23. E o STF decidiu, na ADPF 779, que legítima defesa da honra é inconstitucional."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Dentro da legítima defesa: agressão injusta, atual ou iminente, a direito seu ou de outrem, meios necessários com moderação. Fora dela: agressão que já terminou, resposta além do necessário, que é excesso.",
+     "lados": [
+      {
+       "titulo": "Dentro",
+       "tom": "ok",
+       "itens": [
+        "Agressão injusta, atual ou iminente",
+        "Direito seu ou de outrem",
+        "Meios necessários, com moderação"
+       ]
+      },
+      {
+       "titulo": "Fora",
+       "tom": "nao",
+       "itens": [
+        "Agressão que já terminou",
+        "Além do necessário: excesso"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CP, art. 25, caput",
+      "texto": "Art. 25 - Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem.",
+      "marcar": [
+       "moderadamente",
+       "meios necessários",
+       "injusta agressão",
+       "atual ou iminente",
+       "seu ou de outrem"
+      ]
+     },
+     {
+      "base": "CP, art. 25, parágrafo único",
+      "texto": "Parágrafo único. Observados os requisitos previstos no caput deste artigo, considera-se também em legítima defesa o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+      "marcar": [
+       "Observados os requisitos previstos no caput",
+       "agente de segurança pública",
+       "agressão ou risco de agressão",
+       "vítima mantida refém"
+      ]
+     },
+     {
+      "base": "CP, art. 23, parágrafo único",
+      "texto": "Parágrafo único - O agente, em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo.",
+      "marcar": [
+       "em qualquer das hipóteses",
+       "excesso doloso ou culposo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "excesso doloso ou culposo",
+     "para": "excesso doloso, mas não pelo culposo",
+     "aviso": "Os dois se punem. E valem para qualquer das hipóteses do art. 23, não só para a legítima defesa."
+    },
+    "macete": {
+     "frase": "Defesa boa é MIA: Moderada, contra agressão Injusta, Atual ou iminente.",
+     "letras": [
+      {
+       "letra": "M",
+       "vale": "Moderada, com os meios necessários"
+      },
+      {
+       "letra": "I",
+       "vale": "Injusta é a agressão"
+      },
+      {
+       "letra": "A",
+       "vale": "Atual ou iminente"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Entende-se em legítima defesa quem, usando moderadamente dos meios necessários, repele",
+     "alternativas": [
+      "perigo atual, a direito seu ou de outrem.",
+      "injusta agressão, atual ou iminente, apenas a direito seu.",
+      "injusta agressão, passada ou atual, a direito seu ou de outrem.",
+      "injusta agressão, atual ou iminente, a direito seu ou de outrem."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Perigo atual é do estado de necessidade.",
+      "Vale também para o direito de outra pessoa.",
+      "Agressão passada não se repele. O texto diz atual ou iminente.",
+      "Art. 25, caput."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Observados os requisitos do caput do art. 25, considera-se também em legítima defesa o agente de segurança pública que",
+     "alternativas": [
+      "persegue o autor do crime depois que a vítima foi libertada pela equipe em segurança.",
+      "repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes.",
+      "usa os meios de que dispõe, sem limite, para encerrar a ocorrência com refém.",
+      "protege bem público de dano, mesmo sem agressão atual ou iminente a alguém."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Com a vítima já em segurança, não é o caso descrito no parágrafo.",
+      "Art. 25, parágrafo único.",
+      "O parágrafo manda observar os requisitos do caput, como a moderação.",
+      "O parágrafo trata de vítima mantida refém."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Quanto ao excesso nas causas do art. 23 do Código Penal, o agente responderá",
+     "alternativas": [
+      "somente pelo excesso doloso, em qualquer das hipóteses.",
+      "somente pelo excesso culposo, na legítima defesa.",
+      "pelo excesso doloso ou culposo, apenas na legítima defesa.",
+      "pelo excesso doloso ou culposo, em qualquer das hipóteses."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O excesso culposo também se pune.",
+      "O doloso também se pune, e a regra vale para todas as hipóteses.",
+      "A regra alcança todas as hipóteses do artigo.",
+      "Art. 23, parágrafo único."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Teoria do crime",
+  "ramos": [
+   {
+    "titulo": "Tentativa",
+    "folhas": [
+     "Impedida por causa **alheia** à vontade",
+     "Pena menor de **um a dois terços**",
+     "Falha **absoluta** do meio ou do objeto: não se pune"
+    ]
+   },
+   {
+    "titulo": "Voltar atrás",
+    "folhas": [
+     "Parou no meio: **desistência** voluntária",
+     "Impediu o resultado: arrependimento **eficaz**",
+     "Reparou até o **recebimento** da denúncia ou queixa: posterior"
+    ]
+   },
+   {
+    "titulo": "Dolo e culpa",
+    "folhas": [
+     "Dolo: quis ou **assumiu o risco**",
+     "Culpa: imprudência, **negligência**, imperícia",
+     "Culpa só se pune se a lei **prevê**"
+    ]
+   },
+   {
+    "titulo": "Erros",
+    "folhas": [
+     "De tipo: exclui o **dolo**",
+     "De proibição inevitável: **isenta** de pena",
+     "Evitável: de **um sexto a um terço** a menos"
+    ]
+   },
+   {
+    "titulo": "Necessidade e defesa",
+    "folhas": [
+     "Necessidade: **perigo** atual",
+     "Defesa: agressão injusta, atual ou **iminente**",
+     "Refém: agente de segurança, com os **requisitos** do caput"
+    ]
+   },
+   {
+    "titulo": "Limites",
+    "folhas": [
+     "Excesso **doloso** ou **culposo** se pune",
+     "Dever legal de **enfrentar** o perigo: não alega necessidade"
+    ]
+   }
+  ]
+ }
+}
