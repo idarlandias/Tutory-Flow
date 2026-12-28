@@ -94,8 +94,8 @@ html[data-tema="claro"] .vista { background-image: var(--dia); }
 #virar:focus-visible ~ .mesa .desvirar { outline: 3px solid var(--tinta); outline-offset: 3px; }
 .folha .antes .b1 { flex: 1; cursor: pointer; }
 .folha .depois p { margin-bottom: 8px; font-weight: 700; line-height: 1.2; text-align: center; }
-.notas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.notas button { min-height: 64px; padding: 9px 2px 7px; border-radius: 18px; color: #fff; font-size: 18px; font-weight: 900; line-height: 1.15; text-align: center; }
+.notas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.notas button { min-height: 64px; padding: 9px 2px 7px; border-radius: 18px; color: #fff; font-size: 18px; font-weight: 900; line-height: 1.15; text-align: center; white-space: nowrap; }
 .notas small { display: block; margin-top: 2px; font-size: 14px; font-weight: 700; }
 .notas .errei { background: var(--errado-campo); }
 .notas .dificil { background: var(--amarelo); color: #12303a; }

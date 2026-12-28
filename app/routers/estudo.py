@@ -54,7 +54,7 @@ def _cartao_da_vez(db: Session, escopo: str) -> dict:
         "faltam": len(fila),
         "escopo": escopo,
         "assunto": dono.titulo if dono else "Lei seca" if cartao else "Revisão do dia",
-        "tema": temas.do_conteudo(dono) if dono else temas.TEMAS["transito" if cartao else "padrao"],
+        "tema": temas.do_conteudo(dono) if dono else temas.achar("", "", cartao.base) if cartao else temas.PADRAO,
     }
 
 
