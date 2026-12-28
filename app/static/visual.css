@@ -138,6 +138,8 @@ a, summary { touch-action: manipulation; -webkit-tap-highlight-color: transparen
 .campo .ouvir { border-color: var(--passo); }
 .ouvir[aria-pressed="true"] { background: var(--amarelo); border-color: var(--amarelo); color: #12303a; }
 .velocidade { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; color: var(--tinta2); }
+.velocidade[hidden] { display: none !important; }
+.velocidade select[data-ouvir-voz] { max-width: 11rem; }
 .velocidade select { min-height: 48px; padding: 0 10px; border-radius: 12px; border: 2px solid var(--linha); background: var(--caixa); color: var(--tinta); }
 .sem-voz [data-ouvir], .sem-voz [data-ouvir-controle] { display: none !important; }
 

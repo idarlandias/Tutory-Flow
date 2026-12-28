@@ -97,6 +97,8 @@ html[data-tema="claro"] .cartao-quiz {
    Navegador sem voz (speechSynthesis): o botao e o controle de velocidade
    somem em vez de ficar na tela sem fazer nada. Lendo, o botao acende. */
 .sem-voz [data-ouvir], .sem-voz [data-ouvir-controle] { display: none !important; }
+/* lista de vozes: fica escondida ate o aparelho mostrar mais de uma */
+[data-ouvir-vozes][hidden] { display: none !important; }
 [data-ouvir][aria-pressed="true"] { border-color: #519ced; color: #519ced; }
 
 /* ---------- contraste no tema escuro ----------

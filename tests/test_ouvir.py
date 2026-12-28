@@ -94,6 +94,64 @@ def test_o_script_expoe_a_normalizacao_e_usa_so_a_voz_do_navegador():
     assert ".sem-voz [data-ouvir]" in CSS and "display: none" in CSS
 
 
+
+VOZES = [
+    {"name": "Microsoft Daniel - Portuguese (Brazil)", "lang": "pt-BR", "localService": True},
+    {"name": "Google português do Brasil", "lang": "pt-BR", "localService": False},
+    {"name": "Microsoft Francisca Online (Natural) - Portuguese (Brazil)", "lang": "pt-BR",
+     "localService": False},
+    {"name": "Joana", "lang": "pt_PT", "localService": True},
+    {"name": "Samantha", "lang": "en-US", "localService": True},
+]
+
+
+def _vozes(expressao: str):
+    codigo = (
+        "require(process.argv[1]); const T = globalThis.TutoryOuvir;"
+        "const vozes = JSON.parse(process.argv[2]);"
+        f"console.log(JSON.stringify({expressao}));"
+    )
+    return json.loads(_node(codigo, json.dumps(VOZES)))
+
+
+def test_a_voz_que_soa_como_gente_vem_na_frente():
+    """A primeira voz do aparelho costuma ser a robotica: a natural e a do
+    Google passam na frente, e voz de outro idioma nunca entra."""
+    nomes = _vozes("T.vozesEmPortugues(vozes).map(T.nomeDaVoz)")
+    assert nomes == ["Francisca Online (Natural)", "Google português do Brasil", "Daniel",
+                     "Joana (Portugal)"]
+    assert _vozes("T.melhorVoz(vozes, '').name").startswith("Microsoft Francisca")
+
+
+def test_thalita_ganha_das_outras_naturais_quando_o_aparelho_tem():
+    codigo = (
+        "require(process.argv[1]); const T = globalThis.TutoryOuvir;"
+        "const vozes = JSON.parse(process.argv[2]).concat([{name: 'Microsoft Thalita Online (Natural)"
+        " - Portuguese (Brazil)', lang: 'pt-BR', localService: false}]);"
+        "console.log(JSON.stringify(T.nomeDaVoz(T.melhorVoz(vozes, ''))));"
+    )
+    assert json.loads(_node(codigo, json.dumps(VOZES))) == "Thalita Online (Natural)"
+
+
+def test_a_voz_escolhida_vale_e_a_que_sumiu_cai_na_melhor():
+    assert _vozes("T.melhorVoz(vozes, 'Joana').name") == "Joana"
+    assert _vozes("T.melhorVoz(vozes, 'Voz que nao existe').name").startswith("Microsoft Francisca")
+
+
+def test_sem_rede_fica_com_a_voz_do_aparelho():
+    assert _vozes("T.melhorVoz(vozes, '', true).name").startswith("Microsoft Daniel")
+    assert _vozes("T.melhorVoz([], '')") is None
+
+
+def test_velocidade_vai_ate_2x_e_ha_troca_de_voz_nas_duas_bases():
+    fonte = SCRIPT.read_text(encoding="utf-8")
+    assert "1.75, 2]" in fonte and "data-ouvir-voz" in fonte
+    for parcial in ("ouvir.html", "quiz.html"):
+        html = (Path(BASE_DIR) / "app" / "templates" / "partials" / parcial).read_text(encoding="utf-8")
+        assert '<option value="2">2x</option>' in html, parcial
+        assert "data-ouvir-vozes hidden" in html and "data-ouvir-voz" in html, parcial
+    assert "[data-ouvir-vozes][hidden]" in CSS
+
 # -------------------------------------------------------------------- HTTP
 @pytest.fixture(scope="module")
 def cliente():
