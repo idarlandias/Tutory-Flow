@@ -1,0 +1,204 @@
+/* Telas que sairam da base antiga: pecas comuns, flashcards e Lei seca.
+   Carregada depois de visual.css; as cores vem todas das variaveis de la.
+   As mesmas regras valem aqui: contraste de 4.5:1, alvo de toque de 44px ou
+   mais e movimento so para quem nao pediu menos movimento
+   (tests/test_telas.py confere). */
+
+/* ------------------------------------------------------- pecas comuns */
+/* tela de tabela ou de painel: o cabecalho acompanha a largura do corpo */
+.centro.largo { max-width: 1180px; }
+/* tarefa curta, com cabecalho de cor e folha embaixo: sem menu para distrair */
+.campo h1 { font-size: 28px; }
+.campo h1.medio { font-size: 23px; line-height: 1.15; }
+.campo .sub { margin-top: 6px; font-weight: 700; line-height: 1.3; }
+.campo .volta, .volta-solta { display: inline-flex; align-items: center; gap: 6px; min-height: 48px; font-weight: 700; text-decoration: none; }
+.volta .ico, .volta-solta .ico { width: 20px; height: 20px; }
+.titulo-q, .campo h1.titulo-q { flex: 1; font-size: 17px; font-weight: 800; line-height: 1.2; letter-spacing: 0; }
+.azulejo .palavra { font-size: 24px; }
+.controles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; }
+.bloco > h2 { font-size: 21px; }
+.bloco > .fraco { margin-top: 6px; }
+.selo2 { display: inline-flex; align-items: center; gap: 6px; padding: 4px 11px 2px; border-radius: 12px; background: var(--caixa2); font-size: 14px; font-weight: 800; line-height: 1.35; }
+.bloco .selo2 { background: var(--caixa); }
+.selo2.ok { background: var(--certo-leve); color: var(--certo); }
+.selo2.nao { background: var(--errado-leve); color: var(--errado); }
+.selo2.quase { background: var(--aviso-leve); color: var(--aviso); }
+/* escolha com a cara de botao: o radio continua la, so nao aparece */
+.opcoes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+.opcoes label { position: relative; cursor: pointer; }
+.opcoes input, .caca input { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; }
+.opcoes span {
+  display: flex; align-items: center; justify-content: center; min-height: 56px; padding: 4px 12px 0; border: 2px solid var(--linha);
+  border-radius: 16px; background: var(--caixa); font-weight: 800; text-align: center;
+}
+.opcoes input:checked + span { background: var(--amarelo); border-color: var(--amarelo); color: #12303a; }
+.opcoes input:focus-visible + span { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.marcar { display: flex; align-items: center; gap: 10px; min-height: 48px; font-size: 15px; line-height: 1.3; color: var(--tinta2); cursor: pointer; }
+.marcar input { width: 22px; height: 22px; margin: 0; flex: none; accent-color: var(--amarelo); }
+.linhas > * { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 8px 0; border-top: 1px solid var(--linha); line-height: 1.3; }
+.linhas > :first-child { border-top: 0; }
+.linhas b { font-weight: 800; }
+.b1:disabled { opacity: .5; }
+.pares { display: grid; gap: 12px; }
+@media (min-width: 700px) { .pares { grid-template-columns: 1fr 1fr; align-items: start; } }
+
+/* --------------------------------------------------------- flashcard */
+/* A carta tem duas faces na mesma celula da grade, entao a altura e a da maior
+   e nada pula ao virar. Quem vira e uma caixa de marcar escondida: funciona
+   sem JavaScript, e a face de tras fica fora do leitor de tela ate la. */
+.rodada-topo { padding-bottom: 104px; }
+.rodada-topo .barra-q { padding: 7px 0; }
+.mesa { position: relative; margin-top: -88px; }
+.carta-monte { position: relative; perspective: 1500px; }
+.carta { position: relative; z-index: 2; display: grid; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; }
+.face {
+  grid-area: 1 / 1; display: flex; flex-direction: column; min-height: 372px; overflow: hidden; border-radius: 28px;
+  background: var(--caixa); color: var(--tinta); border: 2px solid var(--linha); box-shadow: 0 18px 34px -16px rgba(6, 26, 32, .7);
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+.verso { visibility: hidden; transform: rotateY(180deg); }
+#virar:checked ~ .mesa .carta { transform: rotateY(180deg); }
+#virar:checked ~ .mesa .frente { visibility: hidden; }
+#virar:checked ~ .mesa .verso { visibility: visible; }
+/* o resto do monte, aparecendo por baixo */
+.tem-mais::before, .tem-varias::after {
+  content: ""; position: absolute; z-index: 1; left: 14px; right: 14px; bottom: -11px; height: 80px; border-radius: 26px;
+  background: var(--caixa2); border: 2px solid var(--linha);
+}
+.tem-varias::after { z-index: 0; left: 30px; right: 30px; bottom: -21px; }
+.vista {
+  display: flex; align-items: flex-start; justify-content: flex-end; height: 176px; padding: 12px; flex: none; background-color: var(--ceu); background-image: var(--noite);
+  background-size: cover; background-position: 50% 80%;
+}
+html[data-tema="claro"] .vista { background-image: var(--dia); }
+.vista .ouvir, .tira .ouvir { background: var(--caixa); color: var(--tinta); border-color: var(--caixa); }
+.vista .ouvir[aria-pressed="true"], .tira .ouvir[aria-pressed="true"] { background: var(--amarelo); border-color: var(--amarelo); color: #12303a; }
+.frente label { flex: 1; display: flex; flex-direction: column; justify-content: center; padding: 20px 22px 10px; cursor: pointer; }
+.pergunta { font-size: 24px; font-weight: 800; line-height: 1.28; letter-spacing: -.01em; }
+.pergunta.longo { font-size: 20px; line-height: 1.36; }
+.face .etiqueta { padding: 0 22px 18px; }
+.tira { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 10px 14px; background: var(--campo); color: var(--campo-tinta); }
+.tira img { width: 52px; height: 52px; object-fit: contain; flex: none; }
+.tira b { flex: 1; font-size: 20px; font-weight: 900; }
+.verso .dentro { flex: 1 0 auto; display: flex; flex-direction: column; padding: 16px 22px 20px; }
+.verso .dentro > * { flex: none; }
+.verso .era { color: var(--tinta2); font-size: 15px; line-height: 1.38; }
+.resposta { margin: auto 0; padding: 16px 0; }
+.resposta p { font-size: 23px; font-weight: 800; line-height: 1.32; }
+.resposta.longo p { font-size: 19px; line-height: 1.42; font-weight: 700; }
+.resposta .base { margin-top: 10px; color: var(--tinta2); font-size: 15px; font-weight: 600; line-height: 1.35; }
+.desvirar { align-self: flex-start; cursor: pointer; }
+#virar ~ .folha .depois, #virar:checked ~ .folha .antes { display: none; }
+#virar:checked ~ .folha .depois { display: block; }
+#virar:focus-visible ~ .folha .antes .b1 { outline: 3px solid var(--tinta); outline-offset: 3px; }
+#virar:focus-visible ~ .mesa .desvirar { outline: 3px solid var(--tinta); outline-offset: 3px; }
+.folha .antes .b1 { flex: 1; cursor: pointer; }
+.folha .depois p { margin-bottom: 8px; font-weight: 700; line-height: 1.2; text-align: center; }
+.notas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.notas button { min-height: 64px; padding: 9px 2px 7px; border-radius: 18px; color: #fff; font-size: 18px; font-weight: 900; line-height: 1.15; text-align: center; white-space: nowrap; }
+.notas small { display: block; margin-top: 2px; font-size: 14px; font-weight: 700; }
+.notas .errei { background: var(--errado-campo); }
+.notas .dificil { background: var(--amarelo); color: #12303a; }
+.notas .acertei { background: var(--certo-campo); }
+.notas .esperando { opacity: .72; }
+.depois-da-mesa { margin-top: 44px; }
+.placar .trofeu { width: 128px; height: 128px; object-fit: contain; }
+
+/* ---------------------------------------------------------- Lei seca */
+/* os quatro passos do bloco, ligados por uma estrada */
+.estrada { position: relative; margin-top: 12px; }
+.estrada .pista { position: absolute; left: 12.5%; right: 12.5%; top: 16px; height: 14px; border-radius: 7px; background: #12303a; }
+.estrada .pista i { display: block; width: auto; height: 0; margin-top: 6px; padding: 0; border: 0; border-top: 2px dashed var(--amarelo); border-radius: 0; background: none; }
+.estrada .paradas { position: relative; display: grid; grid-template-columns: repeat(4, 1fr); }
+.estrada a { display: flex; flex-direction: column; align-items: center; gap: 4px; min-height: 70px; font-size: 15px; font-weight: 700; line-height: 1.2; text-decoration: none; }
+.estrada a i { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding-top: 3px; border: 4px solid #12303a; background: #ffffff; color: #12303a; font-size: 20px; font-style: normal; font-weight: 900; line-height: 1; }
+.estrada a[aria-current] { font-weight: 900; }
+.estrada a[aria-current] i { background: var(--amarelo); }
+.estrada .feito i { background: #12303a; color: #ffffff; }
+.estrada .feito .ico { width: 24px; height: 24px; margin-top: -3px; stroke-width: 3.4; }
+
+/* Cada tipo de palavra tem cor E traco proprios: quem nao distingue a cor
+   ainda distingue o sublinhado. O texto em si nunca muda. */
+:root { --l-verbo: #7dd3fc; --l-numero: #fcd34d; --l-orgao: #cfc2ff; --l-chave: #fdaab4; --l-natureza: #6ee7b7; }
+html[data-tema="claro"] { --l-verbo: #075985; --l-numero: #874000; --l-orgao: #5b21b6; --l-chave: #9f1239; --l-natureza: #065f46; }
+.lei { font-size: 18px; line-height: 1.7; overflow-wrap: anywhere; }
+.lei p { margin-top: 8px; }
+.lei .r1 { padding-left: 12px; }
+.lei .r2 { padding-left: 24px; }
+.lei .r3 { padding-left: 36px; }
+.lei .sem-vigor { color: var(--tinta2); }
+.lei mark { background: none; color: inherit; font-weight: 800; padding: 0 1px; text-decoration-line: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.lei .m-verbo { color: var(--l-verbo); text-decoration-style: solid; }
+.lei .m-numero { color: var(--l-numero); text-decoration-style: double; }
+.lei .m-prazo { color: var(--l-numero); text-decoration-style: dashed; }
+.lei .m-orgao { color: var(--l-orgao); text-decoration-style: dotted; }
+.lei .m-chave { color: var(--l-chave); text-decoration-style: wavy; text-decoration-thickness: 1px; }
+.lei .m-natureza, .lei .m-via { color: var(--l-natureza); text-decoration-style: solid; }
+.lei .nota { color: var(--tinta2); font-size: 14px; }
+.lei.legenda-lei { font-size: 16px; line-height: 1.8; }
+.avisos-lei { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+/* as notas "(Redacao dada pela Lei...)" so aparecem se pedir */
+body:has(#ver-historico:not(:checked)) .lei .nota, body:has(#ver-historico:not(:checked)) .historico { display: none; }
+.lacuna { display: inline-block; min-width: 76px; min-height: 44px; margin: 3px 0; padding: 7px 12px 3px; border: 2px dashed var(--tinta2); border-radius: 12px; background: var(--caixa); font-weight: 800; line-height: 1.5; text-align: center; }
+.lacuna[data-estado="sabia"] { border: 2px solid var(--certo); background: var(--certo-leve); color: var(--certo); }
+.lacuna[data-estado="errei"] { border: 2px solid var(--errado); background: var(--errado-leve); color: var(--errado); text-decoration: underline wavy; text-underline-offset: 4px; }
+.folha .par { display: flex; gap: 10px; }
+.folha .par > * { flex: 1; padding-left: 10px; padding-right: 10px; }
+.folha .dito { margin-bottom: 8px; font-weight: 700; line-height: 1.2; text-align: center; }
+.caca { margin-top: 10px; font-size: 18px; line-height: 2.5; }
+.caca p + p { margin-top: 6px; }
+.caca label { position: relative; cursor: pointer; }
+.caca span { padding: 9px 3px 7px; border-radius: 8px; }
+.caca input:checked + span { background: var(--amarelo); color: #12303a; font-weight: 800; }
+.caca input:focus-visible + span { outline: 3px solid var(--tinta); }
+
+/* tabela de infracoes: no celular cada linha vira um cartao; em tela larga,
+   tabela com a primeira coluna parada */
+.tabela-lei { width: 100%; border-collapse: separate; border-spacing: 0; line-height: 1.4; }
+.tabela-lei .artigo { font-weight: 900; }
+.tabela-lei .leia { display: block; margin-top: 4px; color: var(--aviso); font-size: 15px; font-weight: 700; }
+.tabela-lei .grau { font-weight: 800; }
+.tabela-lei[data-coluna="conduta"] td[data-c="conduta"]:not(.aberta), .tabela-lei[data-coluna="natureza"] td[data-c="natureza"]:not(.aberta),
+.tabela-lei[data-coluna="penalidade"] td[data-c="penalidade"]:not(.aberta), .tabela-lei[data-coluna="medida"] td[data-c="medida"]:not(.aberta) {
+  border-radius: 10px; color: transparent; cursor: pointer; user-select: none; -webkit-user-select: none;
+  background: repeating-linear-gradient(45deg, var(--linha) 0 6px, var(--caixa) 6px 12px);
+}
+.tabela-lei[data-coluna="conduta"] td[data-c="conduta"]:not(.aberta) .leia, .tabela-lei[data-coluna="natureza"] td[data-c="natureza"]:not(.aberta) .grau { color: transparent; }
+.filtros button { display: inline-flex; align-items: center; min-height: 48px; padding: 2px 16px 0; border: 2px solid var(--linha); border-radius: 24px; font-weight: 700; }
+.filtros button[aria-pressed="true"] { background: var(--amarelo); border-color: var(--amarelo); color: #12303a; }
+.rotulo-filtro { margin-top: 18px; font-weight: 800; }
+@media (max-width: 759px) {
+  .tabela-lei, .tabela-lei tbody, .tabela-lei tr, .tabela-lei td { display: block; }
+  .tabela-lei thead { display: none; }
+  .tabela-lei tr { margin-top: 12px; padding: 16px 18px; border-radius: 20px; background: var(--caixa2); }
+  .tabela-lei .artigo { font-size: 20px; }
+  .tabela-lei td[data-c] { margin-top: 8px; }
+  .tabela-lei td[data-c="conduta"] { font-weight: 700; }
+  .tabela-lei td[data-r]::before { content: attr(data-r) ": "; color: var(--tinta2); font-weight: 600; }
+}
+@media (min-width: 760px) {
+  .tabela-lei th, .tabela-lei td { padding: 14px 12px; border-bottom: 1px solid var(--linha); font-size: 16px; text-align: left; vertical-align: top; }
+  .tabela-lei th { color: var(--tinta2); font-size: 14px; }
+  .tabela-lei .artigo { white-space: nowrap; }
+}
+
+@media (max-width: 374px) {
+  .pergunta { font-size: 22px; }
+  .resposta p { font-size: 21px; }
+  .notas button { font-size: 17px; }
+}
+@media (min-width: 700px) {
+  .vista { height: 230px; }
+  .face { min-height: 460px; }
+  .campo h1:not(.titulo-q) { font-size: 36px; }
+}
+
+/* ------------------------------------------------------------ movimento */
+@media (prefers-reduced-motion: no-preference) {
+  .carta { transition: transform .55s cubic-bezier(.3, .9, .35, 1.08); }
+  /* a troca de face acontece com a carta de perfil */
+  .face { transition: visibility 0s linear .2s; }
+  .nova .carta { animation: compra .34s cubic-bezier(.2, .9, .3, 1.1); }
+  .notas button:active, .folha label:active { transform: scale(.98); }
+  @keyframes compra { from { transform: translateY(26px) scale(.95); opacity: .3; } }
+}

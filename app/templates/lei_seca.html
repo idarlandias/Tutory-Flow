@@ -1,60 +1,57 @@
 {% extends "visual_base.html" %}
 {% block titulo %}Lei seca · Tutory-Flow{% endblock %}
-{% from "partials/lei_artigo.html" import fonte %}
 {% from "partials/quiz.html" import ico, cena, figura %}
-{% set tema = tema_de(do_dia.titulo_do_tema, do_dia.rotulo) %}
-{% block tema %}{{ tema_de(do_dia.titulo_do_tema, do_dia.rotulo).chave }}{% endblock %}
+{% from "partials/lei_artigo.html" import fonte %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
 {% block topo_classe %}sobre{% endblock %}
 
 {% block palco %}
 <section class="heroi">
   {{ cena(tema.chave) }}
-  <div class="centro" style="padding-top: 58px">
-    <a class="volta" href="/estudo">{{ ico('volta') }} Estudo</a>
+  <div class="centro" style="padding-top: 64px">
     <h1>Lei seca</h1>
-    <p class="sub">Um bloco por dia: tentar, ler, lembrar e caçar a troca.</p>
+    <p class="sub">Um bloco por dia: tentar, ler, lembrar e caçar a troca</p>
   </div>
 </section>
 
 <div class="centro">
   <div class="sobe">
     <a class="grande" href="/lei-seca/{{ do_dia.chave }}">
-      <span class="fala"><b>{{ do_dia.rotulo }}</b>
-        <small>Bloco do dia &middot; {{ do_dia.titulo_do_tema }} &middot; {{ do_dia.artigos | length }} artigos &middot; cerca de {{ do_dia.minutos }} min</small></span>
+      <span class="fala"><b>{{ do_dia.rotulo }}</b><small>Bloco do dia: {{ do_dia.artigos | length }} artigos, cerca de {{ do_dia.minutos }} min</small></span>
       <span class="redondo">{{ ico('seta') }}</span>
     </a>
     <div class="dupla">
       <div class="azulejo">
-        <span class="topo"><span>{{ dominados }} <small class="de">de {{ total }}</small></span> {{ figura('icone-medalha', '', 88) }}</span>
-        <span>artigos dominados (80% ou mais)</span>
+        <span class="topo">{{ dominados }} {{ figura('icone-medalha', '', 88) }}</span>
+        <span>de {{ total }} artigos dominados</span>
       </div>
       <a class="azulejo" href="/lei-seca/infracoes">
-        <span class="topo">Tabela {{ ico('seta') }}</span>
-        <span>infrações, com coluna para esconder</span>
+        <span class="topo palavra">Tabela {{ ico('seta') }}</span>
+        <span>Infrações, com coluna para esconder</span>
       </a>
     </div>
   </div>
 
   <section class="secao">
-    <h2>Blocos</h2>
-    {% for titulo, blocos in temas %}
-    <details class="materia" data-tema-quiz="{{ tema_de(titulo).chave }}"{{ ' open' if do_dia in blocos }}>
+    <h2>Todos os blocos</h2>
+    <p class="fraco" style="margin-top: 6px">Dominar um artigo é acertar 80% ou mais entre lembrar e caçar.</p>
+    {% for g in grupos %}
+    <details class="materia" data-tema-quiz="{{ g.tema.chave }}"{{ ' open' if g.aberto }}>
       <summary>
-        {{ figura('icone-' ~ tema_de(titulo).chave, '', 136) }}
-        <span class="cresce"><b>{{ titulo }}</b>{{ blocos | length }} {{ 'bloco' if blocos | length == 1 else 'blocos' }}</span>
+        {{ figura('icone-' ~ g.tema.chave, '', 136) }}
+        <span class="cresce"><b>{{ g.titulo }}</b>{{ g.blocos | length }} {{ 'bloco' if g.blocos | length == 1 else 'blocos' }}</span>
         {{ ico('baixo') }}
       </summary>
       <ul>
-        {% for b in blocos %}
+        {% for b in g.blocos %}
         {% set r = s.do_bloco(b) %}
-        <li>
-          <a href="/lei-seca/{{ b.chave }}">
-            <span class="cresce">{{ b.rotulo }}<small>{{ b.artigos | length }} artigos &middot; {{ b.minutos }} min</small></span>
-            <span class="situacao {{ 'ok' if r.dominado else ('quase' if r.comecado else 'fraco') }}">
-              {%- if r.dominado %}&#10003; dominado{% elif r.comecado %}{{ r.dominados }}/{{ r.total }} dominados{% else %}novo{% endif -%}
-            </span>
-          </a>
-        </li>
+        <li><a href="/lei-seca/{{ b.chave }}">
+          <span class="cresce">{{ b.rotulo }}<small>{{ b.artigos | length }} artigos, {{ b.minutos }} min</small></span>
+          {% if r.dominado %}<span class="nota-mini ok">dominado</span>
+          {% elif r.comecado %}<span class="nota-mini quase">{{ r.dominados }} de {{ r.total }}<span class="so-voz"> dominados</span></span>
+          {% else %}{{ ico('seta') }}{% endif %}
+        </a></li>
         {% endfor %}
       </ul>
     </details>
@@ -62,11 +59,11 @@
   </section>
 
   {% if nao_conferidos %}
-  <section class="conferir" style="margin-top: 26px">
-    <p><b>Não conferido: sem o texto completo aqui</b></p>
-    <p style="margin-top: 4px">Seguem como lembrete no plano. Só entram no treino com o texto oficial conferido.</p>
-    <ul class="pontos">{% for t, aviso in nao_conferidos %}<li>{{ t|pt }}{% if 'Só os' in aviso %} <span class="fraco">{{ aviso }}</span>{% endif %}</li>{% endfor %}</ul>
-  </section>
+  <details class="aviso-lei" style="margin-top: 22px">
+    <summary>Não conferido: {{ nao_conferidos | length }} sem o texto completo aqui</summary>
+    <p>Seguem como lembrete no plano. Só entram no treino com o texto oficial conferido.</p>
+    <ul>{% for t, aviso in nao_conferidos %}<li>{{ t|pt }}{% if 'Só os' in aviso %}. {{ aviso }}{% endif %}</li>{% endfor %}</ul>
+  </details>
   {% endif %}
   {{ fonte(fontes[:1] + fontes[2:]) }}
 </div>

@@ -14,10 +14,13 @@ from sqlalchemy.orm import Session
 from app.leis import vigencia
 from app.config import BASE_DIR
 from app.models import Meta, Plano, StatusMeta
+from app.services import temas
 
 templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
 
 DIAS_PT = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
+MESES_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
+            "outubro", "novembro", "dezembro"]
 ROTULO_TIPO = {
     "teoria": "Teoria",
     "exercicio": "Exercício",
@@ -42,6 +45,11 @@ def _fmt_hm(minutos: int | None) -> str:
 
 def _pct(valor: float | None) -> str:
     return "—" if valor is None else f"{valor * 100:.0f}%"
+
+
+def _num(valor: float | None) -> str:
+    """Numero de tela, com uma casa e so quando precisa: 55.0 -> "55", 38.52 -> "38,5"."""
+    return f"{round(float(valor or 0), 1):g}".replace(".", ",")
 
 
 def _brl(valor: float | None) -> str:
@@ -153,9 +161,14 @@ templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm
 templates.env.filters["brl"] = _brl
+templates.env.filters["num"] = _num
 templates.env.filters["pct"] = _pct
 templates.env.filters["pt"] = _pt
+templates.env.filters["semordem"] = temas.sem_ordem
+templates.env.globals["tema_do_assunto"] = temas.do_assunto
+templates.env.globals["tema_da_disciplina"] = temas.da_disciplina
 templates.env.globals["DIAS_PT"] = DIAS_PT
+templates.env.globals["MESES_PT"] = MESES_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
 templates.env.globals["timedelta"] = timedelta
 

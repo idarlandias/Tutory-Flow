@@ -48,33 +48,6 @@ h1, h2 { letter-spacing: -0.015em; }
   border-radius: 9999px; background: rgba(255, 255, 255, .10); pointer-events: none;
 }
 
-/* ---------- quiz na tela Hoje ----------
-   O cenario 3D do tema de fundo e um degrade por cima, que segura o texto
-   branco acima de 4.5:1 tanto na cena de dia quanto na de noite. */
-.cartao-quiz {
-  position: relative; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-  min-height: 188px; margin-bottom: 16px; padding: 18px; border-radius: 24px; overflow: hidden; color: #ffffff;
-  background-color: #12303a;
-  background-image: linear-gradient(90deg, rgba(8, 26, 31, .94) 0%, rgba(8, 26, 31, .82) 46%, rgba(8, 26, 31, .12) 100%), var(--noite);
-  background-size: cover; background-position: 50% 78%;
-}
-html[data-tema="claro"] .cartao-quiz {
-  background-image: linear-gradient(90deg, rgba(18, 48, 58, .95) 0%, rgba(18, 48, 58, .84) 46%, rgba(18, 48, 58, .08) 100%), var(--dia);
-}
-.cartao-quiz .fala { max-width: 17rem; }
-.cartao-quiz .rotulo { font-size: 12px; font-weight: 800; color: #ffd566; }
-.cartao-quiz h2 { margin-top: 4px; font-size: 21px; font-weight: 800; line-height: 1.18; }
-.cartao-quiz .detalhe { margin-top: 5px; font-size: 13px; font-weight: 600; }
-.cartao-quiz .acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
-.cartao-quiz .ir {
-  display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 14px;
-  background: #ffc52e; color: #12303a; font-size: 16px; font-weight: 800;
-}
-.cartao-quiz .todos {
-  display: inline-flex; align-items: center; min-height: 48px; padding: 0 14px; border-radius: 14px;
-  background: rgba(8, 26, 31, .82); font-size: 14px; font-weight: 700;
-}
-
 /* ---------- graficos ----------
    O trilho (o que falta) e neutro e recua; a cor forte fica so no dado. */
 .trilho { stroke: #232c44; }

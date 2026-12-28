@@ -1,183 +1,83 @@
-{# Um bloco de estudo: cronometro, link do material e registro de acertos. #}
-{# import aqui e nao no dashboard: este partial tambem e renderizado sozinho
-   pelo router de metas, em resposta a HTMX. #}
-{% from "partials/selo_incidencia.html" import selo_incidencia %}
+{# Um bloco de estudo: cronometro, material e registro de acertos. Tambem e
+   renderizado sozinho pelo router de metas, em resposta a HTMX. #}
+{% from "partials/quiz.html" import ico, figura %}
+{% from "partials/telas.html" import des, incidencia %}
 {% set ls = lei_seca_da(meta) %}
 {% set concluida = meta.status.value == 'concluida' %}
 {% set pulada = meta.status.value == 'pulada' %}
-{% set cor = meta.assunto.disciplina.cor if meta.assunto else '#64748b' %}
-{# id: o cartao "estude agora" rola ate aqui. O evento iniciar-meta liga o
+{% set estudo = conteudo_do(meta.assunto.nome) if meta.assunto else none %}
+{# id: o botao "Faca agora" rola ate aqui. O evento iniciar-meta liga o
    cronometro desta meta; sem JavaScript, o link ainda rola ate o cartao. #}
-<div id="meta-{{ meta.id }}"
-     class="meta-item scroll-mt-24 rounded-2xl border border-slate-800 bg-slate-900 p-3 mb-2
-            {% if concluida %}opacity-60{% endif %}"
+<div id="meta-{{ meta.id }}" class="meta-item{{ ' feita' if concluida or pulada }}"
      x-data="cronometro({{ meta.minutos }}, {{ meta.id }})"
      {% if not concluida and not pulada %}x-on:iniciar-meta.window="if ($event.detail == {{ meta.id }} && !rodando) alternar()"{% endif %}>
-
-  <div class="flex items-stretch gap-3">
-    {# tarja com a cor da disciplina; o nome dela vem escrito logo ao lado #}
-    <span class="w-1 shrink-0 rounded-full" style="background: {{ cor }}"></span>
-
-    {# No celular o cronometro e os botoes descem para uma linha propria: ao
-       lado do texto eles deixavam o titulo com meia tela e quatro linhas. #}
-    <div class="flex min-w-0 flex-1 flex-col gap-2.5 sm:flex-row sm:items-start sm:gap-3">
-    <div class="flex-1 min-w-0">
-      {# linha 1: tipo, disciplina (corta se nao couber) e duracao; os selos
-         de atraso e de incidencia vao para a linha de baixo #}
-      <div class="flex items-center gap-2 text-xs text-slate-400">
-        <span class="shrink-0 rounded-md bg-slate-800 px-1.5 py-0.5 text-[10px] font-bold uppercase tracking-wide text-slate-300">
-          {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}
-        </span>
-        {% if meta.assunto %}
-        <span class="min-w-0 truncate">{{ meta.assunto.disciplina.nome|pt }}</span>
-        {% endif %}
-        <span class="ml-auto shrink-0 font-bold">{{ meta.minutos | hm }}</span>
-      </div>
-      {% if meta.atrasada or (meta.assunto and meta.assunto.provas) %}
-      <div class="mt-1.5 flex flex-wrap items-center gap-2 text-xs text-slate-400">
-        {% if meta.atrasada %}
-        <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; atrasada {{ meta.data.strftime('%d/%m') }}</span>
-        {% endif %}
-        {{ selo_incidencia(meta.assunto) }}
-      </div>
-      {% endif %}
-
-      <p class="mt-1 font-bold leading-snug {% if concluida %}line-through{% endif %}">{{ (ls.rotulo if ls else meta.rotulo)|pt }}</p>
-      {% if ls %}
-      <div class="mt-1.5 flex flex-wrap items-center gap-2 text-xs">
-        <a href="/lei-seca/{{ ls.bloco.chave }}"
-           class="inline-flex min-h-10 items-center rounded-full bg-sky-600 px-4 font-semibold text-white hover:bg-sky-500">
-          {{ 'Abrir o bloco do dia' if ls.coberto else 'Treinar ' ~ ls.bloco.rotulo }}
-        </a>
-        <span class="text-slate-400">{{ ls.bloco.artigos | length }} artigos, 4 passos</span>
-      </div>
-      {% if not ls.coberto %}
-      <p class="mt-1 text-xs text-amber-400">{{ ls.aviso }}</p>
-      {% endif %}
-      {% endif %}
-
-      {% if meta.assunto and meta.assunto.material_nota %}
-      {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs de
-         nome ilegivel, e sem isto o clique so troca "onde estudo?" por
-         "qual destes?". Aparece mesmo sem link, para o material que so
-         existe no PC. #}
-      {# a etiqueta [J+T+G] do comeco da nota vira selo: sao as provas em que
-         o assunto cai (as letras estao explicadas na tela Concursos) #}
-      <p class="mt-1 text-xs text-slate-500">
-        {% for letra in meta.assunto.material_nota | etiquetas %}
-        <span class="mr-0.5 inline-block rounded border border-slate-700 px-1 text-[10px] font-semibold text-slate-300"
-              title="cai na prova {{ letra }}">{{ letra }}</span>
-        {% endfor %}
-        {% if meta.assunto.material_nota | sem_etiqueta %}&#128214; {{ meta.assunto.material_nota | sem_etiqueta|pt }}{% endif %}
-      </p>
-      {% endif %}
-      {% if meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url) %}
-      <div class="mt-1 flex gap-3 text-xs">
-        {% if meta.assunto.material_url %}
-        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.material_url }}" target="_blank" rel="noopener">Aula / PDF</a>
-        {% endif %}
-        {% if meta.assunto.questoes_url %}
-        <a class="text-sky-400 hover:underline" href="{{ meta.assunto.questoes_url }}" target="_blank" rel="noopener">Questões</a>
-        {% endif %}
-      </div>
-      {% endif %}
-
-      {# conteudo do proprio app para este assunto: ler, fixar e provar #}
-      {% set estudo = conteudo_do(meta.assunto.nome) if meta.assunto else none %}
-      {% if estudo %}
-      <div class="mt-1.5 flex flex-wrap items-center gap-1.5 text-xs">
-        <a href="/estudo/{{ estudo.chave }}"
-           class="rounded-full bg-sky-500/15 px-2.5 py-1 font-semibold text-sky-400 hover:bg-sky-500/25">Resumo</a>
-        {% if estudo.cartoes %}
-        <a href="/estudo/{{ estudo.chave }}/cartoes"
-           class="rounded-full bg-sky-500/15 px-2.5 py-1 font-semibold text-sky-400 hover:bg-sky-500/25">Flashcards</a>
-        {% endif %}
-        {% if estudo.tem_mini and not concluida and not pulada and meta.tipo.value in ('exercicio', 'revisao') %}
-        <form method="post" action="/estudo/{{ estudo.chave }}/mini">
-          <input type="hidden" name="meta" value="{{ meta.id }}">
-          <button class="rounded-full bg-sky-600 px-2.5 py-1 font-semibold text-white hover:bg-sky-500">Mini-simulado</button>
-        </form>
-        {% endif %}
-      </div>
-      {% endif %}
-
-      {% if concluida and meta.sessoes %}
-      {% set s = meta.sessoes[-1] %}
-      <p class="mt-1 text-xs text-emerald-400">
-        {{ s.minutos | hm }} registrados
-        {% if s.total_questoes %} · {{ s.acertos }}/{{ s.total_questoes }} ({{ s.taxa | pct }}){% endif %}
-        {% if revisoes_criadas %} · {{ revisoes_criadas }} revisões agendadas
-        {% elif revisao_adiada %} · revisões entram depois do exercício deste assunto{% endif %}
-      </p>
-      {% endif %}
+  <div class="alto">
+    {{ figura('icone-' ~ tema_do_assunto(meta.assunto).chave, '', 104) }}
+    <div class="cresce">
+      <p class="tipo">{{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}, {{ meta.minutos | hm }}</p>
+      <h3>{{ (ls.rotulo if ls else meta.rotulo)|pt }}</h3>
+      {% if meta.assunto %}<p class="fraco">{{ meta.assunto.disciplina.nome|semordem|pt }}</p>{% endif %}
     </div>
+    {% if concluida %}<span class="feito-selo" title="Concluída">{{ ico('certo') }}</span>{% endif %}
+  </div>
 
-    <div class="flex shrink-0 items-center justify-between gap-2 sm:flex-col sm:items-end sm:justify-start sm:gap-1">
-      {% if concluida or pulada %}
-        <button class="ml-auto text-xs font-semibold text-slate-400 hover:text-slate-200"
-                hx-post="/metas/{{ meta.id }}/reabrir"
-                hx-target="closest .meta-item" hx-swap="outerHTML">
-          reabrir
-        </button>
-      {% else %}
-        <span class="flex items-baseline gap-2 sm:flex-col sm:items-end sm:gap-0">
-          <span class="font-mono text-base tabular-nums sm:text-sm"
-                x-bind:class="restaurado ? 'text-amber-400' : ''"
-                x-text="formatado()"></span>
-          <span class="text-[10px] text-amber-400" x-show="restaurado" x-cloak>
-            tempo retomado
-          </span>
-        </span>
-        {# botoes maiores no celular: alvo de toque #}
-        <div class="flex flex-wrap items-center justify-end gap-1.5 sm:gap-1">
-          <button class="rounded-lg bg-slate-800 px-3.5 py-2 text-[13px] font-semibold hover:bg-slate-700 sm:px-2.5 sm:py-1 sm:text-xs"
-                  x-on:click="alternar()"
-                  x-text="rodando ? 'pausar' : (segundos ? 'retomar' : 'iniciar')"></button>
-          <button class="rounded-lg bg-slate-800 px-3.5 py-2 text-[13px] font-semibold text-slate-400 hover:bg-slate-700 sm:px-2.5 sm:py-1 sm:text-xs"
-                  x-show="segundos > 0 && !rodando" x-cloak
-                  x-on:click="zerar()" title="zerar o cronômetro">zerar</button>
-          <button class="rounded-lg bg-sky-600 px-3.5 py-2 text-[13px] font-bold text-white hover:bg-sky-500 sm:px-2.5 sm:py-1 sm:text-xs"
-                  x-on:click="abrirForm = !abrirForm">concluir</button>
-        </div>
-      {% endif %}
-    </div>
-    </div>
+  {% if meta.atrasada or (meta.assunto and (meta.assunto.provas or meta.assunto.material_nota | etiquetas)) %}
+  <p class="selos">
+    {% if meta.atrasada %}<span class="selo2 nao">Atrasada, era {{ meta.data.strftime('%d/%m') }}</span>{% endif %}
+    {{ incidencia(meta.assunto) }}
+    {# a etiqueta [J+T+G] do comeco da nota: as provas em que o assunto cai #}
+    {% for letra in (meta.assunto.material_nota if meta.assunto else '') | etiquetas %}<span class="letra-prova" title="cai na prova {{ letra }}">{{ letra }}</span>{% endfor %}
+  </p>
+  {% endif %}
+  {% if ls and not ls.coberto %}<p class="quase aviso-meta">{{ ls.aviso }}</p>{% endif %}
+  {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs #}
+  {% if meta.assunto and meta.assunto.material_nota | sem_etiqueta %}<p class="fraco aviso-meta">{{ meta.assunto.material_nota | sem_etiqueta|pt }}</p>{% endif %}
+
+  {% if ls or estudo or (meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url)) %}
+  <div class="atalhos">
+    {% if ls %}<a class="cheio" href="/lei-seca/{{ ls.bloco.chave }}">{{ 'Abrir o bloco do dia' if ls.coberto else 'Treinar ' ~ ls.bloco.rotulo }}</a>{% endif %}
+    {% if estudo %}
+    {% if estudo.tem_mini and not concluida and not pulada and meta.tipo.value in ('exercicio', 'revisao') %}
+    <form method="post" action="/estudo/{{ estudo.chave }}/mini"><input type="hidden" name="meta" value="{{ meta.id }}"><button class="cheio">Fazer o quiz</button></form>
+    {% endif %}
+    <a href="/estudo/{{ estudo.chave }}">Resumo</a>
+    {% if estudo.cartoes %}<a href="/estudo/{{ estudo.chave }}/cartoes">Flashcards</a>{% endif %}
+    {% endif %}
+    {% if meta.assunto and meta.assunto.material_url %}<a href="{{ meta.assunto.material_url }}" target="_blank" rel="noopener">Aula / PDF {{ des('fora') }}</a>{% endif %}
+    {% if meta.assunto and meta.assunto.questoes_url %}<a href="{{ meta.assunto.questoes_url }}" target="_blank" rel="noopener">Questões {{ des('fora') }}</a>{% endif %}
+  </div>
+  {% endif %}
+
+  {% if concluida and meta.sessoes %}
+  {% set s = meta.sessoes[-1] %}
+  <p class="ok aviso-meta"><b>{{ s.minutos | hm }} registrados{% if s.total_questoes %}, {{ s.acertos }}/{{ s.total_questoes }} ({{ s.taxa | pct }}){% endif %}{% if revisoes_criadas %}, {{ revisoes_criadas }} revisões agendadas{% elif revisao_adiada %}. As revisões entram depois do exercício deste assunto{% endif %}</b></p>
+  {% endif %}
+
+  <div class="pe">
+    {% if concluida or pulada %}
+    {% if pulada %}<span class="fraco">Pulada</span>{% endif %}
+    <button class="b3" hx-post="/metas/{{ meta.id }}/reabrir" hx-target="closest .meta-item" hx-swap="outerHTML">Reabrir</button>
+    {% else %}
+    <span class="tempo"><span class="num" x-bind:class="restaurado ? 'quase' : ''" x-text="formatado()">00:00</span>
+      <small class="quase" x-show="restaurado" x-cloak>tempo retomado</small></span>
+    <button class="bp" x-on:click="alternar()" x-text="rodando ? 'Pausar' : (segundos ? 'Retomar' : 'Iniciar')">Iniciar</button>
+    <button class="bp" x-show="segundos > 0 && !rodando" x-cloak x-on:click="zerar()" title="Zerar o cronômetro">Zerar</button>
+    <button class="bp cheio" x-on:click="abrirForm = !abrirForm">Concluir</button>
+    {% endif %}
   </div>
 
   {% if not concluida and not pulada %}
-  <form class="mt-3 flex flex-wrap items-end gap-2 border-t border-slate-800 pt-3"
-        x-show="abrirForm" x-cloak
-        hx-post="/metas/{{ meta.id }}/concluir"
-        hx-target="closest .meta-item" hx-swap="outerHTML">
-
-    <label class="text-xs text-slate-400">
-      Minutos
-      <input type="number" name="minutos" min="0" class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100"
-             x-model="minutosGastos">
-    </label>
-
+  <form class="registro" x-show="abrirForm" x-cloak hx-post="/metas/{{ meta.id }}/concluir" hx-target="closest .meta-item" hx-swap="outerHTML">
+    <label class="cx">Minutos <input type="number" name="minutos" min="0" inputmode="numeric" x-model="minutosGastos"></label>
     {% if meta.tipo.value in ('exercicio', 'revisao') %}
-    <label class="text-xs text-slate-400">
-      Acertos
-      <input type="number" name="acertos" min="0" value="0"
-             class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
-    </label>
-    <label class="text-xs text-slate-400">
-      Total
-      <input type="number" name="total_questoes" min="0" value="0"
-             class="mt-0.5 w-20 rounded bg-slate-800 px-2 py-1 text-sm text-slate-100">
-    </label>
+    <label class="cx">Acertos <input type="number" name="acertos" min="0" value="0" inputmode="numeric"></label>
+    <label class="cx">Total <input type="number" name="total_questoes" min="0" value="0" inputmode="numeric"></label>
     {% else %}
     <input type="hidden" name="acertos" value="0">
     <input type="hidden" name="total_questoes" value="0">
     {% endif %}
-
-    <button class="rounded-lg bg-emerald-600 px-3 py-1.5 text-sm font-bold text-white hover:bg-emerald-500">
-      Registrar
-    </button>
-    <button type="button" class="text-xs text-slate-500 hover:text-slate-300"
-            hx-post="/metas/{{ meta.id }}/pular"
-            hx-target="closest .meta-item" hx-swap="outerHTML">pular</button>
+    <button class="b1">Registrar</button>
+    <button type="button" class="b3" hx-post="/metas/{{ meta.id }}/pular" hx-target="closest .meta-item" hx-swap="outerHTML">Pular esta meta</button>
   </form>
   {% endif %}
 </div>

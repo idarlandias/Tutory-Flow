@@ -79,9 +79,7 @@ function avisarAgenda(texto, erro = false) {
   const alvo = document.getElementById('agenda-status');
   if (!alvo) return;
   alvo.textContent = texto;
-  alvo.className = erro
-    ? 'mb-6 h-4 text-xs text-amber-400'
-    : 'mb-6 h-4 text-xs text-slate-500';
+  alvo.className = erro ? 'fraco estado quase' : 'fraco estado';
 }
 
 async function moverMeta(metaId, dia, ordem) {
@@ -108,8 +106,8 @@ function ligarArrastar() {
       animation: 150,
       draggable: '.bloco-meta',
       filter: '.bloco-travado', // concluida e historico: nao se move
-      ghostClass: 'opacity-30',
-      chosenClass: 'ring-1',
+      ghostClass: 'fantasma',
+      chosenClass: 'pego',
       delay: 200,
       delayOnTouchOnly: true,
       fallbackOnBody: true,

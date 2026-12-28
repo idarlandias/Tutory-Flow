@@ -13,6 +13,7 @@ from app.models import LeiSecaTexto
 from app.routers import metas
 from app.routers.deps import plano_ativo, templates
 from app.services import lei_seca as motor
+from app.services import temas
 
 router = APIRouter(prefix="/lei-seca", tags=["lei seca"])
 FONTE_DAS_INFRACOES = "ctb-art-161-a-255.txt"
@@ -44,15 +45,22 @@ def indice(request: Request, db: Session = Depends(get_db)):
             .order_by(LeiSecaTexto.ordem)
         ).all()
     contam = {a for a in motor.artigos() if motor.tem_exercicio(a)}
+    do_dia = motor.bloco_do_dia(s)
     return templates.TemplateResponse(
         request,
         "lei_seca.html",
         {
             "plano": plano,
-            "do_dia": motor.bloco_do_dia(s),
+            "do_dia": do_dia,
+            "tema": temas.da_lei_seca(do_dia.tema),
             "s": s,
-            "temas": [
-                (titulo, [b for b in motor.blocos() if b.tema == tema])
+            "grupos": [
+                {
+                    "titulo": titulo,
+                    "tema": temas.da_lei_seca(tema),
+                    "blocos": [b for b in motor.blocos() if b.tema == tema],
+                    "aberto": tema == do_dia.tema,
+                }
                 for tema, titulo, _ in motor.TEMAS
             ],
             "dominados": sum(s.dominado(a) for a in contam),
@@ -79,6 +87,7 @@ def infracoes(request: Request, natureza: str = "", db: Session = Depends(get_db
         "lei_seca_infracoes.html",
         {
             "plano": plano_ativo(db),
+            "tema": temas.da_lei_seca("infracoes"),
             "linhas": [x for x in linhas if not natureza or x.grau == natureza],
             "natureza": natureza,
             "naturezas": [(n, sum(x.grau == n for x in linhas)) for n in NATUREZAS],
@@ -93,6 +102,7 @@ def _tela(request: Request, db: Session, b: motor.Bloco, passo: int, i: int = 0,
     contexto = {
         "plano": plano_ativo(db),
         "b": b,
+        "tema": temas.da_lei_seca(b.tema),
         "passo": passo,
         "i": i,
         "s": s,

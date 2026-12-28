@@ -1,46 +1,38 @@
-{% extends "base.html" %}
+{% extends "visual_base.html" %}
 {% block titulo %}Materiais · Tutory-Flow{% endblock %}
-{% block largura %}max-w-7xl{% endblock %}
-{% block largura_header %}max-w-7xl{% endblock %}
+{% from "partials/quiz.html" import ico, figura %}
+{% block cabeca %}
+  <link rel="stylesheet" href="{{ estatico('telas.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-dia.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-numeros.css') }}">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js" defer></script>
+{% endblock %}
 
-{% block conteudo %}
-<h1 class="mb-1 text-xl font-semibold">Links dos materiais</h1>
-<p class="mb-4 max-w-3xl text-sm text-slate-400">
-  Cada assunto pode guardar o link da aula ou PDF e o link da lista de questões.
-  O que você colar aqui aparece como botão em <strong>toda meta daquele assunto</strong>,
-  inclusive nas revisões futuras — a meta deixa de ser "estudar sinalização" e vira
-  "clicou, esta estudando".
-</p>
-
-<div class="mb-5 flex flex-wrap gap-3 text-sm">
-  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
-    <span class="text-slate-500">assuntos</span> <strong>{{ total }}</strong>
-  </span>
-  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
-    <span class="text-slate-500">com aula</span>
-    <strong class="{% if com_aula %}text-emerald-400{% endif %}">{{ com_aula }}</strong>
-  </span>
-  <span class="rounded-lg border border-slate-800 bg-slate-900/60 px-3 py-1.5">
-    <span class="text-slate-500">com questões</span>
-    <strong class="{% if com_questoes %}text-emerald-400{% endif %}">{{ com_questoes }}</strong>
-  </span>
-</div>
-
-{% for d in disciplinas %}
-<section class="mb-5">
-  <h2 class="mb-2 flex items-center gap-2 text-sm font-semibold">
-    <span class="h-2.5 w-2.5 rounded-full" style="background: {{ d.cor }}"></span>
-    {{ d.nome|pt }}
-    <span class="text-xs font-normal text-slate-500">peso {{ d.peso }} · {{ d.pontos }} pts</span>
-  </h2>
-
-  <div class="space-y-1.5">
-    {% for a in d.assuntos %}
-      {% with salvo=false, metas=0 %}
-        {% include "partials/assunto_links.html" %}
-      {% endwith %}
-    {% endfor %}
+{% block palco %}
+<section class="campo">
+  <div class="centro">
+    <h1>Links dos materiais</h1>
+    <p class="sub">O link que você colar aqui vira botão em toda meta daquele assunto, inclusive nas revisões.</p>
   </div>
 </section>
-{% endfor %}
+
+<div class="centro">
+  <div class="tres">
+    <div class="kpi"><p class="kpi-n">{{ total }}</p><p class="fraco">assuntos</p></div>
+    <div class="kpi"><p class="kpi-n {{ 'ok' if com_aula }}">{{ com_aula }}</p><p class="fraco">com aula</p></div>
+    <div class="kpi"><p class="kpi-n {{ 'ok' if com_questoes }}">{{ com_questoes }}</p><p class="fraco">com questões</p></div>
+  </div>
+
+  {% for d in disciplinas %}
+  {% set tema = tema_da_disciplina(d.nome) %}
+  <details class="materia" data-tema-quiz="{{ tema.chave }}">
+    <summary>{{ figura('icone-' ~ tema.chave, '', 136) }}
+      <span class="cresce"><b>{{ d.nome|semordem|pt }}</b>{{ d.assuntos | length }} assuntos, {{ d.assuntos | selectattr('material_url') | list | length }} com aula</span>
+      {{ ico('baixo') }}</summary>
+    <div class="dentro">
+      {% for a in d.assuntos %}{% with salvo=false, metas=0 %}{% include "partials/assunto_links.html" %}{% endwith %}{% endfor %}
+    </div>
+  </details>
+  {% endfor %}
+</div>
 {% endblock %}

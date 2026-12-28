@@ -14,15 +14,6 @@ from app.services import cronograma as motor
 
 router = APIRouter(tags=["cronograma"])
 
-# mesmas classes do template: o contador reenviado fora de banda tem que voltar
-# com a cor do prazo a que pertence, senao ele perde a cor ao ser trocado
-CHIP = {
-    "critico": "bg-rose-500/15 text-rose-300 ring-rose-500/30",
-    "atencao": "bg-amber-500/15 text-amber-300 ring-amber-500/30",
-    "aguardando": "bg-slate-700/30 text-slate-400 ring-slate-600/30",
-    "encerrado": "bg-slate-800/50 text-slate-600 ring-slate-700/30",
-}
-
 
 @router.get("/cronograma", response_class=HTMLResponse)
 def pagina(request: Request, db: Session = Depends(get_db)):
@@ -59,14 +50,12 @@ def alternar(item_id: int, request: Request, db: Session = Depends(get_db)):
     db.refresh(item)
 
     plano = plano_ativo(db)
-    nivel = motor.linha(item.evento).nivel
     return templates.TemplateResponse(
         request,
         "partials/checklist_resposta.html",
         {
             "item": item,
             "agenda": motor.agenda(plano.edital) if plano else {},
-            "chip_evento": CHIP[nivel],
         },
     )
 

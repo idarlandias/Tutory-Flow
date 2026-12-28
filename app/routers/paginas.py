@@ -97,7 +97,6 @@ def hoje(
             else None,
             "semana": painel_hoje.semana(db, plano, semana_de(alvo), date.today()),
             "disciplinas": _andamento(db, plano),
-            "quiz": quiz.do_inicio(db, plano, metas),
             **_agora(db, plano, alvo, metas, atrasadas),
         },
     )
@@ -113,6 +112,7 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
         "dia": alvo,
         "hoje": date.today(),
         "agora": agora,
+        "quiz": quiz.do_inicio(db, plano, metas),
         "passos": painel_hoje.passos_do_dia(metas, agora["meta"] if agora else None),
         "atraso": painel_hoje.atraso(atrasadas, alvo),
         "cartoes_hoje": estudo.cartoes_para_hoje(db),

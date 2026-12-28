@@ -1,19 +1,16 @@
-{# Entrada do quiz na tela Hoje: o cenario do tema, o assunto e um toque para
-   comecar. O desenho mora em style.css (.cartao-quiz), porque esta tela ainda
-   usa a base antiga. #}
-{% set titulo = (quiz.conteudo.titulo|pt).split(' (')[0] %}
-<section class="cartao-quiz" style="--dia: url('{{ cenas(quiz.tema ~ '-dia-largo') }}'); --noite: url('{{ cenas(quiz.tema ~ '-noite-largo') }}')">
-  <div class="fala">
-    <p class="rotulo">{{ quiz.rotulo }}</p>
-    <h2>{{ titulo }}</h2>
-    <p class="detalhe">{{ quiz.detalhe }}</p>
-  </div>
-  <div class="acoes">
-    {% if quiz.aberta %}
-    <a class="ir" href="/estudo/prova/{{ quiz.aberta.id }}">Continuar</a>
-    {% else %}
-    <form method="post" action="/estudo/{{ quiz.conteudo.chave }}/mini"><button class="ir">Começar</button></form>
-    {% endif %}
-    <a class="todos" href="/estudo">Todos os quizzes</a>
-  </div>
+{# Entrada do quiz na tela Hoje: a cor e o icone do tema, o assunto e um toque
+   para comecar. #}
+{% from "partials/quiz.html" import ico, figura %}
+{% macro miolo(quiz) %}
+{{ figura('icone-' ~ quiz.tema, '', 128) }}
+<span class="cresce"><small>{{ quiz.rotulo }}</small><b>{{ (quiz.conteudo.titulo|pt).split(' (')[0] }}</b><small>{{ quiz.detalhe }}</small></span>
+{{ ico('seta') }}
+{% endmacro %}
+<section class="cartao-quiz" data-tema-quiz="{{ quiz.tema }}">
+  {% if quiz.aberta %}
+  <a class="ir" href="/estudo/prova/{{ quiz.aberta.id }}">{{ miolo(quiz) }}</a>
+  {% else %}
+  <form method="post" action="/estudo/{{ quiz.conteudo.chave }}/mini"><button class="ir">{{ miolo(quiz) }}</button></form>
+  {% endif %}
+  <a class="todos" href="/estudo">Todos os quizzes</a>
 </section>

@@ -1,248 +1,149 @@
-{% extends "base.html" %}
-{% from "partials/selo_incidencia.html" import selo_incidencia %}
-{% block titulo %}Caderno de erros{% endblock %}
-
-{% block conteudo %}
-{% set cor_motivo = {
-  'nao sabia': 'bg-rose-500/15 text-rose-300 border-rose-700/40',
-  'confundi': 'bg-amber-500/15 text-amber-300 border-amber-700/40',
-  'desatencao': 'bg-sky-500/15 text-sky-300 border-sky-700/40',
-  'pegadinha': 'bg-violet-500/15 text-violet-300 border-violet-700/40',
-  'chute': 'bg-slate-500/15 text-slate-300 border-slate-600/40'
-} %}
-
-<div class="mb-5">
-  <h1 class="text-xl font-bold tracking-tight">Caderno de erros</h1>
-  <p class="mt-1 max-w-[75ch] text-sm text-slate-400">
-    Contar acertos diz <em>quanto</em> você errou. O caderno diz <strong class="text-slate-300">por quê</strong> —
-    e é o porquê que muda o que você faz amanhã.
-  </p>
-</div>
-
-{# ---------- a fila de revisao vem primeiro, de proposito ---------- #}
-{% if p.a_rever %}
-<section class="mb-6 rounded-lg border border-amber-700 bg-amber-950/25 p-4">
-  <h2 class="text-sm font-semibold uppercase tracking-wide text-amber-300">
-    {{ p.a_rever | length }} {% if p.a_rever | length == 1 %}erro para revisar{% else %}erros para revisar{% endif %}
-  </h2>
-  <p class="mb-3 mt-1 text-xs text-amber-200/70">
-    Erro volta para esta fila a cada {{ p.dias_para_rever }} dias. Caderno que não se revisa
-    é diário de frustração — o mais antigo aparece primeiro.
-  </p>
-  <div class="space-y-2">
-    {% for e in p.a_rever[:8] %}
-    <div class="flex flex-wrap items-start justify-between gap-2 rounded border border-amber-800/40 bg-slate-900/60 p-2.5">
-      <div class="min-w-0 flex-1">
-        <p class="text-sm">{{ e.questao or (e.assunto.nome|pt) }}</p>
-        <p class="mt-0.5 text-xs text-slate-500">
-          {{ e.assunto.nome|pt }} · {{ e.data.strftime('%d/%m') }}
-          {% if e.revisado_em %}· revisto em {{ e.revisado_em.strftime('%d/%m') }}{% else %}· nunca revisto{% endif %}
-        </p>
-        {% if e.anotacao %}<p class="mt-1 text-xs text-slate-400">{{ e.anotacao }}</p>{% endif %}
+{% extends "visual_base.html" %}
+{% block titulo %}Caderno de erros · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura, semaforo %}
+{% from "partials/telas.html" import des, barra, incidencia %}
+{% block cabeca %}
+  <link rel="stylesheet" href="{{ estatico('telas.css') }}">
+  <link rel="stylesheet" href="{{ estatico('telas-dia.css') }}">
+{% endblock %}
+{% set fila = p.a_rever | length %}
+{% block tema %}transito{% endblock %}
+{% block topo_classe %}sobre{{ ' no-placar' if p.total }}{% endblock %}
+{% block palco %}
+{# ---------- o farol: quantos erros esperam uma segunda olhada ---------- #}
+<section class="{{ 'placar' ~ ('' if fila else ' verde') if p.total else 'campo' }} caderno">
+  <div class="centro">
+    <div class="linha-nota">
+      <div>
+        <h1>Caderno de erros</h1>
+        {% if p.total %}<p class="nota">{{ fila }}</p>
+        <p class="frase">{% if fila %}{{ 'erro para revisar' if fila == 1 else 'erros para revisar' }} hoje{% else %}Nenhum erro vencido para revisar: {% if p.total == 1 %}o único do caderno está{% else %}os {{ p.total }} do caderno estão{% endif %} em dia.{% endif %}</p>
+        {% else %}<p class="sub">Caderno vazio. Da próxima vez que errar uma questão, registre aqui com o motivo. Em duas semanas isso vira o mapa do que está te custando ponto.</p>{% endif %}
       </div>
-      <form method="post" action="/erros/{{ e.id }}/revisado">
-        <button class="shrink-0 rounded bg-amber-600 px-2.5 py-1 text-xs font-medium text-white hover:bg-amber-500">
-          revisei
-        </button>
-      </form>
+      {{ semaforo('r' if fila else ('g' if p.total else 'a')) }}
     </div>
-    {% endfor %}
-  </div>
-  {% if p.a_rever | length > 8 %}
-  <p class="mt-2 text-xs text-amber-200/60">e mais {{ p.a_rever | length - 8 }} abaixo, na lista completa.</p>
-  {% endif %}
-</section>
-{% elif p.total %}
-<p class="mb-6 rounded-lg border border-emerald-800 bg-emerald-950/30 p-3 text-sm text-emerald-300">
-  Nenhum erro vencido para revisar — {% if p.total == 1 %}o único do caderno está{% else %}os {{ p.total }} do caderno estão{% endif %} em dia.
-</p>
-{% endif %}
-
-{# ---------- numeros ---------- #}
-<div class="mb-6 grid gap-3 sm:grid-cols-3">
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-    <p class="text-xs uppercase tracking-wide text-slate-500">No caderno</p>
-    <p class="mt-1 text-3xl font-bold tabular-nums">{{ p.total }}</p>
-    <p class="mt-1 text-xs text-slate-500">
-      {% if p.desde %}desde {{ p.desde.strftime('%d/%m') }}{% else %}nenhum registro ainda{% endif %}
-    </p>
-  </div>
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Últimos 7 dias</p>
-    <p class="mt-1 text-3xl font-bold tabular-nums text-sky-400">{{ p.ultimos_7 }}</p>
-    <p class="mt-1 text-xs text-slate-500">errar mais não é piorar: é resolver mais questão</p>
-  </div>
-  <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
-    <p class="text-xs uppercase tracking-wide text-slate-500">Nunca revistos</p>
-    <p class="mt-1 text-3xl font-bold tabular-nums {% if p.nunca_revisados %}text-amber-400{% endif %}">{{ p.nunca_revisados }}</p>
-    <p class="mt-1 text-xs text-slate-500">anotado e esquecido não ensina nada</p>
-  </div>
-</div>
-
-{# ---------- registrar ---------- #}
-<section class="mb-8 rounded-lg border border-slate-800 bg-slate-900/60 p-4" x-data="{ aberto: {{ 'false' if p.total else 'true' }} }">
-  <button type="button" @click="aberto = !aberto"
-          class="flex w-full items-center justify-between text-left text-sm font-semibold uppercase tracking-wide text-slate-400">
-    Registrar um erro
-    <span x-text="aberto ? '−' : '+'" class="text-lg leading-none"></span>
-  </button>
-
-  <form method="post" action="/erros" class="mt-4 grid gap-3 sm:grid-cols-2" x-show="aberto" x-cloak>
-    <label class="sm:col-span-2 block text-sm">
-      <span class="text-slate-400">Assunto</span>
-      <select name="assunto_id" required
-              class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
-        {% for a in assuntos %}
-        <option value="{{ a.id }}">{{ a.disciplina.nome|pt }} — {{ a.nome|pt }}</option>
-        {% endfor %}
-      </select>
-    </label>
-
-    <label class="block text-sm">
-      <span class="text-slate-400">Por que errou</span>
-      <select name="motivo" required
-              class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
-        {% for m in motivos %}
-        <option value="{{ m.value }}">{{ m.value|pt }}</option>
-        {% endfor %}
-      </select>
-    </label>
-
-    <label class="block text-sm">
-      <span class="text-slate-400">Data</span>
-      <input type="date" name="data_erro" value="{{ p.hoje or '' }}"
-             class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
-    </label>
-
-    <label class="sm:col-span-2 block text-sm">
-      <span class="text-slate-400">A questão, em uma linha</span>
-      <input type="text" name="questao" maxlength="300" placeholder="ex.: prazo de defesa prévia no processo de multa"
-             class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm">
-    </label>
-
-    <label class="sm:col-span-2 block text-sm">
-      <span class="text-slate-400">O que ficou aprendido</span>
-      <textarea name="anotacao" rows="2" placeholder="ex.: são 30 dias, contados da notificação da autuação — eu marquei 15"
-                class="mt-1 w-full rounded border border-slate-700 bg-slate-800 px-2 py-1.5 text-sm"></textarea>
-      <span class="mt-1 block text-xs text-slate-500">
-        É esta linha que faz o caderno valer alguma coisa. Sem ela, você só registrou que errou.
-      </span>
-    </label>
-
-    <div class="sm:col-span-2">
-      <button class="rounded bg-sky-600 px-3 py-1.5 text-sm font-medium text-white hover:bg-sky-500">
-        Guardar no caderno
-      </button>
-    </div>
-  </form>
-</section>
-
-{% if p.total %}
-{# ---------- onde dói mais ---------- #}
-<section class="mb-8">
-  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Onde dói mais</h2>
-  <p class="mb-3 max-w-[70ch] text-xs text-slate-500">
-    Ordenado por <strong class="text-slate-400">ponto em jogo × erros</strong>, não por quantidade.
-    Oito erros num assunto que não cai valem menos que dois em Licitações.
-  </p>
-  <div class="overflow-x-auto rounded-lg border border-slate-800">
-    <table class="w-full min-w-[520px] text-sm">
-      <thead class="bg-slate-900/80 text-xs uppercase tracking-wide text-slate-500">
-        <tr>
-          <th class="px-3 py-2 text-left font-medium">assunto</th>
-          <th class="px-3 py-2 text-right font-medium">vale</th>
-          <th class="px-3 py-2 text-right font-medium">erros</th>
-          <th class="px-3 py-2 text-right font-medium">a rever</th>
-        </tr>
-      </thead>
-      <tbody>
-        {% for a in p.ranking[:12] %}
-        <tr class="border-t border-slate-800/80 {% if loop.index0 % 2 %}bg-slate-900/30{% endif %}">
-          <td class="px-3 py-2">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="h-2.5 w-2.5 shrink-0 rounded-full" style="background: {{ a.assunto.disciplina.cor }}"></span>
-              <span>{{ a.assunto.nome|pt }}</span>
-              {{ selo_incidencia(a.assunto) }}
-            </div>
-          </td>
-          <td class="whitespace-nowrap px-3 py-2 text-right tabular-nums">
-            {% if a.pontos_previstos %}{{ a.pontos_previstos | round(1) }}<span class="text-xs text-slate-600"> pts</span>
-            {% else %}<span class="text-slate-600">—</span>{% endif %}
-          </td>
-          <td class="px-3 py-2 text-right tabular-nums">{{ a.total }}</td>
-          <td class="px-3 py-2 text-right tabular-nums {% if a.a_rever %}text-amber-400{% else %}text-slate-600{% endif %}">
-            {{ a.a_rever or '—' }}
-          </td>
-        </tr>
-        {% endfor %}
-      </tbody>
-    </table>
   </div>
 </section>
 
-{# ---------- por que voce erra ---------- #}
-<section class="mb-8">
-  <h2 class="mb-1 text-sm font-semibold uppercase tracking-wide text-slate-400">Por que você erra</h2>
-  <p class="mb-3 max-w-[70ch] text-xs text-slate-500">
-    Cada motivo pede um conserto diferente. Desatenção não se resolve estudando mais.
-  </p>
-  <div class="space-y-2">
-    {% for m in p.por_motivo %}
-    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-      <div class="flex flex-wrap items-baseline justify-between gap-2">
-        <span class="rounded border px-2 py-0.5 text-xs font-medium {{ cor_motivo.get(m.motivo.value, '') }}">
-          {{ m.motivo.value|pt }}
-        </span>
-        <span class="text-sm tabular-nums">
-          <strong>{{ m.quantos }}</strong>
-          <span class="text-xs text-slate-500">· {{ (m.fatia * 100) | round(0) | int }}% dos erros</span>
-        </span>
-      </div>
-      <div class="mt-2 h-1.5 overflow-hidden rounded bg-slate-800">
-        <div class="h-full rounded bg-sky-500" style="width: {{ (m.fatia * 100) | round(1) }}%"></div>
-      </div>
-      <p class="mt-2 text-xs text-slate-400">&#8594; {{ m.conserto|pt }}</p>
-    </div>
-    {% endfor %}
+<div class="centro">
+  <div class="sobe">
+    <a class="grande" href="{{ '#rever' if fila else ('/estudo' if p.total else '#registrar') }}">
+      <span class="fala"><b>{{ 'Rever agora' if fila else ('Treinar no quiz' if p.total else 'Registrar um erro') }}</b>
+        <small>{% if fila %}Tente lembrar antes de abrir a anotação{% elif p.total %}Cada quiz mostra o que ainda escapa{% else %}Assunto, motivo e uma linha do que aprendeu{% endif %}</small></span>
+      <span class="redondo">{{ ico('seta') if not fila else ico('baixo') }}</span>
+    </a>
   </div>
-</section>
 
-{# ---------- tudo ---------- #}
-<section>
-  <h2 class="mb-3 text-sm font-semibold uppercase tracking-wide text-slate-400">{% if p.total == 1 %}O único registro{% else %}Todos os {{ p.total }}{% endif %}</h2>
-  <div class="space-y-2">
-    {% for e in p.erros %}
-    <div class="rounded-lg border border-slate-800 bg-slate-900/60 p-3">
-      <div class="flex flex-wrap items-start justify-between gap-2">
-        <div class="min-w-0 flex-1">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="rounded border px-2 py-0.5 text-[11px] font-medium {{ cor_motivo.get(e.motivo.value, '') }}">
-              {{ e.motivo.value|pt }}
-            </span>
-            <span class="text-xs text-slate-500">{{ e.data.strftime('%d/%m/%Y') }}</span>
-            {% if e.revisado_em %}
-            <span class="text-xs text-emerald-400">revisto {{ e.revisado_em.strftime('%d/%m') }}</span>
-            {% endif %}
+  {# ---------- a fila de revisao vem primeiro, de proposito ---------- #}
+  {% if fila %}
+  <section id="rever" class="secao">
+    <h2>Para rever agora</h2>
+    <p class="fraco sob">Cada erro volta para cá em {{ p.dias_para_rever }} dias. O mais antigo aparece primeiro.</p>
+    <div class="metas">
+      {% for e in p.a_rever[:8] %}
+      <article class="meta-item">
+        <div class="alto">
+          {{ figura('icone-' ~ tema_do_assunto(e.assunto).chave, '', 104) }}
+          <div class="cresce">
+            <h3>{{ e.questao or (e.assunto.nome|pt) }}</h3>
+            <p class="fraco">{{ e.assunto.nome|pt }}</p>
+            <p class="fraco">errou em {{ e.data.strftime('%d/%m') }}, {% if e.revisado_em %}revisto em {{ e.revisado_em.strftime('%d/%m') }}{% else %}nunca revisto{% endif %}</p>
           </div>
-          <p class="mt-1.5 text-sm">{{ e.questao or '(sem enunciado)' }}</p>
-          <p class="mt-0.5 text-xs text-slate-500">{{ e.assunto.nome|pt }}</p>
-          {% if e.anotacao %}
-          <p class="mt-1.5 border-l-2 border-slate-700 pl-2 text-xs text-slate-400">{{ e.anotacao }}</p>
-          {% endif %}
         </div>
-        <form method="post" action="/erros/{{ e.id }}/excluir"
-              onsubmit="return confirm('Tirar este erro do caderno?')">
-          <button class="shrink-0 -m-2.5 p-2.5 text-xs text-slate-600 hover:text-rose-400" title="excluir">&times;</button>
-        </form>
-      </div>
+        {% if e.anotacao %}
+        <details class="resto lembrete"><summary>Lembrou? Ver a anotação {{ ico('baixo') }}</summary><p>{{ e.anotacao }}</p></details>
+        {% endif %}
+        <form method="post" action="/erros/{{ e.id }}/revisado"><button class="b2">Revisei</button></form>
+      </article>
+      {% endfor %}
     </div>
-    {% endfor %}
+    {% if fila > 8 %}<p class="fraco sob">E mais {{ fila - 8 }} abaixo, na lista completa.</p>{% endif %}
+  </section>
+  {% endif %}
+
+  {# ---------- registrar ---------- #}
+  <details id="registrar" class="bloco secao resto"{% if not p.total %} open{% endif %}>
+    <summary><h2>Registrar um erro</h2>{{ ico('baixo') }}</summary>
+    <form method="post" action="/erros" class="formulario de-erro">
+      <label class="cx">Assunto
+        <select name="assunto_id" required>
+          {% for a in assuntos %}<option value="{{ a.id }}">{{ a.disciplina.nome|pt }}: {{ a.nome|pt }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label class="cx">Por que errou
+        <select name="motivo" required>
+          {% for m in motivos %}<option value="{{ m.value }}">{{ m.value|pt }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label class="cx">Data <input type="date" name="data_erro" value="{{ p.hoje or '' }}"></label>
+      <label class="cx">A questão, em uma linha
+        <input type="text" name="questao" maxlength="300" placeholder="ex.: prazo de defesa prévia no processo de multa"></label>
+      <label class="cx">O que ficou aprendido
+        <textarea name="anotacao" rows="3" placeholder="ex.: o prazo conta da notificação, e eu contei da infração"></textarea></label>
+      <p class="fraco">Esta última linha é a que faz o caderno valer. Sem ela, você só registrou que errou.</p>
+      <button class="b1">Guardar no caderno</button>
+    </form>
+  </details>
+
+  {% if p.total %}
+  <div class="tres">
+    <div class="kpi"><p class="kpi-n">{{ p.total }}</p><p class="fraco">no caderno{% if p.desde %}, desde {{ p.desde.strftime('%d/%m') }}{% endif %}</p></div>
+    <div class="kpi"><p class="kpi-n">{{ p.ultimos_7 }}</p><p class="fraco">nos últimos 7 dias</p></div>
+    <div class="kpi"><p class="kpi-n {{ 'quase' if p.nunca_revisados }}">{{ p.nunca_revisados }}</p><p class="fraco">nunca revistos</p></div>
   </div>
-</section>
-{% else %}
-<p class="rounded-lg border border-slate-800 bg-slate-900/60 p-4 text-sm text-slate-400">
-  Caderno vazio. Da próxima vez que errar uma questão, registre aqui com o motivo —
-  em duas semanas isso vira o mapa do que está te custando ponto.
-</p>
-{% endif %}
+
+  {# ---------- onde dói mais ---------- #}
+  <section class="secao">
+    <h2>Onde dói mais</h2>
+    <p class="fraco sob">Na ordem de ponto em jogo vezes erros, não de quantidade: oito erros num assunto que não cai valem menos que dois num que cai sempre.</p>
+    <ul class="perdas">
+      {% for a in p.ranking[:12] %}
+      <li>
+        {{ figura('icone-' ~ tema_do_assunto(a.assunto).chave, 'figura', 104) }}
+        <div class="cresce"><b>{{ a.assunto.nome|pt }}</b>
+          <span class="fraco">{{ a.total }} {{ 'erro' if a.total == 1 else 'erros' }}{% if a.a_rever %}, <span class="quase">{{ a.a_rever }} a rever</span>{% endif %}</span>
+          {{ incidencia(a.assunto) }}</div>
+        {% if a.pontos_previstos %}<span class="qt">{{ a.pontos_previstos | round(1) }}<small> pts</small></span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  {# ---------- por que voce erra ---------- #}
+  <section class="secao">
+    <h2>Por que você erra</h2>
+    <p class="fraco sob">Cada motivo pede um conserto diferente. Desatenção não se resolve estudando mais.</p>
+    <div class="pares">
+      {% for m in p.por_motivo %}
+      <div class="bloco motivo">
+        <p class="de"><b>{{ m.motivo.value|pt }}</b> <span class="num">{{ m.quantos }}, {{ (m.fatia * 100) | round(0) | int }}%</span></p>
+        {{ barra(m.fatia * 100) }}
+        <p class="fraco sob">{{ m.conserto|pt }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
+
+  {# ---------- tudo ---------- #}
+  <section class="secao">
+    <h2>{% if p.total == 1 %}O único registro{% else %}Todos os {{ p.total }}{% endif %}</h2>
+    {% for e in p.erros %}
+    <div class="rev"><details>
+      <summary>
+        <span class="cresce"><b class="resumido">{{ e.questao or '(sem enunciado)' }}</b>
+          <span class="fraco">{{ e.motivo.value|pt }}, {{ e.data.strftime('%d/%m/%Y') }}{% if e.revisado_em %}, <span class="ok">revisto {{ e.revisado_em.strftime('%d/%m') }}</span>{% endif %}</span></span>
+        {{ ico('baixo') }}
+      </summary>
+      <div class="dentro">
+        <p class="fraco">{{ e.assunto.nome|pt }}</p>
+        {% if e.anotacao %}<p class="trecho sob">{{ e.anotacao }}</p>{% endif %}
+        <form method="post" action="/erros/{{ e.id }}/excluir" data-confirmar="Tirar este erro do caderno?"><button class="b3">Tirar do caderno</button></form>
+      </div>
+    </details></div>
+    {% endfor %}
+  </section>
+  {% endif %}
+</div>
 {% endblock %}
