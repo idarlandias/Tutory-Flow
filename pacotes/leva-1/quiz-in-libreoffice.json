@@ -1,0 +1,439 @@
+{
+ "chave": "quiz-in-libreoffice",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "LibreOffice: Writer, Calc e Impress",
+ "assunto": "LibreOffice: Writer, Calc e Impress",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "LibreOffice, Guia de Introdução 24.8, formatos e exportação",
+  "url": "https://books.libreoffice.org/pt-br/GS248/GS24810-FileFormatsSecurityExporting.html",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Writer e Impress",
+   "pontos": [
+    {
+     "texto": "F5 abre o Navegador no Writer e inicia a apresentação no Impress. F7 verifica a ortografia.",
+     "base": "LibreOffice, teclas de atalho"
+    },
+    {
+     "texto": "No Writer, dois cliques marcam a palavra, três marcam a frase e quatro marcam o parágrafo.",
+     "base": "LibreOffice, Guia do Writer"
+    },
+    {
+     "texto": "Orientação da folha, margens e cabeçalho pertencem ao estilo de página. Use quebra de página com troca de estilo.",
+     "base": "LibreOffice, Guia do Writer"
+    },
+    {
+     "texto": "No Impress, Ctrl+M insere slide. No Writer, Ctrl+M remove a formatação direta.",
+     "base": "LibreOffice, atalhos"
+    }
+   ]
+  },
+  {
+   "titulo": "Calc",
+   "pontos": [
+    {
+     "texto": "Para usar célula de outra planilha, o Calc usa ponto: =Planilha2.B2. O Excel usa exclamação.",
+     "base": "LibreOffice, referências"
+    },
+    {
+     "texto": "Arrastar um número cria sequência. Segurar Ctrl ao arrastar repete o valor.",
+     "base": "LibreOffice, Guia do Calc"
+    },
+    {
+     "texto": "ARRED recebe o número e a quantidade de casas decimais. A função E exige todas as condições, e a OU aceita uma.",
+     "base": "Conta"
+    }
+   ]
+  },
+  {
+   "titulo": "Arquivos e PDF",
+   "pontos": [
+    {
+     "texto": "Texto é .odt, planilha é .ods, apresentação é .odp e desenho é .odg. Modelo começa com .ot, como .ott.",
+     "base": "LibreOffice, formatos"
+    },
+    {
+     "texto": "No PDF, a senha de abertura controla a leitura, e a de permissões controla impressão e edição.",
+     "base": "LibreOffice, exportação"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que faz a tecla F5 no Writer?",
+   "verso": "Abre ou fecha o Navegador do documento.",
+   "base": "Writer"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual extensão é a do LibreOffice Draw?",
+   "verso": ".odg.",
+   "base": "OpenDocument"
+  },
+  {
+   "id": "c03",
+   "frente": "Quantos cliques selecionam a frase no Writer?",
+   "verso": "Três. Com quatro, seleciona-se o parágrafo.",
+   "base": "Writer"
+  },
+  {
+   "id": "c04",
+   "frente": "Como pôr só uma página em paisagem no Writer?",
+   "verso": "Com quebra de página e o estilo de página Paisagem.",
+   "base": "Writer"
+  },
+  {
+   "id": "c05",
+   "frente": "Como o Calc escreve a célula B2 da Planilha2?",
+   "verso": "Planilha2.B2, com ponto.",
+   "base": "Calc"
+  },
+  {
+   "id": "c06",
+   "frente": "O que ocorre ao arrastar um número segurando Ctrl no Calc?",
+   "verso": "O valor é repetido, sem criar sequência.",
+   "base": "Calc"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual senha do PDF impede a impressão sem impedir a leitura?",
+   "verso": "A senha de permissões.",
+   "base": "Exportar PDF"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual atalho insere slide no Impress?",
+   "verso": "Ctrl+M.",
+   "base": "Impress"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "No LibreOffice Writer, com a configuração padrão, a tecla F5 serve para:",
+   "alternativas": [
+    "iniciar a apresentação de slides",
+    "verificar a ortografia do texto",
+    "abrir ou fechar o Navegador",
+    "abrir Localizar e Substituir",
+    "atualizar o sumário do documento"
+   ],
+   "correta": "C",
+   "base": "Writer, teclas de função",
+   "trecho": "Ativar/Desativar o Navegador",
+   "explicacao": "A mesma tecla muda de função conforme o programa. No Writer, F5 abre o Navegador, que é um painel do documento e nada tem a ver com a internet. No Impress, F5 inicia a apresentação.",
+   "comentarios": [
+    "Esse é o efeito do F5 no Impress. No Writer não há slides para apresentar.",
+    "A verificação ortográfica do Writer é aberta com F7, a mesma tecla usada no Word.",
+    "O Navegador do Writer lista títulos, tabelas e imagens do documento e permite saltar até eles.",
+    "Localizar e Substituir abre com Ctrl+H no LibreOffice. A F5 não faz busca de palavras.",
+    "O sumário não é atualizado por essa tecla. No Writer, isso é feito pelo menu de índices."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "As teclas de função variam entre os programas do LibreOffice. Pense só no editor de texto.",
+   "macete": "F5 no Writer: Navegador. F5 no Impress: apresentação."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma ilustração criada no LibreOffice Draw e salva no formato próprio desse programa recebe a extensão:",
+   "alternativas": [
+    ".odg",
+    ".odt",
+    ".ods",
+    ".odp",
+    ".ott"
+   ],
+   "correta": "A",
+   "base": "Formatos OpenDocument",
+   "trecho": "formatos de arquivo gráfico Open Document (.odg e .otg)",
+   "explicacao": "Os formatos começam com .od e a última letra indica o tipo: t para texto, s para planilha, p para apresentação e g para gráfico. Quando o começo é .ot, trata-se de modelo.",
+   "comentarios": [
+    "É o formato OpenDocument de gráficos e desenhos, usado pelo Draw.",
+    "A .odt é do Writer e guarda documento de texto. A letra final vem de texto.",
+    "A .ods é do Calc e guarda planilha. A letra final vem de spreadsheet, planilha em inglês.",
+    "A .odp é do Impress e guarda apresentação. A letra final vem de presentation.",
+    "A .ott é modelo de documento de texto do Writer. O segundo t vem de template, modelo em inglês."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A última letra da extensão indica o tipo de conteúdo, em inglês.",
+   "macete": "od + letra: t texto, s planilha, p apresentação, g gráfico. ot é modelo."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No LibreOffice Writer, para selecionar com o mouse um parágrafo inteiro, basta posicionar o ponteiro sobre ele e dar:",
+   "alternativas": [
+    "três cliques seguidos",
+    "dois cliques seguidos",
+    "um clique com a tecla Ctrl",
+    "quatro cliques seguidos",
+    "um clique com o botão direito"
+   ],
+   "correta": "D",
+   "base": "Writer, seleção de texto",
+   "trecho": "uma palavra (clique duplo), frase (clique triplo) ou parágrafo (clique quádruplo)",
+   "explicacao": "A cada clique a mais, a seleção cresce: palavra, frase, parágrafo. A banca costuma oferecer três cliques, que no Writer param na frase.",
+   "comentarios": [
+    "No Writer, três cliques selecionam a frase, até o ponto final. Falta um clique para o parágrafo.",
+    "Dois cliques selecionam só a palavra que está sob o ponteiro.",
+    "O Ctrl serve para somar trechos separados à seleção. Ele não amplia a seleção até o parágrafo.",
+    "O Writer segue a escada: dois cliques marcam a palavra, três marcam a frase e quatro marcam o parágrafo.",
+    "O botão direito abre o menu de contexto. Ele não seleciona o parágrafo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Cada clique a mais amplia a seleção. Lembre as etapas, da menor para a maior.",
+   "macete": "Writer: 2 palavra, 3 frase, 4 parágrafo."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um órgão vai publicar um PDF gerado no LibreOffice. Qualquer pessoa deve conseguir abrir e ler, mas imprimir e editar deve depender de senha. Na aba Segurança da exportação, deve-se definir:",
+   "alternativas": [
+    "a senha de abertura, sem a senha de permissões",
+    "a senha de permissões, sem a senha de abertura",
+    "a senha de abertura e também a de permissões",
+    "a senha de salvamento do arquivo .odt original",
+    "a opção de PDF híbrido, com o arquivo incorporado"
+   ],
+   "correta": "B",
+   "base": "LibreOffice, exportar PDF com segurança",
+   "trecho": "Especifique uma senha necessária para visualizar um arquivo PDF",
+   "explicacao": "São duas senhas com funções distintas. A de abertura decide quem lê. A de permissões decide o que o leitor pode fazer depois de abrir. O enunciado libera a leitura e restringe o resto.",
+   "comentarios": [
+    "A senha de abertura impede até a leitura. O público não conseguiria ver o documento.",
+    "Sem senha de abertura todos leem. A de permissões controla o que se pode fazer, como imprimir e editar.",
+    "Com as duas, o leitor já precisaria de senha para abrir. O caso quer leitura livre.",
+    "Essa protege o arquivo editável do Writer. O PDF publicado sairia sem nenhuma restrição.",
+    "O PDF híbrido leva o arquivo editável dentro dele. Isso facilita a edição, em vez de restringir."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "lista",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe quem pode ler o arquivo do que se pode fazer com ele.",
+   "macete": "Senha de abertura: ler. Senha de permissões: imprimir e editar."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um relatório no LibreOffice Writer está todo em retrato, e uma tabela larga precisa de uma página em paisagem. O procedimento adequado é inserir, antes da tabela, uma quebra:",
+   "alternativas": [
+    "de linha e escolher o estilo de parágrafo Título 1",
+    "de coluna e aumentar a largura da margem esquerda",
+    "de página e manter o estilo de página Padrão",
+    "de linha e girar a tabela com a tecla F11",
+    "de página e escolher o estilo de página Paisagem"
+   ],
+   "correta": "E",
+   "base": "Writer, estilos de página",
+   "trecho": "Na lista suspensa Estilo, selecione o estilo de página para a próxima página",
+   "explicacao": "O Writer organiza a página por estilos: orientação, margens, cabeçalho e rodapé fazem parte dele. Depois da tabela, repita a quebra e volte ao estilo de retrato. No Word, o caminho equivalente usa seções.",
+   "comentarios": [
+    "Quebra de linha só desce o texto, e estilo de parágrafo cuida da fonte e do recuo. A folha não gira.",
+    "Quebra de coluna passa o texto para a coluna seguinte. Margem maior deixaria ainda menos espaço.",
+    "Mantido o mesmo estilo, a página seguinte continua em retrato, como as outras.",
+    "F11 trata da janela de estilos. Ela não gira tabela, e a quebra de linha não abre página.",
+    "No Writer, a orientação pertence ao estilo de página, e a quebra permite indicar o estilo da próxima."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre onde o Writer guarda a orientação da folha.",
+   "macete": "Writer muda a página por estilo de página. Word muda por seção."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Na Planilha1 do LibreOffice Calc, o usuário quer somar a célula B2 dessa planilha com a célula B2 da Planilha2 do mesmo arquivo. Na forma padrão do Calc, a fórmula é:",
+   "alternativas": [
+    "=B2+Planilha2!B2",
+    "=B2+Planilha2:B2",
+    "=B2+Planilha2;B2",
+    "=B2+Planilha2.B2",
+    "=B2+Planilha2/B2"
+   ],
+   "correta": "D",
+   "base": "Calc, referência a outra planilha",
+   "trecho": "=Planilha2.A1",
+   "explicacao": "O Calc e o Excel fazem a mesma coisa com sinais distintos: ponto no primeiro, exclamação no segundo. Se o nome da planilha tiver espaço, ele vai entre aspas simples.",
+   "comentarios": [
+    "O ponto de exclamação é a forma do Excel. No padrão do Calc, usa-se o ponto.",
+    "O dois-pontos indica intervalo, como em A1:A5. Não separa planilha e célula.",
+    "O ponto e vírgula separa argumentos dentro de função. Aqui ele quebraria a fórmula.",
+    "No Calc, o nome da planilha é separado da célula por um ponto.",
+    "A barra é o sinal de divisão. O Calc não entenderia o nome da planilha dessa forma."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O Calc e o Excel usam sinais distintos nesse ponto. Lembre qual é o de cada um.",
+   "macete": "Calc: ponto. Excel: exclamação."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No LibreOffice Calc, a célula A1 contém o número 5. O usuário seleciona só essa célula e arrasta a alça de preenchimento até A4, sem segurar nenhuma tecla. As células A2, A3 e A4 mostrarão, nesta ordem:",
+   "alternativas": [
+    "6, 7 e 8",
+    "5, 5 e 5",
+    "10, 15 e 20",
+    "4, 3 e 2",
+    "1, 2 e 3"
+   ],
+   "correta": "A",
+   "base": "Calc, alça de preenchimento",
+   "trecho": "são preenchidas com números em ordem crescente",
+   "explicacao": "Arrastar um número no Calc gera série. Quem quer repetir o valor deve segurar Ctrl. Quem quer outro passo deve preencher duas células e selecionar as duas antes de arrastar.",
+   "comentarios": [
+    "O Calc cria uma sequência crescente, de um em um, a partir do número arrastado.",
+    "A cópia do mesmo número ocorre quando se segura Ctrl ao arrastar. O enunciado diz que nenhuma tecla foi usada.",
+    "Para somar de 5 em 5, seria preciso indicar o passo, por exemplo selecionando 5 e 10 antes de arrastar.",
+    "A sequência diminui quando se arrasta para cima ou para a esquerda. Aqui o arraste foi para baixo.",
+    "A contagem não recomeça do 1. Ela parte do número que está na célula selecionada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja se o caso pede repetição do valor ou continuação da contagem.",
+   "macete": "Calc: arrastar conta, Ctrl e arrastar copia."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No LibreOffice Calc, D1 = 7, D2 = 6 e D3 = 8,5. O resultado de =ARRED(MÉDIA(D1:D3);1) é:",
+   "alternativas": [
+    "7,1",
+    "7",
+    "7,17",
+    "21,5",
+    "7,2"
+   ],
+   "correta": "E",
+   "base": "Calc, funções ARRED e MÉDIA",
+   "trecho": "(7 + 6 + 8,5) ÷ 3 = 7,1666",
+   "explicacao": "Resolva de dentro para fora: primeiro a MÉDIA, depois o ARRED. O segundo argumento do ARRED diz quantas casas decimais devem ficar. Se o próximo algarismo é 5 ou mais, o anterior sobe.",
+   "comentarios": [
+    "Aqui a segunda casa foi cortada, sem arredondar. Como ela é 6, o 1 passa a 2.",
+    "Esse seria o resultado com zero casas decimais. O número 1 depois do ponto e vírgula pede uma casa.",
+    "Esse é o arredondamento com duas casas. A fórmula pede só uma.",
+    "Esse valor é a soma das três notas. Ainda faltava dividir por 3, como faz a MÉDIA.",
+    "A soma é 21,5 e a média é 7,1666. Com uma casa decimal, o 6 seguinte faz o 1 subir para 2."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Comece pela função de dentro e veja o que o número depois do ponto e vírgula manda fazer.",
+   "macete": "ARRED(número;casas). Cinco ou mais, sobe um."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em um teste, o candidato só é apto com pelo menos 60 pontos na prova e pelo menos 75 na frequência. No LibreOffice Calc, B2 = 80 (prova), C2 = 70 (frequência) e D2 contém:\n=SE(E(B2>=60;C2>=75);\"Apto\";\"Inapto\")\nD2 exibirá:",
+   "alternativas": [
+    "Apto",
+    "FALSO",
+    "Inapto",
+    "VERDADEIRO",
+    "80"
+   ],
+   "correta": "C",
+   "base": "Calc, função E dentro de SE",
+   "trecho": "80 >= 60 é verdadeiro; 70 >= 75 é falso",
+   "explicacao": "Primeiro resolva o E: 80 atende, 70 não atende, então o resultado é falso. Com teste falso, o SE mostra o último argumento. Trocar E por OU mudaria a resposta.",
+   "comentarios": [
+    "Isso ocorreria se a função fosse OU, que aceita uma só condição atendida. A função E exige as duas.",
+    "FALSO é o resultado interno do E. O SE usa esse resultado para escolher um dos dois textos.",
+    "A função E exige que as duas condições sejam verdadeiras. A frequência de 70 não chega a 75.",
+    "Só a primeira condição é verdadeira. Além disso, a célula mostra o texto do SE, e não o teste.",
+    "A nota da prova é usada só na comparação. O SE mostra um dos textos entre aspas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Verifique cada condição em separado e lembre o que a função E exige.",
+   "macete": "E: todas as condições. OU: basta uma."
+  },
+  {
+   "id": "q10",
+   "enunciado": "No LibreOffice Impress, em português do Brasil e com a configuração padrão, o atalho que insere um novo slide na apresentação é:",
+   "alternativas": [
+    "Ctrl+N",
+    "Ctrl+M",
+    "Ctrl+S",
+    "Shift+F5",
+    "F5"
+   ],
+   "correta": "B",
+   "base": "Impress, atalhos",
+   "trecho": "Insere um novo slide na apresentação de slides",
+   "explicacao": "A isca é o Ctrl+N, porque o N lembra novo. Ele cria outro arquivo, e o pedido era só mais um slide. Atenção: no Writer, Ctrl+M faz outra coisa, que é remover a formatação direta do texto.",
+   "comentarios": [
+    "Esse abre um novo documento, ou seja, outra apresentação. Não acrescenta slide à atual.",
+    "Ele insere mais um slide na apresentação aberta, sem criar outro arquivo.",
+    "Esse salva o arquivo aberto. No LibreOffice em português, S continua sendo o salvar.",
+    "Esse inicia a exibição a partir do slide selecionado. Não cria slide.",
+    "Esse inicia a exibição a partir do primeiro slide. Não altera o número de slides."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Distinga criar um novo arquivo de acrescentar algo ao arquivo aberto.",
+   "macete": "Impress: Ctrl+M mais um slide, Ctrl+N nova apresentação."
+  }
+ ]
+}

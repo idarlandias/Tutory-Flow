@@ -1,0 +1,559 @@
+{
+ "chave": "quiz-pt-interpretacao-consulpam",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Interpretação de textos no estilo Consulpam",
+ "assunto": "Compreensao e interpretacao de textos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "UFRGS, Cadernos do IL: artigo sobre inferência na leitura. Os textos de apoio são originais",
+  "url": "https://seer.ufrgs.br/cadernosdoil/article/download/24908/15015",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Como a Consulpam costuma perguntar",
+   "pontos": [
+    {
+     "texto": "O enunciado traz um contexto antes da pergunta. Leia até o fim: o comando de verdade está na última linha.",
+     "base": "Leitura do comando"
+    },
+    {
+     "texto": "INCORRETA em maiúsculas pede a afirmação que o texto desmente. Marque V ou F ao lado de cada alternativa antes de responder.",
+     "base": "Comando INCORRETA"
+    },
+    {
+     "texto": "“Finalidade” é o que o texto pretende como um todo. Um detalhe verdadeiro não vira finalidade.",
+     "base": "Finalidade do texto"
+    }
+   ]
+  },
+  {
+   "titulo": "Tira e campanha",
+   "pontos": [
+    {
+     "texto": "Leia a imagem como se lê a frase: olhar, gesto e silêncio também informam. Uma pista de um quadrinho se explica no seguinte.",
+     "base": "Linguagem verbal e não verbal"
+    },
+    {
+     "texto": "O humor costuma nascer da quebra de expectativa. Pergunte: o que eu esperava e o que aconteceu?",
+     "base": "Efeito de humor"
+    }
+   ]
+  },
+  {
+   "titulo": "Texto de divulgação científica",
+   "pontos": [
+    {
+     "texto": "Quando houver dois números e duas coisas medidas, copie os pares no rascunho. A banca troca um pelo outro.",
+     "base": "Informação explícita"
+    },
+    {
+     "texto": "Metáfora se resolve voltando ao ponto em que ela foi apresentada. O “primeiro capítulo” é o que o texto disse que era.",
+     "base": "Sentido figurado"
+    },
+    {
+     "texto": "“Evita dar todo o crédito” não é o mesmo que “nega”. Cuidado com a alternativa que leva a cautela ao extremo.",
+     "base": "Inferência"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que fazer primeiro quando o comando pede a INCORRETA?",
+   "verso": "Conferir cada afirmação no texto e marcar a que ele desmente. As corretas ficam de fora.",
+   "base": "Comando"
+  },
+  {
+   "id": "c02",
+   "frente": "Finalidade e assunto são a mesma coisa?",
+   "verso": "Não. Assunto é aquilo de que o texto fala. Finalidade é o que ele pretende: informar, alertar, convencer, divertir.",
+   "base": "Finalidade"
+  },
+  {
+   "id": "c03",
+   "frente": "De onde costuma vir o humor da tira?",
+   "verso": "Da quebra de expectativa: o leitor espera uma coisa e o último quadrinho traz outra.",
+   "base": "Humor"
+  },
+  {
+   "id": "c04",
+   "frente": "O que a expressão “no mesmo período” pode sugerir numa reportagem?",
+   "verso": "Que outro fato aconteceu junto e também pode ser causa do resultado.",
+   "base": "Inferência"
+  },
+  {
+   "id": "c05",
+   "frente": "O texto diz “a primeira” e “a segunda”. O que procurar?",
+   "verso": "A lista que foi apresentada antes, na mesma ordem. Os numerais retomam os itens dela.",
+   "base": "Coesão"
+  },
+  {
+   "id": "c06",
+   "frente": "Reconhecer que algo “ajudou em parte” equivale a dizer que “não ajudou”?",
+   "verso": "Não. Passar de “em parte” para “nada” ou “tudo” é extrapolar.",
+   "base": "Extrapolação"
+  },
+  {
+   "id": "c07",
+   "frente": "Um substantivo sumiu depois de “o meu”. Como completar?",
+   "verso": "Com o termo que está em jogo na conversa. O contexto mostra se o sentido é literal ou figurado.",
+   "base": "Elipse"
+  }
+ ],
+ "textos": {
+  "t1": "Um ônibus que não tem motor\n\nÀs 6h20, quando o sol ainda não passou do muro da padaria, Dona Célia já está na esquina, com um apito no pescoço e um colete amarelo. Em dez minutos, chegam os primeiros passageiros de um ônibus que não tem motor, nem banco, nem tarifa. São crianças de 6 a 11 anos, que fazem juntas, a pé, o caminho de um quilômetro até a escola do bairro.\n\nO \"ônibus de pés\", como os alunos batizaram o grupo, nasceu há oito meses, depois que a linha escolar mudou de trajeto e deixou três ruas sem atendimento. Algumas mães passaram a se revezar para levar os filhos. Uma delas, a costureira Marinalva Teles, propôs que o revezamento tivesse horário, paradas e regras. Hoje são 34 crianças, com dois adultos na frente e dois atrás.\n\nO trajeto tem cinco paradas, pintadas nos muros pelos próprios estudantes. Quem se atrasa precisa alcançar a turma na parada seguinte, com um responsável: o grupo não volta para buscar ninguém. \"No começo achei duro\", admite Marinalva. \"Depois entendi que eles aprenderam a olhar o relógio.\"\n\nA diretora da escola, Ivone Prado, conta que os atrasos na primeira aula caíram, mas evita dar todo o crédito à caminhada. No mesmo período, lembra ela, o portão passou a abrir quinze minutos mais cedo. O que a diretora garante é outra mudança: as crianças chegam conversando, e não bocejando.\n\nNem tudo são flores. Em dia de chuva, o grupo não sai, e a falta de sombra em duas quadras obriga todos a levar água. As mães pediram à prefeitura uma faixa de pedestres em frente ao posto de saúde, único ponto em que a fila atravessa uma rua movimentada. O pedido está em análise.\n\nEnquanto a tinta não vem, Dona Célia para no meio-fio, ergue a mão e espera que o último carro pare. Só então apita. \"Ônibus bom é o que chega inteiro\", diz.",
+  "t2": "O aplicativo da vovó (tira narrada em palavras)\n\nA tira tem quatro quadrinhos e dois personagens: Bento, um menino de boné virado para trás, e a avó, Dona Zulmira, de vestido florido e óculos na ponta do nariz.\n\nNo primeiro quadrinho, os dois estão na sala. Bento, com o celular na mão, mostra a tela à avó e anuncia: \"Vó, baixei um aplicativo que avisa quando tem perigo na rua!\". Dona Zulmira levanta os olhos do crochê e responde: \"Que beleza, meu filho. E ele é bom mesmo?\".\n\nNo segundo, eles caminham pela calçada. O menino vai na frente, com o rosto colado no aparelho. Explica, todo orgulhoso, sem se virar: \"É o melhor que existe! Avisa buraco, avisa carro, avisa até cachorro bravo!\". Atrás dele, a avó já não olha para o neto. Olha para um ponto adiante, fora do quadro, com as sobrancelhas erguidas.\n\nNo terceiro, não há fala alguma. Vê-se apenas a mão de Dona Zulmira agarrando a gola da camisa de Bento, cujo pé direito está suspenso no ar, sobre um bueiro sem tampa. O boné voou. O celular, ainda na mão do menino, exibe um círculo girando e a palavra \"Carregando...\".\n\nNo último quadrinho, os dois estão parados, lado a lado. Bento, de olhos arregalados, segura o boné contra o peito. A avó ajeita os óculos e comenta: \"O meu é mais antigo, mas nunca precisou carregar\".\n\nNo rodapé, em letras pequenas, lê-se o nome da campanha de que a tira faz parte: \"Cabeça erguida: a rua acontece fora da tela\". Ao lado, um desenho mostra um par de olhos bem abertos no lugar onde ficariam os faróis de um carro. O material foi pensado para circular em escolas e pontos de ônibus, durante uma semana dedicada à segurança de quem anda a pé.",
+  "t3": "Quantos metros cabem em um segundo?\n\nQuem dirige costuma imaginar que o carro para quando o pé encontra o freio. A física conta outra história, em dois capítulos.\n\nO primeiro se chama distância de reação. Entre ver o obstáculo e pisar no pedal, o cérebro precisa reconhecer a cena, decidir e mandar a ordem ao pé. Em um condutor atento, esse percurso leva por volta de um segundo. Parece nada. A 60 quilômetros por hora, porém, o carro avança quase 17 metros nesse intervalo, sem que o freio tenha sido sequer tocado.\n\nO segundo capítulo é a distância de frenagem, que vai do toque no pedal até a parada completa. Aqui mora a surpresa. Se a velocidade dobra, a distância de reação também dobra, mas a de frenagem fica cerca de quatro vezes maior. Isso ocorre porque a energia do movimento cresce com o quadrado da velocidade, e é essa energia que os freios precisam dissipar até o carro parar.\n\nAs duas parcelas, somadas, formam a distância total de parada. Sobre a segunda pesam o estado dos pneus, o piso molhado e a inclinação da pista. Sobre a primeira pesa o próprio motorista: sono, álcool e celular esticam aquele segundo. Quem olha uma mensagem por dois segundos, a 60 quilômetros por hora, percorre mais de 30 metros praticamente às cegas, e só depois disso começa a reagir.\n\nDaí a utilidade de uma regra simples: escolher um ponto fixo à beira da via, esperar que o veículo da frente passe por ele e contar dois segundos. Se o nosso carro chegar ao ponto antes do fim da contagem, estamos perto demais. Em pista molhada, convém contar mais.\n\nNenhum freio, por mais moderno que seja, devolve o segundo gasto antes de ele ser acionado. Um bom freio encurta o segundo capítulo. O primeiro continua sendo escrito por quem está ao volante."
+ },
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A reportagem acompanha uma manhã do “ônibus de pés” e ouve mães e a diretora da escola. Considerando o texto como um todo, é correto afirmar que sua finalidade principal é:",
+   "texto": "t1",
+   "alternativas": [
+    "convencer as escolas de outros bairros a abrir o portão mais cedo.",
+    "denunciar a prefeitura por ter negado a faixa de pedestres às mães.",
+    "apresentar uma iniciativa de moradores, com seus resultados e suas dificuldades.",
+    "narrar um acidente que levou as mães a organizar a caminhada."
+   ],
+   "correta": "C",
+   "base": "Finalidade do texto",
+   "explicacao": "A finalidade abrange a reportagem inteira: quem criou, como funciona, o que melhorou e o que falta. As erradas transformam detalhes em objetivo ou inventam fatos.",
+   "comentarios": [
+    "A abertura do portão é um dado citado pela diretora. O texto não faz campanha por essa medida.",
+    "O pedido está em análise, não foi negado. Além disso, a faixa ocupa só um parágrafo.",
+    "O texto conta a origem, o funcionamento, os ganhos e também os problemas do grupo, sem esconder nenhum dos lados.",
+    "Não há acidente no texto. O grupo surgiu porque a linha escolar mudou de trajeto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte o que todos os parágrafos fazem juntos: contam o quê, com quais lados da história?",
+   "macete": "Finalidade é do texto inteiro. Fato de um parágrafo só não vira finalidade."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Toda iniciativa tem um começo. Segundo a reportagem, as mães passaram a se revezar para levar as crianças a pé depois que:",
+   "texto": "t1",
+   "alternativas": [
+    "a linha escolar deixou de atender três ruas.",
+    "a escola antecipou o horário da primeira aula.",
+    "o ônibus escolar passou a cobrar tarifa.",
+    "Dona Célia criou horário, paradas e regras."
+   ],
+   "correta": "A",
+   "base": "Informação explícita",
+   "trecho": "depois que a linha escolar mudou de trajeto e deixou três ruas sem atendimento",
+   "explicacao": "A resposta está escrita. Repare na ordem: a linha mudou, as mães se revezaram e só depois vieram as regras. Trocar a ordem ou o nome da pessoa é o erro que a banca planta.",
+   "comentarios": [
+    "O segundo parágrafo informa que a linha mudou de trajeto e deixou três ruas sem atendimento.",
+    "O que mudou na escola foi a abertura do portão, quinze minutos mais cedo, e não a origem do grupo.",
+    "A palavra tarifa aparece para descrever o grupo a pé, que não cobra nada. Não houve cobrança nova.",
+    "Quem propôs a organização foi Marinalva Teles, e isso ocorreu quando o revezamento já existia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Volte ao segundo parágrafo e ponha os fatos em ordem: o que aconteceu primeiro?"
+  },
+  {
+   "id": "q03",
+   "enunciado": "No quarto parágrafo, a diretora Ivone Prado comenta a queda dos atrasos na primeira aula. Da forma como ela se expressa, infere-se que, para a diretora:",
+   "texto": "t1",
+   "alternativas": [
+    "a caminhada não teve nenhuma influência na redução dos atrasos.",
+    "os atrasos diminuíram apenas porque as crianças andam em grupo.",
+    "as crianças passaram a dormir mais cedo por causa da caminhada.",
+    "a mudança no portão também pode ter ajudado a reduzir os atrasos."
+   ],
+   "correta": "D",
+   "base": "Inferência",
+   "trecho": "evita dar todo o crédito à caminhada. No mesmo período, lembra ela, o portão passou a abrir quinze minutos mais cedo",
+   "explicacao": "“Evitar dar todo o crédito” é admitir que pode haver mais de uma causa. As erradas vão aos extremos: ou a caminhada fez tudo, ou não fez nada.",
+   "comentarios": [
+    "Ela evita dar todo o crédito à caminhada, o que é diferente de negar qualquer influência.",
+    "É o que ela evita afirmar. A palavra “apenas” contraria a cautela da diretora.",
+    "Ela diz que as crianças chegam conversando, e não bocejando. Hora de dormir não é mencionada.",
+    "Ela lembra que o portão passou a abrir mais cedo no mesmo período, ou seja, há outra causa possível."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    null,
+    null
+   ],
+   "dica": "Repare no cuidado da fala dela: o que ela lembra que aconteceu no mesmo período?",
+   "macete": "“Não dar todo o crédito” fica no meio do caminho: nem tudo, nem nada."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O último parágrafo começa com o trecho “Enquanto a tinta não vem”. Pela leitura do parágrafo anterior, entende-se que “a tinta” se refere:",
+   "texto": "t1",
+   "alternativas": [
+    "às paradas pintadas pelos estudantes nos muros.",
+    "à faixa de pedestres pedida à prefeitura.",
+    "ao colete amarelo usado por Dona Célia.",
+    "à reforma prometida para o prédio da escola."
+   ],
+   "correta": "B",
+   "base": "Sentido no contexto",
+   "trecho": "As mães pediram à prefeitura uma faixa de pedestres [...] Enquanto a tinta não vem",
+   "explicacao": "O autor cita o material (a tinta) para falar do que será feito com ele (a faixa). O contexto decide: só a faixa está sendo esperada, e é na travessia que Dona Célia para.",
+   "comentarios": [
+    "Essas paradas já estão pintadas. O texto fala de algo que ainda não chegou.",
+    "O parágrafo anterior trata do pedido da faixa, que ainda está em análise. A tinta representa essa pintura no chão.",
+    "O colete já é usado por ela na esquina. Não tem relação com tinta nem com espera.",
+    "O texto não menciona reforma da escola. É informação de fora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense no que ainda não chegou. O fim do parágrafo anterior fala de algo que está em análise."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Para funcionar bem, o “ônibus de pés” segue regras e enfrenta limites, descritos ao longo da reportagem. De acordo com o texto, assinale a alternativa INCORRETA.",
+   "texto": "t1",
+   "alternativas": [
+    "Quatro adultos acompanham as crianças, dois na frente e dois atrás.",
+    "A caminhada não acontece nos dias de chuva.",
+    "O grupo volta à parada anterior para buscar a criança que se atrasa.",
+    "O trajeto tem uma única travessia em rua movimentada."
+   ],
+   "correta": "C",
+   "base": "Informação explícita, comando INCORRETA",
+   "trecho": "o grupo não volta para buscar ninguém",
+   "explicacao": "O comando pede a afirmação que o texto desmente. Quem se atrasa é que precisa alcançar a turma na parada seguinte, com um responsável. As outras três informações estão escritas.",
+   "comentarios": [
+    "Está de acordo com o texto, que informa dois adultos na frente e dois atrás, para 34 crianças.",
+    "Está de acordo com o quinto parágrafo: em dia de chuva, o grupo não sai.",
+    "Contraria o texto, que diz: o grupo não volta para buscar ninguém. Por isso é a afirmação que a questão pede.",
+    "Está de acordo com o texto, que chama o trecho em frente ao posto de saúde de único ponto desse tipo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O comando pede o que o texto desmente. Releia o que acontece com quem perde a hora.",
+   "macete": "INCORRETA: marque V ou F em cada uma e fique com a única F."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No último quadrinho, Dona Zulmira diz: “O meu é mais antigo, mas nunca precisou carregar”. No contexto da tira, a expressão “O meu” se refere:",
+   "texto": "t2",
+   "alternativas": [
+    "à própria atenção, tratada como se fosse um aplicativo.",
+    "a um celular velho que ela guarda em casa.",
+    "ao crochê, passatempo que ela prefere ao celular.",
+    "ao boné, que o neto quase perdeu na queda."
+   ],
+   "correta": "A",
+   "base": "Sentido implícito",
+   "trecho": "O meu é mais antigo, mas nunca precisou carregar",
+   "explicacao": "Falta um substantivo depois de “meu”, e o leitor completa com “aplicativo”. Como a avó não mostra aparelho nenhum, a comparação é figurada: o aplicativo dela é a atenção.",
+   "comentarios": [
+    "Ela acabou de perceber o bueiro a tempo. O recurso “antigo” que avisa do perigo é o olhar atento dela.",
+    "A tira não mostra outro aparelho. O que salvou o menino foi a mão da avó, guiada pela atenção.",
+    "O crochê ficou na sala, antes do passeio. A fala da avó compara formas de perceber o perigo na rua.",
+    "O boné é de Bento, e ele não chegou a cair. A fala da avó compara formas de perceber o perigo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Complete a frase: “O meu” quê? Pense no que foi elogiado e no que de fato evitou o acidente.",
+   "macete": "Substantivo escondido depois de “o meu”: complete com o assunto da conversa."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O humor de uma tira costuma nascer de uma quebra de expectativa. Nessa tira, o efeito de humor resulta principalmente do contraste entre:",
+   "texto": "t2",
+   "alternativas": [
+    "a idade da avó, que anda devagar, e a do neto, que corre pela calçada.",
+    "o interesse da avó pelo aplicativo e a recusa do neto em lhe explicar.",
+    "o susto exagerado do neto e a falta de perigo real na calçada.",
+    "o aplicativo elogiado, que falha na hora do perigo, e a avó, que age a tempo."
+   ],
+   "correta": "D",
+   "base": "Efeito de humor",
+   "trecho": "exibe um círculo girando e a palavra \"Carregando...\"",
+   "explicacao": "O leitor espera que o aplicativo avise. Em vez disso, ele trava, e quem salva é a avó, só com o próprio olhar. Essa inversão produz a graça e a crítica.",
+   "comentarios": [
+    "Os dois caminham. A graça não está na velocidade, e sim em quem percebe o perigo.",
+    "O neto explica tudo com orgulho. Não há recusa na tira.",
+    "O perigo existia: o pé do menino estava sobre um bueiro sem tampa.",
+    "Bento garante que o aplicativo avisa tudo, mas a tela mostra “Carregando...” enquanto a avó o segura."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare o que foi prometido no começo com o que a tela mostra no momento mais importante.",
+   "macete": "Humor de tira: o que eu esperava e o que aconteceu?"
+  },
+  {
+   "id": "q08",
+   "enunciado": "No segundo quadrinho, a avó “já não olha para o neto”, mas “para um ponto adiante, fora do quadro, com as sobrancelhas erguidas”. Considerando o que acontece em seguida, esse detalhe indica que Dona Zulmira:",
+   "texto": "t2",
+   "alternativas": [
+    "perdeu o interesse pelo passeio.",
+    "percebeu o bueiro antes do neto.",
+    "reconheceu alguém do outro lado da rua.",
+    "discordou dos elogios ao aplicativo."
+   ],
+   "correta": "B",
+   "base": "Inferência",
+   "trecho": "Olha para um ponto adiante, fora do quadro, com as sobrancelhas erguidas.",
+   "explicacao": "O detalhe sozinho é vago, mas ganha sentido com o quadrinho seguinte. Ligar uma pista ao que vem depois é o que a questão pede.",
+   "comentarios": [
+    "As sobrancelhas erguidas mostram alerta, não tédio, e ela segura o neto logo depois.",
+    "O quadrinho seguinte mostra o bueiro sem tampa. O olhar e as sobrancelhas avisam que ela viu o perigo antes.",
+    "Nenhum outro personagem aparece. O que surge em seguida é o bueiro.",
+    "Ela não responde aos elogios nesse quadrinho. O olhar está no caminho, e o que vem em seguida é o bueiro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia este quadrinho junto com o seguinte. O que está no chão, logo à frente?"
+  },
+  {
+   "id": "q09",
+   "enunciado": "A tira integra a campanha “Cabeça erguida: a rua acontece fora da tela”, pensada para escolas e pontos de ônibus. Relacionando a história ao nome da campanha, conclui-se que o objetivo do material é:",
+   "texto": "t2",
+   "alternativas": [
+    "divulgar um aplicativo que avisa sobre buracos e animais.",
+    "alertar quem anda a pé para o risco de se distrair com o celular.",
+    "aconselhar as crianças a deixar de usar a tecnologia.",
+    "cobrar da prefeitura a troca das tampas de bueiro."
+   ],
+   "correta": "B",
+   "base": "Finalidade do texto",
+   "trecho": "Cabeça erguida: a rua acontece fora da tela",
+   "explicacao": "O nome da campanha é a chave: “cabeça erguida” é o contrário do rosto colado na tela. As erradas tomam um elemento da cena e o transformam em mensagem principal.",
+   "comentarios": [
+    "O aplicativo falha na história. A tira ironiza a confiança nele, não o divulga.",
+    "A cena do bueiro e a frase “a rua acontece fora da tela” tratam do mesmo risco: andar olhando para o aparelho.",
+    "Extrapola: a campanha pede atenção na rua, não o abandono da tecnologia.",
+    "O bueiro é o perigo da cena, mas nem a fala nem o nome da campanha fazem essa cobrança."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "palavra",
+    null
+   ],
+   "dica": "Leia de novo o nome da campanha e pense em quem ele quer atingir nas ruas.",
+   "macete": "O nome da campanha resume o objetivo. Volte a ele antes de marcar."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Ao narrar o segundo quadrinho, o texto diz que o menino caminha “com o rosto colado no aparelho”. Nesse contexto, a expressão indica que Bento:",
+   "texto": "t2",
+   "alternativas": [
+    "havia prendido o celular ao rosto com fita.",
+    "tinha dificuldade para enxergar de longe.",
+    "mantinha a atenção voltada só para a tela.",
+    "escondia o aparelho para a avó não ver."
+   ],
+   "correta": "C",
+   "base": "Sentido figurado no contexto",
+   "trecho": "com o rosto colado no aparelho",
+   "explicacao": "“Colado” aqui não envolve cola: exagera a proximidade para mostrar a distração. É isso que prepara o quase acidente do quadrinho seguinte.",
+   "comentarios": [
+    "Toma a expressão ao pé da letra. O celular está na mão dele, como mostra o terceiro quadrinho.",
+    "A tira não sugere problema de visão. Quem usa óculos é a avó.",
+    "É sentido figurado: o rosto muito próximo da tela mostra que ele não prestava atenção ao caminho.",
+    "Ele mostra o aplicativo à avó e fala dele com orgulho. Não há nada escondido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Não leia ao pé da letra. Pense no motivo de ele não ter visto o que vinha pela frente."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O artigo explica, em linguagem acessível, o que acontece entre o motorista ver um obstáculo e o carro parar. A ideia central do texto é que a parada:",
+   "texto": "t3",
+   "alternativas": [
+    "depende tanto do tempo de reação do motorista quanto da frenagem.",
+    "fica garantida quando o veículo tem freio moderno e pneu novo.",
+    "acontece no instante em que o pé do motorista toca o freio.",
+    "exige que se conte até dois segundos antes de pisar no freio."
+   ],
+   "correta": "A",
+   "base": "Ideia central",
+   "trecho": "As duas parcelas, somadas, formam a distância total de parada.",
+   "explicacao": "O texto abre com um engano comum e passa a corrigi-lo com os “dois capítulos”. A certa junta os dois. As erradas ficam com o engano inicial ou deformam um detalhe.",
+   "comentarios": [
+    "O texto soma duas parcelas, reação e frenagem, e mostra o que influi em cada uma. Essa é a ideia que o organiza.",
+    "O último parágrafo nega isso: nenhum freio devolve o segundo gasto antes de ser acionado.",
+    "É a crença comum que o texto corrige logo no primeiro parágrafo.",
+    "A contagem serve para medir a distância do veículo da frente, não para atrasar a freada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O texto fala em dois capítulos. A ideia central precisa dar conta dos dois.",
+   "macete": "Parada total é reação mais frenagem: o motorista escreve uma parte, o carro e a pista pesam na outra."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Uma instrutora usou o artigo em aula e pediu que a turma comparasse as duas parcelas da parada. De acordo com o texto, quando a velocidade do carro dobra:",
+   "texto": "t3",
+   "alternativas": [
+    "a distância de reação e a de frenagem ficam cerca de quatro vezes maiores.",
+    "a distância de reação fica quatro vezes maior, e a de frenagem apenas dobra.",
+    "a distância de reação não muda, e a de frenagem fica cerca de duas vezes maior.",
+    "a distância de reação dobra, e a de frenagem fica cerca de quatro vezes maior."
+   ],
+   "correta": "D",
+   "base": "Informação explícita",
+   "trecho": "Se a velocidade dobra, a distância de reação também dobra, mas a de frenagem fica cerca de quatro vezes maior.",
+   "explicacao": "São dois números e duas distâncias, e a banca troca os pares. Volte à frase e copie na ordem: reação dobra, frenagem quadruplica.",
+   "comentarios": [
+    "Só a frenagem cresce assim. A reação apenas dobra, porque acompanha a velocidade.",
+    "Os efeitos foram trocados: a que dobra é a de reação, e a que quadruplica é a de frenagem.",
+    "A reação também aumenta: ela dobra. E a frenagem cresce cerca de quatro vezes, não duas.",
+    "É o que diz o terceiro parágrafo, que explica a diferença pela energia do movimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Copie do terceiro parágrafo os dois pares: cada distância com o seu aumento.",
+   "macete": "Velocidade em dobro: reação em dobro, frenagem quatro vezes maior."
+  },
+  {
+   "id": "q13",
+   "enunciado": "O autor compara a parada do carro a uma história em dois capítulos e termina assim: “O primeiro continua sendo escrito por quem está ao volante”. Com essa imagem, ele quer dizer que:",
+   "texto": "t3",
+   "alternativas": [
+    "o tempo de reação depende da atenção e das condições do motorista.",
+    "o motorista deve anotar o tempo que leva para frear o veículo.",
+    "a distância de frenagem depende apenas da habilidade do motorista.",
+    "os fabricantes deixam de investir em freios mais eficientes."
+   ],
+   "correta": "A",
+   "base": "Metáfora no texto",
+   "trecho": "O primeiro continua sendo escrito por quem está ao volante.",
+   "explicacao": "Para entender a imagem, volte ao começo: o primeiro capítulo “se chama distância de reação”. Quem o escreve é o motorista, com sua atenção ou sua distração.",
+   "comentarios": [
+    "O primeiro capítulo é a distância de reação, sobre a qual pesam sono, álcool e celular, ou seja, o próprio motorista.",
+    "Lê ao pé da letra o verbo escrever. A imagem é figurada e fala de quem decide o resultado.",
+    "A frenagem é o segundo capítulo, e sobre ela pesam pneus, piso e inclinação da pista.",
+    "O texto reconhece que um bom freio ajuda. Não fala de investimento de fabricantes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "palavra",
+    null
+   ],
+   "dica": "Descubra que nome o texto deu ao primeiro capítulo e o que pesa sobre ele.",
+   "macete": "Metáfora se resolve voltando ao ponto em que ela nasceu no texto."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Releia: “Sobre a segunda pesam o estado dos pneus, o piso molhado e a inclinação da pista. Sobre a primeira pesa o próprio motorista”. No contexto, “a segunda” e “a primeira” retomam, nessa ordem:",
+   "texto": "t3",
+   "alternativas": [
+    "a distância de reação e a distância de frenagem.",
+    "a distância total de parada e a distância de reação.",
+    "a distância de frenagem e a distância de reação.",
+    "a velocidade do veículo e a energia do movimento."
+   ],
+   "correta": "C",
+   "base": "Coesão referencial",
+   "trecho": "As duas parcelas, somadas, formam a distância total de parada. Sobre a segunda pesam o estado dos pneus",
+   "explicacao": "Os numerais retomam a palavra “parcelas”, que por sua vez resume as duas distâncias já explicadas. O sentido confirma: quem demora a reagir é o motorista, e quem perde aderência é o pneu.",
+   "comentarios": [
+    "A ordem foi invertida. Pneu e piso agem depois do toque no freio, portanto na frenagem.",
+    "A distância total é a soma das duas, não a segunda parcela. O outro termo está certo.",
+    "O texto apresentou antes a reação e depois a frenagem. A segunda parcela é a frenagem, e a primeira, a reação.",
+    "Essas palavras explicam por que a frenagem cresce, mas não são as parcelas numeradas no texto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja em que ordem o texto apresentou as duas parcelas nos parágrafos anteriores.",
+   "macete": "“A primeira” e “a segunda” seguem a ordem em que o texto apresentou os itens."
+  },
+  {
+   "id": "q15",
+   "enunciado": "Depois de ler o artigo, quatro alunos anotaram no caderno uma informação cada um. Assinale a alternativa cuja anotação está INCORRETA de acordo com o texto.",
+   "texto": "t3",
+   "alternativas": [
+    "A 60 quilômetros por hora, o carro anda quase 17 metros em um segundo.",
+    "Em pista molhada, vale contar mais de dois segundos do veículo da frente.",
+    "A energia do movimento cresce com o quadrado da velocidade.",
+    "O uso do celular aumenta a distância de frenagem, mas não altera a de reação."
+   ],
+   "correta": "D",
+   "base": "Informação explícita, comando INCORRETA",
+   "trecho": "sono, álcool e celular esticam aquele segundo",
+   "explicacao": "“Aquele segundo” é o tempo de reação. A anotação errada trocou a parcela atingida pelo celular. As outras três repetem o que está escrito.",
+   "comentarios": [
+    "Está de acordo com o segundo parágrafo, que dá esse número para o tempo de reação de um segundo.",
+    "Está de acordo com o quinto parágrafo: em pista molhada, convém contar mais.",
+    "Está de acordo com o terceiro parágrafo, que usa essa razão para explicar a frenagem maior.",
+    "O texto diz o oposto: o celular estica o segundo de reação. Por isso é a anotação que a questão pede."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Três anotações repetem o texto. Confira em qual das duas distâncias entra cada fator citado.",
+   "macete": "Sono, álcool e celular pesam na reação. Pneu, piso e inclinação pesam na frenagem."
+  }
+ ]
+}

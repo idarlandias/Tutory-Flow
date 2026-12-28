@@ -1,0 +1,465 @@
+{
+ "chave": "quiz-di-improbidade",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Improbidade administrativa (Lei 8.429/1992)",
+ "assunto": "Improbidade administrativa",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 8.429/1992, com a Lei 14.230/2021, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem responde e quando há improbidade",
+   "pontos": [
+    {
+     "texto": "Agente público é quem exerce função, mesmo temporária ou sem salário. O particular responde se induzir ou concorrer com dolo.",
+     "base": "Lei 8.429/1992, arts. 2º e 3º"
+    },
+    {
+     "texto": "Dolo é a vontade de alcançar o resultado ilícito. Agir por vontade própria não basta, e a culpa não gera improbidade.",
+     "base": "Lei 8.429/1992, art. 1º, §§ 1º e 2º"
+    },
+    {
+     "texto": "O sucessor, pessoa ou empresa, só repara o dano, até o limite do que recebeu. Simulação ou fraude afasta esse limite para a empresa.",
+     "base": "Lei 8.429/1992, arts. 8º e 8º-A"
+    }
+   ]
+  },
+  {
+   "titulo": "Três tipos e suas sanções",
+   "pontos": [
+    {
+     "texto": "Quem ganhou? Se foi o agente, art. 9º. Se foi outro, com perda para o erário, art. 10. Se só princípios da lista foram violados, art. 11.",
+     "base": "Lei 8.429/1992, arts. 9º a 11"
+    },
+    {
+     "texto": "Suspensão dos direitos políticos: até 14 anos no art. 9º, até 12 no art. 10 e nenhuma no art. 11.",
+     "base": "Lei 8.429/1992, art. 12"
+    },
+    {
+     "texto": "Perda patrimonial tem de ser efetiva e comprovada. Falha de forma sem prejuízo não gera ressarcimento.",
+     "base": "Lei 8.429/1992, art. 10, caput e § 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Processo e prazos",
+   "pontos": [
+    {
+     "texto": "O Ministério Público e a pessoa jurídica prejudicada podem propor a ação, cada um por conta própria.",
+     "base": "Lei 8.429/1992, art. 17; STF, ADI 7.042"
+    },
+    {
+     "texto": "O afastamento do cargo dura até 90 dias, com salário, e só pode ser prorrogado uma vez.",
+     "base": "Lei 8.429/1992, art. 20, §§ 1º e 2º"
+    },
+    {
+     "texto": "A prescrição é de 8 anos, contados do fato ou do dia em que cessou a infração permanente.",
+     "base": "Lei 8.429/1992, art. 23"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Divergência na interpretação da lei é improbidade?",
+   "verso": "Em regra, não, se a leitura se apoia em jurisprudência. O STF ressalvou o dolo e o erro grosseiro.",
+   "base": "Lei 8.429/1992, art. 1º, § 8º; STF, ADIs 7.156 e 7.236"
+  },
+  {
+   "id": "c02",
+   "frente": "Patrimônio incompatível com a renda do agente é qual tipo de ato?",
+   "verso": "Enriquecimento ilícito. O agente pode demonstrar que a origem é lícita.",
+   "base": "Lei 8.429/1992, art. 9º, VII"
+  },
+  {
+   "id": "c03",
+   "frente": "A lista do art. 11 é aberta ou fechada?",
+   "verso": "Fechada. Só as condutas listadas são ato contra os princípios.",
+   "base": "Lei 8.429/1992, art. 11"
+  },
+  {
+   "id": "c04",
+   "frente": "Quando as sanções podem ser executadas?",
+   "verso": "Só depois do trânsito em julgado da sentença condenatória.",
+   "base": "Lei 8.429/1992, art. 12, § 9º"
+  },
+  {
+   "id": "c05",
+   "frente": "A multa civil pode ser aumentada?",
+   "verso": "Sim, até o dobro, se o valor for ineficaz diante da situação econômica do réu.",
+   "base": "Lei 8.429/1992, art. 12, § 2º"
+  },
+  {
+   "id": "c06",
+   "frente": "O que o acordo de não persecução civil deve garantir, no mínimo?",
+   "verso": "Ressarcimento integral do dano e devolução da vantagem indevida à entidade lesada.",
+   "base": "Lei 8.429/1992, art. 17-B"
+  },
+  {
+   "id": "c07",
+   "frente": "O ressarcimento pode ser parcelado?",
+   "verso": "Sim, em até 48 parcelas mensais, se o réu demonstrar que não pode pagar de uma vez.",
+   "base": "Lei 8.429/1992, art. 18, § 4º"
+  },
+  {
+   "id": "c08",
+   "frente": "A aprovação das contas pelo controle impede a ação de improbidade?",
+   "verso": "Não. As sanções independem da aprovação ou rejeição das contas.",
+   "base": "Lei 8.429/1992, art. 21, II"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Nair Quintela foi designada para uma comissão municipal que fiscaliza doações. A função dura quatro meses e não é paga. De propósito, ela desviou parte dos bens para uso próprio. Quanto à Lei 8.429/1992, Nair:",
+   "alternativas": [
+    "não é agente público, pois a lei exige vínculo permanente com o Município.",
+    "é agente público, pois a lei alcança função transitória e sem remuneração.",
+    "não é agente público, pois quem não recebe salário só responde no cível.",
+    "só responde se agir junto com um servidor efetivo do mesmo órgão."
+   ],
+   "correta": "B",
+   "base": "Lei 8.429/1992, art. 2º",
+   "trecho": "ainda que transitoriamente ou sem remuneração, por eleição, nomeação, designação, contratação",
+   "explicacao": "O conceito de agente público na improbidade é amplo e olha para a função exercida. Agente político, servidor, temporário e voluntário designado entram na mesma regra.",
+   "comentarios": [
+    "A função transitória basta. A lei não pede vínculo permanente nem concurso.",
+    "O art. 2º inclui quem exerce função ainda que transitoriamente ou sem remuneração, por qualquer forma de vínculo.",
+    "A falta de remuneração não afasta a lei de improbidade. O art. 2º diz isso de forma expressa.",
+    "Essa condição não existe. Ela própria é agente público enquanto exerce a função."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Olhe para a função que ela exerce, e não para o tipo de vínculo.",
+   "macete": "Exerceu função pública, mesmo por pouco tempo e de graça, é agente público.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "A empresa Serra Nova causou dano ao erário por ato de improbidade e, depois, foi incorporada por outra companhia. Não há sinal de simulação nem de fraude na operação. Conforme a Lei 8.429/1992, a responsabilidade da empresa incorporadora:",
+   "alternativas": [
+    "não existe, porque a empresa que causou o dano deixou de existir.",
+    "abrange todas as sanções da lei, sem qualquer limite de valor.",
+    "limita-se a pagar a multa civil, até o valor do patrimônio transferido.",
+    "limita-se a reparar o dano, até o valor do patrimônio transferido."
+   ],
+   "correta": "D",
+   "base": "Lei 8.429/1992, art. 8º-A, parágrafo único",
+   "trecho": "a responsabilidade da sucessora será restrita à obrigação de reparação integral do dano causado",
+   "explicacao": "A regra é parecida com a do herdeiro: quem sucede repara o dano até o limite do que recebeu. A proteção cai se a operação foi simulada ou feita com evidente intuito de fraude.",
+   "comentarios": [
+    "A responsabilidade sucessória alcança a alteração contratual, a transformação, a incorporação, a fusão e a cisão.",
+    "A sucessora só repara o dano, com limite. As demais sanções só a alcançariam em caso de simulação ou fraude.",
+    "O que passa para a sucessora é a reparação do dano, e não a multa civil.",
+    "O art. 8º-A, parágrafo único, restringe a sucessora à reparação integral do dano, até o limite do patrimônio transferido."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "Compare com o que acontece com o herdeiro de uma pessoa condenada.",
+   "macete": "Sucessor repara o dano, até o limite do que recebeu.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Com intenção de favorecer um amigo, o chefe de uma garagem municipal permitiu que ele usasse uma retroescavadeira do Município em obra particular. O chefe não ganhou nada, e o prejuízo público foi comprovado. Pela Lei 8.429/1992, o ato é de:",
+   "alternativas": [
+    "lesão ao erário, por permitir o uso particular de máquina pública.",
+    "enriquecimento ilícito, por usar máquina pública em proveito próprio.",
+    "ofensa a princípios, por faltar prejuízo e enriquecimento do agente.",
+    "mera irregularidade, por não haver vantagem para o próprio agente."
+   ],
+   "correta": "A",
+   "base": "Lei 8.429/1992, art. 10, XIII",
+   "trecho": "permitir que se utilize, em obra ou serviço particular, veículos, máquinas",
+   "explicacao": "Para separar os tipos, pergunte quem ganhou. Se o agente ganhou, é enriquecimento ilícito. Se ele deixou outro ganhar e o erário perdeu, é lesão ao erário.",
+   "comentarios": [
+    "O art. 10, XIII, trata de permitir que se utilize máquina pública em obra ou serviço particular.",
+    "O art. 9º, IV, pune quem usa o bem em proveito próprio. Aqui o agente só permitiu o uso por outra pessoa.",
+    "O caso diz que houve prejuízo público comprovado, o que leva a conduta para o art. 10.",
+    "A lesão ao erário não exige ganho do agente. Bastam o dolo e a perda efetiva e comprovada."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte quem levou a vantagem e quem ficou com o prejuízo.",
+   "macete": "Usar para si, art. 9º. Permitir que outro use, com dano, art. 10.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Dois secretários municipais combinaram, com dolo e para obter benefício indevido, que cada um nomearia um parente do outro para cargo em comissão. Um deles nomeou a sobrinha do colega. Segundo a Lei 8.429/1992, o ajuste:",
+   "alternativas": [
+    "não é ato de improbidade, pois cada um nomeou o parente do outro.",
+    "não é ato de improbidade, pois sobrinha é parente de quarto grau.",
+    "é ato contra os princípios, pois a lei alcança as designações recíprocas.",
+    "é ato de enriquecimento ilícito, pois o parente recebe salário público."
+   ],
+   "correta": "C",
+   "base": "Lei 8.429/1992, art. 11, XI",
+   "trecho": "ajuste mediante designações recíprocas",
+   "explicacao": "É o chamado nepotismo cruzado. A lei fechou essa saída ao citar as designações recíprocas. Cônjuge e companheiro também entram, além do parente até o terceiro grau.",
+   "comentarios": [
+    "A troca de favores está escrita na lei: ela inclui o ajuste mediante designações recíprocas.",
+    "Sobrinha é parente de terceiro grau, e a lei vai até o terceiro grau, inclusive.",
+    "O art. 11, XI, cobre parente até o terceiro grau, inclusive, e o ajuste mediante designações recíprocas.",
+    "A nomeação de parentes está na lista do art. 11, dos atos que atentam contra os princípios."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "Conte o grau de parentesco e veja se a troca de favores escapa da lei.",
+   "macete": "Nepotismo: cônjuge, companheiro e parente até o 3º grau, direto ou cruzado.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Por ato doloso que atentou contra os princípios da administração, sem dano ao erário nem enriquecimento, uma diretora foi condenada com base no art. 11 da Lei 8.429/1992. Pela redação atual, a sanção que pode ser aplicada a ela é:",
+   "alternativas": [
+    "suspensão dos direitos políticos por até 12 anos e perda da função pública.",
+    "suspensão dos direitos políticos por 3 a 5 anos e multa sobre a remuneração.",
+    "multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos.",
+    "multa de até 100 vezes a remuneração e proibição de contratar por 3 anos."
+   ],
+   "correta": "C",
+   "base": "Lei 8.429/1992, art. 12, III",
+   "trecho": "multa civil de até 24 (vinte e quatro) vezes o valor da remuneração percebida pelo agente",
+   "explicacao": "Os atos do art. 11 têm hoje a punição mais leve. A banca aproveita a memória das penas antigas e copia sanções dos outros dois tipos.",
+   "comentarios": [
+    "Essas sanções estão no art. 12, II, para lesão ao erário. O inciso III não as prevê.",
+    "De 3 a 5 anos era a regra anterior a 2021. Hoje não há suspensão de direitos políticos no art. 11.",
+    "O art. 12, III, prevê só essas duas sanções para os atos do art. 11.",
+    "Esses números são da redação antiga. A Lei 14.230/2021 trocou os dois limites."
+   ],
+   "pegadinhas": [
+    "lista",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Relembre quais sanções ficaram para cada tipo de ato depois da reforma de 2021.",
+   "macete": "Art. 11: até 24 vezes a remuneração e até 4 anos sem contratar.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma ação de improbidade, há risco concreto de o servidor investigado atrapalhar a produção de provas. O juiz decide afastá-lo do cargo. Pela Lei 8.429/1992, o afastamento será:",
+   "alternativas": [
+    "com remuneração, por até 90 dias, prorrogável uma única vez por igual prazo.",
+    "sem remuneração, por até 90 dias, prorrogável uma única vez por igual prazo.",
+    "com remuneração, por até 180 dias, sem possibilidade de prorrogação.",
+    "com remuneração, por até 90 dias, prorrogável enquanto durar o processo."
+   ],
+   "correta": "A",
+   "base": "Lei 8.429/1992, art. 20, §§ 1º e 2º",
+   "trecho": "prorrogáveis uma única vez por igual prazo, mediante decisão motivada",
+   "explicacao": "O afastamento protege a prova ou evita novos ilícitos. Não é punição, por isso o salário continua e o prazo é curto.",
+   "comentarios": [
+    "O art. 20, §§ 1º e 2º, mantém a remuneração e permite uma só prorrogação, por decisão motivada.",
+    "O prazo está certo, mas o afastamento ocorre sem prejuízo da remuneração, porque ainda não há condenação.",
+    "O prazo inicial é de até 90 dias. Só se chega a 180 com a única prorrogação permitida.",
+    "A lei limita a uma única prorrogação. O afastamento não acompanha o processo até o fim."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "numero"
+   ],
+   "dica": "Lembre que afastar durante o processo não é o mesmo que punir.",
+   "macete": "Afastamento: 90 mais 90, com salário.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um Município sofreu grande prejuízo por ato doloso de um antigo gestor. A procuradora municipal leu no art. 17 da Lei 8.429/1992 que a ação será proposta pelo Ministério Público. Segundo o STF, na ADI 7.042, o Município:",
+   "alternativas": [
+    "não pode propor a ação, que é exclusiva do Ministério Público.",
+    "só pode propor a ação se o Ministério Público autorizar por escrito.",
+    "só pode propor a ação em conjunto com o Ministério Público.",
+    "também pode propor a ação, ao lado do Ministério Público."
+   ],
+   "correta": "D",
+   "base": "Lei 8.429/1992, art. 17; STF, ADI 7.042",
+   "trecho": "legitimidade ativa concorrente e disjuntiva entre o Ministério Público e as pessoas jurídicas interessadas",
+   "explicacao": "O texto da lei cita só o Ministério Público, mas o STF devolveu a legitimidade à pessoa jurídica interessada. Se o enunciado citar o STF, essa é a resposta.",
+   "comentarios": [
+    "O STF afastou essa exclusividade. A pessoa jurídica prejudicada também tem legitimidade.",
+    "A legitimidade é disjuntiva, ou seja, cada um pode agir sozinho, sem autorização do outro.",
+    "Não é preciso agir em conjunto. Cada legitimado pode propor a ação por conta própria.",
+    "O STF reconheceu legitimidade concorrente e disjuntiva entre o Ministério Público e as pessoas jurídicas interessadas."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "palavra",
+    null
+   ],
+   "dica": "O enunciado pede a posição do STF, e não só a letra da lei.",
+   "macete": "Improbidade: Ministério Público ou entidade prejudicada, cada um por si.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "De março de 2021 a julho de 2024, sem parar, um servidor manteve de propósito um esquema que é infração permanente e ato de improbidade. A defesa sustenta que a prescrição começou em março de 2021. Pela Lei 8.429/1992, o prazo é de:",
+   "alternativas": [
+    "8 anos, contados do primeiro ato do esquema, em março de 2021.",
+    "8 anos, contados do dia em que cessou a permanência, em julho de 2024.",
+    "5 anos, contados do dia em que cessou a permanência, em julho de 2024.",
+    "5 anos, contados do dia em que o servidor deixar o cargo que ocupa."
+   ],
+   "correta": "B",
+   "base": "Lei 8.429/1992, art. 23, caput",
+   "trecho": "8 (oito) anos, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência",
+   "explicacao": "A lei de 2021 unificou o prazo e o ponto de partida. O fim do mandato ou do cargo não importa mais para o começo da contagem.",
+   "comentarios": [
+    "O prazo está certo, mas na infração permanente ele só começa quando a conduta termina.",
+    "O art. 23 conta 8 anos do fato ou, na infração permanente, do dia em que cessou a permanência.",
+    "O marco inicial está certo, mas o prazo não é de 5 anos. Esse número vinha da regra antiga.",
+    "Essa era a lógica anterior a 2021, para mandato e cargo em comissão. Hoje o prazo e o marco são outros."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "conceito"
+   ],
+   "dica": "São dois dados: o tamanho do prazo e o dia em que ele começa quando a conduta se prolonga.",
+   "macete": "Improbidade prescreve em 8 anos: do fato ou do fim da permanência.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um servidor assinou de forma voluntária um documento irregular, mas não buscava resultado ilícito nem benefício para alguém. A acusação diz que assinar por vontade própria já é dolo. De acordo com a Lei 8.429/1992, dolo é a vontade livre e consciente de:",
+   "alternativas": [
+    "praticar o ato, bastando a voluntariedade do próprio agente público.",
+    "alcançar o resultado ilícito ou agir com culpa grave no exercício do cargo.",
+    "alcançar o resultado ilícito, não bastando a voluntariedade do agente.",
+    "descumprir norma interna, ainda que sem buscar um resultado ilícito."
+   ],
+   "correta": "C",
+   "base": "Lei 8.429/1992, art. 1º, § 2º",
+   "trecho": "não bastando a voluntariedade do agente",
+   "explicacao": "Quase todo ato administrativo é voluntário. O que a lei procura é a vontade dirigida ao resultado ilícito. Exercer a função, sem prova de fim ilícito, não gera responsabilidade.",
+   "comentarios": [
+    "A lei diz o contrário: a simples voluntariedade não basta para haver dolo.",
+    "A culpa grave não integra o conceito. Desde 2021 a improbidade só admite o dolo.",
+    "É a definição do art. 1º, § 2º. Querer praticar o ato não é o mesmo que querer o resultado ilícito.",
+    "Descumprir norma, sem querer o resultado ilícito, não preenche o conceito de dolo desta lei."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Diferencie querer assinar de querer o resultado proibido.",
+   "macete": "Voluntário não é doloso: dolo é querer o resultado ilícito.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em um convênio, um servidor deixou de cumprir uma formalidade legal. A auditoria concluiu que o serviço foi prestado e que não houve perda patrimonial efetiva para o Município. Segundo o art. 10, § 1º, da Lei 8.429/1992, nesse caso:",
+   "alternativas": [
+    "não haverá ressarcimento, vedado o enriquecimento sem causa da entidade.",
+    "haverá ressarcimento integral, porque a formalidade era exigida por lei.",
+    "haverá ressarcimento pela metade, por não existir prejuízo comprovado.",
+    "não haverá ressarcimento, salvo se o Município quiser exigir o valor."
+   ],
+   "correta": "A",
+   "base": "Lei 8.429/1992, art. 10, § 1º",
+   "trecho": "não ocorrerá imposição de ressarcimento, vedado o enriquecimento sem causa",
+   "explicacao": "Hoje a lesão ao erário precisa ser efetiva e comprovada. Se o serviço foi entregue e nada se perdeu, exigir a devolução do dinheiro daria ao Município um ganho indevido.",
+   "comentarios": [
+    "Sem perda patrimonial efetiva não há o que ressarcir. O Município não pode ficar com o serviço e ainda receber o dinheiro de volta.",
+    "A falta de formalidade, sozinha, não gera ressarcimento. A lei exige perda patrimonial efetiva.",
+    "A lei não prevê devolução parcial como punição. Sem perda efetiva, não há ressarcimento.",
+    "Não é escolha do Município. Cobrar sem prejuízo seria enriquecimento sem causa, que a lei veda."
+   ],
+   "pegadinhas": [
+    null,
+    "verbo",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Pergunte o que o Município perdeu de fato, em dinheiro ou em bens.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Aprovada em concurso, Elisa Bandeira vai tomar posse em cargo municipal e soube que precisa entregar declaração de imposto de renda. Um colega disse que a exigência acaba depois da posse. Segundo o art. 13 da Lei 8.429/1992, a declaração:",
+   "alternativas": [
+    "é entregue só na posse, e a recusa posterior leva apenas a advertência.",
+    "é atualizada todo ano, e a recusa em apresentá-la no prazo leva à demissão.",
+    "é atualizada todo ano, e a recusa em apresentá-la no prazo leva à suspensão.",
+    "é atualizada a cada 2 anos, e a recusa em apresentá-la leva à demissão."
+   ],
+   "correta": "B",
+   "base": "Lei 8.429/1992, art. 13, §§ 2º e 3º",
+   "trecho": "Será apenado com a pena de demissão, sem prejuízo de outras sanções cabíveis",
+   "explicacao": "A declaração permite comparar a renda com o patrimônio do agente ao longo do tempo. Por isso é exigida na posse, todo ano e na data em que ele deixa o cargo.",
+   "comentarios": [
+    "A atualização é anual e também ocorre na saída do cargo. A pena prevista é a demissão.",
+    "O art. 13, §§ 2º e 3º, exige atualização anual e prevê demissão para quem se recusa ou declara falsamente.",
+    "A periodicidade está certa, mas a lei prevê pena mais grave que a suspensão: a demissão.",
+    "A pena está certa, mas a atualização é anual, e não a cada 2 anos."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "numero"
+   ],
+   "dica": "A lei quer acompanhar a evolução do patrimônio durante toda a vida funcional.",
+   "macete": "Declaração de bens: na posse, todo ano e na saída. Recusou, demissão.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um morador quer denunciar um ato de improbidade e pediu orientação na ouvidoria da Prefeitura. A atendente consultou a Lei 8.429/1992 e listou quatro informações, mas uma delas está em desacordo com a lei. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "Qualquer pessoa pode representar para que o ato seja investigado.",
+    "A representação é escrita ou reduzida a termo, e deve ser assinada.",
+    "Representar contra agente que se sabe inocente é crime previsto na lei.",
+    "Rejeitada a representação, fica impedida outra ao Ministério Público."
+   ],
+   "correta": "D",
+   "base": "Lei 8.429/1992, arts. 14 e 19",
+   "trecho": "A rejeição não impede a representação ao Ministério Público",
+   "explicacao": "Se faltarem as formalidades, a autoridade rejeita o pedido em despacho fundamentado. A porta do Ministério Público continua aberta para o cidadão.",
+   "comentarios": [
+    "É o caput do art. 14. Não é preciso ser servidor nem ter sido prejudicado pelo ato.",
+    "O art. 14, § 1º, pede assinatura, qualificação do representante, informações sobre o fato e indicação de provas.",
+    "O art. 19 pune com detenção de seis a dez meses e multa quem denuncia sabendo que a pessoa é inocente.",
+    "O art. 14, § 2º, diz o contrário: a rejeição não impede a representação ao Ministério Público."
+   ],
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe o papel do cidadão, o da autoridade administrativa e o do Ministério Público.",
+   "conferido": true
+  }
+ ]
+}

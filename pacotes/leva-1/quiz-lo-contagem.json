@@ -1,0 +1,432 @@
+{
+ "chave": "quiz-lo-contagem",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Contagem: arranjo, combinação e permutação",
+ "assunto": "Contagem: principios, arranjos, combinacoes e permutacoes",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "OBMEP, Métodos de Contagem e Probabilidade, de Paulo Cezar Pinto Carvalho",
+  "url": "https://www.obmep.org.br/docs/apostila2.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Casinhas e restrições",
+   "pontos": [
+    {
+     "texto": "Etapas seguidas se multiplicam. Posição já fixada vale 1 e não muda a conta.",
+     "base": "Princípio multiplicativo"
+    },
+    {
+     "texto": "Comece pela casinha que tem condição: o último algarismo, se o número é par; a centena, se o zero está na lista.",
+     "base": "Restrição"
+    },
+    {
+     "texto": "Número não começa com zero, mas senha e código podem começar. Leia o que está sendo contado.",
+     "base": "Zero à esquerda"
+    }
+   ]
+  },
+  {
+   "titulo": "Permutação",
+   "pontos": [
+    {
+     "texto": "Quem deve ficar junto vira um bloco. Permute a fila com o bloco e multiplique pela ordem interna dele.",
+     "base": "Permutação"
+    },
+    {
+     "texto": "Itens repetidos: fatorial do total dividido pelo fatorial de cada repetição.",
+     "base": "Permutação com repetição"
+    }
+   ]
+  },
+  {
+   "titulo": "Combinação",
+   "pontos": [
+    {
+     "texto": "Equipe com dois grupos: uma combinação para cada grupo e, no fim, multiplicação.",
+     "base": "Combinação"
+    },
+    {
+     "texto": "Pessoa obrigatória ocupa uma vaga e sai da lista. Pessoa impedida só sai da lista.",
+     "base": "Combinação com condição"
+    },
+    {
+     "texto": "Todos com todos, uma única vez: n × (n - 1) ÷ 2. Vale para aperto de mão, jogo em turno único e duplas.",
+     "base": "Combinação de dois em dois"
+    },
+    {
+     "texto": "Pelo menos um repetido é o total menos nenhum repetido.",
+     "base": "Complementar"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quantas filas de 4 pessoas deixam Ana e Bento lado a lado?",
+   "verso": "12, porque 3! × 2! = 6 × 2.",
+   "base": "Permutação em bloco"
+  },
+  {
+   "id": "c02",
+   "frente": "Quantos números de dois algarismos diferentes existem?",
+   "verso": "81, porque são 9 × 9: a dezena não pode ser zero.",
+   "base": "Princípio multiplicativo"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a conta para jogos de todos contra todos, turno único, com n times?",
+   "verso": "n × (n - 1) ÷ 2.",
+   "base": "Combinação"
+  },
+  {
+   "id": "c04",
+   "frente": "Uma pessoa é obrigatória na comissão. O que muda na conta?",
+   "verso": "Cai 1 vaga e sai 1 nome da lista.",
+   "base": "Combinação com condição"
+  },
+  {
+   "id": "c05",
+   "frente": "Duas escolhas ligadas por E: soma ou multiplica?",
+   "verso": "Multiplica. Com OU, sem nada em comum, soma.",
+   "base": "Princípios de contagem"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o contrário de pelo menos um repetido?",
+   "verso": "Nenhum repetido, ou seja, todos diferentes.",
+   "base": "Complementar"
+  },
+  {
+   "id": "c07",
+   "frente": "Quantos anagramas tem ARARA?",
+   "verso": "10, porque 5! ÷ (3! × 2!) = 120 ÷ 12.",
+   "base": "Permutação com repetição"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Considere placas de veículo no padrão de três letras, um algarismo, uma letra e dois algarismos, nessa ordem. Fixadas as três letras iniciais, e podendo repetir letras (26) e algarismos (10), quantas placas diferentes existem?",
+   "alternativas": [
+    "10.000",
+    "2.600",
+    "18.720",
+    "26.000",
+    "260.000"
+   ],
+   "correta": "D",
+   "base": "Princípio multiplicativo",
+   "trecho": "10 × 26 × 10 × 10 = 26.000",
+   "explicacao": "As três letras já estão fixadas, então não contam. Multiplique as opções das quatro posições que sobram: três de algarismo, com 10 opções, e uma de letra, com 26.",
+   "comentarios": [
+    "Essa conta serve para quatro algarismos seguidos. Neste padrão, a quinta posição da placa é uma letra.",
+    "Falta uma posição de algarismo na conta. Depois das três letras fixas, há três algarismos e uma letra.",
+    "Os algarismos foram contados sem repetição, 10 × 9 × 8. O enunciado permite repetir.",
+    "Restam quatro posições: algarismo, letra, algarismo e algarismo. A conta é 10 × 26 × 10 × 10.",
+    "Há uma posição de algarismo a mais na conta. São três algarismos, e não quatro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    null,
+    "numero"
+   ],
+   "dica": "Desenhe sete casinhas, preencha as que já estão fixas e escreva o número de opções nas que sobraram.",
+   "macete": "Posição fixa vale 1. Posição livre vale o número de opções. Etapas seguidas se multiplicam."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Cinco viaturas diferentes serão estacionadas em fila. Duas delas, do mesmo setor, devem ficar lado a lado. O número de filas possíveis é:",
+   "alternativas": [
+    "24",
+    "48",
+    "120",
+    "72",
+    "240"
+   ],
+   "correta": "B",
+   "base": "Permutação com elementos juntos",
+   "trecho": "4! × 2! = 24 × 2 = 48",
+   "explicacao": "Quem deve ficar junto vira um bloco só. Conta-se a fila com o bloco e depois se multiplica pelas ordens internas dele. Esquecer essa troca interna é o erro mais comum.",
+   "comentarios": [
+    "O bloco foi contado em uma ordem só. As duas viaturas podem trocar de lugar entre si, o que dobra o total.",
+    "As duas viaturas formam um bloco. São 4 itens em fila, 4! = 24, vezes 2 ordens dentro do bloco.",
+    "Esse é o total de filas sem nenhuma condição, 5!. As duas do mesmo setor precisam ficar juntas.",
+    "Esse é o número de filas em que as duas ficam separadas, 120 - 48. O enunciado pede o contrário.",
+    "O total sem condição foi multiplicado por 2. A condição reduz o número de filas, não aumenta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Amarre as duas viaturas como se fossem uma. Depois pense no que ainda pode variar dentro desse par.",
+   "macete": "Juntos: faça um bloco, permute a fila e multiplique pela ordem dentro do bloco."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Com os algarismos 1, 2, 3, 4, 5 e 6, quantos números pares de três algarismos diferentes podem ser formados?",
+   "alternativas": [
+    "120",
+    "108",
+    "90",
+    "216",
+    "60"
+   ],
+   "correta": "E",
+   "base": "Princípio multiplicativo com restrição",
+   "trecho": "3 × 5 × 4 = 60",
+   "explicacao": "Comece pela posição que tem condição, que é a das unidades. Escolhido o algarismo par, as outras posições usam o que sobrou, sem repetir.",
+   "comentarios": [
+    "Essa conta inclui pares e ímpares, 6 × 5 × 4. A condição de ser par limita o último algarismo.",
+    "Os algarismos foram repetidos, 3 × 6 × 6. O enunciado exige algarismos diferentes.",
+    "Depois do último algarismo, foi usado 6 × 5. Um algarismo já saiu, então a conta é 5 × 4.",
+    "São todos os números com repetição, 6 × 6 × 6. Faltam as duas condições: ser par e não repetir.",
+    "O último algarismo tem 3 opções (2, 4 ou 6). Restam 5 opções para um lugar e 4 para o outro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Um número é par por causa de uma posição só. Preencha essa casinha antes das outras.",
+   "macete": "Comece sempre pela casinha com restrição."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Usando os algarismos de 0 a 9, quantos números de três algarismos diferentes entre si existem?",
+   "alternativas": [
+    "720",
+    "504",
+    "648",
+    "900",
+    "810"
+   ],
+   "correta": "C",
+   "base": "Princípio multiplicativo com zero",
+   "trecho": "9 × 9 × 8 = 648",
+   "explicacao": "Número não começa com zero, então a centena tem 9 opções. Na dezena sai o algarismo já usado, mas entra o zero, e ficam 9 outra vez.",
+   "comentarios": [
+    "A conta 10 × 9 × 8 aceita zero na centena. O número 052, por exemplo, tem só dois algarismos.",
+    "A conta 9 × 8 × 7 elimina o zero de todas as posições. Ele só é proibido na centena.",
+    "A centena não pode ser zero: 9 opções. A dezena volta a aceitar o zero: 9. A unidade tem 8.",
+    "Essa é a quantidade de todos os números de 100 a 999, com repetição. Os algarismos devem ser diferentes.",
+    "Na unidade foram usadas 10 opções, 9 × 9 × 10. Dois algarismos já saíram, então restam 8."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense no que o zero pode e no que ele não pode fazer em cada uma das três posições.",
+   "macete": "Zero não abre número, mas pode entrar nas outras posições. Em senha, o zero pode vir na frente."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma semana, um agente fará 7 rondas: 4 a pé e 3 de moto. Considerando só o tipo de cada ronda, de quantas ordens diferentes elas podem ser distribuídas nos 7 dias, uma por dia?",
+   "alternativas": [
+    "35",
+    "5.040",
+    "12",
+    "210",
+    "144"
+   ],
+   "correta": "A",
+   "base": "Permutação com repetição",
+   "trecho": "7! ÷ (4! × 3!) = 5.040 ÷ 144 = 35",
+   "explicacao": "Trocar duas rondas a pé de lugar não muda a escala. Por isso, divide-se 7! pelos fatoriais das repetidas. Dá o mesmo que escolher 3 dos 7 dias para a moto.",
+   "comentarios": [
+    "São 7 posições, com 4 rondas iguais entre si e 3 iguais entre si: 7! dividido por 4! e por 3!.",
+    "Essa conta é 7!, que serve para sete rondas todas diferentes. Aqui há repetição de tipo.",
+    "Foi feito 4 × 3, como se fosse a escolha de uma ronda de cada tipo. A pergunta é sobre a ordem das sete.",
+    "A conta 7 × 6 × 5 escolhe os dias da moto como se eles tivessem ordem. Falta dividir por 3!.",
+    "Foram multiplicados 4! e 3!, que são os repetidos. Eles entram dividindo 7!, e não como resposta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Veja o que muda na escala quando duas rondas do mesmo tipo trocam de dia.",
+   "macete": "Itens repetidos: fatorial do total dividido pelo fatorial de cada repetição."
+  },
+  {
+   "id": "q06",
+   "enunciado": "De um grupo com 6 agentes de trânsito e 5 guardas, será formada uma equipe com 2 agentes e 2 guardas. O número de equipes possíveis é:",
+   "alternativas": [
+    "25",
+    "330",
+    "600",
+    "300",
+    "150"
+   ],
+   "correta": "E",
+   "base": "Combinação em grupos separados",
+   "trecho": "C(6, 2) × C(5, 2) = 15 × 10 = 150",
+   "explicacao": "Cada grupo tem a sua combinação, porque não há cargos. As duas escolhas são etapas da mesma equipe, por isso se multiplicam.",
+   "comentarios": [
+    "As duplas foram somadas, 15 + 10. A equipe precisa das duas duplas ao mesmo tempo, então se multiplica.",
+    "Essa é a escolha de 4 pessoas entre as 11, sem respeitar a composição de 2 agentes e 2 guardas.",
+    "A ordem foi levada em conta nas duas duplas, 30 × 20. Na equipe sem cargos, a ordem não importa.",
+    "A divisão por 2 foi feita em uma dupla só, 15 × 20 ou 30 × 10. As duas duplas pedem essa divisão.",
+    "São 15 duplas de agentes e 10 duplas de guardas. Como as duas escolhas ocorrem juntas, 15 × 10 = 150."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Resolva cada grupo em separado. Depois decida se a ligação entre eles é de soma ou de multiplicação.",
+   "macete": "Dois agentes E dois guardas: multiplica. Dois agentes OU dois guardas: soma."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em uma reunião, cada participante cumprimentou todos os outros uma única vez, num total de 45 apertos de mão. O número de participantes era:",
+   "alternativas": [
+    "9",
+    "10",
+    "11",
+    "15",
+    "5"
+   ],
+   "correta": "B",
+   "base": "Combinação de dois em dois",
+   "trecho": "n × (n - 1) ÷ 2 = 45; n × (n - 1) = 90; n = 10",
+   "explicacao": "Cada aperto envolve duas pessoas, sem ordem, então é uma combinação de n tomados dois a dois. O produto de dois números seguidos deve dar 90, e a resposta é o maior deles.",
+   "comentarios": [
+    "Com 9 pessoas, seriam 9 × 8 ÷ 2 = 36 apertos. Nove é o número de apertos que cada um deu.",
+    "Com 10 pessoas, são 10 × 9 ÷ 2 = 45 apertos. A divisão por 2 evita contar o mesmo aperto duas vezes.",
+    "Com 11 pessoas, seriam 11 × 10 ÷ 2 = 55 apertos, dez a mais que o informado.",
+    "Com 15 pessoas, seriam 15 × 14 ÷ 2 = 105 apertos. O total informado é bem menor.",
+    "Com 5 pessoas, seriam só 5 × 4 ÷ 2 = 10 apertos. Dividir 45 por 9 não responde à pergunta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Cada aperto de mão é uma dupla. Teste os números das respostas na conta das duplas.",
+   "macete": "Todos com todos, uma vez: n × (n - 1) ÷ 2."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma senha tem 4 algarismos, escolhidos de 0 a 9. Quantas senhas têm pelo menos um algarismo repetido?",
+   "alternativas": [
+    "5.040",
+    "10.000",
+    "9.990",
+    "4.960",
+    "3.439"
+   ],
+   "correta": "D",
+   "base": "Contagem pelo complementar",
+   "trecho": "10⁴ - 10 × 9 × 8 × 7 = 10.000 - 5.040 = 4.960",
+   "explicacao": "Contar direto exige separar vários casos. O atalho é o contrário: total menos as senhas sem repetição. O contrário de pelo menos um repetido é nenhum repetido.",
+   "comentarios": [
+    "Essas são as senhas com todos os algarismos diferentes, 10 × 9 × 8 × 7. É o grupo a descontar.",
+    "Esse é o total de senhas, com e sem repetição. Falta tirar as que não repetem nenhum algarismo.",
+    "Foram tiradas só as 10 senhas de quatro algarismos iguais. O que se desconta são as que não repetem nada.",
+    "Do total de 10.000 senhas, tiram-se as 5.040 que têm os quatro algarismos diferentes.",
+    "Essa é a quantidade de senhas em que um algarismo escolhido, como o zero, aparece ao menos uma vez."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Quando aparece pelo menos um, pergunte qual é a situação contrária e se ela é mais fácil de contar.",
+   "macete": "Pelo menos um: total menos nenhum."
+  },
+  {
+   "id": "q09",
+   "enunciado": "De 10 servidores será escolhida uma comissão de 4 pessoas, sem cargos. Renata participará obrigatoriamente, e Otávio está impedido. O número de comissões possíveis é:",
+   "alternativas": [
+    "56",
+    "84",
+    "210",
+    "70",
+    "336"
+   ],
+   "correta": "A",
+   "base": "Combinação com condição",
+   "trecho": "C(8, 3) = 8 × 7 × 6 ÷ 6 = 56",
+   "explicacao": "Quem é obrigatório ocupa uma vaga e sai da lista. Quem está impedido só sai da lista. Então mudam os dois números da combinação: 10 vira 8 e 4 vira 3.",
+   "comentarios": [
+    "Renata já ocupa uma vaga e Otávio sai da lista. Restam 8 servidores para 3 vagas: C(8, 3) = 56.",
+    "Otávio continuou na lista, C(9, 3). Como está impedido, restam só 8 servidores para escolher.",
+    "Essa é a comissão sem nenhuma condição, C(10, 4). Falta fixar Renata e retirar Otávio.",
+    "Foram escolhidas 4 pessoas entre as 8, C(8, 4). Uma das vagas já é de Renata, então faltam 3.",
+    "A conta 8 × 7 × 6 considera a ordem. Como não há cargos, falta dividir por 3! = 6."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "numero",
+    "conceito"
+   ],
+   "dica": "Antes da fórmula, responda: quantas vagas ainda estão abertas e quantas pessoas ainda podem ser escolhidas?",
+   "macete": "Obrigatório: menos 1 vaga e menos 1 nome na lista. Impedido: menos 1 nome na lista, só isso."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Há 3 estradas ligando a cidade A à cidade B e 4 estradas ligando B à cidade C. Um motorista vai de A até C, passando por B, e volta pelo mesmo trajeto de cidades, sem usar de novo nenhuma estrada. De quantos modos ele pode fazer a viagem?",
+   "alternativas": [
+    "144",
+    "12",
+    "72",
+    "18",
+    "24"
+   ],
+   "correta": "C",
+   "base": "Princípio multiplicativo",
+   "trecho": "3 × 4 × 3 × 2 = 72",
+   "explicacao": "A viagem tem quatro etapas. Na volta, cada trecho perde a estrada usada na ida: de 4 sobram 3 e de 3 sobram 2. Multiplicam-se as quatro etapas.",
+   "comentarios": [
+    "Na volta foram contadas de novo todas as estradas, 12 × 12. O enunciado proíbe repetir estrada.",
+    "Essa é só a ida, 3 × 4. A viagem inclui a volta, que tem as suas próprias escolhas.",
+    "Na ida são 3 × 4 modos. Na volta sobram 3 estradas entre C e B e 2 entre B e A: 12 × 6 = 72.",
+    "A ida foi somada à volta, 12 + 6. Ida e volta são etapas da mesma viagem, então se multiplicam.",
+    "Os 12 modos da ida foram dobrados. A volta tem 6 modos, porque sobram 3 e 2 estradas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Escreva as quatro etapas da viagem na ordem em que ocorrem e veja quantas estradas sobram em cada uma."
+  }
+ ]
+}

@@ -1,0 +1,425 @@
+{
+ "chave": "quiz-in-nuvem",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Computação em nuvem",
+ "assunto": "Computacao em nuvem: IaaS, PaaS e SaaS",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "NIST SP 800-145, definição de computação em nuvem",
+  "url": "https://nvlpubs.nist.gov/nistpubs/legacy/sp/nistspecialpublication800-145.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O que se contrata",
+   "pontos": [
+    {
+     "texto": "SaaS é programa pronto. PaaS é plataforma para publicar o seu programa. IaaS é máquina, armazenamento e rede.",
+     "base": "NIST SP 800-145"
+    },
+    {
+     "texto": "O controle do cliente cresce nesta ordem: SaaS, PaaS e IaaS. Só na IaaS ele cuida do sistema operacional.",
+     "base": "NIST SP 800-145"
+    },
+    {
+     "texto": "Nuvem pública, privada, comunitária e híbrida dizem para quem é a nuvem, e não o que se contrata.",
+     "base": "NIST SP 800-145"
+    }
+   ]
+  },
+  {
+   "titulo": "Características e tipos de nuvem",
+   "pontos": [
+    {
+     "texto": "São cinco características: autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos, elasticidade rápida e serviço medido.",
+     "base": "NIST SP 800-145"
+    },
+    {
+     "texto": "Elasticidade é subir e descer a capacidade. Serviço medido é acompanhar o consumo.",
+     "base": "NIST SP 800-145"
+    },
+    {
+     "texto": "A nuvem privada é de uso exclusivo de uma organização, mesmo que seja de terceiro e fique fora do prédio dela.",
+     "base": "NIST SP 800-145"
+    },
+    {
+     "texto": "Na híbrida, as nuvens continuam distintas e trocam dados e programas entre si.",
+     "base": "NIST SP 800-145"
+    }
+   ]
+  },
+  {
+   "titulo": "Arquivos na nuvem",
+   "pontos": [
+    {
+     "texto": "No OneDrive, nuvem azul é somente online. Sempre manter neste dispositivo deixa o arquivo disponível sem internet.",
+     "base": "Suporte da Microsoft"
+    },
+    {
+     "texto": "No Drive para computador, espelhar guarda nos dois lugares e usa o disco. Streaming guarda principalmente na nuvem.",
+     "base": "Ajuda do Google"
+    },
+    {
+     "texto": "A lixeira do Google Drive ainda ocupa espaço e apaga de vez após 30 dias.",
+     "base": "Ajuda do Google"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Em qual modelo o cliente publica o próprio programa sem cuidar do sistema operacional?",
+   "verso": "Na PaaS, plataforma como serviço.",
+   "base": "NIST SP 800-145"
+  },
+  {
+   "id": "c02",
+   "frente": "Quais são as cinco características essenciais da nuvem?",
+   "verso": "Autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos, elasticidade rápida e serviço medido.",
+   "base": "NIST SP 800-145"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é o modelo multi-inquilino?",
+   "verso": "Os mesmos recursos do provedor atendem vários clientes, conforme a demanda de cada um.",
+   "base": "NIST SP 800-145"
+  },
+  {
+   "id": "c04",
+   "frente": "A nuvem privada pode ficar no prédio de outra empresa?",
+   "verso": "Sim. O que a define é o uso exclusivo por uma só organização.",
+   "base": "NIST SP 800-145"
+  },
+  {
+   "id": "c05",
+   "frente": "O que o usuário controla na SaaS?",
+   "verso": "Quase nada: apenas algumas configurações próprias dentro do programa.",
+   "base": "NIST SP 800-145"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual opção do OneDrive devolve o arquivo ao estado somente online?",
+   "verso": "Liberar espaço.",
+   "base": "Suporte da Microsoft"
+  },
+  {
+   "id": "c07",
+   "frente": "Por quantos dias o arquivo fica na lixeira do Google Drive?",
+   "verso": "Por 30 dias. Depois a exclusão é permanente.",
+   "base": "Ajuda do Google"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A equipe de um órgão criou um aplicativo de agendamento e quer publicá-lo na nuvem. O provedor entrega o ambiente pronto, com sistema operacional e ferramentas, e a equipe cuida apenas do aplicativo. O modelo de serviço é:",
+   "alternativas": [
+    "SaaS.",
+    "IaaS.",
+    "PaaS.",
+    "nuvem pública.",
+    "nuvem privada."
+   ],
+   "correta": "C",
+   "base": "NIST SP 800-145, modelos de serviço",
+   "explicacao": "A pista é a divisão do trabalho: o aplicativo é da equipe, e o ambiente é do provedor. Se o programa viesse pronto, seria SaaS. Se a equipe cuidasse do sistema operacional, seria IaaS.",
+   "comentarios": [
+    "Na SaaS, o cliente usa um programa pronto do provedor. No caso, o aplicativo foi criado pela própria equipe.",
+    "Na IaaS, a equipe também cuidaria do sistema operacional. No caso, ele já vem pronto do provedor.",
+    "Na PaaS, o cliente publica programas próprios em uma plataforma mantida pelo provedor.",
+    "Nuvem pública é modelo de implantação. Ele diz para quem é a nuvem, não o que se contrata.",
+    "Nuvem privada é modelo de implantação, de uso exclusivo de uma organização. A pergunta é sobre o serviço."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja quem fez o aplicativo e quem cuida do sistema operacional. A resposta sai dessa divisão.",
+   "macete": "Software pronto, SaaS. Plataforma para o meu programa, PaaS. Infraestrutura crua, IaaS."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Às dez da noite, uma analista aumentou sozinha, pelo painel do serviço, o armazenamento contratado na nuvem, sem falar com nenhum funcionário do provedor. A característica essencial descrita pelo NIST é:",
+   "alternativas": [
+    "autoatendimento sob demanda.",
+    "agrupamento de recursos.",
+    "amplo acesso pela rede.",
+    "serviço medido.",
+    "nuvem comunitária."
+   ],
+   "correta": "A",
+   "base": "NIST SP 800-145, características essenciais",
+   "explicacao": "O que decide é a ausência de contato humano com o provedor. Quando a questão destaca o cliente resolvendo sozinho, a característica é o autoatendimento. O horário é só um reforço dessa ideia.",
+   "comentarios": [
+    "O cliente providencia o recurso por conta própria, quando precisa, sem interação humana com o provedor.",
+    "Agrupar recursos é atender vários clientes com o mesmo conjunto de máquinas. O caso trata de quem faz o pedido.",
+    "Esse nome trata do acesso por celulares, notebooks e outros aparelhos. O caso destaca a contratação sem intermediário.",
+    "Serviço medido é o controle e o registro do consumo. O caso não fala em medir nem em cobrar.",
+    "Nuvem comunitária é modelo de implantação, e não característica essencial da computação em nuvem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare no detalhe que o enunciado fez questão de contar: com quem a analista precisou falar?"
+  },
+  {
+   "id": "q03",
+   "enunciado": "Na semana de inscrições de um concurso, o sistema na nuvem recebeu mais capacidade de modo automático. Passado o prazo, a capacidade voltou ao nível anterior. A característica essencial da nuvem que explica esse ajuste é:",
+   "alternativas": [
+    "o serviço medido.",
+    "o agrupamento de recursos.",
+    "o amplo acesso pela rede.",
+    "a elasticidade rápida.",
+    "a integridade dos dados."
+   ],
+   "correta": "D",
+   "base": "NIST SP 800-145, características essenciais",
+   "explicacao": "O caso mostra os dois movimentos: crescer no pico e encolher depois. Essa ida e volta é a marca da elasticidade. Só crescer, sem voltar, seria uma pista incompleta.",
+   "comentarios": [
+    "A medição acompanha o consumo e pode servir para a cobrança. Ela não é o ajuste da capacidade em si.",
+    "É o conjunto de máquinas do provedor dividido entre clientes. O caso descreve subir e descer a capacidade.",
+    "Trata de usar o serviço por vários tipos de aparelho. Não explica a mudança de capacidade.",
+    "Elasticidade é aumentar e reduzir os recursos conforme a demanda, às vezes de modo automático.",
+    "Integridade é princípio da segurança da informação. Não está na lista de características da nuvem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O caso conta dois movimentos, um na semana de inscrições e outro depois. Procure o nome que cobre os dois.",
+   "macete": "Elástico estica e volta. Medidor só conta o consumo."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O NIST lista cinco características essenciais da computação em nuvem. Assinale a opção que NÃO faz parte dessa lista.",
+   "alternativas": [
+    "Medição do uso dos recursos.",
+    "Equipamento físico exclusivo para cada cliente.",
+    "Acesso pela rede, por aparelhos variados.",
+    "Agrupamento dos recursos do provedor.",
+    "Autoatendimento, conforme a necessidade."
+   ],
+   "correta": "B",
+   "base": "NIST SP 800-145, características essenciais",
+   "explicacao": "As cinco são autoatendimento sob demanda, amplo acesso pela rede, agrupamento de recursos, elasticidade rápida e serviço medido. A opção que destoa contraria o agrupamento, porque prende uma máquina a um só cliente.",
+   "comentarios": [
+    "O serviço medido está na lista. O uso é acompanhado, controlado e informado.",
+    "A lista traz o oposto: os recursos são agrupados e atendem vários clientes, conforme a demanda.",
+    "O amplo acesso pela rede está na lista e inclui celular, tablet e computador.",
+    "O agrupamento está na lista. O mesmo conjunto de recursos serve a vários clientes.",
+    "O autoatendimento sob demanda está na lista. O cliente contrata sem depender de atendente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O enunciado pede a que está fora da lista. Recite as cinco características e vá riscando.",
+   "macete": "São 5: autoatendimento, acesso pela rede, agrupamento, elasticidade e medição."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Segundo a definição do NIST, quem contrata uma nuvem no modelo PaaS tem controle sobre:",
+   "alternativas": [
+    "o sistema operacional dos servidores.",
+    "a rede e os servidores do provedor.",
+    "o armazenamento físico da nuvem.",
+    "nada além de preferências de usuário.",
+    "os programas que publicou na plataforma."
+   ],
+   "correta": "E",
+   "base": "NIST SP 800-145, PaaS",
+   "explicacao": "A PaaS fica no meio do caminho. O cliente controla mais do que na SaaS e menos do que na IaaS. Sistema operacional, rede, servidores e armazenamento ficam com o provedor.",
+   "comentarios": [
+    "Na PaaS o sistema operacional é do provedor. O cliente só cuida dele na IaaS.",
+    "Rede e servidores fazem parte da infraestrutura, que fica com o provedor nesse modelo.",
+    "O armazenamento da infraestrutura é mantido pelo provedor. O cliente fica com o próprio programa.",
+    "Essa limitação descreve a SaaS, em que o cliente só ajusta poucas configurações do programa pronto.",
+    "O cliente controla os programas que publicou e, em alguns casos, ajustes do ambiente que os hospeda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "palavra",
+    null
+   ],
+   "dica": "Coloque os três modelos em escada, do que dá menos controle ao que dá mais, e ache o degrau do meio.",
+   "macete": "Controle do cliente: SaaS quase nenhum, PaaS só o programa, IaaS do sistema operacional para cima."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um tribunal contratou uma empresa para manter, em prédio da própria empresa, uma nuvem de uso exclusivo do tribunal. Pela definição do NIST, essa nuvem é:",
+   "alternativas": [
+    "privada, pois serve a uma só organização.",
+    "pública, pois pertence a uma empresa.",
+    "pública, pois fica fora do prédio do tribunal.",
+    "híbrida, pois envolve tribunal e empresa.",
+    "comunitária, pois é mantida por terceiro."
+   ],
+   "correta": "A",
+   "base": "NIST SP 800-145, modelos de implantação",
+   "explicacao": "A pergunta certa é quem usa a nuvem, e não quem é o dono nem onde ela fica. Uso exclusivo de uma organização é nuvem privada. A banca põe o prédio da empresa como distração.",
+   "comentarios": [
+    "A nuvem privada se define pelo uso exclusivo. Ela pode ser de terceiro e ficar fora do prédio do cliente.",
+    "Ser de uma empresa não torna a nuvem pública. Pública é a aberta ao uso do público em geral.",
+    "O local não decide. A nuvem privada pode ficar dentro ou fora das instalações do cliente.",
+    "Híbrida é a junção de duas ou mais nuvens distintas. Aqui há uma nuvem só, com duas partes no contrato.",
+    "Comunitária é a nuvem dividida por organizações com interesses comuns. O caso traz um único usuário."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe três coisas: quem usa a nuvem, quem é o dono e onde ficam as máquinas. Só uma delas define o tipo.",
+   "macete": "Privada é pelo uso exclusivo, não pelo dono nem pelo endereço."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Sobre a nuvem híbrida, na definição do NIST, é correto afirmar que as nuvens que a compõem:",
+   "alternativas": [
+    "fundem-se em uma só infraestrutura e perdem a separação que tinham antes.",
+    "devem ser todas públicas e pertencer ao mesmo provedor de serviços.",
+    "continuam distintas e são ligadas por tecnologia que permite levar dados e programas de uma a outra.",
+    "funcionam sem ligação, cada uma com dados e programas isolados.",
+    "atendem apenas organizações que tenham interesses em comum."
+   ],
+   "correta": "C",
+   "base": "NIST SP 800-145, nuvem híbrida",
+   "explicacao": "São duas ideias juntas: separação e ligação. As nuvens não viram uma só, mas trocam dados e programas. Um uso comum é mandar o excesso de demanda da nuvem privada para a pública.",
+   "comentarios": [
+    "O texto diz o contrário: as nuvens permanecem entidades únicas, apenas ligadas entre si.",
+    "A combinação pode juntar nuvens privadas, comunitárias ou públicas, sem exigir um só provedor.",
+    "Cada nuvem segue sendo uma unidade própria. A ligação entre elas permite a portabilidade de dados e programas.",
+    "A ligação é parte da definição. Sem ela haveria apenas nuvens separadas, e não uma híbrida.",
+    "O interesse comum define a nuvem comunitária. A híbrida se define pela junção de nuvens."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Guarde as duas metades da definição: o que acontece com cada nuvem e o que existe entre elas."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um agente vai trabalhar em local sem internet e precisa abrir um arquivo do OneDrive que aparece com o ícone de nuvem azul. Antes de sair, ainda conectado, ele deve usar no arquivo a opção:",
+   "alternativas": [
+    "Liberar espaço.",
+    "Excluir.",
+    "Copiar link.",
+    "Sempre manter neste dispositivo.",
+    "Renomear."
+   ],
+   "correta": "D",
+   "base": "OneDrive, arquivos sob demanda",
+   "explicacao": "A nuvem azul avisa que o arquivo está somente online e não abre sem conexão. Para levá-lo, é preciso baixá-lo antes. Liberar espaço é a armadilha, porque desfaz justamente o que o agente quer.",
+   "comentarios": [
+    "Essa opção faz o caminho inverso: deixa o arquivo somente online, para poupar espaço no computador.",
+    "Excluir manda o arquivo para a lixeira do OneDrive, e a exclusão vale para os outros aparelhos.",
+    "O link só aponta para o arquivo na nuvem. Sem internet, ele não abre nada.",
+    "Essa opção baixa o arquivo e o mantém disponível sem internet, com o círculo verde de marca branca.",
+    "Mudar o nome não baixa o conteúdo. O arquivo continuaria somente online."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O ícone indica onde o arquivo está agora. Procure a opção que muda esse lugar a favor do agente.",
+   "macete": "Nuvem azul: só online. Círculo verde: sempre no aparelho."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No Google Drive para computador, um usuário escolheu a opção de espelhar os arquivos, em vez de fazer streaming. O efeito dessa escolha é que os arquivos ficam:",
+   "alternativas": [
+    "somente na nuvem, com pouco uso do espaço do disco.",
+    "somente no computador, sem cópia na nuvem.",
+    "no computador e na nuvem, mas só abrem com internet.",
+    "somente na nuvem, até que o dono autorize a cópia.",
+    "no computador e na nuvem, com uso do espaço do disco."
+   ],
+   "correta": "E",
+   "base": "Google Drive para computador, streaming e espelhamento",
+   "explicacao": "Espelho lembra duas imagens iguais: uma no computador e outra na nuvem. O preço é o espaço em disco. O streaming economiza disco, mas depende da internet, salvo para o que for marcado para uso off-line.",
+   "comentarios": [
+    "Essa é a descrição do streaming, em que os arquivos ficam principalmente na nuvem.",
+    "O espelhamento não tira o arquivo da nuvem. A cópia existe nos dois lugares ao mesmo tempo.",
+    "A cópia local abre também sem conexão. Depender da internet é a regra do streaming.",
+    "Não há autorização desse tipo. Ao espelhar, o programa mantém uma cópia local desde logo.",
+    "Espelhar mantém cópia completa nos dois lugares, o que ocupa o disco e permite abrir sem internet."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense no que um espelho faz com uma imagem e no custo disso para o disco.",
+   "macete": "Espelho mostra dois: um aqui e um lá. Streaming é transmissão: fica lá."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Com o armazenamento cheio, uma servidora moveu vários arquivos do Google Drive para a lixeira e não fez mais nada. Segundo a ajuda do Google, esses arquivos:",
+   "alternativas": [
+    "já não ocupam espaço e são excluídos de vez após 30 dias.",
+    "ainda ocupam espaço e são excluídos de vez após 30 dias.",
+    "ainda ocupam espaço e são excluídos de vez após 15 dias.",
+    "ainda ocupam espaço e ficam na lixeira por tempo ilimitado.",
+    "já não ocupam espaço e ficam na lixeira por tempo ilimitado."
+   ],
+   "correta": "B",
+   "base": "Google Drive, lixeira",
+   "explicacao": "Mandar para a lixeira não libera espaço na hora. Para isso é preciso esvaziá-la ou esperar o prazo. A banca mistura o prazo certo com a ideia errada de que o espaço já foi liberado.",
+   "comentarios": [
+    "O prazo confere, mas o espaço só é liberado quando o arquivo é excluído de forma permanente.",
+    "A lixeira conta no armazenamento até a exclusão permanente, que ocorre depois de 30 dias.",
+    "A parte do espaço confere, mas o prazo está errado. A lixeira guarda por 30 dias.",
+    "A lixeira não guarda para sempre. Passado o prazo, a exclusão é automática e definitiva.",
+    "As duas partes falham: o arquivo ainda conta no armazenamento, e a guarda tem prazo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "numero",
+    "conceito"
+   ],
+   "dica": "São duas perguntas em uma: o que acontece com o espaço agora e o que acontece com o arquivo depois.",
+   "macete": "Lixeira do Drive: 30 dias, e o espaço só volta quando ela esvazia."
+  }
+ ]
+}

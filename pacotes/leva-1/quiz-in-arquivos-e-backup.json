@@ -1,0 +1,438 @@
+{
+ "chave": "quiz-in-arquivos-e-backup",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Arquivos, pastas e backup",
+ "assunto": "Arquivos, pastas, backup e recuperacao contra desastres",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Microsoft Learn, tipos de backup",
+  "url": "https://learn.microsoft.com/pt-pt/azure/backup/backup-architecture",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Arquivos no Windows",
+   "pontos": [
+    {
+     "texto": "Não entram em nome de arquivo: barra, barra invertida, dois-pontos, asterisco, interrogação, aspas duplas, menor que, maior que e barra vertical.",
+     "base": "Microsoft, nomes de arquivo"
+    },
+    {
+     "texto": "No caminho, vem primeiro a unidade, depois as pastas e por último o arquivo.",
+     "base": "Microsoft, nomes de arquivo"
+    },
+    {
+     "texto": "O atalho é um link. Excluir o atalho não exclui o original.",
+     "base": "Microsoft, comunidade"
+    },
+    {
+     "texto": "Restaurar, na Lixeira, devolve o item à pasta de origem.",
+     "base": "Lixeira"
+    }
+   ]
+  },
+  {
+   "titulo": "Backup",
+   "pontos": [
+    {
+     "texto": "Completo copia tudo. Diferencial copia o que mudou desde o completo. Incremental copia o que mudou desde a cópia anterior.",
+     "base": "Microsoft, tipos de backup"
+    },
+    {
+     "texto": "Para restaurar com diferencial, use o completo e o último diferencial. Com incremental, use o completo e todos os incrementais.",
+     "base": "Microsoft, tipos de backup"
+    },
+    {
+     "texto": "Regra 3-2-1: três exemplares, contando o original, em dois tipos de mídia, com um fora do local.",
+     "base": "Kingston, regra 3-2-1"
+    }
+   ]
+  },
+  {
+   "titulo": "Desastres e pegadinhas",
+   "pontos": [
+    {
+     "texto": "RPO limita os dados que se pode perder. RTO limita o tempo parado.",
+     "base": "NIST SP 800-34"
+    },
+    {
+     "texto": "Cold site tem espaço, warm site tem parte dos equipamentos e hot site está pronto.",
+     "base": "NIST SP 800-34"
+    },
+    {
+     "texto": "Compactar JPEG quase não reduz o tamanho, porque a foto já é compactada.",
+     "base": "Microsoft, compactar arquivos"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quais símbolos o Windows proíbe em nome de arquivo?",
+   "verso": "As duas barras, dois-pontos, asterisco, interrogação, aspas duplas, menor que, maior que e barra vertical.",
+   "base": "Microsoft"
+  },
+  {
+   "id": "c02",
+   "frente": "O que o backup incremental copia?",
+   "verso": "O que mudou desde a última cópia, de qualquer tipo.",
+   "base": "Tipos de backup"
+  },
+  {
+   "id": "c03",
+   "frente": "O que o backup diferencial copia?",
+   "verso": "O que mudou desde o último backup completo.",
+   "base": "Tipos de backup"
+  },
+  {
+   "id": "c04",
+   "frente": "Como restaurar com incremental?",
+   "verso": "O completo e todos os incrementais feitos depois dele, na ordem.",
+   "base": "Tipos de backup"
+  },
+  {
+   "id": "c05",
+   "frente": "O que diz a regra 3-2-1?",
+   "verso": "Três exemplares, dois tipos de mídia e um fora do local.",
+   "base": "Regra 3-2-1"
+  },
+  {
+   "id": "c06",
+   "frente": "RPO ou RTO: qual trata da perda de dados?",
+   "verso": "RPO. O RTO trata do tempo de parada.",
+   "base": "NIST"
+  },
+  {
+   "id": "c07",
+   "frente": "O que acontece com a pasta quando o atalho é excluído?",
+   "verso": "Nada. Ela continua no lugar, com os arquivos.",
+   "base": "Atalhos"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual site alternativo já está pronto para operar?",
+   "verso": "O hot site.",
+   "base": "NIST"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "No Windows 11, uma servidora tentou salvar um documento, mas o sistema recusou o nome por conter caractere proibido. O nome recusado foi:",
+   "alternativas": [
+    "escala_julho.docx",
+    "escala (julho).docx",
+    "escala 10:30.docx",
+    "escala-2027.docx",
+    "escala+julho.docx"
+   ],
+   "correta": "C",
+   "base": "Nomes de arquivo no Windows",
+   "explicacao": "O Windows reserva nove símbolos: barra, barra invertida, dois-pontos, asterisco, interrogação, aspas duplas, menor que, maior que e barra vertical. Horário com dois-pontos no nome do arquivo é o erro mais comum. Troque por hífen ou por \"10h30\".",
+   "comentarios": [
+    "O sublinhado é permitido. Ele costuma ser usado no lugar do espaço, e o Windows aceita os dois.",
+    "Parênteses são aceitos. O próprio Windows os usa ao numerar cópias, como em \"escala (2)\".",
+    "O dois-pontos é reservado pelo Windows e não entra em nome de arquivo ou de pasta.",
+    "O hífen é permitido. O que o Windows barra é um grupo de nove símbolos, e ele não está no grupo.",
+    "O sinal de mais é aceito em nomes. Ele não faz parte da lista de caracteres reservados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Alguns símbolos são reservados pelo sistema. Verifique qual nome traz um deles.",
+   "macete": "Símbolo de caminho (barras e dois-pontos), de busca (asterisco e interrogação), aspas, menor, maior e barra vertical: fora do nome."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um setor faz backup completo no domingo e incremental na segunda, na terça e na quarta. Na quinta cedo, antes de nova cópia, o disco falhou. Para recuperar tudo o que foi copiado, é preciso restaurar:",
+   "alternativas": [
+    "o completo e somente o incremental de quarta",
+    "somente os incrementais de segunda, terça e quarta",
+    "somente o incremental de quarta, por ser o último",
+    "o completo e os incrementais de segunda, terça e quarta",
+    "somente o completo de domingo, por conter tudo"
+   ],
+   "correta": "D",
+   "base": "Backup incremental",
+   "trecho": "o último backup completo e, em seguida, cada backup incremental feito após o último backup completo",
+   "explicacao": "O incremental é rápido e ocupa pouco espaço, mas a volta depende da corrente inteira: o completo e todos os incrementais seguintes. Se um elo faltar, a recuperação fica incompleta.",
+   "comentarios": [
+    "Assim se recupera com o diferencial. No incremental, faltariam as mudanças de segunda e de terça.",
+    "Sem o completo de domingo faltam os arquivos que não mudaram na semana. Ele é a base da restauração.",
+    "Ele guarda só o que mudou entre terça e quarta. Todo o resto ficaria perdido.",
+    "Cada incremental guarda só o que mudou desde a cópia anterior. A sequência inteira é necessária, na ordem.",
+    "O completo tem tudo até domingo. O trabalho de segunda a quarta está nos incrementais."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "Pergunte o que cada cópia guardou e quais dias ficariam de fora.",
+   "macete": "Incremental: completo mais todos. Diferencial: completo mais o último."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O backup diferencial copia:",
+   "alternativas": [
+    "o que mudou desde o último backup completo",
+    "o que mudou desde o último backup de qualquer tipo",
+    "o que mudou desde o último backup diferencial",
+    "todos os arquivos, mesmo os que não mudaram",
+    "apenas os arquivos abertos no momento da cópia"
+   ],
+   "correta": "A",
+   "base": "Backup diferencial",
+   "trecho": "foram alterados desde o backup completo inicial",
+   "explicacao": "Diferencial e incremental copiam só mudanças, mas contam a partir de pontos distintos. O diferencial conta do último completo. O incremental conta da última cópia feita. A prova troca essa referência.",
+   "comentarios": [
+    "A referência é sempre o completo. Por isso a cópia diferencial cresce a cada dia até o próximo completo.",
+    "Essa é a descrição do incremental, que usa como referência a cópia anterior, seja ela qual for.",
+    "O diferencial não usa outro diferencial como base. A comparação volta sempre ao backup completo.",
+    "Copiar tudo de novo é o backup completo, que ocupa mais espaço e leva mais tempo.",
+    "Estar aberto não é o critério. O diferencial olha para o que foi alterado desde o completo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Descubra qual é o ponto de partida usado para saber o que mudou.",
+   "macete": "Diferencial olha para o completo. Incremental olha para a cópia anterior."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Pela regra de backup 3-2-1, um órgão protege corretamente os seus dados quando mantém:",
+   "alternativas": [
+    "o original e duas cópias, em dois tipos de mídia, com todas no mesmo local",
+    "o original e duas cópias, em um só tipo de mídia, com uma delas fora do local",
+    "o original e uma cópia, em dois tipos de mídia, com a cópia fora do local",
+    "três cópias em pastas diferentes do mesmo disco, com uma delas oculta",
+    "o original e duas cópias, em dois tipos de mídia, com uma delas fora do local"
+   ],
+   "correta": "E",
+   "base": "Regra 3-2-1",
+   "trecho": "seus dados originais mais dois backups",
+   "explicacao": "O 3 conta os exemplares, com o original incluído. O 2 conta os tipos de mídia. O 1 é a cópia fora do local. Confira os três números um por um, porque a banca mexe em um só.",
+   "comentarios": [
+    "Um incêndio ou um furto levaria tudo de uma vez. Falta o 1 da regra: um exemplar fora do local.",
+    "Falta o 2 da regra: usar dois tipos de mídia, para que uma mesma falha não atinja todas.",
+    "São só dois exemplares. O 3 da regra pede o original e mais duas cópias.",
+    "Se o disco falhar, as três se perdem juntas. Pasta diferente não é mídia diferente nem outro local.",
+    "São três exemplares ao todo, dois tipos de mídia e um exemplar guardado em outro lugar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "numero",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "Leia cada opção com três perguntas: quantos exemplares, quantas mídias e onde ficam.",
+   "macete": "3 exemplares, 2 mídias, 1 fora."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Na área de trabalho do Windows 11 há um ícone de atalho para a pasta Relatórios. Um usuário excluiu apenas esse ícone. O resultado é que a pasta Relatórios:",
+   "alternativas": [
+    "vai para a Lixeira, com todos os seus arquivos",
+    "continua no mesmo lugar, com todos os seus arquivos",
+    "é excluída, mas os seus arquivos permanecem no disco",
+    "fica oculta até que o atalho seja criado de novo",
+    "é movida para a área de trabalho, no lugar do ícone"
+   ],
+   "correta": "B",
+   "base": "Atalhos",
+   "trecho": "excluir um atalho de uma pasta não exclui a pasta original",
+   "explicacao": "O atalho guarda o endereço do item, e não uma cópia dele. Por isso é possível apagar e recriar atalhos sem risco. A situação inversa é ruim: se a pasta original for excluída, o atalho deixa de funcionar.",
+   "comentarios": [
+    "Quem vai para a Lixeira é o ícone de atalho. A pasta original fica onde estava.",
+    "O atalho é só um link para a pasta. Excluí-lo não mexe no conteúdo original.",
+    "A pasta não é excluída. O usuário apagou o caminho rápido até ela, e não o destino.",
+    "Ocultar é um atributo do item original. Excluir o atalho não altera nenhum atributo da pasta.",
+    "Nada é movido. O atalho some da área de trabalho e a pasta segue no endereço de antes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no atalho como uma placa que indica o caminho.",
+   "macete": "Atalho é placa, não é a casa. Tirar a placa não derruba a casa."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um agente compactou em .zip uma pasta cheia de fotos JPEG de sinistros, mas o tamanho quase não diminuiu. Isso acontece porque:",
+   "alternativas": [
+    "o formato .zip aceita somente documentos de texto",
+    "a pasta .zip guarda apenas atalhos para as fotos",
+    "as imagens JPEG já são arquivos bem compactados",
+    "a redução de tamanho só ocorre depois da extração",
+    "as fotos precisam virar PDF antes da compactação"
+   ],
+   "correta": "C",
+   "base": "Compactação de arquivos",
+   "trecho": "como imagens JPEG, já são muito compactados",
+   "explicacao": "Compactar reúne vários arquivos em um e reduz o espaço, sem perda do conteúdo. O ganho é grande em textos e planilhas simples e pequeno em arquivos já compactados, como JPEG. Para usar o conteúdo, extraia.",
+   "comentarios": [
+    "O .zip aceita qualquer tipo de arquivo. A diferença está em quanto cada tipo ainda pode encolher.",
+    "A pasta compactada contém os próprios arquivos. Por isso pode ser enviada por e-mail com as fotos dentro.",
+    "O formato JPEG já reduz a foto ao ser gravada. Sobra pouco para o .zip espremer.",
+    "É o contrário: ao extrair, os arquivos voltam ao tamanho original. A redução ocorre ao compactar.",
+    "Não existe essa exigência. Foto pode ir direto para o .zip, sem mudar de formato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que já aconteceu com a foto no momento em que ela foi gravada.",
+   "macete": "Texto encolhe muito no .zip. JPEG encolhe pouco."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um arquivo da pasta Documentos foi excluído com a tecla Delete. Mais tarde, na Lixeira do Windows, o usuário clicou nele com o botão direito e escolheu Restaurar. O arquivo:",
+   "alternativas": [
+    "foi para a área de trabalho",
+    "foi para a pasta Downloads",
+    "continuou na Lixeira, com uma cópia aberta",
+    "foi apagado de forma definitiva",
+    "voltou para a pasta Documentos"
+   ],
+   "correta": "E",
+   "base": "Lixeira do Windows",
+   "explicacao": "Enquanto a Lixeira não for esvaziada, o arquivo pode voltar ao lugar de onde saiu. Se a pessoa quiser outro destino, pode arrastar o item da Lixeira para a pasta desejada.",
+   "comentarios": [
+    "A área de trabalho seria o destino só se o arquivo estivesse lá antes de ser excluído.",
+    "Downloads guarda o que o navegador baixa. O comando Restaurar respeita o local de origem do arquivo.",
+    "Restaurar tira o item da Lixeira. Ele não fica nos dois lugares nem é aberto.",
+    "Apagar de vez é o efeito de Excluir dentro da Lixeira ou de Esvaziar Lixeira. Restaurar recupera.",
+    "Restaurar devolve o item à pasta em que ele estava quando foi excluído."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "O próprio nome do comando sugere o que acontece com a situação anterior.",
+   "macete": "Restaurar devolve ao lugar de origem. Esvaziar apaga de vez."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Considere o caminho C:\\Guarda\\Escalas\\julho.xlsx. É correto afirmar que:",
+   "alternativas": [
+    "o arquivo julho.xlsx está dentro da pasta Escalas",
+    "a pasta Guarda está dentro da pasta Escalas",
+    "julho.xlsx é uma pasta dentro da pasta Escalas",
+    "C: é a pasta em que a planilha está guardada",
+    "a barra invertida faz parte do nome do arquivo"
+   ],
+   "correta": "A",
+   "base": "Caminho de arquivo",
+   "explicacao": "O caminho começa na unidade, passa pelas pastas e termina no arquivo. Aqui a unidade é C:, a pasta Guarda contém Escalas e Escalas contém julho.xlsx. No Linux, a separação é feita com a barra comum.",
+   "comentarios": [
+    "O último item do caminho é o arquivo, e o item logo antes dele é a pasta onde está guardado.",
+    "A ordem é a inversa: o caminho vai do mais amplo ao mais específico, e Escalas está dentro de Guarda.",
+    "A extensão .xlsx mostra que se trata de um arquivo, uma planilha do Excel, e não de uma pasta.",
+    "C: indica a unidade de disco. A pasta que guarda a planilha aparece logo antes do nome do arquivo.",
+    "A barra invertida só separa as partes do caminho. Ela é proibida em nome de arquivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia o caminho da esquerda para a direita, como quem abre uma caixa dentro da outra.",
+   "macete": "Unidade, pasta, subpasta, arquivo: do maior para o menor."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No plano de recuperação contra desastres, um órgão definiu que, após uma pane, os dados devem ser recuperados até um ponto que represente a perda de, no máximo, uma hora de trabalho. Esse objetivo é o:",
+   "alternativas": [
+    "RTO, objetivo de tempo de recuperação",
+    "RPO, objetivo de ponto de recuperação",
+    "SLA, acordo de nível de serviço",
+    "BIA, análise de impacto no negócio",
+    "MTBF, tempo médio entre falhas"
+   ],
+   "correta": "B",
+   "base": "Recuperação contra desastres: RPO e RTO",
+   "explicacao": "RPO trata de dados: até que momento é preciso recuperar. RTO trata de tempo: em quanto o sistema deve voltar. Com perda máxima de uma hora, o backup precisa ocorrer pelo menos de hora em hora.",
+   "comentarios": [
+    "O RTO limita quanto tempo o sistema pode levar para voltar a funcionar. O caso fala de dados perdidos.",
+    "Ele fixa o ponto no tempo até o qual os dados precisam voltar. Na prática, limita quanto trabalho se pode perder.",
+    "O SLA é o acordo entre cliente e fornecedor sobre a qualidade do serviço. Não é o nome desse limite.",
+    "A BIA é o estudo que mostra o efeito de cada parada. Ela ajuda a fixar o limite, mas não é o limite.",
+    "O MTBF mede a confiabilidade de um equipamento. Ele não diz até que ponto os dados devem voltar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Decida se o limite fala de dados que se perdem ou de tempo de sistema parado.",
+   "macete": "RPO: P de ponto, dados. RTO: T de tempo, sistema parado."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um município contratou um local alternativo que já tem equipamentos, infraestrutura e equipe de apoio, pronto para assumir os sistemas em caso de desastre. Esse local é chamado de:",
+   "alternativas": [
+    "cold site",
+    "warm site",
+    "site principal",
+    "hot site",
+    "site de testes"
+   ],
+   "correta": "D",
+   "base": "Locais alternativos de recuperação",
+   "explicacao": "Os nomes seguem a temperatura: quanto mais quente, mais pronto e mais caro. O cold site tem o espaço, o warm site tem parte dos equipamentos e o hot site tem tudo e a equipe.",
+   "comentarios": [
+    "O cold site oferece espaço e infraestrutura básica. Os equipamentos ainda precisam ser levados e instalados.",
+    "O warm site é parcialmente equipado. Falta completar a estrutura antes de assumir os sistemas.",
+    "O principal é o local de uso normal, justamente o que foi atingido. O caso descreve o alternativo.",
+    "É o local pronto: tem o hardware necessário, a infraestrutura e o pessoal de apoio.",
+    "Ambiente de testes serve para experimentar mudanças. Ele não é mantido pronto para assumir a operação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare o que já está instalado no local com o que ainda faltaria levar.",
+   "macete": "Cold: espaço. Warm: parte. Hot: pronto."
+  }
+ ]
+}

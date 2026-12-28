@@ -1,0 +1,432 @@
+{
+ "chave": "quiz-lo-equacoes-e-sistemas",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Equações e sistemas",
+ "assunto": "Equacoes e sistemas do 1 e 2 graus",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Material Teórico: Relações entre Coeficientes e Raízes",
+  "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/4zs9olz7ab4sw.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Montar a equação",
+   "pontos": [
+    {
+     "texto": "Fração do restante: calcule sobre o que sobrou, e não sobre o total. A ordem dos gastos importa.",
+     "base": "Equação do 1º grau"
+    },
+    {
+     "texto": "Idades: some os anos nas duas pessoas antes de escrever o dobro ou o triplo do futuro.",
+     "base": "Equação do 1º grau"
+    },
+    {
+     "texto": "Pares ou ímpares consecutivos andam de 2 em 2: x, x + 2, x + 4. A soma dos três dividida por 3 dá o do meio.",
+     "base": "Consecutivos"
+    }
+   ]
+  },
+  {
+   "titulo": "Sistemas",
+   "pontos": [
+    {
+     "texto": "Uma equação conta quantidades e outra conta rodas, reais ou pontos. Multiplique a primeira para uma letra sumir.",
+     "base": "Sistema do 1º grau"
+    },
+    {
+     "texto": "Atalho: suponha todos do mesmo tipo. A sobra dividida pela diferença entre os tipos dá a quantidade do outro.",
+     "base": "Sistema do 1º grau"
+    },
+    {
+     "texto": "Leia de novo a pergunta. O valor da outra incógnita quase sempre está entre as respostas.",
+     "base": "Conferência"
+    }
+   ]
+  },
+  {
+   "titulo": "Segundo grau",
+   "pontos": [
+    {
+     "texto": "Soma das raízes: -b/a. Produto: c/a. Se a não é 1, é preciso dividir.",
+     "base": "Relações entre coeficientes e raízes"
+    },
+    {
+     "texto": "O sinal do discriminante diz quantas raízes reais existem. Não é preciso achar as raízes para responder.",
+     "base": "Discriminante"
+    },
+    {
+     "texto": "Em problema de pessoas, medida ou idade, descarte a raiz negativa e teste a outra no enunciado.",
+     "base": "Problema do 2º grau"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Gastei 1/2 e depois 1/2 do restante. Quanto sobrou?",
+   "verso": "1/4 do total. A segunda metade é só do que restou.",
+   "base": "Fração do restante"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é a soma das raízes de 3x² - 12x + 9 = 0?",
+   "verso": "4, porque -(-12)/3 = 4.",
+   "base": "Soma das raízes"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual equação tem raízes 2 e 7?",
+   "verso": "x² - 9x + 14 = 0. A soma entra com sinal trocado.",
+   "base": "Soma e produto"
+  },
+  {
+   "id": "c04",
+   "frente": "Delta negativo quer dizer o quê?",
+   "verso": "A equação não tem raiz real.",
+   "base": "Discriminante"
+  },
+  {
+   "id": "c05",
+   "frente": "Três ímpares consecutivos somam 57. Qual é o do meio?",
+   "verso": "19, porque 57 ÷ 3 = 19. Os outros são 17 e 21.",
+   "base": "Consecutivos"
+  },
+  {
+   "id": "c06",
+   "frente": "30 veículos, carros e motos, com 100 rodas. Quantos carros?",
+   "verso": "20. Se todos fossem motos, seriam 60 rodas; sobram 40, duas por carro.",
+   "base": "Sistema do 1º grau"
+  },
+  {
+   "id": "c07",
+   "frente": "x² = 7x: quais são as raízes?",
+   "verso": "0 e 7. Não divida por x, porque a raiz 0 se perde.",
+   "base": "Equação incompleta"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um motorista gastou 2/5 do dinheiro que levava com combustível e 1/3 do restante com pedágio. Voltou com R$ 240,00. Ele levava, no início:",
+   "alternativas": [
+    "R$ 900,00",
+    "R$ 400,00",
+    "R$ 360,00",
+    "R$ 720,00",
+    "R$ 600,00"
+   ],
+   "correta": "E",
+   "base": "Equação do 1º grau com frações",
+   "trecho": "600 - 240 = 360; 360 - 120 = 240",
+   "explicacao": "A palavra restante muda a base da fração. Um terço de 3/5 é 1/5, então o motorista gastou 3/5 e ficou com 2/5. Se 2/5 são 240, o total é 600.",
+   "comentarios": [
+    "O 1/3 foi aplicado sobre o total. O enunciado diz 1/3 do restante, calculado depois do combustível.",
+    "Só o combustível foi descontado, 3/5 do total igual a R$ 240,00. Faltou o gasto com pedágio.",
+    "Esse é o valor que havia depois do combustível. Falta voltar mais um passo para achar o total.",
+    "Os R$ 240,00 foram tratados como 1/3 do total. Eles são 2/5 do que o motorista levava.",
+    "Depois do combustível, sobram 3/5. O pedágio leva 1/3 disso, ou 1/5 do total. Restam 2/5, que valem R$ 240,00."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Repare sobre qual quantia cada fração é calculada. Teste sua resposta seguindo os gastos na ordem.",
+   "macete": "Do total ou do restante: a palavra muda a base da fração."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Hoje, a idade de um pai é o triplo da idade do filho. Daqui a 10 anos, será o dobro. A idade atual do pai é:",
+   "alternativas": [
+    "10 anos",
+    "20 anos",
+    "30 anos",
+    "40 anos",
+    "45 anos"
+   ],
+   "correta": "C",
+   "base": "Problema do 1º grau com idades",
+   "trecho": "3x + 10 = 2 × (x + 10); x = 10; 3x = 30",
+   "explicacao": "Os 10 anos passam para os dois, então somam-se 10 em cada idade antes de aplicar o dobro. Achado x, releia a pergunta: x é o filho.",
+   "comentarios": [
+    "Essa é a idade atual do filho, o valor de x. A pergunta é sobre o pai, que tem o triplo.",
+    "Essa é a idade que o filho terá daqui a 10 anos. A pergunta é sobre a idade atual do pai.",
+    "Com o filho em x, 3x + 10 = 2 × (x + 10), e x = 10. O pai tem 30, e em dez anos serão 40 e 20.",
+    "Essa é a idade que o pai terá daqui a 10 anos. O enunciado pede a idade de hoje.",
+    "O filho teria 15 anos. Em dez anos, seriam 55 e 25, e 55 não é o dobro de 25."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "O tempo passa para os dois. Monte a segunda frase com as idades do futuro, e não com as de hoje.",
+   "macete": "Em problema de idade, some os anos dos dois lados da igualdade."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um estacionamento cobra R$ 8,00 por carro e R$ 5,00 por moto. Em um dia, recebeu 60 veículos e arrecadou R$ 405,00. O número de carros foi:",
+   "alternativas": [
+    "35",
+    "25",
+    "30",
+    "40",
+    "45"
+   ],
+   "correta": "A",
+   "base": "Sistema do 1º grau",
+   "trecho": "c + m = 60; 8c + 5m = 405; 3c = 105; c = 35",
+   "explicacao": "São duas equações: uma de quantidade e outra de dinheiro. Multiplique a primeira por 5 e subtraia da segunda para sobrar só a letra dos carros. O valor da outra letra é a isca.",
+   "comentarios": [
+    "Se fossem 60 motos, seriam R$ 300,00. Os R$ 105,00 a mais vêm dos carros, com R$ 3,00 cada: 35.",
+    "Esse é o número de motos. Com 25 motos e 35 carros, a conta fecha, mas a pergunta é sobre os carros.",
+    "Com 30 carros e 30 motos, a arrecadação seria de R$ 390,00, abaixo do valor informado.",
+    "Com 40 carros e 20 motos, a arrecadação seria de R$ 420,00, acima do valor informado.",
+    "Com 45 carros e 15 motos, a arrecadação seria de R$ 435,00, acima do valor informado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Suponha que todos os veículos fossem do tipo mais barato e veja quanto dinheiro ficou faltando.",
+   "macete": "Suponha todos iguais: a diferença no total, dividida pela diferença de cada um, dá o outro tipo."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A soma de três números pares consecutivos é 138. O maior deles é:",
+   "alternativas": [
+    "46",
+    "44",
+    "47",
+    "48",
+    "50"
+   ],
+   "correta": "D",
+   "base": "Equação do 1º grau com consecutivos",
+   "trecho": "x + (x + 2) + (x + 4) = 138; x = 44; x + 4 = 48",
+   "explicacao": "Pares consecutivos são x, x + 2 e x + 4. Resolver com x, x + 1 e x + 2 leva a números que não são todos pares. E x é o menor, não o maior.",
+   "comentarios": [
+    "Esse é o número do meio, a média dos três. Falta somar 2 para chegar ao maior.",
+    "Esse é o menor dos três. O enunciado pede o maior.",
+    "Os números foram tomados como consecutivos comuns: 45, 46 e 47. Pares consecutivos andam de 2 em 2.",
+    "O número do meio é 138 ÷ 3 = 46. Os vizinhos pares são 44 e 48, e o maior é 48.",
+    "Com 50 como maior, os três seriam 46, 48 e 50, e a soma seria 144."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Cuidado com o salto entre um número par e o próximo. A soma dividida por três também ajuda.",
+   "macete": "Três consecutivos: soma dividida por 3 dá o do meio."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma prova de 60 questões, cada acerto vale 3 pontos e cada erro desconta 1 ponto. Um candidato respondeu a todas e fez 112 pontos. Ele acertou:",
+   "alternativas": [
+    "17 questões",
+    "43 questões",
+    "37 questões",
+    "41 questões",
+    "45 questões"
+   ],
+   "correta": "B",
+   "base": "Equação do 1º grau",
+   "trecho": "3a - (60 - a) = 112; 4a = 172; a = 43",
+   "explicacao": "Se a são os acertos, os erros são 60 - a. A nota é 3a menos os erros. Ao abrir o parêntese, o sinal muda, e o a se soma: 4a = 172.",
+   "comentarios": [
+    "Esse é o número de erros. Com 17 acertos, a nota seria 51 - 43 = 8 pontos.",
+    "Com 43 acertos e 17 erros, são 129 - 17 = 112 pontos, exatamente o total informado.",
+    "Foi feito 112 ÷ 3, sem contar os erros. Com 37 acertos, a nota seria 111 - 23 = 88.",
+    "Com 41 acertos e 19 erros, a nota seria 123 - 19 = 104 pontos, abaixo do total.",
+    "Com 45 acertos e 15 erros, a nota seria 135 - 15 = 120 pontos, acima do total."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Cada erro tira ponto. Escreva os erros em função dos acertos e cuidado com o sinal ao abrir o parêntese.",
+   "macete": "Trocar um erro por um acerto muda a nota em 4 pontos: ganha 3 e deixa de perder 1."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Sem resolver a equação 2x² - 14x + 20 = 0, é possível afirmar que a soma e o produto das suas raízes são, nesta ordem:",
+   "alternativas": [
+    "7 e 10",
+    "14 e 20",
+    "-7 e 10",
+    "10 e 7",
+    "7 e -10"
+   ],
+   "correta": "A",
+   "base": "Soma e produto das raízes",
+   "trecho": "-(-14)/2 = 7; 20/2 = 10; raízes 2 e 5",
+   "explicacao": "Na equação ax² + bx + c = 0, a soma é -b/a e o produto é c/a. Duas armadilhas: esquecer de dividir por a e trocar o sinal. Só a soma leva o sinal de menos.",
+   "comentarios": [
+    "A soma é -b/a = 14/2 = 7, e o produto é c/a = 20/2 = 10. As raízes são 2 e 5.",
+    "Faltou dividir por a, que vale 2. Os coeficientes só são lidos direto quando a é igual a 1.",
+    "O sinal da soma foi trocado. A soma é o oposto de b dividido por a, e b vale -14.",
+    "Os valores estão certos, mas em ordem trocada. O enunciado pede primeiro a soma.",
+    "O produto é c/a, sem troca de sinal. Como c vale 20 e a vale 2, ele é positivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Confira quanto vale o coeficiente a. Depois lembre qual das duas fórmulas troca o sinal.",
+   "macete": "Soma: -b/a, com sinal trocado. Produto: c/a, sem troca."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O produto de dois números inteiros positivos e consecutivos é 182. O maior deles é:",
+   "alternativas": [
+    "13",
+    "27",
+    "91",
+    "14",
+    "15"
+   ],
+   "correta": "D",
+   "base": "Equação do 2º grau",
+   "trecho": "x² + x - 182 = 0; Δ = 1 + 728 = 729; x = (-1 + 27) ÷ 2 = 13; x + 1 = 14",
+   "explicacao": "Chamando o menor de x, x × (x + 1) = 182. A raiz negativa, -14, é descartada porque os números são positivos. A raiz 13 é o menor, e falta somar 1.",
+   "comentarios": [
+    "Esse é o menor dos dois números, a raiz positiva de x² + x - 182 = 0. O pedido é o maior.",
+    "Essa é a soma dos dois números, 13 + 14. O enunciado pede só o maior.",
+    "Foi feito 182 ÷ 2, como se o problema fosse de soma. Os dois números se multiplicam.",
+    "Os números são 13 e 14, porque 13 × 14 = 182. O maior é 14.",
+    "Com 15 como maior, o produto seria 14 × 15 = 210, acima do informado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Chame o menor de x, escreva o seguinte a partir dele e monte o produto. Achado x, veja quem ele representa."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Assinale a equação que NÃO tem raiz real.",
+   "alternativas": [
+    "x² - 4x + 4 = 0",
+    "x² - 4x + 5 = 0",
+    "x² + 3x - 1 = 0",
+    "x² - 9 = 0",
+    "x² + 6x = 0"
+   ],
+   "correta": "B",
+   "base": "Discriminante da equação do 2º grau",
+   "trecho": "Δ = (-4)² - 4 × 1 × 5 = 16 - 20 = -4",
+   "explicacao": "Quem decide é o sinal do discriminante, b² - 4ac. Negativo, nenhuma raiz real. Zero, raiz dupla. Positivo, duas raízes. Raiz que não é inteira continua sendo real.",
+   "comentarios": [
+    "O discriminante é 16 - 16 = 0. Há uma raiz real dupla, x = 2.",
+    "O discriminante é 16 - 20 = -4. Com valor negativo, não há raiz real.",
+    "O discriminante é 9 + 4 = 13. As raízes não são inteiras, mas são reais e diferentes.",
+    "O discriminante é 0 + 36 = 36. As raízes são -3 e 3. A falta do termo em x não impede raiz real.",
+    "O discriminante é 36 - 0 = 36. As raízes são 0 e -6, e o zero também é raiz real."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Não é preciso resolver nenhuma delas. Calcule o discriminante de cada uma e olhe só o sinal dele.",
+   "macete": "Delta negativo, nenhuma raiz real; delta zero, raiz dupla; delta positivo, duas raízes."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um grupo de colegas dividiria em partes iguais uma despesa de R$ 360,00. Três desistiram, e cada um dos que ficaram pagou R$ 6,00 a mais. Antes da desistência, o grupo tinha:",
+   "alternativas": [
+    "12 pessoas",
+    "18 pessoas",
+    "15 pessoas",
+    "9 pessoas",
+    "20 pessoas"
+   ],
+   "correta": "C",
+   "base": "Problema do 2º grau",
+   "trecho": "360/(n - 3) - 360/n = 6; n² - 3n - 180 = 0; n = 15",
+   "explicacao": "Montando a equação, chega-se a n² - 3n - 180 = 0, com raízes 15 e -12. A raiz negativa não serve para pessoas. Também dá para testar as respostas no enunciado.",
+   "comentarios": [
+    "Esse é o número dos que ficaram e pagaram. A pergunta é sobre o grupo antes da desistência.",
+    "Com 18, cada um pagaria R$ 20,00. Com 15, pagaria R$ 24,00, uma diferença de só R$ 4,00.",
+    "Com 15, cada um pagaria R$ 24,00. Com 12, cada um paga R$ 30,00, que são R$ 6,00 a mais.",
+    "Com 9, cada um pagaria R$ 40,00. Com 6, pagaria R$ 60,00, uma diferença de R$ 20,00.",
+    "A parte sairia de R$ 18,00 para cerca de R$ 21,18, um aumento bem menor que R$ 6,00."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Aqui testar as respostas é rápido: divida a despesa antes e depois da desistência e compare.",
+   "macete": "Raiz negativa não serve para contar pessoas, medir lado ou idade."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A equação do 2º grau que tem raízes -3 e 5 é:",
+   "alternativas": [
+    "x² + 2x - 15 = 0",
+    "x² - 2x + 15 = 0",
+    "x² - 8x + 15 = 0",
+    "x² + 8x + 15 = 0",
+    "x² - 2x - 15 = 0"
+   ],
+   "correta": "E",
+   "base": "Equação a partir das raízes",
+   "trecho": "soma: -3 + 5 = 2; produto: -3 × 5 = -15; x² - 2x - 15 = 0",
+   "explicacao": "Com a = 1, a equação é x² - (soma)x + (produto) = 0. A soma troca de sinal e o produto não. Para conferir, substitua x por 5: 25 - 10 - 15 = 0.",
+   "comentarios": [
+    "O sinal da soma não foi trocado. As raízes dessa equação são 3 e -5.",
+    "O produto de -3 por 5 é negativo. Com +15, o discriminante é 4 - 60, e não há raiz real.",
+    "As raízes dessa equação são 3 e 5. O sinal de menos do 3 foi deixado de lado.",
+    "As raízes dessa equação são -3 e -5. Só uma das raízes pedidas é negativa.",
+    "A soma das raízes é 2, que entra com sinal trocado. O produto é -15, que entra como está."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Na dúvida, substitua uma das raízes na equação. O resultado precisa ser zero, e o teste vale para as duas.",
+   "macete": "x² - (soma)x + (produto) = 0: a soma troca de sinal, o produto entra como está."
+  }
+ ]
+}

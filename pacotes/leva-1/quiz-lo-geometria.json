@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-lo-geometria",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Geometria: área, perímetro e volume",
+ "assunto": "Geometria basica",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Material Teórico: Áreas de Outras Figuras Básicas",
+  "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/d54ao9xjl544s.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Figuras compostas",
+   "pontos": [
+    {
+     "texto": "Área de figura recortada: divida em retângulos e triângulos e some, ou calcule o todo e tire o pedaço que falta.",
+     "base": "Área"
+    },
+    {
+     "texto": "Cortar um retângulo no canto diminui a área, mas não muda o perímetro. Os dois lados novos repõem os que saíram.",
+     "base": "Perímetro"
+    },
+    {
+     "texto": "Calçada em volta de um círculo é uma coroa: área de fora menos área de dentro. O raio de fora é o de dentro mais a largura da calçada.",
+     "base": "Coroa circular"
+    }
+   ]
+  },
+  {
+   "titulo": "Pitágoras e ângulos",
+   "pontos": [
+    {
+     "texto": "No triângulo retângulo, hipotenusa² = cateto² + cateto². Trios prontos: 3, 4, 5; 5, 12, 13; 8, 15, 17 e seus múltiplos.",
+     "base": "Teorema de Pitágoras"
+    },
+    {
+     "texto": "No triângulo isósceles, a altura divide a base ao meio. Use Pitágoras para achar a altura antes da área.",
+     "base": "Área do triângulo"
+    },
+    {
+     "texto": "Entre paralelas cortadas por uma reta, ângulos internos do mesmo lado somam 180°. Em lados alternados, são iguais.",
+     "base": "Ângulos"
+    },
+    {
+     "texto": "Os ângulos internos de um polígono de n lados somam (n - 2) × 180°. No triângulo, 180°; no quadrilátero, 360°.",
+     "base": "Polígonos"
+    }
+   ]
+  },
+  {
+   "titulo": "Volume e escala",
+   "pontos": [
+    {
+     "texto": "Uma volta de roda anda 2 × π × raio. Para achar voltas, divida a distância por essa medida, na mesma unidade.",
+     "base": "Circunferência"
+    },
+    {
+     "texto": "Se todas as medidas dobram, a área fica 4 vezes maior e o volume, 8 vezes. O dobro da medida nunca é só o dobro da capacidade.",
+     "base": "Semelhança"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Um lote perde um retângulo no canto. O que muda: área, perímetro ou os dois?",
+   "verso": "Só a área, que diminui. O perímetro fica igual.",
+   "base": "Figura composta"
+  },
+  {
+   "id": "c02",
+   "frente": "Catetos 5 e 12: quanto mede a hipotenusa?",
+   "verso": "13, porque 25 + 144 = 169.",
+   "base": "Teorema de Pitágoras"
+  },
+  {
+   "id": "c03",
+   "frente": "Como achar a área de uma calçada em volta de um canteiro circular?",
+   "verso": "π × (raio maior² - raio menor²).",
+   "base": "Coroa circular"
+  },
+  {
+   "id": "c04",
+   "frente": "A aresta do cubo triplica. O que acontece com o volume?",
+   "verso": "Fica 27 vezes maior, porque 3 × 3 × 3 = 27.",
+   "base": "Volume"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual é a soma dos ângulos internos de um polígono de n lados?",
+   "verso": "(n - 2) × 180°.",
+   "base": "Polígonos"
+  },
+  {
+   "id": "c06",
+   "frente": "Ângulos internos do mesmo lado, entre paralelas: iguais ou somam 180°?",
+   "verso": "Somam 180°. Iguais são os alternados e os correspondentes.",
+   "base": "Ângulos"
+  },
+  {
+   "id": "c07",
+   "frente": "Quanto anda uma roda de raio r em uma volta?",
+   "verso": "2 × π × r, o comprimento da circunferência.",
+   "base": "Circunferência"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um pátio tem a forma de um retângulo de 20 m por 12 m do qual foi retirado, em um dos cantos, um retângulo de 8 m por 5 m. A área do pátio é de:",
+   "alternativas": [
+    "240 m²",
+    "200 m²",
+    "280 m²",
+    "227 m²",
+    "64 m²"
+   ],
+   "correta": "B",
+   "base": "Área de figura composta",
+   "trecho": "20 × 12 - 8 × 5 = 240 - 40 = 200",
+   "explicacao": "Figura recortada se resolve por diferença: área do todo menos área do pedaço que saiu. O erro comum é somar o pedaço ou subtrair os lados no lugar da área.",
+   "comentarios": [
+    "Essa é a área do retângulo inteiro, de 20 por 12. Faltou tirar o canto de 8 por 5.",
+    "O retângulo inteiro tem 240 m² e o canto retirado tem 40 m². A diferença dá 200 m².",
+    "Aqui a área do canto foi somada. O canto foi retirado do pátio, então a conta é de subtração.",
+    "Foi subtraída a soma dos lados do canto, 8 + 5. O que se tira é a área dele, 8 × 5.",
+    "O número 64 é o perímetro do retângulo inteiro, 2 × (20 + 12). A pergunta é sobre superfície."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no pátio inteiro primeiro. Depois veja o que acontece com a superfície do canto que não existe.",
+   "macete": "Área composta: some os pedaços que existem ou tire do todo o pedaço que falta."
+  },
+  {
+   "id": "q02",
+   "enunciado": "De um lote retangular de 18 m por 10 m foi desapropriado, em um canto, um retângulo de 6 m por 4 m. O novo contorno do lote, em forma de L, mede:",
+   "alternativas": [
+    "36 m",
+    "46 m",
+    "66 m",
+    "56 m",
+    "156 m"
+   ],
+   "correta": "D",
+   "base": "Perímetro de figura composta",
+   "trecho": "2 × (18 + 10) = 56; - (6 + 4) + (6 + 4) = 56",
+   "explicacao": "Ao cortar um retângulo no canto, a área diminui, mas o perímetro não muda. Os dois lados novos medem o mesmo que os trechos retirados. A banca conta com quem desconta do contorno a parte desapropriada.",
+   "comentarios": [
+    "Foi descontado o contorno inteiro do canto, de 20 m. O recorte tira 10 m do contorno, mas cria outros 10 m.",
+    "Foram tirados os 10 m que saíram do contorno antigo, sem contar os dois lados novos que o recorte criou.",
+    "Foram somados os dois lados novos do recorte, mas sem descontar os trechos de 6 m e 4 m que saíram.",
+    "Os dois lados novos do recorte, de 6 m e 4 m, repõem exatamente os trechos que saíram. O contorno continua o mesmo.",
+    "O número 156 é a área que sobrou, 180 - 24, em metros quadrados. A pergunta é sobre o contorno."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    "conceito"
+   ],
+   "dica": "Desenhe o L e some os seis lados, um por um. Compare com o contorno do retângulo antigo.",
+   "macete": "Corte retangular no canto: a área diminui, o perímetro fica igual."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma praça retangular mede 80 m por 60 m. Quem vai de um canto ao canto oposto pela diagonal, em vez de andar pelos dois lados, economiza:",
+   "alternativas": [
+    "40 m",
+    "100 m",
+    "140 m",
+    "20 m",
+    "70 m"
+   ],
+   "correta": "A",
+   "base": "Teorema de Pitágoras",
+   "trecho": "d² = 80² + 60² = 10.000; d = 100; 140 - 100 = 40",
+   "explicacao": "A diagonal é a hipotenusa do triângulo de catetos 80 e 60, que é o triângulo 3, 4, 5 multiplicado por 20. Achada a diagonal, ainda falta subtrair do caminho pelos lados.",
+   "comentarios": [
+    "A diagonal mede 100 m, e o caminho pelos dois lados mede 140 m. A economia é a diferença, 40 m.",
+    "Esse é o comprimento da diagonal. A pergunta é quanto se deixa de andar em relação aos dois lados.",
+    "Esse é o caminho pelos dois lados, 80 + 60. Falta comparar com a diagonal.",
+    "Foi feita a diferença entre os dois lados, 80 - 60. A diagonal não entrou na conta.",
+    "A diagonal foi tomada como metade da soma dos lados. Ela sai do teorema de Pitágoras e mede 100 m."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "São dois caminhos. Calcule a medida de cada um e releia o verbo do enunciado antes de marcar.",
+   "macete": "O trio 3, 4, 5 vale também multiplicado: 6, 8, 10; 30, 40, 50; 60, 80, 100."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Uma placa triangular tem dois lados de 13 dm e base de 10 dm. A área da placa é de:",
+   "alternativas": [
+    "65 dm²",
+    "120 dm²",
+    "130 dm²",
+    "36 dm²",
+    "60 dm²"
+   ],
+   "correta": "E",
+   "base": "Área do triângulo e Pitágoras",
+   "trecho": "h² = 13² - 5² = 144; h = 12; 10 × 12 ÷ 2 = 60",
+   "explicacao": "No triângulo isósceles, a altura divide a base ao meio e forma um triângulo retângulo de lados 5, 12 e 13. A troca da banca é usar o lado inclinado como se fosse a altura.",
+   "comentarios": [
+    "O lado inclinado de 13 dm foi usado como altura. A altura é perpendicular à base e mede 12 dm.",
+    "A base e a altura foram multiplicadas, mas faltou dividir por 2, como pede a área do triângulo.",
+    "Foi feita a conta 13 × 10, com o lado inclinado no lugar da altura e sem dividir por 2.",
+    "O número 36 é o perímetro, 13 + 13 + 10. A pergunta pede a superfície da placa.",
+    "A altura cai no meio da base e mede 12 dm, porque 13² - 5² = 144. Então a área é 10 × 12 ÷ 2."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A fórmula pede a altura, e o enunciado não a deu. Divida a base ao meio e procure um triângulo retângulo.",
+   "macete": "Altura é sempre perpendicular à base. Lado inclinado não é altura."
+  },
+  {
+   "id": "q05",
+   "enunciado": "A roda de uma bicicleta de patrulha tem 30 cm de raio. Usando π = 3,14, o número de voltas que ela dá para percorrer 942 m é:",
+   "alternativas": [
+    "1.000",
+    "250",
+    "500",
+    "5",
+    "50"
+   ],
+   "correta": "C",
+   "base": "Comprimento da circunferência",
+   "trecho": "2 × 3,14 × 0,30 = 1,884 m; 942 ÷ 1,884 = 500",
+   "explicacao": "A cada volta, a roda anda o comprimento da circunferência. O cuidado é duplo: usar o raio com o fator 2 e deixar raio e distância na mesma unidade.",
+   "comentarios": [
+    "Cada volta foi calculada como 3,14 × 0,30, sem o fator 2. O comprimento da circunferência é 2 × π × raio.",
+    "Os 30 cm foram tratados como metade do raio, e a volta saiu com o dobro do tamanho. O enunciado já deu o raio.",
+    "Cada volta anda 2 × 3,14 × 0,30 = 1,884 m. Dividindo 942 m por 1,884 m, são 500 voltas.",
+    "Os 942 m foram divididos por 188,4 cm sem igualar as unidades. É preciso passar tudo para metros.",
+    "Houve erro de casa decimal na passagem de 30 cm para metros. O raio vale 0,30 m, e não 3 m."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Descubra quanto a roda anda em uma volta e confira se as duas medidas estão na mesma unidade.",
+   "macete": "Uma volta da roda anda 2 × π × raio, ou π × diâmetro."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um canteiro circular de 6 m de raio é cercado por uma calçada de 2 m de largura em toda a volta. Usando π = 3,14, a área da calçada é de:",
+   "alternativas": [
+    "12,56 m²",
+    "200,96 m²",
+    "113,04 m²",
+    "87,92 m²",
+    "40,82 m²"
+   ],
+   "correta": "D",
+   "base": "Área da coroa circular",
+   "trecho": "3,14 × 8² - 3,14 × 6² = 200,96 - 113,04 = 87,92",
+   "explicacao": "A calçada é uma coroa: círculo de fora menos círculo de dentro. O raio aumenta a largura inteira da calçada, e a subtração é das áreas, não dos raios.",
+   "comentarios": [
+    "A largura da calçada foi usada como raio, 3,14 × 2². A calçada é um anel, e não um círculo de raio 2 m.",
+    "Essa é a área do círculo maior, com raio 8 m. Ela ainda inclui o canteiro, que precisa ser descontado.",
+    "Essa é a área do canteiro, com raio 6 m. A pergunta é sobre a calçada em volta dele.",
+    "O círculo de fora tem raio 8 m e o canteiro tem raio 6 m. Fica 3,14 × (64 - 36) = 87,92.",
+    "O raio de fora foi tomado como 7 m. A calçada tem 2 m de cada lado, então o raio passa de 6 m para 8 m."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "A calçada é o que sobra entre dois círculos. Defina com cuidado o raio do círculo de fora.",
+   "macete": "Coroa circular: π × (raio maior² - raio menor²). Subtraia os quadrados, não os raios."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma cisterna cilíndrica tem 4 m de diâmetro e 2,5 m de altura. Usando π = 3,14, a capacidade da cisterna é de:",
+   "alternativas": [
+    "125.600 L",
+    "31.400 L",
+    "3.140 L",
+    "15.700 L",
+    "62.800 L"
+   ],
+   "correta": "B",
+   "base": "Volume do cilindro",
+   "trecho": "3,14 × 2² × 2,5 = 31,4 m³ = 31.400 L",
+   "explicacao": "Volume do cilindro é área da base vezes altura. O enunciado deu o diâmetro, e a fórmula pede o raio. No fim, falta passar de metro cúbico para litro.",
+   "comentarios": [
+    "O diâmetro de 4 m foi usado como raio. Com isso, o volume saiu quatro vezes maior.",
+    "O raio é 2 m. O volume é 3,14 × 4 × 2,5 = 31,4 m³, e cada metro cúbico tem 1.000 litros.",
+    "O volume de 31,4 m³ foi multiplicado por 100. Cada metro cúbico corresponde a 1.000 litros.",
+    "O raio entrou sem ser elevado ao quadrado, 3,14 × 2 × 2,5. A área da base é π × raio².",
+    "A área da base foi contada duas vezes. O volume usa uma base só, multiplicada pela altura."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    null,
+    null
+   ],
+   "dica": "Antes da fórmula, veja qual medida do círculo o enunciado deu. Depois, confira a unidade da resposta.",
+   "macete": "Cilindro: π × raio² × altura. Deu diâmetro, corte pela metade antes de tudo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma caixa-d'água em forma de cubo comporta 1.000 L. Outra caixa, também cúbica, tem a aresta com o dobro do comprimento. A segunda caixa comporta:",
+   "alternativas": [
+    "8.000 L",
+    "2.000 L",
+    "4.000 L",
+    "6.000 L",
+    "16.000 L"
+   ],
+   "correta": "A",
+   "base": "Volume do cubo",
+   "trecho": "aresta 1 m: 1 m³ = 1.000 L; aresta 2 m: 2 × 2 × 2 = 8 m³ = 8.000 L",
+   "explicacao": "A caixa de 1.000 L tem aresta de 1 m. Com aresta de 2 m, o volume é 8 m³. Quando a medida dobra, a área fica 4 vezes maior e o volume, 8 vezes.",
+   "comentarios": [
+    "O dobro vale para as três dimensões, então o volume fica 2 × 2 × 2 = 8 vezes maior.",
+    "O dobro foi aplicado uma vez só. No cubo, comprimento, largura e altura dobram juntos.",
+    "O fator 4 é o do aumento da área de uma face, 2 × 2. Falta a terceira dimensão, a altura.",
+    "O fator 2 foi multiplicado por 3 dimensões. O certo é multiplicar 2 por ele mesmo três vezes.",
+    "Foi usado o fator 2 quatro vezes. O cubo tem três dimensões, então o fator entra três vezes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Descubra a aresta da primeira caixa e só então faça a conta da segunda. Não aplique o dobro direto na capacidade.",
+   "macete": "Medida dobrou: comprimento × 2, área × 4, volume × 8."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Duas ruas paralelas são cortadas por uma avenida reta. Dois ângulos situados entre as ruas, do mesmo lado da avenida e um em cada cruzamento, medem 3x + 10° e 2x + 20°. O maior desses ângulos mede:",
+   "alternativas": [
+    "30°",
+    "80°",
+    "100°",
+    "40°",
+    "150°"
+   ],
+   "correta": "C",
+   "base": "Ângulos entre paralelas cortadas por transversal",
+   "trecho": "(3x + 10) + (2x + 20) = 180; x = 30; 3 × 30 + 10 = 100",
+   "explicacao": "Ângulos internos do mesmo lado da transversal são suplementares: somam 180°. Eles só são iguais quando estão em lados alternados ou em posições correspondentes.",
+   "comentarios": [
+    "Esse é o valor de x. A pergunta pede o ângulo, e ainda falta substituir x na expressão.",
+    "Esse é o menor dos dois ângulos, 2 × 30° + 20°. O enunciado pede o maior.",
+    "Os dois ângulos somam 180°, então 5x + 30° = 180° e x = 30°. O maior é 3 × 30° + 10° = 100°.",
+    "As duas expressões foram igualadas, como se os ângulos fossem iguais. Entre paralelas e do mesmo lado, eles somam 180°.",
+    "Esse é o valor de 5x, um passo no meio da conta. O maior ângulo é 3x + 10°."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Faça o desenho com a avenida inclinada e marque os dois ângulos. Veja se eles são iguais ou se um completa o outro.",
+   "macete": "Entre paralelas: do mesmo lado, somam 180°; em lados alternados, são iguais."
+  },
+  {
+   "id": "q10",
+   "enunciado": "A placa de parada obrigatória tem a forma de um octógono regular. Cada ângulo interno desse polígono mede:",
+   "alternativas": [
+    "45°",
+    "108°",
+    "120°",
+    "144°",
+    "135°"
+   ],
+   "correta": "E",
+   "base": "Ângulos de polígono regular",
+   "trecho": "(8 - 2) × 180 ÷ 8 = 1.080 ÷ 8 = 135",
+   "explicacao": "A soma dos ângulos internos de um polígono de n lados é (n - 2) × 180°. Outro caminho é achar o externo, 360° dividido pelo número de lados, e tirar de 180°.",
+   "comentarios": [
+    "Esse é o ângulo externo do octógono, 360° ÷ 8. O interno é o que falta para 180°.",
+    "Essa é a medida no pentágono regular, 540° ÷ 5. A placa em questão tem oito lados.",
+    "Essa é a medida no hexágono regular, 720° ÷ 6. O octógono tem dois lados a mais.",
+    "Essa é a medida no decágono regular, 1.440° ÷ 10. O octógono tem oito lados, e não dez.",
+    "A soma dos ângulos internos é (8 - 2) × 180° = 1.080°. Dividida pelos 8 ângulos, dá 135° em cada um."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Conte os lados e lembre que o polígono pode ser dividido em triângulos a partir de um vértice.",
+   "macete": "Soma dos internos: (n - 2) × 180°. Externo do regular: 360° ÷ n. Interno mais externo: 180°."
+  }
+ ]
+}

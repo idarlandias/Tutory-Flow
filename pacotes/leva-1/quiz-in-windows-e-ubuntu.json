@@ -1,0 +1,501 @@
+{
+ "chave": "quiz-in-windows-e-ubuntu",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Windows 11 e Ubuntu Linux",
+ "assunto": "Sistemas operacionais: Windows 11 e Ubuntu Linux",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Microsoft, atalhos de teclado no Windows",
+  "url": "https://support.microsoft.com/pt-br/windows/atalhos-do-teclado-no-windows-dcc61a57-8ff0-cffe-9796-cb9706c75eec",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Windows 11",
+   "pontos": [
+    {
+     "texto": "Windows+Shift+S captura um trecho da tela. Alt+PrtScn copia a janela ativa. Windows+PrtScn salva a tela inteira em arquivo.",
+     "base": "Microsoft, atalhos"
+    },
+    {
+     "texto": "Windows+P define a projeção. Duplicar repete a imagem e Estender soma as telas.",
+     "base": "Microsoft, monitor externo"
+    },
+    {
+     "texto": "Suspender serve para pausa curta. Hibernar gasta menos energia e serve para período longo.",
+     "base": "Microsoft, energia"
+    },
+    {
+     "texto": "Para um programa não abrir sozinho, desabilite nos aplicativos de inicialização. Finalizar a tarefa só vale naquele momento.",
+     "base": "Microsoft, inicialização"
+    }
+   ]
+  },
+  {
+   "titulo": "Terminal do Ubuntu",
+   "pontos": [
+    {
+     "texto": "ls lista, cd muda de pasta, pwd mostra onde você está, cp copia, mv move ou renomeia, rm apaga e mkdir cria pasta.",
+     "base": "Ubuntu, linha de comando"
+    },
+    {
+     "texto": "O rm apaga sem passar pela Lixeira. O rmdir só apaga pasta vazia, e o rm -r apaga a pasta com o conteúdo.",
+     "base": "Ubuntu, linha de comando"
+    },
+    {
+     "texto": "No chmod, os dígitos valem para dono, grupo e outros. Leitura vale 4, escrita 2 e execução 1.",
+     "base": "Ubuntu, manual do chmod"
+    },
+    {
+     "texto": "O /etc guarda configurações, o /home as pastas pessoais, o /var os logs e o /tmp os temporários.",
+     "base": "Ubuntu, árvore de diretórios"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinhas",
+   "pontos": [
+    {
+     "texto": "Windows+D mostra a área de trabalho. Windows+Ctrl+D cria uma área de trabalho virtual.",
+     "base": "Microsoft, atalhos"
+    },
+    {
+     "texto": "ls -l mostra detalhes, mas não os ocultos. Quem mostra os ocultos é o -a.",
+     "base": "Ubuntu, linha de comando"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual atalho captura só uma região da tela?",
+   "verso": "Windows+Shift+S.",
+   "base": "Microsoft"
+  },
+  {
+   "id": "c02",
+   "frente": "Duplicar ou Estender: qual permite janelas diferentes em cada tela?",
+   "verso": "Estender.",
+   "base": "Windows+P"
+  },
+  {
+   "id": "c03",
+   "frente": "Suspender ou hibernar: qual gasta menos energia?",
+   "verso": "Hibernar.",
+   "base": "Microsoft"
+  },
+  {
+   "id": "c04",
+   "frente": "O que fazem ls -a e ls -l?",
+   "verso": "O -a inclui os ocultos. O -l mostra os detalhes.",
+   "base": "Terminal"
+  },
+  {
+   "id": "c05",
+   "frente": "Como renomear um arquivo no terminal?",
+   "verso": "Com mv, seguido do nome antigo e do nome novo.",
+   "base": "Terminal"
+  },
+  {
+   "id": "c06",
+   "frente": "O que significa chmod 640?",
+   "verso": "Dono lê e altera, grupo só lê e outros ficam sem acesso.",
+   "base": "chmod"
+  },
+  {
+   "id": "c07",
+   "frente": "O que faz cd ..?",
+   "verso": "Sobe para a pasta que contém a pasta atual.",
+   "base": "Terminal"
+  },
+  {
+   "id": "c08",
+   "frente": "Para que serve o /etc?",
+   "verso": "Para guardar os arquivos de configuração do sistema.",
+   "base": "Diretórios"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma servidora precisa copiar só um trecho da tela do Windows 11 para colar em um relatório. O atalho que permite selecionar a região e a envia para a área de transferência é:",
+   "alternativas": [
+    "Windows+PrtScn",
+    "Alt+PrtScn",
+    "Windows+S",
+    "Windows+Shift+S",
+    "Windows+P"
+   ],
+   "correta": "D",
+   "base": "Atalhos do Windows 11",
+   "trecho": "Selecione uma região da tela para fazer uma captura de tela para a área de transferência",
+   "explicacao": "O enunciado traz duas pistas: escolher a região e copiar para colar. As opções com PrtScn capturam a tela inteira ou a janela ativa. Só Windows+Shift+S deixa recortar o pedaço desejado.",
+   "comentarios": [
+    "Esse captura a tela inteira e salva a imagem em arquivo, na pasta Capturas de tela. Não seleciona um trecho.",
+    "Esse copia a janela ativa inteira. O pedido era escolher só uma parte da tela.",
+    "Sem o Shift, o atalho abre a pesquisa do Windows. Não faz captura de tela.",
+    "Ele abre a captura, deixa escolher a região e guarda a imagem na área de transferência, pronta para colar.",
+    "Esse abre as opções de projeção, para usar monitor ou projetor. Não captura imagem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Separe três pedidos parecidos: tela inteira, janela ativa e apenas uma região.",
+   "macete": "Shift+S recorta um pedaço. Alt+PrtScn copia a janela ativa. Windows+PrtScn salva a tela inteira."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em uma palestra, um agente ligou o notebook com Windows 11 ao projetor e pressionou Windows+P. Ele quer a apresentação no projetor e as anotações só no notebook, com janelas diferentes em cada tela. A opção adequada é:",
+   "alternativas": [
+    "Estender",
+    "Duplicar",
+    "Somente a tela do computador",
+    "Somente monitor secundário",
+    "Transmitir"
+   ],
+   "correta": "A",
+   "base": "Projeção no Windows (Windows+P)",
+   "trecho": "Veja tudo espalhado por todas as telas",
+   "explicacao": "Windows+P define como duas telas trabalham juntas. Duplicar repete a imagem e Estender soma as telas, como se fossem uma mesa maior. A banca troca justamente essas duas.",
+   "comentarios": [
+    "A área de trabalho se espalha pelas duas telas, e cada janela pode ficar em uma delas.",
+    "Duplicar mostra a mesma imagem nas duas telas. O público veria também as anotações.",
+    "Com essa opção o projetor não mostra nada. A apresentação ficaria apenas no notebook.",
+    "Nesse modo a tela do notebook fica em branco, e o agente perderia as anotações.",
+    "Transmitir, com Windows+K, conecta a uma tela sem fio. Não define como o conteúdo se divide entre as telas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O ponto é saber se as duas telas mostram a mesma coisa ou coisas diferentes.",
+   "macete": "Duplicar: igual nas duas. Estender: uma continua a outra."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um computador com Windows 11 demora a ficar pronto porque vários programas abrem sozinhos quando o usuário entra. Para impedir a abertura automática de um deles, sem desinstalar, ele deve:",
+   "alternativas": [
+    "finalizar a tarefa do programa na lista de processos, no Gerenciador de Tarefas",
+    "desafixar o programa da barra de tarefas, com o botão direito do mouse",
+    "desabilitar o programa nos aplicativos de inicialização, no Gerenciador de Tarefas",
+    "excluir o ícone do programa na área de trabalho e esvaziar a Lixeira",
+    "mudar a conta do usuário de administrador para padrão, em Configurações"
+   ],
+   "correta": "C",
+   "base": "Aplicativos de inicialização",
+   "trecho": "Selecione Desabilitar para impedir que o aplicativo seja iniciado automaticamente",
+   "explicacao": "O Gerenciador de Tarefas tem uma área própria para os aplicativos de inicialização. O mesmo ajuste existe em Configurações, Aplicativos, Inicialização. Finalizar a tarefa é a isca, porque resolve só na hora.",
+   "comentarios": [
+    "Finalizar fecha o programa só naquele momento. Na próxima entrada ele abriria sozinho de novo.",
+    "Desafixar tira só o ícone da barra. O programa continua na lista dos que iniciam com o Windows.",
+    "O item desabilitado deixa de abrir na entrada, mas continua instalado e pode ser usado quando o usuário quiser.",
+    "O ícone é um atalho. Apagá-lo não muda a lista de programas que abrem na entrada.",
+    "O tipo de conta define permissões. Ele não controla quais programas abrem sozinhos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O caso pede um ajuste que valha também nas próximas vezes em que o computador for ligado.",
+   "macete": "Finalizar vale agora. Desabilitar vale para as próximas entradas."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No Explorador de Arquivos do Windows 11, o atalho que cria uma nova pasta no local aberto é:",
+   "alternativas": [
+    "Alt+Enter",
+    "Ctrl+Shift+N",
+    "F2",
+    "F5",
+    "Windows+E"
+   ],
+   "correta": "B",
+   "base": "Atalhos do Explorador de Arquivos",
+   "trecho": "Crie uma nova pasta",
+   "explicacao": "O N lembra nova. As outras teclas também funcionam no Explorador, mas para renomear, atualizar, ver propriedades ou abrir a janela. Em navegadores como o Chrome, a mesma combinação abre a janela anônima.",
+   "comentarios": [
+    "Esse mostra as propriedades do item selecionado, como tamanho e data. Não cria nada.",
+    "Ele cria a pasta na hora, já com o nome pronto para ser digitado.",
+    "F2 muda o nome de um item que já existe. Primeiro a pasta precisa ser criada.",
+    "F5 atualiza a janela, para mostrar mudanças recentes. Não cria pasta nem arquivo.",
+    "Esse abre o Explorador de Arquivos. Ele leva até a janela, mas não cria a pasta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe as ações: criar, renomear, atualizar, ver propriedades e abrir a janela.",
+   "macete": "No Explorador: Ctrl+Shift+N cria pasta e F2 renomeia."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um notebook com Windows 11 ficará uma semana sem uso e longe da tomada. O usuário quer voltar depois com os programas e documentos como estavam, gastando o mínimo de bateria. A opção mais indicada é:",
+   "alternativas": [
+    "Suspender",
+    "Desligar",
+    "Bloquear",
+    "Sair",
+    "Hibernar"
+   ],
+   "correta": "E",
+   "base": "Suspender e hibernar",
+   "trecho": "A hibernação usa menos energia do que o modo de suspensão",
+   "explicacao": "As duas opções guardam o trabalho aberto. A suspensão volta mais depressa e serve para pausas curtas. A hibernação poupa mais bateria e serve para períodos longos. O tempo parado é a pista do enunciado.",
+   "comentarios": [
+    "A suspensão volta mais rápido, mas continua gastando um pouco de energia. É melhor para pausas curtas.",
+    "Desligar encerra os programas. Na volta, seria preciso abrir tudo de novo.",
+    "Bloquear só pede a senha para voltar. O notebook continua ligado e gastando bateria.",
+    "Sair encerra a sessão do usuário e fecha os programas. O notebook continua ligado.",
+    "A hibernação gasta menos energia que a suspensão e, ao ligar, devolve o trabalho ao ponto em que parou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Observe duas pistas: o tempo sem uso e o estado dos programas na volta.",
+   "macete": "Pausa curta: suspender. Período longo: hibernar."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No Windows 11, o atalho que cria uma nova área de trabalho virtual, separada da que está em uso, é:",
+   "alternativas": [
+    "Windows+Ctrl+D",
+    "Windows+D",
+    "Windows+Tab",
+    "Windows+M",
+    "Windows+Ctrl+F4"
+   ],
+   "correta": "A",
+   "base": "Áreas de trabalho virtuais",
+   "trecho": "Criar outro ambiente de trabalho",
+   "explicacao": "Áreas de trabalho virtuais separam assuntos sem fechar programas, como uma para o serviço e outra para o estudo. O D sozinho com a tecla Windows mostra a área de trabalho. Com o Ctrl, cria outra.",
+   "comentarios": [
+    "Ele cria outra área de trabalho e passa para ela. Os programas da primeira continuam abertos.",
+    "Sem o Ctrl, o atalho apenas mostra ou oculta a área de trabalho que já está em uso.",
+    "Esse abre a Visão de Tarefas, que mostra janelas e áreas de trabalho. O atalho em si não cria outra.",
+    "Esse minimiza todas as janelas. Elas continuam na mesma área de trabalho.",
+    "Esse faz o oposto: fecha a área de trabalho virtual que está em uso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare os atalhos que diferem por uma única tecla.",
+   "macete": "Windows+D mostra. Windows+Ctrl+D cria. Windows+Ctrl+F4 fecha."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No terminal do Ubuntu, o comando que lista o conteúdo da pasta atual, incluindo os arquivos ocultos, é:",
+   "alternativas": [
+    "ls",
+    "ls -l",
+    "pwd",
+    "ls -a",
+    "cat ."
+   ],
+   "correta": "D",
+   "base": "Comando ls",
+   "explicacao": "No Linux, arquivo oculto é o que tem nome iniciado por ponto. O ls comum o ignora, e a opção -a o inclui. As opções podem ser somadas: ls -la mostra detalhes e ocultos.",
+   "comentarios": [
+    "Sem opção, o ls lista a pasta, mas deixa de fora os nomes iniciados por ponto.",
+    "A opção -l mostra detalhes, como permissões, dono e tamanho. Ela não inclui os ocultos.",
+    "O pwd mostra o caminho da pasta em que o terminal está. Ele não lista o conteúdo.",
+    "A opção -a faz o ls mostrar tudo, inclusive os nomes que começam com ponto.",
+    "O cat exibe o conteúdo de um arquivo de texto. Aplicado a uma pasta, ele dá erro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "No Linux, arquivo oculto tem nome iniciado por ponto. Lembre o que cada comando ou opção mostra.",
+   "macete": "ls -a: a de all, tudo. ls -l: l de long, detalhes."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Na pasta atual existe apenas o arquivo oficio.txt. No terminal do Ubuntu, um usuário digitou mv oficio.txt oficio_final.txt. O resultado é que:",
+   "alternativas": [
+    "foi criada uma cópia chamada oficio_final.txt",
+    "o arquivo foi para a Lixeira como oficio_final.txt",
+    "o arquivo passou a se chamar oficio_final.txt",
+    "foi criada uma pasta chamada oficio_final.txt",
+    "nada mudou, porque renomear exige o comando rename"
+   ],
+   "correta": "C",
+   "base": "Comando mv",
+   "explicacao": "No terminal, mv serve para mover e para renomear. Se o destino for outra pasta, o arquivo muda de lugar. Se for um nome novo, ele muda de nome. O par que confunde é cp, que copia.",
+   "comentarios": [
+    "Criar cópia é função do cp, que mantém o original. Com o mv, o nome antigo deixa de existir.",
+    "O mv não usa a Lixeira. Quem apaga no terminal é o rm, e ele também não passa por ela.",
+    "O mv move, e mover para outro nome na mesma pasta é renomear. Resta um só arquivo.",
+    "Pasta se cria com mkdir. O mv trabalha com itens que já existem.",
+    "O próprio mv renomeia. Não é preciso outro comando para trocar o nome de um arquivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Pense no que significa mover um arquivo de um nome para outro.",
+   "macete": "mv move e renomeia. cp copia. rm remove. mkdir cria pasta."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No Ubuntu, o dono do arquivo escala.txt executou chmod 640 escala.txt. Com isso, um usuário comum que não é o dono nem pertence ao grupo do arquivo:",
+   "alternativas": [
+    "pode ler o arquivo, mas não alterar",
+    "não pode ler nem alterar o arquivo",
+    "pode ler e alterar o arquivo",
+    "pode executar, mas não ler o arquivo",
+    "pode alterar, mas não ler o arquivo"
+   ],
+   "correta": "B",
+   "base": "Permissões com chmod",
+   "explicacao": "São três dígitos, nesta ordem: dono, grupo e outros. Cada um soma leitura (4), escrita (2) e execução (1). Em 640, o dono lê e altera, o grupo só lê e os outros ficam sem acesso.",
+   "comentarios": [
+    "Só leitura é o valor 4, que aqui coube ao grupo. Os outros usuários receberam zero.",
+    "O último dígito vale para os outros usuários, e zero quer dizer nenhuma permissão.",
+    "Ler e alterar é a soma 6, dada ao dono pelo primeiro dígito. Não vale para os outros.",
+    "Só execução seria o valor 1 no último dígito. No comando, esse dígito é zero.",
+    "Só escrita seria o valor 2 no último dígito. Os outros usuários ficaram sem nenhuma permissão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Descubra qual dos três dígitos vale para quem está fora do grupo.",
+   "macete": "Dono, grupo, outros. Leitura 4, escrita 2, execução 1."
+  },
+  {
+   "id": "q10",
+   "enunciado": "No terminal do Ubuntu, a pasta antigos contém vários arquivos. O comando que remove a pasta com tudo o que há dentro dela é:",
+   "alternativas": [
+    "rmdir antigos",
+    "rm antigos",
+    "mv antigos",
+    "ls -r antigos",
+    "rm -r antigos"
+   ],
+   "correta": "E",
+   "base": "Comandos rm e rmdir",
+   "explicacao": "O rmdir é a escolha segura para pastas vazias. O rm -r apaga pasta com conteúdo e não passa pela Lixeira, então não há como desfazer. Confira o nome antes de confirmar.",
+   "comentarios": [
+    "O rmdir só apaga pasta vazia. Como há arquivos dentro, ele responde com erro.",
+    "Sem a opção -r, o rm se recusa a apagar pastas e avisa que o item é um diretório.",
+    "O mv precisa de origem e destino, e serve para mover ou renomear. Sozinho assim, dá erro.",
+    "No ls, a opção -r só inverte a ordem da listagem. Nada é apagado.",
+    "A opção -r torna a remoção recursiva: ela alcança a pasta e todo o seu conteúdo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pasta vazia e pasta com conteúdo não são removidas da mesma forma.",
+   "macete": "rmdir: só pasta vazia. rm -r: pasta com tudo dentro, sem Lixeira."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O terminal do Ubuntu está na pasta /home/ana/documentos/escalas. Depois do comando cd .., a pasta atual será:",
+   "alternativas": [
+    "/home/ana",
+    "/home",
+    "/home/ana/documentos",
+    "/",
+    "/home/ana/documentos/escalas"
+   ],
+   "correta": "C",
+   "base": "Comando cd",
+   "explicacao": "O cd muda de pasta. Dois pontos seguidos significam a pasta de cima, e um ponto significa a pasta atual. Digitar cd sem nada leva à pasta pessoal do usuário.",
+   "comentarios": [
+    "Para chegar à pasta pessoal bastaria digitar cd sozinho. O cd .. sobe apenas um nível.",
+    "Seria preciso subir três níveis para chegar aqui. O comando sobe só um.",
+    "Os dois pontos seguidos indicam a pasta de nível acima, que contém a pasta atual.",
+    "A barra sozinha é a raiz do sistema. Para ir direto a ela, o comando é cd /.",
+    "Ficar na mesma pasta é o efeito de cd com um ponto só. Com dois, sobe-se um nível."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Imagine as pastas como andares e veja quantos o comando percorre.",
+   "macete": "cd .. sobe um nível. cd sozinho volta para a pasta pessoal."
+  },
+  {
+   "id": "q12",
+   "enunciado": "No Ubuntu, o diretório que reúne os arquivos de configuração do sistema, válidos para todos os usuários, é o:",
+   "alternativas": [
+    "/home",
+    "/etc",
+    "/var",
+    "/tmp",
+    "/bin"
+   ],
+   "correta": "B",
+   "base": "Diretórios do Linux",
+   "explicacao": "No Linux, tudo parte da raiz, indicada pela barra, e cada diretório tem uma função. O /etc guarda configurações, o /home guarda as pastas dos usuários e o /var guarda dados variáveis.",
+   "comentarios": [
+    "O /home guarda as pastas pessoais dos usuários, com os documentos de cada um.",
+    "Ele guarda as configurações gerais do sistema, que afetam todos os usuários.",
+    "O /var guarda dados que mudam o tempo todo, como registros de eventos, os logs.",
+    "O /tmp guarda arquivos temporários dos programas. Não é lugar de configuração.",
+    "O /bin guarda comandos usados no terminal, como ls e rm. São programas, e não configurações."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre o papel de cada diretório: comandos, configurações, dados variáveis, temporários e pastas pessoais.",
+   "macete": "/etc configura, /home hospeda, /var varia, /tmp é temporário, /bin tem comandos."
+  }
+ ]
+}

@@ -1,0 +1,493 @@
+{
+ "chave": "quiz-ctb-vias-e-velocidades",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Classificação das vias e velocidades (CTB, arts. 60 a 62 e Anexo I)",
+ "assunto": "Normas gerais de circulacao e conduta (art. 26-67)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "CTB, Lei 9.503/1997, arts. 60 a 62 e Anexo I, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Classificação das vias",
+   "pontos": [
+    {
+     "texto": "São quatro vias urbanas (trânsito rápido, arterial, coletora e local) e duas rurais (rodovias e estradas). O critério da lei é a utilização da via.",
+     "base": "CTB, art. 60"
+    },
+    {
+     "texto": "Rodovia é via rural pavimentada. Estrada é via rural não pavimentada. O que muda o nome é o pavimento, não a largura nem o movimento.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Trânsito rápido não tem interseção em nível, nem acesso direto aos lotes, nem travessia de pedestres em nível. A via local tem interseção em nível sem semáforo e serve só ao acesso local ou a áreas restritas.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  },
+  {
+   "titulo": "Máxima quando não há placa",
+   "pontos": [
+    {
+     "texto": "Nas vias urbanas a escada é 80, 60, 40 e 30 km/h, e vale para todo tipo de veículo.",
+     "base": "CTB, art. 61, § 1º, I"
+    },
+    {
+     "texto": "Automóvel, camioneta, caminhonete e motocicleta: 110 km/h em rodovia de pista dupla e 100 km/h em pista simples.",
+     "base": "CTB, art. 61, § 1º, II, a e b"
+    },
+    {
+     "texto": "Os demais veículos, como ônibus e caminhão, ficam em 90 km/h nas duas pistas. Em estrada, 60 km/h para todos.",
+     "base": "CTB, art. 61, § 1º, II"
+    },
+    {
+     "texto": "Havendo placa, vale a placa. O órgão com circunscrição sobre a via pode fixar velocidade maior ou menor que a da lei.",
+     "base": "CTB, art. 61, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Velocidade mínima",
+   "pontos": [
+    {
+     "texto": "A mínima não pode ser inferior à metade da máxima da via. A pegadinha é trocar metade por um terço ou esquecer a ressalva das condições de trânsito e da via.",
+     "base": "CTB, art. 62"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quais são as quatro vias urbanas do CTB?",
+   "verso": "Via de trânsito rápido, via arterial, via coletora e via local.",
+   "base": "CTB, art. 60, I"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o critério que o CTB usa para classificar as vias?",
+   "verso": "A utilização da via.",
+   "base": "CTB, art. 60"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a diferença entre rodovia e estrada?",
+   "verso": "A rodovia é via rural pavimentada. A estrada é via rural não pavimentada.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c04",
+   "frente": "Sem placa, qual é a máxima de um caminhão em rodovia de pista dupla?",
+   "verso": "90 km/h, porque ele está entre os demais veículos.",
+   "base": "CTB, art. 61, § 1º, II, a, 2"
+  },
+  {
+   "id": "c05",
+   "frente": "Quais veículos podem chegar a 110 km/h em rodovia de pista dupla sem placa?",
+   "verso": "Automóveis, camionetas, caminhonetes e motocicletas.",
+   "base": "CTB, art. 61, § 1º, II, a, 1"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual via urbana coleta e distribui o trânsito das vias rápidas e arteriais?",
+   "verso": "A via coletora.",
+   "base": "CTB, Anexo I"
+  },
+  {
+   "id": "c07",
+   "frente": "Numa via com máxima de 90 km/h, qual é a menor mínima possível?",
+   "verso": "45 km/h, que é a metade da máxima.",
+   "base": "CTB, art. 62"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Renata dirige um automóvel por uma via coletora urbana sem nenhuma placa de velocidade. A velocidade máxima permitida para ela é de:",
+   "alternativas": [
+    "80 km/h.",
+    "60 km/h.",
+    "40 km/h.",
+    "30 km/h.",
+    "50 km/h."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 61, § 1º, I, c",
+   "trecho": "quarenta quilômetros por hora, nas vias coletoras",
+   "explicacao": "Sem sinalização, o CTB fixa a máxima pelo tipo de via. Na coletora são 40 km/h. A banca troca esse número pelo da via vizinha na lista, a arterial ou a local.",
+   "comentarios": [
+    "Esse é o limite sem placa da via de trânsito rápido. Na coletora, a lei fixa 40 km/h.",
+    "Esse é o limite sem placa da via arterial, que fica um degrau acima da coletora.",
+    "É o número que a lei traz para a via coletora quando não existe sinalização regulamentadora.",
+    "Esse é o limite sem placa da via local, a mais lenta das vias urbanas.",
+    "A lei não usa 50 km/h em nenhuma via urbana sem placa. Os números são 80, 60, 40 e 30."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Pense nas quatro vias urbanas em ordem, da mais rápida para a mais lenta. A coletora é a terceira da escada.",
+   "macete": "Vias urbanas sem placa: 80, 60, 40 e 30. Rápida, arterial, coletora e local, sempre descendo."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em uma rodovia de pista dupla sem sinalização de velocidade, o condutor de uma caminhonete poderá trafegar a, no máximo:",
+   "alternativas": [
+    "80 km/h.",
+    "90 km/h.",
+    "100 km/h.",
+    "120 km/h.",
+    "110 km/h."
+   ],
+   "correta": "E",
+   "base": "CTB, art. 61, § 1º, II, a, 1",
+   "trecho": "110 km/h (cento e dez quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas",
+   "explicacao": "A caminhonete está no mesmo grupo do automóvel, da camioneta e da motocicleta. Em rodovia de pista dupla sem placa, esse grupo pode ir a 110 km/h. A armadilha é tratar a caminhonete como veículo de carga pesado.",
+   "comentarios": [
+    "Esse limite é da via de trânsito rápido, que é urbana. Na rodovia de pista dupla a lei permite mais.",
+    "Esse é o limite dos demais veículos, como ônibus e caminhão. A caminhonete não está nesse grupo.",
+    "Esse é o limite do mesmo grupo em rodovia de pista simples. Aqui a pista é dupla.",
+    "A lei não prevê 120 km/h para via sem placa. O maior número do art. 61 é 110 km/h.",
+    "A lei cita a caminhonete no grupo que pode chegar a esse limite em rodovia de pista dupla."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Veja primeiro em qual grupo de veículos a lei põe a caminhonete. Depois olhe o tipo de pista.",
+   "macete": "Automóvel, camioneta, caminhonete e moto: 110 na pista dupla e 100 na simples."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um ônibus intermunicipal circula por rodovia de pista simples, em trecho sem placa de velocidade. O limite máximo aplicável ao ônibus é de:",
+   "alternativas": [
+    "80 km/h.",
+    "90 km/h.",
+    "100 km/h.",
+    "110 km/h.",
+    "60 km/h."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 61, § 1º, II, b, 2",
+   "trecho": "90 km/h (noventa quilômetros por hora) para os demais veículos",
+   "explicacao": "O ônibus não aparece na lista de automóveis, camionetas, caminhonetes e motocicletas. Ele entra nos demais veículos, com 90 km/h. Esse número é igual em pista simples e em pista dupla.",
+   "comentarios": [
+    "Esse número é da via de trânsito rápido. Para os demais veículos em rodovia, a lei fixa 90 km/h.",
+    "O ônibus está entre os demais veículos, e para eles a lei fixa esse limite na pista simples.",
+    "Esse limite de pista simples vale para automóvel, camioneta, caminhonete e motocicleta, não para ônibus.",
+    "Esse limite é de pista dupla e só para o grupo do automóvel. O ônibus não está nesse grupo.",
+    "Esse é o limite da estrada, que é via rural não pavimentada. O caso é de rodovia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Procure o ônibus na lista dos veículos que têm limite próprio. Se ele não está lá, em que grupo cai?",
+   "macete": "Ônibus e caminhão em rodovia: 90 km/h, seja a pista simples ou dupla."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Severino conduz um caminhão por uma via rural não pavimentada, sem sinalização de velocidade. Nesse caso, a velocidade máxima é de:",
+   "alternativas": [
+    "60 km/h.",
+    "90 km/h.",
+    "40 km/h.",
+    "80 km/h.",
+    "50 km/h."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 61, § 1º, II, c, e Anexo I",
+   "trecho": "nas estradas: 60 km/h (sessenta quilômetros por hora)",
+   "explicacao": "Via rural não pavimentada é estrada. Na estrada sem placa, a máxima é de 60 km/h para qualquer veículo. Os 90 km/h do caminhão só valem em rodovia, que é pavimentada.",
+   "comentarios": [
+    "Via rural sem pavimento é estrada, e a lei fixa um só limite para ela, qualquer que seja o veículo.",
+    "O caminhão tem esse limite em rodovia. A via do caso não tem pavimento, então é estrada.",
+    "Esse é o limite da via coletora, que é urbana. A via do caso é rural.",
+    "Esse limite é da via de trânsito rápido, também urbana. Não se aplica à estrada.",
+    "A lei não traz esse número para via sem placa. Na estrada, o limite escrito é de 60 km/h."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "O Anexo I dá um nome à via rural sem pavimento. O limite depende desse nome, e não do veículo.",
+   "macete": "Estrada não tem pavimento e anda a 60. Rodovia tem pavimento e anda mais."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em rodovia de pista dupla sem placa de velocidade, Marcelo dirige um automóvel. Considerando a máxima da via para o veículo dele, a velocidade mínima não poderá ser inferior a:",
+   "alternativas": [
+    "40 km/h.",
+    "45 km/h.",
+    "50 km/h.",
+    "55 km/h.",
+    "60 km/h."
+   ],
+   "correta": "D",
+   "base": "CTB, arts. 61, § 1º, II, a, 1, e 62",
+   "trecho": "A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida",
+   "explicacao": "São dois passos. Primeiro a máxima do automóvel em pista dupla sem placa, 110 km/h. Depois a metade, 55 km/h. A banca põe na lista a metade dos outros limites para quem erra o primeiro passo.",
+   "comentarios": [
+    "Seria a metade de 80, limite da via de trânsito rápido. A máxima do caso é 110 km/h.",
+    "Seria a metade de 90, limite dos demais veículos. Marcelo dirige um automóvel.",
+    "Seria a metade de 100, limite do automóvel em pista simples. A rodovia do caso tem pista dupla.",
+    "A máxima do automóvel na pista dupla é 110 km/h, e a metade de 110 é 55.",
+    "Esse valor passa da metade de 110 km/h. O piso que a lei admite é menor que isso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    null
+   ],
+   "dica": "São dois passos: ache a máxima do automóvel nessa pista e só depois aplique a regra da mínima.",
+   "macete": "Mínima é, no menor caso, a metade da máxima. Ache primeiro a máxima certa."
+  },
+  {
+   "id": "q06",
+   "enunciado": "O órgão de trânsito quer sinalizar uma avenida com velocidade mínima de 35 km/h. Para respeitar o limite do art. 62 do CTB, a velocidade máxima dessa avenida poderá ser de, no máximo:",
+   "alternativas": [
+    "60 km/h.",
+    "70 km/h.",
+    "80 km/h.",
+    "90 km/h.",
+    "105 km/h."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 62",
+   "trecho": "A velocidade mínima não poderá ser inferior à metade da velocidade máxima estabelecida",
+   "explicacao": "A mínima não pode ficar abaixo da metade da máxima. Se a mínima é 35, a máxima vai até o dobro, 70 km/h. Com máxima maior que 70, a mínima de 35 seria menor que a metade.",
+   "comentarios": [
+    "A metade de 60 é 30, então a mínima de 35 seria válida, mas ainda há folga para uma máxima maior.",
+    "A metade de 70 é exatamente 35. Acima disso, a mínima ficaria abaixo da metade da máxima.",
+    "A metade de 80 é 40. Uma mínima de 35 ficaria abaixo do piso da lei.",
+    "A metade de 90 é 45, valor maior que os 35 km/h que o órgão pretende sinalizar.",
+    "Esse número vem de tratar a mínima como um terço da máxima. A lei fala em metade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia a regra da mínima de trás para a frente: você tem a mínima e quer saber até onde vai a máxima.",
+   "macete": "A mínima é pelo menos metade da máxima. Então a máxima é, no limite, o dobro da mínima."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Sobre a classificação das vias abertas à circulação, analise as afirmativas.\nI. A via coletora é classificada como via urbana.\nII. As rodovias e as estradas são classificadas como vias rurais.\nIII. A via de trânsito rápido é classificada como via rural.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 60",
+   "trecho": "II - vias rurais: a) rodovias; b) estradas",
+   "explicacao": "As vias rurais são só duas: rodovias e estradas. A via de trânsito rápido abre a lista das vias urbanas, embora lembre uma rodovia. Por isso apenas a terceira afirmativa está errada.",
+   "comentarios": [
+    "A afirmativa II também está de acordo com a lei: rodovias e estradas são as vias rurais.",
+    "A afirmativa I também está de acordo com a lei: a coletora está na lista das vias urbanas.",
+    "As duas repetem o art. 60. A III erra ao pôr a via de trânsito rápido entre as rurais.",
+    "A III contraria a lei, que põe a via de trânsito rápido entre as urbanas. E a II ficou de fora.",
+    "A III não se sustenta, porque a via de trânsito rápido é a primeira da lista das vias urbanas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre quantos tipos de via rural a lei cita. Confira se as três afirmativas respeitam essa lista curta.",
+   "macete": "Rurais são só duas: rodovia e estrada. Todas as outras são urbanas."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O Anexo I do CTB descreve uma via com acessos especiais e trânsito livre, sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível. Trata-se da:",
+   "alternativas": [
+    "via de trânsito rápido.",
+    "via arterial.",
+    "via coletora.",
+    "via local.",
+    "via rural."
+   ],
+   "correta": "A",
+   "base": "CTB, Anexo I",
+   "trecho": "sem interseções em nível, sem acessibilidade direta aos lotes lindeiros e sem travessia de pedestres em nível",
+   "explicacao": "As três ausências juntas (interseção em nível, acesso direto ao lote e travessia em nível) identificam a via de trânsito rápido. A arterial faz o contrário: tem interseção em nível e acesso aos lotes.",
+   "comentarios": [
+    "A definição do Anexo I é essa: trânsito livre e nenhuma interseção ou travessia em nível.",
+    "A arterial tem interseções em nível, geralmente controladas por semáforo, e dá acesso aos lotes.",
+    "A coletora serve para coletar e distribuir o trânsito que entra ou sai das vias rápidas ou arteriais.",
+    "A local tem interseções em nível não semaforizadas e serve só ao acesso local ou a áreas restritas.",
+    "No Anexo I, via rural significa apenas estradas e rodovias, sem essa descrição de acessos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare nas três ausências da descrição. Que via é feita para o carro não parar nem cruzar com ninguém?",
+   "macete": "Três vezes sem: sem interseção em nível, sem acesso ao lote, sem travessia em nível. É a de trânsito rápido."
+  },
+  {
+   "id": "q09",
+   "enunciado": "A via destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido ou arteriais, possibilitando o trânsito dentro das regiões da cidade, é a:",
+   "alternativas": [
+    "via arterial.",
+    "via local.",
+    "via de trânsito rápido.",
+    "via coletora.",
+    "rodovia."
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I",
+   "trecho": "destinada a coletar e distribuir o trânsito que tenha necessidade de entrar ou sair das vias de trânsito rápido",
+   "explicacao": "O próprio nome ajuda: a coletora coleta e distribui. Repare no final: a coletora permite o trânsito dentro das regiões, e a arterial permite o trânsito entre as regiões da cidade.",
+   "comentarios": [
+    "A arterial possibilita o trânsito entre as regiões da cidade. O texto fala em trânsito dentro delas.",
+    "A local serve apenas ao acesso local ou a áreas restritas. Ela não distribui o trânsito das vias rápidas.",
+    "Essa é uma das vias de onde o trânsito entra ou sai. Quem faz a distribuição é outra via.",
+    "Coletar e distribuir o trânsito das vias rápidas ou arteriais é a função que a define no Anexo I.",
+    "Rodovia é via rural pavimentada. A definição do enunciado trata de via dentro da cidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A definição fala em trânsito dentro das regiões da cidade. Compare com a via que liga uma região à outra.",
+   "macete": "Arterial liga entre as regiões. Coletora circula dentro das regiões."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Segundo o Anexo I do CTB, a via local é caracterizada por interseções em nível:",
+   "alternativas": [
+    "semaforizadas, destinada ao trânsito entre as regiões da cidade.",
+    "semaforizadas, destinada apenas ao acesso local ou a áreas restritas.",
+    "não semaforizadas, destinada a coletar e distribuir o trânsito arterial.",
+    "não semaforizadas, destinada apenas à circulação de pedestres e ciclistas.",
+    "não semaforizadas, destinada apenas ao acesso local ou a áreas restritas."
+   ],
+   "correta": "E",
+   "base": "CTB, Anexo I",
+   "trecho": "interseções em nível não semaforizadas, destinada apenas ao acesso local ou a áreas restritas",
+   "explicacao": "Dois dados definem a via local: interseção em nível sem semáforo e uso só para acesso local ou áreas restritas. A troca comum é dar a ela o semáforo da arterial.",
+   "comentarios": [
+    "O semáforo e a ligação entre regiões são marcas da via arterial, não da local.",
+    "A finalidade está certa, mas a definição diz que as interseções não têm semáforo.",
+    "Coletar e distribuir o trânsito é a função da via coletora.",
+    "A lei não limita a via local a pedestres e ciclistas. Ela serve ao acesso local ou a áreas restritas.",
+    "O Anexo I junta os dois dados: interseção sem semáforo e uso restrito ao acesso local."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Dois dados definem essa via: se há ou não semáforo e para que ela serve. Confira os dois.",
+   "macete": "Via local: sem semáforo e só para acesso local ou áreas restritas."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Em um trecho de rodovia, o órgão rodoviário com circunscrição sobre a via pretende fixar, por placa, velocidade diferente da prevista no § 1º do art. 61 do CTB. De acordo com o Código, ele:",
+   "alternativas": [
+    "poderá fixar apenas velocidades inferiores às da lei.",
+    "poderá fixar velocidades superiores ou inferiores às da lei.",
+    "poderá fixar apenas velocidades superiores às da lei.",
+    "dependerá de autorização do Contran para fixar qualquer velocidade.",
+    "não poderá alterar os limites, por estarem fixados em lei federal."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 61, § 2º",
+   "trecho": "poderá regulamentar, por meio de sinalização, velocidades superiores ou inferiores àquelas estabelecidas",
+   "explicacao": "Os números da lei só valem onde não há placa. O órgão com circunscrição sobre a via pode sinalizar velocidade maior ou menor. A banca costuma cortar uma das duas palavras.",
+   "comentarios": [
+    "O texto diz superiores ou inferiores. A palavra apenas corta metade da permissão.",
+    "É o que o § 2º permite, desde que a mudança seja feita por meio de sinalização.",
+    "A lei também permite reduzir. É comum a placa baixar o limite em trecho perigoso.",
+    "O § 2º dá esse poder ao próprio órgão com circunscrição sobre a via, sem pedir autorização do Contran.",
+    "Os limites do § 1º só valem na falta de sinalização. A própria lei autoriza a mudança por placa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "palavra",
+    "orgao",
+    "verbo"
+   ],
+   "dica": "A lei dá números para o lugar onde falta placa. Pense no que acontece quando o órgão da via põe a placa.",
+   "macete": "Com placa, vale a placa: o órgão da via pode fixar para mais ou para menos."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Uma estrada foi pavimentada e passou a ter pista simples de duplo sentido, ainda sem placas de velocidade. Para uma camioneta, a máxima no local passou:",
+   "alternativas": [
+    "de 80 km/h para 100 km/h.",
+    "de 60 km/h para 110 km/h.",
+    "de 60 km/h para 80 km/h.",
+    "de 60 km/h para 90 km/h.",
+    "de 60 km/h para 100 km/h."
+   ],
+   "correta": "E",
+   "base": "CTB, art. 61, § 1º, II, b, 1, e c, e Anexo I",
+   "trecho": "100 km/h (cem quilômetros por hora) para automóveis, camionetas, caminhonetes e motocicletas",
+   "explicacao": "Com o pavimento, a via rural deixou de ser estrada e virou rodovia. Na estrada a máxima era 60 km/h. Na rodovia de pista simples, a camioneta pode ir a 100 km/h.",
+   "comentarios": [
+    "O valor final está certo, mas a estrada tem limite de 60 km/h, não de 80 km/h.",
+    "O valor inicial está certo, mas 110 km/h só vale em rodovia de pista dupla.",
+    "Rodovia não tem limite de 80 km/h na lei. Esse número é da via de trânsito rápido, que é urbana.",
+    "Os 90 km/h são dos demais veículos. A camioneta está no grupo do automóvel.",
+    "A estrada tem limite de 60 km/h, e a rodovia de pista simples dá 100 km/h à camioneta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "O pavimento muda o nome da via rural. Compare o limite de antes com o de depois para esse grupo de veículos.",
+   "macete": "Pavimentou, virou rodovia: a camioneta sai de 60 para 100 na pista simples e 110 na dupla."
+  }
+ ]
+}

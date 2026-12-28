@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-res-911-veiculo-novo",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Veículo novo antes do registro (Res. Contran 911/2022)",
+ "assunto": "Res. CONTRAN 911/2022 - Veiculos novos antes do registro",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 911/2022, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9112022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Prazo para rodar sem registro",
+   "pontos": [
+    {
+     "texto": "15 dias consecutivos. Nos Estados da Região Norte, 30 dias consecutivos.",
+     "base": "Res. 911, art. 4º, § 1º"
+    },
+    {
+     "texto": "Conta da data de saída. Sem ela, da data de emissão do documento fiscal.",
+     "base": "Res. 911, art. 4º, §§ 2º e 7º"
+    },
+    {
+     "texto": "Na compra direta por meio eletrônico, conta da efetiva entrega.",
+     "base": "Res. 911, art. 4º, § 3º"
+    }
+   ]
+  },
+  {
+   "titulo": "Transporte e trajeto",
+   "pontos": [
+    {
+     "texto": "Transporte remunerado só em veículo acabado e com a ATV, emitida pelo órgão do Estado de origem.",
+     "base": "Res. 911, art. 6º"
+    },
+    {
+     "texto": "Veículo consignado leva só carga própria e empregados.",
+     "base": "Res. 911, art. 4º, § 6º"
+    },
+    {
+     "texto": "Veículo inacabado só circula de dia.",
+     "base": "Res. 911, art. 2º, § 1º"
+    }
+   ]
+  },
+  {
+   "titulo": "Enquadramento",
+   "pontos": [
+    {
+     "texto": "Inacabado ou remonta à noite: art. 187, I, do CTB.",
+     "base": "Res. 911, art. 11, II"
+    },
+    {
+     "texto": "Prazo vencido, sem documento fiscal emitido, finalidade ou itinerário errado: art. 230, V.",
+     "base": "Res. 911, art. 11, III"
+    },
+    {
+     "texto": "Documento de porte obrigatório que não está com o condutor: art. 232.",
+     "base": "Res. 911, art. 11, VI"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual o prazo do veículo novo na Região Norte?",
+   "verso": "30 dias consecutivos.",
+   "base": "Res. 911, art. 4º, § 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quanto tempo vale a ATV?",
+   "verso": "15 dias consecutivos da emissão, prorrogáveis por igual período por força maior.",
+   "base": "Res. 911, art. 6º, I"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é veículo acabado?",
+   "verso": "O que sai de fábrica pronto para registro e licenciamento.",
+   "base": "Res. 911, art. 3º, II"
+  },
+  {
+   "id": "c04",
+   "frente": "Veículo inacabado pode rodar à noite?",
+   "verso": "Não. Só no período diurno.",
+   "base": "Res. 911, art. 2º, § 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "Prazo vencido sem registro cai em qual artigo do CTB?",
+   "verso": "Art. 230, V.",
+   "base": "Res. 911, art. 11, III"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual a antecedência do aviso para exportação rodando?",
+   "verso": "No mínimo cinco dias úteis.",
+   "base": "Res. 911, art. 9º, § 1º"
+  },
+  {
+   "id": "c07",
+   "frente": "Quais as medidas máximas do conjunto na remonta?",
+   "verso": "2,60 m de largura, 4,40 m de altura e 14,00 m de comprimento.",
+   "base": "Res. 911, art. 8º, § 1º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um automóvel novo sairá da concessionária e será registrado em um Município do Amazonas. O DANFe traz a data de saída. Segundo a Resolução 911/2022, ele poderá transitar antes do registro por:",
+   "alternativas": [
+    "10 dias consecutivos",
+    "15 dias consecutivos",
+    "30 dias consecutivos",
+    "30 dias úteis",
+    "45 dias consecutivos"
+   ],
+   "correta": "C",
+   "base": "Res. 911, art. 4º, § 1º",
+   "trecho": "ou no caso dos Estados da Região Norte do País, por 30 (trinta) dias consecutivos",
+   "explicacao": "Regra geral, 15 dias; Região Norte, 30. Os dois prazos correm em dias consecutivos, e a banca gosta de trocar por dias úteis.",
+   "comentarios": [
+    "Dez não é prazo do art. 4º. O número dez aparece na Resolução como raio em quilômetros, em outra regra.",
+    "Quinze dias é a regra geral. O caso é da Região Norte, que tem prazo próprio.",
+    "O art. 4º, § 1º, dá trinta dias consecutivos quando se trata dos Estados da Região Norte.",
+    "O número está certo, mas a contagem é em dias consecutivos, e não em dias úteis.",
+    "A norma não soma os prazos de quinze e de trinta. No Norte são trinta dias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Repare no Estado de destino: a norma dá tratamento próprio a uma região do país.",
+   "macete": "Regra geral, 15 dias. Região Norte, 30. Sempre consecutivos."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Carla comprou um carro novo diretamente do fabricante, pela internet. Pela Resolução 911/2022, o prazo para transitar antes do registro começa a contar:",
+   "alternativas": [
+    "do dia em que ela fez o pedido no site",
+    "do dia em que ela pagou o veículo",
+    "da data em que a nota fiscal foi emitida",
+    "da data em que o carro saiu da fábrica",
+    "da data de efetiva entrega a ela"
+   ],
+   "correta": "E",
+   "base": "Res. 911, art. 4º, § 3º",
+   "trecho": "a partir da data de efetiva entrega do veículo ao proprietário",
+   "explicacao": "Compra comum conta da saída; compra direta por meio eletrônico conta da entrega. A data da entrega fica registrada no documento fiscal.",
+   "comentarios": [
+    "O pedido não inicia o prazo. O carro pode levar semanas para chegar depois dele.",
+    "O pagamento não é o marco da norma. Vale o dia em que o carro chega à compradora.",
+    "A emissão só é usada quando falta a data de saída na compra comum. Aqui a regra é outra.",
+    "A data de saída é a regra geral. Na compra direta por meio eletrônico conta-se da entrega.",
+    "O art. 4º, § 3º, conta o prazo da efetiva entrega do veículo ao proprietário."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense em quando a compradora passa a poder usar o carro numa compra feita a distância.",
+   "macete": "Compra comum conta da saída. Compra direta pela internet conta da entrega."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O documento fiscal de um veículo novo, comprado em loja física, não traz a data de saída. Para contar o prazo de trânsito antes do registro, a Resolução 911/2022 manda considerar:",
+   "alternativas": [
+    "a data de emissão do documento",
+    "a data da primeira abordagem",
+    "a data declarada pelo condutor",
+    "a data de fabricação do veículo",
+    "a data do seguro do veículo"
+   ],
+   "correta": "A",
+   "base": "Res. 911, art. 4º, § 7º",
+   "trecho": "Na ausência de data de saída constante do documento fiscal, será considerada sua data de emissão",
+   "explicacao": "A falta da data não deixa o prazo aberto. O documento sempre tem emissão, e é dela que se conta.",
+   "comentarios": [
+    "O art. 4º, § 7º, resolve a falta: sem data de saída, vale a data de emissão.",
+    "A abordagem não inicia prazo. Se fosse assim, quem nunca é parado teria prazo sem fim.",
+    "A declaração do condutor não serve. A norma escolheu um dado do próprio documento.",
+    "A fabricação pode ser bem anterior à venda. A norma usa a emissão do documento fiscal.",
+    "O seguro não é documento exigido para esse trânsito e não aparece na regra do prazo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A norma resolve a falta com outro dado que todo documento fiscal traz.",
+   "macete": "Sem data de saída, conta da emissão do documento fiscal."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Às 20 horas, um chassi de caminhão novo e inacabado seguia da montadora para a encarroçadora, dentro do prazo e com o DANFe. De acordo com a Resolução 911/2022, a infração é a do:",
+   "alternativas": [
+    "art. 230, V, do CTB, por falta de registro",
+    "art. 187, I, do CTB, pelo trânsito noturno",
+    "art. 232 do CTB, por falta de documento",
+    "art. 169 do CTB, por falta de atenção",
+    "art. 230, IX, do CTB, por equipamento"
+   ],
+   "correta": "B",
+   "base": "Res. 911, arts. 2º, § 1º, e 11, II",
+   "trecho": "quando transitar com o veículo inacabado ou remonta em período noturno",
+   "explicacao": "Veículo inacabado só roda de dia. O documento e o prazo em ordem não resolvem o horário errado.",
+   "comentarios": [
+    "O art. 230, V, fica para prazo vencido, falta de documento fiscal, finalidade ou itinerário errado.",
+    "O art. 11, II, indica o art. 187, I, para inacabado ou remonta que transita em período noturno.",
+    "O condutor estava com o DANFe. O art. 232 é para quem deixa de portar o documento obrigatório.",
+    "Na Resolução o art. 169 trata do capacete exigido em cabine incompleta, e não do horário.",
+    "O art. 230, IX, é a falta ou ineficiência de equipamento obrigatório, que o caso não menciona."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O prazo e o documento estavam em ordem. Repare no único dado do caso que foge da regra do inacabado.",
+   "macete": "Inacabado só roda de dia. À noite, art. 187, I."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Dezoito dias depois da saída, um carro novo que será registrado em Fortaleza ainda circulava sem registro, com o DANFe em mãos. Pela Resolução 911/2022, o enquadramento é o do:",
+   "alternativas": [
+    "art. 187, I, do CTB",
+    "art. 221 do CTB",
+    "art. 232 do CTB",
+    "art. 230, V, do CTB",
+    "art. 230, X, do CTB"
+   ],
+   "correta": "D",
+   "base": "Res. 911, art. 11, III",
+   "trecho": "quando transitar com o veículo fora do prazo para registro",
+   "explicacao": "Passados os 15 dias, o carro vira veículo não registrado, do art. 230, V. Ter o documento fiscal não prorroga o prazo.",
+   "comentarios": [
+    "O art. 187, I, é para o veículo inacabado ou em remonta que roda à noite.",
+    "O art. 221 trata de placa em desacordo com o modelo. O veículo novo ainda nem tem placa.",
+    "O art. 232 vale para quem não porta o documento. Este condutor tinha o DANFe.",
+    "O art. 11, III, leva ao art. 230, V, quem transita fora do prazo para registro.",
+    "O art. 230, X, é equipamento obrigatório em desconformidade, sem relação com prazo vencido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O documento está com o condutor. Conte os dias e pense em como fica um carro que já devia estar registrado.",
+   "macete": "Prazo vencido: art. 230, V. Documento que ficou em casa: art. 232."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma empresa quer cobrar frete para levar mercadoria em um chassi com cabine incompleta, ainda a caminho da encarroçadora. Pela Resolução 911/2022, esse transporte remunerado é:",
+   "alternativas": [
+    "vedado, por ser veículo inacabado",
+    "permitido, se houver a ATV em dia",
+    "permitido, se for feito durante o dia",
+    "permitido, se a carga for bem amarrada",
+    "vedado, por faltar seguro da carga"
+   ],
+   "correta": "A",
+   "base": "Res. 911, art. 6º, § 2º",
+   "trecho": "É vedado o transporte remunerado de cargas e passageiros em veículos novos inacabados",
+   "explicacao": "Transporte pago antes do registro só em veículo acabado e com a autorização própria. A banca oferece a autorização para quem não pode tê-la.",
+   "comentarios": [
+    "O art. 6º, § 2º, veda o transporte remunerado de cargas e passageiros em veículo novo inacabado.",
+    "A ATV só existe para veículo novo acabado. No inacabado o transporte remunerado é vedado.",
+    "O período diurno libera o deslocamento do inacabado, mas não o frete nele.",
+    "A segurança da carga é outra exigência. Ela não afasta a proibição para o inacabado.",
+    "A proibição não vem do seguro. Ela decorre da condição de veículo inacabado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "verbo",
+    "verbo",
+    "verbo",
+    "conceito"
+   ],
+   "dica": "Veja a condição do veículo antes de pensar em autorização, horário ou carga.",
+   "macete": "Frete antes do registro: só veículo acabado e com ATV."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Para fazer transporte remunerado antes do primeiro registro, o comprador de um ônibus novo e acabado precisa da Autorização para Trânsito de Veículo. Segundo a Resolução 911/2022, ele a obtém junto ao:",
+   "alternativas": [
+    "órgão máximo executivo de trânsito da União",
+    "órgão de trânsito do Município de destino",
+    "órgão executivo de trânsito do Estado de origem",
+    "fabricante, junto com a nota fiscal do veículo",
+    "Departamento de Polícia Rodoviária Federal"
+   ],
+   "correta": "C",
+   "base": "Res. 911, art. 6º, I",
+   "trecho": "junto aos órgãos e entidades executivos de trânsito dos Estados e do Distrito Federal de origem do veículo",
+   "explicacao": "A autorização é do órgão estadual de origem, vale 15 dias e só cobre o percurso até o Município de registro. Origem e destino são o par que a banca inverte.",
+   "comentarios": [
+    "A União não emite essa autorização. Ela é pedida ao órgão executivo do Estado ou do Distrito Federal.",
+    "O destino é onde o veículo será registrado. A autorização sai no lugar de origem.",
+    "O art. 6º, I, indica o órgão executivo do Estado ou do Distrito Federal de origem do veículo.",
+    "A nota fiscal é a base do pedido, mas quem autoriza é o órgão de trânsito.",
+    "A polícia fiscaliza nas rodovias federais. A emissão da autorização não é tarefa dela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pense em quem cuida do registro de veículos e em que ponta da viagem ela começa.",
+   "macete": "ATV sai na origem, no órgão do Estado ou do Distrito Federal, e vale 15 dias."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Pela Resolução 911/2022, o chassi de ônibus que ainda precisa receber a carroceria antes do registro e licenciamento é classificado como veículo:",
+   "alternativas": [
+    "acabado",
+    "inacabado",
+    "usado incompleto",
+    "artesanal",
+    "sinistrado"
+   ],
+   "correta": "B",
+   "base": "Res. 911, art. 3º, III",
+   "trecho": "os quais necessitam de complementação antes do registro e licenciamento",
+   "explicacao": "O que separa inacabado de usado incompleto é o registro anterior. Nunca registrado e sem carroceria: inacabado.",
+   "comentarios": [
+    "O acabado sai de fábrica pronto para registro e licenciamento, sem precisar de complementação.",
+    "O art. 3º, III, inclui chassi e plataforma que precisam de complementação antes do registro.",
+    "O usado incompleto já foi registrado e licenciado. O chassi novo ainda não passou por isso.",
+    "Artesanal não é categoria desta Resolução. A classificação dela é acabado, inacabado e usado incompleto.",
+    "Sinistrado é o veículo danificado em sinistro. O chassi novo só não foi completado ainda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte se ele já foi registrado alguma vez e se sai da fábrica pronto para isso.",
+   "macete": "Nunca registrado e falta carroceria: inacabado. Já registrado e falta carroceria: usado incompleto."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um fabricante vai levar, rodando, caminhões novos destinados à exportação até a fronteira. Conforme a Resolução 911/2022, os órgãos de trânsito do itinerário devem ser comunicados com antecedência mínima de:",
+   "alternativas": [
+    "dois dias úteis",
+    "três dias corridos",
+    "cinco dias corridos",
+    "quinze dias corridos",
+    "cinco dias úteis"
+   ],
+   "correta": "E",
+   "base": "Res. 911, art. 9º, § 1º",
+   "trecho": "com antecedência mínima de cinco dias úteis",
+   "explicacao": "O aviso vai aos órgãos com circunscrição sobre os trechos do percurso. Aqui se conta em dias úteis, ao contrário do prazo de 15 dias, que é em dias consecutivos.",
+   "comentarios": [
+    "A norma pede prazo maior. Dois dias úteis não aparece no art. 9º.",
+    "Nem o número nem a contagem conferem. São cinco dias, e contados em dias úteis.",
+    "O número está certo, mas a contagem é em dias úteis, o que dá um prazo maior.",
+    "Quinze dias é o prazo geral de trânsito do veículo novo, e não o do aviso de exportação.",
+    "O art. 9º exige comunicação prévia com antecedência mínima de cinco dias úteis."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Atenção a duas coisas: o número de dias e a forma de contar, que muda dentro da mesma Resolução.",
+   "macete": "Aviso de exportação: 5 dias úteis. Prazo do veículo novo: 15 dias consecutivos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma concessionária quer deslocar um veículo consignado, ainda sem registro, levando pessoas no interior. Segundo a Resolução 911/2022, nesse veículo só podem ser transportadas pessoas que:",
+   "alternativas": [
+    "tenham comprado o veículo na loja",
+    "paguem pelo transporte até o destino",
+    "sejam parentes do dono da concessionária",
+    "tenham vínculo empregatício com a concessionária",
+    "tenham habilitação na categoria do veículo"
+   ],
+   "correta": "D",
+   "base": "Res. 911, art. 4º, § 6º",
+   "trecho": "somente poderão transportar cargas próprias e pessoas que tenham vínculo empregatício com os mesmos",
+   "explicacao": "Veículo consignado leva só carga própria e empregados. Cliente, parente e passageiro pagante ficam de fora.",
+   "comentarios": [
+    "O veículo ainda está consignado à concessionária. A norma pede vínculo de emprego com ela.",
+    "O transporte remunerado tem regra própria e não se aplica ao veículo consignado.",
+    "O parentesco não é critério da norma. O que se exige é o vínculo empregatício.",
+    "O art. 4º, § 6º, limita às pessoas com vínculo empregatício, além das cargas próprias.",
+    "A habilitação é exigida do condutor. Para os transportados, a norma pede vínculo de emprego."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A loja ainda não vendeu o veículo. Pense em quem a norma deixa ir junto para a viagem não virar passeio nem frete.",
+   "macete": "Consignado leva só carga própria e empregados."
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "chave": "quiz-ctb-infracoes-gravissimas",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Infrações gravíssimas e multiplicadores (CTB, arts. 161 a 255)",
+ "assunto": "Infracoes de transito: classificacao (art. 161-255)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "CTB, Lei 9.503/1997, arts. 161 a 255, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Multiplicadores para decorar",
+   "pontos": [
+    {
+     "texto": "Duas vezes: CNH de categoria diferente. Três vezes: sem habilitação, ou com ela cassada ou suspensa, transitar em calçada ou ciclofaixa e passar de 50% da máxima.",
+     "base": "CTB, arts. 162, 193 e 218"
+    },
+    {
+     "texto": "Cinco vezes: dirigir sem o exame toxicológico exigido, fugir do dever de socorro em sinistro com vítima e ultrapassar pelo acostamento ou pela contramão em local proibido.",
+     "base": "CTB, arts. 165-B, 176, 202 e 203"
+    },
+    {
+     "texto": "Dez vezes: álcool, recusa ao teste, corrida, competição sem permissão, manobra perigosa e forçar passagem.",
+     "base": "CTB, arts. 165, 165-A, 173, 174, 175 e 191"
+    },
+    {
+     "texto": "Vinte vezes: usar veículo para interromper a via de propósito. Para quem organiza, a multa é agravada em 60 vezes.",
+     "base": "CTB, art. 253-A"
+    }
+   ]
+  },
+  {
+   "titulo": "Gravíssima sem multiplicador",
+   "pontos": [
+    {
+     "texto": "Não dar passagem à ambulância em urgência, avançar o sinal vermelho e transitar na contramão de via de sentido único têm multa simples.",
+     "base": "CTB, arts. 189, 208 e 186, II"
+    },
+    {
+     "texto": "Dirigir ameaçando pedestres e transpor bloqueio policial não têm multiplicador, mas trazem suspensão do direito de dirigir.",
+     "base": "CTB, arts. 170 e 210"
+    }
+   ]
+  },
+  {
+   "titulo": "Medida e reincidência",
+   "pontos": [
+    {
+     "texto": "Sem habilitação: o veículo fica retido até aparecer condutor habilitado. Corrida e manobra perigosa: remoção do veículo e recolhimento da habilitação.",
+     "base": "CTB, arts. 162, 173 e 175"
+    },
+    {
+     "texto": "Reincidir em álcool, corrida ou passagem forçada no prazo de 12 meses dobra a multa.",
+     "base": "CTB, arts. 165, 173 e 191"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é o multiplicador da multa por dirigir com CNH de categoria diferente?",
+   "verso": "Duas vezes.",
+   "base": "CTB, art. 162, III"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o multiplicador da multa por dirigir sem o exame toxicológico exigido?",
+   "verso": "Cinco vezes. Na reincidência em até 12 meses, dez vezes e suspensão.",
+   "base": "CTB, art. 165-B"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a penalidade para quem força passagem entre veículos em sentidos opostos?",
+   "verso": "Multa (dez vezes) e suspensão do direito de dirigir.",
+   "base": "CTB, art. 191"
+  },
+  {
+   "id": "c04",
+   "frente": "Quantas vezes a multa é agravada para o organizador de bloqueio proposital da via?",
+   "verso": "60 vezes.",
+   "base": "CTB, art. 253-A, § 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual é a medida administrativa para quem dirige sem possuir habilitação?",
+   "verso": "Retenção do veículo até a apresentação de condutor habilitado.",
+   "base": "CTB, art. 162, I"
+  },
+  {
+   "id": "c06",
+   "frente": "Não dar passagem à ambulância em urgência tem multiplicador?",
+   "verso": "Não. É gravíssima, com multa simples.",
+   "base": "CTB, art. 189"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual é a medida administrativa para o veículo que disputa corrida?",
+   "verso": "Recolhimento do documento de habilitação e remoção do veículo.",
+   "base": "CTB, art. 173"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Gilson, que nunca tirou habilitação, é abordado dirigindo o carro do irmão. O irmão, habilitado, chega ao local minutos depois. A medida administrativa que o CTB prevê para a infração de Gilson é:",
+   "alternativas": [
+    "a remoção imediata do veículo ao depósito.",
+    "a retenção do veículo até a apresentação de condutor habilitado.",
+    "a retenção do veículo até o pagamento da multa.",
+    "a apreensão do veículo até a emissão da habilitação.",
+    "o recolhimento do certificado de licenciamento do veículo."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 162, I",
+   "trecho": "Medida administrativa - retenção do veículo até a apresentação de condutor habilitado",
+   "explicacao": "Dirigir sem possuir habilitação é gravíssima, com multa de três vezes. A medida é a retenção até aparecer alguém habilitado. Com a chegada do irmão, o motivo da retenção termina.",
+   "comentarios": [
+    "A lei fala em retenção, não em remoção. O veículo só vai a depósito se não aparecer condutor habilitado.",
+    "É a medida escrita no inciso I. O irmão habilitado, ao se apresentar, resolve a situação.",
+    "O fim da retenção depende do condutor habilitado, e não do pagamento da multa.",
+    "O inciso I não prevê apreensão nem espera pela habilitação do infrator.",
+    "O licenciamento não é o problema do caso. A medida do inciso I recai sobre o veículo, com retenção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que resolve o problema ali mesmo: o carro está em ordem, quem não pode dirigir é o condutor.",
+   "macete": "Sem habilitação: gravíssima, três vezes, e o veículo fica retido até chegar um habilitado."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Priscila tem CNH apenas na categoria B e é flagrada conduzindo uma motocicleta. A penalidade de multa prevista para essa infração gravíssima é aplicada:",
+   "alternativas": [
+    "duas vezes.",
+    "três vezes.",
+    "cinco vezes.",
+    "dez vezes.",
+    "uma vez, sem multiplicador."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 162, III",
+   "trecho": "Penalidade - multa (duas vezes); (Redação dada pela Lei nº 13.281, de 2016)",
+   "explicacao": "Categoria diferente é gravíssima com multa de duas vezes. Quem não tem habilitação nenhuma, ou está com ela cassada ou suspensa, paga três vezes. A banca troca um número pelo outro.",
+   "comentarios": [
+    "É o multiplicador do inciso III, próprio de quem tem CNH, mas de outra categoria.",
+    "Esse é o multiplicador de quem não possui habilitação ou está com ela cassada ou suspensa.",
+    "Esse fator aparece em outros artigos, como o da ultrapassagem pelo acostamento.",
+    "Esse fator é de condutas como dirigir sob influência de álcool e disputar corrida.",
+    "Multa simples é a da CNH vencida há mais de 30 dias. A categoria diferente tem multiplicador."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Priscila tem CNH, só que de outra categoria. A lei trata isso com menos rigor do que não ter CNH.",
+   "macete": "Outra categoria: duas vezes. Sem CNH, cassada ou suspensa: três vezes."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Arnaldo entrega a direção de seu carro ao sobrinho, sabendo que ele não possui habilitação. Quanto à conduta de Arnaldo, o CTB prevê infração:",
+   "alternativas": [
+    "grave, com multa simples, pois ele não dirigia o veículo.",
+    "gravíssima, com multa de duas vezes, metade da aplicada ao sobrinho.",
+    "gravíssima, com multa de dez vezes e suspensão do direito de dirigir.",
+    "gravíssima, com multa de três vezes, a mesma aplicada ao sobrinho.",
+    "média, com advertência por escrito, se ele for primário."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 163",
+   "trecho": "Entregar a direção do veículo a pessoa nas condições previstas no artigo anterior: Infração - as mesmas previstas no artigo anterior; Penalidade - as mesmas previstas no artigo anterior",
+   "explicacao": "Quem entrega a direção responde pela mesma infração e pela mesma penalidade do art. 162. Se o sobrinho não tem habilitação, isso significa gravíssima com multa de três vezes.",
+   "comentarios": [
+    "O art. 163 repete a infração do artigo anterior, que é gravíssima, mesmo para quem não dirigia.",
+    "A lei não reduz a multa de quem entrega. A penalidade é a mesma prevista para o caso do art. 162.",
+    "Esse pacote é do art. 165, sobre álcool. O art. 163 copia a penalidade do art. 162.",
+    "A lei manda aplicar a mesma penalidade do art. 162, e o caso é de pessoa sem habilitação.",
+    "A advertência cabe em infração leve ou média. A conduta do art. 163 segue a do art. 162, gravíssima."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "O art. 163 não cria punição própria. Ele remete ao artigo anterior, então lembre a multa de quem dirige sem CNH.",
+   "macete": "Quem entrega a direção responde pela mesma infração e pela mesma penalidade do art. 162."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Leonardo foi multado por dirigir sob a influência de álcool e, nove meses depois, é flagrado outra vez na mesma infração. De acordo com o art. 165 do CTB, a multa prevista no caput será aplicada:",
+   "alternativas": [
+    "sem aumento, pois já passaram mais de seis meses.",
+    "sem aumento, por já ser multiplicada por dez.",
+    "em dobro, pela reincidência no período de até 12 meses.",
+    "em triplo, pela reincidência no período de até 12 meses.",
+    "em dobro, desde que a reincidência ocorra em até 24 meses."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 165, parágrafo único",
+   "trecho": "Aplica-se em dobro a multa prevista no caput em caso de reincidência no período de até 12 (doze) meses",
+   "explicacao": "A reincidência em até 12 meses dobra a multa do caput, que já é de dez vezes. Nove meses estão dentro do prazo. A banca costuma trocar 12 por 6 ou 24 meses.",
+   "comentarios": [
+    "O prazo da lei é de até 12 meses. Com nove meses, a reincidência conta.",
+    "O multiplicador do caput não impede o aumento. O parágrafo único manda dobrar esse valor.",
+    "É a regra do parágrafo único, e o segundo flagrante ocorreu dentro desse período.",
+    "O período está certo, mas o aumento da lei é em dobro, não em triplo.",
+    "O aumento está certo, mas o prazo escrito no artigo é de até 12 meses."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "verbo",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Confira duas coisas: se nove meses cabem no período da lei e qual é o tamanho do aumento.",
+   "macete": "Álcool de novo em até 12 meses: a multa de dez vezes é aplicada em dobro."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um condutor da categoria D dirige um ônibus sem ter realizado o exame toxicológico previsto no art. 148-A do CTB. É a primeira vez que ele comete essa infração. Segundo o art. 165-B, a penalidade é de:",
+   "alternativas": [
+    "multa (três vezes).",
+    "multa (dez vezes).",
+    "multa (dez vezes) e suspensão do direito de dirigir.",
+    "multa (cinco vezes) e suspensão do direito de dirigir.",
+    "multa (cinco vezes)."
+   ],
+   "correta": "E",
+   "base": "CTB, art. 165-B",
+   "trecho": "multa (cinco vezes) e, em caso de reincidência no período de até 12 (doze) meses, multa (dez vezes) e suspensão do direito de dirigir",
+   "explicacao": "Na primeira vez, a penalidade é só a multa de cinco vezes. A multa de dez vezes e a suspensão entram na reincidência em até 12 meses. A armadilha é aplicar o pacote da reincidência ao primário.",
+   "comentarios": [
+    "Esse fator é de outras infrações, como dirigir sem habilitação. No art. 165-B a multa é de cinco vezes.",
+    "A multa de dez vezes fica para a reincidência no período de até 12 meses.",
+    "Esse conjunto só vale para quem reincide em até 12 meses. O caso é de primeira infração.",
+    "A multa está certa, mas a suspensão só aparece na reincidência.",
+    "Para a primeira infração, o artigo prevê apenas essa multa, sem suspensão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "lista",
+    null
+   ],
+   "dica": "O artigo separa a primeira vez da reincidência. Veja no enunciado em qual das duas o condutor está.",
+   "macete": "Toxicológico: na primeira vez, cinco vezes. Na reincidência em até 12 meses, dez vezes e suspensão."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Irritado com a lentidão da travessia, Vicente acelera o carro na direção dos pedestres que cruzam a via, para assustá-los. Pelo art. 170 do CTB, a penalidade para essa infração gravíssima é de:",
+   "alternativas": [
+    "multa, apenas.",
+    "multa e suspensão do direito de dirigir.",
+    "multa (dez vezes) e suspensão do direito de dirigir.",
+    "multa (cinco vezes) e apreensão do veículo.",
+    "multa e cassação do documento de habilitação."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 170",
+   "trecho": "Dirigir ameaçando os pedestres que estejam atravessando a via pública, ou os demais veículos: Infração - gravíssima; Penalidade - multa e suspensão do direito de dirigir",
+   "explicacao": "Dirigir ameaçando pedestres ou veículos é gravíssima, com multa e suspensão, sem multiplicador. As medidas são a retenção do veículo e o recolhimento da habilitação.",
+   "comentarios": [
+    "Falta uma parte. O art. 170 soma à multa a suspensão do direito de dirigir.",
+    "São as duas penalidades do art. 170, sem fator multiplicador na multa.",
+    "O art. 170 não multiplica a multa. O fator dez está em condutas como corrida e álcool.",
+    "A lei não traz multiplicador nem apreensão nesse artigo. A segunda penalidade é a suspensão.",
+    "O art. 170 prevê suspensão. A cassação depende das situações do art. 263."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "numero",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre se o art. 170 traz multiplicador e se a multa vem sozinha ou acompanhada.",
+   "macete": "Ameaçar pedestre com o carro: multa simples mais suspensão do direito de dirigir."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Dois motoristas são flagrados disputando corrida em uma avenida. Além das penalidades, o art. 173 do CTB prevê como medida administrativa:",
+   "alternativas": [
+    "somente a retenção do veículo até a chegada de outro condutor.",
+    "somente a remoção do veículo ao depósito.",
+    "o recolhimento do documento de habilitação e a retenção do veículo.",
+    "o recolhimento do documento de habilitação e a remoção do veículo.",
+    "o recolhimento do certificado de registro e a remoção do veículo."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 173",
+   "trecho": "Medida administrativa - recolhimento do documento de habilitação e remoção do veículo",
+   "explicacao": "Na corrida, a multa é de dez vezes, com suspensão. A medida é recolher a habilitação e remover o veículo. A troca mais comum é remoção por retenção.",
+   "comentarios": [
+    "Essa medida combina com o art. 162. Na corrida, a lei manda remover o veículo e recolher a habilitação.",
+    "A lei prevê também o recolhimento do documento de habilitação. A lista está incompleta.",
+    "O recolhimento está certo, mas o veículo é removido. Retenção é a medida do art. 165, sobre álcool.",
+    "São as duas medidas que o art. 173 traz para quem disputa corrida.",
+    "O documento recolhido é o de habilitação. O certificado de registro não aparece no artigo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare com a medida de quem dirige sem habilitação. Lembre o que acontece com o carro usado na corrida e com o documento do motorista.",
+   "macete": "Corrida, competição e manobra perigosa: recolhe a habilitação e remove o veículo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um grupo organiza em via pública uma exibição de manobras com motocicletas, sem permissão da autoridade de trânsito. Edna promoveu o evento, mas não pilotou. Conforme o art. 174 do CTB, as penalidades são aplicáveis:",
+   "alternativas": [
+    "somente aos condutores participantes.",
+    "somente aos promotores do evento.",
+    "aos promotores e aos condutores participantes.",
+    "aos promotores, aos condutores e aos espectadores.",
+    "aos proprietários das motocicletas, apenas."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 174, § 1º",
+   "trecho": "As penalidades são aplicáveis aos promotores e aos condutores participantes",
+   "explicacao": "O § 1º alcança os dois grupos: quem promove e quem participa como condutor. Edna responde mesmo sem pilotar. A lei não estende a penalidade ao público.",
+   "comentarios": [
+    "A lei inclui também os promotores. Edna responde por ter promovido o evento.",
+    "Quem participa como condutor também responde. A palavra somente corta metade da regra.",
+    "O § 1º cita os dois grupos, por isso Edna está sujeita às penalidades.",
+    "O texto não inclui os espectadores. Ele cita promotores e condutores participantes.",
+    "O § 1º não fala em proprietários. Ele olha quem promoveu e quem participou como condutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    null,
+    "lista",
+    "palavra"
+   ],
+   "dica": "O caput do art. 174 usa dois verbos. Lembre quais são e a quem cada um se refere.",
+   "macete": "Evento sem permissão: responde quem promove e quem pilota. O público, não."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma ambulância em serviço de urgência, com alarme sonoro e iluminação intermitente ligados, pede passagem. Ronaldo percebe e não dá passagem. A infração de Ronaldo e a penalidade são, respectivamente:",
+   "alternativas": [
+    "gravíssima; multa.",
+    "grave; multa.",
+    "gravíssima; multa (três vezes).",
+    "gravíssima; multa e suspensão do direito de dirigir.",
+    "média; multa."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 189",
+   "trecho": "e às ambulâncias, quando em serviço de urgência e devidamente identificados por dispositivos regulamentados de alarme sonoro e iluminação intermitente: (Redação dada pela Lei nº 14.440, de 2022) Infração - gravíssima; Penalidade - multa.",
+   "explicacao": "Deixar de dar passagem é gravíssima, com multa simples. Já seguir atrás do veículo em urgência, aproveitando a passagem, é outra infração, de natureza grave.",
+   "comentarios": [
+    "O art. 189 traz a natureza mais alta, mas não multiplica a multa nem suspende o direito de dirigir.",
+    "Grave é a conduta de seguir o veículo em serviço de urgência, do art. 190.",
+    "A natureza confere, mas o art. 189 não traz fator multiplicador.",
+    "A natureza confere, mas a suspensão não está prevista nesse artigo.",
+    "A natureza da infração é gravíssima, porque a conduta atrasa um socorro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "lista",
+    "conceito"
+   ],
+   "dica": "Compare com seguir atrás da ambulância, que é outra infração. E lembre se este artigo tem fator ou suspensão.",
+   "macete": "Não dar passagem à ambulância é gravíssima, só multa. Seguir atrás dela é grave."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em uma rodovia de pista simples, Cláudio tenta ultrapassar e força a passagem entre dois veículos que vinham em sentidos opostos e estavam prestes a passar um pelo outro. A penalidade prevista no art. 191 do CTB é:",
+   "alternativas": [
+    "multa (três vezes).",
+    "multa (cinco vezes).",
+    "multa (dez vezes), apenas.",
+    "multa (cinco vezes) e suspensão do direito de dirigir.",
+    "multa (dez vezes) e suspensão do direito de dirigir."
+   ],
+   "correta": "E",
+   "base": "CTB, art. 191",
+   "trecho": "Penalidade - multa (dez vezes) e suspensão do direito de dirigir",
+   "explicacao": "Forçar passagem é a ultrapassagem mais punida: dez vezes a multa e suspensão. Ultrapassar pelo acostamento ou pela contramão em local proibido fica em cinco vezes, sem suspensão no artigo.",
+   "comentarios": [
+    "Esse fator não aparece nas infrações de ultrapassagem. No art. 191 são dez vezes, com suspensão.",
+    "Esse é o fator dos arts. 202 e 203, como na ultrapassagem pelo acostamento.",
+    "O fator confere, mas falta a suspensão do direito de dirigir, que a lei também prevê.",
+    "A suspensão confere, mas a multa do art. 191 é de dez vezes.",
+    "O art. 191 reúne as duas penalidades, e a multa dobra se houver reincidência em até 12 meses."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "lista",
+    "numero",
+    null
+   ],
+   "dica": "Entre as ultrapassagens, esta é a que a lei pune com mais rigor. Compare com a feita pelo acostamento.",
+   "macete": "Forçar passagem: dez vezes e suspensão. Acostamento ou contramão proibida: cinco vezes."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Wagner vê um bloqueio da polícia na via, não obedece e passa por ele sem autorização. Já Sandra transpõe, sem autorização, um bloqueio viário que não é policial. As infrações de Wagner e de Sandra são, respectivamente:",
+   "alternativas": [
+    "grave e grave.",
+    "grave e gravíssima.",
+    "gravíssima e grave.",
+    "gravíssima e gravíssima.",
+    "gravíssima e média."
+   ],
+   "correta": "C",
+   "base": "CTB, arts. 209 e 210",
+   "trecho": "Transpor, sem autorização, bloqueio viário policial: Infração - gravíssima",
+   "explicacao": "O CTB separa os dois bloqueios. O policial é gravíssima e traz suspensão. O bloqueio viário comum é grave, só com multa. A palavra policial no enunciado decide a questão.",
+   "comentarios": [
+    "Só o bloqueio que não é policial fica em grave. Transpor o policial é gravíssima.",
+    "As naturezas estão invertidas. A mais alta é a de quem fura o bloqueio policial.",
+    "O bloqueio policial está no art. 210, gravíssima. O bloqueio comum está no art. 209, grave.",
+    "A de Wagner confere, mas o bloqueio comum do art. 209 é infração grave.",
+    "A de Wagner confere, mas o bloqueio comum não é média. O art. 209 diz grave."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O CTB põe os dois bloqueios em artigos separados. A diferença está em quem montou o bloqueio.",
+   "macete": "Bloqueio policial é gravíssima. Bloqueio viário comum é grave."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em uma blitz, o agente constata que o veículo de Tânia não está devidamente licenciado. Pelo art. 230, V, do CTB, a infração e a medida administrativa são, respectivamente:",
+   "alternativas": [
+    "gravíssima; retenção do veículo para regularização.",
+    "gravíssima; remoção do veículo.",
+    "grave; remoção do veículo.",
+    "grave; retenção do veículo para regularização.",
+    "leve; retenção até a apresentação do documento."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 230, V",
+   "trecho": "Infração - gravíssima; Penalidade - multa e apreensão do veículo; Medida administrativa - remoção do veículo",
+   "explicacao": "Veículo sem registro ou sem licenciamento gera infração gravíssima e remoção. A retenção para regularização é a medida dos incisos VII a XIX, que são infrações graves, como falta de equipamento obrigatório.",
+   "comentarios": [
+    "A natureza confere, mas a medida do inciso V é a remoção do veículo.",
+    "Os incisos I a VI do art. 230 têm essa natureza e essa medida, e o licenciamento está no V.",
+    "A medida confere, mas a falta de licenciamento é infração gravíssima.",
+    "Esse par é dos incisos VII a XIX, como o do equipamento obrigatório ineficiente.",
+    "Esse par é do art. 232, para quem não porta o documento. Aqui falta o próprio licenciamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Não confunda não portar o documento com não ter o veículo licenciado. Pense no que acontece com o carro.",
+   "macete": "Sem licenciamento: gravíssima e remoção. Sem portar o documento: leve e retenção."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Um motorista atravessa o caminhão na pista, de propósito, para interromper a circulação, sem autorização do órgão de trânsito. Outra pessoa organizou a ação. Segundo o art. 253-A do CTB, a multa do motorista e a do organizador são, respectivamente:",
+   "alternativas": [
+    "de dez vezes e de vinte vezes.",
+    "de vinte vezes e de quarenta vezes.",
+    "de vinte vezes para os dois.",
+    "de vinte vezes e de sessenta vezes.",
+    "de sessenta vezes para os dois."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 253-A, caput e § 1º",
+   "trecho": "Aplica-se a multa agravada em 60 (sessenta) vezes aos organizadores da conduta prevista no caput",
+   "explicacao": "Quem usa o veículo para interromper a via recebe multa de vinte vezes e suspensão por 12 meses. Para o organizador, a multa é agravada em sessenta vezes. São os maiores números do capítulo.",
+   "comentarios": [
+    "O fator do motorista é vinte, e o do organizador é sessenta. O fator dez é de outros artigos.",
+    "A do motorista confere, mas a do organizador é agravada em sessenta vezes, não no dobro.",
+    "O § 1º trata o organizador com mais rigor e agrava a multa em sessenta vezes.",
+    "O caput traz a multa de vinte vezes, e o § 1º agrava a do organizador em sessenta vezes.",
+    "As sessenta vezes valem para os organizadores. O motorista responde pela multa do caput."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "São os maiores fatores do capítulo. O caput trata de quem usa o veículo, e o § 1º trata de quem organiza.",
+   "macete": "Bloquear a via de propósito: vinte vezes para quem usa o veículo, sessenta para quem organiza."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Sobre os multiplicadores da multa nas infrações gravíssimas, analise as afirmativas.\nI. Promover competição na via sem permissão: dez vezes.\nII. Ultrapassar pela contramão em curva sem visibilidade suficiente: cinco vezes.\nIII. Transitar com o veículo em ciclofaixa: cinco vezes.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, apenas.",
+    "I, II e III."
+   ],
+   "correta": "A",
+   "base": "CTB, arts. 174, 193 e 203",
+   "trecho": "ilhas, refúgios, ajardinamentos, canteiros centrais e divisores de pista de rolamento, acostamentos, marcas de canalização, gramados e jardins públicos: Infração - gravíssima; Penalidade - multa (três vezes)",
+   "explicacao": "Competição sem permissão está no grupo de dez vezes. Ultrapassar pela contramão em curva sem visibilidade é de cinco vezes. Já transitar em ciclofaixa fica em três vezes, por isso a terceira afirmativa cai.",
+   "comentarios": [
+    "As duas repetem os arts. 174 e 203. A III troca o fator do art. 193, que é de três vezes.",
+    "A III está errada, pois ciclofaixa tem fator três. E a II, que está certa, ficou de fora.",
+    "A II confere com o art. 203, mas a III troca três por cinco vezes.",
+    "A II também está de acordo com a lei: contramão em curva sem visibilidade tem fator cinco.",
+    "A III impede essa resposta, porque transitar em ciclofaixa gera multa de três vezes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "lista",
+    "numero"
+   ],
+   "dica": "Confira o fator de cada conduta separadamente. A ciclofaixa está no mesmo artigo da calçada.",
+   "macete": "Calçada e ciclofaixa: três vezes. Contramão em curva: cinco vezes. Competição: dez vezes."
+  }
+ ]
+}

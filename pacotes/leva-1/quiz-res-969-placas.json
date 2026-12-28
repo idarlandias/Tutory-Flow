@@ -1,0 +1,432 @@
+{
+ "chave": "quiz-res-969-placas",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Placas de identificação (Res. Contran 969/2022)",
+ "assunto": "Res. CONTRAN 969/2022 - Placas de identificacao de veiculos",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 969/2022, Ministério dos Transportes",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9692022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O essencial",
+   "pontos": [
+    {
+     "texto": "O QR Code é o lacre eletrônico da placa nova. O lacre físico só existe na placa antiga.",
+     "base": "Res. 969, art. 3º"
+    },
+    {
+     "texto": "Fabricante é credenciado pela União. Estampador é credenciado pelo órgão do Estado ou do Distrito Federal.",
+     "base": "Res. 969, art. 6º"
+    },
+    {
+     "texto": "O credenciamento vale cinco anos e pode ser renovado sem limite de vezes.",
+     "base": "Res. 969, art. 19"
+    },
+    {
+     "texto": "O estampador vende direto ao proprietário, sem intermediário.",
+     "base": "Res. 969, art. 17"
+    }
+   ]
+  },
+  {
+   "titulo": "Quando a troca é obrigatória",
+   "pontos": [
+    {
+     "texto": "Mudança de categoria, de Município ou de Estado; furto, roubo, extravio ou dano; necessidade de segunda placa traseira.",
+     "base": "Res. 969, art. 56, § 1º"
+    },
+    {
+     "texto": "Fora desses casos, nem o órgão nem o estampador podem exigir a placa nova.",
+     "base": "Res. 969, art. 57, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Infrações",
+   "pontos": [
+    {
+     "texto": "QR Code gasto: art. 221 do CTB. QR Code violado ou falsificado: art. 230, I.",
+     "base": "Res. 969, art. 60, I e II"
+    },
+    {
+     "texto": "Placa traseira encoberta, mesmo em parte, sem segunda placa: art. 230, IV.",
+     "base": "Res. 969, art. 60, IV"
+    },
+    {
+     "texto": "Caracteres sem visibilidade ou legibilidade: art. 230, VI.",
+     "base": "Res. 969, art. 60, V"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual a cor dos caracteres da placa oficial?",
+   "verso": "Azul, com fundo branco.",
+   "base": "Res. 969, Anexo I, Tabela III"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual a cor dos caracteres da placa de experiência?",
+   "verso": "Verde, com fundo branco.",
+   "base": "Res. 969, Anexo I, Tabela III"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem credencia o estampador de placas?",
+   "verso": "O órgão executivo de trânsito do Estado ou do Distrito Federal.",
+   "base": "Res. 969, art. 6º, I"
+  },
+  {
+   "id": "c04",
+   "frente": "Quem credencia o fabricante de placas?",
+   "verso": "O órgão máximo executivo de trânsito da União.",
+   "base": "Res. 969, art. 6º, II"
+  },
+  {
+   "id": "c05",
+   "frente": "A placa antiga tem data para sair de circulação?",
+   "verso": "Não. O veículo pode usá-la até o sucateamento, salvo os casos de troca obrigatória.",
+   "base": "Res. 969, art. 57"
+  },
+  {
+   "id": "c06",
+   "frente": "Placa traseira encoberta por bicicleta, sem segunda placa, cai em qual artigo?",
+   "verso": "Art. 230, IV, do CTB.",
+   "base": "Res. 969, art. 60, IV, b"
+  },
+  {
+   "id": "c07",
+   "frente": "O que o suporte da placa pode encobrir?",
+   "verso": "Apenas a borda. E não pode ter elemento refletivo ou luminoso.",
+   "base": "Res. 969, Anexo I, item 5.6"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O dono de um carro com placa no modelo novo estranhou não encontrar o lacre preso à placa traseira. Segundo a Resolução 969/2022, nesse modelo a função do lacre é cumprida pelo:",
+   "alternativas": [
+    "emblema do Mercosul",
+    "parafuso de fixação",
+    "QR Code da própria placa",
+    "número do chassi gravado",
+    "selo do estampador"
+   ],
+   "correta": "C",
+   "base": "Res. 969, art. 3º",
+   "trecho": "é o lacre eletrônico da placa e substituirá o lacre previsto no art. 115 do CTB",
+   "explicacao": "No modelo novo o lacre físico saiu e entrou o QR Code, que também permite conferir a autenticidade. Na placa antiga o lacre continua existindo.",
+   "comentarios": [
+    "O emblema faz parte da faixa azul e da identidade visual da placa. Ele não funciona como lacre.",
+    "Parafusos ou rebites prendem a placa ao veículo, mas a norma não os trata como lacre.",
+    "O art. 3º diz que o QR Code é o lacre eletrônico da placa e substitui o lacre do art. 115 do CTB.",
+    "O chassi identifica o veículo em si. O lacre eletrônico fica na placa, na forma de QR Code.",
+    "A norma não criou selo do estampador com função de lacre. O lacre passou a ser eletrônico."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em qual elemento da placa nova permite ao agente conferir se ela é autêntica.",
+   "macete": "Placa nova: o QR Code é o lacre. Lacre físico só na placa antiga."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Na fiscalização, o agente vê um automóvel com placa de fundo branco e caracteres dourados. Pela Resolução 969/2022, essa cor identifica veículo:",
+   "alternativas": [
+    "diplomático ou consular",
+    "oficial ou de representação",
+    "de aluguel ou aprendizagem",
+    "de experiência ou fabricante",
+    "particular de uso comum"
+   ],
+   "correta": "A",
+   "base": "Res. 969, Anexo I, Tabela III",
+   "explicacao": "O fundo é o mesmo e a cor dos caracteres decide: preta, particular; vermelha, comercial; azul, oficial; dourada, diplomático; verde, especial.",
+   "comentarios": [
+    "A Tabela III do Anexo I reserva a cor dourada para o uso diplomático e consular.",
+    "O oficial e o de representação usam caracteres azuis na tabela de cores do Anexo I.",
+    "O uso comercial, que reúne aluguel e aprendizagem, tem caracteres vermelhos.",
+    "As placas especiais, de experiência e de fabricantes, têm caracteres verdes.",
+    "O veículo particular tem caracteres pretos sobre o fundo branco."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Quem decide é a cor dos caracteres. Percorra de cabeça a tabela de cores do Anexo I antes de olhar as respostas.",
+   "macete": "Preta particular, vermelha comercial, azul oficial, dourada diplomática, verde especial."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma empresa quer fazer o acabamento final das placas e vendê-las aos proprietários dos veículos no Ceará. De acordo com a Resolução 969/2022, ela atuará como estampadora e precisa de credenciamento do:",
+   "alternativas": [
+    "órgão máximo executivo de trânsito da União",
+    "órgão executivo de trânsito do Município",
+    "Instituto Nacional de Metrologia",
+    "órgão executivo de trânsito do Estado",
+    "Conselho Estadual de Trânsito"
+   ],
+   "correta": "D",
+   "base": "Res. 969, arts. 6º, I, e 8º, II",
+   "trecho": "empresa credenciada pelo órgão ou entidade executivo de trânsito dos Estados ou do Distrito Federal",
+   "explicacao": "Fabricante com a União, estampador com o Estado ou o Distrito Federal. Trocar os dois credenciamentos é a armadilha mais fácil desta norma.",
+   "comentarios": [
+    "A União credencia o fabricante, que produz a placa semiacabada. A estampadora é credenciada no Estado.",
+    "O Município não aparece no credenciamento de fabricantes nem de estampadores de placas.",
+    "O Inmetro cuida de metrologia e certificação. O credenciamento de estampador é do órgão de trânsito.",
+    "O art. 6º, I, define o estampador como empresa credenciada pelo órgão executivo do Estado ou do DF.",
+    "O conselho estadual não tem essa tarefa na Resolução. Quem credencia é o órgão executivo de trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "São duas empresas e dois credenciadores: uma produz a placa semiacabada, a outra finaliza e vende.",
+   "macete": "Fabricante com a União. Estampador com o Estado ou o Distrito Federal."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um estampador de placas foi credenciado hoje e mantém todos os requisitos exigidos. Pela Resolução 969/2022, o credenciamento dele vale por:",
+   "alternativas": [
+    "dois anos, sem renovação",
+    "cinco anos, com renovação",
+    "cinco anos, sem renovação",
+    "dez anos, com renovação",
+    "tempo indeterminado"
+   ],
+   "correta": "B",
+   "base": "Res. 969, art. 19",
+   "trecho": "O credenciamento das empresas fabricantes e estampadoras terá validade de cinco anos",
+   "explicacao": "São cinco anos para fabricante e para estampador, renováveis sem limite de vezes. Se a empresa perder os requisitos, pode ser descredenciada antes.",
+   "comentarios": [
+    "A norma fixa prazo maior e admite renovação. Dois anos não aparece no art. 19.",
+    "O art. 19 fixa cinco anos, renováveis por igual período, sem limite de renovações.",
+    "O prazo está certo, mas a renovação por igual período é permitida enquanto houver os requisitos.",
+    "Dez anos dobra o prazo da norma. O credenciamento vale cinco anos e pode ser renovado.",
+    "Há prazo certo. O que não tem limite é o número de renovações, não a duração do credenciamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "verbo",
+    "numero",
+    "numero"
+   ],
+   "dica": "Pense em duas perguntas: a norma fixa um prazo e, no fim dele, a empresa pode pedir de novo?",
+   "macete": "Credenciamento vale 5 anos e renova por igual período, sem limite de vezes."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Raimundo tem um carro com a placa antiga, em bom estado e legível, registrado na mesma cidade desde a compra. No licenciamento anual, disseram que ele deveria trocar pela placa nova. Segundo a Resolução 969/2022, essa exigência é:",
+   "alternativas": [
+    "correta, pois a placa antiga já venceu",
+    "correta, se o carro tiver mais de dez anos",
+    "correta, se o estampador for credenciado",
+    "vedada, exceto quando pedida pelo agente",
+    "vedada, pois o caso dele não é de troca"
+   ],
+   "correta": "E",
+   "base": "Res. 969, arts. 56, § 1º, e 57, § 2º",
+   "trecho": "exigirem a substituição da PNU pela PIV, exceto nas situações previstas no § 1º do art. 56",
+   "explicacao": "A troca pela placa nova é voluntária fora dos casos listados. A banca tenta transformar uma opção do dono em obrigação geral.",
+   "comentarios": [
+    "A placa antiga não tem data de vencimento. O veículo pode circular com ela até o sucateamento.",
+    "A idade do veículo não está entre as hipóteses de troca do art. 56, § 1º.",
+    "O credenciamento não dá poder de exigir a troca. A vedação alcança também os estampadores.",
+    "O agente também não pode criar hipótese nova. Só valem os casos que a norma lista.",
+    "Sem mudança de categoria, de Município ou de Estado, dano ou segunda placa, é vedado exigir a troca."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    "verbo",
+    "lista",
+    null
+   ],
+   "dica": "Confira se aconteceu algum dos fatos que a norma lista: mudança de cidade, de categoria, dano ou segunda placa.",
+   "macete": "Placa antiga em ordem pode ficar até o sucateamento do veículo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Qual destes fatos obriga o proprietário de um carro com placa antiga a passar para o modelo novo, conforme a Resolução 969/2022?",
+   "alternativas": [
+    "Mudança do veículo para outro Município",
+    "Renovação do licenciamento anual",
+    "Troca do motor por outro igual",
+    "Pagamento de multa em atraso",
+    "Renovação da habilitação do dono"
+   ],
+   "correta": "A",
+   "base": "Res. 969, art. 56, § 1º, II",
+   "trecho": "mudança de Município ou de Unidade da Federação",
+   "explicacao": "A lista é curta: categoria, Município ou Estado, furto, roubo, extravio ou dano da placa e segunda placa traseira. Rotina anual fica de fora.",
+   "comentarios": [
+    "O art. 56, § 1º, II, inclui a mudança de Município ou de Unidade da Federação entre os casos de troca.",
+    "O licenciamento anual não está na lista. Exigir a placa nova por causa dele é vedado.",
+    "A troca de motor tem regras próprias, mas não figura entre as hipóteses de nova placa.",
+    "Multa não altera a identificação do veículo e não aparece entre os casos de substituição.",
+    "A habilitação é do condutor. Ela não tem relação com a placa do veículo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Pense no que muda o registro do veículo, e não na rotina anual nem nos assuntos do condutor.",
+   "macete": "Placa nova obrigatória: mudou categoria, Município ou Estado, perdeu ou danificou a placa, ou precisa da segunda traseira."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O agente não consegue ler o QR Code de uma placa porque ele está gasto pelo tempo, sem indício de adulteração. Pela Resolução 969/2022, a infração aplicável é a do:",
+   "alternativas": [
+    "art. 230, I, do CTB, por placa violada",
+    "art. 221 do CTB, por placa irregular",
+    "art. 230, IV, do CTB, por falta de placa",
+    "art. 230, VI, do CTB, por placa ilegível",
+    "art. 232 do CTB, por falta de documento"
+   ],
+   "correta": "B",
+   "base": "Res. 969, art. 60, I, b",
+   "trecho": "veículo utilizando PIV com QR Code arranhado, desgastado ou com outro defeito que impossibilite a sua leitura correta",
+   "explicacao": "Desgaste vai para o art. 221. Violação ou falsificação vai para o art. 230, I. A palavra que decide é a intenção de adulterar.",
+   "comentarios": [
+    "O art. 230, I, fica para o QR Code violado, raspado de propósito, suprimido ou falsificado.",
+    "O art. 60, I, b, manda para o art. 221 o QR Code arranhado ou desgastado que não permite leitura.",
+    "O art. 230, IV, é para veículo sem uma das placas. Neste caso a placa está no lugar.",
+    "O art. 230, VI, trata dos caracteres sem visibilidade ou legibilidade, e não do QR Code.",
+    "O art. 232 é a falta de documento de porte obrigatório. Placa não é documento de porte."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe o desgaste natural da adulteração, e o código eletrônico dos caracteres da placa.",
+   "macete": "QR Code gasto: art. 221. QR Code violado: art. 230, I. Letras ilegíveis: art. 230, VI."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Lívia prendeu uma bicicleta na traseira do carro e ela encobriu parte da placa. Não havia segunda placa traseira. Segundo a Resolução 969/2022, a situação é:",
+   "alternativas": [
+    "regular, porque a placa ficou encoberta só em parte",
+    "regular, porque bicicleta não é considerada carga",
+    "irregular, com enquadramento no art. 230, IV, do CTB",
+    "irregular, com enquadramento no art. 169 do CTB",
+    "irregular, com enquadramento no art. 232 do CTB"
+   ],
+   "correta": "C",
+   "base": "Res. 969, art. 60, IV, b",
+   "trecho": "encobrindo, total ou parcialmente a PIV traseira, sem possuir a segunda PIV",
+   "explicacao": "Placa coberta sem a segunda placa é tratada como falta de placa. A banca explora a palavra parcialmente, que muita gente não lembra.",
+   "comentarios": [
+    "A norma alcança a placa encoberta total ou parcialmente. Cobrir uma parte já exige a segunda placa.",
+    "O art. 60 cita a bicicleta de forma expressa ao lado da carga. Ela não fica de fora.",
+    "Bicicleta que encobre a placa traseira, sem a segunda placa, cai no art. 230, IV, pelo art. 60, IV, b.",
+    "O art. 169 trata de dirigir sem atenção. A Resolução indicou artigo específico para a placa encoberta.",
+    "O art. 232 é a falta de documento obrigatório. Aqui o problema é a falta da segunda placa traseira."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Para a norma, placa que não se vê e sem a segunda equivale a quê? Lembre também do que ela diz sobre cobrir só uma parte.",
+   "macete": "Placa traseira coberta, no todo ou em parte, sem a segunda: art. 230, IV."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um despachante propôs comprar placas do estampador e revendê-las aos donos dos veículos, com acréscimo no preço. De acordo com a Resolução 969/2022, a venda das placas aos proprietários deve ser feita:",
+   "alternativas": [
+    "pelo fabricante, com entrega ao despachante",
+    "pelo órgão de trânsito, no ato da vistoria",
+    "pelo despachante, com autorização do dono",
+    "pelo estampador, direto ao proprietário",
+    "por qualquer loja de autopeças cadastrada"
+   ],
+   "correta": "D",
+   "base": "Res. 969, art. 17",
+   "trecho": "a comercialização direta com os proprietários dos veículos, sem intermediários ou delegação a terceiros a qualquer título",
+   "explicacao": "A venda é direta e o preço total deve ser público. A troca comum é aceitar um intermediário autorizado, figura que a norma rejeita.",
+   "comentarios": [
+    "O fabricante fornece a placa semiacabada ao estampador. A venda ao proprietário não é dele.",
+    "O órgão credencia e fiscaliza. A comercialização com o proprietário é do estampador credenciado.",
+    "A norma afasta intermediários e a delegação a terceiros a qualquer título na venda.",
+    "O art. 17 manda o estampador vender direto ao proprietário, sem intermediário ou delegação.",
+    "Loja de autopeças não está autorizada a vender placa. A venda é direta do estampador credenciado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Conte quantas pessoas a norma admite entre quem termina a placa e quem vai usá-la.",
+   "macete": "Placa se compra direto do estampador, sem intermediário."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um motociclista instalou um suporte de placa com luzes piscantes e com uma moldura que cobre parte dos caracteres. Pelo Anexo I da Resolução 969/2022, o suporte da placa:",
+   "alternativas": [
+    "pode ter luzes, desde que sejam brancas",
+    "pode cobrir um dos caracteres da placa",
+    "é proibido em qualquer tipo de veículo",
+    "deve ser fornecido pelo fabricante da moto",
+    "não pode cobrir nada além da borda da placa"
+   ],
+   "correta": "E",
+   "base": "Res. 969, Anexo I, item 5.6",
+   "trecho": "não poderá encobrir nada além da borda da placa",
+   "explicacao": "O suporte pode ser usado, com dois limites: cobrir só a borda e não ter nada refletivo ou luminoso. O caso viola os dois ao mesmo tempo.",
+   "comentarios": [
+    "A cor da luz não importa. O suporte não pode ter elemento refletivo nem luminoso.",
+    "O suporte não pode encobrir nada além da borda. Cobrir caractere prejudica a leitura.",
+    "O suporte é permitido, com condições: só cobre a borda e não tem elemento refletivo ou luminoso.",
+    "A norma não impõe essa origem. Ela trata do que o suporte pode ou não encobrir.",
+    "O item 5.6 aceita o suporte, mas ele só pode encobrir a borda e não pode ser luminoso nem refletivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    "palavra",
+    null,
+    null
+   ],
+   "dica": "O suporte é aceito, mas com limites. Pense no que precisa continuar visível para a leitura da placa.",
+   "macete": "Suporte cobre só a borda e não pode brilhar nem refletir."
+  }
+ ]
+}

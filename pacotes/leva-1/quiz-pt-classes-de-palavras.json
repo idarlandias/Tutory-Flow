@@ -1,0 +1,557 @@
+{
+ "chave": "quiz-pt-classes-de-palavras",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Classes de palavras e flexão",
+ "assunto": "Classes de palavras e flexao verbal e nominal",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Classes de palavras",
+  "url": "https://www.todamateria.com.br/classes-de-palavras/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Como achar a classe",
+   "pontos": [
+    {
+     "texto": "Olhe o papel da palavra na frase, não a palavra solta. Em \"vamos jantar\", jantar é verbo. Em \"o jantar atrasou\", é substantivo, porque o artigo o nomeia.",
+     "base": "Substantivação pelo artigo"
+    },
+    {
+     "texto": "Muito ligado a substantivo é pronome indefinido e varia: muitos carros. Muito ligado a verbo, adjetivo ou advérbio é advérbio e não varia: muito cansados.",
+     "base": "Pronome indefinido e advérbio"
+    },
+    {
+     "texto": "Um terço e dois quintos são numerais fracionários. Terceiro é ordinal. Dobro é multiplicativo. Trinta é cardinal.",
+     "base": "Tipos de numeral"
+    }
+   ]
+  },
+  {
+   "titulo": "Que e se",
+   "pontos": [
+    {
+     "texto": "Que retoma um nome? É pronome relativo: o carro que parou. Dá para trocar a oração por \"isso\"? É conjunção integrante: disse que viria (disse isso).",
+     "base": "Funções do que"
+    },
+    {
+     "texto": "Se com valor de \"caso\" é condicional: se chover, fecha. Se que inicia uma dúvida é integrante: não sei se abre (não sei isso).",
+     "base": "Funções do se"
+    },
+    {
+     "texto": "Depois de tão, tanto ou tamanho, o que indica consequência: tão densa que o trânsito parou.",
+     "base": "Conjunção consecutiva"
+    }
+   ]
+  },
+  {
+   "titulo": "Plural e grau",
+   "pontos": [
+    {
+     "texto": "Verbo ou advérbio mais nome: só o segundo varia, como em guarda-chuvas e abaixo-assinados. Substantivo mais adjetivo: os dois variam, como em guardas-civis.",
+     "base": "Plural dos compostos"
+    },
+    {
+     "texto": "Muito alto é superlativo analítico. Altíssimo é sintético. O mais alto da rua é superlativo relativo. Mais alto do que o outro é comparativo.",
+     "base": "Grau do adjetivo"
+    },
+    {
+     "texto": "Use melhor e pior, e não \"mais bom\" e \"mais mau\", ao comparar dois seres.",
+     "base": "Comparativos irregulares"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Em \"O jantar atrasou\", qual é a classe de \"jantar\"?",
+   "verso": "Substantivo. O artigo \"o\" transforma o verbo em nome.",
+   "base": "Substantivação"
+  },
+  {
+   "id": "c02",
+   "frente": "Como saber se \"que\" é pronome relativo?",
+   "verso": "Ele retoma um nome que veio antes e pode ser trocado por \"o qual\": o carro que (o qual) parou.",
+   "base": "Funções do que"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é o plural de guarda-civil e de guarda-chuva?",
+   "verso": "Guardas-civis, porque guarda ali é substantivo. Guarda-chuvas, porque guarda ali é verbo.",
+   "base": "Plural dos compostos"
+  },
+  {
+   "id": "c04",
+   "frente": "Em \"Não sei se ele vem\", o \"se\" é o quê?",
+   "verso": "Conjunção integrante. Teste: não sei isso.",
+   "base": "Funções do se"
+  },
+  {
+   "id": "c05",
+   "frente": "\"Lentíssimo\" está em que grau?",
+   "verso": "Superlativo absoluto sintético: a intensidade vem no sufixo -íssimo.",
+   "base": "Grau do adjetivo"
+  },
+  {
+   "id": "c06",
+   "frente": "Que ideia \"como\" traz em \"Como chovia, parei\"?",
+   "verso": "Causa. Equivale a \"porque\" e, com esse valor, vem no começo do período.",
+   "base": "Conjunção causal"
+  },
+  {
+   "id": "c07",
+   "frente": "\"Tão... que\" indica qual relação?",
+   "verso": "Consequência. O que vem depois do \"que\" é o resultado.",
+   "base": "Conjunção consecutiva"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a frase em que \"jantar\" é substantivo.",
+   "alternativas": [
+    "Os guardas vão jantar no posto.",
+    "O jantar dos guardas atrasou.",
+    "Quem jantar tarde perderá o ônibus.",
+    "A equipe quer jantar mais cedo.",
+    "Vamos jantar depois do plantão."
+   ],
+   "correta": "B",
+   "base": "Substantivação de verbo pelo artigo",
+   "trecho": "antecede o substantivo para dar um sentido determinado ou indeterminado",
+   "explicacao": "A palavra muda de classe conforme o papel na frase. Com artigo antes, \"o jantar\" passa a nomear a refeição e vira substantivo. Nas outras frases, \"jantar\" indica ação e é verbo.",
+   "comentarios": [
+    "Aqui \"jantar\" é o verbo principal da locução \"vão jantar\" e indica ação, sem artigo antes.",
+    "O artigo \"o\" antes da palavra dá nome a uma refeição. É o artigo que transforma o verbo em substantivo.",
+    "Aqui \"jantar\" é verbo no futuro do subjuntivo, com o sujeito \"quem\". Não há artigo que o transforme em nome.",
+    "Aqui \"jantar\" é infinitivo e completa o verbo \"quer\", como ação que a equipe deseja praticar.",
+    "Aqui \"jantar\" forma com \"vamos\" uma locução verbal que indica ação futura, portanto continua verbo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja qual palavra vem logo antes de \"jantar\" em cada frase e se ali ela nomeia algo ou indica ação.",
+   "macete": "Artigo antes do verbo faz dele um substantivo: o jantar, o falar, o olhar."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em \"Muitos condutores dirigem muito cansados\", as palavras \"muitos\" e \"muito\" são, nessa ordem:",
+   "alternativas": [
+    "advérbio e pronome indefinido.",
+    "advérbio e advérbio.",
+    "pronome indefinido e substantivo.",
+    "pronome indefinido e advérbio.",
+    "pronome indefinido e conjunção."
+   ],
+   "correta": "D",
+   "base": "Pronome indefinido e advérbio de intensidade",
+   "trecho": "modifica o verbo, o adjetivo ou outro advérbio",
+   "explicacao": "Ligado a substantivo, muito é pronome indefinido e vai para o plural: muitos condutores. Ligado a adjetivo, é advérbio e fica invariável: muito cansados. A banca aproveita a semelhança das duas formas.",
+   "comentarios": [
+    "A ordem está trocada: quem varia e acompanha substantivo é o pronome, e quem intensifica o adjetivo é o advérbio.",
+    "Só \"muito\" é advérbio. \"Muitos\" está no plural porque acompanha condutores, e advérbio não varia.",
+    "\"Muito\" não dá nome a nada na frase. Ele aumenta a intensidade de cansados, papel próprio do advérbio.",
+    "\"Muitos\" acompanha o substantivo condutores e varia com ele. \"Muito\" intensifica o adjetivo cansados e não varia.",
+    "\"Muito\" não liga orações nem termos. Ele modifica o adjetivo cansados, por isso é advérbio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte a que palavra cada uma se liga e repare em qual delas mudou para concordar com a vizinha.",
+   "macete": "Muitos carros: varia, é pronome. Muito cansados: não varia, é advérbio."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase em que há numeral fracionário.",
+   "alternativas": [
+    "Dois terços da pista foram interditados.",
+    "O terceiro carro da fila foi vistoriado.",
+    "Trinta condutores fizeram o teste.",
+    "O conserto custou o dobro do previsto.",
+    "O décimo candidato entrou atrasado."
+   ],
+   "correta": "A",
+   "base": "Numeral: cardinal, ordinal, multiplicativo e fracionário",
+   "explicacao": "O fracionário indica parte de um todo: metade, um terço, dois terços. A troca da banca é pôr ao lado \"terceiro\" e \"décimo\", que nas frases indicam posição.",
+   "comentarios": [
+    "\"Dois terços\" indica partes de um todo dividido em três. Isso é numeral fracionário.",
+    "\"Terceiro\" indica posição em uma sequência, portanto é numeral ordinal, e não parte de um todo.",
+    "\"Trinta\" indica quantidade exata, portanto é numeral cardinal, e não parte de um todo.",
+    "\"Dobro\" indica multiplicação por dois, portanto é numeral multiplicativo, o contrário de uma fração.",
+    "\"Décimo\" aqui indica o lugar do candidato na ordem de entrada, portanto é ordinal, e não a décima parte."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que cada numeral indica: quantidade, posição, multiplicação ou parte de um todo.",
+   "macete": "Cardinal conta, ordinal ordena, multiplicativo multiplica e fracionário divide."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Assinale a frase em que \"que\" é pronome relativo.",
+   "alternativas": [
+    "O guarda disse que a rua estava livre.",
+    "É preciso que o condutor reduza a velocidade.",
+    "Choveu tanto que a ponte fechou.",
+    "Espero que a prova comece no horário.",
+    "O carro que estava na calçada foi removido."
+   ],
+   "correta": "E",
+   "base": "Que: pronome relativo e conjunção",
+   "trecho": "Introduzem orações subordinadas substantivas",
+   "explicacao": "O pronome relativo retoma um nome que veio antes e aceita a troca por \"o qual\". Quando a oração inteira pode virar \"isso\", o que é conjunção integrante. Com \"tanto\" antes, indica consequência.",
+   "comentarios": [
+    "\"Que\" não retoma nome nenhum. Ele inicia o que foi dito (disse isso), portanto é conjunção integrante.",
+    "A oração pode ser trocada por \"isso\" (isso é preciso), portanto \"que\" é conjunção integrante.",
+    "\"Que\" vem depois de \"tanto\" e mostra o resultado da chuva, portanto é conjunção consecutiva.",
+    "A oração completa o verbo espero (espero isso), portanto \"que\" é conjunção integrante.",
+    "\"Que\" retoma o carro e pode ser trocado por \"o qual\": o carro o qual estava na calçada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Tente trocar a palavra por \"o qual\" e veja em qual frase o sentido se mantém.",
+   "macete": "Que trocado por \"o qual\" é relativo. Se a oração inteira vira \"isso\", o que é conjunção integrante."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Assinale a frase em que \"se\" é conjunção integrante.",
+   "alternativas": [
+    "Se chover, a via será fechada.",
+    "O motorista feriu-se no pulso.",
+    "Não sei se a via será liberada hoje.",
+    "Siga em frente se o sinal abrir.",
+    "Consertou-se a grade do canteiro."
+   ],
+   "correta": "C",
+   "base": "Se: integrante, condicional e pronome",
+   "trecho": "Não sei se devo voltar lá.",
+   "explicacao": "A conjunção integrante inicia uma oração que pode ser trocada por \"isso\": não sei isso. A condicional pode ser trocada por \"caso\". Ligado ao verbo por hífen, \"se\" é pronome.",
+   "comentarios": [
+    "\"Se\" equivale a \"caso\" e apresenta uma condição, portanto é conjunção condicional.",
+    "\"Se\" mostra que a ação voltou para o próprio motorista, portanto é pronome reflexivo, e não conjunção.",
+    "A oração completa o verbo sei e pode virar \"isso\": não sei isso. Esse é o papel da conjunção integrante.",
+    "\"Se\" equivale a \"caso\" mesmo no meio do período, portanto a conjunção é condicional.",
+    "A grade foi consertada: \"se\" marca a voz passiva e é pronome apassivador, e não conjunção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Tente trocar a oração inteira por \"isso\" e, depois, trocar \"se\" por \"caso\".",
+   "macete": "Se trocado por \"caso\" é condicional. Se a oração inteira vira \"isso\", o se é conjunção integrante."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em \"Como a ponte estava interditada, o ônibus mudou de rota\", a palavra \"como\" indica:",
+   "alternativas": [
+    "causa.",
+    "comparação.",
+    "conformidade.",
+    "condição.",
+    "finalidade."
+   ],
+   "correta": "A",
+   "base": "Conjunção causal: como, porque, já que",
+   "explicacao": "\"Como\" no início do período, com o fato que provoca o outro, tem valor de causa. A mesma palavra pode comparar ou indicar conformidade, e é nessa variação que a banca aposta.",
+   "comentarios": [
+    "A interdição é o motivo da mudança de rota. Troque por \"porque\": o ônibus mudou de rota porque a ponte estava interditada.",
+    "\"Como\" compara em frases do tipo \"dirige como um profissional\". Aqui não há dois seres nem ações comparados.",
+    "Haveria conformidade em \"fiz como o manual manda\". Aqui a ponte não dá uma instrução, dá um motivo.",
+    "A frase não traz hipótese: a ponte estava mesmo interditada. Condição pediria \"se\" ou \"caso\".",
+    "Finalidade mostra um objetivo e pede \"para que\". A interdição veio antes da mudança e a provocou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte qual relação existe entre a interdição e a mudança de rota. Depois, troque \"como\" por outra conjunção.",
+   "macete": "Como no começo do período, com valor de \"já que\", indica causa."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase em que \"com\" indica instrumento.",
+   "alternativas": [
+    "O guarda saiu com o colega de turno.",
+    "Com a chuva, a avenida alagou.",
+    "O motorista dirigia com cuidado.",
+    "A agente abriu a caixa com uma chave.",
+    "Ela viajou com os dois filhos."
+   ],
+   "correta": "D",
+   "base": "Preposição com: instrumento, companhia, causa e modo",
+   "trecho": "Ele cortou a árvore com o machado.",
+   "explicacao": "Pergunte o que o termo é para a ação. Objeto usado para agir é instrumento: abriu com uma chave. Pessoa que vai junto é companhia, fato que provoca é causa e maneira de agir é modo.",
+   "comentarios": [
+    "O colega fez companhia ao guarda. O valor é de companhia, porque o colega não é objeto usado na ação.",
+    "A chuva provocou o alagamento. O valor é de causa: a avenida alagou por causa da chuva.",
+    "\"Com cuidado\" mostra a maneira de dirigir e equivale a \"cuidadosamente\", portanto o valor é de modo.",
+    "A chave é o objeto usado para abrir a caixa, o que caracteriza valor de instrumento.",
+    "Os filhos acompanharam a viagem. O valor é de companhia, e não de objeto usado na ação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte o que o termo com \"com\" representa para a ação: pessoa, motivo, maneira ou objeto usado.",
+   "macete": "Com alguém é companhia; com objeto usado é instrumento; com cuidado é modo; com a chuva é causa."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em \"A neblina era tão densa que o trânsito parou\", a oração \"que o trânsito parou\" indica:",
+   "alternativas": [
+    "causa.",
+    "consequência.",
+    "concessão.",
+    "finalidade.",
+    "proporção."
+   ],
+   "correta": "B",
+   "base": "Conjunção consecutiva: tão... que",
+   "trecho": "Foi tamanho o susto que ela desmaiou.",
+   "explicacao": "Depois de tão, tanto ou tamanho, o \"que\" inicia a consequência. A pegadinha é marcar causa: a causa está na frase, mas na outra oração.",
+   "comentarios": [
+    "A causa é a neblina densa, que está na primeira parte da frase. A oração iniciada por \"que\" mostra o efeito.",
+    "A parada do trânsito é o resultado da neblina densa. O par \"tão... que\" é a marca dessa relação.",
+    "Concessão mostra um obstáculo que não impede o fato e pede \"embora\". Aqui a neblina levou à parada.",
+    "O trânsito não parou como objetivo de ninguém. Finalidade pediria \"para que\" ou \"a fim de que\".",
+    "Não há duas ações que crescem juntas, como em \"à medida que\". Há um fato e seu resultado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare na palavra \"tão\" e pense em qual dos dois fatos aconteceu primeiro.",
+   "macete": "Tão, tanto ou tamanho, seguido de que: vem aí a consequência."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Assinale a opção em que o plural de \"guarda-civil\", \"guarda-chuva\" e \"abaixo-assinado\" está correto.",
+   "alternativas": [
+    "guarda-civis, guarda-chuvas, abaixo-assinados",
+    "guardas-civis, guardas-chuvas, abaixo-assinados",
+    "guardas-civis, guarda-chuvas, abaixos-assinados",
+    "guarda-civis, guardas-chuvas, abaixo-assinados",
+    "guardas-civis, guarda-chuvas, abaixo-assinados"
+   ],
+   "correta": "E",
+   "base": "Plural dos substantivos compostos",
+   "trecho": "Apenas o segundo elemento passa para o plural.",
+   "explicacao": "Palavra variável mais palavra variável: os dois elementos vão ao plural. Verbo ou advérbio mais nome: só o segundo vai. O segredo é ver se \"guarda\" é a pessoa ou a ação de guardar.",
+   "comentarios": [
+    "Em guarda-civil, \"guarda\" é a pessoa, um substantivo. Por isso também vai para o plural: guardas-civis.",
+    "Em guarda-chuva, \"guarda\" é o verbo guardar e não varia. O plural certo é guarda-chuvas.",
+    "Em abaixo-assinado, \"abaixo\" é advérbio e não varia. O plural certo é abaixo-assinados.",
+    "As duas formas com \"guarda\" estão trocadas: varia o substantivo de guardas-civis e fica parado o verbo de guarda-chuvas.",
+    "Em guarda-civil os dois elementos são nomes e variam. Nos outros, o primeiro é verbo ou advérbio e fica parado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Em cada composto, veja se o primeiro elemento é nome, verbo ou advérbio. Isso decide se ele varia.",
+   "macete": "Nome varia; verbo e advérbio ficam parados: guardas-civis, guarda-chuvas, abaixo-assinados."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Assinale a frase em que o adjetivo está no superlativo absoluto sintético.",
+   "alternativas": [
+    "A fila do posto estava muito longa.",
+    "A fila do posto era a mais longa do bairro.",
+    "A fila do posto estava longuíssima.",
+    "A fila do posto era mais longa do que a outra.",
+    "A fila do posto era tão longa quanto a outra."
+   ],
+   "correta": "C",
+   "base": "Grau do adjetivo",
+   "trecho": "Ele é responsabilíssimo.",
+   "explicacao": "Sintético quer dizer em uma só palavra: longuíssima. O analítico usa palavra separada: muito longa. Quando há um conjunto ou outro ser na comparação, o grau é relativo ou comparativo.",
+   "comentarios": [
+    "A intensidade vem de uma palavra separada, \"muito\". Esse é o superlativo absoluto analítico.",
+    "A fila é destacada dentro de um conjunto, as do bairro. Esse é o superlativo relativo.",
+    "A intensidade vem no próprio adjetivo, pelo sufixo -íssimo, e não há comparação com outra fila.",
+    "Há dois seres comparados com \"mais... do que\". Esse é o comparativo de superioridade.",
+    "Há dois seres comparados com \"tão... quanto\". Esse é o comparativo de igualdade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre o que quer dizer \"sintético\" e veja se a intensidade está dentro do adjetivo ou em outra palavra.",
+   "macete": "Sintético é uma palavra só, com sufixo. Analítico usa palavra separada: muito alto."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"O asfalto novo é ______ do que o antigo, mas a sinalização desta rua é ______ do que a da outra.\"",
+   "alternativas": [
+    "mais bom / pior",
+    "melhor / pior",
+    "melhor / mais má",
+    "mais melhor / mais pior",
+    "mais bom / mais má"
+   ],
+   "correta": "B",
+   "base": "Comparativos irregulares: melhor e pior",
+   "explicacao": "Ao comparar dois seres, bom vira melhor e mau ou má vira pior. Essas formas já contêm a ideia de superioridade e dispensam o \"mais\".",
+   "comentarios": [
+    "\"Pior\" está certo, mas o comparativo de bom, ao comparar dois asfaltos, é melhor, e não \"mais bom\".",
+    "Bom e mau têm comparativo próprio, melhor e pior, usado quando se comparam dois seres.",
+    "\"Melhor\" está certo, mas o comparativo de má, ao comparar duas sinalizações, é pior, e não \"mais má\".",
+    "Melhor e pior já trazem a ideia de \"mais\". Repetir a palavra é erro na norma-padrão.",
+    "Nenhuma das duas formas serve para comparar dois seres. As formas próprias são melhor e pior."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Dois seres são comparados na mesma qualidade. Lembre as formas próprias de \"bom\" e \"mau\" nesse caso.",
+   "macete": "Bom vira melhor e mau vira pior. Nenhum dos dois aceita \"mais\" na frente."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Em \"Esta vaga é minha; a sua fica no outro lado\", as palavras \"esta\", \"minha\" e \"sua\" são, nessa ordem, pronomes:",
+   "alternativas": [
+    "possessivo, possessivo e demonstrativo.",
+    "demonstrativo, pessoal e pessoal.",
+    "indefinido, possessivo e possessivo.",
+    "demonstrativo, possessivo e possessivo.",
+    "relativo, possessivo e demonstrativo."
+   ],
+   "correta": "D",
+   "base": "Pronomes demonstrativos e possessivos",
+   "trecho": "indicando a relação das pessoas do discurso, posse e posições",
+   "explicacao": "Demonstrativo aponta a posição do ser: esta, essa, aquela. Possessivo diz a quem ele pertence: minha, sua, nossa. \"Sua\" continua possessivo mesmo quando a palavra vaga fica subentendida.",
+   "comentarios": [
+    "\"Esta\" aponta a vaga, não diz de quem ela é. E \"sua\" indica posse, não posição.",
+    "Pessoais são eu, me, mim, você. \"Minha\" e \"sua\" ligam a vaga a quem a possui, portanto são possessivos.",
+    "Indefinido é vago, como alguma ou certa. \"Esta\" aponta uma vaga determinada, portanto é demonstrativo.",
+    "\"Esta\" mostra a posição da vaga em relação a quem fala. \"Minha\" e \"sua\" dizem de quem é cada vaga.",
+    "\"Esta\" não retoma nome para ligar orações, como faz o relativo. E \"sua\" indica posse."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Para cada palavra, pergunte: ela mostra onde está a vaga ou diz de quem ela é?",
+   "macete": "Este, esse e aquele apontam. Meu, teu e seu dizem de quem é."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Compare: I. Os idosos têm prioridade no embarque. II. Os passageiros idosos têm prioridade no embarque. A palavra \"idosos\" é:",
+   "alternativas": [
+    "substantivo em I e adjetivo em II.",
+    "adjetivo em I e substantivo em II.",
+    "substantivo nas duas frases.",
+    "adjetivo nas duas frases.",
+    "substantivo em I e advérbio em II."
+   ],
+   "correta": "A",
+   "base": "Substantivo e adjetivo em contexto",
+   "trecho": "nomeia os seres em geral",
+   "explicacao": "A mesma palavra pode nomear ou qualificar. Se há outro substantivo a que ela se liga, é adjetivo. Se ela mesma dá nome aos seres, com artigo antes, é substantivo.",
+   "comentarios": [
+    "Em I, a palavra nomeia as pessoas e vem com artigo. Em II, dá uma característica ao substantivo passageiros.",
+    "A ordem está trocada. Em II já existe um substantivo, passageiros, e idosos só o qualifica.",
+    "Em II, quem nomeia as pessoas é passageiros. \"Idosos\" apenas diz como eles são, portanto é adjetivo.",
+    "Em I não há outro nome para ser qualificado. \"Os idosos\" é o próprio nome das pessoas, portanto é substantivo.",
+    "Advérbio não varia nem qualifica substantivo. Em II, \"idosos\" concorda com passageiros e é adjetivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja se em cada frase existe outro nome ao qual \"idosos\" se liga.",
+   "macete": "Se dá nome, é substantivo. Se qualifica outro nome, é adjetivo."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Assinale a opção que substitui \"Assim que\" sem mudar o sentido de \"Assim que o guincho chegou, a pista foi liberada\".",
+   "alternativas": [
+    "Ainda que",
+    "Para que",
+    "A menos que",
+    "De modo que",
+    "Logo que"
+   ],
+   "correta": "E",
+   "base": "Conjunção temporal: assim que, logo que, quando",
+   "explicacao": "\"Assim que\" marca o momento imediatamente anterior ao outro fato, portanto é conjunção temporal. \"Logo que\" faz o mesmo papel. As outras trazem concessão, finalidade, condição ou consequência.",
+   "comentarios": [
+    "\"Ainda que\" é concessiva e traria um obstáculo, e não o momento em que a pista foi liberada.",
+    "\"Para que\" indica finalidade. A chegada do guincho não foi o objetivo da liberação da pista.",
+    "\"A menos que\" indica condição que impediria o fato. Na frase, o guincho chegou e a pista abriu.",
+    "\"De modo que\" indica consequência. A chegada do guincho é o momento que abre a frase, e não o resultado da liberação.",
+    "\"Assim que\" e \"logo que\" indicam tempo: um fato acontece imediatamente depois do outro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Descubra qual ideia \"assim que\" traz: tempo, condição, finalidade ou outra. Depois, ache a conjunção da mesma família.",
+   "macete": "Assim que, logo que, mal e quando são da família do tempo."
+  }
+ ]
+}

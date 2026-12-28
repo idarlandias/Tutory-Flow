@@ -1,0 +1,494 @@
+{
+ "chave": "quiz-di-poderes-administrativos",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Poderes administrativos e poder de polícia",
+ "assunto": "Poderes administrativos (com foco no poder de policia)",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código Tributário Nacional, art. 78, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem é quem entre os poderes",
+   "pontos": [
+    {
+     "texto": "Vinculado: a lei deixa um único comportamento possível. Discricionário: a lei deixa margem para avaliar conveniência e oportunidade, dentro dos limites dela.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "Hierárquico serve para ordenar, fiscalizar, rever, delegar e avocar. A ordem se cumpre, exceto quando manifestamente ilegal.",
+     "base": "Lei 8.112/1990, art. 116, IV"
+    },
+    {
+     "texto": "Disciplinar pune quem tem vínculo com a administração. A autoridade que sabe da irregularidade é obrigada a apurar.",
+     "base": "Lei 8.112/1990, art. 143"
+    },
+    {
+     "texto": "Regulamentar detalha a lei. O decreto não cria direito, obrigação nem proibição que a lei não previu.",
+     "base": "CF, art. 5º, II"
+    }
+   ]
+  },
+  {
+   "titulo": "Poder de polícia no trânsito",
+   "pontos": [
+    {
+     "texto": "O exercício é regular quando vem do órgão competente, nos limites da lei e com o processo legal, sem abuso ou desvio.",
+     "base": "CTN, art. 78, parágrafo único"
+    },
+    {
+     "texto": "Ciclo de polícia: ordem (a regra), consentimento (licença ou autorização), fiscalização e sanção.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "No CTB, a ordem, o consentimento e a fiscalização têm um objetivo prioritário: proteger a vida e a integridade física.",
+     "base": "CTB, art. 269, § 1º"
+    },
+    {
+     "texto": "O STF admite que a guarda municipal multe no trânsito e que uma empresa da administração indireta receba esse poder, com condições.",
+     "base": "STF, Temas 472 e 532"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinha do abuso",
+   "pontos": [
+    {
+     "texto": "No excesso, o agente passa do limite da competência. No desvio, ele é competente, mas busca fim diferente do previsto em lei.",
+     "base": "Lei 4.717/1965, art. 2º, parágrafo único"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quais são as quatro fases do ciclo de polícia?",
+   "verso": "Ordem, consentimento, fiscalização e sanção.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando o poder de polícia é regular, segundo o CTN?",
+   "verso": "Quando exercido pelo órgão competente, nos limites da lei, com processo legal e sem abuso ou desvio.",
+   "base": "CTN, art. 78, parágrafo único"
+  },
+  {
+   "id": "c03",
+   "frente": "Que elemento do ato é atingido pelo excesso de poder?",
+   "verso": "A competência: o ato não estava nas atribuições legais do agente.",
+   "base": "Lei 4.717/1965, art. 2º, parágrafo único, a"
+  },
+  {
+   "id": "c04",
+   "frente": "O exercício regular do poder de polícia pode gerar qual tributo?",
+   "verso": "Taxa.",
+   "base": "CTN, art. 77"
+  },
+  {
+   "id": "c05",
+   "frente": "Quais são os três atributos mais citados do poder de polícia?",
+   "verso": "Discricionariedade, autoexecutoriedade e coercibilidade.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c06",
+   "frente": "A guarda municipal pode aplicar multa de trânsito?",
+   "verso": "Pode, segundo o STF, se a lei lhe atribuir o poder de polícia de trânsito.",
+   "base": "STF, Tema 472"
+  },
+  {
+   "id": "c07",
+   "frente": "Quais são os três requisitos para avocar competência?",
+   "verso": "Caráter excepcional, motivo relevante justificado e tempo limitado.",
+   "base": "Lei 9.784/1999, art. 15"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Pelo Código Tributário Nacional, o poder de polícia é regular quando exercido pelo órgão competente, nos limites da lei e com observância do processo legal. Se a atividade for discricionária, exige-se ainda que ela ocorra:",
+   "alternativas": [
+    "com prévia autorização do Poder Judiciário.",
+    "com a concordância do particular fiscalizado.",
+    "sem abuso ou desvio de poder.",
+    "sem direito de recurso para o particular.",
+    "com homologação do Poder Legislativo."
+   ],
+   "correta": "C",
+   "base": "CTN, art. 78, parágrafo único",
+   "trecho": "tratando-se de atividade que a lei tenha como discricionária, sem abuso ou desvio de poder",
+   "explicacao": "O CTN monta a lista do exercício regular: órgão competente, limites da lei, processo legal e, na atividade discricionária, ausência de abuso ou desvio. A banca inventa autorizações de outros Poderes que a lei não pede.",
+   "comentarios": [
+    "O CTN não pede ordem judicial. Ele exige órgão competente, limites da lei e processo legal.",
+    "A limitação se impõe pelo interesse público. O consentimento do fiscalizado não aparece entre os requisitos.",
+    "É o fecho do art. 78, parágrafo único: na atividade discricionária, a escolha não pode virar abuso nem desvio.",
+    "O artigo manda observar o processo legal. Negar qualquer defesa seria o contrário disso.",
+    "A lei fixa os limites, mas cada ato de fiscalização não passa por aprovação do Legislativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "conceito",
+    null,
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Pense no que transforma uma escolha permitida pela lei em uma escolha ilegal.",
+   "macete": "Polícia regular: órgão competente, limite da lei, processo legal e nada de abuso."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma fiscal podia, por lei, advertir e multar. A interdição de estabelecimento cabia só à diretora do órgão. Para proteger os clientes, a fiscal interditou uma padaria. Houve:",
+   "alternativas": [
+    "desvio de poder, com defeito na finalidade.",
+    "excesso de poder, com defeito na competência.",
+    "excesso de poder, com defeito na finalidade.",
+    "desvio de poder, com defeito na competência.",
+    "exercício regular do poder de polícia."
+   ],
+   "correta": "B",
+   "base": "Lei 4.717/1965, art. 2º, parágrafo único, a",
+   "trecho": "quando o ato não se incluir nas atribuições legais do agente que o praticou",
+   "explicacao": "Quem vai além do que a lei lhe atribuiu comete excesso de poder. O desvio é diferente: o agente é competente, mas mira um fim que a lei não previu. A intenção de proteger os clientes afasta o desvio, e não o excesso.",
+   "comentarios": [
+    "O fim buscado era proteger o público, o mesmo da lei. O que faltou foi atribuição para interditar.",
+    "A interdição não estava nas atribuições da fiscal. Ultrapassar esse limite é excesso, vício de competência.",
+    "A figura é mesmo o excesso, mas ele atinge a competência. O defeito na finalidade é próprio do desvio.",
+    "No desvio, a pessoa é competente e busca outro fim. Aqui ela não podia praticar o ato.",
+    "Boa intenção não cria competência. O exercício regular exige que a medida caiba ao agente que a pratica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte primeiro se ela podia praticar aquele ato. Só depois olhe para o objetivo.",
+   "macete": "Excesso: passou do limite da competência. Desvio: trocou a finalidade."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No mesmo dia, o Município multou uma motorista por estacionar em local proibido e suspendeu um servidor que faltou ao serviço sem justificativa. Os atos decorrem, respectivamente, dos poderes:",
+   "alternativas": [
+    "disciplinar e hierárquico.",
+    "hierárquico e de polícia.",
+    "de polícia e regulamentar.",
+    "de polícia e disciplinar.",
+    "disciplinar e de polícia."
+   ],
+   "correta": "D",
+   "base": "Doutrina: poder de polícia e poder disciplinar",
+   "explicacao": "O que separa os dois poderes é o vínculo. O de polícia limita direitos dos particulares em geral. O disciplinar pune faltas de quem está sujeito à disciplina interna da administração.",
+   "comentarios": [
+    "A motorista não tem vínculo interno com o Município, então a multa dela não é disciplinar.",
+    "Não há hierarquia entre o Município e a motorista, e a punição do servidor não é poder de polícia.",
+    "O primeiro está certo, mas suspender servidor é punir falta. Regulamentar é detalhar a lei por decreto.",
+    "A multa limita a conduta de um particular. A suspensão pune a falta de quem tem vínculo com a administração.",
+    "A ordem está trocada: a polícia alcança o particular em geral, e a disciplina alcança quem tem vínculo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja qual das duas pessoas punidas tem ligação interna com a administração.",
+   "macete": "Punir quem está dentro é disciplinar. Limitar quem está fora é polícia."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Segundo o Código de Trânsito Brasileiro, a ordem, o consentimento, a fiscalização e as medidas administrativas e coercitivas das autoridades de trânsito e seus agentes têm por objetivo prioritário:",
+   "alternativas": [
+    "a proteção à vida e à incolumidade física da pessoa.",
+    "a fluidez da circulação e a redução dos congestionamentos.",
+    "a conservação das vias e do patrimônio público.",
+    "a arrecadação dos valores destinados à sinalização.",
+    "a punição do infrator e a reparação dos danos."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 269, § 1º",
+   "trecho": "terão por objetivo prioritário a proteção à vida e à incolumidade física da pessoa",
+   "explicacao": "O CTB usa as palavras do ciclo de polícia (ordem, consentimento e fiscalização) e aponta um objetivo prioritário para elas: a vida e a integridade física. As outras finalidades parecem razoáveis, mas não são a que a lei escolheu.",
+   "comentarios": [
+    "É o texto do art. 269, § 1º: a pessoa vem em primeiro lugar em toda a atuação de polícia de trânsito.",
+    "A fluidez interessa ao trânsito, mas não é o objetivo prioritário que o art. 269, § 1º, indica.",
+    "O artigo põe a pessoa em primeiro lugar, e não a via ou os bens do poder público.",
+    "Arrecadar não é o fim das medidas. O objetivo prioritário escrito na lei é proteger a pessoa.",
+    "As medidas administrativas nem se confundem com penalidade. O CTB fala em proteger vida e integridade física."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no valor que o Código coloca acima dos demais em toda ação do agente.",
+   "macete": "Ordem, consentimento e fiscalização no trânsito: primeiro, a vida."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Depois de conferir os documentos exigidos, a Prefeitura expediu alvará de licença para uma empresa abrir uma loja. No ciclo de polícia, a expedição da licença corresponde à fase de:",
+   "alternativas": [
+    "ordem.",
+    "fiscalização.",
+    "sanção.",
+    "coerção.",
+    "consentimento."
+   ],
+   "correta": "E",
+   "base": "Doutrina: ciclo de polícia (ordem, consentimento, fiscalização e sanção)",
+   "explicacao": "O ciclo tem quatro fases. A ordem cria o limite, o consentimento libera a atividade, a fiscalização verifica e a sanção pune. Licença e autorização são as duas formas de consentimento.",
+   "comentarios": [
+    "A ordem é a regra que limita e fixa condições. Ela já existia antes de a empresa pedir o alvará.",
+    "Fiscalizar é verificar se a regra e as condições estão sendo cumpridas. O alvará é a permissão para começar.",
+    "A sanção é a medida contra quem descumpre a ordem. A empresa não cometeu infração alguma.",
+    "Não houve uso de força nem imposição. A administração aceitou um pedido que cumpria os requisitos.",
+    "A licença é ato pelo qual a administração concorda com o exercício da atividade. É a fase do consentimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Coloque os fatos em sequência: regra, liberação, verificação e punição.",
+   "macete": "Ciclo de polícia: manda, consente, fiscaliza e pune."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma lei municipal delegou a aplicação de multas de trânsito a uma sociedade de economia mista. Segundo a tese do STF no Tema 532, essa delegação é:",
+   "alternativas": [
+    "constitucional, ainda que a empresa atue em regime de concorrência.",
+    "inconstitucional, pois só pessoa jurídica de direito público pode multar.",
+    "constitucional, se ela tiver capital majoritariamente público e não atuar em concorrência.",
+    "constitucional apenas para fiscalizar, proibida a aplicação da multa.",
+    "constitucional, mesmo que o capital seja majoritariamente privado, se houver lei."
+   ],
+   "correta": "C",
+   "base": "STF, Tema 532 da repercussão geral (RE 633.782)",
+   "trecho": "de capital social majoritariamente público",
+   "explicacao": "O STF aceitou delegar o poder de polícia a pessoa de direito privado, desde que por lei e dentro da administração indireta. Também é preciso ter capital majoritariamente público, prestar exclusivamente serviço próprio do Estado e não concorrer no mercado.",
+   "comentarios": [
+    "A tese exige regime não concorrencial. Se a empresa disputa mercado, a delegação não se encaixa nela.",
+    "O STF admitiu a delegação a pessoa de direito privado da administração indireta, com condições.",
+    "São condições da tese, somadas à delegação por lei, à prestação exclusiva de serviço próprio do Estado e à presença na administração indireta.",
+    "O caso julgado tratava justamente de multa de trânsito. A tese não limita a delegação à fiscalização.",
+    "A lei é necessária, mas não basta: a tese pede capital social majoritariamente público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Repare em três pontos: a quem a empresa pertence, que serviço presta e se disputa mercado.",
+   "macete": "Tema 532: por lei, na indireta, capital mais público, só serviço do Estado e sem concorrência."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um condutor multado por guarda municipal alegou que a guarda só pode vigiar prédios públicos. Conforme a tese do STF no Tema 472, atribuir à guarda o poder de polícia de trânsito é:",
+   "alternativas": [
+    "inconstitucional, pois a fiscalização de trânsito cabe só à Polícia Militar.",
+    "constitucional, mas só para orientar condutores, sem aplicar sanção.",
+    "inconstitucional, salvo se houver convênio com o Estado.",
+    "constitucional, inclusive para impor sanções administrativas previstas em lei.",
+    "constitucional, desde que cada multa seja confirmada por um juiz."
+   ],
+   "correta": "D",
+   "base": "STF, Tema 472 da repercussão geral (RE 658.570)",
+   "trecho": "inclusive para imposição de sanções administrativas legalmente previstas",
+   "explicacao": "O STF decidiu que a guarda municipal pode exercer o poder de polícia de trânsito e aplicar as sanções administrativas previstas em lei. A banca costuma aceitar a fiscalização e negar a multa, ou exigir convênio.",
+   "comentarios": [
+    "A tese do STF reconhece que a guarda municipal pode receber o poder de polícia de trânsito.",
+    "A tese vai além da orientação: inclui a imposição de sanções administrativas previstas em lei.",
+    "A tese não condiciona a atribuição a convênio com o Estado.",
+    "É a tese: a atribuição é válida e abrange a imposição das sanções administrativas que a lei prevê.",
+    "A sanção administrativa não depende de confirmação judicial. A tese não traz essa exigência."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    "conceito",
+    null,
+    "orgao"
+   ],
+   "dica": "Lembre que poder de polícia não é o mesmo que polícia de segurança pública.",
+   "macete": "Guarda municipal pode receber o trânsito, e com multa."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O poder hierárquico inclui dar ordens a subordinados. Pela Lei 8.112/1990, é dever do servidor federal cumprir as ordens superiores:",
+   "alternativas": [
+    "em qualquer caso, pois só o chefe responde pelo conteúdo delas.",
+    "exceto quando manifestamente ilegais.",
+    "exceto quando lhe parecerem inconvenientes.",
+    "somente quando dadas por escrito.",
+    "somente após confirmação da autoridade máxima do órgão."
+   ],
+   "correta": "B",
+   "base": "Lei 8.112/1990, art. 116, IV",
+   "trecho": "cumprir as ordens superiores, exceto quando manifestamente ilegais",
+   "explicacao": "A hierarquia obriga o subordinado, mas não o leva a praticar uma ilegalidade evidente. A banca troca o motivo da recusa (ilegal por inconveniente) ou fecha a regra com palavras como somente.",
+   "comentarios": [
+    "A lei traz uma exceção expressa. O subordinado não deve cumprir ordem manifestamente ilegal.",
+    "O art. 116, IV, impõe obediência e ressalva a ordem cuja ilegalidade é evidente.",
+    "Discordar da conveniência não autoriza a recusa. A ressalva é a ilegalidade manifesta.",
+    "A lei não condiciona o dever de obediência à forma escrita da ordem.",
+    "O dever nasce da ordem do superior. A lei não exige essa segunda confirmação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "conceito",
+    "palavra",
+    "orgao"
+   ],
+   "dica": "Pense no limite da obediência: o que um subordinado não pode ser levado a praticar?",
+   "macete": "Ordem se cumpre. Ordem manifestamente ilegal, não."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Por motivo relevante e justificado, uma secretária chamou para si, durante trinta dias, uma competência de órgão a ela subordinado. Pela Lei 9.784/1999, houve:",
+   "alternativas": [
+    "avocação, permitida em caráter excepcional e temporário.",
+    "delegação, permitida em caráter excepcional e temporário.",
+    "avocação, permitida como regra e sem prazo.",
+    "delegação, permitida só entre órgãos com hierarquia.",
+    "renúncia de competência do órgão subordinado."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 15",
+   "trecho": "a avocação temporária de competência atribuída a órgão hierarquicamente inferior",
+   "explicacao": "Avocar é puxar a competência de quem está abaixo. A lei exige caráter excepcional, motivo relevante justificado e tempo limitado. Delegar é passar a competência adiante, até a quem não é subordinado.",
+   "comentarios": [
+    "Trazer para si a competência do órgão inferior é avocar. A lei só admite por exceção, por um tempo e com justificativa.",
+    "Na delegação, a competência é passada a outro. Aqui a secretária fez o movimento contrário.",
+    "A figura é essa, mas o art. 15 a trata como excepcional e temporária.",
+    "Não houve transferência a outro órgão. Além disso, a delegação pode ocorrer mesmo sem subordinação.",
+    "A competência é irrenunciável. O órgão inferior não abriu mão dela: foi a superior que a avocou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Observe a direção do movimento: a competência saiu da secretária ou veio para ela?",
+   "macete": "Avocar é puxar de baixo: exceção, por um tempo e com justificativa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Para regulamentar uma lei sobre feiras livres, um prefeito editou decreto que criou, por conta própria, uma taxa de inscrição e uma obrigação que a lei não previa. Nessa parte, o decreto é:",
+   "alternativas": [
+    "válido, pois decreto e lei têm a mesma força.",
+    "válido, desde que publicado na imprensa oficial.",
+    "inválido, pois só a Câmara Municipal edita decreto regulamentar.",
+    "inválido só quanto à taxa, pois decreto pode criar obrigação.",
+    "inválido, pois o regulamento detalha a lei e não cria dever novo."
+   ],
+   "correta": "E",
+   "base": "CF, art. 5º, II; doutrina sobre poder regulamentar",
+   "trecho": "ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei",
+   "explicacao": "O regulamento existe para que a lei seja executada. Ele não inova: não cria direito, obrigação nem proibição. Se a lei das feiras não previu a taxa nem a obrigação, o decreto não podia prever.",
+   "comentarios": [
+    "O decreto regulamentar está abaixo da lei. Ele a detalha e não pode concorrer com ela.",
+    "A publicação é necessária, mas não corrige o conteúdo que foi além da lei.",
+    "Regulamentar a lei por decreto cabe ao chefe do Executivo. O problema está no conteúdo criado.",
+    "Obrigação nova também precisa de lei. O decreto passou do limite nos dois pontos.",
+    "O poder regulamentar explica a lei para que seja cumprida. Dever e cobrança novos dependem de lei."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    "palavra",
+    null
+   ],
+   "dica": "Compare o que a lei dizia com o que o decreto acrescentou.",
+   "macete": "Decreto explica a lei. Quem cria obrigação é a lei."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Uma lei municipal lista os requisitos de certa licença e manda concedê-la a quem os cumprir. Rosa cumpriu todos, mas o pedido foi negado porque o servidor achou o momento inoportuno. A negativa é:",
+   "alternativas": [
+    "legal, pois toda licença é ato discricionário.",
+    "legal, desde que a decisão esteja motivada por escrito.",
+    "ilegal, pois só o Judiciário pode negar uma licença.",
+    "ilegal, pois o ato é vinculado e não admite juízo de oportunidade.",
+    "ilegal, pois o ato é discricionário e exige aval da Câmara."
+   ],
+   "correta": "D",
+   "base": "Doutrina: poder vinculado",
+   "explicacao": "No poder vinculado, a lei fixa os requisitos e deixa um único comportamento possível. Conveniência e oportunidade só entram no poder discricionário. Por isso a licença se distingue da autorização, que admite essa avaliação.",
+   "comentarios": [
+    "A licença é ato vinculado. Cumpridos os requisitos da lei, não sobra escolha por oportunidade.",
+    "Motivar não basta. Em ato vinculado, a oportunidade não é razão válida para negar.",
+    "A administração pode negar a licença, mas só quando falta um requisito da lei.",
+    "A lei já definiu a resposta: requisitos cumpridos, licença concedida. O servidor não tinha margem para escolher.",
+    "O defeito é outro: o ato não é discricionário, e a Câmara não aprova licenças individuais."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    null,
+    "conceito"
+   ],
+   "dica": "Verifique se a lei deixou alguma escolha a quem analisa o pedido.",
+   "macete": "Licença é vinculada: cumpriu, levou. Autorização é discricionária."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Uma chefe de setor federal ficou sabendo que um subordinado desviava material do depósito. Quanto à apuração, a Lei 8.112/1990 diz que a autoridade que tem ciência de irregularidade:",
+   "alternativas": [
+    "pode promovê-la, conforme sua conveniência.",
+    "deve promovê-la só se houver denúncia escrita da vítima.",
+    "é obrigada a promovê-la de imediato.",
+    "deve aguardar o fim do processo criminal.",
+    "deve aplicar a pena na hora, sem processo."
+   ],
+   "correta": "C",
+   "base": "Lei 8.112/1990, art. 143",
+   "trecho": "é obrigada a promover a sua apuração imediata",
+   "explicacao": "Escolher a pena pode envolver avaliação, mas apurar não é opcional. A autoridade que sabe da irregularidade é obrigada a agir logo, com sindicância ou processo disciplinar. A troca clássica é obrigada por poderá.",
+   "comentarios": [
+    "A lei usa a palavra obrigada. Deixar a apuração à conveniência troca o dever por uma faculdade.",
+    "O art. 143 parte da ciência da irregularidade. Não condiciona o dever a denúncia de uma vítima.",
+    "É o comando do art. 143: quem sabe da irregularidade tem de promover a apuração imediata.",
+    "As esferas são independentes. A apuração administrativa não precisa esperar a Justiça criminal.",
+    "A lei manda apurar, com ampla defesa ao acusado. Punir sem processo viola esse direito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "palavra",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Preste atenção ao verbo: a lei dá uma opção ou impõe uma conduta?",
+   "macete": "Soube da irregularidade, tem de apurar. E já."
+  }
+ ]
+}

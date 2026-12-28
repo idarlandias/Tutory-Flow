@@ -1,0 +1,439 @@
+{
+ "chave": "quiz-in-hardware",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Hardware e arquitetura de computadores",
+ "assunto": "Arquitetura de computadores e fundamentos de hardware",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "IFB, Informática Básica",
+  "url": "https://www.ifb.edu.br/attachments/6243_inform%C3%A1tica%20b%C3%A1sica%20final.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Peças e funções",
+   "pontos": [
+    {
+     "texto": "O HD grava em pratos magnéticos que giram. O SSD grava em memória flash, sem parte mecânica. Os dois mantêm os arquivos sem energia.",
+     "base": "SSD e HD"
+    },
+    {
+     "texto": "BIOS ou UEFI é o firmware que roda antes do sistema operacional. UEFI é o padrão atual.",
+     "base": "Microsoft, Inicialização Segura"
+    },
+    {
+     "texto": "Memória virtual é o uso de parte do disco como extensão da RAM. Evita travar, mas deixa o computador lento.",
+     "base": "IFB, Informática Básica"
+    },
+    {
+     "texto": "A unidade de controle busca, decodifica e comanda. A ULA calcula e compara.",
+     "base": "UFES, processador"
+    }
+   ]
+  },
+  {
+   "titulo": "Caminhos e conexões",
+   "pontos": [
+    {
+     "texto": "Barramento de dados leva o conteúdo, o de endereços diz a posição e o de controle leva os comandos.",
+     "base": "UFES, processador"
+    },
+    {
+     "texto": "HDMI leva imagem e som digitais no mesmo cabo. VGA é analógico e não leva áudio. RJ-45 é o conector do cabo de rede.",
+     "base": "Dell, portas HDMI"
+    }
+   ]
+  },
+  {
+   "titulo": "Pegadinhas",
+   "pontos": [
+    {
+     "texto": "Nas listas de periféricos, procure o intruso. Projetor, plotter, impressora comum e caixa de som são de saída.",
+     "base": "Periféricos"
+    },
+    {
+     "texto": "Hertz conta ciclos, byte conta dados. Mega é milhão, giga é bilhão e tera é trilhão.",
+     "base": "Clock e prefixos"
+    },
+    {
+     "texto": "HD e SSD são memória secundária. Memória principal é a RAM.",
+     "base": "UFES, memória"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que o SSD não tem e o HD tem?",
+   "verso": "Pratos magnéticos que giram e cabeçotes móveis.",
+   "base": "SSD e HD"
+  },
+  {
+   "id": "c02",
+   "frente": "O que roda antes do sistema operacional quando se liga o computador?",
+   "verso": "O firmware, chamado de BIOS ou, no padrão atual, UEFI.",
+   "base": "Microsoft"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é memória virtual?",
+   "verso": "Parte do disco usada como extensão da RAM, também chamada de swap.",
+   "base": "IFB"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual barramento informa a posição do dado na memória?",
+   "verso": "O barramento de endereços.",
+   "base": "UFES"
+  },
+  {
+   "id": "c05",
+   "frente": "HDMI e VGA: qual leva áudio?",
+   "verso": "O HDMI. O VGA é analógico e não leva som.",
+   "base": "Dell"
+  },
+  {
+   "id": "c06",
+   "frente": "Quantos ciclos por segundo são 3 GHz?",
+   "verso": "Cerca de 3 bilhões.",
+   "base": "Clock"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem calcula e quem comanda no processador?",
+   "verso": "A ULA calcula. A unidade de controle comanda.",
+   "base": "UFES"
+  },
+  {
+   "id": "c08",
+   "frente": "Por que 1 TB aparece como 931 GB?",
+   "verso": "O fabricante conta em base 1.000 e o sistema divide por 1.024.",
+   "base": "Conta"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O setor de trânsito trocou o HD de um computador por um SSD. Em comparação com o HD, é característica do SSD:",
+   "alternativas": [
+    "gravar em pratos magnéticos de maior rotação",
+    "gravar em memória flash, sem pratos giratórios",
+    "perder os arquivos quando a energia é cortada",
+    "ocupar o lugar da memória RAM do computador",
+    "depender de cabeçotes móveis para ler os dados"
+   ],
+   "correta": "B",
+   "base": "SSD e HD",
+   "trecho": "tecnologia de armazenamento não volátil chamada flash NAND",
+   "explicacao": "O HD grava em pratos magnéticos que giram. O SSD grava em chips de memória flash, sem parte mecânica, e por isso tende a ser mais rápido e a resistir melhor a impacto. A banca troca a peça de um pela do outro.",
+   "comentarios": [
+    "Prato magnético giratório é peça do HD. O SSD não tem essa parte mecânica.",
+    "O SSD usa memória flash NAND, não volátil. Não há prato girando nem cabeçote se movendo.",
+    "Perder o conteúdo sem energia é traço da RAM. O SSD é armazenamento não volátil e mantém os arquivos.",
+    "SSD é armazenamento e RAM é memória principal. O computador continua precisando das duas peças.",
+    "Cabeçote móvel sobre o prato é o modo de leitura do HD. No SSD a leitura é eletrônica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que existe dentro de cada um: chip ou peça que gira.",
+   "macete": "HD gira, SSD não gira. Os dois guardam sem energia."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Ao ligar o computador, um software gravado na placa-mãe roda antes do sistema operacional e prepara a máquina para iniciar. O padrão atual desse firmware, que tomou o lugar do BIOS tradicional, é o:",
+   "alternativas": [
+    "NTFS",
+    "SATA",
+    "TPM",
+    "GPU",
+    "UEFI"
+   ],
+   "correta": "E",
+   "base": "BIOS e UEFI",
+   "trecho": "é o software que é executado antes do Windows quando você liga o computador",
+   "explicacao": "O firmware testa e prepara o hardware e depois passa o controle ao sistema operacional. O nome antigo é BIOS e o padrão atual é UEFI, que traz a Inicialização Segura. A banca mistura siglas que também aparecem nos requisitos do Windows 11.",
+   "comentarios": [
+    "NTFS é sistema de arquivos: organiza os dados no disco. Ele não inicia o computador.",
+    "SATA é interface que liga HD, SSD e outros dispositivos à placa-mãe. Não é um programa de inicialização.",
+    "TPM é o componente de segurança que guarda chaves criptográficas. O Windows 11 o exige, mas ele não é o firmware de partida.",
+    "GPU é o processador gráfico, que cuida das imagens. Não é o software que prepara a partida da máquina.",
+    "UEFI é o firmware que roda antes do Windows. No dia a dia muita gente ainda o chama de BIOS."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Todas as siglas são da informática, mas cada uma é de um tipo: peça, conexão, organização do disco ou programa. Qual tipo o enunciado descreve?",
+   "macete": "Ligou a máquina: primeiro o firmware (BIOS ou UEFI), depois o sistema operacional."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Com muitos programas abertos, a memória RAM de um computador ficou cheia. O sistema passou a usar parte do disco como extensão dela, e tudo ficou mais lento. O recurso descrito é a memória:",
+   "alternativas": [
+    "virtual",
+    "cache",
+    "ROM",
+    "de vídeo",
+    "secundária"
+   ],
+   "correta": "A",
+   "base": "Memória virtual",
+   "trecho": "também conhecida como área de swap",
+   "explicacao": "Quando a RAM não basta, o sistema leva parte dos dados para uma área do disco, também chamada de swap ou área de troca. Ajuda a não travar, mas deixa tudo mais lento. O remédio definitivo é instalar mais RAM.",
+   "comentarios": [
+    "Ela usa espaço do disco como extensão da RAM. Como o disco é mais lento que a RAM, o computador perde desempenho.",
+    "A cache é muito rápida e fica junto do processador. Ela acelera o trabalho e não usa o disco.",
+    "A ROM guarda instruções de inicialização. Ela não serve de extensão para os programas abertos.",
+    "A memória de vídeo atende à placa gráfica, com os dados das imagens. Não é o disco fazendo papel de RAM.",
+    "Memória secundária é o próprio disco, que guarda os arquivos. O caso trata do uso dele como se fosse RAM, que tem outro nome."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Ela não é uma peça que se compra: é um uso que o sistema faz de outra peça.",
+   "macete": "Memória virtual: disco fazendo papel de RAM."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Para ler um dado na RAM, o processador precisa informar em que posição da memória ele está. O caminho que leva essa informação é o barramento de:",
+   "alternativas": [
+    "dados",
+    "controle",
+    "energia",
+    "endereços",
+    "vídeo"
+   ],
+   "correta": "D",
+   "base": "Barramentos",
+   "trecho": "conduz o endereço a ser selecionado na memória ou dispositivos E/S",
+   "explicacao": "São três caminhos com funções próprias. O de dados leva o conteúdo, o de endereços diz a posição e o de controle leva os sinais de comando. A questão descreve um e oferece os outros como isca.",
+   "comentarios": [
+    "O barramento de dados leva o próprio conteúdo: dados e instruções. O caso pede quem informa a posição.",
+    "O barramento de controle leva os sinais que ativam ou desativam os dispositivos, e não a posição do dado.",
+    "Os três barramentos clássicos são os de dados, de endereços e de controle. Energia vem da fonte.",
+    "Ele conduz o endereço da posição de memória ou do dispositivo que será usado. É o \"onde\" da operação.",
+    "A saída de vídeo leva a imagem ao monitor. Não é por ela que o processador indica posições da RAM."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare com uma entrega: há o pacote, o lugar da entrega e a ordem de entregar.",
+   "macete": "Dados: o quê. Endereços: onde. Controle: comando."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um guarda municipal vai exibir um vídeo educativo e quer ligar o notebook à TV com um só cabo, que leve imagem e som digitais. Entre as portas abaixo, a adequada é a:",
+   "alternativas": [
+    "VGA",
+    "RJ-45",
+    "HDMI",
+    "P2",
+    "PS/2"
+   ],
+   "correta": "C",
+   "base": "Portas e conectores",
+   "trecho": "O HDMI é digital (melhor qualidade), transporta áudio",
+   "explicacao": "O enunciado dá três pistas: um só cabo, imagem com som e sinal digital. Das portas listadas, só a HDMI reúne tudo. O VGA é a isca, porque também liga a tela, mas é analógico e não leva áudio.",
+   "comentarios": [
+    "O VGA é uma conexão analógica antiga e não transporta áudio. O som precisaria de outro cabo.",
+    "RJ-45 é o conector do cabo de rede. Serve para ligar o computador à rede, não à imagem da TV.",
+    "O HDMI é digital e leva áudio e vídeo no mesmo cabo, do computador para a tela externa.",
+    "O P2 leva som analógico, como o de fones de ouvido. Ele não transmite a imagem do vídeo.",
+    "PS/2 é a porta antiga de teclado e mouse. Não leva imagem nem som para a tela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe o que cada porta transporta: imagem, som, rede ou comando de teclado.",
+   "macete": "HDMI: imagem e som, digital. VGA: só imagem, analógico."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Assinale o grupo formado somente por dispositivos de entrada de dados.",
+   "alternativas": [
+    "Teclado, mouse e impressora",
+    "Leitor biométrico, projetor e mouse",
+    "Microfone, caixa de som e scanner",
+    "Webcam, teclado e plotter",
+    "Scanner, webcam e microfone"
+   ],
+   "correta": "E",
+   "base": "Periféricos de entrada e de saída",
+   "trecho": "os periféricos que possibilitam que um usuário envie algum dado ou comando ao computador",
+   "explicacao": "Entrada leva dados para dentro do computador. Saída traz o resultado para o usuário. A banca monta listas quase certas, com um único intruso.",
+   "comentarios": [
+    "Teclado e mouse são de entrada, mas a impressora mostra o resultado ao usuário. Ela é de saída.",
+    "O projetor exibe a imagem que vem do computador, então é de saída. Leitor biométrico e mouse são de entrada.",
+    "A caixa de som devolve o áudio ao usuário e é de saída. Microfone e scanner são de entrada.",
+    "O plotter imprime em grandes formatos, logo é de saída. Webcam e teclado são de entrada.",
+    "Os três enviam dados ao computador: o documento digitalizado, a imagem captada e o som gravado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "dica": "Em cada lista, procure um intruso que mostra ou entrega algo ao usuário.",
+   "macete": "Entrada: do usuário para a máquina. Saída: da máquina para o usuário."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um SSD é vendido com 1 TB, calculado pelo fabricante como 1.000.000.000.000 de bytes. Um sistema que mostra a capacidade em GB dividindo esse total por 1.024, três vezes seguidas, exibirá aproximadamente:",
+   "alternativas": [
+    "1.024 GB",
+    "931 GB",
+    "976 GB",
+    "954 GB",
+    "909 GB"
+   ],
+   "correta": "B",
+   "base": "Unidades de medida: base 1.000 e base 1.024",
+   "trecho": "1.000.000.000.000 ÷ 1.024 ÷ 1.024 ÷ 1.024 = 931,3",
+   "explicacao": "O fabricante conta em base 1.000, e o sistema do enunciado conta em base 1.024. Não falta espaço no SSD: mudou a unidade. Por isso 1 TB aparece como cerca de 931 GB.",
+   "comentarios": [
+    "Esse valor seria o de 1 TB medido todo em base 1.024. Aqui o fabricante usou base 1.000 no total de bytes.",
+    "Três divisões por 1.024 transformam bytes em unidades de 1.024³. O resultado é 931,3.",
+    "Esse é o resultado de dividir uma vez por 1.024 e duas por 1.000. O enunciado manda usar 1.024 nas três.",
+    "Aqui houve duas divisões por 1.024 e uma por 1.000. Falta aplicar 1.024 também na última conta.",
+    "Esse número surge ao dividir quatro vezes por 1.024 e ler o resultado, 0,909 TB, como 909 GB. O enunciado pede três."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O fabricante e o sistema contam em bases diferentes. Faça a conta em três passos, sempre com o mesmo divisor.",
+   "macete": "1 TB do fabricante aparece como cerca de 931 GB em base 1.024."
+  },
+  {
+   "id": "q08",
+   "enunciado": "A ficha técnica de um computador informa que o processador trabalha a 3 GHz. Isso quer dizer que ele realiza, por segundo, cerca de:",
+   "alternativas": [
+    "3 bilhões de ciclos",
+    "3 milhões de ciclos",
+    "3 mil ciclos",
+    "3 trilhões de ciclos",
+    "3 bilhões de bytes"
+   ],
+   "correta": "A",
+   "base": "Clock do processador",
+   "trecho": "2,2 bilhões de ações por segundo",
+   "explicacao": "O clock marca o ritmo do processador e se mede em hertz. Giga significa 1 bilhão, então 3 GHz são 3 bilhões de ciclos por segundo. A troca pode estar no prefixo ou na unidade.",
+   "comentarios": [
+    "Hertz é um ciclo por segundo, e giga vale 1 bilhão. São 3 bilhões de ciclos de clock a cada segundo.",
+    "Milhão corresponde a mega. Três milhões de ciclos por segundo seriam 3 MHz.",
+    "Mil corresponde a kilo. Três mil ciclos por segundo seriam 3 kHz, muito abaixo do valor da ficha.",
+    "Trilhão corresponde a tera. O prefixo da ficha é giga, que vale 1 bilhão.",
+    "Byte mede quantidade de dados. O hertz mede frequência, ou seja, ciclos por segundo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Leia a sigla em duas partes: o prefixo diz a quantidade e Hz diz o que está sendo contado.",
+   "macete": "Mega: milhão. Giga: bilhão. Tera: trilhão. Hertz: ciclo por segundo."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Dentro do processador, a parte responsável por buscar as instruções na memória principal, decodificá-las e comandar a execução é:",
+   "alternativas": [
+    "a unidade lógica e aritmética",
+    "o banco de registradores",
+    "a memória cache",
+    "a unidade de controle",
+    "o relógio, ou clock"
+   ],
+   "correta": "D",
+   "base": "Partes do processador",
+   "trecho": "responsável pela busca das instruções na memória principal, sua decodificação e execução",
+   "explicacao": "O ciclo de uma instrução é buscar, decodificar e executar, e quem conduz isso é a unidade de controle. A ULA entra na hora de calcular ou comparar. Trocar as duas é a isca mais comum.",
+   "comentarios": [
+    "A ULA faz as contas e as comparações lógicas. Ela trabalha sob o comando de outra parte do processador.",
+    "Registradores são memórias pequenas e muito rápidas, que guardam resultados temporários. Eles não comandam.",
+    "A cache guarda cópias dos dados mais usados para acelerar o acesso. Não interpreta instruções.",
+    "Ela busca a instrução, interpreta o que deve ser feito e coordena a execução pelas outras partes.",
+    "O clock dá a referência de tempo do processador. Ele marca o ritmo, mas não busca nem decodifica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Uma parte calcula e outra coordena. Veja qual das duas ações o enunciado descreve.",
+   "macete": "UC manda, ULA calcula, registrador guarda por um instante."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Sobre a memória do computador, analise as afirmativas.\nI. Os registradores são memórias pequenas e de alta velocidade, dentro do processador.\nII. O HD e o SSD fazem parte da memória principal.\nIII. A memória flash mantém os dados sem energia e pode ser regravada.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas",
+    "I e II, apenas",
+    "I e III, apenas",
+    "II e III, apenas",
+    "I, II e III"
+   ],
+   "correta": "C",
+   "base": "Memória principal e secundária",
+   "trecho": "EEPROM de alta velocidade, eletricamente regravável",
+   "explicacao": "A memória principal trabalha direto com o processador, como a RAM. A secundária guarda os arquivos, como HD, SSD e pen drive. A flash, usada no SSD e no pen drive, não perde os dados ao desligar.",
+   "comentarios": [
+    "A afirmativa I é verdadeira, mas a III também é: a memória flash é regravada eletricamente e guarda sem energia.",
+    "A II é falsa. Memória principal é a que o processador acessa direto, como a RAM. HD e SSD são secundária.",
+    "Registradores são rápidos e ficam na CPU, e a flash é regravável e não volátil. Já HD e SSD são memória secundária.",
+    "A II é falsa, porque HD e SSD são memória secundária. E falta a I, que é verdadeira.",
+    "A II estraga o conjunto: HD e SSD não são memória principal, e sim secundária, de armazenamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "Julgue uma afirmativa por vez e lembre a diferença entre trabalhar com o dado e guardar o arquivo.",
+   "macete": "Principal: RAM. Secundária: HD, SSD, pen drive."
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "chave": "quiz-pt-crase-e-pontuacao-na-prova",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Crase e pontuação: revisão de prova",
+ "assunto": "Ortografia, acentuacao e emprego da crase",
+ "tambem": [
+  "Pontuacao"
+ ],
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "TSE, Manual de Revisão e Padronização de Publicações",
+  "url": "https://www.tse.jus.br/institucional/catalogo-de-publicacoes/arquivos/manual_de_revisao_web",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Crase: o que vai além do básico",
+   "pontos": [
+    {
+     "texto": "Antes de \"qual\" pode haver crase: a norma à qual ele se referiu. Teste no masculino: o texto ao qual ele se referiu.",
+     "base": "Crase com pronome relativo"
+    },
+    {
+     "texto": "Não há crase entre palavras repetidas (cara a cara), antes de verbo (a partir de) nem quando o \"a\" está no singular e o nome no plural (a equipes).",
+     "base": "Casos sem crase"
+    },
+    {
+     "texto": "Há crase em locução feminina: à margem de, à direita, à disposição, às claras.",
+     "base": "Locuções femininas"
+    },
+    {
+     "texto": "Cidade sem artigo não tem crase: foi a Sobral. Se ganha um complemento que a detalha, passa a ter: voltou à Fortaleza dos avós.",
+     "base": "Nome de cidade"
+    },
+    {
+     "texto": "Depois de até, a crase é facultativa: até a praça ou até à praça.",
+     "base": "Crase facultativa"
+    }
+   ]
+  },
+  {
+   "titulo": "Vírgula: o que vai além do básico",
+   "pontos": [
+    {
+     "texto": "Não separe verbo e complemento, nem quando o complemento é uma oração com que: informou que a escala mudou.",
+     "base": "Verbo e complemento"
+    },
+    {
+     "texto": "Oração de tempo ou condição no começo do período leva vírgula no fim dela: Quando o sinal apagou, os agentes chegaram.",
+     "base": "Oração adverbial deslocada"
+    },
+    {
+     "texto": "Cabe vírgula antes de \"e\" quando os sujeitos são diferentes: O guincho saiu, e o trânsito voltou ao normal.",
+     "base": "Vírgula antes de e"
+    },
+    {
+     "texto": "Com adjunto curto no começo, a vírgula é facultativa. Em chamamento, intercalação e explicação, é obrigatória.",
+     "base": "Vírgula facultativa"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "A norma a qual ou à qual ele se referiu?",
+   "verso": "À qual. Referir-se pede a, e \"a qual\" traz outro a. Teste: o texto ao qual ele se referiu.",
+   "base": "Crase com pronome relativo"
+  },
+  {
+   "id": "c02",
+   "frente": "\"A partir de\" leva crase?",
+   "verso": "Não. Partir é verbo, e antes de verbo não há crase.",
+   "base": "Casos sem crase"
+  },
+  {
+   "id": "c03",
+   "frente": "\"Cara a cara\" leva crase?",
+   "verso": "Não. Entre palavras repetidas não há crase.",
+   "base": "Casos sem crase"
+  },
+  {
+   "id": "c04",
+   "frente": "\"Prêmio dado a equipes\" leva crase?",
+   "verso": "Não. O a está no singular e equipes no plural: só há preposição, sem artigo.",
+   "base": "Casos sem crase"
+  },
+  {
+   "id": "c05",
+   "frente": "Quando cabe vírgula antes de \"e\"?",
+   "verso": "Quando o e liga orações com sujeitos diferentes: O guincho saiu, e o trânsito melhorou.",
+   "base": "Vírgula antes de e"
+  },
+  {
+   "id": "c06",
+   "frente": "\"Informou, que a escala mudou\" está certo?",
+   "verso": "Não. A oração com que completa o verbo informou, e não se separa verbo de complemento.",
+   "base": "Verbo e complemento"
+  },
+  {
+   "id": "c07",
+   "frente": "\"Não, espere\" e \"Não espere\" dizem o mesmo?",
+   "verso": "Não. Com vírgula, manda esperar. Sem vírgula, manda não esperar.",
+   "base": "Vírgula e sentido"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Ao arquivar um processo, uma servidora de Jaguaribe revisa a frase: \"A norma ______ o servidor se referiu foi revogada no ano passado\". Ela quer seguir a norma-padrão.\nAssinale a opção que completa a frase.",
+   "alternativas": [
+    "a qual",
+    "à qual",
+    "à que",
+    "à cuja"
+   ],
+   "correta": "B",
+   "base": "Crase antes de a qual",
+   "trecho": "Esta é a peça à qual me referi.",
+   "explicacao": "Use o teste do masculino: o texto ao qual o servidor se referiu. Se aparece \"ao\", no feminino há \"à\". A crase vem da preposição do verbo com o a do pronome.",
+   "comentarios": [
+    "Falta a preposição pedida por referir-se. No masculino, ela aparece em \"o texto ao qual ele se referiu\".",
+    "Referir-se pede a preposição a, que se junta ao a do relativo \"a qual\". No masculino, seria \"ao qual\".",
+    "Antes do relativo \"que\", nesse caso, o a é só preposição, sem artigo. A forma seria \"a que\", sem acento.",
+    "\"Cuja\" indica posse e viria antes da coisa possuída. A frase apenas retoma a palavra norma."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque \"norma\" por uma palavra masculina, como \"texto\", e veja como a frase fica.",
+   "macete": "Se no masculino dá \"ao qual\", no feminino dá \"à qual\"."
+  },
+  {
+   "id": "q02",
+   "enunciado": "O relatório de uma abordagem trazia três lacunas: \"O agente ficou cara ______ cara com o condutor, ______ margem da rodovia, e agiu ______ claras, diante de testemunhas\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "à / à / às",
+    "a / a / às",
+    "a / à / as",
+    "a / à / às"
+   ],
+   "correta": "D",
+   "base": "Crase em locuções femininas e palavras repetidas",
+   "trecho": "Ela ficou cara a cara com o assassino.",
+   "explicacao": "São duas regras juntas. Expressão com palavra repetida, como cara a cara e dia a dia, fica sem acento. Locução com palavra feminina, como às claras, recebe acento.",
+   "comentarios": [
+    "\"Cara a cara\" não leva acento, porque entre palavras repetidas há apenas a preposição.",
+    "\"À margem de\" é locução feminina e leva acento, como à beira de e à direita.",
+    "\"Às claras\" é locução feminina no plural e também leva acento, como às pressas e às vezes.",
+    "Entre palavras repetidas não há crase. Já \"à margem\" e \"às claras\" são locuções femininas e levam acento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe os casos: uma expressão repete a mesma palavra e as outras são locuções femininas.",
+   "macete": "Palavra repetida, sem crase: cara a cara. Locução feminina, com crase: às claras, à margem."
+  },
+  {
+   "id": "q03",
+   "enunciado": "A recepção de um órgão de trânsito vai trocar os avisos da parede. Antes de imprimir, a chefe pede que alguém confira o acento grave em cada um deles.\nAssinale a frase INCORRETA quanto ao uso da crase.",
+   "alternativas": [
+    "O atendimento começa à partir das oito horas.",
+    "O balcão de protocolo fica à direita da entrada.",
+    "O formulário está à disposição do público.",
+    "Dirija-se à chefia em caso de dúvida."
+   ],
+   "correta": "A",
+   "base": "Crase proibida antes de verbo",
+   "trecho": "O deputado irá concluir o parecer a partir do relatório.",
+   "explicacao": "A expressão \"a partir de\" traz o verbo partir, que não aceita artigo. Por isso o a é só preposição. As outras frases passam no teste do masculino.",
+   "comentarios": [
+    "Partir é verbo, e antes de verbo não há crase. O aviso deveria trazer \"a partir das oito horas\".",
+    "\"À direita\" é locução feminina e leva acento. No masculino, a ideia seria \"ao lado direito\".",
+    "\"À disposição\" é locução feminina e leva acento. No masculino, teríamos \"ao dispor do público\".",
+    "Dirigir-se pede a preposição a, e chefia aceita artigo. No masculino, seria \"dirija-se ao chefe\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja qual palavra vem depois do \"a\" em cada aviso. Uma delas não aceita artigo.",
+   "macete": "Antes de verbo não há crase: a partir de, a começar por."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um candidato leu no jornal: \"O prêmio de educação no trânsito foi dado a equipes de três bairros\". Ele estranhou a falta do acento grave e foi conferir a regra.\nNa frase, não há crase porque:",
+   "alternativas": [
+    "a palavra equipes é masculina e não aceita o artigo feminino.",
+    "o verbo dar não pede preposição antes de quem recebe o prêmio.",
+    "o a é só preposição, já que equipes está no plural e sem artigo.",
+    "o acento grave é proibido antes de qualquer palavra no plural."
+   ],
+   "correta": "C",
+   "base": "A no singular antes de palavra no plural",
+   "trecho": "destinados a pesquisas",
+   "explicacao": "A crase precisa de dois elementos: preposição e artigo. Se o nome está no plural e o a ficou no singular, só há preposição. Com artigo, a forma seria às.",
+   "comentarios": [
+    "Equipes é palavra feminina: a equipe, as equipes. O motivo é a falta do artigo antes dela.",
+    "Quem dá, dá algo a alguém. A preposição existe na frase, e o que falta é o artigo.",
+    "Se houvesse artigo, ele estaria no plural: às equipes. O a no singular mostra que só a preposição aparece.",
+    "Há crase no plural quando existe artigo: o prêmio foi dado às equipes de três bairros."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "palavra"
+   ],
+   "dica": "Compare o número do \"a\" com o número da palavra que vem depois dele.",
+   "macete": "A no singular e palavra no plural: sem crase. Com o artigo no plural, fica às."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma professora de português pediu aos alunos do cursinho que achassem, em quatro frases, aquela em que o acento grave pode ficar ou sair sem erro.\nA crase é facultativa em:",
+   "alternativas": [
+    "Os agentes voltaram à base central.",
+    "Os ciclistas seguiram até à praça.",
+    "O curso começa às quatorze horas.",
+    "A equipe saiu às pressas do posto."
+   ],
+   "correta": "B",
+   "base": "Crase facultativa depois de até",
+   "trecho": "Vou até à [a] biblioteca",
+   "explicacao": "Três casos são facultativos: depois de até, antes de possessivo feminino no singular e antes de nome próprio de mulher. Hora marcada e locução feminina não entram nessa lista.",
+   "comentarios": [
+    "Voltar a pede preposição, e base tem artigo. No masculino, seria \"voltaram ao posto\", portanto o acento é obrigatório.",
+    "Depois de até, valem as duas formas: até a praça e até à praça. O acento é opcional.",
+    "Hora marcada leva acento obrigatório. No masculino, seria \"ao meio-dia\".",
+    "\"Às pressas\" é locução feminina no plural, e nela o acento é obrigatório."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque a palavra feminina por uma masculina em cada frase e veja onde a forma \"ao\" não é a única possível.",
+   "macete": "Crase opcional: depois de até, antes de possessivo feminino no singular e antes de nome de mulher."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No relato de férias, um guarda escreveu: \"Fui ______ Sobral para um curso e, na volta, retornei ______ Fortaleza dos meus avós, a dos bairros antigos\".\nSegundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "à / à",
+    "a / a",
+    "à / a",
+    "a / à"
+   ],
+   "correta": "D",
+   "base": "Crase com nome de cidade detalhado",
+   "trecho": "Estamos viajando em direção à Roma das Sete Colinas.",
+   "explicacao": "O teste é \"volto de\" ou \"volto da\". Volto de Sobral, sem crase. Volto da Fortaleza dos meus avós, com crase. O complemento é que traz o artigo.",
+   "comentarios": [
+    "Diz-se \"volto de Sobral\", e não \"da Sobral\". Sem artigo, não há crase na primeira lacuna.",
+    "Com o complemento \"dos meus avós\", o nome da cidade ganha artigo: volto da Fortaleza dos meus avós.",
+    "As duas estão trocadas: Sobral vem sem artigo, e Fortaleza, detalhada pelo complemento, vem com artigo.",
+    "Sobral não aceita artigo: volto de Sobral. Já \"a Fortaleza dos meus avós\" tem artigo, por causa do complemento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Faça o teste da volta: você diria \"volto de\" ou \"volto da\" em cada caso?",
+   "macete": "Volto da, crase há. Volto de, crase para quê?"
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um semáforo apagou no centro, e a central registrou o fato em uma única frase. O redator testou quatro formas de pontuar o registro.\nAssinale a frase pontuada corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "Quando o semáforo apagou, os agentes foram para o cruzamento.",
+    "Quando o semáforo apagou os agentes, foram para o cruzamento.",
+    "Quando, o semáforo apagou os agentes foram para o cruzamento.",
+    "Quando o semáforo apagou, os agentes, foram para o cruzamento."
+   ],
+   "correta": "A",
+   "base": "Oração adverbial no começo do período",
+   "trecho": "Isolar termos e orações deslocados.",
+   "explicacao": "A oração de tempo deslocada para o começo é separada por vírgula no ponto em que ela termina. Ache o verbo dela, apagou, e o sujeito da outra, os agentes.",
+   "comentarios": [
+    "A oração de tempo veio no começo e a vírgula marca o fim dela, antes da oração principal.",
+    "A vírgula fora do lugar faz parecer que o semáforo apagou os agentes e separa o sujeito do verbo foram.",
+    "A vírgula separou \"quando\" da oração que ele inicia, e faltou a vírgula depois de apagou.",
+    "A primeira vírgula está certa, mas a segunda separa o sujeito \"os agentes\" do verbo \"foram\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ache onde termina a oração iniciada por \"quando\" e qual é o sujeito do verbo \"foram\".",
+   "macete": "Oração de tempo no começo: a vírgula vem onde ela termina."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Pelo rádio, a central enviou uma mensagem de texto a um agente que cuidava de um carro quebrado. O agente ficou em dúvida entre duas versões: I. \"Não, espere o guincho.\" II. \"Não espere o guincho.\"\nSobre o efeito da vírgula, é correto afirmar que:",
+   "alternativas": [
+    "I manda não esperar o guincho, e II manda esperar.",
+    "I e II mandam esperar o guincho, com ênfase diferente.",
+    "I manda esperar o guincho, e II manda não esperar.",
+    "I e II mandam não esperar o guincho, com pausa opcional."
+   ],
+   "correta": "C",
+   "base": "A vírgula muda o sentido",
+   "trecho": "esclarecer o sentido da frase, eliminando ambiguidades",
+   "explicacao": "A pontuação serve também para esclarecer o sentido. Com a vírgula, o \"não\" fica sozinho, como resposta. Sem ela, ele nega o verbo e inverte a ordem.",
+   "comentarios": [
+    "Os sentidos estão trocados. Sem a vírgula, o \"não\" liga-se ao verbo e proíbe a espera.",
+    "Em II, o \"não\" nega diretamente o verbo, portanto a ordem é não esperar.",
+    "Em I, o \"não\" responde a algo e a ordem é esperar. Em II, sem pausa, o \"não\" nega o verbo espere.",
+    "Em I, a vírgula separa o \"não\" da ordem, que passa a ser afirmativa: espere."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Leia as duas em voz alta, com a pausa, e veja se o \"não\" se liga ao verbo ou fica sozinho.",
+   "macete": "Não com vírgula responde. Não sem vírgula proíbe."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No boletim do dia, lê-se: \"O guincho removeu o caminhão, e o trânsito voltou ao normal\". Um colega disse que nunca se põe vírgula antes de \"e\", e o autor do boletim defendeu a frase.\nA vírgula está correta porque:",
+   "alternativas": [
+    "a segunda oração explica o sentido da primeira.",
+    "as orações ligadas por \"e\" têm sujeitos diferentes.",
+    "toda conjunção \"e\" deve vir depois de vírgula.",
+    "o verbo da segunda oração ficou subentendido."
+   ],
+   "correta": "B",
+   "base": "Vírgula antes de e com sujeitos diferentes",
+   "trecho": "A Mesa Diretora se reuniu, e os deputados aprovaram a pauta.",
+   "explicacao": "A frase \"nunca há vírgula antes de e\" é meia verdade. Se o sujeito é o mesmo, não se usa. Se são sujeitos diferentes, ela cabe e evita leitura errada.",
+   "comentarios": [
+    "A volta do trânsito não explica o que o guincho fez. As orações têm o mesmo valor e sujeitos próprios.",
+    "O guincho removeu, e o trânsito voltou. Com sujeitos diferentes, a vírgula evita ler \"o caminhão e o trânsito\" juntos.",
+    "Em \"o guincho chegou e saiu\", o sujeito é o mesmo e não se usa vírgula. A regra não vale para todo \"e\".",
+    "O verbo está escrito: voltou. A vírgula do verbo subentendido aparece em \"uns pedem verba; outros, tempo\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Pergunte quem fez a ação em cada uma das duas orações.",
+   "macete": "Mesmo sujeito, em regra sem vírgula antes do e. Sujeitos diferentes, a vírgula cabe."
+  },
+  {
+   "id": "q10",
+   "enunciado": "O mural da guarda recebeu quatro recados escritos à mão. Um deles tem uma vírgula que separa o verbo do seu complemento, o que a norma-padrão não aceita.\nAssinale a frase com pontuação INCORRETA.",
+   "alternativas": [
+    "A escala mudou, mas o horário é o mesmo.",
+    "Se houver dúvida, procure o supervisor.",
+    "O plantão, segundo a escala, será no sábado.",
+    "O supervisor informou, que a escala mudou."
+   ],
+   "correta": "D",
+   "base": "Vírgula entre verbo e complemento",
+   "trecho": "constitui erro usar a vírgula entre termos que mantêm entre si estreita ligação sintática",
+   "explicacao": "O complemento do verbo pode ser uma oração inteira. Pergunte: informou o quê? Que a escala mudou. A resposta é complemento e não se separa por vírgula.",
+   "comentarios": [
+    "A vírgula antes de \"mas\" está certa, porque a conjunção liga orações que se opõem.",
+    "A oração de condição veio no começo do período, e a vírgula marca corretamente o fim dela.",
+    "\"Segundo a escala\" corta a frase no meio e, por isso, fica corretamente entre duas vírgulas.",
+    "A oração \"que a escala mudou\" completa o verbo informou. Entre verbo e complemento não entra vírgula."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Em cada frase, pergunte \"o quê?\" ao verbo e veja se a resposta foi separada dele.",
+   "macete": "Entre verbo e complemento não entra vírgula, nem quando o complemento começa por que."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Em uma reportagem sobre a obra da ponte, o jornal publicou: O engenheiro foi direto: \"A ponte só abre em março\". Um leitor quis saber para que serviam os dois-pontos.\nNesse trecho, os dois-pontos servem para:",
+   "alternativas": [
+    "anunciar uma lista de vários itens.",
+    "indicar que um verbo foi omitido.",
+    "introduzir a fala do engenheiro.",
+    "separar o sujeito do seu verbo."
+   ],
+   "correta": "C",
+   "base": "Dois-pontos antes de citação",
+   "trecho": "introduzir citações, marcar enunciados de diálogo e indicar um esclarecimento",
+   "explicacao": "Os dois-pontos anunciam o que vem depois: uma fala, um esclarecimento, um resumo ou uma consequência. As aspas mostram que, aqui, é uma fala.",
+   "comentarios": [
+    "Depois do sinal há uma frase só, entre aspas. Lista teria itens em sequência, separados por vírgula.",
+    "Quem marca verbo omitido é a vírgula, como em \"uns pedem verba; outros, tempo\".",
+    "O trecho entre aspas é a fala citada, e os dois-pontos anunciam a citação.",
+    "Nenhum sinal deve separar sujeito e verbo. Aqui o sujeito \"o engenheiro\" vem seguido de \"foi\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repare nas aspas e pense no que elas costumam marcar em um jornal.",
+   "macete": "Dois-pontos anunciam: fala, lista ou esclarecimento."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Ao revisar um comunicado, a secretária quer cortar as vírgulas que não são obrigatórias. Ela separou quatro frases para decidir em qual delas a vírgula pode sair sem erro.\nA vírgula é facultativa em:",
+   "alternativas": [
+    "Ontem, o posto abriu mais cedo.",
+    "Renata, traga os cones do depósito.",
+    "O posto, contudo, abriu mais cedo.",
+    "O posto abriu cedo, mas fechou logo."
+   ],
+   "correta": "A",
+   "base": "Vírgula facultativa com adjunto adverbial curto",
+   "trecho": "Se o adjunto adverbial for curto, a vírgula é facultativa.",
+   "explicacao": "O adjunto curto deslocado, como ontem, hoje e aqui, aceita as duas formas. Vocativo, conjunção intercalada e oração com \"mas\" pedem a vírgula.",
+   "comentarios": [
+    "\"Ontem\" é adjunto adverbial curto no começo da frase. Nesse caso, a vírgula pode ficar ou sair.",
+    "Renata é a pessoa chamada, um vocativo. A vírgula que separa o vocativo é obrigatória.",
+    "\"Contudo\" está no meio da oração, e a conjunção intercalada fica obrigatoriamente entre vírgulas.",
+    "A vírgula antes de \"mas\", que liga orações opostas, é a regra da norma-padrão e não deve ser cortada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia cada frase sem a vírgula. Pense na função do termo que ela separa e se essa função exige o sinal.",
+   "macete": "Adjunto curto no começo: vírgula opcional. Vocativo: vírgula obrigatória."
+  }
+ ]
+}

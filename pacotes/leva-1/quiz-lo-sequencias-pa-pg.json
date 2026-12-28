@@ -1,0 +1,432 @@
+{
+ "chave": "quiz-lo-sequencias-pa-pg",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Sequências, PA e PG",
+ "assunto": "Sequencias, padroes e progressoes (PA e PG)",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "Portal da OBMEP, Material Teórico: Progressões Aritméticas",
+  "url": "https://cdnportaldaobmep.impa.br/portaldaobmep/uploads/material_teorico/4ykzrejpoggso.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Achar o padrão",
+   "pontos": [
+    {
+     "texto": "Primeiro as diferenças. Se elas também crescem de modo regular, o padrão está nelas, como em 2, 6, 12, 20.",
+     "base": "Padrão numérico"
+    },
+    {
+     "texto": "Se os números sobem e descem, separe as posições ímpares das pares. Costumam ser duas sequências.",
+     "base": "Sequências intercaladas"
+    },
+    {
+     "texto": "Letra com número: resolva as letras e os números em separado. As iscas acertam só uma das partes.",
+     "base": "Letras e números"
+    }
+   ]
+  },
+  {
+   "titulo": "PA e PG com termos no meio",
+   "pontos": [
+    {
+     "texto": "Na PA, a razão é a diferença entre dois termos dividida pela diferença entre as posições.",
+     "base": "Termo geral da PA"
+    },
+    {
+     "texto": "Quantidade de termos: (último - primeiro) ÷ razão + 1. Contar saltos é diferente de contar termos.",
+     "base": "Número de termos"
+    },
+    {
+     "texto": "Na PG, a divisão entre dois termos é a razão elevada ao número de passos entre eles.",
+     "base": "Termo geral da PG"
+    },
+    {
+     "texto": "Aumento ou perda de porcentagem sobre o valor atual é PG. Perder 10% por ano é multiplicar por 0,9 a cada ano.",
+     "base": "PG e porcentagem"
+    }
+   ]
+  },
+  {
+   "titulo": "Calendário",
+   "pontos": [
+    {
+     "texto": "Um ano comum avança 1 dia da semana na mesma data. Se o período passa por 29 de fevereiro, avança 2.",
+     "base": "Calendário"
+    },
+    {
+     "texto": "Em mês de 31 dias, os dias da semana de 1º, 2 e 3 aparecem cinco vezes. Em mês de 30, só os de 1º e 2.",
+     "base": "Calendário"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "1, 4, 9, 16: qual é o próximo e por quê?",
+   "verso": "25. São os quadrados de 1, 2, 3, 4 e 5.",
+   "base": "Padrão numérico"
+  },
+  {
+   "id": "c02",
+   "frente": "Quantos termos há em 10, 13, 16, ..., 40?",
+   "verso": "11, porque (40 - 10) ÷ 3 + 1 = 11.",
+   "base": "Número de termos da PA"
+  },
+  {
+   "id": "c03",
+   "frente": "O 3º termo de uma PA é 10 e o 7º é 22. Qual é a razão?",
+   "verso": "3, porque 12 ÷ 4 = 3.",
+   "base": "Termo geral da PA"
+  },
+  {
+   "id": "c04",
+   "frente": "Subir 20% por ano é PA ou PG?",
+   "verso": "PG de razão 1,2, porque o aumento é sobre o valor atual.",
+   "base": "PG e porcentagem"
+  },
+  {
+   "id": "c05",
+   "frente": "Na PA de três termos, quanto vale o do meio?",
+   "verso": "A média dos outros dois.",
+   "base": "Propriedade da PA"
+  },
+  {
+   "id": "c06",
+   "frente": "Mês de 30 dias: quantos dias da semana aparecem cinco vezes?",
+   "verso": "Dois, os mesmos dos dias 1º e 2.",
+   "base": "Calendário"
+  },
+  {
+   "id": "c07",
+   "frente": "Mesma data no ano seguinte, sem 29 de fevereiro no caminho: quanto avança?",
+   "verso": "1 dia da semana.",
+   "base": "Calendário"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Na sequência 2, 6, 12, 20, 30, ..., mantido o padrão, o próximo termo é:",
+   "alternativas": [
+    "40",
+    "42",
+    "41",
+    "44",
+    "60"
+   ],
+   "correta": "B",
+   "base": "Padrão numérico",
+   "trecho": "4, 6, 8, 10, 12; 30 + 12 = 42; também 6 × 7 = 42",
+   "explicacao": "Quando a diferença não é constante, olhe as diferenças entre as diferenças. Aqui elas sobem de 2 em 2. Outra leitura é 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6 e 6 × 7.",
+   "comentarios": [
+    "A diferença 10 foi repetida. As diferenças crescem de 2 em 2, então a próxima é 12.",
+    "As diferenças são 4, 6, 8 e 10. A próxima é 12, e 30 + 12 = 42.",
+    "Foi somado 11, como se as diferenças crescessem de 1 em 1. Elas são 4, 6, 8 e 10.",
+    "Foi somado 14. A diferença que vem logo depois de 10 é 12.",
+    "O último termo foi dobrado. Os termos anteriores não dobram: 6 não vira 12 e depois 24."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Escreva embaixo de cada par de termos a diferença entre eles e observe como essa segunda linha anda.",
+   "macete": "Não achou o padrão nos termos? Procure nas diferenças."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Na sequência 3, 50, 6, 45, 12, 40, 24, ..., mantido o padrão, o próximo termo é:",
+   "alternativas": [
+    "48",
+    "20",
+    "30",
+    "35",
+    "29"
+   ],
+   "correta": "D",
+   "base": "Sequências intercaladas",
+   "trecho": "posições pares: 50, 45, 40, 35; posições ímpares: 3, 6, 12, 24, 48",
+   "explicacao": "Quando os números sobem e descem, separe os termos de posição ímpar dos de posição par. O oitavo termo pertence ao segundo grupo, que perde 5 a cada passo.",
+   "comentarios": [
+    "Esse é o termo seguinte da outra sequência, 3, 6, 12, 24. Ele só aparece depois, na nona posição.",
+    "Foi tirada a metade de 40. A sequência das posições pares diminui 5 a cada passo.",
+    "Foram descontados 10 de 40. O passo dessa sequência é de 5 em 5: 50, 45, 40.",
+    "São duas sequências intercaladas. A das posições pares é 50, 45, 40 e cai de 5 em 5.",
+    "Foi somado 5 ao 24, o último termo escrito. O passo de 5 é da outra sequência e é de queda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Os termos sobem e descem. Separe os que estão em posição ímpar dos que estão em posição par.",
+   "macete": "Sequência que sobe e desce costuma ser duas em uma."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Considere o alfabeto de 26 letras. Na sequência B3, D9, F27, H81, ..., mantido o padrão, o próximo elemento é:",
+   "alternativas": [
+    "I243",
+    "J162",
+    "J243",
+    "K243",
+    "J135"
+   ],
+   "correta": "C",
+   "base": "Padrão de letras e números",
+   "trecho": "B = 2, D = 4, F = 6, H = 8, J = 10; 81 × 3 = 243",
+   "explicacao": "São dois padrões ao mesmo tempo, um nas letras e outro nos números. Resolva cada um em separado e junte no fim. As iscas acertam uma parte e erram a outra.",
+   "comentarios": [
+    "O número está certo, mas a letra avançou só uma posição. O salto é de duas: B, D, F, H, J.",
+    "A letra está certa, mas o número foi dobrado. De um termo para o outro, multiplica-se por 3.",
+    "As letras pulam de 2 em 2, de H para J. Os números são multiplicados por 3: 81 × 3 = 243.",
+    "O número está certo, mas a letra avançou três posições. Depois de H, pula-se o I e vem o J.",
+    "A letra está certa, mas foi somada a última diferença, 54. Os números crescem por multiplicação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "conceito"
+   ],
+   "dica": "Esqueça os números e resolva só as letras. Depois faça o contrário e junte as duas respostas."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A quantidade de múltiplos de 7 que existem entre 100 e 300 é:",
+   "alternativas": [
+    "27",
+    "29",
+    "42",
+    "14",
+    "28"
+   ],
+   "correta": "E",
+   "base": "Número de termos de uma PA",
+   "trecho": "294 = 105 + (n - 1) × 7; n - 1 = 27; n = 28",
+   "explicacao": "Os múltiplos formam uma PA de razão 7. Ache o primeiro e o último dentro do intervalo e use o termo geral. Entre 28 termos há 27 saltos, e é aí que se perde o ponto.",
+   "comentarios": [
+    "Faltou somar 1. A divisão (294 - 105) ÷ 7 conta os saltos, e os termos são um a mais.",
+    "Foi contado um termo a mais. A divisão dá 27 saltos, e basta somar 1.",
+    "Esses são todos os múltiplos de 7 de 1 a 300. É preciso tirar os 14 que ficam até 100.",
+    "Essa é a quantidade de múltiplos de 7 de 1 a 100, a parte que deve ser descontada.",
+    "O primeiro é 105 e o último é 294. A conta é (294 - 105) ÷ 7 + 1 = 28."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Ache o primeiro e o último múltiplo dentro do intervalo. Depois pense: contar saltos é o mesmo que contar termos?",
+   "macete": "Quantidade de termos: (último - primeiro) ÷ razão + 1."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em uma progressão aritmética, o 5º termo é 23 e o 12º termo é 58. O 20º termo é:",
+   "alternativas": [
+    "98",
+    "103",
+    "93",
+    "95",
+    "81"
+   ],
+   "correta": "A",
+   "base": "Termo geral da PA",
+   "trecho": "r = (58 - 23) ÷ (12 - 5) = 5; a₂₀ = 58 + 8 × 5 = 98",
+   "explicacao": "A diferença entre dois termos dividida pela diferença entre as posições dá a razão. Não é preciso achar o primeiro termo: dá para partir do 12º e contar os passos até o 20º.",
+   "comentarios": [
+    "De 5 a 12 são 7 passos, que somam 35: razão 5. De 12 a 20 são 8 passos: 58 + 40 = 98.",
+    "Foi contado um passo a mais, 58 + 9 × 5. Do 12º ao 20º termo há 8 passos.",
+    "Foi contado um passo a menos, 58 + 7 × 5. Esse é o 19º termo.",
+    "Foi feito 19 × 5, sem somar o primeiro termo, que vale 3.",
+    "Os dois termos dados foram somados, 23 + 58. Em uma PA, isso não dá o termo pedido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Conte quantos passos há entre as duas posições dadas e divida o aumento por esse número.",
+   "macete": "Razão da PA: diferença dos termos dividida pela diferença das posições."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma arquibancada tem 10 lugares na primeira fila, e cada fila seguinte tem 2 lugares a mais que a anterior. No total, são 190 lugares. O número de filas é:",
+   "alternativas": [
+    "28",
+    "19",
+    "9",
+    "11",
+    "10"
+   ],
+   "correta": "E",
+   "base": "Soma dos termos da PA",
+   "trecho": "(10 + 28) × 10 ÷ 2 = 190; n² + 9n - 190 = 0; n = 10",
+   "explicacao": "A soma da PA depende do número de filas, que é a incógnita. A equação n² + 9n - 190 = 0 tem raízes 10 e -19. Testar as respostas na fórmula da soma também resolve.",
+   "comentarios": [
+    "Esse é o número de lugares da última fila, 10 + 9 × 2. A pergunta é quantas filas existem.",
+    "Foi feito 190 ÷ 10, como se todas as filas tivessem 10 lugares. Cada fila tem 2 a mais.",
+    "Com 9 filas, a última teria 26 lugares e a soma seria (10 + 26) × 9 ÷ 2 = 162.",
+    "Com 11 filas, a última teria 30 lugares e a soma seria (10 + 30) × 11 ÷ 2 = 220.",
+    "Com 10 filas, a última tem 28 lugares. A soma é (10 + 28) × 10 ÷ 2 = 190."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Teste cada resposta: calcule a última fila e use a soma da PA. O total de lugares precisa fechar.",
+   "macete": "Soma da PA: primeiro mais último, vezes o número de termos, dividido por 2."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em uma progressão geométrica de razão positiva, o 2º termo é 6 e o 5º termo é 162. O 7º termo é:",
+   "alternativas": [
+    "486",
+    "4.374",
+    "1.458",
+    "266",
+    "2.187"
+   ],
+   "correta": "C",
+   "base": "Termo geral da PG",
+   "trecho": "q³ = 162 ÷ 6 = 27; q = 3; a₇ = 162 × 3² = 1.458",
+   "explicacao": "Na PG, a divisão entre dois termos é a razão elevada ao número de passos entre eles. São 3 passos do 2º ao 5º termo. Dali, bastam mais dois passos.",
+   "comentarios": [
+    "Esse é o 6º termo, 162 × 3. Do 5º ao 7º há dois passos, então falta multiplicar por 3 outra vez.",
+    "Esse é o 8º termo. Foi contado um passo a mais a partir do 5º termo.",
+    "Em 3 passos, 6 virou 162, que é 27 vezes maior. A razão é 3, e 162 × 3 × 3 = 1.458.",
+    "A sequência foi tratada como aritmética, com razão 52. Na geométrica, multiplica-se a cada passo.",
+    "Essa é a potência 3 elevado a 7. O 7º termo é o primeiro termo, 2, vezes 3 elevado a 6."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    null
+   ],
+   "dica": "Divida um termo pelo outro e conte os passos entre as posições. Que número multiplicado três vezes dá esse resultado?",
+   "macete": "PG: do termo p ao termo n, multiplique pela razão (n - p) vezes."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma viatura foi comprada por R$ 80.000,00 e perde, a cada ano, 10% do valor que tinha no início daquele ano. Depois de 3 anos, ela vale:",
+   "alternativas": [
+    "R$ 58.320,00",
+    "R$ 56.000,00",
+    "R$ 64.800,00",
+    "R$ 52.488,00",
+    "R$ 72.000,00"
+   ],
+   "correta": "A",
+   "base": "PG de razão 0,9",
+   "trecho": "80.000; 72.000; 64.800; 58.320",
+   "explicacao": "A perda é sobre o valor do início de cada ano, que vai diminuindo. Por isso os valores formam uma PG de razão 0,9, e não uma PA com queda fixa de R$ 8.000,00.",
+   "comentarios": [
+    "A cada ano o valor é multiplicado por 0,9. Depois de três anos, 80.000 × 0,729 = 58.320.",
+    "Foram descontados 30% de uma vez. Cada desconto de 10% incide sobre o valor já reduzido.",
+    "Esse é o valor depois de 2 anos. Falta aplicar a perda do terceiro ano.",
+    "Esse é o valor depois de 4 anos. Foi aplicada uma perda a mais.",
+    "Esse é o valor depois do primeiro ano. Ainda faltam duas perdas de 10%."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Leia sobre qual valor o desconto de cada ano incide. Ele não é o mesmo todos os anos.",
+   "macete": "Perdeu 10%, multiplique por 0,9. Três perdas seguidas não são 30%."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O dia 1º de janeiro de 2027 cai em uma sexta-feira. Sabendo que 2028 é bissexto, o dia 1º de janeiro de 2029 cairá em:",
+   "alternativas": [
+    "um domingo",
+    "um sábado",
+    "uma terça-feira",
+    "uma segunda-feira",
+    "uma sexta-feira"
+   ],
+   "correta": "D",
+   "base": "Calendário",
+   "trecho": "365 + 366 = 731; 731 = 7 × 104 + 3; sexta + 3 = segunda",
+   "explicacao": "Ano comum tem 365 dias e sobra 1 dia depois das semanas completas. Ano bissexto tem 366 e sobram 2. O dia extra de 2028, 29 de fevereiro, fica dentro do período contado.",
+   "comentarios": [
+    "Foi contado só 1 dia de avanço por ano. O ano bissexto tem 366 dias e avança 2.",
+    "Esse é o dia de 1º de janeiro de 2028. Falta avançar os dias do próprio ano de 2028.",
+    "Foram contados 2 dias de avanço para cada ano. Só 2028 é bissexto; 2027 avança 1.",
+    "O ano de 2027 avança 1 dia e 2028, bissexto, avança 2. Sexta mais 3 dias é segunda.",
+    "A mesma data não cai no mesmo dia da semana todo ano. Um ano comum tem 52 semanas e 1 dia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja quantos dias sobram em cada ano depois de formar as semanas completas. Os dois anos não são iguais.",
+   "macete": "Ano comum avança 1 dia da semana. Se passar por 29 de fevereiro, avança 2."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um mês de 31 dias começou em uma quinta-feira. Os dias da semana que aparecem cinco vezes nesse mês são:",
+   "alternativas": [
+    "quarta, quinta e sexta",
+    "quinta, sexta e sábado",
+    "sexta, sábado e domingo",
+    "segunda, terça e quarta",
+    "quinta e sexta, apenas"
+   ],
+   "correta": "B",
+   "base": "Calendário",
+   "trecho": "31 = 4 × 7 + 3; dias 29, 30 e 31: quinta, sexta e sábado",
+   "explicacao": "Todo mês tem pelo menos 4 semanas completas, 28 dias. O que passa disso repete os primeiros dias do mês. Com 31 dias, três dias da semana aparecem cinco vezes.",
+   "comentarios": [
+    "A quarta-feira só aparece nos dias 7, 14, 21 e 28, quatro vezes. A contagem começa no dia 1º.",
+    "São 4 semanas completas e 3 dias a mais. Os dias 29, 30 e 31 caem em quinta, sexta e sábado.",
+    "O domingo aparece nos dias 4, 11, 18 e 25, quatro vezes. A quinta-feira ficou de fora da lista.",
+    "Esses dias aparecem quatro vezes cada. Os que se repetem são os três primeiros do mês.",
+    "Isso valeria para um mês de 30 dias, com 2 dias além das 4 semanas. Aqui são 31 dias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "lista",
+    "lista",
+    "palavra"
+   ],
+   "dica": "Divida o número de dias do mês por 7. O resto diz quantos dias da semana aparecem uma vez a mais.",
+   "macete": "Do dia 29 em diante, repetem-se os dias da semana do começo do mês."
+  }
+ ]
+}

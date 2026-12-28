@@ -1,0 +1,432 @@
+{
+ "chave": "quiz-lo-probabilidade",
+ "origem": "pacote",
+ "tema": "logica",
+ "nome": "Probabilidade",
+ "assunto": "Nocoes de probabilidade",
+ "rotulo": "Lógica",
+ "fonte": {
+  "nome": "OBMEP, Métodos de Contagem e Probabilidade, de Paulo Cezar Pinto Carvalho",
+  "url": "https://www.obmep.org.br/docs/apostila2.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Contar os casos",
+   "pontos": [
+    {
+     "texto": "Dois dados têm 36 casos, e n moedas têm 2 elevado a n. As somas dos dados não têm a mesma chance: 7 sai mais que 2 ou 12.",
+     "base": "Probabilidade clássica"
+    },
+    {
+     "texto": "Probabilidade é parte sobre total. Dividir a parte pelo que sobrou dá uma razão, não a probabilidade.",
+     "base": "Probabilidade clássica"
+    },
+    {
+     "texto": "Dada a chance e a quantidade de um tipo, ache primeiro o total. Depois desconte, se a questão pedir o outro tipo.",
+     "base": "Probabilidade e equação"
+    }
+   ]
+  },
+  {
+   "titulo": "Palavras que mudam a conta",
+   "pontos": [
+    {
+     "texto": "Exatamente um: só um ocorre. Pelo menos um: um ou mais. O segundo inclui o caso em que todos ocorrem.",
+     "base": "Leitura do enunciado"
+    },
+    {
+     "texto": "O contrário de todas ligadas é pelo menos uma desligada, e não todas desligadas.",
+     "base": "Evento complementar"
+    },
+    {
+     "texto": "Sabe-se que: o grupo informado vira o denominador. Não inverta a condição com o que se pede.",
+     "base": "Probabilidade condicional"
+    }
+   ]
+  },
+  {
+   "titulo": "Várias etapas",
+   "pontos": [
+    {
+     "texto": "Independentes e juntos: multiplique as chances. O resultado fica menor que cada uma delas.",
+     "base": "Eventos independentes"
+    },
+    {
+     "texto": "Um de cada tipo, sem ordem fixada: some os dois caminhos. Sem reposição, o segundo denominador diminui 1.",
+     "base": "Retirada sem reposição"
+    },
+    {
+     "texto": "União: soma menos a parte comum. Só um dos dois: tire a parte comum de cada grupo.",
+     "base": "União"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quantos resultados há no lançamento de dois dados?",
+   "verso": "36, porque 6 × 6. Conta-se a ordem.",
+   "base": "Probabilidade clássica"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o contrário de todas funcionarem?",
+   "verso": "Pelo menos uma não funcionar.",
+   "base": "Evento complementar"
+  },
+  {
+   "id": "c03",
+   "frente": "Pelo menos um e exatamente um são iguais?",
+   "verso": "Não. Pelo menos um inclui o caso em que ocorrem todos.",
+   "base": "Leitura do enunciado"
+  },
+  {
+   "id": "c04",
+   "frente": "Sabe-se que o número é par. Qual é o denominador?",
+   "verso": "A quantidade de números pares, e não o total de números.",
+   "base": "Probabilidade condicional"
+  },
+  {
+   "id": "c05",
+   "frente": "Duas moedas: qual é a chance de sair uma cara e uma coroa?",
+   "verso": "1/2, porque são 2 casos em 4: cara e coroa, coroa e cara.",
+   "base": "Probabilidade clássica"
+  },
+  {
+   "id": "c06",
+   "frente": "Sem reposição, o que muda na segunda retirada?",
+   "verso": "O total cai 1 e, se já saiu um favorável, os favoráveis também caem 1.",
+   "base": "Retirada sem reposição"
+  },
+  {
+   "id": "c07",
+   "frente": "Chance de A é 0,5 e de B é 0,4, independentes. Qual a chance dos dois?",
+   "verso": "0,2, porque 0,5 × 0,4.",
+   "base": "Eventos independentes"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Dois dados comuns, de seis faces, são lançados. A probabilidade de a soma dos pontos ser 8 é:",
+   "alternativas": [
+    "1/11",
+    "1/6",
+    "5/36",
+    "1/12",
+    "1/9"
+   ],
+   "correta": "C",
+   "base": "Probabilidade clássica",
+   "trecho": "favoráveis: (2,6), (3,5), (4,4), (5,3), (6,2); 5 ÷ 36",
+   "explicacao": "Com dois dados, o total é 6 × 6 = 36 pares igualmente prováveis. Contam-se os pares com ordem. Dividir pelas 11 somas é o erro clássico, porque a soma 7 sai mais que a soma 2.",
+   "comentarios": [
+    "Há 11 somas possíveis, de 2 a 12, mas elas não têm a mesma chance. Contam-se os 36 pares de faces.",
+    "Essa é a chance da soma 7, que tem 6 pares favoráveis em 36. A soma 8 tem um par a menos.",
+    "São 36 resultados. Dão soma 8 os pares (2, 6), (3, 5), (4, 4), (5, 3) e (6, 2), que são 5.",
+    "Os pares foram contados sem a ordem, só 3 em 36. O par (2, 6) é diferente do par (6, 2).",
+    "Foram contados 4 pares. O par (4, 4) também dá soma 8 e ficou de fora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Escreva os pares de faces que dão a soma pedida, lembrando que os dados são dois objetos distintos.",
+   "macete": "Dois dados: sempre 36 casos. A soma que mais sai é 7."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um lote tem 40 capacetes, dos quais 6 com defeito. Sorteado um capacete, a probabilidade de ele não ter defeito é:",
+   "alternativas": [
+    "3/20",
+    "3/17",
+    "17/23",
+    "1/34",
+    "17/20"
+   ],
+   "correta": "E",
+   "base": "Evento complementar",
+   "trecho": "(40 - 6) ÷ 40 = 34/40 = 17/20",
+   "explicacao": "O evento contrário a ter defeito é não ter. Tira-se do total os 6 defeituosos ou faz-se 1 - 3/20. A isca é responder com a chance do defeito.",
+   "comentarios": [
+    "Essa é a chance de sair um capacete com defeito, 6/40. A pergunta é sobre o contrário.",
+    "Aqui os 6 com defeito foram divididos pelos 34 bons. A probabilidade divide pelo total, que é 40.",
+    "O denominador foi 46, como se os 6 com defeito fossem além dos 40. Eles já fazem parte do lote.",
+    "Essa seria a chance de sair um capacete específico entre os 34 bons. Aqui, qualquer um deles serve.",
+    "São 34 capacetes sem defeito em 40. Simplificando 34/40 por 2, chega-se a 17/20."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Releia a negação no enunciado e decida qual grupo é o favorável antes de montar a fração.",
+   "macete": "Chance de não acontecer: 1 menos a chance de acontecer."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em uma blitz educativa, 30% dos condutores estavam sem cinto, 20% usavam o celular e 8% faziam as duas coisas. Sorteado um desses condutores, a probabilidade de ele cometer pelo menos uma das duas falhas é:",
+   "alternativas": [
+    "50%",
+    "42%",
+    "58%",
+    "34%",
+    "6%"
+   ],
+   "correta": "B",
+   "base": "União de eventos",
+   "trecho": "30% + 20% - 8% = 42%",
+   "explicacao": "Pelo menos uma falha é a união dos dois grupos. Soma-se e desconta-se a parte comum. Descontar duas vezes deixaria só quem comete uma falha.",
+   "comentarios": [
+    "Os 8% que cometem as duas falhas foram contados duas vezes. Eles precisam ser descontados uma vez.",
+    "Somam-se 30% e 20% e tiram-se os 8% que foram contados nos dois grupos.",
+    "Essa é a chance de não cometer nenhuma das duas falhas, 100% - 42%. É o evento contrário.",
+    "Essa é a chance de cometer só uma das falhas, 22% + 12%. O grupo que comete as duas também conta.",
+    "Foi feito 30% de 20%, conta de eventos independentes ocorrendo juntos. O enunciado já deu esse grupo: 8%."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Desenhe dois círculos que se cruzam e preencha primeiro a parte do meio.",
+   "macete": "União: soma os dois e tira o meio uma vez. Só um dos dois: tira o meio duas vezes."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Três câmeras funcionam de modo independente, cada uma com probabilidade 0,9 de estar ligada. A probabilidade de as três estarem ligadas ao mesmo tempo é:",
+   "alternativas": [
+    "0,9",
+    "0,271",
+    "0,81",
+    "0,729",
+    "0,001"
+   ],
+   "correta": "D",
+   "base": "Eventos independentes",
+   "trecho": "0,9 × 0,9 × 0,9 = 0,729",
+   "explicacao": "Em eventos independentes, a chance de todos ocorrerem é o produto das chances. O produto de números entre 0 e 1 diminui a cada fator.",
+   "comentarios": [
+    "Essa é a chance de uma câmera sozinha. Exigir as três ligadas torna o evento menos provável.",
+    "Essa é a chance de pelo menos uma estar desligada, 1 - 0,729. É o evento contrário.",
+    "Foram multiplicadas só duas chances. O enunciado fala em três câmeras.",
+    "Como são independentes, multiplicam-se as três chances: 0,9 × 0,9 × 0,9 = 0,729.",
+    "Essa é a chance de as três estarem desligadas, 0,1 × 0,1 × 0,1. O contrário de todas ligadas não é todas desligadas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "Uma câmera não influi na outra. Pense se exigir mais câmeras ligadas deixa o evento mais ou menos provável.",
+   "macete": "Independentes e todos juntos: multiplique as chances."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Lívia acerta certa questão com probabilidade 0,7, e Caio, com probabilidade 0,6, de modo independente. A probabilidade de exatamente um dos dois acertar é:",
+   "alternativas": [
+    "0,46",
+    "0,42",
+    "0,88",
+    "0,28",
+    "0,12"
+   ],
+   "correta": "A",
+   "base": "Eventos independentes e união",
+   "trecho": "0,7 × 0,4 + 0,3 × 0,6 = 0,28 + 0,18 = 0,46",
+   "explicacao": "Exatamente um quer dizer que um acerta e o outro erra, e isso pode ocorrer de dois modos. Pelo menos um incluiria também os dois acertos, e o número seria maior.",
+   "comentarios": [
+    "São dois casos: só Lívia, 0,7 × 0,4 = 0,28, e só Caio, 0,3 × 0,6 = 0,18. A soma é 0,46.",
+    "Essa é a chance de os dois acertarem, 0,7 × 0,6. O enunciado pede um acerto e um erro.",
+    "Essa é a chance de pelo menos um acertar, e ela inclui o caso em que os dois acertam.",
+    "Essa é a chance de só Lívia acertar. Falta somar o caso em que só Caio acerta.",
+    "Essa é a chance de os dois errarem, 0,3 × 0,4. Nesse caso, ninguém acerta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "Exatamente um é diferente de pelo menos um. Liste as situações que servem e veja quantas são.",
+   "macete": "Exatamente um: some os dois casos, só o primeiro acerta ou só o segundo acerta."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma caixa tem 6 apitos novos e 4 usados. São retirados 2 apitos, sem reposição. A probabilidade de sair um novo e um usado, em qualquer ordem, é:",
+   "alternativas": [
+    "8/15",
+    "4/15",
+    "12/25",
+    "1/3",
+    "7/15"
+   ],
+   "correta": "A",
+   "base": "Retirada sem reposição",
+   "trecho": "2 × (6/10 × 4/9) = 48/90 = 8/15",
+   "explicacao": "Sem reposição, o denominador da segunda retirada cai para 9. Como a ordem não foi fixada, somam-se os dois caminhos. Pela contagem, são 6 × 4 = 24 duplas mistas em 45.",
+   "comentarios": [
+    "Novo e usado: 6/10 × 4/9 = 4/15. Usado e novo dá outros 4/15. A soma é 8/15.",
+    "Foi contada só uma ordem, primeiro o novo e depois o usado. A ordem contrária também serve.",
+    "A conta foi feita com reposição, usando 10 nas duas retiradas. Sem reposição, a segunda tem 9 apitos.",
+    "Essa é a chance de saírem dois novos, 6/10 × 5/9. O enunciado pede um de cada tipo.",
+    "Essa é a chance de saírem dois do mesmo tipo, que é o evento contrário ao pedido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Há mais de um caminho que termina com um de cada tipo. E o total muda depois da primeira retirada.",
+   "macete": "Um de cada tipo, sem ordem fixa: conte os dois caminhos."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Fichas numeradas de 1 a 25 estão em uma urna. Uma é sorteada, e sabe-se que o número é par. A probabilidade de ele ser múltiplo de 3 é:",
+   "alternativas": [
+    "4/25",
+    "8/25",
+    "1/3",
+    "1/2",
+    "16/25"
+   ],
+   "correta": "C",
+   "base": "Probabilidade condicional",
+   "trecho": "pares: 12; pares múltiplos de 3: 6, 12, 18 e 24; 4/12 = 1/3",
+   "explicacao": "A expressão sabe-se que encolhe o total para o grupo informado. Procuram-se os favoráveis só dentro desse grupo. Inverter a condição e o que se pede é a pegadinha mais comum.",
+   "comentarios": [
+    "O total usado foi 25. Como já se sabe que o número é par, o total passa a ser 12.",
+    "Essa é a chance de ser múltiplo de 3 sem nenhuma informação. O aviso de que é par muda o total.",
+    "Há 12 pares de 1 a 25. Entre eles, são múltiplos de 3 os números 6, 12, 18 e 24: 4/12.",
+    "A condição foi invertida: esse é o cálculo de ser par sabendo que é múltiplo de 3, 4/8.",
+    "Essa é a chance de ser par ou múltiplo de 3, uma união. O enunciado traz uma condição já ocorrida."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Risque da urna as fichas que o aviso já eliminou. O sorteio agora é só entre as que sobraram.",
+   "macete": "A informação já dada, depois de \"sabe-se que\", vira o denominador."
+  },
+  {
+   "id": "q08",
+   "enunciado": "De 10 servidores, dos quais 4 são guardas, serão sorteados 3 para um curso. A probabilidade de nenhum guarda ser sorteado é:",
+   "alternativas": [
+    "27/125",
+    "1/6",
+    "5/6",
+    "3/5",
+    "1/30"
+   ],
+   "correta": "B",
+   "base": "Probabilidade com combinação",
+   "trecho": "C(6, 3) ÷ C(10, 3) = 20/120 = 1/6",
+   "explicacao": "Nenhum guarda quer dizer três pessoas entre as seis que não são guardas. Pela regra do produto, 6/10 × 5/9 × 4/8 dá o mesmo 1/6.",
+   "comentarios": [
+    "A conta foi feita com reposição, 6/10 três vezes. Cada servidor só pode ser sorteado uma vez.",
+    "Os três devem sair dos 6 que não são guardas: C(6, 3) = 20 grupos em C(10, 3) = 120.",
+    "Essa é a chance de sair pelo menos um guarda, 1 - 1/6. É o evento contrário.",
+    "Essa é a chance de não sair guarda em um único sorteio, 6/10. São três sorteados.",
+    "Essa é a chance de os três serem guardas, 4 grupos em 120. O pedido é não ter nenhum."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Se nenhum guarda sai, de qual grupo vêm os três nomes? Conte grupos ou multiplique frações que diminuem.",
+   "macete": "Nenhum e pelo menos um são contrários: a soma das duas chances é 1."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma moeda comum é lançada 4 vezes. A probabilidade de saírem exatamente 2 caras é:",
+   "alternativas": [
+    "1/2",
+    "1/16",
+    "1/4",
+    "11/16",
+    "3/8"
+   ],
+   "correta": "E",
+   "base": "Probabilidade clássica com contagem",
+   "trecho": "C(4, 2) ÷ 2⁴ = 6/16 = 3/8",
+   "explicacao": "Cada lançamento tem 2 resultados, então são 2 × 2 × 2 × 2 = 16 sequências. Falta contar em quantas posições as duas caras podem cair. A chance é menor que metade.",
+   "comentarios": [
+    "Parece natural que metade dos lançamentos dê cara, mas isso não faz a chance de duas caras ser 1/2.",
+    "Essa é a chance de uma sequência específica, como cara, cara, coroa, coroa. Há 6 sequências que servem.",
+    "Essa é a chance de sair exatamente uma cara, 4 sequências em 16. O pedido são duas.",
+    "Essa é a chance de saírem pelo menos duas caras. A palavra exatamente exclui três e quatro caras.",
+    "São 16 sequências possíveis. Em 6 delas há duas caras, porque C(4, 2) = 6. Fica 6/16."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "palavra",
+    null
+   ],
+   "dica": "Conte todas as sequências de cara e coroa. Depois veja de quantos modos as duas caras escolhem lugar.",
+   "macete": "Exatamente k caras em n lançamentos: C(n, k) dividido por 2 elevado a n."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma urna tem 12 bolas brancas e algumas bolas pretas. A probabilidade de sortear uma branca é 3/8. O número de bolas pretas é:",
+   "alternativas": [
+    "32",
+    "8",
+    "24",
+    "20",
+    "28"
+   ],
+   "correta": "D",
+   "base": "Probabilidade clássica e equação",
+   "trecho": "12 ÷ total = 3/8; total = 32; 32 - 12 = 20",
+   "explicacao": "A fração 3/8 já está simplificada. Para o numerador virar 12, multiplica-se por 4, e o denominador vira 32. Esse é o total, e não a resposta.",
+   "comentarios": [
+    "Esse é o total de bolas da urna. A pergunta é só sobre as pretas, e falta descontar as 12 brancas.",
+    "Com 8 pretas, a chance de branca seria 12/20, ou 3/5. O 8 da fração não é uma quantidade de bolas.",
+    "Com 24 pretas, o total seria 36, e a chance de branca seria 12/36, ou 1/3.",
+    "Se 12 bolas são 3/8 do total, o total é 32. Tirando as brancas, 32 - 12 = 20 pretas.",
+    "Com 28 pretas, o total seria 40, e a chance de branca seria 12/40, ou 3/10."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Monte a fração com o total desconhecido. Quando achar o total, releia o que a questão quer."
+  }
+ ]
+}

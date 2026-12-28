@@ -1,0 +1,490 @@
+{
+ "chave": "quiz-pt-tempos-e-modos",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Tempos e modos dos verbos",
+ "assunto": "Emprego de tempos e modos dos verbos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Tempos e modos verbais",
+  "url": "https://www.todamateria.com.br/tempos-e-modos-verbais/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O que cada tempo quer dizer",
+   "pontos": [
+    {
+     "texto": "O presente do indicativo também serve para hábito (sai cedo todos os dias), verdade científica (a água ferve) e fato histórico (em 1988, o país promulga a Constituição).",
+     "base": "Valores do presente"
+    },
+    {
+     "texto": "Perfeito é fato concluído: o alarme tocou. Imperfeito é ação em andamento no passado: o vigia dormia. Os dois juntos mostram um fato que interrompe outro.",
+     "base": "Perfeito e imperfeito"
+    },
+    {
+     "texto": "O futuro do pretérito pode mostrar informação não confirmada: o suspeito teria fugido.",
+     "base": "Futuro do pretérito"
+    }
+   ]
+  },
+  {
+   "titulo": "Verbos que enganam",
+   "pontos": [
+    {
+     "texto": "Quem deriva de vir segue vir: interveio, interviesse. Não existe \"interviu\" na norma-padrão.",
+     "base": "Intervir"
+    },
+    {
+     "texto": "Quem deriva de ter segue ter: mantivesse, detiver. Quem deriva de pôr segue pôr: repuser, dispuser.",
+     "base": "Derivados de ter e pôr"
+    },
+    {
+     "texto": "Reaver segue haver, mas só existe nas formas em que haver tem v: reouve, reouveram, reouvesse.",
+     "base": "Reaver"
+    },
+    {
+     "texto": "Futuro do subjuntivo: quando você vir (de ver), quando você vier (de vir).",
+     "base": "Ver e vir"
+    }
+   ]
+  },
+  {
+   "titulo": "Verbo no singular e pedido",
+   "pontos": [
+    {
+     "texto": "Haver no sentido de existir e fazer indicando tempo ficam no singular em qualquer tempo e modo: é provável que haja filas; faz dois dias.",
+     "base": "Verbos impessoais"
+    },
+    {
+     "texto": "Falando com \"você\", a ordem usa o presente do subjuntivo: estacione, não estacione. A forma \"procura\" é de quem trata o outro por \"tu\".",
+     "base": "Imperativo"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quando eu ver ou quando eu vir a placa?",
+   "verso": "Quando eu vir a placa. O futuro do subjuntivo de ver é vir.",
+   "base": "Verbo ver"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o passado de intervir com \"ele\"?",
+   "verso": "Ele interveio. Intervir segue o verbo vir: veio, interveio.",
+   "base": "Verbo intervir"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é o passado de reaver com \"ele\"?",
+   "verso": "Ele reouve. Segue haver: houve, reouve.",
+   "base": "Verbo reaver"
+  },
+  {
+   "id": "c04",
+   "frente": "Se todos manter ou se todos mantiverem?",
+   "verso": "Se todos mantiverem. Manter segue ter: tiverem, mantiverem.",
+   "base": "Verbo manter"
+  },
+  {
+   "id": "c05",
+   "frente": "É provável que haja ou que hajam atrasos?",
+   "verso": "Que haja atrasos. Haver no sentido de existir fica no singular.",
+   "base": "Verbo impessoal"
+  },
+  {
+   "id": "c06",
+   "frente": "O que indica \"teria\" em \"o suspeito teria fugido\"?",
+   "verso": "Informação sem confirmação. Quem escreve não garante o fato.",
+   "base": "Futuro do pretérito"
+  },
+  {
+   "id": "c07",
+   "frente": "Com \"você\", a ordem é \"procura\" ou \"procure\"?",
+   "verso": "Procure. A forma vem do presente do subjuntivo.",
+   "base": "Imperativo"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"Quando você ______ o agente na praça, entregue o documento a ele.\"",
+   "alternativas": [
+    "ver",
+    "vier",
+    "vir",
+    "verá",
+    "visse"
+   ],
+   "correta": "C",
+   "base": "Futuro do subjuntivo de ver",
+   "explicacao": "O futuro do subjuntivo nasce da forma \"eles viram\": tirando -am, fica vir. Por isso o certo é quando você vir. A banca oferece \"ver\", que aparece muito na fala.",
+   "comentarios": [
+    "\"Ver\" é o infinitivo. Depois de \"quando\", com ideia de futuro, o verbo ver assume a forma vir.",
+    "\"Vier\" é o futuro do subjuntivo de vir, que indica chegar. A frase fala de enxergar o agente.",
+    "É o futuro do subjuntivo de ver: quando eu vir, quando você vir. A frase fala de encontrar o agente com os olhos.",
+    "\"Verá\" é futuro do indicativo. Depois de \"quando\", com ideia de futuro, usa-se o subjuntivo.",
+    "\"Visse\" é imperfeito do subjuntivo e não combina com a ordem \"entregue\", que aponta para o futuro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Decida se a frase fala de chegar ou de enxergar. Depois, lembre o tempo pedido por \"quando\" com ideia de futuro.",
+   "macete": "Quando eu vir é do verbo ver. Quando eu vier é do verbo vir."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"Se os técnicos ______ amanhã, o semáforo será consertado.\"",
+   "alternativas": [
+    "vierem",
+    "virem",
+    "viessem",
+    "virão",
+    "viriam"
+   ],
+   "correta": "A",
+   "base": "Correlação: futuro do subjuntivo com futuro do presente",
+   "explicacao": "Se a consequência está em \"será\", a condição vai para o futuro do subjuntivo: se vierem, será. A troca mais comum é \"virem\", que pertence ao verbo ver.",
+   "comentarios": [
+    "É o futuro do subjuntivo de vir. Combina com \"será\", que também aponta para o futuro.",
+    "\"Virem\" é o futuro do subjuntivo de ver. A frase fala da chegada dos técnicos, portanto o verbo é vir.",
+    "\"Viessem\" pede futuro do pretérito na outra oração: se viessem, seria consertado. Aqui está \"será\".",
+    "\"Virão\" é futuro do indicativo. Depois do \"se\" de condição, usa-se o futuro do subjuntivo.",
+    "\"Viriam\" é futuro do pretérito, que cabe na oração do resultado, e não na oração da condição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja o tempo do verbo da outra oração e confira se a lacuna fala de chegar ou de enxergar.",
+   "macete": "Se vierem, será. Se viessem, seria."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"Quando a prefeitura ______ as placas, o trecho será liberado.\"",
+   "alternativas": [
+    "repor",
+    "repusesse",
+    "reporá",
+    "repuser",
+    "reposer"
+   ],
+   "correta": "D",
+   "base": "Futuro do subjuntivo dos derivados de pôr",
+   "explicacao": "Os derivados copiam a conjugação do verbo de origem. Pôr faz puser, portanto repor faz repuser, dispor faz dispuser e compor faz compuser.",
+   "comentarios": [
+    "\"Repor\" é o infinitivo. O verbo pôr e seus derivados mudam no futuro do subjuntivo: puser, repuser.",
+    "\"Repusesse\" pediria \"seria liberado\". Com \"será liberado\", a forma é a do futuro do subjuntivo.",
+    "\"Reporá\" é futuro do indicativo. A oração iniciada por \"quando\", com ideia de futuro, pede o subjuntivo.",
+    "Repor segue pôr. Se o certo é quando puser, também é quando repuser.",
+    "A forma não existe. O radical do verbo pôr nesse tempo é pus-: puser, repuser, dispuser."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Conjugue primeiro o verbo de origem, sem o prefixo, e só depois junte o \"re\".",
+   "macete": "Derivado copia o verbo de origem: quando puser, quando repuser; quando tiver, quando mantiver."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"O agente ______ na discussão e evitou a briga.\"",
+   "alternativas": [
+    "interviu",
+    "interveio",
+    "intervio",
+    "intervim",
+    "interveu"
+   ],
+   "correta": "B",
+   "base": "Verbo intervir, derivado de vir",
+   "trecho": "conjuga-se como o verbo vir",
+   "explicacao": "Intervir quer dizer \"vir entre\" e copia vir em todos os tempos: interveio, intervieram, interviesse. A pegadinha é a semelhança com o verbo ver.",
+   "comentarios": [
+    "A forma imita o verbo ver (ele viu), mas intervir vem de vir. A norma-padrão não aceita \"interviu\".",
+    "Intervir segue o verbo vir. Se o certo é ele veio, também é ele interveio.",
+    "Falta a vogal do radical: a forma de vir é veio, portanto a de intervir é interveio.",
+    "\"Intervim\" é a forma de \"eu\". O sujeito da frase é o agente, que pede a forma de \"ele\".",
+    "A forma não existe. O passado de intervir com \"ele\" copia veio e resulta em interveio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra de qual verbo \"intervir\" deriva e diga o passado desse verbo com \"ele\".",
+   "macete": "Ele veio, ele interveio. Intervir segue vir, e não ver."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"Depois de pagar as taxas, o dono ______ o carro apreendido.\"",
+   "alternativas": [
+    "reaveu",
+    "reaviu",
+    "reavê",
+    "rehouve",
+    "reouve"
+   ],
+   "correta": "E",
+   "base": "Verbo reaver, derivado de haver",
+   "trecho": "As formas irregulares são conjugadas com o radical reouv-",
+   "explicacao": "No passado, reaver tem o radical reouv-: reouve, reouveram, reouvesse. A banca cria formas que parecem regulares ou que imitam o verbo ver.",
+   "comentarios": [
+    "A forma trata reaver como verbo regular. O passado dele copia haver: houve, reouve.",
+    "A forma imita o verbo ver (ele viu), mas reaver é parente de haver, e não de ver.",
+    "A forma não existe na norma-padrão. Reaver não tem o presente com \"ele\", e o passado é reouve.",
+    "Falta tirar o h: o prefixo re- junta-se ao verbo sem essa letra, como em reaver e reouve.",
+    "Reaver segue haver no passado: ele houve, ele reouve. O sentido é recuperar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Este verbo é parente de \"haver\". Diga o passado de haver com \"ele\" e adapte a escrita.",
+   "macete": "Reaver segue haver: ele houve, ele reouve; eles houveram, eles reouveram."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Segundo a norma-padrão, assinale a forma que completa a frase: \"Se todos ______ a distância de segurança, haveria menos colisões.\"",
+   "alternativas": [
+    "mantessem",
+    "mantiverem",
+    "mantivessem",
+    "manteriam",
+    "manterem"
+   ],
+   "correta": "C",
+   "base": "Imperfeito do subjuntivo dos derivados de ter",
+   "explicacao": "São duas exigências na mesma lacuna. O tempo tem de combinar com \"haveria\", e a forma tem de copiar o verbo ter: tivessem, mantivessem.",
+   "comentarios": [
+    "A forma trata manter como verbo regular. O radical de ter nesse tempo é tiv-: tivessem, mantivessem.",
+    "\"Mantiverem\" é futuro do subjuntivo e pediria \"haverá\". Com \"haveria\", usa-se o imperfeito.",
+    "Manter segue ter: se todos tivessem, se todos mantivessem. A forma combina com \"haveria\".",
+    "\"Manteriam\" é futuro do pretérito, próprio da oração do resultado, e não da oração com \"se\".",
+    "\"Manterem\" é infinitivo flexionado. Depois do \"se\" de condição, usa-se o subjuntivo de ter: mantivessem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "São dois testes: o tempo precisa combinar com \"haveria\", e a forma precisa seguir o verbo \"ter\".",
+   "macete": "Manter, deter, conter e reter seguem ter: se tivessem, se mantivessem."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase em que o presente do indicativo expressa ação habitual.",
+   "alternativas": [
+    "A agente sai de casa às seis todos os dias.",
+    "A prova é amanhã às oito horas.",
+    "Em 1988, o Brasil promulga a Constituição.",
+    "A água ferve a cem graus ao nível do mar.",
+    "Neste instante, o guincho chega ao local."
+   ],
+   "correta": "A",
+   "base": "Valores do presente do indicativo",
+   "trecho": "ação habitual, momento presente, situação permanente",
+   "explicacao": "A forma é a mesma em todas, e o que muda é a pista de tempo na frase. Expressão como \"todos os dias\" ou \"sempre\" mostra hábito.",
+   "comentarios": [
+    "\"Todos os dias\" mostra repetição. O presente indica aqui um costume da agente.",
+    "\"Amanhã\" leva o fato para o futuro. O presente foi usado no lugar de \"será\".",
+    "O fato é passado e aparece no presente para dar vida à narração. É o presente histórico.",
+    "A frase traz uma verdade científica, válida sempre, e não o costume de alguém.",
+    "\"Neste instante\" prende a ação ao momento da fala. Não há ideia de repetição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Procure em cada frase a expressão de tempo. Ela mostra se o fato se repete, se já passou ou se ainda virá.",
+   "macete": "O presente também serve para hábito, futuro próximo, fato histórico e verdade geral."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em \"Quando o alarme tocou, o vigia dormia\", a forma \"dormia\" indica uma ação:",
+   "alternativas": [
+    "concluída no passado antes do toque do alarme.",
+    "iniciada no passado depois do toque do alarme.",
+    "duvidosa, que talvez não tenha ocorrido.",
+    "em andamento no passado quando outra ocorreu.",
+    "prevista para um momento depois do alarme."
+   ],
+   "correta": "D",
+   "base": "Pretérito imperfeito e pretérito perfeito",
+   "trecho": "indica uma ação passada contínua",
+   "explicacao": "O perfeito \"tocou\" marca o fato pontual. O imperfeito \"dormia\" mostra o que estava em curso nesse momento. A banca troca a ordem dos fatos para confundir.",
+   "comentarios": [
+    "Se o sono já tivesse acabado, a forma seria dormira ou tinha dormido. O imperfeito não marca conclusão.",
+    "O começo depois do alarme pediria \"dormiu\" ou \"passou a dormir\". O imperfeito mostra ação já em curso.",
+    "Dúvida e hipótese são próprias do subjuntivo. \"Dormia\" está no indicativo e afirma o fato.",
+    "O sono já estava acontecendo no momento do alarme. Esse é um uso típico do pretérito imperfeito.",
+    "Ação posterior a um fato passado pediria \"dormiria\", no futuro do pretérito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Imagine a cena: o que o vigia estava fazendo no instante em que o alarme soou?",
+   "macete": "O perfeito é o fato que corta: tocou. O imperfeito é o fundo que já corria: dormia."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Na notícia \"O suspeito teria fugido pela mata\", o uso de \"teria\" indica que a fuga:",
+   "alternativas": [
+    "foi confirmada pela polícia.",
+    "ainda não foi confirmada.",
+    "foi ordenada por alguém.",
+    "acontece com frequência.",
+    "vai ocorrer com certeza."
+   ],
+   "correta": "B",
+   "base": "Futuro do pretérito com valor de incerteza",
+   "explicacao": "Em notícias, \"teria\", \"seria\" e \"estaria\" avisam que a informação não está garantida. É o recurso de quem conta sem se comprometer com o fato.",
+   "comentarios": [
+    "Fato confirmado pediria \"fugiu\". A escolha de \"teria fugido\" evita justamente essa certeza.",
+    "O futuro do pretérito foi usado para não garantir o fato. Quem escreve apenas repassa uma versão.",
+    "Ordem é papel do modo imperativo. \"Teria\" está no indicativo e não manda fazer nada.",
+    "Frequência no passado pediria o imperfeito \"fugia\". \"Teria fugido\" trata de um fato só.",
+    "Fato futuro dado como certo pediria \"fugirá\". A frase fala de algo que pode já ter ocorrido."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em por que o jornalista não escreveu simplesmente \"fugiu\".",
+   "macete": "Teria, seria e estaria em notícia: informação ainda sem garantia."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa o aviso, tratando o leitor por \"você\": \"Não ______ na calçada; ______ outra vaga.\"",
+   "alternativas": [
+    "estaciona / procura",
+    "estacione / procura",
+    "estaciones / procura",
+    "estaciones / procure",
+    "estacione / procure"
+   ],
+   "correta": "E",
+   "base": "Imperativo e uniformidade de tratamento",
+   "explicacao": "Com \"você\", o imperativo afirmativo e o negativo saem do presente do subjuntivo. A banca mistura as formas de \"tu\" (procura, não estaciones) com as de \"você\".",
+   "comentarios": [
+    "São formas do presente do indicativo com \"você\". A ordem negativa pede o subjuntivo: não estacione.",
+    "\"Procura\" é a ordem dada a \"tu\". Misturar com \"estacione\" quebra a uniformidade de tratamento.",
+    "As duas formas servem para \"tu\". O aviso trata o leitor por \"você\", que pede estacione e procure.",
+    "\"Estaciones\" é forma de \"tu\" e \"procure\" é de \"você\". O aviso mistura os dois tratamentos.",
+    "Com \"você\", tanto a ordem negativa quanto a afirmativa usam o presente do subjuntivo: estacione, procure."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "As duas lacunas precisam do mesmo tratamento. Veja de onde saem as formas de ordem quando se fala com \"você\".",
+   "macete": "Com você: não estacione, estacione. Com tu: não estaciones, estaciona."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Segundo a norma-padrão, assinale a opção que completa a frase: \"É provável que ______ atrasos, pois ______ dois dias que chove na serra.\"",
+   "alternativas": [
+    "haja / faz",
+    "hajam / faz",
+    "haja / fazem",
+    "hajam / fazem",
+    "há / fazem"
+   ],
+   "correta": "A",
+   "base": "Haver e fazer impessoais no subjuntivo e no indicativo",
+   "trecho": "Verbo haver é empregado no sentido de existir ou de tempo transcorrido",
+   "explicacao": "A impessoalidade vale em qualquer tempo e modo. O subjuntivo de haver é haja, também no singular. \"Atrasos\" e \"dois dias\" puxam o candidato para o plural, mas não são sujeito.",
+   "comentarios": [
+    "Os dois verbos são impessoais: haver no sentido de existir e fazer indicando tempo ficam no singular.",
+    "\"Faz\" está certo, mas haver no sentido de existir não vai para o plural nem no subjuntivo: haja atrasos.",
+    "\"Haja\" está certo, mas fazer indicando tempo que passou fica no singular: faz dois dias.",
+    "Atrasos e dias não são sujeitos desses verbos. Os dois ficam no singular: haja atrasos, faz dois dias.",
+    "\"É provável que\" pede o subjuntivo haja, e fazer indicando tempo fica no singular."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pergunte se \"atrasos\" e \"dois dias\" são mesmo sujeitos dos verbos. Repare também no modo pedido por \"é provável que\".",
+   "macete": "Haver com sentido de existir e fazer com sentido de tempo não têm sujeito: ficam no singular."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Assinale a frase em que há locução verbal.",
+   "alternativas": [
+    "Os agentes vão ao posto central.",
+    "O motorista quis um recibo assinado.",
+    "Os agentes vão bloquear a avenida.",
+    "A agente tem dois rádios novos.",
+    "O bloqueio foi na entrada da cidade."
+   ],
+   "correta": "C",
+   "base": "Locução verbal: auxiliar mais verbo principal",
+   "explicacao": "Locução verbal é a soma de um auxiliar com infinitivo, gerúndio ou particípio, com sentido de um verbo só. Se o verbo ir, ter ou ser está sozinho, não há locução.",
+   "comentarios": [
+    "\"Vão\" está sozinho e indica deslocamento. Não há outro verbo ligado a ele.",
+    "\"Quis\" é o único verbo com sujeito. \"Assinado\" só qualifica o recibo, sem formar locução com ele.",
+    "\"Vão\" é auxiliar e \"bloquear\" é o principal. Juntos valem por um verbo só: bloquearão.",
+    "\"Tem\" indica posse e está sozinho. Haveria tempo composto em \"tem usado dois rádios\".",
+    "\"Foi\" aparece sozinho e situa o fato. Haveria locução em \"foi feito na entrada\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Conte os verbos que trabalham juntos em cada frase. Procure um auxiliar seguido do verbo principal.",
+   "macete": "Locução verbal: auxiliar mais infinitivo, gerúndio ou particípio."
+  }
+ ]
+}

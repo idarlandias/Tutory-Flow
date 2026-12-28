@@ -1,0 +1,442 @@
+{
+ "chave": "quiz-in-navegadores-e-email",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Navegadores, e-mail e mensageria",
+ "assunto": "Navegadores, correio eletronico e mensageria",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Google, ajuda do Gmail, enviar e-mail",
+  "url": "https://support.google.com/mail/answer/2819488?hl=pt-BR&co=GENIE.Platform%3DDesktop",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "E-mail",
+   "pontos": [
+    {
+     "texto": "Responder a todos alcança o remetente e quem está em Para e Cc. Quem está em Cco não recebe a resposta.",
+     "base": "Google, enviar e-mail"
+    },
+    {
+     "texto": "SMTP envia. IMAP e POP3 recebem. Se só o envio falha, verifique o SMTP.",
+     "base": "Mozilla, glossário de e-mail"
+    },
+    {
+     "texto": "No Gmail pessoal, os anexos vão até 25 MB. Acima disso, o arquivo segue como link do Drive.",
+     "base": "Google, anexos"
+    },
+    {
+     "texto": "Marcar uma mensagem como não spam tira da pasta e treina o filtro.",
+     "base": "Mozilla, spam"
+    }
+   ]
+  },
+  {
+   "titulo": "Navegador",
+   "pontos": [
+    {
+     "texto": "Cookie de terceiros é criado por site diferente do visitado e costuma servir para rastrear.",
+     "base": "Mozilla, cookies de terceiros"
+    },
+    {
+     "texto": "Ctrl+T abre guia, Ctrl+W fecha e Ctrl+Shift+T reabre a última que foi fechada.",
+     "base": "Google Chrome, atalhos"
+    },
+    {
+     "texto": "Limpar o histórico de downloads apaga a lista, mas não os arquivos.",
+     "base": "Google Chrome, dados de navegação"
+    },
+    {
+     "texto": "Navegador é programa. Mecanismo de busca é um site aberto dentro dele.",
+     "base": "MDN, navegar na web"
+    }
+   ]
+  },
+  {
+   "titulo": "Mensagens",
+   "pontos": [
+    {
+     "texto": "No WhatsApp, dá para editar a mensagem até 15 minutos depois do envio, com o aviso de editada.",
+     "base": "WhatsApp, blog oficial"
+    },
+    {
+     "texto": "No Teams, o canal padrão é de toda a equipe, o privado é só de convidados da equipe e o compartilhado aceita gente de fora.",
+     "base": "Microsoft, canais do Teams"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem está em Cco recebe a resposta de Responder a todos?",
+   "verso": "Não. A resposta vai ao remetente e a quem está em Para e Cc.",
+   "base": "Google"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual protocolo envia e-mail?",
+   "verso": "SMTP. O IMAP e o POP3 recebem.",
+   "base": "Mozilla"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é cookie de terceiros?",
+   "verso": "É o cookie criado por site diferente daquele que a pessoa visita.",
+   "base": "Mozilla"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual atalho reabre a guia fechada por engano?",
+   "verso": "Ctrl+Shift+T.",
+   "base": "Chrome e Firefox"
+  },
+  {
+   "id": "c05",
+   "frente": "Limpar o histórico de downloads apaga os arquivos?",
+   "verso": "Não. Apaga só a lista mostrada pelo navegador.",
+   "base": "Google Chrome"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o limite de anexos do Gmail pessoal?",
+   "verso": "25 MB. Acima disso, o arquivo vai como link do Drive.",
+   "base": "Google"
+  },
+  {
+   "id": "c07",
+   "frente": "Até quando se edita uma mensagem no WhatsApp?",
+   "verso": "Até 15 minutos depois do envio.",
+   "base": "WhatsApp"
+  },
+  {
+   "id": "c08",
+   "frente": "Qual canal do Teams todos os membros da equipe acessam?",
+   "verso": "O canal padrão.",
+   "base": "Microsoft"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma chefe enviou um e-mail com Bruno no campo Para, Célia no campo Cc e Davi no campo Cco. Bruno usou a opção Responder a todos. A resposta de Bruno chegará:",
+   "alternativas": [
+    "à chefe, a Célia e a Davi",
+    "à chefe, mas não a Célia nem a Davi",
+    "à chefe e a Célia, mas não a Davi",
+    "a Célia e a Davi, mas não à chefe",
+    "à chefe e a Davi, mas não a Célia"
+   ],
+   "correta": "C",
+   "base": "E-mail: Responder a todos e Cco",
+   "trecho": "as pessoas no campo \"Cco\" não verão a resposta",
+   "explicacao": "O Cco recebe a primeira mensagem, mas não participa da conversa que vem depois. Bruno nem sabe que Davi recebeu. Já o Cc é visível e entra em Responder a todos.",
+   "comentarios": [
+    "O endereço de Davi está oculto para Bruno. O programa não tem como incluí-lo na resposta.",
+    "Isso ocorreria com Responder, que vai só ao remetente. Bruno escolheu Responder a todos.",
+    "Responder a todos alcança o remetente e quem está em Para e Cc. Quem está em Cco fica fora da resposta.",
+    "A chefe é a remetente e sempre recebe a resposta. Davi é que fica de fora, por estar oculto.",
+    "Célia está em Cc, campo visível, então entra na resposta. Davi está em Cco e não entra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Coloque-se no lugar de Bruno: quais endereços ele consegue ver?",
+   "macete": "Cco recebe a primeira e perde as respostas."
+  },
+  {
+   "id": "q02",
+   "enunciado": "No programa de e-mail de um servidor, as mensagens novas chegam normalmente, mas nenhuma mensagem é enviada. O técnico deve verificar, em primeiro lugar, a configuração do protocolo:",
+   "alternativas": [
+    "IMAP",
+    "POP3",
+    "HTTP",
+    "FTP",
+    "SMTP"
+   ],
+   "correta": "E",
+   "base": "Protocolos de e-mail",
+   "trecho": "Ao enviar mensagens programas de e-mail utilizam SMTP",
+   "explicacao": "Enviar e receber usam protocolos separados. Por isso um pode falhar enquanto o outro funciona. SMTP envia. IMAP e POP3 recebem.",
+   "comentarios": [
+    "O IMAP cuida do recebimento e mantém tudo sincronizado com o servidor. Receber está funcionando.",
+    "O POP3 baixa as mensagens para o computador. Também é de recebimento, que não apresentou falha.",
+    "O HTTP transporta páginas da web entre o servidor e o navegador. O caso é de um programa de e-mail.",
+    "O FTP serve para transferir arquivos entre computadores. Não é ele que envia e-mail.",
+    "O SMTP é o protocolo usado para enviar mensagens, e o defeito está só no envio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Repare em qual das duas direções o defeito aparece.",
+   "macete": "SMTP: Sua Mensagem Tá Partindo. IMAP e POP3: a mensagem chega."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um cidadão abriu o site de um jornal. Uma empresa de anúncios, com endereço diferente do endereço do jornal, gravou um cookie no navegador dele. Esse cookie é chamado de:",
+   "alternativas": [
+    "cookie primário",
+    "cookie de terceiros",
+    "cookie de sessão",
+    "cache do navegador",
+    "histórico do site"
+   ],
+   "correta": "B",
+   "base": "Cookies de terceiros",
+   "trecho": "cookies criados por sites diferentes daquele em que você está",
+   "explicacao": "O que decide é quem criou o cookie. Se foi o site visitado, é primário. Se foi outro endereço embutido na página, é de terceiros. Os navegadores permitem bloquear esse segundo tipo.",
+   "comentarios": [
+    "Primário seria o cookie criado pelo próprio jornal, o site que aparece na barra de endereço.",
+    "Ele foi criado por um site diferente daquele em que a pessoa está. Costuma servir para rastrear visitas.",
+    "O nome trata da duração: ele some quando o navegador é fechado. O caso trata de quem criou o cookie.",
+    "O cache guarda imagens e partes das páginas para abrir mais rápido. Ele não é um cookie.",
+    "O histórico é a lista de páginas visitadas, criada pelo navegador. Não é gravado pela empresa de anúncios."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare o endereço de quem gravou com o endereço que a pessoa visitou.",
+   "macete": "Primário: do site visitado. De terceiros: de outro site."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um agente preenchia uma consulta no navegador e fechou a guia por engano. O atalho que reabre a última guia fechada, no Chrome e no Firefox, é:",
+   "alternativas": [
+    "Ctrl+Shift+T",
+    "Ctrl+T",
+    "Ctrl+W",
+    "Ctrl+N",
+    "Ctrl+Tab"
+   ],
+   "correta": "A",
+   "base": "Atalhos do navegador",
+   "trecho": "Ctrl + Shift + t",
+   "explicacao": "O par a guardar é Ctrl+T e Ctrl+Shift+T: o primeiro abre uma guia nova e o segundo devolve a que foi fechada. O texto digitado no formulário pode não voltar, mas a página volta.",
+   "comentarios": [
+    "Ele traz de volta a última guia fechada. Repetido, reabre as anteriores, uma a uma.",
+    "Sem o Shift, o atalho abre uma guia nova e vazia. A página perdida não volta.",
+    "Esse fecha a guia atual. É, provavelmente, o que o agente apertou sem querer.",
+    "Esse abre uma nova janela do navegador. Ele não recupera a guia fechada.",
+    "Esse passa para a próxima guia aberta. A guia fechada já não está na lista."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em qual atalho abre uma guia e em como ele muda com mais uma tecla.",
+   "macete": "Ctrl+T abre. Ctrl+W fecha. Ctrl+Shift+T traz de volta."
+  },
+  {
+   "id": "q05",
+   "enunciado": "No Chrome, em um computador, uma servidora baixou um edital em PDF e depois excluiu o histórico de downloads do navegador. Sobre o arquivo do edital, é correto afirmar que ele:",
+   "alternativas": [
+    "foi apagado do computador junto com a lista",
+    "foi enviado para a Lixeira do sistema operacional",
+    "continua salvo, mas só abre na janela anônima",
+    "continua no computador, na pasta em que foi salvo",
+    "foi movido para o cache até o navegador ser fechado"
+   ],
+   "correta": "D",
+   "base": "Excluir dados de navegação",
+   "trecho": "os arquivos em si não são removidos do computador",
+   "explicacao": "Histórico de downloads é uma lista de nomes, e não os arquivos. A mesma lógica vale para a janela anônima: ao fechá-la, a lista some, mas o que foi baixado continua no computador.",
+   "comentarios": [
+    "A limpeza não alcança os arquivos baixados. Para apagar o PDF, é preciso excluí-lo na pasta.",
+    "Nada vai para a Lixeira nessa operação. Só a lista exibida pelo navegador é limpa.",
+    "O PDF abre em qualquer programa leitor. A janela anônima não tem relação com arquivos já baixados.",
+    "O navegador apaga só a lista de downloads. O arquivo permanece no disco.",
+    "O cache guarda partes de páginas visitadas. O arquivo baixado fica na pasta escolhida, fora do cache."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "Diferencie a lista mostrada pelo navegador e aquilo que está guardado no disco.",
+   "macete": "Limpar a lista de downloads não apaga o arquivo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma conta pessoal do Gmail, um usuário tentou anexar a uma mensagem um vídeo de 60 MB. O tamanho passa do limite de anexos, e o Gmail então:",
+   "alternativas": [
+    "divide o vídeo em várias mensagens menores",
+    "troca o anexo por um link do Google Drive",
+    "reduz a qualidade do vídeo até caber no limite",
+    "envia o vídeo e cobra pelo espaço excedente",
+    "apaga o vídeo e envia só o texto da mensagem"
+   ],
+   "correta": "B",
+   "base": "Anexos no Gmail",
+   "trecho": "remover automaticamente o anexo e adicioná-lo como um link do Google Drive no e-mail",
+   "explicacao": "O limite de 25 MB vale para a soma dos anexos. Acima disso, o Gmail usa o Drive de forma automática. Em contas de trabalho ou de escola, o administrador pode definir outro limite.",
+   "comentarios": [
+    "O Gmail não reparte arquivos entre mensagens. A solução automática usa o armazenamento em nuvem.",
+    "O arquivo vai para o Drive e a mensagem leva o link. O limite das contas pessoais é de 25 MB.",
+    "O arquivo não é alterado. O conteúdo original fica guardado e é acessado por outro caminho.",
+    "Não existe cobrança por mensagem. O limite do anexo continua valendo para a conta.",
+    "O arquivo não se perde. A mensagem segue com um meio de o destinatário abrir o vídeo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O arquivo precisa chegar inteiro ao destinatário, mesmo sem caber na mensagem.",
+   "macete": "Gmail: até 25 MB vai anexo. Passou, vira link do Drive."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No WhatsApp, uma servidora enviou uma mensagem com um erro de digitação e quer corrigir o texto, sem apagar. O prazo para editar a mensagem, contado do envio, é de até:",
+   "alternativas": [
+    "5 minutos",
+    "30 minutos",
+    "1 hora",
+    "15 minutos",
+    "24 horas"
+   ],
+   "correta": "D",
+   "base": "WhatsApp, editar mensagem",
+   "explicacao": "Editar corrige o texto no próprio lugar, e quem recebeu vê o aviso de editada, sem ver a versão antiga. A banca troca o prazo por outros números do aplicativo, como as 24 horas do status.",
+   "comentarios": [
+    "O prazo é maior. Quem percebe o erro depois de 5 minutos ainda consegue editar o texto.",
+    "É o dobro do prazo real. Passado o tempo, resta apagar ou mandar uma correção em nova mensagem.",
+    "Uma hora é tempo demais. O prazo de edição é bem mais curto e se conta em minutos.",
+    "Depois do envio há 15 minutos para editar. A mensagem corrigida aparece com a indicação de editada.",
+    "Vinte e quatro horas é o tempo em que um status fica visível. Não é o prazo para editar mensagem."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "Lembre o número que o aplicativo divulgou quando lançou a edição de mensagens.",
+   "macete": "Editar no WhatsApp: 15 minutos, com aviso de editada."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No Microsoft Teams, uma equipe tem 30 membros. O coordenador quer tratar de um assunto reservado com só quatro deles, dentro da mesma equipe, sem que os demais tenham acesso. Ele deve criar um canal:",
+   "alternativas": [
+    "privado",
+    "padrão",
+    "geral",
+    "público",
+    "de transmissão"
+   ],
+   "correta": "A",
+   "base": "Microsoft Teams, tipos de canal",
+   "trecho": "para discussões que não devem ser abertas a todos os membros da equipe",
+   "explicacao": "São três tipos. O padrão é de todos da equipe. O privado é só para convidados de dentro dela. O compartilhado permite incluir também pessoas de fora da equipe.",
+   "comentarios": [
+    "Só entra no canal privado quem for incluído nele, mesmo que os outros façam parte da equipe.",
+    "O canal padrão fica aberto a todos os membros da equipe. Os 30 veriam as conversas.",
+    "O Geral é o canal que já vem com a equipe e é padrão, aberto a todos os membros.",
+    "O Teams oferece canais padrão, privado e compartilhado. A palavra público não limita acesso a quatro pessoas.",
+    "Não é um dos tipos de canal da equipe no Teams. O recurso não restringiria o assunto a quatro membros."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Dois dados decidem: o grupo é menor que a equipe e o assunto é reservado.",
+   "macete": "Padrão: todos. Privado: alguns da equipe. Compartilhado: também gente de fora."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Sobre a diferença entre navegador e mecanismo de busca, assinale a alternativa correta.",
+   "alternativas": [
+    "O navegador é um site que ajuda a achar páginas de outros sites.",
+    "O mecanismo de busca é um programa que guarda os favoritos.",
+    "O mecanismo de busca é necessário para abrir qualquer página.",
+    "O navegador e o mecanismo de busca são nomes do mesmo recurso.",
+    "O navegador é um programa que abre e mostra páginas da web."
+   ],
+   "correta": "E",
+   "base": "Navegador e mecanismo de busca",
+   "trecho": "um navegador é uma aplicação de software que recupera e renderiza páginas web",
+   "explicacao": "A confusão nasce porque o navegador costuma abrir já na página de um buscador. Chrome, Firefox e Edge são navegadores. Google, Bing e DuckDuckGo são mecanismos de busca.",
+   "comentarios": [
+    "Essa é a definição de mecanismo de busca. O navegador é programa, e não site.",
+    "Favoritos ficam no navegador. O mecanismo de busca é um serviço da web, aberto dentro dele.",
+    "Quem sabe o endereço pode digitá-lo na barra do navegador. A busca é só um dos caminhos.",
+    "São coisas distintas: um é o programa que mostra as páginas, o outro é um site que as localiza.",
+    "Ele é instalado no aparelho e exibe qualquer página, inclusive a do buscador."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte qual dos dois é instalado no aparelho e qual é aberto como página.",
+   "macete": "Navegador mostra. Buscador encontra."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma mensagem legítima da banca do concurso foi parar na pasta de spam. Além de voltar à caixa de entrada, o candidato quer reduzir a chance de isso se repetir com o mesmo remetente. A conduta mais adequada é:",
+   "alternativas": [
+    "esvaziar a pasta de spam do programa",
+    "excluir a mensagem e pedir um novo envio",
+    "marcar a mensagem como \"não é spam\"",
+    "responder à mensagem pedindo confirmação",
+    "trocar a senha da conta de e-mail"
+   ],
+   "correta": "C",
+   "base": "Filtro de spam",
+   "trecho": "você deve treiná-lo para reconhecer mensagens que você considera ser spam",
+   "explicacao": "O filtro erra às vezes, e a correção do usuário serve de treino. Vale nos dois sentidos: marcar como spam o que passou e marcar como não spam o que foi barrado por engano.",
+   "comentarios": [
+    "Isso apagaria a mensagem legítima e não ensinaria nada ao filtro. O erro poderia se repetir.",
+    "O filtro continuaria igual, e a nova mensagem poderia cair de novo no spam.",
+    "A mensagem sai do spam e o filtro aprende com a correção, o que melhora os próximos acertos.",
+    "A resposta não muda a classificação feita pelo filtro nem tira a mensagem da pasta de spam.",
+    "A senha protege o acesso à conta. Ela não interfere na separação de mensagens indesejadas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O objetivo vai além desta mensagem: envolve também as próximas do mesmo remetente.",
+   "macete": "Filtro errou? Marque e ele aprende."
+  }
+ ]
+}

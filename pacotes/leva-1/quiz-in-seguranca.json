@@ -1,0 +1,422 @@
+{
+ "chave": "quiz-in-seguranca",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Segurança da informação",
+ "assunto": "Seguranca da informacao: malware, antivirus e firewall",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "CERT.br, fascículo Códigos Maliciosos",
+  "url": "https://cartilha.cert.br/fasciculos/codigos-maliciosos/fasciculo-codigos-maliciosos-grafica.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Malware: quem faz o quê",
+   "pontos": [
+    {
+     "texto": "O cavalo de Troia faz o que promete e, escondido, executa outras funções.",
+     "base": "CERT.br, Códigos Maliciosos"
+    },
+    {
+     "texto": "Rootkit esconde o invasor. Backdoor permite que ele volte. A banca troca os dois.",
+     "base": "CERT.br, Códigos Maliciosos"
+    },
+    {
+     "texto": "Keylogger grava teclas. Screenlogger grava a tela e a posição do cursor, e mira o teclado virtual.",
+     "base": "CERT.br, Códigos Maliciosos"
+    }
+   ]
+  },
+  {
+   "titulo": "Golpes e ataques",
+   "pontos": [
+    {
+     "texto": "No pharming, a pessoa digita o endereço certo e mesmo assim cai em página falsa.",
+     "base": "CERT.br, Cartilha de Segurança"
+    },
+    {
+     "texto": "Spear phishing é feito sob medida. Phishing comum é genérico e vai para muita gente.",
+     "base": "Microsoft, spear phishing"
+    },
+    {
+     "texto": "Força bruta adivinha a senha por tentativa e erro. DDoS derruba o serviço com muitos aparelhos ao mesmo tempo.",
+     "base": "CERT.br, Cartilha de Segurança"
+    }
+   ]
+  },
+  {
+   "titulo": "Proteção e princípios",
+   "pontos": [
+    {
+     "texto": "Firewall filtra o tráfego de rede por regras. Antivírus procura código malicioso. Um não substitui o outro.",
+     "base": "Mecanismos de segurança"
+    },
+    {
+     "texto": "Antivírus sem atualização deixa passar ameaças novas.",
+     "base": "CERT.br, Códigos Maliciosos"
+    },
+    {
+     "texto": "Vazou, faltou confidencialidade. Mudou sem autorização, faltou integridade. Caiu, faltou disponibilidade.",
+     "base": "Portaria GSI/PR 93/2021, Glossário de Segurança da Informação"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual malware esconde a presença do invasor?",
+   "verso": "O rootkit.",
+   "base": "CERT.br, Códigos Maliciosos"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual malware permite que o invasor volte ao dispositivo?",
+   "verso": "O backdoor, a porta dos fundos.",
+   "base": "CERT.br, Códigos Maliciosos"
+  },
+  {
+   "id": "c03",
+   "frente": "O que o scareware faz?",
+   "verso": "Assusta o usuário com um problema falso, como um antivírus de mentira.",
+   "base": "CERT.br, Códigos Maliciosos"
+  },
+  {
+   "id": "c04",
+   "frente": "O que é defacement?",
+   "verso": "A alteração do conteúdo da página de um site.",
+   "base": "CERT.br, Cartilha de Segurança"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é sniffing?",
+   "verso": "A inspeção dos dados que trafegam em uma rede.",
+   "base": "CERT.br, Cartilha de Segurança"
+  },
+  {
+   "id": "c06",
+   "frente": "Dado alterado por acidente fere qual princípio?",
+   "verso": "A integridade. A mudança acidental também conta.",
+   "base": "Portaria GSI/PR 93/2021, Glossário de Segurança da Informação"
+  },
+  {
+   "id": "c07",
+   "frente": "O que o firewall filtra?",
+   "verso": "O tráfego de rede que entra e sai, conforme regras como endereço IP e porta.",
+   "base": "Microsoft, Firewall do Windows"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um servidor instalou um programa gratuito de editar fotos. O programa edita as fotos como prometido, mas também executa funções maliciosas sem que ele saiba. Esse tipo de código malicioso é o:",
+   "alternativas": [
+    "worm.",
+    "ransomware.",
+    "adware.",
+    "cavalo de Troia.",
+    "boato."
+   ],
+   "correta": "D",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "explicacao": "A marca do trojan é o disfarce: ele cumpre a função aparente para não levantar suspeita. O nome vem do presente que escondia soldados. As outras opções têm marcas próprias, que o caso não traz.",
+   "comentarios": [
+    "O worm se espalha sozinho pela rede, explorando falhas. Não precisa se passar por programa útil.",
+    "O ransomware torna os dados inacessíveis e cobra resgate. O caso não fala em bloqueio nem em cobrança.",
+    "O adware é feito para mostrar propagandas. O caso destaca o programa útil que esconde outras funções.",
+    "O trojan faz o que promete e, escondido, executa outras funções, normalmente maliciosas.",
+    "Boato, ou hoax, é mensagem com conteúdo alarmante ou falso. Não é programa instalado no computador."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repare que o programa funciona de verdade. Qual ameaça usa uma utilidade real como fachada?",
+   "macete": "Troia é presente com surpresa dentro: faz o prometido e algo mais, escondido."
+  },
+  {
+   "id": "q02",
+   "enunciado": "O conjunto de programas e técnicas que permite esconder e assegurar a presença de um invasor em um dispositivo já comprometido é chamado de:",
+   "alternativas": [
+    "rootkit.",
+    "backdoor.",
+    "spyware.",
+    "scareware.",
+    "firewall."
+   ],
+   "correta": "A",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "explicacao": "Rootkit e backdoor andam juntos e por isso são trocados. Um esconde, o outro abre a porta para o retorno. A palavra que decide no enunciado é esconder.",
+   "comentarios": [
+    "O rootkit serve para ocultar o invasor e manter o acesso. Ele não é usado para invadir pela primeira vez.",
+    "O backdoor permite que o invasor volte ao dispositivo. A função de esconder a presença dele é de outro código.",
+    "O spyware monitora as atividades e envia os dados a terceiros. A definição pedida fala em esconder o invasor.",
+    "O scareware assusta o usuário com um problema falso, como um antivírus de mentira.",
+    "O firewall é ferramenta de proteção, que filtra o tráfego de rede. Não é código malicioso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Grife o verbo da definição. Dois nomes da lista são parecidos, mas cada um faz uma coisa.",
+   "macete": "Rootkit esconde. Backdoor é a porta dos fundos para voltar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Para dificultar o roubo de senhas, um site passou a usar teclado virtual, em que o usuário clica nos números na tela. O spyware feito para capturar a posição do cursor e a imagem da tela nesse momento é o:",
+   "alternativas": [
+    "keylogger.",
+    "screenlogger.",
+    "adware.",
+    "worm.",
+    "ransomware."
+   ],
+   "correta": "B",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "explicacao": "O teclado virtual nasceu para escapar de quem grava teclas. O screenlogger é a resposta dos golpistas, porque grava a tela. A banca põe o keylogger ao lado para pegar quem lê rápido.",
+   "comentarios": [
+    "O keylogger grava as teclas digitadas no teclado. Ele não registra o clique em um teclado virtual.",
+    "Screen quer dizer tela. Ele guarda a posição do cursor e a tela mostrada no momento do clique.",
+    "O adware é projetado para apresentar propagandas, e não para registrar a posição do cursor.",
+    "O worm se propaga sozinho pelas redes. Não é um tipo de spyware voltado a capturar a tela.",
+    "O ransomware impede o acesso aos dados e cobra resgate. Não registra cliques nem telas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Traduza o começo dos nomes em inglês e compare com o que o caso diz que foi capturado.",
+   "macete": "Key é tecla, screen é tela."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Depois de uma falha, um relatório de multas passou a mostrar valores trocados, sem que ninguém tivesse autorizado a mudança. O sistema seguiu no ar e nenhum estranho viu os dados. O princípio atingido foi:",
+   "alternativas": [
+    "a confidencialidade.",
+    "a disponibilidade.",
+    "a autenticidade.",
+    "a publicidade.",
+    "a integridade."
+   ],
+   "correta": "E",
+   "base": "Portaria GSI/PR 93/2021, Glossário de Segurança da Informação, verbete integridade",
+   "explicacao": "O enunciado já descarta dois princípios quando diz que o sistema seguiu no ar e que ninguém viu os dados. Sobra a mudança indevida do conteúdo. Mudança acidental também conta.",
+   "comentarios": [
+    "Ela trata de quem pode ver a informação. O caso diz que nenhum estranho teve acesso.",
+    "Ela trata do acesso quando necessário. O sistema continuou no ar o tempo todo.",
+    "Ela trata de quem produziu ou expediu a informação. O problema descrito é a mudança dos valores.",
+    "Publicidade é princípio da administração pública, e não da segurança da informação.",
+    "Integridade é a garantia de que a informação não foi modificada nem destruída sem autorização ou por acidente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte o que aconteceu com o dado: foi visto, sumiu do alcance ou mudou de conteúdo?",
+   "macete": "Vazou, confidencialidade. Mudou, integridade. Caiu, disponibilidade.",
+   "trecho": "a informação não foi modificada ou destruída de maneira não autorizada ou acidental"
+  },
+  {
+   "id": "q05",
+   "enunciado": "Jussara digitou corretamente o endereço de um site, mas foi levada a uma página falsa, porque a navegação havia sido redirecionada por alteração no serviço de DNS. Esse golpe é chamado de:",
+   "alternativas": [
+    "smishing.",
+    "vishing.",
+    "pharming.",
+    "spam.",
+    "sniffing."
+   ],
+   "correta": "C",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 2.3.1",
+   "explicacao": "No phishing comum, a pessoa clica em um link falso. No pharming, ela pode fazer tudo certo e ainda assim ser desviada. A pista é o endereço digitado corretamente.",
+   "comentarios": [
+    "O smishing chega por mensagem de texto no celular. No caso, a vítima digitou o endereço.",
+    "O vishing usa voz, como em ligação telefônica. O caso não traz nenhuma chamada.",
+    "É o tipo de phishing em que a navegação é redirecionada para site falso, mesmo com o endereço certo.",
+    "Spam é mensagem não solicitada enviada em massa. O caso não envolve mensagem recebida.",
+    "O sniffing é inspecionar dados que passam pela rede. Ele observa o tráfego, não desvia a navegação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A vítima não clicou em link nem recebeu mensagem. Que golpe age no caminho entre ela e o site?",
+   "macete": "No phishing você morde a isca. No pharming desviam o seu caminho."
+  },
+  {
+   "id": "q06",
+   "enunciado": "O mecanismo que protege um computador filtrando o tráfego de rede que entra e sai, com base em regras sobre endereço, porta e programa, é o:",
+   "alternativas": [
+    "antivírus.",
+    "backup.",
+    "filtro antispam.",
+    "gerenciador de senhas.",
+    "firewall."
+   ],
+   "correta": "E",
+   "base": "Firewall: filtragem do tráfego de rede",
+   "explicacao": "Firewall cuida das conexões, e antivírus cuida dos arquivos e programas. Um não substitui o outro. Palavras como porta, tráfego e regra apontam para o primeiro.",
+   "comentarios": [
+    "O antivírus detecta e remove código malicioso em arquivos e programas. Filtrar o tráfego por porta não é o papel dele.",
+    "O backup é cópia de segurança para recuperar dados perdidos. Ele não controla o tráfego.",
+    "O filtro antispam separa mensagens de e-mail indesejadas. Não decide que conexões entram no computador.",
+    "O gerenciador guarda senhas de forma protegida. Ele não examina conexões de rede.",
+    "O firewall decide o que passa e o que é bloqueado na rede, conforme regras como endereço IP e porta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Sublinhe as palavras tráfego, porta e regra. Elas falam de arquivos ou de conexões?",
+   "macete": "Firewall é o porteiro da rede. Antivírus é quem revista a bagagem."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um computador tem antivírus instalado há dois anos, mas o programa nunca foi atualizado. O principal problema dessa situação é que o antivírus:",
+   "alternativas": [
+    "pode deixar de reconhecer códigos maliciosos mais novos.",
+    "passa a funcionar apenas como firewall pessoal.",
+    "continua com a mesma eficácia, só que mais lento.",
+    "perde os arquivos que o usuário havia salvo.",
+    "fica impedido de verificar arquivos antigos."
+   ],
+   "correta": "A",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "explicacao": "Antivírus desatualizado dá falsa sensação de segurança. Ele segue rodando, mas não conhece o que apareceu depois da última atualização. Por isso a orientação é ativar a atualização automática.",
+   "comentarios": [
+    "Novas variantes surgem todos os dias, e por isso o antivírus precisa de atualização contínua.",
+    "São ferramentas de funções diferentes. A falta de atualização não transforma uma na outra.",
+    "A eficácia cai com o tempo, porque ele não conhece as ameaças que surgiram depois.",
+    "A falta de atualização não apaga documentos. O risco é a infecção passar sem ser notada.",
+    "Ele ainda verifica arquivos. A falha está em não reconhecer ameaças recentes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que mudou no mundo lá fora em dois anos, e não no que mudou dentro do computador."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O site de uma prefeitura saiu do ar depois de receber, ao mesmo tempo, acessos de milhares de aparelhos infectados e controlados à distância. Nenhum dado foi roubado. O ataque descrito é o de:",
+   "alternativas": [
+    "força bruta.",
+    "desfiguração de página (defacement).",
+    "interceptação de tráfego (sniffing).",
+    "negação de serviço distribuído (DDoS).",
+    "varredura em redes (scan)."
+   ],
+   "correta": "D",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 3.7",
+   "explicacao": "A palavra distribuído indica a origem em muitos aparelhos. Eles formam uma botnet, a rede de zumbis. O alvo é a disponibilidade, por isso não há roubo de dados no caso.",
+   "comentarios": [
+    "Força bruta é adivinhar usuário e senha por tentativa e erro. O caso não traz tentativa de entrada.",
+    "Na desfiguração, o conteúdo da página é alterado. No caso, o site ficou fora do ar.",
+    "A interceptação inspeciona dados que passam na rede. Não derruba o serviço por excesso de acessos.",
+    "Vários computadores agem de forma coordenada para tirar um serviço de operação.",
+    "A varredura procura computadores ativos e informações sobre eles. Costuma vir antes do ataque."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja o efeito, que foi a queda do site, e a origem, que foram muitos aparelhos ao mesmo tempo.",
+   "macete": "DoS vem de um. DDoS tem D a mais, de distribuído: vem de muitos."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um invasor usa um programa que testa, por tentativa e erro, milhares de combinações de senha até entrar na conta de um servidor. Esse ataque é conhecido como:",
+   "alternativas": [
+    "pharming.",
+    "força bruta.",
+    "sniffing.",
+    "spoofing de e-mail.",
+    "defacement."
+   ],
+   "correta": "B",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 3.5",
+   "explicacao": "A expressão tentativa e erro é a própria definição. Senha longa e verificação em duas etapas dificultam muito esse ataque. Outras técnicas obtêm a senha por engano ou por escuta, e não por adivinhação.",
+   "comentarios": [
+    "O pharming desvia a navegação para um site falso. No caso, não há site falso nem desvio.",
+    "É o ataque que tenta adivinhar usuário e senha por tentativa e erro, até conseguir o acesso.",
+    "O sniffing captura dados que trafegam na rede. O caso descreve tentativas de adivinhar a senha.",
+    "Essa técnica falsifica o remetente de uma mensagem. O caso não envolve e-mail.",
+    "O defacement altera a página de um site. O caso trata da invasão de uma conta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Observe o método que o enunciado descreve e lembre o que cada nome em inglês significa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um servidor do setor de compras recebeu e-mail com o seu nome, o seu cargo e o número de um processo em que trabalha, pedindo que abrisse um anexo. A mensagem era falsa e foi preparada só para ele. Trata-se de:",
+   "alternativas": [
+    "vishing.",
+    "smishing.",
+    "spear phishing.",
+    "pharming.",
+    "negação de serviço."
+   ],
+   "correta": "C",
+   "base": "Variações de phishing: ataque dirigido",
+   "explicacao": "Spear é lança, usada para mirar um peixe só. Nome, cargo e processo mostram que o golpista pesquisou a vítima. No phishing comum, a mesma mensagem genérica vai para muita gente.",
+   "comentarios": [
+    "O vishing acontece por voz, em geral por telefone. O golpe do caso chegou por e-mail.",
+    "O smishing usa mensagem de texto no celular. O golpe do caso chegou por e-mail.",
+    "É o phishing dirigido, com mensagem sob medida para uma pessoa ou organização específica.",
+    "O pharming redireciona a navegação. No caso, o golpista depende de a vítima abrir o anexo.",
+    "A negação de serviço tira um sistema do ar. O caso é de engano dirigido a uma pessoa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare o alvo: a mensagem serviria para qualquer pessoa ou foi feita sob medida?",
+   "macete": "Rede pega muitos peixes. Lança mira um só."
+  }
+ ]
+}

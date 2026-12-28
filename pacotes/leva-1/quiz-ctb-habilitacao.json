@@ -1,0 +1,563 @@
+{
+ "chave": "quiz-ctb-habilitacao",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Habilitação: categorias e exames (CTB, arts. 140 a 160)",
+ "assunto": "Habilitacao: categorias, CNH e processo (art. 140-160)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Prazos e categorias",
+   "pontos": [
+    {
+     "texto": "Exame de aptidão: 10 anos para menores de 50, 5 anos dos 50 até antes dos 70, e 3 anos a partir dos 70.",
+     "base": "CTB, art. 147, § 2º"
+    },
+    {
+     "texto": "A categoria B vai até 3.500 kg na regra geral, 4.250 kg no elétrico ou híbrido e 6.000 kg na motor-casa.",
+     "base": "CTB, art. 143, II, §§ 2º e 2º-A"
+    },
+    {
+     "texto": "Reboque de 6.000 kg ou mais leva à categoria E, mesmo puxado por veículo da categoria B.",
+     "base": "CTB, art. 143, V"
+    }
+   ]
+  },
+  {
+   "titulo": "Toxicológico",
+   "pontos": [
+    {
+     "texto": "É exigido em C, D e E e também na primeira habilitação de A e B. Para A e B, a lei não fala em renovação.",
+     "base": "CTB, art. 148-A, caput e § 10"
+    },
+    {
+     "texto": "Positivo no exame periódico: 3 meses de suspensão, e só sai com novo exame negativo no Renach.",
+     "base": "CTB, art. 148-A, § 5º, II"
+    }
+   ]
+  },
+  {
+   "titulo": "Trocas para vigiar",
+   "pontos": [
+    {
+     "texto": "O condenado por delito de trânsito deverá fazer novos exames. O envolvido em sinistro grave poderá ser submetido a eles.",
+     "base": "CTB, art. 160"
+    },
+    {
+     "texto": "Quem comete infração grave ou gravíssima na Permissão reinicia todo o processo.",
+     "base": "CTB, art. 148, §§ 3º e 4º"
+    },
+    {
+     "texto": "O meio da CNH, físico ou digital, é escolha do candidato ou do condutor, não do órgão.",
+     "base": "CTB, art. 159, I"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é o prazo do exame de aptidão para quem tem 70 anos ou mais?",
+   "verso": "3 anos.",
+   "base": "CTB, art. 147, § 2º, III"
+  },
+  {
+   "id": "c02",
+   "frente": "Até que peso a categoria B conduz motor-casa?",
+   "verso": "Até 6.000 kg.",
+   "base": "CTB, art. 143, § 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "Até que peso bruto total a categoria B conduz veículo elétrico ou híbrido?",
+   "verso": "Até 4.250 kg, com tração predominantemente elétrica.",
+   "base": "CTB, art. 143, § 2º-A"
+  },
+  {
+   "id": "c04",
+   "frente": "Quando a combinação de veículos pede a categoria E?",
+   "verso": "Quando a unidade acoplada tem 6.000 kg ou mais de peso bruto total, ou mais de 8 lugares.",
+   "base": "CTB, art. 143, V"
+  },
+  {
+   "id": "c05",
+   "frente": "Contraprova e recurso do toxicológico suspendem o resultado?",
+   "verso": "Não. São garantidos sem efeito suspensivo.",
+   "base": "CTB, art. 148-A, § 4º"
+  },
+  {
+   "id": "c06",
+   "frente": "Quantos membros tem a comissão do exame de direção?",
+   "verso": "Três, com ao menos um de categoria igual ou superior à pretendida.",
+   "base": "CTB, art. 152"
+  },
+  {
+   "id": "c07",
+   "frente": "De quanto em quanto tempo o condutor de ambulância faz reciclagem?",
+   "verso": "A cada 5 anos.",
+   "base": "CTB, art. 145-A"
+  },
+  {
+   "id": "c08",
+   "frente": "O que acontece com quem comete infração grave durante a Permissão?",
+   "verso": "Não recebe a CNH e reinicia todo o processo.",
+   "base": "CTB, art. 148, § 4º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Três irmãos, de 34, 56 e 71 anos, vão renovar a CNH e não têm indício de doença ou deficiência. O exame de aptidão física e mental de cada um, nessa ordem, será renovável a cada:",
+   "alternativas": [
+    "5, 5 e 3 anos",
+    "10, 5 e 3 anos",
+    "10, 5 e 5 anos",
+    "10, 10 e 5 anos",
+    "5, 3 e 3 anos"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 147, § 2º",
+   "trecho": "III - a cada 3 (três) anos, para condutores com idade igual ou superior a 70 (setenta) anos.",
+   "explicacao": "As faixas são: menos de 50, dez anos; de 50 até antes dos 70, cinco anos; 70 ou mais, três anos. A redação é da Lei 14.071/2020. O perito pode propor prazo menor se houver indício de doença ou deficiência.",
+   "comentarios": [
+    "Quem tem menos de 50 anos renova a cada 10. O prazo de 5 anos para o mais novo era da regra antiga.",
+    "Aos 34 vale o prazo de quem tem menos de 50. Aos 56, o da faixa de 50 até antes dos 70. Aos 71, o de 70 ou mais.",
+    "A partir dos 70 anos o prazo cai para 3 anos. O irmão de 71 já está nessa faixa.",
+    "O prazo de 10 anos vai só até antes dos 50. Aos 56 são 5 anos, e aos 71 são 3.",
+    "Aos 34 o prazo é de 10 anos, e aos 56 é de 5. O prazo de 3 anos começa aos 70."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Há três faixas de idade, e o prazo encurta quando a idade sobe. Veja em qual faixa cada irmão está.",
+   "macete": "Menos de 50: 10 anos. De 50 até antes dos 70: 5 anos. De 70 em diante: 3 anos."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Diego dirigia com a Permissão para Dirigir havia oito meses quando cometeu uma infração grave. Encerrado o ano da Permissão, ele quer conduzir veículos de forma regular. Segundo o CTB, Diego deverá:",
+   "alternativas": [
+    "refazer apenas o exame de direção veicular",
+    "cumprir mais um ano de Permissão",
+    "fazer reciclagem e receber a CNH",
+    "reiniciar todo o processo de habilitação",
+    "esperar seis meses e receber a CNH"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 148, §§ 3º e 4º",
+   "trecho": "obriga o candidato a reiniciar todo o processo de habilitação",
+   "explicacao": "A CNH só vem ao fim do ano da Permissão se não houve infração grave ou gravíssima nem reincidência em média. Quem não cumpre isso recomeça tudo. A banca oferece saídas mais leves, que a lei não dá.",
+   "comentarios": [
+    "O CTB não aproveita as etapas anteriores nesse caso. O candidato reinicia todo o processo.",
+    "Não existe renovação da Permissão por mais um ano. A consequência é reiniciar o processo.",
+    "Reciclagem não substitui a exigência de não ter cometido infração grave ou gravíssima durante a Permissão.",
+    "Com infração grave ele não obtém a CNH, e o art. 148, § 4º, obriga a reiniciar o processo inteiro.",
+    "O CTB não prevê prazo de espera que libere a CNH. O texto manda reiniciar todo o processo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    null,
+    "numero"
+   ],
+   "dica": "A Permissão é um período de prova. Pense no que a lei faz com quem não passa nele, sem atalhos.",
+   "macete": "Na Permissão: grave, gravíssima ou reincidência em média faz começar tudo de novo."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma caminhonete da categoria B puxa um reboque com 6.500 kg de peso bruto total. Segundo o art. 143 do CTB, o condutor dessa combinação precisa da categoria:",
+   "alternativas": [
+    "E, pois a unidade acoplada tem 6.000 kg ou mais",
+    "B, pois a categoria segue só a unidade tratora",
+    "C, pois o conjunto transporta mais de 3.500 kg",
+    "D, pois todo reboque equivale a veículo coletivo",
+    "E, pois qualquer reboque exige essa categoria"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 143, V",
+   "trecho": "tenha 6.000 kg (seis mil quilogramas) ou mais de peso bruto total",
+   "explicacao": "Na categoria E, a unidade tratora se enquadra na B, C ou D, e a unidade acoplada tem 6.000 kg ou mais de peso bruto total, ou mais de 8 lugares. A banca troca esse número por 3.500 kg, que é o limite da B.",
+   "comentarios": [
+    "A unidade tratora é da categoria B e o reboque passa dos 6.000 kg. É o caso descrito para a categoria E.",
+    "O CTB olha também a unidade acoplada. Com 6.000 kg ou mais, a categoria passa a ser a E.",
+    "A categoria C trata do veículo de carga acima de 3.500 kg. Combinação com acoplado de 6.000 kg ou mais pede a E.",
+    "A categoria D é para passageiros, acima de 8 lugares. O reboque de carga não entra nela.",
+    "A categoria é a E, mas não por qualquer reboque. O que pesa é o acoplado ter 6.000 kg ou mais, ou mais de 8 lugares."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "numero",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Há duas unidades nessa combinação. Compare o peso da que vai atrás com o marco do inciso V.",
+   "macete": "Acoplado com 6.000 kg ou mais, ou com mais de 8 lugares: categoria E."
+  },
+  {
+   "id": "q04",
+   "enunciado": "De acordo com o CTB, o condutor da categoria B pode dirigir veículo da espécie motor-casa cujo peso não exceda a:",
+   "alternativas": [
+    "3.500 kg",
+    "4.250 kg",
+    "4.536 kg",
+    "8.000 kg",
+    "6.000 kg"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 143, § 2º",
+   "trecho": "motor-casa, definida nos termos do Anexo I deste Código, cujo peso não exceda a 6.000 kg (seis mil quilogramas)",
+   "explicacao": "A categoria B tem o limite geral de 3.500 kg e duas exceções: motor-casa até 6.000 kg e elétrico ou híbrido até 4.250 kg. A banca põe os três números juntos para confundir.",
+   "comentarios": [
+    "Esse é o limite geral de peso bruto total da categoria B. A motor-casa tem limite próprio, de 6.000 kg.",
+    "Esse número é do veículo elétrico ou híbrido, no § 2º-A. Para a motor-casa são 6.000 kg.",
+    "Esse número aparece na regra do registrador de velocidade dos veículos de carga, no art. 105, II.",
+    "O CTB não traz esse limite para a categoria B. Para a motor-casa, o texto fala em 6.000 kg.",
+    "É o limite do art. 143, § 2º, para a motor-casa. É maior que o limite geral da categoria B."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "A motor-casa tem um limite só dela, diferente do limite geral da categoria. Cuidado com números de outros artigos.",
+   "macete": "Categoria B: 3.500 kg no geral, 4.250 kg no elétrico ou híbrido, 6.000 kg na motor-casa."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Júlia, habilitada na categoria B, quer dirigir um furgão elétrico de tração predominantemente elétrica, com 4.100 kg de peso bruto total. Considerando apenas o texto atual do CTB, ela:",
+   "alternativas": [
+    "não pode, pois o limite é sempre de 3.500 kg",
+    "não pode, pois veículo elétrico pede a categoria C",
+    "pode, pois o limite nesse caso é de 4.250 kg",
+    "pode, pois veículo elétrico não tem limite de peso",
+    "pode, pois o limite geral da B passou a 6.000 kg"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 143, § 2º-A, incluído pela Lei 15.503/2026",
+   "trecho": "com tração predominantemente elétrica com peso bruto total de até 4.250 kg (quatro mil, duzentos e cinquenta quilogramas)",
+   "explicacao": "A Lei 15.503/2026 incluiu o § 2º-A. O condutor da B pode dirigir veículo elétrico ou híbrido, de tração predominantemente elétrica, até 4.250 kg, observados eventuais critérios do Contran. A regra geral de 3.500 kg não mudou.",
+   "comentarios": [
+    "O limite de 3.500 kg é a regra geral. O veículo elétrico ou híbrido ganhou limite próprio em 2026.",
+    "Ser elétrico não leva à categoria C. A lei permitiu a categoria B até 4.250 kg.",
+    "O § 2º-A do art. 143 autoriza a categoria B a conduzir esse tipo de veículo até 4.250 kg.",
+    "Existe limite, e ele é de 4.250 kg de peso bruto total. Acima disso a autorização não vale.",
+    "O limite geral continua em 3.500 kg. Os 6.000 kg são só da motor-casa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    null,
+    "conceito",
+    "numero"
+   ],
+   "dica": "Uma lei de 2026 criou uma regra própria para esse tipo de motor. Compare o peso do furgão com essa regra.",
+   "macete": "Elétrico ou híbrido, na categoria B: até 4.250 kg de peso bruto total."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Pelo § 10 do art. 148-A do CTB, o resultado negativo no exame toxicológico passou a ser exigido também para a obtenção da:",
+   "alternativas": [
+    "primeira habilitação nas categorias A e B",
+    "renovação da CNH nas categorias A e B",
+    "primeira habilitação só na categoria B",
+    "segunda via da CNH em qualquer categoria",
+    "autorização para conduzir ciclomotores"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 148-A, § 10, incluído pela Lei 15.153/2025",
+   "trecho": "para a obtenção da primeira habilitação - permissão para dirigir - por condutores das categorias A e B",
+   "explicacao": "Antes, o toxicológico era só de C, D e E. A Lei 15.153/2025 incluiu a primeira habilitação em A e B. A banca pode trocar primeira habilitação por renovação, e aí o item fica errado.",
+   "comentarios": [
+    "O § 10 estendeu a exigência à primeira habilitação de quem vai conduzir nas categorias A e B.",
+    "O § 10 fala em obtenção da primeira habilitação. Ele não estende a exigência à renovação de A e B.",
+    "O texto cita as duas categorias, A e B. Quem vai conduzir motocicleta também está incluído.",
+    "A segunda via não está no § 10. O dispositivo trata da primeira habilitação em A e B.",
+    "A autorização para ciclomotor não é citada no § 10. O parágrafo menciona apenas as categorias A e B."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "lista",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Antes a exigência era só das categorias profissionais. Pense em que momento da vida do condutor ela passou a pesar também para os outros.",
+   "macete": "Toxicológico: C, D e E para obter e renovar. A e B, só na primeira habilitação."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um motorista da categoria D teve resultado positivo no exame toxicológico exigido pelo CTB. A lei garante a ele:",
+   "alternativas": [
+    "contraprova e recurso administrativo, com efeito suspensivo",
+    "apenas a contraprova, vedado o recurso administrativo",
+    "apenas o recurso administrativo, vedada a contraprova",
+    "contraprova e recurso administrativo, sem efeito suspensivo",
+    "contraprova apenas se houver autorização do juiz"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 148-A, § 4º",
+   "trecho": "É garantido o direito de contraprova e de recurso administrativo, sem efeito suspensivo",
+   "explicacao": "O condutor pode pedir contraprova e recorrer na via administrativa. Enquanto isso, o resultado positivo continua produzindo efeitos, porque a lei não dá efeito suspensivo.",
+   "comentarios": [
+    "Os dois meios estão certos, mas a lei diz sem efeito suspensivo. A troca foi de uma palavra só.",
+    "A lei garante também o recurso administrativo. A lista foi cortada.",
+    "A contraprova também é direito do condutor, segundo o art. 148-A, § 4º.",
+    "É o texto do art. 148-A, § 4º. Os dois meios existem, mas não suspendem os efeitos do resultado.",
+    "O CTB garante a contraprova diretamente. Não há exigência de ordem judicial."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "palavra",
+    null,
+    "orgao"
+   ],
+   "dica": "São duas perguntas: quais meios de defesa existem e o que acontece com o resultado enquanto eles correm.",
+   "macete": "Toxicológico positivo: pode pedir contraprova e recorrer, mas o resultado já vale."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O condutor da categoria E, com 40 anos, teve resultado positivo no exame toxicológico periódico, feito a cada 2 anos e 6 meses. Segundo o CTB, a consequência é a suspensão do direito de dirigir por:",
+   "alternativas": [
+    "3 meses, com levantamento automático ao fim do prazo",
+    "3 meses, com levantamento condicionado a novo exame negativo",
+    "12 meses, com levantamento condicionado a novo exame negativo",
+    "6 meses, com levantamento automático ao fim do prazo",
+    "2 anos, com levantamento condicionado a novos exames de direção"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 148-A, § 5º, II",
+   "trecho": "a suspensão do direito de dirigir pelo período de 3 (três) meses, condicionado o levantamento da suspensão à inclusão no Renach de resultado negativo em novo exame",
+   "explicacao": "O resultado positivo no exame periódico das categorias C, D e E leva a 3 meses de suspensão. O fim da suspensão depende de um novo resultado negativo no Renach. A redação atual é da Lei 14.599/2023.",
+   "comentarios": [
+    "O prazo está certo, mas não basta esperar. A lei exige resultado negativo em novo exame, incluído no Renach.",
+    "São 3 meses, e a suspensão só é levantada com a inclusão no Renach de resultado negativo em novo exame.",
+    "A condição está certa, mas o prazo é de 3 meses. Doze meses é a suspensão por dirigir sob influência de álcool.",
+    "O CTB fixa 3 meses e exige novo exame negativo. Os dois pontos foram trocados.",
+    "O art. 148-A não prevê 2 anos nem novo exame de direção. São 3 meses e novo toxicológico negativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Confira o tempo e depois a condição para voltar a dirigir. Esperar o prazo passar resolve sozinho?",
+   "macete": "Toxicológico periódico positivo: 3 meses, e só volta com novo exame negativo no Renach."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Segundo o CTB, o exame de direção veicular é realizado perante comissão integrada:",
+   "alternativas": [
+    "por três membros, todos eles com habilitação na categoria E",
+    "por dois membros, um deles, ao menos, com categoria igual ou superior",
+    "por cinco membros, um deles, ao menos, com categoria igual ou superior",
+    "por três membros, dispensada qualquer exigência sobre a categoria",
+    "por três membros, um deles, ao menos, com categoria igual ou superior"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 152, caput e § 1º",
+   "trecho": "pelo menos um membro deverá ser habilitado na categoria igual ou superior à pretendida pelo candidato",
+   "explicacao": "Guarde dois dados do art. 152: comissão de três membros e ao menos um com categoria igual ou superior à pretendida. A Resolução 1.020/2025 do Contran repete a mesma regra no art. 43.",
+   "comentarios": [
+    "O número está certo, mas a exigência de categoria é para ao menos um membro, e não para todos.",
+    "A regra da categoria está certa, mas a comissão tem três membros.",
+    "O art. 152 fala em três membros. O número cinco não aparece nele.",
+    "Há exigência: ao menos um membro com habilitação igual ou superior à pretendida pelo candidato.",
+    "São três membros, e ao menos um precisa ter categoria igual ou superior à pretendida pelo candidato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "numero",
+    "numero",
+    "verbo",
+    null
+   ],
+   "dica": "Confira o tamanho da comissão e, depois, quantos dos membros precisam atender à exigência de categoria.",
+   "macete": "Comissão de 3, e pelo menos 1 com categoria igual ou superior à do candidato."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um condutor foi condenado por delito de trânsito, e a pena veio a prescrever. Para voltar a dirigir, segundo o art. 160 do CTB, ele deverá:",
+   "alternativas": [
+    "passar por novos exames, mesmo reconhecida a prescrição",
+    "passar por novos exames, salvo se reconhecida a prescrição",
+    "passar por novos exames, só se a sentença assim mandar",
+    "aguardar dois anos, sem necessidade de novos exames",
+    "pagar multa reparatória, sem necessidade de novos exames"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 160",
+   "trecho": "deverá ser submetido a novos exames para que possa voltar a dirigir, de acordo com as normas estabelecidas pelo CONTRAN, independentemente do reconhecimento da prescrição",
+   "explicacao": "Condenado por delito de trânsito deve fazer novos exames para voltar a dirigir. O detalhe da questão é a prescrição, que não afasta a exigência. Compare com o § 1º, em que o sinistro grave apenas pode levar aos exames.",
+   "comentarios": [
+    "O art. 160 exige novos exames do condenado, independentemente do reconhecimento da prescrição.",
+    "O texto diz independentemente do reconhecimento da prescrição. Ela não dispensa os novos exames.",
+    "A obrigação vem direto do art. 160. Não depende de ordem expressa na sentença.",
+    "O art. 160 não fixa espera de dois anos. O que ele exige são os novos exames.",
+    "A multa reparatória está no art. 297 e serve à vítima. Ela não substitui os novos exames."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "numero",
+    "conceito"
+   ],
+   "dica": "A prescrição mexe com a pena. Pergunte se ela mexe também com a exigência feita a quem quer voltar ao volante.",
+   "macete": "Condenado deverá fazer novos exames, com prescrição ou sem ela."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Sobre o condutor envolvido em sinistro grave, o CTB prevê que ele:",
+   "alternativas": [
+    "deverá ser submetido a exames, por decisão automática do sistema",
+    "poderá ser submetido a exames, a juízo do Conselho Nacional de Trânsito",
+    "poderá ser submetido a exames, a juízo da autoridade executiva estadual",
+    "poderá ser submetido a exames, vedada a apresentação de defesa",
+    "será dispensado de exames, se não houver condenação no processo penal"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 160, § 1º",
+   "trecho": "poderá ser submetido aos exames exigidos neste artigo, a juízo da autoridade executiva estadual de trânsito, assegurada ampla defesa ao condutor",
+   "explicacao": "No art. 160, o condenado deverá fazer novos exames, e o envolvido em sinistro grave poderá ser submetido a eles. A decisão é da autoridade executiva estadual, com ampla defesa. A troca do verbo é a pegadinha.",
+   "comentarios": [
+    "O texto usa poderá, e há uma autoridade que decide. Deverá é o verbo usado para o condenado por delito.",
+    "Quem decide é a autoridade executiva estadual de trânsito. O Contran é órgão normativo.",
+    "O verbo é poderá, e quem decide é a autoridade executiva estadual de trânsito, com ampla defesa ao condutor.",
+    "A lei assegura ampla defesa ao condutor. A vedação é o oposto do que está escrito.",
+    "O § 1º do art. 160 não depende de condenação. Basta o sinistro grave e a decisão da autoridade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "orgao",
+    null,
+    "verbo",
+    "conceito"
+   ],
+   "dica": "Compare com o condenado por delito: para o envolvido em sinistro, o verbo da lei é outro. Veja também quem decide.",
+   "macete": "Condenado: deverá. Envolvido em sinistro grave: poderá, com ampla defesa."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Conforme a redação atual do art. 159 do CTB, a Carteira Nacional de Habilitação poderá ser emitida em meio:",
+   "alternativas": [
+    "físico ou digital, a critério do órgão executivo de trânsito",
+    "físico e digital, com emissão conjunta obrigatória",
+    "apenas digital, com a versão física só na renovação",
+    "físico ou digital, a critério do candidato ou do condutor",
+    "apenas físico, com a versão digital sem fé pública"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 159, I, na redação da Lei 15.428/2026",
+   "trecho": "poderá ser emitida em meio físico ou digital, a critério do candidato ou do condutor",
+   "explicacao": "A Lei 15.428/2026 reescreveu o art. 159 em incisos: meio físico ou digital à escolha do candidato ou condutor, foto, CPF e outros dados, fé pública e valor de documento de identidade em todo o país.",
+   "comentarios": [
+    "O meio pode ser físico ou digital, mas a escolha é do candidato ou do condutor, e não do órgão.",
+    "A lei usa ou, e deixa a escolha para o candidato ou condutor. Não há emissão conjunta obrigatória.",
+    "O meio físico continua existindo em qualquer caso. A palavra apenas não cabe aqui.",
+    "É a redação dada pela Lei 15.428/2026. Quem escolhe o meio é o candidato ou o condutor.",
+    "A CNH pode ser digital e tem fé pública nos dois meios. O art. 159 não faz essa diferença."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "verbo",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "A redação de 2026 deixou uma escolha em aberto. Pergunte de quem ela é.",
+   "macete": "CNH física ou digital: escolhe quem dirige, não o órgão."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Além de cumprir as exigências do art. 145, quem vai conduzir ambulância deve comprovar treinamento especializado e reciclagem em cursos específicos a cada:",
+   "alternativas": [
+    "1 ano",
+    "5 anos",
+    "2 anos",
+    "3 anos",
+    "10 anos"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 145-A",
+   "trecho": "reciclagem em cursos específicos a cada 5 (cinco) anos",
+   "explicacao": "O art. 145-A pede treinamento especializado e reciclagem a cada 5 anos. Isso se soma às exigências do art. 145, não as substitui. A banca aproveita outros prazos do capítulo, como 3 e 10 anos.",
+   "comentarios": [
+    "O CTB não exige reciclagem anual do condutor de ambulância. O prazo é de 5 anos.",
+    "É o prazo do art. 145-A para a reciclagem do condutor de ambulância, nos termos da norma do Contran.",
+    "O art. 145-A não traz esse prazo. A reciclagem é a cada 5 anos.",
+    "Três anos é o prazo do exame médico de quem tem 70 anos ou mais. Aqui são 5 anos.",
+    "Dez anos é o prazo do exame médico de quem tem menos de 50 anos. A reciclagem da ambulância é em 5."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Esse prazo é de curso, e não de exame médico. Lembre do art. 145-A, que trata só de ambulância.",
+   "macete": "Ambulância: treinamento especializado e reciclagem a cada 5 anos."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Marcos tem 24 anos e está na categoria B há três anos. Nos últimos 12 meses, cometeu uma infração gravíssima e uma grave. Quanto ao requisito das infrações, para se habilitar na categoria D ele:",
+   "alternativas": [
+    "não cumpre, pois a infração grave já impede a habilitação",
+    "não cumpre, pois uma única gravíssima já impede a habilitação",
+    "não cumpre, pois grave e gravíssima são somadas no período",
+    "cumpre, pois a lei não olha infrações para mudar de categoria",
+    "cumpre, pois só impede ter mais de uma gravíssima no período"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 145, III",
+   "trecho": "não ter cometido mais de uma infração gravíssima nos últimos 12 (doze) meses",
+   "explicacao": "O texto antigo barrava quem tinha infração grave ou gravíssima, ou reincidência em média. Desde a Lei 14.071/2020, o limite para D e E é não ter mais de uma gravíssima em 12 meses.",
+   "comentarios": [
+    "A infração grave não aparece mais no requisito. O texto atual conta só as gravíssimas.",
+    "A lei fala em mais de uma infração gravíssima. Uma só não impede.",
+    "O art. 145, III, não soma as duas naturezas. Ele só conta as gravíssimas.",
+    "A lei olha, sim. Duas gravíssimas em 12 meses impediriam a mudança para a categoria D.",
+    "O art. 145, III, barra quem cometeu mais de uma gravíssima em 12 meses. Marcos cometeu uma só."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "lista",
+    "conceito",
+    null
+   ],
+   "dica": "O requisito mudou em 2020. Veja qual natureza de infração ele conta hoje e a partir de quantas.",
+   "macete": "Para D e E: no máximo uma gravíssima em 12 meses. A grave não entra na conta."
+  }
+ ]
+}

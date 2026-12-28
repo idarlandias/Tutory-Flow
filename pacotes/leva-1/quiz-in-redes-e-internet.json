@@ -1,0 +1,426 @@
+{
+ "chave": "quiz-in-redes-e-internet",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Redes, internet e intranet",
+ "assunto": "Redes de computadores, Internet e Intranet",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "MDN Web Docs, como a internet funciona",
+  "url": "https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Howto/Web_mechanics/How_does_the_Internet_work",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Tamanho e equipamentos",
+   "pontos": [
+    {
+     "texto": "PAN cobre poucos metros, LAN cobre sala ou prédio, MAN chega a uma cidade e WAN vai além dela.",
+     "base": "Classificação por alcance"
+    },
+    {
+     "texto": "O hub repete os dados para todas as portas. O switch manda só para a porta do destino.",
+     "base": "Equipamentos de rede"
+    },
+    {
+     "texto": "O roteador interliga redes diferentes. O modem adapta o sinal para a rede da operadora.",
+     "base": "Equipamentos de rede"
+    }
+   ]
+  },
+  {
+   "titulo": "Endereços e protocolos",
+   "pontos": [
+    {
+     "texto": "O DNS traduz o nome do site em endereço IP. Se abre pelo número e não pelo nome, a suspeita é o DNS.",
+     "base": "DNS"
+    },
+    {
+     "texto": "O IPv4 tem 32 bits e o IPv6 tem 128. A banca gosta de inverter ou de pôr 64.",
+     "base": "Endereço IP"
+    },
+    {
+     "texto": "HTTP usa a porta 80 e HTTPS usa a 443. Confira sempre a ordem pedida.",
+     "base": "Portas padrão"
+    },
+    {
+     "texto": "Na URL, o domínio diz qual é o servidor e o caminho, depois da barra, diz qual é o arquivo.",
+     "base": "Partes da URL"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem entra e com que proteção",
+   "pontos": [
+    {
+     "texto": "Intranet é só para a organização. Extranet abre parte dela a parceiros autorizados.",
+     "base": "Redes privadas"
+    },
+    {
+     "texto": "A VPN cria um túnel criptografado pela internet até a rede privada.",
+     "base": "VPN"
+    },
+    {
+     "texto": "No Wi-Fi, use WPA2 ou o mais novo WPA3. O CERT.br manda evitar WEP e WPA.",
+     "base": "CERT.br, fascículo Redes"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual rede cobre uma cidade?",
+   "verso": "A MAN, rede metropolitana.",
+   "base": "Classificação por alcance"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual a diferença entre hub e switch?",
+   "verso": "O hub repete para todas as portas. O switch envia só à porta do destino.",
+   "base": "Equipamentos de rede"
+  },
+  {
+   "id": "c03",
+   "frente": "O que o DNS faz?",
+   "verso": "Traduz nomes de domínio em endereços IP.",
+   "base": "DNS"
+  },
+  {
+   "id": "c04",
+   "frente": "Quais são as portas padrão do HTTP e do HTTPS?",
+   "verso": "80 para HTTP e 443 para HTTPS.",
+   "base": "Portas padrão"
+  },
+  {
+   "id": "c05",
+   "frente": "Quantos bits têm o IPv4 e o IPv6?",
+   "verso": "IPv4 tem 32 bits. IPv6 tem 128 bits.",
+   "base": "Endereço IP"
+  },
+  {
+   "id": "c06",
+   "frente": "O que muda da intranet para a extranet?",
+   "verso": "A extranet abre parte da rede privada a parceiros autorizados.",
+   "base": "Redes privadas"
+  },
+  {
+   "id": "c07",
+   "frente": "Para que serve o modem?",
+   "verso": "Transforma os dados da rede local em sinal próprio para a rede da operadora, e o contrário.",
+   "base": "Equipamentos de rede"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma prefeitura interligou por fibra óptica as redes de suas secretarias, que ficam em bairros diferentes da mesma cidade. Pela área que cobre, essa rede é classificada como:",
+   "alternativas": [
+    "LAN.",
+    "MAN.",
+    "PAN.",
+    "WAN.",
+    "WLAN."
+   ],
+   "correta": "B",
+   "base": "Classificação de redes por alcance: PAN, LAN, MAN e WAN",
+   "explicacao": "O que decide é o tamanho da área, não o tipo de cabo nem o número de máquinas. Uma cidade corresponde à rede metropolitana. A banca costuma pôr WAN para quem pensa que toda rede entre prédios é de longa distância.",
+   "comentarios": [
+    "LAN é a rede local, de uma sala, um escritório ou um prédio. O caso liga vários bairros.",
+    "MAN é a rede metropolitana, que chega a abranger uma cidade. É o tamanho descrito no caso.",
+    "PAN é a rede pessoal, de poucos metros, como a do celular com o fone. O caso é bem maior.",
+    "WAN é a rede de longa distância, para áreas maiores que uma cidade. Aqui tudo fica no mesmo município.",
+    "WLAN é a rede local sem fio. O caso traz fibra óptica e a extensão de uma cidade inteira."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no tamanho da área coberta e na palavra que a primeira letra de cada sigla representa.",
+   "macete": "L de local, M de metropolitana, W de wide, que é ampla: prédio, cidade e além da cidade."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em uma rede local, o equipamento que recebe um quadro de dados e o envia somente à porta em que está a máquina de destino, sem repeti-lo nas outras, é o:",
+   "alternativas": [
+    "hub.",
+    "modem.",
+    "repetidor.",
+    "switch.",
+    "cabo de par trançado."
+   ],
+   "correta": "D",
+   "base": "Equipamentos de rede: hub e switch",
+   "explicacao": "Hub e switch têm aparência parecida, mas agem de modo diferente. O hub repete para todos, e o switch entrega só a quem interessa. Por isso o switch gera menos tráfego inútil.",
+   "comentarios": [
+    "O hub faz o contrário: retransmite em todas as portas tudo o que recebe em uma delas.",
+    "O modem adapta o sinal entre a rede da casa e a rede da operadora. Ele não escolhe porta de destino na rede local.",
+    "O repetidor só regenera o sinal para aumentar o alcance. Ele não examina o destino do quadro.",
+    "O switch aprende em que porta está cada máquina e propaga o quadro só na porta do destino.",
+    "O cabo é o meio por onde o sinal passa. Ele não toma decisão sobre o destino dos dados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare os dois aparelhos cheios de portas: um fala com todos, o outro sabe quem está em cada porta.",
+   "macete": "Hub grita para todos. Switch entrega na porta certa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em uma repartição, os sites abrem quando se digita o endereço IP, mas não abrem quando se digita o nome. A conexão com a internet funciona. O serviço que deve ser verificado primeiro é o:",
+   "alternativas": [
+    "DNS.",
+    "SMTP.",
+    "FTP.",
+    "HTTP.",
+    "IMAP."
+   ],
+   "correta": "A",
+   "base": "DNS, sistema de nomes de domínio",
+   "explicacao": "O computador precisa do endereço IP para chegar ao site, e as pessoas usam nomes. Quem faz a ponte é o DNS. Se pelo número abre e pelo nome não abre, a falha está nessa tradução.",
+   "comentarios": [
+    "O DNS traduz nomes de domínio em endereços IP. Se só o nome falha, a tradução é a suspeita natural.",
+    "O SMTP serve para enviar e-mail. Ele não participa da abertura de um site pelo nome.",
+    "O FTP serve para transferir arquivos entre computadores. Ele não converte nomes em endereços.",
+    "O HTTP leva as páginas ao navegador. Como o site abre pelo IP, essa parte está funcionando.",
+    "O IMAP serve para ler e-mail mantido no servidor. Não tem relação com o nome dos sites."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare no que funciona e no que falha: o endereço em números abre, o nome não. Quem liga um ao outro?",
+   "macete": "DNS é a agenda da internet: você dá o nome, ele devolve o número."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um município liberou parte de sua rede interna para que as empresas de guincho contratadas consultem ordens de serviço. O restante da rede continua fechado. Essa parte aberta a parceiros é chamada de:",
+   "alternativas": [
+    "intranet.",
+    "internet.",
+    "World Wide Web.",
+    "rede doméstica.",
+    "extranet."
+   ],
+   "correta": "E",
+   "base": "Internet, intranet e extranet",
+   "explicacao": "Intranet e extranet são redes privadas. A diferença é quem entra: na primeira, só o pessoal da casa; na segunda, também parceiros autorizados. A pista do caso é a presença das empresas contratadas.",
+   "comentarios": [
+    "A intranet é restrita aos membros da própria organização. Aqui entram empresas de fora.",
+    "A internet é a rede pública mundial. No caso, só os parceiros autorizados entram.",
+    "A web é o conjunto de páginas que funciona sobre a internet, aberto ao público em geral.",
+    "Rede doméstica é a rede local de uma casa. O caso é de um órgão e de seus contratados.",
+    "Extranet é a abertura de parte da rede privada para colaborar com outras organizações."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Observe quem ganhou acesso: gente da própria organização, qualquer pessoa ou parceiros escolhidos?",
+   "macete": "Intra é dentro. Extra inclui gente de fora, mas só a convidada."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em trabalho remoto, uma servidora precisa entrar no sistema interno do órgão usando a internet de casa. O recurso que cria uma conexão criptografada entre o computador dela e a rede do órgão é:",
+   "alternativas": [
+    "o modem de banda larga.",
+    "o servidor DNS.",
+    "a VPN.",
+    "a janela anônima.",
+    "o ponto de acesso Wi-Fi."
+   ],
+   "correta": "C",
+   "base": "VPN, rede privada virtual",
+   "explicacao": "A rede usada é pública, mas os dados passam cifrados dentro de um túnel até a rede privada. É por isso que se fala em rede privada virtual. Janela anônima costuma aparecer como distração, porque também lembra privacidade.",
+   "comentarios": [
+    "O modem leva a casa até a operadora. Ele não cria um túnel protegido até a rede do órgão.",
+    "O DNS traduz nomes em endereços IP. Ele não cifra a comunicação com a rede do órgão.",
+    "A VPN cria um túnel criptografado sobre a internet até a rede privada, próprio para acesso remoto.",
+    "A janela anônima só deixa de guardar histórico e cookies no aparelho. Ela não abre caminho para a rede interna.",
+    "O ponto de acesso liga aparelhos sem fio à rede local da casa. Não alcança a rede do órgão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Procure o recurso que faz uma rede pública se comportar como um caminho particular.",
+   "macete": "VPN: túnel cifrado por dentro da internet."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No endereço prefeitura.gov.br/transito/edital.pdf, digitado no navegador, o trecho /transito/edital.pdf indica:",
+   "alternativas": [
+    "o domínio do site.",
+    "o protocolo de acesso.",
+    "a porta de comunicação.",
+    "o caminho do arquivo no servidor.",
+    "o endereço IP do servidor."
+   ],
+   "correta": "D",
+   "base": "Partes de uma URL: protocolo, domínio, porta e caminho",
+   "explicacao": "A URL se lê em ordem: protocolo, domínio, porta quando houver e caminho. As barras depois do domínio separam pastas e arquivo. Saber achar o domínio também ajuda a reconhecer site falso.",
+   "comentarios": [
+    "O domínio é prefeitura.gov.br. Ele indica qual servidor é procurado, e não qual arquivo.",
+    "O protocolo vem no início do endereço, como http ou https. Ele não aparece nesse trecho.",
+    "A porta é um número escrito depois do domínio e de dois-pontos, em geral omitido.",
+    "Depois do domínio vem o caminho, que mostra onde o recurso está no servidor: pasta e arquivo.",
+    "O endereço IP é numérico e é descoberto pelo DNS a partir do domínio. Não é esse trecho."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Leia o endereço em partes: primeiro quem é o servidor, depois o que se quer dele.",
+   "macete": "Protocolo diz como, domínio diz onde, caminho diz o quê."
+  },
+  {
+   "id": "q07",
+   "enunciado": "As portas padrão usadas pelos servidores web para HTTP e HTTPS são, nessa ordem:",
+   "alternativas": [
+    "80 e 443.",
+    "443 e 80.",
+    "21 e 443.",
+    "80 e 25.",
+    "25 e 110."
+   ],
+   "correta": "A",
+   "base": "HTTP e HTTPS: portas padrão",
+   "explicacao": "A troca mais comum é inverter a ordem dos dois números certos. O HTTP comum fica na 80 e a versão protegida por criptografia fica na 443. As demais portas citadas pertencem a outros serviços.",
+   "comentarios": [
+    "A porta 80 é a padrão do HTTP e a 443, a do HTTPS. Por serem padrão, o navegador costuma omiti-las.",
+    "Os números são esses, mas a ordem está trocada. A 443 é a do protocolo com segurança.",
+    "A porta 21 é ligada ao FTP, de transferência de arquivos. O HTTP usa outra.",
+    "A porta 25 é ligada ao SMTP, de envio de e-mail. O HTTPS usa outra.",
+    "Essas portas são de e-mail: 25 do SMTP e 110 do POP3. Nenhuma é a padrão da web."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Cuidado com a ordem pedida no enunciado: primeiro o protocolo comum, depois o que tem o S de seguro.",
+   "macete": "HTTP na 80. Com o S de seguro, o número cresce: 443."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Ao instalar o roteador sem fio de um posto da guarda, o técnico encontra as opções abaixo para proteger o Wi-Fi. Segundo a orientação do CERT.br, ele deve escolher:",
+   "alternativas": [
+    "WEP, com senha forte.",
+    "WPA, com senha forte.",
+    "WPA2, com senha forte.",
+    "rede aberta, com nome oculto.",
+    "rede aberta, com nome padrão."
+   ],
+   "correta": "C",
+   "base": "CERT.br, fascículo Redes",
+   "explicacao": "Entre as opções listadas, só uma é recomendada. O nome quase igual das siglas é a armadilha: o número no fim faz diferença. Equipamentos novos também oferecem o WPA3, sucessor do WPA2.",
+   "comentarios": [
+    "O WEP é um modo antigo, com falhas conhecidas. A senha forte não corrige isso, e a orientação é evitá-lo.",
+    "O WPA, primeira versão, também está entre os modos que a orientação manda evitar.",
+    "A orientação é configurar o modo WPA2 de criptografia e evitar os modos antigos WPA e WEP.",
+    "Esconder o nome da rede não cifra os dados. Sem criptografia, o tráfego pode ser lido por outros.",
+    "Rede aberta não cifra os dados, e o nome padrão ainda revela o fabricante do aparelho."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "As siglas são parecidas, mas são de gerações diferentes de proteção. Pense também no que falta a uma rede aberta.",
+   "macete": "No Wi-Fi, fuja do WEP e do WPA sem número."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Sobre o tamanho dos endereços IP, assinale a alternativa correta.",
+   "alternativas": [
+    "O IPv4 usa 128 bits e o IPv6 usa 32 bits.",
+    "O IPv4 usa 32 bits e o IPv6 usa 64 bits.",
+    "O IPv4 usa 64 bits e o IPv6 usa 128 bits.",
+    "O IPv4 e o IPv6 usam 32 bits, com escrita diferente.",
+    "O IPv4 usa 32 bits e o IPv6 usa 128 bits."
+   ],
+   "correta": "E",
+   "base": "Endereçamento IP: IPv4 e IPv6",
+   "explicacao": "O IPv4 aparece como quatro números separados por pontos. O IPv6 aparece em grupos de dígitos hexadecimais separados por dois-pontos. A versão 6 nasceu porque os endereços da versão 4 não bastavam.",
+   "comentarios": [
+    "Os valores estão invertidos. A versão mais nova tem mais bits, para caber mais endereços.",
+    "O tamanho do IPv4 confere, mas o IPv6 não é o dobro: ele tem quatro vezes mais bits.",
+    "O tamanho do IPv6 confere, mas o IPv4 é formado por quatro números de 8 bits, o que dá 32.",
+    "A escrita muda mesmo, mas o tamanho também. O IPv6 foi criado para ter muito mais endereços.",
+    "São esses os tamanhos. Com mais bits, o IPv6 resolve a falta de endereços do IPv4."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Lembre-se do motivo da criação da versão mais nova e de como cada endereço é escrito.",
+   "macete": "4 números de 8 bits dão 32. O IPv6 tem 4 vezes isso: 128."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Considere as afirmativas:\nI. O roteador é o equipamento que interliga redes diferentes.\nII. O provedor de serviço de internet liga a rede da casa ou do órgão às demais redes.\nIII. A intranet é aberta a qualquer usuário da internet que saiba o endereço.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "B",
+   "base": "Roteador, provedor e intranet",
+   "explicacao": "As duas primeiras descrevem o caminho até a internet: o roteador liga redes e o provedor completa a ligação. A terceira troca intranet por site público. Saber o endereço não dá acesso a uma rede restrita.",
+   "comentarios": [
+    "A afirmativa I é verdadeira, mas a II também: é o provedor que faz a ponte com as demais redes.",
+    "O roteador interliga redes, e o provedor conecta a rede do cliente às outras. A intranet, porém, é restrita.",
+    "A afirmativa II é verdadeira, mas a I também: interligar redes diferentes é a função do roteador.",
+    "A III é falsa. A intranet é rede privada, restrita aos membros da organização, ainda que se saiba o endereço.",
+    "A III impede essa resposta, porque a intranet é privada e não basta saber o endereço para entrar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Teste cada afirmativa sozinha antes de olhar as combinações. Lembre o que separa rede pública de rede privada."
+  }
+ ]
+}

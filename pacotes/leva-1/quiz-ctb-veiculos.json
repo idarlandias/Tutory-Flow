@@ -1,0 +1,398 @@
+{
+ "chave": "quiz-ctb-veiculos",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Veículos, segurança e equipamentos (CTB, arts. 96 a 119)",
+ "assunto": "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Autorizações",
+   "pontos": [
+    {
+     "texto": "Mudar característica de fábrica e regravar chassi exigem autorização antes do serviço.",
+     "base": "CTB, arts. 98 e 114, § 2º"
+    },
+    {
+     "texto": "Carga fora dos limites: a autorização especial é da autoridade com circunscrição sobre a via, com prazo certo.",
+     "base": "CTB, art. 101"
+    },
+    {
+     "texto": "A autorização especial não livra o transportador dos danos à via ou a terceiros.",
+     "base": "CTB, art. 101, § 2º"
+    },
+    {
+     "texto": "Carro alterado para competição só circula com licença especial, em itinerário e horário fixados.",
+     "base": "CTB, art. 110"
+    }
+   ]
+  },
+  {
+   "titulo": "Números",
+   "pontos": [
+    {
+     "texto": "Registrador de velocidade e tempo: escolar, passageiros com mais de 10 lugares e carga acima de 4.536 kg.",
+     "base": "CTB, art. 105, II"
+    },
+    {
+     "texto": "Isenção de inspeção: 3 anos para o particular novo de até 7 passageiros e 2 anos para os demais novos.",
+     "base": "CTB, art. 104, §§ 6º e 7º"
+    }
+   ]
+  },
+  {
+   "titulo": "Trocas para vigiar",
+   "pontos": [
+    {
+     "texto": "Espécie é o uso, como passageiros, carga ou misto. Categoria é a condição, como oficial, particular ou aluguel.",
+     "base": "CTB, art. 96"
+    },
+    {
+     "texto": "A combinação da placa segue o veículo até a baixa, e não pode ser reaproveitada.",
+     "base": "CTB, art. 115, § 1º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Táxi é espécie ou categoria de veículo?",
+   "verso": "Aluguel é categoria. O automóvel que serve de táxi é da espécie passageiros.",
+   "base": "CTB, art. 96, II e III"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem concede a autorização especial de trânsito?",
+   "verso": "A autoridade com circunscrição sobre a via.",
+   "base": "CTB, art. 101"
+  },
+  {
+   "id": "c03",
+   "frente": "Acima de que peso o veículo de carga precisa do registrador de velocidade e tempo?",
+   "verso": "Acima de 4.536 kg de peso bruto total.",
+   "base": "CTB, art. 105, II"
+  },
+  {
+   "id": "c04",
+   "frente": "A combinação da placa pode passar para outro veículo depois da baixa?",
+   "verso": "Não. O reaproveitamento é vedado.",
+   "base": "CTB, art. 115, § 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é preciso para rodar na rua com carro alterado para competição?",
+   "verso": "Licença especial da autoridade de trânsito, em itinerário e horário fixados.",
+   "base": "CTB, art. 110"
+  },
+  {
+   "id": "c06",
+   "frente": "Veículo novo de carga, sem alteração nem sinistro: quantos anos de isenção de inspeção?",
+   "verso": "Dois anos, a partir do primeiro licenciamento.",
+   "base": "CTB, art. 104, § 7º"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem fixa os requisitos mínimos para a proteção das cargas?",
+   "verso": "O Contran.",
+   "base": "CTB, art. 102, parágrafo único"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Wesley comprou um carro usado e quer rebaixar a suspensão. O mecânico garante que basta fazer o serviço e guardar a nota fiscal. Pelo CTB, para alterar uma característica de fábrica do veículo, Wesley precisa de:",
+   "alternativas": [
+    "comunicação à autoridade em até 30 dias depois",
+    "prévia autorização da autoridade competente",
+    "laudo da oficina, que dispensa a autorização",
+    "autorização do fabricante, sem outra exigência"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 98",
+   "trecho": "Nenhum proprietário ou responsável poderá, sem prévia autorização da autoridade competente, fazer ou ordenar que sejam feitas no veículo modificações",
+   "explicacao": "O art. 98 vale para fazer e também para mandar fazer a modificação. O detalhe cobrado é o momento: a autorização vem antes. A banca costuma trocar prévia por posterior.",
+   "comentarios": [
+    "A autorização é prévia. Avisar depois de feito o serviço não cumpre o art. 98.",
+    "O art. 98 exige autorização antes da modificação. Sem ela, nem o dono nem o responsável pode mandar fazer o serviço.",
+    "O documento da oficina não substitui a autoridade. O CTB pede a autorização dela, antes da mudança.",
+    "O fabricante não é a autoridade competente do art. 98. A autorização vem do poder público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Pergunte duas coisas: quem precisa concordar com a mudança e em que momento.",
+   "macete": "Mudou característica de fábrica: primeiro a autorização, depois a oficina."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma transportadora vai levar uma peça industrial que passa dos limites de dimensão fixados pelo Contran. O gerente pesquisa quem pode liberar a viagem e em que condições. Segundo o art. 101 do CTB, a autorização especial de trânsito poderá ser concedida:",
+   "alternativas": [
+    "pelo Conselho Nacional de Trânsito, com prazo certo",
+    "pela autoridade com circunscrição sobre a via, sem prazo",
+    "pelo fabricante do caminhão, com prazo certo",
+    "pela autoridade com circunscrição sobre a via, com prazo certo"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 101",
+   "trecho": "poderá ser concedida, pela autoridade com circunscrição sobre a via, autorização especial de trânsito, com prazo certo",
+   "explicacao": "Guarde três pontos do art. 101: quem concede é a autoridade com circunscrição sobre a via, o prazo é certo e a validade é por viagem ou por período. O Contran só fixa os limites e regulamenta.",
+   "comentarios": [
+    "O Contran fixa os limites e a regulamentação. Quem concede a autorização é a autoridade da via.",
+    "A autoridade está certa, mas a autorização tem prazo certo. Ela não é por tempo indeterminado.",
+    "O fabricante não autoriza circulação fora dos limites. A competência é da autoridade com circunscrição sobre a via.",
+    "O art. 101 dá a decisão a quem tem circunscrição sobre a via, com prazo certo, por viagem ou por período."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "Veja quem cuida da via por onde o caminhão vai passar e se a liberação pode valer para sempre.",
+   "macete": "Autorização especial: órgão da via, prazo certo, por viagem ou por período."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Com autorização especial de trânsito em ordem, uma carreta de grande porte danificou a mureta de uma ponte. A empresa afirma que a autorização a livra de pagar o conserto. Segundo o CTB, a empresa:",
+   "alternativas": [
+    "continua responsável pelos danos à via e a terceiros",
+    "fica livre, pois o risco passou para o órgão de trânsito",
+    "responde pelos danos a terceiros, mas não pelos da via",
+    "responde só se tiver saído do horário autorizado"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 101, § 2º",
+   "trecho": "não exime o beneficiário da responsabilidade por eventuais danos que o veículo ou a combinação de veículos causar à via ou a terceiros",
+   "explicacao": "Ter autorização permite circular fora dos limites, e só isso. Se houver dano à via ou a terceiros, o beneficiário responde. A banca tenta transformar a autorização em um perdão antecipado.",
+   "comentarios": [
+    "O art. 101, § 2º, diz que a autorização não exime o beneficiário dos danos que o veículo causar.",
+    "A autorização não transfere o risco ao órgão. O beneficiário continua respondendo pelos danos.",
+    "O texto cita os danos à via e também a terceiros. A alternativa cortou a primeira parte.",
+    "A responsabilidade não depende de descumprir o horário. O § 2º fala em eventuais danos, sem essa condição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "lista",
+    "palavra"
+   ],
+   "dica": "Poder circular é uma coisa. Pagar pelo estrago é outra. O § 2º do art. 101 trata da segunda.",
+   "macete": "Autorização especial libera a passagem, não perdoa o dano."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um caminhão carregado de areia segue pela rodovia sem nenhuma cobertura, e parte da carga cai na pista. Um agente aborda o motorista, que diz não haver regra sobre isso no CTB. Pelo art. 102 do Código, o veículo de carga deverá:",
+   "alternativas": [
+    "transitar apenas à noite, para reduzir o risco de derramamento",
+    "levar no máximo metade da carga, para evitar o derramamento",
+    "ser seguido por escolta que recolha a carga caída na via",
+    "estar equipado para evitar o derramamento da carga sobre a via"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 102",
+   "trecho": "deverá estar devidamente equipado quando transitar, de modo a evitar o derramamento da carga sobre a via",
+   "explicacao": "O art. 102 é preventivo: o veículo circula equipado para a carga não cair na via. Os requisitos mínimos e a forma de proteção são fixados pelo Contran, conforme o parágrafo único.",
+   "comentarios": [
+    "O CTB não resolve o problema com horário. Ele exige equipamento que evite o derramamento.",
+    "O art. 102 não limita a carga à metade. O dever é equipar o veículo de forma adequada.",
+    "A regra é evitar que a carga caia, e não recolher depois. Escolta não aparece no art. 102.",
+    "É o comando do art. 102. O equipamento deve impedir que a carga se derrame durante o trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "O artigo é preventivo: cuida de como o veículo sai para a rua, antes de qualquer coisa cair."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma empresa tem quatro veículos e quer saber em quais o CTB obriga a instalar o registrador instantâneo inalterável de velocidade e tempo. Assinale o veículo que, pelo art. 105, II, NÃO está obrigado.",
+   "alternativas": [
+    "Caminhão de carga com peso bruto total de 8.000 kg.",
+    "Veículo de passageiros com dezesseis lugares.",
+    "Caminhão de carga com peso bruto total de 4.000 kg.",
+    "Veículo de transporte escolar com nove lugares."
+   ],
+   "correta": "C",
+   "base": "CTB, art. 105, II",
+   "trecho": "os de carga com peso bruto total superior a quatro mil, quinhentos e trinta e seis quilogramas",
+   "explicacao": "O registrador é obrigatório em três casos: escolar, passageiros com mais de dez lugares e carga acima de 4.536 kg de peso bruto total. A banca troca os números ou diz que o escolar pequeno está dispensado.",
+   "comentarios": [
+    "Passa dos 4.536 kg de peso bruto total, então o registrador é obrigatório.",
+    "A obrigação vale para transporte de passageiros com mais de dez lugares. Dezesseis está dentro da regra.",
+    "A obrigação para carga começa acima de 4.536 kg de peso bruto total. Com 4.000 kg, o veículo fica fora.",
+    "O escolar é citado diretamente no inciso II, sem depender do número de lugares."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "São três grupos obrigados: um pelo uso, outro pelos lugares e outro pelo peso. Confira cada veículo com o seu grupo.",
+   "macete": "Registrador: escolar sempre, passageiros com mais de 10 lugares, carga acima de 4.536 kg."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Um piloto amador alterou o motor e a carroceria do carro para participar de competições. No fim de semana, quer ir dirigindo de casa até o autódromo pelas ruas da cidade. Segundo o art. 110 do CTB, esse veículo só poderá circular na via pública com:",
+   "alternativas": [
+    "licença especial da autoridade, com itinerário e horário fixados",
+    "licença especial da autoridade, com trajeto e horário livres",
+    "inscrição na competição, com itinerário e horário fixados",
+    "escolta da organização da prova, em qualquer trajeto"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 110",
+   "trecho": "só poderá circular nas vias públicas com licença especial da autoridade de trânsito, em itinerário e horário fixados",
+   "explicacao": "Veículo alterado para competição, ou para finalidade parecida, não circula livremente. Precisa de licença especial, e ela vem com itinerário e horário fixados. São os dois detalhes que a banca apaga.",
+   "comentarios": [
+    "O art. 110 exige a licença especial da autoridade de trânsito e limita o trajeto e o horário.",
+    "A licença está certa, mas o itinerário e o horário são fixados. Não ficam à escolha do piloto.",
+    "A inscrição não substitui a licença. Quem autoriza é a autoridade de trânsito.",
+    "O CTB não fala em escolta. Exige licença especial, com itinerário e horário fixados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Além do documento, veja se o trajeto fica livre ou se alguém o define antes.",
+   "macete": "Carro de competição na rua: licença especial, itinerário e horário fixados."
+  },
+  {
+   "id": "q07",
+   "enunciado": "A numeração gravada no chassi de uma caminhonete ficou ilegível por causa da ferrugem. O dono quer refazer a gravação e procura saber o procedimento. De acordo com o art. 114, § 2º, do CTB, a regravação depende de:",
+   "alternativas": [
+    "aviso à autoridade executiva de trânsito após o serviço",
+    "prévia autorização da autoridade executiva de trânsito",
+    "ordem judicial, com vistoria da fábrica do veículo",
+    "autorização do fabricante, com novo ano de fabricação"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 114, § 2º",
+   "trecho": "dependerão de prévia autorização da autoridade executiva de trânsito",
+   "explicacao": "O fabricante ou montador grava pela primeira vez. A regravação depende de autorização prévia da autoridade executiva de trânsito, com prova de propriedade. A identificação continua a mesma, até no ano de fabricação.",
+   "comentarios": [
+    "O aviso posterior não serve. A autorização da autoridade executiva de trânsito é prévia.",
+    "A lei exige a autorização antes, com prova da propriedade, e mantém a mesma identificação anterior.",
+    "O CTB não pede ordem judicial nem vistoria da fábrica. Pede a autorização prévia da autoridade executiva.",
+    "A identificação anterior é mantida, inclusive o ano de fabricação. E quem autoriza é a autoridade de trânsito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "A numeração do chassi identifica o veículo. Pense em quem controla essa identidade e se o controle vem antes ou depois.",
+   "macete": "Regravar chassi: autorização prévia da autoridade executiva, mesma identificação e mesmo ano."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Depois de dar baixa em um carro irrecuperável, o antigo dono pede para usar a mesma combinação de placa em um veículo novo. Segundo o art. 115, § 1º, do CTB, os caracteres das placas:",
+   "alternativas": [
+    "acompanham o dono e podem passar para o veículo seguinte",
+    "ficam livres para outro veículo um ano depois da baixa",
+    "acompanham o veículo até a venda, quando são trocados",
+    "acompanham o veículo até a baixa, vedado o reaproveitamento"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 115, § 1º",
+   "trecho": "o acompanharão até a baixa do registro, sendo vedado seu reaproveitamento",
+   "explicacao": "Dois pontos do § 1º: a combinação é única para cada veículo e segue com ele até a baixa. Depois disso, não volta a ser usada. A banca troca a baixa pela venda ou liga a placa ao dono.",
+   "comentarios": [
+    "Os caracteres são do veículo, e não do dono. A lei proíbe o reaproveitamento.",
+    "Não há prazo que libere a combinação. O reaproveitamento é vedado pelo § 1º.",
+    "A venda não encerra a combinação. Ela acompanha o veículo até a baixa do registro.",
+    "A placa é individual do veículo. Com a baixa do registro, a combinação não pode ser usada em outro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "A combinação da placa funciona como um nome próprio. Pergunte de quem é esse nome e até quando ele dura.",
+   "macete": "Placa nasce com o veículo e morre com a baixa. Não passa para outro."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Tânia comprou um carro novo, da categoria particular, para cinco passageiros. O veículo mantém as características de fábrica e nunca se envolveu em sinistro. Pelo art. 104, § 6º, do CTB, ele fica isento da inspeção de segurança por:",
+   "alternativas": [
+    "dois anos, contados do primeiro licenciamento",
+    "três anos, contados da emissão da nota fiscal",
+    "três anos, contados do primeiro licenciamento",
+    "cinco anos, contados do primeiro licenciamento"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 104, § 6º",
+   "trecho": "durante 3 (três) anos a partir do primeiro licenciamento, os veículos novos classificados na categoria particular, com capacidade para até 7 (sete) passageiros",
+   "explicacao": "São dois prazos: três anos para o particular novo com até sete passageiros e dois anos para os demais veículos novos. A isenção cai se houver alteração de fábrica ou sinistro com danos de média ou grande monta.",
+   "comentarios": [
+    "Dois anos é o prazo do § 7º, para os demais veículos novos. O particular de até sete passageiros tem três.",
+    "O prazo está certo, mas a contagem começa no primeiro licenciamento, e não na nota fiscal.",
+    "É a regra do § 6º para o particular novo de até sete passageiros, sem alteração e sem sinistro de média ou grande monta.",
+    "O CTB não prevê cinco anos. Para o caso de Tânia, a isenção é de três anos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    null,
+    "numero"
+   ],
+   "dica": "Há um prazo para o particular de até sete passageiros e outro para os demais novos. Veja também de quando se conta.",
+   "macete": "Inspeção: particular novo de até 7 passageiros, 3 anos de isenção. Demais novos, 2 anos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um candidato montou um resumo do art. 96 do CTB, que classifica os veículos quanto à tração, à espécie e à categoria. Ao revisar, percebeu que uma das frases estava trocada. Assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "Quanto à categoria, pode ser de passageiros, de carga ou misto.",
+    "Quanto à categoria, pode ser oficial, particular ou de aluguel.",
+    "Quanto à espécie, pode ser de competição, especial ou de coleção.",
+    "Quanto à tração, pode ser automotor ou de tração animal."
+   ],
+   "correta": "A",
+   "base": "CTB, art. 96, I a III",
+   "explicacao": "A espécie diz para que o veículo serve: passageiros, carga, misto, competição, tração, especial ou coleção. A categoria diz em que condição ele é registrado: oficial, diplomática, particular, aluguel ou aprendizagem.",
+   "comentarios": [
+    "Passageiros, carga e misto são espécies. As categorias são outras, como oficial, particular e aluguel.",
+    "A frase está de acordo com o inciso III, que traz ainda a representação diplomática e a aprendizagem.",
+    "A frase está de acordo com o inciso II, que lista essas três espécies ao lado de outras.",
+    "A frase está de acordo com o inciso I, que cita também a propulsão humana e o reboque ou semirreboque."
+   ],
+   "conferido": true,
+   "trecho": "II - quanto à espécie: a) de passageiros:",
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Espécie diz para que o veículo serve. Categoria diz em que condição ele é registrado. Teste cada frase com isso.",
+   "macete": "Espécie é o uso: passageiros, carga, misto. Categoria é a condição: oficial, particular, aluguel."
+  }
+ ]
+}

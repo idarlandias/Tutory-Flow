@@ -1,0 +1,403 @@
+{
+ "chave": "quiz-mbst-i-regulamentacao",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Manual I: placas de regulamentação",
+ "assunto": "MBST I - Sinalizacao vertical de regulamentacao",
+ "rotulo": "Manuais de sinalização",
+ "fonte": {
+  "nome": "Manual Brasileiro de Sinalização de Trânsito, Volume I, Contran, portal do DNIT",
+  "url": "https://www.gov.br/dnit/pt-br/rodovias/operacoes-rodoviarias/faixa-de-dominio/regulamentacao-atual/microsoft-word-01-mbst-vol-i-sin-vert-regulamenta_347_343o.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Para que serve e como fica na via",
+   "pontos": [
+    {
+     "texto": "A placa de regulamentação transmite condições, proibições, obrigações ou restrições no uso das vias urbanas e rurais.",
+     "base": "Manual I, sinalização vertical de regulamentação"
+    },
+    {
+     "texto": "A placa fica na vertical, em ângulo de 93º a 95º com o sentido do fluxo. A leve inclinação evita o reflexo dos faróis.",
+     "base": "Manual I, posicionamento"
+    },
+    {
+     "texto": "Placa suspensa sobre a pista: altura livre mínima de 4,6 m na via urbana e de 5,5 m na via rural.",
+     "base": "Manual I, posicionamento"
+    }
+   ]
+  },
+  {
+   "titulo": "Placas que a banca aproxima",
+   "pontos": [
+    {
+     "texto": "R-1 manda parar sempre. R-2 manda dar a preferência: reduzir ou parar, se necessário, e só cabe onde os motoristas se enxergam bem.",
+     "base": "Manual I, R-1 e R-2"
+    },
+    {
+     "texto": "Virar e retornar são coisas diferentes. A R-4a proíbe virar à esquerda e não proíbe o retorno, que é assunto da R-5a.",
+     "base": "Manual I, R-4a e R-5a"
+    },
+    {
+     "texto": "R-24a informa que a via tem sentido único. R-26 obriga a seguir em frente e não serve para regulamentar o sentido da via.",
+     "base": "Manual I, R-24a e R-26"
+    },
+    {
+     "texto": "R-14 trata do peso bruto total. R-17 trata do peso por eixo.",
+     "base": "Manual I, R-14 e R-17"
+    }
+   ]
+  },
+  {
+   "titulo": "Proíbe ou reserva",
+   "pontos": [
+    {
+     "texto": "Caminhão: a R-9 proíbe e a R-39 reserva a via só para ele. Bicicleta: a R-12 proíbe e a R-34 reserva.",
+     "base": "Manual I, R-9, R-12, R-34 e R-39"
+    },
+    {
+     "texto": "A R-37 alcança três veículos: motocicletas, motonetas e ciclomotores.",
+     "base": "Manual I, R-37"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que a placa R-33 manda fazer?",
+   "verso": "Circular no sentido anti-horário na rotatória.",
+   "base": "Manual I, R-33"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual placa proíbe a bicicleta e qual reserva a via para ela?",
+   "verso": "R-12 proíbe. R-34 indica circulação exclusiva de bicicletas.",
+   "base": "Manual I, R-12 e R-34"
+  },
+  {
+   "id": "c03",
+   "frente": "O que a placa R-23 manda fazer?",
+   "verso": "Manter-se à direita da pista e deixar livres as faixas da esquerda.",
+   "base": "Manual I, R-23"
+  },
+  {
+   "id": "c04",
+   "frente": "O que a placa R-24b indica?",
+   "verso": "Que há um obstáculo e que a passagem é obrigatória por um dos lados dele.",
+   "base": "Manual I, R-24b"
+  },
+  {
+   "id": "c05",
+   "frente": "Qual a altura livre mínima da placa suspensa?",
+   "verso": "4,6 m em via urbana e 5,5 m em via rural.",
+   "base": "Manual I, posicionamento"
+  },
+  {
+   "id": "c06",
+   "frente": "A placa R-4a proíbe retornar?",
+   "verso": "Não. Ela proíbe virar à esquerda. Quem proíbe o retorno à esquerda é a R-5a.",
+   "base": "Manual I, R-4a e R-5a"
+  },
+  {
+   "id": "c07",
+   "frente": "Para quem vale a R-10?",
+   "verso": "Para qualquer veículo automotor.",
+   "base": "Manual I, R-10"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em uma avenida, há somente a placa R-4a, que mostra uma seta para a esquerda cortada por um traço. O condutor Rubervaldo não quer virar à esquerda, mas retornar. Segundo o Volume I do Manual Brasileiro de Sinalização de Trânsito, a R-4a:",
+   "alternativas": [
+    "proíbe virar à esquerda e também proíbe o retorno.",
+    "proíbe virar à esquerda, mas não implica proibição de retorno.",
+    "proíbe o retorno, mas permite virar à esquerda.",
+    "proíbe virar à esquerda só quando houver semáforo."
+   ],
+   "correta": "B",
+   "base": "Manual I, R-4a",
+   "trecho": "A proibição expressa pelo sinal R-4a não implica em proibição de retorno.",
+   "explicacao": "Virar e retornar são movimentos diferentes para o manual. A R-4a proíbe só a conversão à esquerda. Se o órgão também quiser impedir o retorno, precisa da R-5a.",
+   "comentarios": [
+    "O manual diz o contrário: a proibição de virar não implica proibição de retorno.",
+    "O manual traz essa ressalva de forma expressa. Para proibir o retorno à esquerda existe a R-5a.",
+    "Os papéis estão invertidos. A R-4a cuida da conversão à esquerda e a R-5a cuida do retorno.",
+    "A proibição da R-4a não depende de semáforo. Ela vale por si, com a placa instalada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Pense se o manual trata virar e retornar como o mesmo movimento ou como movimentos diferentes.",
+   "macete": "R-4 trata de virar, R-5 trata de retornar. Uma não puxa a outra."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um técnico estuda o controle de um cruzamento em que uma rua local chega a uma via com preferência de passagem. Ele cogita instalar a placa R-2 (Dê a preferência). De acordo com o Volume I do Manual, esse sinal deve ser utilizado somente se houver:",
+   "alternativas": [
+    "boa intervisibilidade entre os veículos que se aproximam.",
+    "semáforo em funcionamento em todas as aproximações.",
+    "necessidade real de parada de todos os veículos.",
+    "faixa adicional para veículos lentos na via principal."
+   ],
+   "correta": "A",
+   "base": "Manual I, R-2",
+   "trecho": "somente se houver boa intervisibilidade entre os veículos que se aproximam",
+   "explicacao": "A R-2 deixa o condutor avaliar se precisa parar ou só reduzir. Por isso, só funciona onde há boa visão entre os veículos. Quando a parada é realmente necessária, o sinal é a R-1.",
+   "comentarios": [
+    "É a condição do manual para a R-2: os condutores precisam se enxergar bem na aproximação.",
+    "O manual não condiciona a R-2 ao semáforo. A exigência é de visibilidade entre os veículos.",
+    "Essa é a situação da R-1, reservada aos casos em que a parada é realmente necessária.",
+    "Faixa adicional em aclive se relaciona com a R-27, e não é condição para usar a R-2."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A R-2 deixa o motorista decidir se precisa parar. Pense no que ele precisa ter para decidir bem.",
+   "macete": "R-1 para sempre. R-2 dá a vez, e só cabe onde um motorista vê o outro."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Antes de uma ponte antiga, o órgão de trânsito quer limitar duas coisas: o peso bruto total do veículo e o peso em cada eixo. Conforme o Volume I do Manual, as placas adequadas são, nessa ordem:",
+   "alternativas": [
+    "R-14 e R-15.",
+    "R-17 e R-14.",
+    "R-16 e R-18.",
+    "R-14 e R-17."
+   ],
+   "correta": "D",
+   "base": "Manual I, R-14 e R-17",
+   "trecho": "Regulamenta o peso bruto total máximo permitido a um veículo",
+   "explicacao": "R-14 é peso bruto total e R-17 é peso por eixo. Entre elas ficam a R-15, de altura, e a R-16, de largura. A banca gosta de inverter as duas de peso.",
+   "comentarios": [
+    "A R-14 confere para o peso bruto total, mas a R-15 trata da altura máxima, não do eixo.",
+    "As duas placas são essas, mas a ordem está invertida. A R-17 é a do peso por eixo.",
+    "A R-16 limita a largura e a R-18, o comprimento. Nenhuma das duas trata de peso.",
+    "A R-14 regulamenta o peso bruto total máximo e a R-17, o peso máximo permitido por eixo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Peso, altura, largura e comprimento têm placas vizinhas. Coloque cada medida no lugar e respeite a ordem do pedido.",
+   "macete": "R-14 peso total, R-15 altura, R-16 largura, R-17 peso por eixo, R-18 comprimento."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Na entrada de um túnel, há uma placa R-37. Chegam ao local uma motocicleta, uma motoneta, um ciclomotor e um automóvel. Segundo o Volume I do Manual, a proibição de transitar da R-37 alcança:",
+   "alternativas": [
+    "apenas a motocicleta.",
+    "a motocicleta e a motoneta, apenas.",
+    "a motocicleta, a motoneta e o ciclomotor.",
+    "os quatro veículos, por serem automotores."
+   ],
+   "correta": "C",
+   "base": "Manual I, R-37",
+   "trecho": "Assinala ao condutor de motocicletas, motonetas e ciclomotores a proibição de transitar",
+   "explicacao": "A R-37 junta motocicletas, motonetas e ciclomotores. A troca comum é cortar a lista e deixar só a motocicleta. Para barrar todos os automotores, a placa é a R-10.",
+   "comentarios": [
+    "A lista foi cortada. A R-37 também alcança a motoneta e o ciclomotor.",
+    "Falta o ciclomotor, que o manual inclui de forma expressa na R-37.",
+    "São os três veículos citados na definição da R-37. O automóvel não entra.",
+    "A proibição de qualquer veículo automotor é a da R-10. A R-37 não alcança o automóvel."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "conceito"
+   ],
+   "dica": "Pense se a placa fala de um só veículo, de uma família de veículos ou de todos. Cuidado com lista cortada e lista ampliada.",
+   "macete": "R-37 barra o trio: motocicleta, motoneta e ciclomotor. Para todo automotor, é a R-10."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma equipe vai instalar uma placa de regulamentação suspensa sobre a pista de uma avenida urbana. Pelo Volume I do Manual, a altura livre mínima dessa placa deve ser de:",
+   "alternativas": [
+    "2,5 metros.",
+    "4,4 metros.",
+    "4,6 metros.",
+    "5,5 metros."
+   ],
+   "correta": "C",
+   "base": "Manual I, posicionamento em vias urbanas",
+   "trecho": "Para as placas suspensas a altura livre mínima deve ser de 4,6 metros.",
+   "explicacao": "Na via urbana, a placa suspensa precisa deixar 4,6 m livres. Na via rural, o mínimo sobe para 5,5 m. A banca troca um valor pelo outro.",
+   "comentarios": [
+    "Esse valor aparece para a placa ao lado da via urbana, que fica de 2,0 a 2,5 m do solo.",
+    "Esse número lembra o limite de altura de veículos, mas não é a altura livre exigida da placa.",
+    "É a altura livre mínima que o manual fixa para placas suspensas em vias urbanas.",
+    "Essa é a altura livre mínima das placas suspensas em vias rurais, não em vias urbanas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero"
+   ],
+   "dica": "O manual traz um valor para a via urbana e outro, maior, para a via rural. O enunciado diz onde fica a avenida.",
+   "macete": "Placa suspensa: 4,6 m na cidade e 5,5 m na via rural."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Ao instalar uma placa ao lado da via, a equipe a deixa um pouco inclinada em relação ao fluxo, em ângulo de 93º a 95º. De acordo com o Volume I do Manual, essa inclinação serve para:",
+   "alternativas": [
+    "reduzir a força do vento sobre o suporte da placa.",
+    "evitar o reflexo da luz dos faróis na placa.",
+    "impedir a leitura por quem vem no sentido oposto.",
+    "permitir que a placa seja lida pelos pedestres."
+   ],
+   "correta": "B",
+   "base": "Manual I, posicionamento",
+   "trecho": "evitando o reflexo especular que pode ocorrer com a incidência de faróis de veículos",
+   "explicacao": "A placa não fica exatamente a 90º do fluxo. O pequeno desvio evita que a luz do farol volte direto nos olhos do condutor. O manual cita também o reflexo dos raios solares sobre a placa.",
+   "comentarios": [
+    "O manual não justifica o ângulo pelo vento. A razão está na leitura e no reflexo dos faróis.",
+    "O manual cita a boa visibilidade e a leitura, evitando o reflexo especular de faróis e raios solares.",
+    "Não é essa a finalidade. O objetivo é melhorar a leitura de quem a placa orienta.",
+    "O manual não fala em leitura por pedestres nesse ponto. Trata do reflexo provocado pelos faróis."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que acontece à noite quando uma superfície lisa fica exatamente de frente para o carro.",
+   "macete": "Placa um pouco virada, de 93 a 95 graus, para não devolver a luz ao motorista."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Um órgão municipal quer informar que determinada rua tem sentido único de circulação. Um servidor sugere usar a placa R-26 (Siga em frente). Segundo o Volume I do Manual, essa sugestão está:",
+   "alternativas": [
+    "correta, pois a R-26 regulamenta o sentido único da via.",
+    "correta, desde que a R-26 tenha informação de horário.",
+    "errada, pois o sinal próprio para isso é a R-28.",
+    "errada, pois o sinal próprio para isso é a R-24a."
+   ],
+   "correta": "D",
+   "base": "Manual I, R-24a e R-26",
+   "trecho": "O sinal R-26 não pode ser utilizado para regulamentar o sentido de circulação da via/pista.",
+   "explicacao": "A R-26 obriga um movimento: seguir em frente. Já a R-24a informa que a via tem sentido único. As duas mostram uma seta em fundo branco e por isso são confundidas na prova.",
+   "comentarios": [
+    "O manual proíbe esse uso. O sentido único é assinalado pela R-24a.",
+    "O horário não muda a função da placa. A R-26 continua sem servir para o sentido da via.",
+    "A R-26 não serve mesmo, mas a R-28 indica duplo sentido de circulação, e não sentido único.",
+    "A R-24a assinala o sentido único, e o manual veda a R-26 para regulamentar o sentido da via."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Uma placa manda fazer um movimento e outra informa como a via funciona. Veja qual das duas a prefeitura precisa.",
+   "macete": "R-26 manda seguir, R-24a informa sentido único, R-28 informa duplo sentido."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um instrutor lista placas de regulamentação e o significado de cada uma. Conforme o Volume I do Manual, assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "A R-34 proíbe o trânsito de bicicletas a partir do ponto sinalizado.",
+    "A R-9 proíbe o trânsito de caminhões a partir do ponto sinalizado.",
+    "A R-39 indica que a via é de circulação exclusiva de caminhão.",
+    "A R-38 proíbe o trânsito de ônibus a partir do ponto sinalizado."
+   ],
+   "correta": "A",
+   "base": "Manual I, R-9, R-12, R-34, R-38 e R-39",
+   "trecho": "Assinala que a área, trecho de via/pista ou faixa(s) é de circulação exclusiva de bicicletas.",
+   "explicacao": "A R-34 é de circulação exclusiva de bicicletas, o oposto de proibir. A proibição vem na R-12. A banca inverte a placa que reserva com a placa que proíbe.",
+   "comentarios": [
+    "A falha está aqui. A R-34 reserva a circulação para bicicletas. Quem proíbe a bicicleta é a R-12.",
+    "É a definição do manual para a R-9, dirigida ao condutor de caminhão.",
+    "O manual define a R-39 assim. Ela reserva o espaço, ao contrário da R-9, que proíbe.",
+    "É o que o manual diz da R-38, dirigida ao condutor de ônibus."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe as placas que proíbem um veículo das que reservam o espaço para ele. Uma das frases trocou os papéis.",
+   "macete": "Bicicleta: R-12 proíbe, R-34 reserva. Caminhão: R-9 proíbe, R-39 reserva."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Uma praça tem rotatória pequena, com a placa R-33 em todas as entradas. A condutora Neuma vai contornar a praça. Segundo o Volume I do Manual, a R-33 obriga o condutor a circular:",
+   "alternativas": [
+    "no sentido horário.",
+    "no sentido anti-horário.",
+    "pela faixa mais à direita.",
+    "em qualquer sentido livre."
+   ],
+   "correta": "B",
+   "base": "Manual I, R-33",
+   "trecho": "obrigatoriedade do movimento no sentido anti-horário em rotatória",
+   "explicacao": "A R-33 define o sentido de giro na rotatória: anti-horário. A troca clássica é escrever horário. As setas da placa ajudam a lembrar do giro.",
+   "comentarios": [
+    "O sentido está invertido. O manual fala em sentido anti-horário na rotatória.",
+    "É a definição da R-33: obrigatoriedade do movimento no sentido anti-horário em rotatória.",
+    "A R-33 trata do sentido do giro. Manter-se à direita é assunto da R-23.",
+    "A placa cria uma obrigação de sentido. Não há escolha para o condutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Lembre para que lado o carro entra em uma rotatória no Brasil, onde se dirige pela direita.",
+   "macete": "R-33: na rotatória, o giro é contra o relógio."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em uma mesma esquina, a prefeitura instalou oito placas, e os condutores não conseguem perceber o que importa. O Volume I do Manual traz princípios para a sinalização. O princípio que pede quantidade de sinalização compatível com a necessidade, para facilitar a percepção do que é importante, é o da:",
+   "alternativas": [
+    "legalidade.",
+    "padronização.",
+    "suficiência.",
+    "clareza."
+   ],
+   "correta": "C",
+   "base": "Manual I, princípios da sinalização de trânsito",
+   "trecho": "com quantidade de sinalização compatível com a necessidade",
+   "explicacao": "Sinal demais também atrapalha. O princípio da suficiência pede a quantidade certa, para que o condutor perceba o que realmente importa. A banca costuma trocar o nome do princípio e manter a definição.",
+   "comentarios": [
+    "A legalidade liga a sinalização ao CTB e à legislação complementar, e não à quantidade de placas.",
+    "A padronização pede o mesmo critério para situações iguais. Não trata da quantidade de sinais.",
+    "A suficiência pede fácil percepção do que é importante, com quantidade compatível com a necessidade.",
+    "A clareza pede mensagens objetivas e de fácil compreensão. O excesso de placas é outro princípio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Cada princípio responde a uma pergunta. Aqui a pergunta é quanto, e não como nem com base em que lei.",
+   "macete": "Suficiência é quantidade certa, clareza é mensagem fácil, padronização é critério igual."
+  }
+ ]
+}

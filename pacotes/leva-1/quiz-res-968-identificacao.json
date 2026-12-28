@@ -1,0 +1,425 @@
+{
+ "chave": "quiz-res-968-identificacao",
+ "origem": "pacote",
+ "tema": "sinalizacao",
+ "nome": "Identificação de veículos (Res. Contran 968/2022)",
+ "assunto": "Res. CONTRAN 968/2022 - Identificacao de veiculos (VIN e vidros)",
+ "rotulo": "Resoluções do Contran",
+ "fonte": {
+  "nome": "Resolução Contran 968/2022",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9682022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O número do veículo",
+   "pontos": [
+    {
+     "texto": "O VIN tem 17 caracteres: 3 do WMI (fabricante), 6 do VDS (características gerais) e 8 do VIS (última seção).",
+     "base": "Res. 968, art. 3º"
+    },
+    {
+     "texto": "Gravação no lado direito do chassi ou monobloco, com profundidade mínima de 0,2 mm. O décimo caractere é o ano-modelo, não o ano de fabricação.",
+     "base": "Res. 968, art. 5º"
+    },
+    {
+     "texto": "Punção manual é proibida, exceto para fabricante de até 500 veículos por ano.",
+     "base": "Res. 968, art. 5º, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Vidros",
+   "pontos": [
+    {
+     "texto": "O VIS vai em um para-brisa, em um vidro traseiro e em pelo menos dois vidros de cada lado, sem contar os quebra-ventos.",
+     "base": "Res. 968, art. 9º"
+    }
+   ]
+  },
+  {
+   "titulo": "Letras e prazos",
+   "pontos": [
+    {
+     "texto": "R é regravação autorizada. RF é correção do fabricante ou importador. A no início e no fim anula. DB é dublê, e só entra no cadastro.",
+     "base": "Res. 968, art. 14, 15 e 38"
+    },
+    {
+     "texto": "Motor trocado: apresentar o veículo em 60 dias. Câmbio, eixo, cabine ou carroceria: enviar a nota fiscal em 30 dias.",
+     "base": "Res. 968, art. 16 e 27"
+    },
+    {
+     "texto": "Supressão intencional do sinal identificador leva ao art. 230, I, do CTB. Dano sem intenção leva ao art. 237.",
+     "base": "Res. 968, art. 48"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quantos caracteres tem cada seção do VIN?",
+   "verso": "WMI tem 3, VDS tem 6 e VIS tem 8. A soma é 17.",
+   "base": "Res. 968, art. 3º"
+  },
+  {
+   "id": "c02",
+   "frente": "O que indica o décimo caractere do VIN?",
+   "verso": "O ano-modelo do veículo.",
+   "base": "Res. 968, art. 5º, § 3º"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é a profundidade mínima da gravação do VIN?",
+   "verso": "0,2 mm.",
+   "base": "Res. 968, art. 5º"
+  },
+  {
+   "id": "c04",
+   "frente": "O que significa a partícula RF no fim do VIN?",
+   "verso": "Que a numeração foi regravada de fábrica, em correção feita pelo fabricante ou importador.",
+   "base": "Res. 968, art. 15, § 4º"
+  },
+  {
+   "id": "c05",
+   "frente": "Onde aparecem os caracteres DB?",
+   "verso": "Ao final do VIN, somente nos sistemas estadual e Renavam. Eles não são gravados no veículo.",
+   "base": "Res. 968, art. 38, § 3º"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o prazo para apresentar o veículo após trocar o motor?",
+   "verso": "60 dias, em regra contados da nota fiscal da instalação.",
+   "base": "Res. 968, art. 27"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual é o enquadramento da supressão intencional do sinal identificador?",
+   "verso": "Art. 230, I, do CTB. Se não houver intenção, art. 237.",
+   "base": "Res. 968, art. 48"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O número de identificação do veículo (VIN) se divide em três seções. Segundo a Resolução Contran 968/2022, a primeira delas, chamada WMI, tem:",
+   "alternativas": [
+    "6 caracteres e identifica o fabricante.",
+    "3 caracteres e identifica o fabricante.",
+    "3 caracteres e indica o ano-modelo.",
+    "8 caracteres e identifica o proprietário.",
+    "6 caracteres e descreve as características gerais."
+   ],
+   "correta": "B",
+   "base": "Res. 968, art. 3º",
+   "trecho": "primeira seção do VIN, composta por 3 caracteres, que identifica o fabricante do veículo",
+   "explicacao": "O WMI abre o VIN com 3 caracteres e aponta o fabricante. Os 6 do VDS descrevem as características gerais e os 8 do VIS fecham o número.",
+   "comentarios": [
+    "A função está certa, mas 6 caracteres é o tamanho do VDS, a segunda seção.",
+    "É a definição do art. 3º: primeira seção do VIN, com 3 caracteres, que identifica o fabricante.",
+    "A quantidade está certa, mas o ano-modelo é indicado pelo décimo caractere do VIN.",
+    "Os 8 caracteres são do VIS, e nenhuma seção do VIN identifica o dono do veículo.",
+    "Esta é a definição do VDS, a segunda seção do VIN, e não do WMI."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre a ordem das três seções e a soma dos caracteres do VIN. Cada seção tem tamanho e função próprios.",
+   "macete": "VIN é 3, 6 e 8: fabricante, características e a parte final. Soma 17."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Ao conferir o chassi de um automóvel, o agente lê os 17 caracteres do VIN. De acordo com a Resolução Contran 968/2022, o décimo caractere corresponde:",
+   "alternativas": [
+    "ao ano de fabricação do veículo.",
+    "ao país de origem do veículo.",
+    "à cor predominante do veículo.",
+    "ao ano-modelo do veículo.",
+    "ao Estado do primeiro registro."
+   ],
+   "correta": "D",
+   "base": "Res. 968, art. 5º, § 3º",
+   "trecho": "deve corresponder obrigatoriamente à identificação do ano-modelo do veículo",
+   "explicacao": "O décimo caractere é o ano-modelo, por obrigação da norma. A isca é o ano de fabricação, que tem marcação própria no veículo.",
+   "comentarios": [
+    "O ano de fabricação é identificado à parte, conforme o art. 12. O décimo caractere é do ano-modelo.",
+    "O décimo caractere não trata do país. A norma o reserva ao ano-modelo do veículo.",
+    "A cor não faz parte do VIN. Ela consta do registro do veículo no órgão de trânsito.",
+    "O § 3º do art. 5º diz que o décimo caractere deve corresponder ao ano-modelo do veículo.",
+    "O VIN é gravado na fabricação e não traz o Estado do registro. O décimo caractere é o ano-modelo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Há dois anos ligados ao veículo, e eles podem ser diferentes. Lembre qual deles entra no VIN.",
+   "macete": "Décimo caractere do VIN: ano-modelo. O ano de fabricação é gravado à parte."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma grande montadora quer gravar o VIN no chassi de seus automóveis por punção manual. Pela Resolução Contran 968/2022, esse processo é:",
+   "alternativas": [
+    "vedado, com exceção para fabricante de até 500 veículos por ano.",
+    "vedado para qualquer fabricante, sem exceção.",
+    "permitido, desde que a gravação tenha 0,2 mm de profundidade.",
+    "permitido, desde que haja autorização prévia do Detran.",
+    "vedado apenas em veículos importados."
+   ],
+   "correta": "A",
+   "base": "Res. 968, art. 5º, § 2º",
+   "trecho": "É vedado o processo de gravação do VIN por meio de punção manual",
+   "explicacao": "A punção manual é vedada, e a exceção é só do fabricante cuja produção não passa de 500 veículos por ano. A grande montadora não se encaixa nela.",
+   "comentarios": [
+    "O § 2º do art. 5º veda a punção manual e excetua a produção que não exceda 500 unidades por ano.",
+    "Existe exceção para o fabricante cuja produção não exceda 500 unidades de veículos por ano.",
+    "A profundidade mínima é exigida, mas cumpri-la não libera a punção manual para a grande montadora.",
+    "A autorização do Detran é da regravação. Para a gravação original, a punção manual é vedada.",
+    "A vedação alcança o processo de gravação do VIN em geral, e não só os veículos importados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "verbo",
+    "verbo",
+    "palavra"
+   ],
+   "dica": "A norma tem uma regra e uma ressalva para quem produz pouco. Veja em qual delas a empresa se encaixa.",
+   "macete": "Punção manual, só para quem faz até 500 veículos por ano."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Os veículos recebem nos vidros a marcação do VIS. Conforme a Resolução Contran 968/2022, nas laterais do veículo, essa marcação deve existir em:",
+   "alternativas": [
+    "pelo menos um vidro de cada lado, exceto os quebra-ventos.",
+    "todos os vidros de cada lado, inclusive os quebra-ventos.",
+    "pelo menos dois vidros do lado do condutor, apenas.",
+    "pelo menos dois vidros de cada lado, inclusive os quebra-ventos.",
+    "pelo menos dois vidros de cada lado, exceto os quebra-ventos."
+   ],
+   "correta": "E",
+   "base": "Res. 968, art. 9º, II",
+   "trecho": "em pelo menos dois vidros de cada lado do veículo, quando existentes, excetuados os quebra-ventos",
+   "explicacao": "A regra das laterais é de pelo menos dois vidros de cada lado, sem contar os quebra-ventos. Além delas, há marcação em um para-brisa e em um vidro traseiro.",
+   "comentarios": [
+    "A exceção está certa, mas o mínimo é de dois vidros de cada lado do veículo.",
+    "A norma pede pelo menos dois vidros por lado e deixa de fora os quebra-ventos.",
+    "A marcação é exigida dos dois lados do veículo, e não só no lado do condutor.",
+    "A quantidade está certa, mas os quebra-ventos são excetuados pela norma.",
+    "É o texto do inciso II do art. 9º, que ainda ressalva \"quando existentes\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "lista",
+    "palavra",
+    "lista",
+    null
+   ],
+   "dica": "São dois pontos para lembrar: a quantidade mínima por lado e o que fazer com o vidrinho lateral que gira.",
+   "macete": "VIS nas laterais: dois vidros de cada lado, e quebra-vento não conta."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Marcelo trocou o motor de seu automóvel por outro, com nota fiscal da instalação. Pela Resolução Contran 968/2022, ele deve apresentar o veículo ao órgão de trânsito, para regularizar a nova numeração, no prazo de:",
+   "alternativas": [
+    "30 dias.",
+    "15 dias.",
+    "60 dias.",
+    "90 dias.",
+    "120 dias."
+   ],
+   "correta": "C",
+   "base": "Res. 968, art. 27",
+   "trecho": "dentro de sessenta dias, contados a partir",
+   "explicacao": "Motor trocado tem prazo de 60 dias, contado em regra da nota fiscal da instalação. Os 30 dias são para enviar a nota fiscal de câmbio, eixo, cabine ou carroceria.",
+   "comentarios": [
+    "Este é o prazo para enviar a nota fiscal de câmbio, eixo, cabine ou carroceria substituídos.",
+    "A resolução não traz esse prazo para a troca de motor. O proprietário tem sessenta dias.",
+    "É o prazo do art. 27 para apresentar o veículo com motor substituído e regularizar a numeração.",
+    "O prazo é menor. Passados sessenta dias, o proprietário já está em atraso com a regularização.",
+    "A norma dá metade desse tempo para apresentar o veículo com o motor substituído."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "O prazo do motor não é o mesmo da nota fiscal de câmbio e eixo.",
+   "macete": "Motor: levar o veículo em 60 dias. Câmbio, eixo, cabine e carroceria: mandar a nota em 30."
+  },
+  {
+   "id": "q06",
+   "enunciado": "O dono de um caminhão substituiu a caixa de câmbio, cuja identificação é controlada pela Resolução Contran 968/2022. A norma manda que ele envie ao órgão de registro do veículo a nota fiscal do componente, no prazo máximo de:",
+   "alternativas": [
+    "60 dias da emissão da nota.",
+    "30 dias da emissão da nota.",
+    "15 dias da emissão da nota.",
+    "45 dias da emissão da nota.",
+    "10 dias da emissão da nota."
+   ],
+   "correta": "B",
+   "base": "Res. 968, art. 16, § 1º",
+   "trecho": "no prazo máximo de trinta dias de sua emissão",
+   "explicacao": "Para câmbio, eixo, cabine e carroceria basta enviar a nota fiscal em até 30 dias da emissão. Os 60 dias são da troca de motor, que exige apresentar o veículo.",
+   "comentarios": [
+    "Este prazo é da troca de motor, caso em que o veículo precisa ser apresentado ao órgão de trânsito.",
+    "É o prazo do § 1º do art. 16, contado da emissão da nota fiscal do componente substituído.",
+    "A norma dá o dobro desse tempo para o proprietário enviar a nota fiscal do componente.",
+    "O prazo da resolução é menor. O proprietário tem trinta dias para enviar o comprovante.",
+    "Não há esse prazo na resolução. Para câmbio, eixo, cabine ou carroceria, são trinta dias."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "Aqui basta enviar um documento, sem levar o veículo. O prazo é diferente do da troca de motor.",
+   "macete": "Só mandar a nota: 30 dias. Levar o veículo com motor novo: 60 dias."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O dono de um veículo original descobre que o número do chassi foi copiado em um dublê que circula em outro Estado. Concluído o procedimento da Resolução Contran 968/2022, os caracteres \"DB\" são acrescentados ao final do VIN do veículo suspeito:",
+   "alternativas": [
+    "no chassi e nos vidros do veículo.",
+    "no chassi, por empresa credenciada.",
+    "somente na placa traseira do veículo.",
+    "somente nos sistemas estadual e Renavam.",
+    "no cadastro do veículo original, como alerta."
+   ],
+   "correta": "D",
+   "base": "Res. 968, art. 38, § 3º",
+   "trecho": "acrescentando-se ao final do VIN, somente nos sistemas Estadual e RENAVAM",
+   "explicacao": "O DB marca o dublê apenas no cadastro, nos sistemas estadual e Renavam. A banca troca o registro no sistema por gravação no chassi.",
+   "comentarios": [
+    "Nada é gravado no veículo. A marcação fica restrita aos sistemas estadual e Renavam.",
+    "Empresa credenciada faz regravação com a letra R. O DB não é gravado, só registrado no sistema.",
+    "A placa não recebe esses caracteres. O registro é feito no cadastro do veículo.",
+    "O § 3º do art. 38 manda acrescentar os caracteres ao final do VIN apenas nesses sistemas.",
+    "Quem recebe a marca no cadastro é o veículo suspeito de ser dublê, e não o original."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pense se faz sentido gravar uma marca em um veículo suspeito ou se basta um alerta.",
+   "macete": "DB é marca de cadastro. Não se grava no veículo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma montadora percebeu que gravou errado o VIN de um lote de veículos novos e fez ela mesma a correção, em superfície virgem. Pela Resolução Contran 968/2022, a nova gravação deve ser seguida da indicação:",
+   "alternativas": [
+    "RF.",
+    "R.",
+    "DB.",
+    "RM.",
+    "A."
+   ],
+   "correta": "A",
+   "base": "Res. 968, art. 15, § 4º",
+   "trecho": "seguido da partícula \"RF\", indicando ter sido regravada de fábrica",
+   "explicacao": "A correção feita pelo fabricante leva RF, de regravada de fábrica. A letra R, sozinha, é da regravação autorizada pelo Detran a pedido do proprietário.",
+   "comentarios": [
+    "O § 4º do art. 15 manda acrescentar essa partícula, para indicar a regravação feita de fábrica.",
+    "Esta letra identifica a regravação autorizada pelo órgão de trânsito e feita por empresa credenciada.",
+    "Estes caracteres marcam o dublê, e apenas no cadastro do veículo suspeito.",
+    "Esta partícula aparece na numeração de motor remanufaturado pelo próprio fabricante.",
+    "Esta letra, no início e no fim, serve para anular a gravação errada, e não para indicar a nova."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em quem fez a correção e procure a sigla que mostra isso.",
+   "macete": "RF: de fábrica. R: autorizada pelo Detran. RM: motor remanufaturado. DB: dublê."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Antes de regravar um VIN adulterado, é preciso anular a gravação antiga. Conforme a Resolução Contran 968/2022, a anulação se faz:",
+   "alternativas": [
+    "com a raspagem completa dos caracteres antigos.",
+    "com uma letra R no início e outra no final da gravação.",
+    "com uma letra A apenas no final da gravação.",
+    "com uma plaqueta metálica sobre os caracteres antigos.",
+    "com uma letra A no início e outra no final da gravação."
+   ],
+   "correta": "E",
+   "base": "Res. 968, art. 14, § 3º",
+   "trecho": "devem ser anuladas acrescentando dois caracteres \"A\" justapostos um ao início e outro ao final da gravação",
+   "explicacao": "O número antigo continua visível, entre duas letras A. A banca costuma dizer que ele é raspado, o que apagaria o vestígio da adulteração.",
+   "comentarios": [
+    "A norma não manda apagar o número. Ela manda anulá-lo com o caractere A no início e no final.",
+    "O R acompanha a nova gravação autorizada. A anulação usa o caractere A nas duas pontas.",
+    "São dois caracteres A, um em cada ponta. Só no final a anulação fica incompleta.",
+    "A resolução não prevê cobrir o número com plaqueta. A anulação é feita com dois caracteres A.",
+    "O § 3º do art. 14 manda justapor um caractere A ao início e outro ao final do número anulado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense no interesse da fiscalização em ainda conseguir ler o número antigo depois da anulação.",
+   "macete": "A de anulado, nas duas pontas. R de regravado, na gravação nova."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em uma oficina, a troca de uma peça danificou sem intenção um sinal identificador do veículo. Comparando esse caso com o do proprietário que suprime o sinal de propósito, a Resolução Contran 968/2022 enquadra os dois, respectivamente, no CTB, nos arts.:",
+   "alternativas": [
+    "230, I, e 237.",
+    "230, I, nos dois casos.",
+    "237 e 230, I.",
+    "237, nos dois casos.",
+    "169 e 230, I."
+   ],
+   "correta": "C",
+   "base": "Res. 968, art. 48",
+   "trecho": "sinal identificador não inserido, suprimido ou danificado de forma não intencional",
+   "explicacao": "O que separa os enquadramentos é a intenção. Sem intenção, aplica-se o art. 237. Com intenção, o art. 230, I.",
+   "comentarios": [
+    "Os artigos são esses, mas a ordem está trocada. O ato intencional é que vai para o art. 230, I.",
+    "A resolução separa os casos pela intenção. O dano sem intenção fica no art. 237.",
+    "O inciso II do art. 48 leva o dano sem intenção ao art. 237, e o inciso I leva o ato intencional ao art. 230, I.",
+    "O art. 237 é só para o caso sem intenção. A supressão de propósito vai para o art. 230, I.",
+    "O segundo está certo, mas o dano sem intenção vai para o art. 237. O art. 169 trata de dirigir sem atenção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Atenção à ordem: a pergunta começa pelo caso em que não houve intenção.",
+   "macete": "De propósito, 230, I. Sem querer, 237."
+  }
+ ]
+}

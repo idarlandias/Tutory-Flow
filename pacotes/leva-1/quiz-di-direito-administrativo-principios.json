@@ -1,0 +1,405 @@
+{
+ "chave": "quiz-di-direito-administrativo-principios",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Direito administrativo: conceito, fontes e princípios",
+ "assunto": "Direito Administrativo: conceito, fontes e principios",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Lei 9.784/1999, art. 2º, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Fontes e base do direito administrativo",
+   "pontos": [
+    {
+     "texto": "A lei é a principal fonte. Doutrina é a opinião dos juristas, jurisprudência é a repetição de decisões dos tribunais, e costume é a prática constante.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "Legalidade tem dois lados. O particular faz o que a lei não proíbe. A administração faz só o que a lei prevê.",
+     "base": "CF, arts. 5º, II, e 37"
+    }
+   ]
+  },
+  {
+   "titulo": "Princípios na Constituição e na lei",
+   "pontos": [
+    {
+     "texto": "O caput do art. 37 traz cinco: legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+     "base": "CF, art. 37, caput"
+    },
+    {
+     "texto": "A Lei 9.784/1999 cita finalidade, motivação, razoabilidade, proporcionalidade, ampla defesa, contraditório, segurança jurídica e interesse público. Ela repete legalidade, moralidade e eficiência.",
+     "base": "Lei 9.784/1999, art. 2º"
+    },
+    {
+     "texto": "Proporcionalidade: a restrição não pode ser maior do que a estritamente necessária ao interesse público.",
+     "base": "Lei 9.784/1999, art. 2º, parágrafo único, VI"
+    },
+    {
+     "texto": "Segurança jurídica: a nova interpretação da norma não se aplica ao passado.",
+     "base": "Lei 9.784/1999, art. 2º, parágrafo único, XIII"
+    }
+   ]
+  },
+  {
+   "titulo": "Supremacia, autotutela e continuidade",
+   "pontos": [
+    {
+     "texto": "Supremacia: o interesse da coletividade prevalece sobre o particular, sempre nos limites da lei.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "Autotutela: a administração anula o ato ilegal e revoga o inconveniente por conta própria. O Judiciário ainda pode apreciar.",
+     "base": "STF, Súmula 473"
+    },
+    {
+     "texto": "Continuidade: a atividade administrativa não deve parar.",
+     "base": "Doutrina"
+    },
+    {
+     "texto": "Indisponibilidade: ninguém pode renunciar à competência, salvo autorização em lei.",
+     "base": "Lei 9.784/1999, art. 2º, parágrafo único, II"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é a principal fonte do direito administrativo?",
+   "verso": "A lei, em sentido amplo, a começar pela Constituição.",
+   "base": "Doutrina"
+  },
+  {
+   "id": "c02",
+   "frente": "Que princípios do LIMPE não aparecem no caput do art. 2º da Lei 9.784/1999?",
+   "verso": "Impessoalidade e publicidade. Eles surgem nos critérios do parágrafo único.",
+   "base": "Lei 9.784/1999, art. 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "O que a proporcionalidade proíbe?",
+   "verso": "Obrigações, restrições e sanções maiores do que as estritamente necessárias ao interesse público.",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, VI"
+  },
+  {
+   "id": "c04",
+   "frente": "A administração precisa de ordem judicial para anular o próprio ato ilegal?",
+   "verso": "Não. É a autotutela. A apreciação judicial continua possível.",
+   "base": "STF, Súmula 473"
+  },
+  {
+   "id": "c05",
+   "frente": "Uma nova interpretação pode ser aplicada ao passado?",
+   "verso": "Não. A lei veda a aplicação retroativa de nova interpretação.",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, XIII"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem administra pode renunciar à competência?",
+   "verso": "Não, nem em parte, salvo autorização em lei.",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, II"
+  },
+  {
+   "id": "c07",
+   "frente": "De onde vêm as hipóteses de sigilo que limitam a publicidade?",
+   "verso": "Da Constituição.",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, V"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Ao terminar a reforma de uma repartição federal, o diretor mandou incluir seu nome e sua foto em todos os ofícios enviados aos cidadãos, para ficar conhecido na cidade. Pelos critérios da Lei 9.784/1999, a conduta é:",
+   "alternativas": [
+    "permitida, pois a publicidade dos atos é princípio da administração.",
+    "vedada, pois a lei proíbe a promoção pessoal de agentes ou autoridades.",
+    "permitida, desde que o conteúdo do ofício seja verdadeiro.",
+    "vedada apenas em período eleitoral."
+   ],
+   "correta": "B",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, III",
+   "trecho": "vedada a promoção pessoal de agentes ou autoridades",
+   "explicacao": "A regra traduz a impessoalidade: o ato é da administração, e não de quem ocupa o cargo. A banca costuma apresentar a propaganda pessoal como se fosse publicidade.",
+   "comentarios": [
+    "Publicidade é divulgar o ato oficial. A lei proíbe usar o atendimento do interesse público para promover a autoridade.",
+    "O art. 2º manda agir com objetividade no interesse público e veda a promoção pessoal de quem administra.",
+    "A verdade do texto não muda o problema. O nome e a foto servem para promover o diretor.",
+    "A vedação da lei é permanente. Ela não menciona calendário eleitoral."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Pergunte a quem a medida serve: ao cidadão ou a quem a determinou?",
+   "macete": "Publicidade mostra o ato. Promoção pessoal mostra a pessoa."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um candidato comparou o caput do art. 37 da Constituição com o caput do art. 2º da Lei 9.784/1999. Ele procurava princípios escritos na lei que não aparecem no caput do artigo constitucional. Assinale a alternativa que traz só princípios desse tipo.",
+   "alternativas": [
+    "Razoabilidade, moralidade e contraditório.",
+    "Proporcionalidade, eficiência e ampla defesa.",
+    "Legalidade, motivação e interesse público.",
+    "Finalidade, motivação e segurança jurídica."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, art. 2º, caput, e CF, art. 37, caput",
+   "trecho": "legalidade, finalidade, motivação, razoabilidade, proporcionalidade, moralidade, ampla defesa",
+   "explicacao": "O caput do art. 37 tem cinco princípios: legalidade, impessoalidade, moralidade, publicidade e eficiência. A lei repete três deles e soma outros, como finalidade, motivação e segurança jurídica.",
+   "comentarios": [
+    "Moralidade está no caput do art. 37. Os outros dois só aparecem na lei, na comparação pedida.",
+    "Eficiência também está no caput do art. 37, incluída pela EC 19/1998.",
+    "Legalidade abre a lista do caput do art. 37. Por isso o conjunto não serve.",
+    "Os três estão no caput do art. 2º da lei e nenhum está entre os cinco do caput do art. 37."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "dica": "Monte primeiro a palavra LIMPE e risque o que pertence a ela.",
+   "macete": "Do LIMPE, a lei repete L, M e E. Impessoalidade e publicidade ficam nos critérios."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em uma vistoria, um fiscal federal encontrou uma única caixa de produto vencido. Bastava recolhê-la para proteger os clientes, mas ele fechou o mercado por noventa dias. À luz da Lei 9.784/1999, a medida é:",
+   "alternativas": [
+    "vedada, pois é superior ao estritamente necessário ao interesse público.",
+    "válida, pois o interesse público prevalece sobre qualquer direito do particular.",
+    "válida, desde que o fiscal justifique a decisão por escrito.",
+    "vedada, pois toda restrição a comércio depende de ordem judicial."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, VI",
+   "trecho": "em medida superior àquelas estritamente necessárias ao atendimento do interesse público",
+   "explicacao": "É a proporcionalidade escrita em forma de regra. O meio usado tem de combinar com o fim, e a restrição para no ponto em que o interesse público já está atendido.",
+   "comentarios": [
+    "A lei exige adequação entre meios e fins e proíbe restrição maior do que a necessária.",
+    "A supremacia do interesse público tem limite. A própria lei proíbe o exagero na restrição.",
+    "A motivação é exigida, mas não torna aceitável uma restrição maior do que a necessária.",
+    "A administração pode restringir atividade sem ordem judicial prévia. O defeito está no tamanho da medida."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Compare o tamanho do problema encontrado com o tamanho da resposta dada.",
+   "macete": "Proporcionalidade: nem um passo além do necessário."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Uma prefeita quer corrigir atos antigos da administração e pediu orientação à procuradoria. O parecer citou a Súmula 473 do STF, que trata da autotutela. Sobre o que a súmula diz, assinale a alternativa INCORRETA.",
+   "alternativas": [
+    "A administração pode anular os próprios atos quando eles têm vício que os torna ilegais.",
+    "A revogação por conveniência ou oportunidade deve respeitar os direitos adquiridos.",
+    "A revisão feita pela própria administração afasta a apreciação do Judiciário.",
+    "Dos atos anulados por ilegalidade não se originam direitos."
+   ],
+   "correta": "C",
+   "base": "STF, Súmula 473",
+   "trecho": "ressalvada, em todos os casos, a apreciação judicial",
+   "explicacao": "Autotutela é o poder de a administração rever os próprios atos sem precisar ir ao juiz. Isso não fecha a porta da Justiça: a súmula termina ressalvando a apreciação judicial em todos os casos.",
+   "comentarios": [
+    "A súmula diz isso mesmo. A frase está de acordo com o texto dela.",
+    "A frase reproduz a ressalva da súmula para a revogação. Está de acordo com o texto.",
+    "A súmula ressalva, em todos os casos, a apreciação judicial. A frase inverte essa parte.",
+    "É a razão que a súmula dá para a anulação: do ato ilegal não se originam direitos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre as três partes da súmula: quando anular, quando revogar e o que ela ressalva.",
+   "macete": "Autotutela: a administração revê, e o juiz continua podendo apreciar."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um órgão federal sempre entendeu que certo documento dispensava autenticação. Neste ano, passou a interpretar a mesma norma de outro modo e quis aplicar o novo entendimento a processos já decididos. Pela Lei 9.784/1999, essa aplicação é:",
+   "alternativas": [
+    "permitida, se a nova interpretação for mais favorável ao interesse público.",
+    "permitida, se o órgão motivar a mudança por escrito.",
+    "vedada, pois a nova interpretação não se aplica de modo retroativo.",
+    "vedada, pois o órgão não pode mudar de interpretação."
+   ],
+   "correta": "C",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, XIII",
+   "trecho": "vedada aplicação retroativa de nova interpretação",
+   "explicacao": "A administração pode evoluir no entendimento, mas o cidadão não pode ser surpreendido no que já foi decidido. A troca comum é dizer que toda mudança é proibida ou que a motivação resolve.",
+   "comentarios": [
+    "A lei manda buscar o fim público, mas veda levar a nova interpretação ao passado. Essa vantagem não abre exceção.",
+    "Motivar ajuda a explicar a mudança, mas não autoriza levá-la para trás no tempo.",
+    "O art. 2º fecha a porta à retroatividade da nova interpretação. É proteção da segurança jurídica.",
+    "Mudar o entendimento é possível daqui para a frente. A vedação recai só sobre o efeito retroativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "verbo"
+   ],
+   "dica": "Separe duas coisas: mudar de ideia e fazer a mudança valer para trás.",
+   "macete": "Interpretação nova vale daqui para a frente."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Para reduzir a fila, um servidor municipal começou a exigir do público um cadastro pago. Questionado, respondeu que nenhuma lei proibia a cobrança. Pelo princípio da legalidade aplicado à administração, o servidor:",
+   "alternativas": [
+    "agiu bem, pois a administração pode fazer o que a lei não proíbe.",
+    "agiu bem, pois buscou melhorar a eficiência do atendimento.",
+    "agiu mal, pois faltou autorização verbal de seu superior.",
+    "agiu mal, pois a administração só pode fazer o que a lei prevê."
+   ],
+   "correta": "D",
+   "base": "CF, arts. 5º, II, e 37, caput; doutrina",
+   "explicacao": "A legalidade tem dois lados. O particular pode fazer tudo o que a lei não proíbe. A administração só pode fazer o que a lei autoriza. A pegadinha é aplicar ao servidor a liberdade do particular.",
+   "comentarios": [
+    "Essa é a liberdade do particular. Para a administração, o silêncio da lei não autoriza nada.",
+    "A eficiência não dispensa a lei. O bom resultado não cria poder de cobrar.",
+    "A ordem do chefe não substitui a lei. A cobrança continuaria sem base legal.",
+    "Quem administra precisa de previsão legal para agir. A falta de proibição não basta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A mesma palavra tem sentidos diferentes para o cidadão e para quem administra.",
+   "macete": "Particular: pode o que não é proibido. Administração: pode o que é autorizado."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Lívia pediu acesso a uma decisão administrativa federal. O setor respondeu que divulga apenas o que a chefia considera conveniente. Pela Lei 9.784/1999, a regra é a divulgação oficial dos atos administrativos, ressalvadas as hipóteses de sigilo:",
+   "alternativas": [
+    "previstas na Constituição.",
+    "definidas pela chefia do órgão.",
+    "pedidas pelo servidor responsável.",
+    "ligadas à conveniência da repartição."
+   ],
+   "correta": "A",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, V",
+   "trecho": "ressalvadas as hipóteses de sigilo previstas na Constituição",
+   "explicacao": "Publicidade é a regra, e sigilo é a exceção. A banca troca a origem da exceção, passando da Constituição para a vontade de um chefe ou de um servidor.",
+   "comentarios": [
+    "A ressalva do inciso V é essa. O sigilo é exceção e tem de vir da Constituição.",
+    "A chefia não cria sigilo por vontade própria. A lei remete às hipóteses da Constituição.",
+    "O interesse do servidor em não divulgar não é causa de sigilo na lei.",
+    "Conveniência não afasta a publicidade. A exceção depende de hipótese constitucional."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "A publicidade é a regra. Pense em onde a lei manda buscar as exceções.",
+   "macete": "Divulgar é regra. Sigilo, só nas hipóteses da Constituição."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Ao escrever um parecer, uma procuradora usou uma lei municipal, a opinião de juristas publicada em livros, decisões reiteradas de tribunais e uma prática antiga e constante da repartição. Como fontes do direito administrativo, esses materiais são, na ordem:",
+   "alternativas": [
+    "lei, jurisprudência, doutrina e costume.",
+    "lei, doutrina, jurisprudência e costume.",
+    "costume, doutrina, jurisprudência e lei.",
+    "lei, doutrina, costume e jurisprudência."
+   ],
+   "correta": "B",
+   "base": "Doutrina: fontes do direito administrativo",
+   "explicacao": "A lei é a principal fonte. A doutrina é a opinião dos estudiosos, a jurisprudência é a repetição de decisões judiciais no mesmo sentido, e o costume é a prática constante.",
+   "comentarios": [
+    "A opinião de juristas é doutrina, e as decisões reiteradas dos tribunais são jurisprudência. Os dois nomes foram trocados.",
+    "Livros de juristas são doutrina, decisões reiteradas são jurisprudência, e a prática constante é costume.",
+    "A norma votada é a lei, fonte principal. A prática antiga da repartição é que forma o costume.",
+    "As decisões reiteradas de tribunais são jurisprudência. O costume é a prática constante da repartição."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Ligue cada material a quem o produz: legislador, estudioso, tribunal e prática diária.",
+   "macete": "Doutrina vem de quem estuda. Jurisprudência vem de quem julga."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em um curso para novos agentes, a instrutora escreveu três frases sobre princípios:\nI. Pela supremacia, o interesse da coletividade prevalece quando se choca com o interesse particular, dentro dos limites da lei.\nII. Pela continuidade, a atividade administrativa não deve ser interrompida.\nIII. Pela autotutela, a administração só revê os próprios atos com autorização judicial.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "C",
+   "base": "Doutrina: supremacia, continuidade e autotutela",
+   "trecho": "a Administração Pública tem o poder de rever os seus próprios atos",
+   "explicacao": "Supremacia e continuidade foram definidas corretamente. Na autotutela, a administração age por conta própria: anula o ato ilegal e revoga o inconveniente. A palavra só, junto com autorização judicial, inverteu o princípio.",
+   "comentarios": [
+    "A frase II também traduz o princípio: a atividade administrativa deve ser prestada sem interrupção.",
+    "A frase III está errada, porque a autotutela dispensa autorização judicial. E a I está certa.",
+    "As duas definições batem com a doutrina. A III erra ao exigir ordem do juiz para a administração se corrigir.",
+    "A frase III estraga o conjunto: rever os próprios atos sem depender do Judiciário é a essência da autotutela."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "Julgue cada frase separadamente e veja se ela combina com o nome do princípio.",
+   "macete": "Autotutela: auto quer dizer por si mesma."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Para diminuir o trabalho do setor, o chefe de um órgão federal declarou que não exerceria mais uma competência de fiscalização dada pela lei. Conforme a Lei 9.784/1999, a renúncia a poderes ou competências é:",
+   "alternativas": [
+    "permitida, se for apenas parcial.",
+    "permitida, se houver motivo de interesse do serviço.",
+    "vedada, sem admitir exceção.",
+    "vedada, salvo autorização em lei."
+   ],
+   "correta": "D",
+   "base": "Lei 9.784/1999, art. 2º, parágrafo único, II",
+   "trecho": "vedada a renúncia total ou parcial de poderes ou competências, salvo autorização em lei",
+   "explicacao": "O poder dado pela lei é também um dever. Quem administra não é dono do interesse público e, por isso, não pode abrir mão da competência. É a ideia de indisponibilidade do interesse público.",
+   "comentarios": [
+    "A lei proíbe a renúncia total e também a parcial. Reduzir o tamanho não resolve.",
+    "O interesse do setor não basta. A exceção tem de vir de autorização em lei.",
+    "A vedação é a regra, mas o inciso II abre uma exceção: a autorização em lei.",
+    "O inciso II proíbe a renúncia total ou parcial e ressalva somente a autorização legal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    "palavra",
+    null
+   ],
+   "dica": "A competência pertence ao chefe ou foi confiada a ele pela lei?",
+   "macete": "Competência não é do chefe: só a lei autoriza abrir mão."
+  }
+ ]
+}

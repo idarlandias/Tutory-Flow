@@ -1,0 +1,418 @@
+{
+ "chave": "quiz-pt-vozes-verbais",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Vozes verbais",
+ "assunto": "Vozes verbais: ativa e passiva",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Vozes verbais",
+  "url": "https://www.todamateria.com.br/vozes-verbais/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "As vozes",
+   "pontos": [
+    {
+     "texto": "Na ativa, o sujeito pratica a ação. Na passiva, recebe. Na reflexiva, pratica e recebe. Se dois praticam um sobre o outro, a reflexiva é recíproca.",
+     "base": "Vozes do verbo"
+    },
+    {
+     "texto": "Passiva analítica: ser mais particípio, com ou sem quem fez a ação. Passiva sintética: verbo mais \"se\", sem mostrar quem fez.",
+     "base": "Passiva analítica e sintética"
+    }
+   ]
+  },
+  {
+   "titulo": "Como trocar a voz",
+   "pontos": [
+    {
+     "texto": "O objeto direto da ativa vira sujeito da passiva. O sujeito da ativa vira agente da passiva, em geral com \"por\".",
+     "base": "Transformação de voz"
+    },
+    {
+     "texto": "O número de verbos cresce em um: \"está pintando\" vira \"está sendo pintada\"; \"tinha fechado\" vira \"tinha sido fechado\".",
+     "base": "Locuções na passiva"
+    },
+    {
+     "texto": "O tempo não muda: \"seriam canceladas\" volta para \"cancelaria\"; \"foram recolhidos\" volta para \"recolheram-se\".",
+     "base": "Tempo do auxiliar"
+    },
+    {
+     "texto": "Em regra, verbo que pede preposição (precisar de, gostar de, confiar em) não passa para a voz passiva.",
+     "base": "Verbos sem voz passiva"
+    }
+   ]
+  },
+  {
+   "titulo": "Os dois papéis do se",
+   "pontos": [
+    {
+     "texto": "Pronome apassivador: verbo sem preposição, com sujeito que recebe a ação. O verbo concorda: recolheram-se os animais.",
+     "base": "Partícula apassivadora"
+    },
+    {
+     "texto": "Índice de indeterminação: verbo com preposição, sem objeto ou de ligação. O verbo fica no singular: confia-se nos agentes.",
+     "base": "Índice de indeterminação do sujeito"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que o objeto direto da ativa vira na passiva?",
+   "verso": "Vira o sujeito da passiva: \"examinou o carro\" passa a \"o carro foi examinado\".",
+   "base": "Transformação de voz"
+  },
+  {
+   "id": "c02",
+   "frente": "\"Está pintando a faixa\" vira o quê na passiva?",
+   "verso": "A faixa está sendo pintada. O auxiliar fica no mesmo tempo e entra \"sendo\".",
+   "base": "Locução na passiva"
+  },
+  {
+   "id": "c03",
+   "frente": "Em \"Confia-se nos agentes\", o \"se\" é o quê?",
+   "verso": "Índice de indeterminação do sujeito, porque confiar pede a preposição em.",
+   "base": "Índice de indeterminação"
+  },
+  {
+   "id": "c04",
+   "frente": "Em \"Publicou-se o edital\", o \"se\" é o quê?",
+   "verso": "Pronome apassivador. O edital foi publicado.",
+   "base": "Partícula apassivadora"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é voz reflexiva recíproca?",
+   "verso": "Dois ou mais praticam a ação um sobre o outro: os colegas abraçaram-se.",
+   "base": "Voz reflexiva"
+  },
+  {
+   "id": "c06",
+   "frente": "Por que \"precisar de\" não vai para a passiva?",
+   "verso": "Porque pede preposição. Só o verbo com objeto direto passa para a voz passiva, em regra.",
+   "base": "Verbos sem voz passiva"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Passando para a voz passiva a frase \"A equipe está pintando a faixa\", obtém-se:",
+   "alternativas": [
+    "A faixa foi pintada pela equipe.",
+    "A faixa está sendo pintada pela equipe.",
+    "A faixa é pintada pela equipe.",
+    "A faixa estava sendo pintada pela equipe.",
+    "A faixa será pintada pela equipe."
+   ],
+   "correta": "B",
+   "base": "Voz passiva com locução de gerúndio",
+   "explicacao": "O tempo do auxiliar não muda na troca de voz. Como a ativa tem \"está pintando\", a passiva tem \"está sendo pintada\". A banca altera só o tempo para confundir.",
+   "comentarios": [
+    "\"Foi pintada\" indica ação concluída. A frase original mostra uma ação em andamento no presente.",
+    "O auxiliar \"está\" fica no presente, entra \"sendo\" e o verbo pintar vai para o particípio.",
+    "\"É pintada\" corresponde a \"a equipe pinta\". Falta marcar a ação em andamento, com \"sendo\".",
+    "\"Estava\" leva a ação para o passado. O auxiliar da frase original está no presente.",
+    "\"Será pintada\" leva a ação para o futuro e corresponde a \"a equipe pintará\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja em que tempo está o auxiliar da frase original. Esse tempo não pode mudar.",
+   "macete": "Na passiva entra mais um verbo: está pintando vira está sendo pintada."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Passando para a voz ativa a frase \"As multas seriam canceladas pelo órgão\", obtém-se:",
+   "alternativas": [
+    "O órgão cancelará as multas.",
+    "O órgão cancelava as multas.",
+    "O órgão cancelou as multas.",
+    "O órgão cancelasse as multas.",
+    "O órgão cancelaria as multas."
+   ],
+   "correta": "E",
+   "base": "Da passiva para a ativa: o tempo do verbo ser",
+   "explicacao": "Na volta para a ativa, o verbo principal recebe o tempo que estava no verbo ser. Seriam é futuro do pretérito, portanto cancelaria. O agente da passiva volta a ser sujeito.",
+   "comentarios": [
+    "\"Cancelará\" corresponde a \"serão canceladas\". O auxiliar da frase dada é \"seriam\".",
+    "\"Cancelava\" corresponde a \"eram canceladas\", no imperfeito. O auxiliar da frase dada é \"seriam\".",
+    "\"Cancelou\" corresponde a \"foram canceladas\", no perfeito. O auxiliar da frase dada é \"seriam\".",
+    "\"Cancelasse\" é do subjuntivo e corresponde a \"fossem canceladas\". \"Seriam\" é do indicativo.",
+    "\"Seriam\" está no futuro do pretérito, e o verbo da ativa assume o mesmo tempo: cancelaria."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra o tempo do verbo \"ser\" na frase dada e passe esse mesmo tempo para \"cancelar\".",
+   "macete": "Da passiva para a ativa, o verbo principal herda o tempo do verbo ser."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase que está na voz passiva sintética.",
+   "alternativas": [
+    "O edital foi publicado ontem.",
+    "Precisa-se de motoristas.",
+    "Publicou-se o edital ontem.",
+    "O ciclista machucou-se na queda.",
+    "Os colegas cumprimentaram-se."
+   ],
+   "correta": "C",
+   "base": "Voz passiva sintética",
+   "trecho": "Aspirou-se a casa toda.",
+   "explicacao": "Teste a troca por ser mais particípio: publicou-se o edital equivale a o edital foi publicado. Se a troca não dá certo ou muda o sentido, o \"se\" tem outro papel.",
+   "comentarios": [
+    "A frase é passiva, mas com ser mais particípio. Essa é a passiva analítica, e não a sintética.",
+    "Precisar pede a preposição de. O \"se\" só deixa o sujeito indeterminado, sem formar voz passiva.",
+    "O edital recebe a ação: foi publicado. O verbo publicar não pede preposição, e \"se\" marca a passiva.",
+    "O ciclista pratica e recebe a ação. \"Se\" é pronome reflexivo, e não marca de passiva.",
+    "Um cumprimentou o outro. \"Se\" indica ação recíproca, e não que alguém de fora os cumprimentou."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Teste cada frase com \"se\": dá para trocar por \"foi\" mais particípio sem mudar o sentido?",
+   "macete": "Analítica: ser mais particípio. Sintética: verbo mais se."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Assinale a frase em que a voz reflexiva indica ação recíproca.",
+   "alternativas": [
+    "Os dois agentes abraçaram-se depois da operação.",
+    "A motorista olhou-se no espelho.",
+    "Entregaram-se as chaves ao porteiro.",
+    "Trata-se de uma falha no sistema.",
+    "O vigia protegeu-se da chuva."
+   ],
+   "correta": "A",
+   "base": "Voz reflexiva recíproca",
+   "trecho": "Sofia e Lucas amam-se.",
+   "explicacao": "Teste com \"um ao outro\": abraçaram-se um ao outro. Se couber, a ação é recíproca. Com \"a si mesmo\", a voz é só reflexiva.",
+   "comentarios": [
+    "Um agente abraçou o outro. Cada um pratica e recebe a ação, o que é a marca da reciprocidade.",
+    "Só há uma pessoa: ela olha e é olhada por si mesma. A voz é reflexiva, sem reciprocidade.",
+    "As chaves foram entregues. O \"se\" marca a voz passiva, e chaves não praticam ação.",
+    "Tratar pede a preposição de. O \"se\" indetermina o sujeito, sem ação trocada entre pessoas.",
+    "O vigia protegeu a si mesmo. A voz é reflexiva, mas não há outra pessoa que devolva a ação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Teste \"um ao outro\" em cada frase e veja onde a expressão cabe.",
+   "macete": "Cabe \"um ao outro\"? É recíproca. Cabe \"a si mesmo\"? É só reflexiva."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Assinale a frase em que \"se\" é índice de indeterminação do sujeito.",
+   "alternativas": [
+    "Alugam-se vagas cobertas.",
+    "Consertou-se a grade do canteiro.",
+    "O guarda feriu-se no treinamento.",
+    "Confia-se nos agentes de trânsito.",
+    "Arquivaram-se os documentos."
+   ],
+   "correta": "D",
+   "base": "Índice de indeterminação do sujeito",
+   "trecho": "Confia-se nas pessoas.",
+   "explicacao": "Verbo com preposição mais \"se\" não tem sujeito definido e fica no singular. Verbo sem preposição, com um ser que recebe a ação, está na voz passiva.",
+   "comentarios": [
+    "Vagas são alugadas: há voz passiva. O verbo no plural mostra que vagas é o sujeito.",
+    "A grade foi consertada. Consertar não pede preposição, portanto o \"se\" é pronome apassivador.",
+    "O sujeito está claro, o guarda, que feriu a si mesmo. O \"se\" é pronome reflexivo.",
+    "Confiar pede a preposição em. O \"se\" esconde quem confia, e o verbo fica no singular.",
+    "Os documentos foram arquivados. O \"se\" é pronome apassivador, e o verbo concorda com documentos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja qual verbo pede preposição. Isso muda o papel do \"se\" na frase.",
+   "macete": "Verbo com preposição mais se: sujeito indeterminado e verbo no singular."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em \"A rua foi interditada pela prefeitura na sexta-feira\", o termo \"pela prefeitura\" é:",
+   "alternativas": [
+    "sujeito.",
+    "agente da passiva.",
+    "objeto direto.",
+    "objeto indireto.",
+    "adjunto adverbial de tempo."
+   ],
+   "correta": "B",
+   "base": "Agente da passiva",
+   "trecho": "A casa toda foi aspirada por nós.",
+   "explicacao": "Na passiva, o sujeito recebe a ação e quem a pratica aparece com \"por\" (pelo, pela). Passe para a ativa e confira: a prefeitura interditou a rua.",
+   "comentarios": [
+    "O sujeito é \"a rua\", que recebe a ação e faz o verbo concordar: foi interditada.",
+    "A prefeitura é quem praticou a ação de interditar em uma frase na voz passiva, e o termo vem com \"por\".",
+    "Objeto direto recebe a ação na voz ativa e vem, em regra, sem preposição. A prefeitura pratica a ação.",
+    "Objeto indireto completa verbo que pede preposição. Interditar não pede, e o termo diz quem agiu.",
+    "Quem indica tempo é \"na sexta-feira\". \"Pela prefeitura\" diz quem interditou a rua."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Passe a frase para a voz ativa e veja o que a prefeitura faz nela.",
+   "macete": "Na passiva, quem faz a ação vem com por, pelo ou pela."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase que pode ser passada para a voz passiva.",
+   "alternativas": [
+    "O guarda gosta de café.",
+    "Os alunos precisam de apoio.",
+    "A turma chegou cedo.",
+    "O condutor parecia calmo.",
+    "O perito examinou o veículo."
+   ],
+   "correta": "E",
+   "base": "Verbos que admitem voz passiva",
+   "explicacao": "A passiva precisa de objeto direto, porque é ele que vira sujeito. Verbo com preposição, sem complemento ou de ligação fica fora da troca de voz.",
+   "comentarios": [
+    "Gostar pede a preposição de. O complemento preposicionado não pode virar sujeito da passiva.",
+    "Precisar, nesse uso, pede a preposição de. A frase \"apoio é precisado\" não existe na norma-padrão.",
+    "Chegar não tem objeto. Sem um termo que receba a ação, não há sujeito para a passiva.",
+    "Parecer é verbo de ligação: une o sujeito a uma característica e não expressa ação sobre alguém.",
+    "Examinar tem objeto direto, \"o veículo\", que vira sujeito: o veículo foi examinado pelo perito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Procure o verbo que tem complemento sem preposição. É esse complemento que mudaria de função.",
+   "macete": "Em regra, sem objeto direto não há voz passiva."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Segundo a norma-padrão, a frase \"Foram recolhidos os animais soltos\", na voz passiva sintética, é:",
+   "alternativas": [
+    "Recolheu-se os animais soltos.",
+    "Recolhem-se os animais soltos.",
+    "Recolheram-se os animais soltos.",
+    "Recolher-se-ão os animais soltos.",
+    "Recolheram os animais soltos."
+   ],
+   "correta": "C",
+   "base": "Da passiva analítica para a sintética",
+   "trecho": "verbo apassivado pelo pronome “se” deve concordar com o sujeito",
+   "explicacao": "A troca tem de manter o tempo e a concordância. Foram recolhidos é perfeito, no plural, portanto recolheram-se. A banca mexe em um desses pontos de cada vez.",
+   "comentarios": [
+    "O sujeito é plural, \"os animais soltos\". O verbo da passiva com \"se\" precisa concordar com ele.",
+    "\"Recolhem-se\" está no presente e equivale a \"são recolhidos\". A frase dada está no passado.",
+    "O verbo fica no perfeito, como \"foram\", e no plural, porque o sujeito é \"os animais soltos\".",
+    "\"Recolher-se-ão\" está no futuro e equivale a \"serão recolhidos\". A frase dada está no passado.",
+    "Sem o \"se\", a frase passa para a voz ativa, com quem recolheu deixado sem indicação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "São duas conferências: manter o tempo do verbo \"ser\" da frase dada e concordar com o sujeito.",
+   "macete": "Na passiva com se, o verbo concorda: recolheu-se o animal, recolheram-se os animais."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Passando para a voz passiva a frase \"O guarda tinha fechado o portão\", obtém-se:",
+   "alternativas": [
+    "O portão foi fechado pelo guarda.",
+    "O portão era fechado pelo guarda.",
+    "O portão teria sido fechado pelo guarda.",
+    "O portão tinha sido fechado pelo guarda.",
+    "O portão tem sido fechado pelo guarda."
+   ],
+   "correta": "D",
+   "base": "Voz passiva com tempo composto",
+   "explicacao": "No tempo composto, o auxiliar ter fica como está e o verbo ser entra no particípio: tinha fechado passa a tinha sido fechado. Quem troca \"tinha\" por outro tempo muda o sentido.",
+   "comentarios": [
+    "\"Foi fechado\" corresponde a \"o guarda fechou\". Perde-se a ideia de passado anterior a outro.",
+    "\"Era fechado\" corresponde a \"o guarda fechava\", um costume, e não o fato já concluído.",
+    "\"Teria\" está no futuro do pretérito. O auxiliar da frase dada é \"tinha\", no imperfeito.",
+    "O auxiliar \"tinha\" fica no mesmo tempo, entra \"sido\" e o verbo fechar continua no particípio.",
+    "\"Tem\" está no presente e indica repetição até agora. O auxiliar da frase dada é \"tinha\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O auxiliar \"ter\" conserva o tempo em que está. Veja qual forma do verbo \"ser\" entra depois dele.",
+   "macete": "No tempo composto entra \"sido\": tinha fechado vira tinha sido fechado."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Analise as frases e a classificação de cada uma.\nI. \"O agente vistoriou o carro\": voz ativa.\nII. \"O carro foi vistoriado pelo agente\": voz passiva sintética.\nIII. \"O agente protegeu-se do sol\": voz reflexiva.\nEstá correta a classificação em:",
+   "alternativas": [
+    "I e III, apenas.",
+    "I, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "A",
+   "base": "Classificação das vozes verbais",
+   "explicacao": "A troca está no nome da passiva. Analítica usa ser mais particípio: foi vistoriado. Sintética usa o verbo com \"se\": vistoriou-se o carro.",
+   "comentarios": [
+    "Em I, o sujeito pratica a ação. Em III, pratica e recebe. A frase II é passiva analítica, com ser e particípio.",
+    "A classificação de III também está certa: o agente protegeu a si mesmo, o que é voz reflexiva.",
+    "II é passiva analítica, porque usa ser mais particípio. A sintética seria \"vistoriou-se o carro\".",
+    "II traz \"foi vistoriado\", que é passiva analítica. Além disso, a classificação de III está certa.",
+    "II não é sintética. A sintética usa o verbo com \"se\" e não mostra quem praticou a ação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Confira o nome dado a cada passiva: uma usa o verbo \"ser\" e a outra usa o pronome \"se\".",
+   "macete": "Sintética tem se. Analítica tem ser mais particípio."
+  }
+ ]
+}

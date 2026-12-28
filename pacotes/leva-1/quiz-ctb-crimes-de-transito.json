@@ -1,0 +1,505 @@
+{
+ "chave": "quiz-ctb-crimes-de-transito",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Crimes de trânsito (CTB, arts. 291 a 312-B)",
+ "assunto": "Crimes de transito (art. 291-312)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "Lei 9.503/1997 (CTB), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Penas que fogem do padrão",
+   "pontos": [
+    {
+     "texto": "Morte sob álcool ou droga: reclusão de 5 a 8 anos. Morte em corrida não autorizada: reclusão de 5 a 10 anos.",
+     "base": "CTB, arts. 302, § 3º, e 308, § 2º"
+    },
+    {
+     "texto": "Lesão grave sob álcool ou droga: reclusão de 2 a 5 anos. Lesão grave em corrida: reclusão de 3 a 6 anos.",
+     "base": "CTB, arts. 303, § 2º, e 308, § 1º"
+    },
+    {
+     "texto": "Dirigir sob álcool ou droga: detenção de 6 meses a 3 anos, multa e suspensão ou proibição. As sanções se somam.",
+     "base": "CTB, art. 306"
+    }
+   ]
+  },
+  {
+   "titulo": "O detalhe que completa o crime",
+   "pontos": [
+    {
+     "texto": "Fugir do local vale para a responsabilidade penal ou civil, com ou sem feridos.",
+     "base": "CTB, art. 305"
+    },
+    {
+     "texto": "Velocidade incompatível perto de escola ou hospital só é o crime do art. 311 se gerar perigo de dano.",
+     "base": "CTB, art. 311"
+    },
+    {
+     "texto": "Alterar o local do sinistro com vítima é crime mesmo antes de o inquérito começar.",
+     "base": "CTB, art. 312, parágrafo único"
+    },
+    {
+     "texto": "Não entregar a CNH em 48 horas, depois de condenado e intimado, tem a mesma pena de violar a suspensão.",
+     "base": "CTB, art. 307, parágrafo único"
+    }
+   ]
+  },
+  {
+   "titulo": "Depois da condenação",
+   "pontos": [
+    {
+     "texto": "A multa reparatória cobre prejuízo material, até o valor demonstrado, e é descontada da indenização civil.",
+     "base": "CTB, art. 297"
+    },
+    {
+     "texto": "Réu reincidente em crime do CTB: o juiz aplicará a suspensão. O verbo antigo era poderá.",
+     "base": "CTB, art. 296"
+    },
+    {
+     "texto": "A pena restritiva de direitos é a prestação de serviço ligada a resgate e atendimento de vítimas.",
+     "base": "CTB, art. 312-A"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é a pena da corrida não autorizada que resulta em morte?",
+   "verso": "Reclusão, de 5 a 10 anos, além das outras penas do artigo.",
+   "base": "CTB, art. 308, § 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Homicídio culposo na calçada aumenta a pena em quanto?",
+   "verso": "De um terço à metade.",
+   "base": "CTB, art. 302, § 1º, II"
+  },
+  {
+   "id": "c03",
+   "frente": "Fugir do local para não pagar o conserto é crime?",
+   "verso": "Sim. O art. 305 abrange a responsabilidade penal ou civil.",
+   "base": "CTB, art. 305"
+  },
+  {
+   "id": "c04",
+   "frente": "Em quanto tempo o condenado entrega a CNH depois de intimado?",
+   "verso": "Em 48 horas, à autoridade judiciária.",
+   "base": "CTB, art. 293, § 1º"
+  },
+  {
+   "id": "c05",
+   "frente": "Que prejuízo permite a multa reparatória?",
+   "verso": "O prejuízo material resultante do crime.",
+   "base": "CTB, art. 297"
+  },
+  {
+   "id": "c06",
+   "frente": "Réu reincidente em crime do CTB: o juiz pode ou deve suspender a habilitação?",
+   "verso": "Deve. O texto diz que o juiz aplicará a penalidade de suspensão.",
+   "base": "CTB, art. 296"
+  },
+  {
+   "id": "c07",
+   "frente": "Quais crimes do CTB exigem no texto a geração de perigo de dano?",
+   "verso": "Dirigir sem habilitação e velocidade incompatível perto de escola, hospital ou aglomeração.",
+   "base": "CTB, arts. 309 e 311"
+  },
+  {
+   "id": "c08",
+   "frente": "Dirigir com categoria diferente da do veículo faz o quê nos crimes de trânsito?",
+   "verso": "É circunstância que sempre agrava a penalidade.",
+   "base": "CTB, art. 298, IV"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a circunstância que, segundo o art. 298 do CTB, sempre agrava a penalidade dos crimes de trânsito.",
+   "alternativas": [
+    "Ter o condutor menos de dois anos de habilitação.",
+    "Cometer o crime à noite ou debaixo de chuva.",
+    "Dirigir veículo que pertence a outra pessoa.",
+    "Usar veículo com placas falsas ou adulteradas.",
+    "Cometer o crime em via de trânsito rápido."
+   ],
+   "correta": "D",
+   "base": "CTB, art. 298, II",
+   "trecho": "utilizando o veículo sem placas, com placas falsas ou adulteradas",
+   "explicacao": "O art. 298 traz sete agravantes. Entre elas: dano potencial para duas ou mais pessoas, veículo sem placas ou com placas falsas, falta de habilitação, categoria diferente e faixa destinada a pedestres.",
+   "comentarios": [
+    "O pouco tempo de habilitação não está no art. 298. A lista fala em não ter habilitação ou ter categoria diferente.",
+    "Horário e clima não aparecem nos incisos do art. 298 do CTB.",
+    "Usar veículo de terceiro não agrava a pena no art. 298. A lista trata de placas, segurança do veículo e habilitação.",
+    "Está no inciso II do art. 298, junto com o uso de veículo sem placas.",
+    "O tipo de via não está na lista. O local citado é a faixa de trânsito destinada a pedestres."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    null,
+    "lista"
+   ],
+   "dica": "As agravantes do art. 298 falam do veículo, da habilitação e do risco criado. Procure a opção que cria um desses problemas."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Otávio, habilitado e sóbrio, perde o controle do carro por imprudência, sobe na calçada e mata um pedestre. Ele para e presta socorro. A pena do homicídio culposo será:",
+   "alternativas": [
+    "aumentada de um terço à metade, pois o fato foi na calçada",
+    "aumentada de um sexto a um terço, pois o fato foi na calçada",
+    "a mesma do caput, pois só a faixa de pedestres gera aumento",
+    "a mesma do caput, pois ele socorreu a vítima e estava sóbrio",
+    "de reclusão, de cinco a oito anos, pois houve morte na calçada"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 302, § 1º, II",
+   "trecho": "II - praticá-lo em faixa de pedestres ou na calçada;",
+   "explicacao": "São quatro causas de aumento: falta de habilitação, faixa de pedestres ou calçada, omissão de socorro sem risco pessoal e exercício da profissão no transporte de passageiros. Basta uma delas para o aumento.",
+   "comentarios": [
+    "O art. 302, § 1º, II, aumenta a pena de um terço à metade quando o crime ocorre em faixa de pedestres ou na calçada.",
+    "O motivo está certo, mas o aumento é de um terço à metade. A fração foi trocada.",
+    "A lei cita a faixa de pedestres e também a calçada. As duas geram o aumento.",
+    "O socorro e a sobriedade afastam outros pontos, mas não o aumento pelo local do crime.",
+    "Essa pena é do homicídio culposo sob influência de álcool ou droga, no § 3º do art. 302."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "palavra",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Olhe onde o pedestre estava e lembre a lista de causas de aumento. O socorro prestado muda o lugar do fato?",
+   "macete": "Sem habilitação, faixa ou calçada, sem socorro, transporte de passageiros: mais um terço à metade."
+  },
+  {
+   "id": "q03",
+   "enunciado": "O condutor dirige com a capacidade psicomotora alterada pelo álcool e, por culpa, causa lesão corporal grave em outra pessoa. A pena privativa de liberdade prevista no art. 303, § 2º, do CTB é de:",
+   "alternativas": [
+    "detenção, de seis meses a dois anos",
+    "detenção, de dois a quatro anos",
+    "reclusão, de dois a cinco anos",
+    "reclusão, de cinco a oito anos",
+    "reclusão, de três a seis anos"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 303, § 2º",
+   "trecho": "A pena privativa de liberdade é de reclusão de dois a cinco anos",
+   "explicacao": "O § 2º do art. 303 exige duas coisas: capacidade alterada por álcool ou droga e lesão grave ou gravíssima. A banca usa as penas vizinhas: 5 a 8 na morte sob álcool e 3 a 6 na corrida com lesão grave.",
+   "comentarios": [
+    "Essa é a pena da lesão culposa simples, no caput do art. 303, sem o álcool e a gravidade.",
+    "Essa é a pena do homicídio culposo do caput do art. 302. Aqui houve lesão, e não morte.",
+    "É a pena do § 2º do art. 303, que junta álcool ou droga com lesão grave ou gravíssima.",
+    "Essa é a pena do homicídio culposo sob influência de álcool ou droga, no art. 302, § 3º.",
+    "Essa é a pena da corrida não autorizada com lesão grave, no art. 308, § 1º."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Pense nos dois fatores juntos: álcool e lesão grave. A pena é mais leve que a da morte sob álcool.",
+   "macete": "Sob álcool: lesão grave, 2 a 5 de reclusão. Morte, 5 a 8 de reclusão."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Após uma batida sem feridos, o condutor deixa o local para não ter de pagar o conserto do outro carro. O crime do art. 305 do CTB, nesse caso, está:",
+   "alternativas": [
+    "afastado, pois a lei exige que haja vítima ferida ou morta no sinistro",
+    "afastado, pois a lei abrange apenas a fuga da responsabilidade penal",
+    "configurado, com pena de reclusão, de dois a cinco anos, e multa",
+    "afastado, pois o crime só pode ocorrer nas rodovias e nas estradas",
+    "configurado, pois a lei abrange fugir da responsabilidade penal ou civil"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 305",
+   "trecho": "para fugir à responsabilidade penal ou civil que lhe possa ser atribuída",
+   "explicacao": "O que define o crime é a finalidade: afastar-se para fugir à responsabilidade penal ou civil. Por isso o caso sem feridos também entra. A banca apaga a palavra civil ou inventa a exigência de vítima.",
+   "comentarios": [
+    "O art. 305 não exige vítima. Quem exige sinistro com vítima é o art. 312, da alteração do local.",
+    "O texto diz penal ou civil. A lista foi cortada na alternativa.",
+    "O crime existe, mas a pena é de detenção, de seis meses a um ano, ou multa.",
+    "O art. 305 fala em local do sinistro, sem limitar o tipo de via.",
+    "Pagar o conserto é responsabilidade civil. O art. 305 cita as duas formas, penal ou civil."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    "conceito",
+    "palavra",
+    null
+   ],
+   "dica": "Pergunte de que tipo é a obrigação de pagar o conserto e se o art. 305 fala só da outra.",
+   "macete": "Fugir do local para escapar da responsabilidade penal ou civil: detenção de 6 meses a 1 ano, ou multa."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool é crime punido, no art. 306 do CTB, com detenção de:",
+   "alternativas": [
+    "seis meses a um ano, ou multa, sem suspensão do direito de dirigir",
+    "seis meses a três anos, multa e suspensão ou proibição de dirigir",
+    "seis meses a três anos, ou multa, sem suspensão do direito de dirigir",
+    "um a quatro anos, multa e suspensão ou proibição de dirigir",
+    "seis meses a três anos, multa e cassação definitiva da habilitação"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 306",
+   "trecho": "detenção, de seis meses a três anos, multa e suspensão ou proibição de se obter a permissão ou a habilitação para dirigir veículo automotor",
+   "explicacao": "O art. 306 usa e, somando as sanções. Nos arts. 304, 305 e 309 a 312, a multa é alternativa, com ou. O teto de três anos também é diferente do teto de um ano desses outros crimes.",
+   "comentarios": [
+    "Esse é o padrão de crimes como a fuga do local. No art. 306, a detenção vai a três anos e a multa se soma.",
+    "As três sanções se somam: detenção, multa e suspensão ou proibição de obter a permissão ou a habilitação.",
+    "O prazo está certo, mas a multa se soma à detenção, e há também suspensão ou proibição.",
+    "As sanções acessórias estão certas, mas a detenção é de seis meses a três anos.",
+    "O art. 306 fala em suspensão ou proibição. Cassação definitiva não existe nesse artigo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Repare no conectivo entre as sanções. Neste crime elas são alternativas ou andam juntas?",
+   "macete": "Art. 306: 6 meses a 3 anos, mais multa, mais suspensão ou proibição. Tudo somado."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Condenado com sentença definitiva à suspensão da habilitação, Elias foi intimado e não entregou a CNH à autoridade judiciária em 48 horas. Segundo o CTB, Elias:",
+   "alternativas": [
+    "incorre nas mesmas penas de quem viola a suspensão",
+    "comete apenas infração administrativa, sem pena criminal",
+    "comete crime somente se for flagrado dirigindo depois",
+    "fica livre de pena se entregar o documento em trinta dias",
+    "responde pelo crime de fuga do local do sinistro"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 307, parágrafo único, e art. 293, § 1º",
+   "trecho": "Nas mesmas penas incorre o condenado que deixa de entregar, no prazo estabelecido no § 1º do art. 293, a Permissão para Dirigir ou a Carteira de Habilitação",
+   "explicacao": "São duas condutas com a mesma pena: violar a suspensão ou proibição e não entregar o documento em 48 horas. A pena é detenção de seis meses a um ano e multa, com novo prazo igual de suspensão ou proibição.",
+   "comentarios": [
+    "O parágrafo único do art. 307 aplica as penas da violação a quem não entrega o documento no prazo do art. 293, § 1º.",
+    "A omissão é crime do CTB, no parágrafo único do art. 307. Não é só infração administrativa.",
+    "Deixar de entregar no prazo já basta. Dirigir com a suspensão em vigor é a outra conduta, a do caput.",
+    "O prazo é de 48 horas a partir da intimação. O CTB não dá trinta dias.",
+    "A fuga do local está no art. 305 e nada tem a ver com a entrega da CNH."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "palavra",
+    "numero",
+    "conceito"
+   ],
+   "dica": "A lei tratou a recusa de entregar o documento com o mesmo rigor de outra conduta do art. 307.",
+   "macete": "Intimou, tem 48 horas para entregar. Não entregou, mesma pena de quem viola a suspensão."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em corrida não autorizada em via pública, um participante causa a morte de um pedestre, sem querer o resultado nem assumir o risco de produzi-lo. A pena privativa de liberdade prevista no art. 308, § 2º, do CTB é de:",
+   "alternativas": [
+    "reclusão, de cinco a oito anos",
+    "reclusão, de três a seis anos",
+    "detenção, de dois a quatro anos",
+    "reclusão, de cinco a dez anos",
+    "detenção, de cinco a dez anos"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 308, § 2º",
+   "trecho": "a pena privativa de liberdade é de reclusão de 5 (cinco) a 10 (dez) anos",
+   "explicacao": "No art. 308 a pena sobe em degraus: risco, detenção de 6 meses a 3 anos; lesão grave, reclusão de 3 a 6; morte, reclusão de 5 a 10. Não confunda com os 5 a 8 anos da morte sob álcool.",
+   "comentarios": [
+    "Essa é a pena do homicídio culposo sob influência de álcool ou droga. Na corrida, o teto é de dez anos.",
+    "Essa é a pena da corrida com lesão corporal grave, no § 1º do art. 308.",
+    "Essa é a pena do homicídio culposo do caput do art. 302. A corrida com morte tem regra própria.",
+    "É a pena do § 2º do art. 308 quando a corrida, disputa ou competição não autorizada resulta em morte.",
+    "O prazo está certo, mas a espécie é reclusão, e não detenção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    null,
+    "conceito"
+   ],
+   "dica": "A pena da corrida sobe por degraus conforme o resultado. Não use a pena da morte sob álcool.",
+   "macete": "Corrida: lesão grave, 3 a 6. Morte, 5 a 10. As duas são de reclusão."
+  },
+  {
+   "id": "q08",
+   "enunciado": "De madrugada, com a rua vazia, um condutor passa em velocidade incompatível com a segurança em frente a um hospital. Ficou provado que não houve perigo de dano a ninguém. O crime do art. 311 do CTB ficou configurado?",
+   "alternativas": [
+    "Sim, pois basta a velocidade incompatível perto de hospital.",
+    "Não, pois o artigo exige que a conduta gere perigo de dano.",
+    "Não, pois o artigo protege apenas as proximidades de escolas.",
+    "Sim, pois só no caso de escola o perigo precisa ser provado.",
+    "Não, pois a velocidade só vira crime se houver vítima ferida."
+   ],
+   "correta": "B",
+   "base": "CTB, art. 311",
+   "trecho": "ou onde haja grande movimentação ou concentração de pessoas, gerando perigo de dano",
+   "explicacao": "Dois crimes têm a mesma exigência: dirigir sem habilitação, no art. 309, e velocidade incompatível, no art. 311. Nos dois, o texto fala em gerar perigo de dano. A conduta sem perigo continua sendo infração.",
+   "comentarios": [
+    "A velocidade perto de hospital é só uma parte. Falta o perigo de dano, que o caso afastou.",
+    "O art. 311 termina com a expressão gerando perigo de dano. Sem esse perigo, o crime não se completa.",
+    "O art. 311 cita também hospitais, estações de embarque, logradouros estreitos e locais com muita gente.",
+    "A exigência de perigo de dano vale para todos os locais do artigo, sem diferença entre escola e hospital.",
+    "O artigo não exige vítima ferida. Exige perigo de dano, que pode existir sem ninguém se machucar."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Leia o final do art. 311. Ele termina com uma exigência que o caso contou se existia ou não.",
+   "macete": "Arts. 309 e 311 só são crime quando geram perigo de dano."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Logo depois de um sinistro com vítima, e antes de a polícia chegar, Breno muda o carro de posição para enganar o perito. Quanto ao crime do art. 312 do CTB, Breno:",
+   "alternativas": [
+    "não responde, pois o inquérito não tinha sido iniciado",
+    "responde somente se o perito tiver sido enganado de fato",
+    "responde, ainda que o inquérito não tenha sido iniciado",
+    "responde somente se tiver sido o causador do sinistro",
+    "não responde, pois o crime só existe em sinistro sem vítima"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 312, parágrafo único",
+   "trecho": "Aplica-se o disposto neste artigo, ainda que não iniciados, quando da inovação, o procedimento preparatório, o inquérito ou o processo",
+   "explicacao": "Três dados resolvem o art. 312: sinistro com vítima, alteração do local, de coisa ou de pessoa, e finalidade de induzir a erro o agente, o perito ou o juiz. O inquérito não precisa ter começado.",
+   "comentarios": [
+    "É o contrário do parágrafo único. O crime existe mesmo antes do início do inquérito.",
+    "A lei pune quem altera o local a fim de induzir a erro. Não exige que o engano aconteça.",
+    "O parágrafo único do art. 312 aplica o crime mesmo que o procedimento, o inquérito ou o processo não tenha começado.",
+    "O art. 312 não limita o autor a quem causou o sinistro. Pune quem altera o local de forma artificiosa.",
+    "O artigo exige sinistro com vítima. A alternativa inverteu o requisito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "O parágrafo único do art. 312 fala do momento da alteração. A polícia já precisava ter começado a trabalhar?",
+   "macete": "Mexeu no local do sinistro com vítima para enganar: crime, mesmo antes do inquérito."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Nos crimes dos arts. 302 a 312 do CTB, se o juiz substituir a pena privativa de liberdade por restritiva de direitos, esta deverá ser de:",
+   "alternativas": [
+    "prestação pecuniária em favor da vítima ou dos herdeiros",
+    "limitação de fim de semana em casa de albergado",
+    "perda de bens e valores em favor de fundo público",
+    "interdição temporária do exercício de profissão",
+    "prestação de serviço à comunidade ou a entidades públicas"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 312-A",
+   "trecho": "esta deverá ser de prestação de serviço à comunidade ou a entidades públicas",
+   "explicacao": "O art. 312-A indica as atividades: resgate com bombeiros nos fins de semana, pronto-socorro da rede pública, clínicas de recuperação de sinistrados de trânsito e outras ligadas às vítimas. O verbo é deverá.",
+   "comentarios": [
+    "A prestação pecuniária existe no Código Penal, mas o art. 312-A escolheu a prestação de serviço.",
+    "Fim de semana aparece no art. 312-A, mas como trabalho em equipes de resgate, e não como limitação.",
+    "O art. 312-A não prevê perda de bens. A substituição é por prestação de serviço.",
+    "A interdição não é a espécie indicada no art. 312-A, que manda prestar serviço à comunidade ou a entidades públicas.",
+    "O art. 312-A fixa essa espécie, em atividades ligadas a resgate, atendimento e recuperação de vítimas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "A lei quis que o condenado convivesse com o resgate e o atendimento de vítimas do trânsito."
+  },
+  {
+   "id": "q11",
+   "enunciado": "A penalidade de multa reparatória, prevista no art. 297 do CTB, é cabível sempre que houver:",
+   "alternativas": [
+    "dano moral causado à família da vítima",
+    "prejuízo material resultante do crime",
+    "reincidência do réu em crime de trânsito",
+    "prejuízo ao patrimônio público, apenas",
+    "recusa do réu em fazer acordo civil"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 297",
+   "trecho": "sempre que houver prejuízo material resultante do crime",
+   "explicacao": "A multa reparatória é paga por depósito judicial à vítima ou a seus sucessores. Ela não pode passar do prejuízo demonstrado no processo e é descontada da indenização civil. A palavra que decide é material.",
+   "comentarios": [
+    "O art. 297 fala em prejuízo material. O dano moral não é a condição dessa multa.",
+    "É a condição do art. 297. O valor vai para a vítima ou seus sucessores, por depósito judicial.",
+    "A reincidência leva à suspensão do art. 296. A multa reparatória depende de prejuízo material.",
+    "O texto não se limita ao patrimônio público. O depósito é feito em favor da vítima ou dos sucessores.",
+    "A lei não liga a multa reparatória à recusa de acordo. O que conta é o prejuízo material do crime."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Reparar é consertar uma perda que se possa medir e provar. Que tipo de perda o art. 297 escolheu?",
+   "macete": "Multa reparatória: prejuízo material, até o valor provado, e descontada da indenização civil."
+  },
+  {
+   "id": "q12",
+   "enunciado": "O CTB afasta a aplicação do art. 44, I, do Código Penal, que trata da substituição da pena de prisão, em dois crimes cometidos sob influência de álcool ou droga. São eles:",
+   "alternativas": [
+    "a omissão de socorro e a fuga do local do sinistro",
+    "a corrida com lesão grave e a corrida com morte",
+    "o homicídio culposo e a lesão culposa grave ou gravíssima",
+    "a direção sem habilitação e a entrega do veículo",
+    "o homicídio culposo e a lesão culposa de natureza leve"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 312-B",
+   "trecho": "Aos crimes previstos no § 3º do art. 302 e no § 2º do art. 303 deste Código não se aplica o disposto no inciso I do caput do art. 44",
+   "explicacao": "O art. 312-B veio com a Lei 14.071/2020. Ele fecha a substituição com base no art. 44, I, do Código Penal para o homicídio culposo e a lesão grave ou gravíssima, quando há álcool ou droga.",
+   "comentarios": [
+    "Os arts. 304 e 305 não aparecem no art. 312-B. Ele trata de morte e de lesão grave sob álcool ou droga.",
+    "A corrida está no art. 308. O art. 312-B cita apenas os arts. 302, § 3º, e 303, § 2º.",
+    "O art. 312-B cita o § 3º do art. 302 e o § 2º do art. 303, que são exatamente esses dois casos.",
+    "Os arts. 309 e 310 não estão no art. 312-B. A regra é para os crimes culposos com morte ou lesão grave.",
+    "O homicídio culposo está certo, mas a lesão tem de ser grave ou gravíssima, segundo o art. 303, § 2º."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    null,
+    "lista",
+    "conceito"
+   ],
+   "dica": "Procure os dois crimes sem intenção que ganham pena de reclusão quando há álcool ou droga.",
+   "macete": "Art. 312-B fecha a troca de pena em dois casos com álcool ou droga: morte e lesão grave ou gravíssima."
+  }
+ ]
+}
