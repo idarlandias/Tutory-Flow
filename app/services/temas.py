@@ -85,5 +85,13 @@ def do_conteudo(conteudo) -> Tema:
     return achar(conteudo.tema, conteudo.rotulo, conteudo.titulo, conteudo.assunto)
 
 
+# os quatro temas do modo Lei seca (app/services/lei_seca.py)
+_LEI_SECA = {"normas": "transito", "infracoes": "sinalizacao", "medidas": "guarda", "vias": "transito"}
+
+
+def da_lei_seca(tema: str) -> Tema:
+    return TEMAS[_LEI_SECA.get(tema, "transito")]
+
+
 def do_simulado(simulado) -> Tema:
     return achar(simulado.tema, "", simulado.nome)

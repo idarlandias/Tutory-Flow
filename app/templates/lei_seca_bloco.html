@@ -1,80 +1,110 @@
 {% extends "visual_base.html" %}
-{# Um bloco da Lei seca, em 4 passos e um resultado. Tela de foco, na base
-   visual do quiz: sem menu de cima nem barra de baixo. #}
+{# Um bloco da Lei seca, em quatro passos. Tela de foco: o botao que segue fica
+   sempre na folha de baixo. O passo 3 e a tabela usam lei-seca.js. #}
 {% block titulo %}{{ b.rotulo }} · Lei seca{% endblock %}
-{% from "partials/lei_artigo.html" import avisos, literal, fonte, RECUO %}
-{% from "partials/quiz.html" import ico, figura, ouvir, velocidade %}
-{% set tema = tema_de(b.titulo_do_tema, b.rotulo) %}
-{% block tema %}{{ tema_de(b.titulo_do_tema, b.rotulo).chave }}{% endblock %}
+{% from "partials/quiz.html" import ico, semaforo, ouvir, velocidade %}
+{% from "partials/lei_artigo.html" import avisos, literal, fonte, vigor with context %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
 {% block topo %}{% endblock %}
 {% block barra %}{% endblock %}
-{% block palco_classe %}{% endblock %}
+{% block palco_classe %}{{ 'tem-folha' if passo != 5 }}{% endblock %}
+
+{% macro seguir(destino, rotulo) %}
+<div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ destino }}">{{ rotulo }} {{ ico('seta') }}</a></div></div>
+{% endmacro %}
+{% macro veredito(certo, texto, marca='h2') %}
+<{{ marca }} class="{{ 'ok' if certo else 'nao' }}" style="display: flex; align-items: center; gap: 8px">{{ ico('certo' if certo else 'x') }} {{ texto }}</{{ marca }}>
+{% endmacro %}
 
 {% block palco %}
+{% if passo == 5 %}
+{% set tudo = resumo.total and resumo.dominados == resumo.total %}
+<header class="placar {{ 'verde' if tudo else 'amar' }}">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="/lei-seca" aria-label="Voltar para Lei seca">{{ ico('x') }}</a>
+      <p class="titulo-q">{{ b.rotulo }}</p>
+    </div>
+    <div class="linha-nota">
+      <p class="nota menor">{{ resumo.dominados }}<small> de {{ resumo.total }}</small></p>
+      {{ semaforo('g' if tudo else 'a') }}
+    </div>
+    <h1>{{ 'Bloco dominado!' if tudo else 'Artigos dominados' }}</h1>
+    <p class="frase">Dominado é 80% ou mais na média entre lembrar e caçar. O que você errou volta em 1, 3, 7, 14 e 30 dias.</p>
+  </div>
+</header>
+{% else %}
 <header class="campo">
   <div class="centro">
     <div class="barra-q">
-      <a class="redondo" href="/lei-seca" aria-label="Sair do bloco. O que você fez fica guardado.">{{ ico('x') }}</a>
-      <span class="conta" style="margin-left: auto">{{ 'Passo ' ~ passo ~ ' de 4' if passo <= 4 else 'Resultado' }}</span>
+      <a class="redondo" href="/lei-seca" aria-label="Sair do bloco. O que você já respondeu fica guardado.">{{ ico('x') }}</a>
+      <h1 class="titulo-q">{{ b.rotulo }}</h1>
+      <span class="conta">{{ b.artigos | length }} artigos</span>
     </div>
-    <div class="materia-q">
-      {{ figura('icone-' ~ tema.chave, '', 104) }}
-      <p>{{ b.titulo_do_tema }}<br>{{ b.artigos | length }} artigos &middot; cerca de {{ b.minutos }} min</p>
-    </div>
-    <h1 class="enunciado">{{ b.rotulo }}</h1>
-    <nav class="etapas" aria-label="Passos do bloco">
+    <nav class="estrada" aria-label="Passos do bloco">
+      <span class="pista" aria-hidden="true"><i></i></span>
+      <div class="paradas">
       {% for n, nome in [(1, 'Tentar'), (2, 'Ler'), (3, 'Lembrar'), (4, 'Caçar')] %}
-      <a href="/lei-seca/{{ b.chave }}?passo={{ n }}"{% if passo == n %} aria-current="step"{% endif %}>{{ n }}. {{ nome }}</a>
+      <a href="/lei-seca/{{ b.chave }}?passo={{ n }}"{% if passo == n %} aria-current="step"{% elif n < passo %} class="feito"{% endif %}><i>{% if n < passo %}{{ ico('certo') }}{% else %}{{ n }}{% endif %}</i>{{ nome }}</a>
       {% endfor %}
+      </div>
     </nav>
   </div>
 </header>
+{% endif %}
 
-<div class="centro" style="padding-bottom: 48px">
-<p class="fraco" style="margin-top: 16px">Texto em vigor em {{ vigencia.provas().jaguaribe.edital_br }} e em {{ vigencia.provas().itaitinga.edital_br }}, datas dos editais de Jaguaribe e de Itaitinga.</p>
-<label class="marcar"><input type="checkbox" id="ver-historico"> Mostrar que lei mudou cada trecho</label>
-
+<div class="centro">
 {% if passo == 1 %}
   {% if correcao is defined %}
-  <h2 class="titulo-passo">Você acertou {{ correcao | selectattr('acertou') | list | length }} de {{ correcao | length }}</h2>
-  <p class="fraco">Não entra na nota: serviu para você ler procurando a resposta.</p>
+  <section class="secao">
+    <h2>Você acertou {{ correcao | selectattr('acertou') | list | length }} de {{ correcao | length }}</h2>
+    <p class="fraco" style="margin-top: 6px">Não entra na nota: serviu para você ler procurando a resposta.</p>
+  </section>
   {% for c in correcao %}
   {% set a = c.afirmacao %}
   <article class="bloco">
-    <p class="veredito {{ 'ok' if c.acertou else 'nao' }}">{{ '✓ Acertou' if c.acertou else '✗ Errou, virou flashcard' }}: a afirmação está {{ 'certa' if a.certa else 'errada' }}</p>
-    {% if a.troca %}<p style="margin-top: 6px">Trocaram <b>{{ a.troca.certo }}</b> por <b>{{ a.troca.errado }}</b>.</p>{% endif %}
-    <p class="fonte" style="margin-top: 10px">Texto da lei &middot; {{ a.base }}</p>
+    {{ veredito(c.acertou, 'Acertou' if c.acertou else 'Errou, virou flashcard', 'h3') }}
+    <p style="margin-top: 8px; font-weight: 700">A afirmação está {{ 'certa' if a.certa else 'errada' }}.{% if a.troca %} Trocaram <b>{{ a.troca.certo }}</b> por <b>{{ a.troca.errado }}</b>.{% endif %}</p>
+    <p class="fonte" style="margin-top: 14px">Texto da lei, {{ a.base }}</p>
     <div class="lei">{{ literal(a.contexto + (a.dispositivo,)) }}</div>
   </article>
   {% endfor %}
-  <a href="/lei-seca/{{ b.chave }}?passo=2" class="b1 segue">Ler os artigos {{ ico('seta') }}</a>
+  <div style="margin-top: 18px">{{ vigor() }}</div>
+  {{ seguir('/lei-seca/' ~ b.chave ~ '?passo=2', 'Ler os artigos') }}
   {% else %}
-  <h2 class="titulo-passo">Certo ou errado, antes de ler</h2>
-  <p class="fraco">Chute se precisar. Algumas afirmações têm um detalhe trocado de propósito.</p>
+  <section class="secao">
+    <h2>Certo ou errado, antes de ler</h2>
+    <p class="fraco" style="margin-top: 6px">Chute se precisar. Algumas afirmações têm um detalhe trocado de propósito.</p>
+  </section>
   <form method="post" action="/lei-seca/{{ b.chave }}/tentar">
     <input type="hidden" name="rodada" value="{{ rodada }}">
     {% for a in afirmacoes %}
     {% set q = loop.index0 %}
-    <fieldset class="bloco">
+    <fieldset class="bloco" style="border: 0">
       <legend class="so-voz">Afirmação {{ loop.index }}</legend>
-      <p class="fonte">{{ loop.index }} de {{ afirmacoes | length }} &middot; segundo o art. {{ a.artigo.numero }} do CTB</p>
+      <p class="fraco"><b>{{ loop.index }} de {{ afirmacoes | length }}</b>, segundo o art. {{ a.artigo.numero }} do CTB</p>
       {% for x in a.contexto %}<p class="fraco" style="margin-top: 6px">{{ x.sem_notas }}</p>{% endfor %}
-      <p class="afirmacao">{{ a.texto }}</p>
-      <div class="dupla">
+      <p style="margin-top: 8px; font-size: 18px; font-weight: 600">{{ a.texto }}</p>
+      <div class="opcoes">
         {% for valor, nome in [('certo', 'Certo'), ('errado', 'Errado')] %}
-        <label class="escolha"><input type="radio" name="q{{ q }}" value="{{ valor }}" required> {{ nome }}</label>
+        <label><input type="radio" name="q{{ q }}" value="{{ valor }}" required><span>{{ nome }}</span></label>
         {% endfor %}
       </div>
     </fieldset>
     {% endfor %}
-    <button class="b1 segue">Conferir</button>
+    <div style="margin-top: 18px">{{ vigor() }}</div>
+    <div class="folha"><div class="centro"><button class="b1" style="flex: 1">Conferir</button></div></div>
   </form>
   {% endif %}
 
 {% elif passo == 2 %}
-  <h2 class="titulo-passo">Leia ou ouça o texto da lei</h2>
-  <p class="lei fraco">Em destaque: <mark class="m-verbo">verbo</mark>, <mark class="m-numero">número</mark>, <mark class="m-prazo">prazo</mark>, <mark class="m-orgao">órgão</mark>, <mark class="m-chave">salvo, vedado, sempre, somente</mark>, <mark class="m-natureza">natureza, medida ou via</mark>.</p>
-  <div class="linha-ouvir">{{ ouvir('#bloco-inteiro', 'Ouvir tudo') }}{{ velocidade() }}</div>
+  <section class="secao">
+    <h2>Leia ou ouça o texto da lei</h2>
+    <div class="controles" style="margin: 12px 0 6px">{{ ouvir('#bloco-inteiro', 'Ouvir tudo') }}{{ velocidade() }}</div>
+    {{ vigor() }}
+    <p class="lei legenda-lei">Em destaque: <mark class="m-verbo">verbo</mark>, <mark class="m-numero">número</mark>, <mark class="m-prazo">prazo</mark>, <mark class="m-orgao">órgão</mark>, <mark class="m-chave">salvo, vedado, sempre, somente</mark>, <mark class="m-natureza">natureza, medida ou via</mark>.</p>
+  </section>
   <div id="bloco-inteiro">
   {% for a in b.artigos %}
   <article class="bloco">
@@ -86,18 +116,20 @@
   </article>
   {% endfor %}
   </div>
-  <a href="/lei-seca/{{ b.chave }}?passo=3" class="b1 segue">Agora lembrar de cabeça {{ ico('seta') }}</a>
+  {{ seguir('/lei-seca/' ~ b.chave ~ '?passo=3', 'Agora lembrar de cabeça') }}
 
 {% elif passo == 3 %}
-  <h2 class="titulo-passo">Complete de cabeça</h2>
-  <p class="fraco">Diga a palavra e toque para conferir. Se errou, toque de novo: ela fica vermelha e vira flashcard.</p>
+  <section class="secao">
+    <h2>Complete de cabeça</h2>
+    <p class="fraco" style="margin-top: 6px">Diga a palavra e toque para conferir. Se errou, toque de novo: ela fica vermelha e vira flashcard.</p>
+  </section>
   <article class="bloco">
-    <p class="fonte">Tela {{ i + 1 }} de {{ telas }}</p>
-    <h3>Art. {{ artigo.numero }}{% if partes > 1 %} <span class="fraco">(parte {{ parte }} de {{ partes }})</span>{% endif %}</h3>
+    <p class="fraco">Tela {{ i + 1 }} de {{ telas }}</p>
+    <h3>Art. {{ artigo.numero }}{% if partes > 1 %}, parte {{ parte }} de {{ partes }}{% endif %}</h3>
     {% if parte > 1 %}<p class="fraco" style="margin-top: 6px">{{ artigo.dispositivos[0].sem_notas }}</p>{% endif %}
     <div class="lei">
       {% for d in dispositivos %}
-      <p class="{{ RECUO[d.nivel] }}{{ ' sem-vigor' if d.sem_vigor }}">
+      <p class="r{{ d.nivel }}{{ ' sem-vigor' if d.sem_vigor }}">
         {%- for t in d.trechos -%}
         {%- if t.tipo == 'nota' %}<span class="nota">{{ t.texto }}</span>
         {%- elif t.tipo and not d.sem_vigor %}<button type="button" class="lacuna" data-lacuna="{{ chave_do_cartao(artigo, d, t.inicio) }}" data-palavra="{{ t.texto }}" aria-label="palavra escondida">?</button>
@@ -107,70 +139,78 @@
       {% endfor %}
     </div>
   </article>
-  <form method="post" action="/lei-seca/{{ b.chave }}/lembrar" data-lembrar style="margin-top: 18px">
+  <div style="margin-top: 18px">{{ vigor() }}</div>
+  <form method="post" action="/lei-seca/{{ b.chave }}/lembrar" data-lembrar>
     <input type="hidden" name="i" value="{{ i }}">
-    <p data-placar class="placar-lei" aria-live="polite"></p>
-    <div class="acoes" style="margin-top: 8px">
-      <button data-enviar disabled class="b1">{{ 'Próximo' if i + 1 < telas else 'Ir para a caça' }} {{ ico('seta') }}</button>
-      <button type="button" data-nao-sei class="b2">Não sei as que faltam</button>
-    </div>
+    <div class="folha"><div class="centro" style="display: block">
+      <p data-placar class="dito" aria-live="polite"></p>
+      <div class="par">
+        <button type="button" data-nao-sei class="b2">Não sei as que faltam</button>
+        <button data-enviar disabled class="b1">{{ 'Próximo' if i + 1 < telas else 'Ir para a caça' }}</button>
+      </div>
+    </div></div>
   </form>
 
 {% elif passo == 4 %}
   {% if respondida is defined %}
-  <h2 class="titulo-passo {{ 'ok' if acertou else 'nao' }}">{{ '✓ Achou a troca' if acertou else '✗ Não era essa. Virou flashcard' }}</h2>
+  <section class="secao">{{ veredito(acertou, 'Achou a troca' if acertou else 'Não era essa. Virou flashcard') }}</section>
   <article class="bloco">
-    <p>Trocaram <b>{{ caca.troca.certo }}</b> por <b>{{ caca.troca.errado }}</b>.</p>
-    <p class="fonte" style="margin-top: 10px">Texto da lei &middot; art. {{ artigo.numero }}{% if caca.troca.dispositivo.endereco != 'caput' %}, {{ caca.troca.dispositivo.endereco }}{% endif %}</p>
+    <p style="font-weight: 700">Trocaram <b>{{ caca.troca.certo }}</b> por <b>{{ caca.troca.errado }}</b>.</p>
+    <p class="fonte" style="margin-top: 14px">Texto da lei, art. {{ artigo.numero }}{% if caca.troca.dispositivo.endereco != 'caput' %}, {{ caca.troca.dispositivo.endereco }}{% endif %}</p>
     <div class="lei">{{ literal(acima(artigo, caca.troca.dispositivo) + [caca.troca.dispositivo]) }}</div>
-    {% set nota = s.nota(artigo.chave) %}
-    {% if nota is not none %}
-    <p class="veredito {{ 'ok' if nota >= 0.8 else 'quase' }}" style="margin-top: 14px">Nota do art. {{ artigo.numero }}: {{ (nota * 100) | int }}%{{ ', dominado' if nota >= 0.8 else ', precisa de 80%' }}</p>
-    {% else %}<p class="fraco" style="margin-top: 14px">A nota do artigo sai quando você fizer também o passo 3.</p>{% endif %}
   </article>
-  <a href="/lei-seca/{{ b.chave }}?{{ 'passo=4&i=' ~ (i + 1) if i + 1 < telas else 'passo=5' }}" class="b1 segue">{{ 'Próximo artigo' if i + 1 < telas else 'Ver o resultado' }} {{ ico('seta') }}</a>
+  {% set nota = s.nota(artigo.chave) %}
+  {% if nota is not none %}
+  <p class="fatia" style="margin-top: 14px"><span><b>Nota do art. {{ artigo.numero }}</b><br>{{ 'Dominado' if nota >= 0.8 else 'Precisa de 80%' }}</span> <b class="qt {{ 'ok' if nota >= 0.8 else 'quase' }}">{{ (nota * 100) | int }}%</b></p>
+  {% else %}<p class="fraco" style="margin-top: 14px">A nota do artigo sai quando você fizer também o passo 3.</p>{% endif %}
+  <div style="margin-top: 18px">{{ vigor() }}</div>
+  {{ seguir('/lei-seca/' ~ b.chave ~ ('?passo=4&i=' ~ (i + 1) if i + 1 < telas else '?passo=5'), 'Próximo artigo' if i + 1 < telas else 'Ver o resultado') }}
   {% else %}
-  <h2 class="titulo-passo">Ache a palavra trocada</h2>
-  <p class="fraco">Um detalhe foi alterado de propósito. Toque nele.</p>
-  <form method="post" action="/lei-seca/{{ b.chave }}/cacar" class="bloco">
+  <section class="secao">
+    <h2>Ache a palavra trocada</h2>
+    <p class="fraco" style="margin-top: 6px">Um detalhe foi alterado de propósito. Toque nele.</p>
+  </section>
+  <form method="post" action="/lei-seca/{{ b.chave }}/cacar">
     <input type="hidden" name="artigo" value="{{ artigo.chave }}">
     <input type="hidden" name="rodada" value="{{ rodada }}">
-    <p class="veredito quase">Versão alterada para treino, não é o texto da lei</p>
-    <p class="fonte" style="margin-top: 4px">Artigo {{ i + 1 }} de {{ telas }}{% if caca.recorte %} &middot; trecho do art. {{ artigo.numero }}{% endif %}</p>
-    <div class="caca">
-      {% for l in caca.linhas %}
-      <p class="{{ RECUO[l.dispositivo.nivel] }}">
-        {% for p in l.palavras %}<label><input type="radio" name="posicao" value="{{ p.posicao }}" required class="so-voz"><span>{{ p.texto }}</span></label> {% endfor %}
-      </p>
-      {% endfor %}
+    <div class="bloco">
+      <p><span class="selo2 quase">Versão alterada para treino, não é o texto da lei</span></p>
+      <p class="fraco" style="margin-top: 8px">Artigo {{ i + 1 }} de {{ telas }}{% if caca.recorte %}, trecho do art. {{ artigo.numero }}{% endif %}</p>
+      <div class="caca">
+        {% for l in caca.linhas %}
+        <p class="r{{ l.dispositivo.nivel }}">
+          {% for p in l.palavras %}<label><input type="radio" name="posicao" value="{{ p.posicao }}" required><span>{{ p.texto }}</span></label> {% endfor %}
+        </p>
+        {% endfor %}
+      </div>
     </div>
-    <button class="b1 segue">É esta a troca</button>
+    <div style="margin-top: 18px">{{ vigor() }}</div>
+    <div class="folha"><div class="centro"><button class="b1" style="flex: 1">É esta a troca</button></div></div>
   </form>
   {% endif %}
 
 {% else %}
-  <section class="bloco" style="margin-top: 22px">
-    <h2>{{ resumo.dominados }} de {{ resumo.total }} artigos dominados</h2>
-    <p class="fraco" style="margin-top: 6px">Dominado é 80% ou mais na média entre lembrar e caçar. O que você errou volta em 1, 3, 7, 14 e 30 dias.</p>
-    <ul class="notas-lei">
-      {% for a in b.artigos %}
-      {% set nota = s.nota(a.chave) %}
-      <li>
-        <b>Art. {{ a.numero }}</b>
-        <span class="{{ 'fraco' if nota is none else ('ok' if nota >= 0.8 else 'quase') }}">
-          {%- if nota is none %}{{ 'incompleto' if a in b.cacar or a in (b.lembrar | map(attribute=0) | list) else 'só leitura' }}{% else %}{{ (nota * 100) | int }}%{{ ', dominado' if nota >= 0.8 else ', refazer' }}{% endif -%}
-        </span>
-      </li>
-      {% endfor %}
-    </ul>
-  </section>
   <div class="acoes">
     {% if meta %}
     <form method="post" action="/lei-seca/{{ b.chave }}/concluir"><button class="b1">Concluir a meta de hoje ({{ meta.minutos | hm }})</button></form>
     {% endif %}
-    <a href="/lei-seca/{{ b.chave }}?passo=3" class="b2">Refazer o bloco</a>
-    {% if proximo %}<a href="/lei-seca/{{ proximo.chave }}" class="b2">Próximo: {{ proximo.rotulo }}</a>{% endif %}
+    {% if proximo %}<a href="/lei-seca/{{ proximo.chave }}" class="{{ 'b2' if meta else 'b1' }}">Próximo: {{ proximo.rotulo }}</a>{% endif %}
+    <a href="/lei-seca/{{ b.chave }}?passo=3" class="b2">{{ ico('refazer') }} Refazer o bloco</a>
   </div>
+  <section class="bloco">
+    <h3>Artigo por artigo</h3>
+    <div class="linhas" role="list" style="margin-top: 8px">
+      {% for a in b.artigos %}
+      {% set nota = s.nota(a.chave) %}
+      <p role="listitem"><b>Art. {{ a.numero }}</b>
+        <span class="{{ 'fraco' if nota is none else ('ok' if nota >= 0.8 else 'quase') }}">
+          {%- if nota is none %}{{ 'incompleto' if a in b.cacar or a in (b.lembrar | map(attribute=0) | list) else 'só leitura' }}{% else %}{{ (nota * 100) | int }}%{{ ', dominado' if nota >= 0.8 else ', refazer' }}{% endif -%}
+        </span>
+      </p>
+      {% endfor %}
+    </div>
+  </section>
+  <div style="margin-top: 18px">{{ vigor() }}</div>
 {% endif %}
 {{ fonte(fontes) }}
 </div>
