@@ -1,0 +1,1258 @@
+{
+ "chave": "sim-jaguaribe-transito-2",
+ "nome": "Jaguaribe, agente de trânsito, simulado 2",
+ "banca": "Consulpam",
+ "alternativas": 4,
+ "duracao_minutos": 180,
+ "total_de_pontos": 100,
+ "minimo_total": 50,
+ "conferido_em": "2026-12-28",
+ "tema": "sinalizacao",
+ "aviso": "Simulado escrito em 28/12/2026 no formato do edital, com questões inéditas. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "regra": [
+  {
+   "materia": "Conhecimentos gerais",
+   "questoes": 20,
+   "pontos_cada": 2.5,
+   "minimo_de_acertos": 1
+  },
+  {
+   "materia": "Conhecimentos específicos",
+   "questoes": 20,
+   "pontos_cada": 2.5,
+   "minimo_de_acertos": 1
+  }
+ ],
+ "textos": {
+  "t1": "O CHAVEIRO DA RUA DE BAIXO\n\nSeu Anselmo faz cópias de chave numa porta estreita, entre a farmácia e a loja de tecidos. Em quarenta anos, abriu cofres, armários e cadeados de bicicleta. Só não abre casa alheia sem a palavra do dono, nem que o pedido venha com choro. \"Chave é fácil\", costuma dizer. \"Difícil é saber de quem é a porta.\"\n\nNo mês passado, um rapaz apareceu aflito. Queria entrar na casa da irmã, que, segundo ele, havia viajado e esquecido o ferro ligado. O chaveiro ouviu tudo sem pressa, pegou a caixa de ferramentas e fez uma única exigência: que a irmã confirmasse a história por telefone. O rapaz reclamou da demora, falou em incêndio, chamou o velho de teimoso. Depois guardou o celular e foi embora sem ligar.\n\nNinguém soube se havia ferro, irmã ou viagem. Na calçada, as opiniões se dividiram. Uns acharam que Seu Anselmo arriscou a casa de alguém por causa de uma formalidade. Outros lembraram que cinco minutos de telefone não atrasam socorro nenhum, mas desanimam quem mente.\n\nEle não entrou na discussão. Voltou ao torno e terminou a cópia que havia deixado pela metade. Toda profissão que mexe com a confiança dos outros tem um momento assim, em que a pergunta certa vale mais do que a habilidade. Quem pula a pergunta para parecer eficiente pode até abrir a porta mais depressa; só não sabe para quem abriu."
+ },
+ "questoes": [
+  {
+   "numero": 1,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "A ideia central do texto é a de que:",
+   "alternativas": [
+    "a habilidade técnica é o que mais garante a confiança dos clientes.",
+    "as pessoas que pedem ajuda com pressa costumam contar mentiras.",
+    "o trabalho que lida com confiança pede verificação antes da rapidez.",
+    "as formalidades atrasam o socorro e devem ser evitadas em emergências."
+   ],
+   "gabarito": "C",
+   "comentario": "O último parágrafo resume o texto: nas profissões que mexem com a confiança dos outros, a pergunta certa vale mais do que a habilidade. A história do rapaz é o exemplo dessa ideia. As erradas generalizam um detalhe ou invertem a opinião do autor.",
+   "comentarios": [
+    "O texto diz o contrário: há momentos em que a pergunta certa vale mais do que a habilidade.",
+    "O autor não generaliza. Ele nem afirma que o rapaz mentia, pois ninguém soube a verdade.",
+    "É a conclusão do último parágrafo: perguntar antes de agir vale mais do que parecer eficiente.",
+    "Essa é a crítica de uma parte das pessoas na calçada, e o texto termina defendendo a conferência."
+   ],
+   "dica": "Releia o último parágrafo. É ali que o autor sai da história e diz o que pensa.",
+   "fonte": "Interpretação: a ideia central se apoia no texto inteiro e aparece na conclusão.",
+   "trecho": "a pergunta certa vale mais do que a habilidade",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 2,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Um leitor resumiu os fatos narrados em quatro frases. De acordo com o texto, assinale a INCORRETA.",
+   "alternativas": [
+    "O rapaz ligou para a irmã, mas ela não atendeu ao telefone.",
+    "O chaveiro se dispôs a ajudar, desde que a história fosse confirmada.",
+    "Não se ficou sabendo se o ferro estava mesmo ligado.",
+    "Parte das pessoas criticou a atitude do chaveiro."
+   ],
+   "gabarito": "A",
+   "comentario": "O texto diz que o rapaz guardou o celular e foi embora sem ligar. A frase troca a falta de ligação por uma ligação sem resposta. As outras três repetem o texto com palavras diferentes.",
+   "comentarios": [
+    "O segundo parágrafo conta que ele foi embora sem ligar. Não houve chamada nem falta de resposta.",
+    "Ele pegou a caixa de ferramentas e fez uma única exigência: a confirmação por telefone.",
+    "O terceiro parágrafo informa que ninguém soube se havia ferro, irmã ou viagem.",
+    "Uns acharam que ele arriscou a casa de alguém por causa de uma formalidade."
+   ],
+   "dica": "Procure cada frase no texto e compare a ação narrada, não só as palavras parecidas.",
+   "fonte": "Interpretação: confronto de cada afirmação com o texto.",
+   "trecho": "Depois guardou o celular e foi embora sem ligar.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 3,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Segundo algumas pessoas na calçada, \"cinco minutos de telefone não atrasam socorro nenhum, mas desanimam quem mente\". Desse argumento, conclui-se que, para elas, a exigência do chaveiro:",
+   "alternativas": [
+    "resolveria o incêndio antes mesmo de a porta ser aberta.",
+    "provou que o rapaz queria entrar na casa para furtar.",
+    "colocou em perigo a casa da irmã, por causa da demora.",
+    "pouco custava a quem dizia a verdade e afastava quem enganava."
+   ],
+   "gabarito": "D",
+   "comentario": "O argumento tem duas partes: o telefonema não prejudica quem tem um motivo real e desestimula quem inventa. A alternativa certa junta as duas. As outras exageram o argumento ou repetem a opinião do grupo contrário.",
+   "comentarios": [
+    "O telefonema serviria para confirmar a história. Ninguém disse que ele apagaria um incêndio.",
+    "O grupo fala de quem mente em geral. O texto deixa claro que ninguém soube a verdade sobre o rapaz.",
+    "Esse é o argumento do outro grupo, que acusou o chaveiro de arriscar a casa de alguém.",
+    "Não atrasar o socorro é custar pouco, e desanimar quem mente é afastar quem enganava."
+   ],
+   "dica": "Divida a frase na palavra \"mas\" e traduza cada metade com suas palavras.",
+   "fonte": "Interpretação: inferência a partir do argumento citado no terceiro parágrafo.",
+   "trecho": "não atrasam socorro nenhum, mas desanimam quem mente",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 4,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt1",
+   "texto": "t1",
+   "enunciado": "Seu Anselmo costuma dizer: \"Chave é fácil. Difícil é saber de quem é a porta.\" No contexto, a segunda frase quer dizer que o mais difícil no trabalho dele é:",
+   "alternativas": [
+    "abrir as fechaduras antigas, que exigem ferramentas melhores.",
+    "ter certeza de que quem pede tem o direito de entrar.",
+    "lembrar o nome e o endereço de todos os clientes.",
+    "convencer o dono da casa a pagar pelo serviço prestado."
+   ],
+   "gabarito": "B",
+   "comentario": "A frase opõe a parte técnica, que é a chave, à responsabilidade de saber quem pode entrar. O caso do rapaz confirma esse sentido, porque o chaveiro só pediu a confirmação da dona da casa.",
+   "comentarios": [
+    "A parte técnica é justamente a que ele chama de fácil. O texto não fala em fechaduras antigas.",
+    "Saber de quem é a porta é saber quem pode mandar abri-la. Por isso ele exigiu a confirmação da irmã.",
+    "Não se trata de memória. O texto não menciona cadastro nem esquecimento de clientes.",
+    "O pagamento não aparece em nenhum trecho. A preocupação dele é com a autorização do dono."
+   ],
+   "dica": "Veja o que o chaveiro fez no caso do rapaz. A atitude explica a frase.",
+   "fonte": "Interpretação: sentido da frase no contexto do primeiro e do segundo parágrafos.",
+   "trecho": "Só não abre casa alheia sem a palavra do dono",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 5,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt4",
+   "texto": "t1",
+   "enunciado": "No trecho \"terminou a cópia que havia deixado pela metade\", a forma \"havia deixado\" pode ser trocada, sem mudar o tempo verbal nem o sentido, por:",
+   "alternativas": [
+    "deixaria.",
+    "deixara.",
+    "deixasse.",
+    "deixava."
+   ],
+   "gabarito": "B",
+   "comentario": "\"Havia deixado\" é o pretérito mais-que-perfeito composto e indica um fato passado anterior a outro, também passado. A forma simples do mesmo tempo é \"deixara\". A banca oferece outras formas do verbo que soam parecidas.",
+   "comentarios": [
+    "É futuro do pretérito, usado para hipótese ou para fato posterior a outro no passado.",
+    "É o pretérito mais-que-perfeito simples, do mesmo tempo e com o mesmo sentido da forma composta.",
+    "É pretérito imperfeito do subjuntivo, próprio de hipótese ou condição, como em \"se deixasse\".",
+    "É pretérito imperfeito do indicativo e daria ideia de ação habitual ou em andamento."
+   ],
+   "dica": "Pergunte qual ação aconteceu antes: terminar a cópia ou largá-la pela metade?",
+   "fonte": "Verbo: o mais-que-perfeito composto (tinha ou havia + particípio) equivale ao simples (terminação -ra).",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Havia deixado = deixara. O passado do passado termina em -ra."
+  },
+  {
+   "numero": 6,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt4",
+   "enunciado": "A palavra \"a\" pode ser artigo, pronome ou preposição, conforme a frase. Assinale a opção em que a palavra destacada é preposição.",
+   "alternativas": [
+    "A equipe vistoriou **a** ponte antes da chuva.",
+    "O porteiro achou a carteira e **a** devolveu ao dono.",
+    "Entre as duas estradas, prefiro **a** do litoral.",
+    "Sem combustível, o motorista voltou **a** pé para o posto."
+   ],
+   "gabarito": "D",
+   "comentario": "Em \"a pé\", a palavra só liga o verbo a \"pé\", que é masculino e não aceitaria o artigo \"a\". Logo, é preposição. Nas outras frases, ela determina um substantivo ou fica no lugar de um.",
+   "comentarios": [
+    "Acompanha e determina o substantivo feminino \"ponte\". É artigo definido.",
+    "Fica no lugar de \"a carteira\" e completa o verbo devolver. É pronome pessoal oblíquo.",
+    "Equivale a \"aquela\": prefiro aquela do litoral. É pronome demonstrativo.",
+    "Liga o verbo à palavra masculina \"pé\" na locução \"a pé\". Como não determina nem substitui nada, é preposição."
+   ],
+   "dica": "Troque a palavra seguinte por uma masculina e veja se o \"a\" vira \"o\".",
+   "fonte": "Classes de palavras: artigo determina substantivo, pronome o substitui, preposição liga termos.",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Virou \"o\" antes de masculino: artigo. Virou \"ela\" ou \"aquela\": pronome. Ficou \"a\": preposição."
+  },
+  {
+   "numero": 7,
+   "materia": "Conhecimentos gerais",
+   "assunto": "jp1",
+   "enunciado": "A preposição \"por\" pode introduzir ideias diferentes. Assinale a frase em que o termo destacado é adjunto adverbial de causa.",
+   "alternativas": [
+    "O jogo foi cancelado **por falta de luz**.",
+    "O carteiro passou **por uma rua estreita**.",
+    "O aviso foi enviado **por mensagem**.",
+    "O muro foi erguido **por dois pedreiros**."
+   ],
+   "gabarito": "A",
+   "comentario": "\"Por falta de luz\" responde à pergunta \"por que o jogo foi cancelado?\" e indica causa. As demais usam a mesma preposição para lugar, meio e agente da passiva.",
+   "comentarios": [
+    "A falta de luz é o motivo do cancelamento. O termo indica a causa do fato expresso pelo verbo.",
+    "O termo mostra o lugar por onde o carteiro passou. É adjunto adverbial de lugar.",
+    "O termo mostra o recurso usado para enviar o aviso. É adjunto adverbial de meio.",
+    "O termo indica quem ergueu o muro, em frase na voz passiva. É agente da passiva."
+   ],
+   "dica": "Faça a cada termo destacado uma pergunta: por onde, por qual meio, por quem ou por qual motivo?",
+   "fonte": "Sintaxe: adjunto adverbial de causa, de lugar e de meio; agente da passiva.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ]
+  },
+  {
+   "numero": 8,
+   "materia": "Conhecimentos gerais",
+   "assunto": "jp1",
+   "enunciado": "A diretora de uma escola explicou aos pais: \"Fechamos a rua lateral **para que as crianças brinquem com segurança**\". A oração destacada classifica-se como subordinada adverbial:",
+   "alternativas": [
+    "causal.",
+    "consecutiva.",
+    "final.",
+    "concessiva."
+   ],
+   "gabarito": "C",
+   "comentario": "A oração mostra o objetivo de fechar a rua. \"Para que\" e \"a fim de que\" introduzem finalidade. A banca costuma misturar finalidade com causa e com consequência.",
+   "comentarios": [
+    "A causa viria com \"porque\" ou \"já que\" e explicaria um motivo anterior, não um objetivo.",
+    "A consequência viria depois de \"tão\", \"tanto\" ou \"tal\", como em \"fez tanto barulho que acordou todos\".",
+    "A oração indica o objetivo de fechar a rua. \"Para que\" equivale a \"a fim de que\".",
+    "A concessão traria um obstáculo que não impede o fato, com \"embora\" ou \"ainda que\"."
+   ],
+   "dica": "Troque \"para que\" por outra locução de mesmo sentido e veja que relação ela cria entre as orações.",
+   "fonte": "Sintaxe: a locução \"para que\" introduz oração subordinada adverbial de finalidade.",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Para que e a fim de que: finalidade."
+  },
+  {
+   "numero": 9,
+   "materia": "Conhecimentos gerais",
+   "assunto": "pt2",
+   "enunciado": "Em quatro avisos, a palavra destacada foi escrita sem acento grave. Segundo a norma-padrão, o acento grave é obrigatório em:",
+   "alternativas": [
+    "O mensageiro foi **a** cavalo até o sítio.",
+    "Os dois candidatos ficaram frente **a** frente.",
+    "O curso interessa **a** moradores de toda a região.",
+    "O posto de vacinação abre **a** noite e nos feriados."
+   ],
+   "gabarito": "D",
+   "comentario": "\"À noite\" é locução adverbial feminina e leva acento grave. Nas outras frases só há preposição: antes de palavra masculina e entre palavras repetidas não existe o artigo \"a\" para formar a crase.",
+   "comentarios": [
+    "\"Cavalo\" é palavra masculina e não aceita o artigo \"a\". Existe apenas a preposição.",
+    "Entre palavras repetidas, como em \"cara a cara\" e \"gota a gota\", não há crase.",
+    "\"Moradores\" é masculino e está no plural. O \"a\" sozinho, no singular, é só preposição.",
+    "O posto abre no período da noite. A locução adverbial feminina pede o acento: \"abre à noite\"."
+   ],
+   "dica": "Olhe a palavra que vem depois do \"a\": é feminina, é masculina ou repete a anterior?",
+   "fonte": "Crase: fusão da preposição \"a\" com o artigo \"a\"; locuções adverbiais femininas levam acento grave.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Masculino e palavra repetida: sem crase. Locução feminina, como à noite e à tarde: com crase."
+  },
+  {
+   "numero": 10,
+   "materia": "Conhecimentos gerais",
+   "assunto": "jp2",
+   "enunciado": "Leia o trecho de uma reportagem sobre a cheia: \"A água molhou o quintal, passou da porta, cobriu os móveis, alcançou o telhado\". As ações aparecem em ordem crescente de intensidade. Essa disposição das ideias é a figura chamada:",
+   "alternativas": [
+    "eufemismo.",
+    "gradação.",
+    "ironia.",
+    "antítese."
+   ],
+   "gabarito": "B",
+   "comentario": "A gradação dispõe as ideias em sequência, em ordem crescente ou decrescente. No trecho, a água vai do quintal ao telhado. As outras figuras dependem de suavizar, de dizer o contrário ou de opor ideias.",
+   "comentarios": [
+    "O eufemismo suaviza uma ideia desagradável. O trecho não ameniza a cheia, mostra o seu avanço.",
+    "As ações crescem passo a passo: quintal, porta, móveis e telhado. Essa escala é a marca da figura.",
+    "A ironia diz o contrário do que se pensa, com intenção crítica. Aqui o relato é direto.",
+    "A antítese aproxima palavras de sentidos opostos, como \"claro\" e \"escuro\". No trecho não há opostos."
+   ],
+   "dica": "Observe o que acontece com o nível da água de uma ação para a seguinte.",
+   "fonte": "Figuras de linguagem: gradação é a sequência de ideias em ordem crescente ou decrescente.",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Gradação sobe ou desce degraus: uma ideia mais forte, ou mais fraca, depois da outra."
+  },
+  {
+   "numero": 11,
+   "materia": "Conhecimentos gerais",
+   "assunto": "in6",
+   "enunciado": "Depois de invadir o computador de uma secretaria, um atacante deixou nele um programa que permite o seu retorno quando quiser, sem precisar repetir a invasão. Na classificação do CERT.br, esse código malicioso é o:",
+   "alternativas": [
+    "backdoor.",
+    "adware.",
+    "scareware.",
+    "keylogger."
+   ],
+   "gabarito": "A",
+   "comentario": "O backdoor, que em inglês quer dizer porta dos fundos, permite o retorno do invasor a um dispositivo já comprometido. As outras opções trazem códigos reais, mas com outra função.",
+   "comentarios": [
+    "É a porta dos fundos: garante ao invasor voltar ao dispositivo que já foi comprometido.",
+    "O adware é projetado para apresentar propagandas, e não para abrir caminho ao invasor.",
+    "O scareware assusta e engana o usuário, por exemplo com alertas falsos, para que ele faça algo.",
+    "O keylogger captura as teclas digitadas. É um tipo de spyware e serve para espionar."
+   ],
+   "dica": "Traduza os nomes do inglês e ligue cada um ao que o programa faz no caso.",
+   "fonte": "CERT.br, Cartilha de Segurança para Internet, fascículo Códigos Maliciosos",
+   "trecho": "Permite o retorno de um invasor a um dispositivo comprometido",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Back é trás, door é porta: o backdoor deixa a porta dos fundos aberta."
+  },
+  {
+   "numero": 12,
+   "materia": "Conhecimentos gerais",
+   "assunto": "in2",
+   "enunciado": "Uma servidora começou a usar o terminal do Ubuntu e anotou o efeito de quatro comandos. A pasta atual contém o arquivo plano.txt. Assinale a anotação INCORRETA.",
+   "alternativas": [
+    "mkdir relatorios cria uma pasta chamada relatorios.",
+    "cp plano.txt copia.txt cria uma cópia de plano.txt.",
+    "cat plano.txt apaga o arquivo plano.txt.",
+    "man cp abre o manual do comando cp."
+   ],
+   "gabarito": "C",
+   "comentario": "O comando cat mostra na tela o conteúdo do arquivo e também serve para juntar arquivos. Quem apaga é o rm. A banca trocou a função de um comando pela de outro.",
+   "comentarios": [
+    "O nome vem de make directory, criar diretório. O comando cria a pasta indicada.",
+    "O cp copia: o primeiro nome é a origem e o segundo é o destino. O arquivo original permanece.",
+    "O cat exibe o conteúdo de plano.txt no terminal, sem alterar nada. Para apagar, usa-se rm.",
+    "O man vem de manual e abre a página de instruções do comando informado."
+   ],
+   "dica": "Ligue cada comando à palavra em inglês que ele abrevia: make directory, copy, concatenate e manual.",
+   "fonte": "Ubuntu, tutorial de linha de comando para iniciantes",
+   "trecho": "cat is more than just a file viewer",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "cat mostra, cp copia, mv move, rm remove, mkdir cria pasta, man explica."
+  },
+  {
+   "numero": 13,
+   "materia": "Conhecimentos gerais",
+   "assunto": "ji1",
+   "enunciado": "No Planilhas Google, vários servidores preenchem a coluna Situação. O responsável quer que cada célula ofereça só as opções Pendente e Concluído, para escolher com um clique, e que outro texto seja rejeitado. O recurso adequado é:",
+   "alternativas": [
+    "a formatação condicional.",
+    "o menu suspenso.",
+    "a tabela dinâmica.",
+    "o congelamento de linhas."
+   ],
+   "gabarito": "B",
+   "comentario": "O menu suspenso, criado em Inserir ou em Dados, Validação de dados, mostra uma lista de opções na célula. Por padrão, o que não está na lista é rejeitado. As outras opções não controlam o que se digita.",
+   "comentarios": [
+    "Ela muda a cor ou o estilo da célula conforme o valor, mas não limita o que pode ser digitado.",
+    "Oferece a lista de valores aceitos na própria célula e, por padrão, rejeita o que estiver fora dela.",
+    "Ela resume e agrupa dados que já foram lançados. Não serve para controlar a digitação.",
+    "Congelar mantém linhas ou colunas visíveis ao rolar a tela, sem efeito sobre os valores digitados."
+   ],
+   "dica": "Separe os recursos que mudam a aparência dos que controlam a entrada de dados.",
+   "fonte": "Ajuda do Google, Como criar uma lista suspensa na célula",
+   "trecho": "Inserir > Menu suspenso",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ]
+  },
+  {
+   "numero": 14,
+   "materia": "Conhecimentos gerais",
+   "assunto": "lo3",
+   "enunciado": "A frota de um órgão tem 150 veículos, e 40% deles são motocicletas. O órgão vai comprar apenas motocicletas, até que elas passem a ser metade da frota. O número de motocicletas que serão compradas é:",
+   "alternativas": [
+    "10.",
+    "15.",
+    "25.",
+    "30."
+   ],
+   "gabarito": "D",
+   "comentario": "Hoje há 60 motocicletas (40% de 150) e 90 outros veículos. Como só entram motos, os outros continuam 90. Para ser metade da frota, as motos também precisam ser 90, e 90 menos 60 dá 30.",
+   "comentarios": [
+    "Com 10 motos a mais, seriam 70 em 160 veículos, o que dá 43,75%, ainda abaixo da metade.",
+    "É o resultado de tomar 10% de 150, mas a compra também aumenta o total: seriam 75 motos em 165 veículos.",
+    "Com 25 motos a mais, seriam 85 em 175 veículos, cerca de 48,6%, pouco abaixo da metade.",
+    "Ficam 90 motocicletas e 90 outros veículos, em uma frota de 180. É exatamente a metade."
+   ],
+   "dica": "Comece pelo grupo que não muda: os veículos que não são motocicletas.",
+   "fonte": "Cálculo: 0,40 x 150 = 60; 150 - 60 = 90; 90 - 60 = 30. Conferindo: 90 ÷ 180 = 50%.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Quando o total também muda, trabalhe com a parte que ficou parada."
+  },
+  {
+   "numero": 15,
+   "materia": "Conhecimentos gerais",
+   "assunto": "jx1",
+   "enunciado": "Um plantão começou às 6h45 e terminou às 15h10, com uma única pausa de 1h20. O tempo restante foi dividido em cinco turnos de mesma duração. Cada turno durou:",
+   "alternativas": [
+    "1h05.",
+    "1h15.",
+    "1h25.",
+    "1h41."
+   ],
+   "gabarito": "C",
+   "comentario": "De 6h45 a 15h10 passam 8h25, ou 505 minutos. Sem a pausa de 80 minutos, restam 425. Dividindo por 5, cada turno tem 85 minutos, que são 1h25.",
+   "comentarios": [
+    "Cinco turnos de 65 minutos somam 325 minutos, 100 a menos que o tempo disponível.",
+    "Cinco turnos de 75 minutos somam 375 minutos, e ainda sobrariam 50.",
+    "Cinco turnos de 85 minutos somam 425 minutos, exatamente o tempo sem a pausa.",
+    "É o que se obtém ao dividir os 505 minutos sem descontar a pausa de 1h20."
+   ],
+   "dica": "Passe tudo para minutos antes de subtrair e dividir.",
+   "fonte": "Cálculo: 15h10 - 6h45 = 505 min; 505 - 80 = 425; 425 ÷ 5 = 85 min = 1h25.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "numero": 16,
+   "materia": "Conhecimentos gerais",
+   "assunto": "lo1",
+   "enunciado": "Considere verdadeiras as três frases: \"A viatura sai se, e somente se, o rádio funciona\"; \"Se a viatura sai, então Ivo dirige\"; \"Ivo não dirige\". É correto concluir que:",
+   "alternativas": [
+    "a viatura não sai e o rádio não funciona.",
+    "a viatura não sai e o rádio funciona.",
+    "a viatura sai e o rádio funciona.",
+    "a viatura sai e o rádio não funciona."
+   ],
+   "gabarito": "A",
+   "comentario": "Ivo não dirige; logo, pela segunda frase, a viatura não sai, pois, se saísse, ele dirigiria. No \"se, e somente se\", as duas partes têm sempre o mesmo valor. Então o rádio também não funciona.",
+   "comentarios": [
+    "Negar que Ivo dirige obriga a negar a saída da viatura, e a bicondicional leva a negar o rádio.",
+    "No \"se, e somente se\", rádio funcionando obrigaria a viatura a sair. Os dois valores têm de ser iguais.",
+    "Se a viatura saísse, Ivo dirigiria, o que contraria a terceira frase.",
+    "Contraria a terceira frase e ainda dá valores diferentes às duas partes da bicondicional."
+   ],
+   "dica": "Comece pela frase simples, que não tem conectivo, e volte para a anterior.",
+   "fonte": "Lógica: contrapositiva da condicional e valores iguais na bicondicional. Tabela-verdade conferida.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Se, e somente se: os dois lados andam juntos, ambos verdadeiros ou ambos falsos."
+  },
+  {
+   "numero": 17,
+   "materia": "Conhecimentos gerais",
+   "assunto": "jx1",
+   "enunciado": "Em sete dias, um posto registrou estes números de atendimentos: 4, 9, 6, 9, 12, 5 e um sétimo valor, que ficou ilegível. Sabe-se que a média dos sete dias foi 8. A mediana dos sete valores é:",
+   "alternativas": [
+    "6.",
+    "8.",
+    "9.",
+    "11."
+   ],
+   "gabarito": "C",
+   "comentario": "A soma dos sete dias é 8 vezes 7, igual a 56. Os seis valores legíveis somam 45; portanto, falta 11. Em ordem, fica 4, 5, 6, 9, 9, 11 e 12, e o valor central é o quarto: 9.",
+   "comentarios": [
+    "Na lista ordenada, 6 é o terceiro valor. O valor central de sete números é o quarto.",
+    "Esse número é a média, já informada no enunciado. A mediana é o valor do meio da lista em ordem.",
+    "Com a lista completa em ordem crescente, é o quarto valor, com três de cada lado.",
+    "Esse é o valor ilegível, encontrado pela média. Falta ainda ordenar a lista e achar o centro."
+   ],
+   "dica": "Use a média para achar o valor que falta. Só depois ponha a lista em ordem.",
+   "fonte": "Cálculo: 7 x 8 = 56; 56 - 45 = 11; em ordem 4, 5, 6, 9, 9, 11, 12; quarto termo: 9.",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    null,
+    null
+   ],
+   "macete": "Média: soma dividida pela quantidade. Mediana: o valor do meio, com a lista em ordem."
+  },
+  {
+   "numero": 18,
+   "materia": "Conhecimentos gerais",
+   "assunto": "ja1",
+   "enunciado": "Joelma, moradora da cidade, leu o edital de uma licitação da Prefeitura e encontrou uma exigência que considera ilegal. Ela não tem empresa e não vai participar da disputa. Pela Lei nº 14.133/2021, quanto à impugnação do edital, Joelma:",
+   "alternativas": [
+    "não pode apresentá-la, pois a lei a reserva aos licitantes.",
+    "pode apresentá-la até 3 dias úteis antes da abertura do certame.",
+    "pode apresentá-la até 5 dias úteis antes da abertura do certame.",
+    "não pode apresentá-la, pois a lei a reserva aos órgãos de controle."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 164 diz que qualquer pessoa é parte legítima para impugnar o edital por irregularidade. O pedido deve ser protocolado até 3 dias úteis antes da data de abertura. A banca troca quem pode pedir e o número de dias.",
+   "comentarios": [
+    "A lei fala em qualquer pessoa. Não é preciso ser licitante nem ter empresa.",
+    "Qualquer pessoa é parte legítima, e o limite é de 3 dias úteis antes da data de abertura.",
+    "O pedido é possível, mas o limite do art. 164 é de 3 dias úteis, e não de 5.",
+    "Os órgãos de controle fiscalizam a licitação, mas a impugnação do edital é aberta a qualquer pessoa."
+   ],
+   "dica": "Pense em duas perguntas: quem pode pedir e quantos dias úteis antes da abertura.",
+   "fonte": "Lei 14.133/2021, art. 164, caput",
+   "trecho": "Qualquer pessoa é parte legítima para impugnar edital de licitação",
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "numero",
+    "orgao"
+   ],
+   "macete": "Impugnar edital: qualquer pessoa, até 3 dias úteis antes da abertura."
+  },
+  {
+   "numero": 19,
+   "materia": "Conhecimentos gerais",
+   "assunto": "di1",
+   "enunciado": "Um servidor efetivo do Município foi eleito Deputado Estadual e ficou afastado do cargo durante o mandato. Ao voltar, perguntou como ficaria o tempo desse afastamento. Pela Constituição Federal, esse tempo de serviço será contado:",
+   "alternativas": [
+    "apenas para aposentadoria, sem efeito em promoções.",
+    "apenas para aposentadoria e promoção por antiguidade.",
+    "para todos os efeitos legais, sem exceção.",
+    "para todos os efeitos legais, exceto promoção por merecimento."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 38, IV, manda contar o tempo para todos os efeitos legais e abre uma única exceção: a promoção por merecimento. A banca corta a exceção ou reduz a regra a um só efeito.",
+   "comentarios": [
+    "A Constituição não limita a contagem à aposentadoria. A regra é valer para todos os efeitos legais.",
+    "Esses dois efeitos entram na contagem, mas a lista não para neles. A regra alcança todos, com uma ressalva.",
+    "Existe uma ressalva expressa: o tempo não conta para a promoção por merecimento.",
+    "É o texto do art. 38, IV: conta para tudo, menos para a promoção que depende do desempenho no cargo."
+   ],
+   "dica": "Lembre duas coisas do art. 38: o alcance da contagem do tempo e se há alguma ressalva.",
+   "fonte": "CF, art. 38, IV",
+   "trecho": "seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento",
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    "lista",
+    null
+   ],
+   "macete": "Mandato com afastamento: conta tudo, menos merecimento."
+  },
+  {
+   "numero": 20,
+   "materia": "Conhecimentos gerais",
+   "assunto": "di2",
+   "enunciado": "A Prefeitura vendeu um terreno público por preço muito abaixo do valor real. Celeste, cidadã em dia com seus direitos políticos, quer pedir na Justiça a anulação da venda, lesiva ao patrimônio público. Conforme o art. 5º da Constituição, ela pode propor:",
+   "alternativas": [
+    "ação popular, isenta de custas, salvo comprovada má-fé.",
+    "ação popular, com custas, mesmo que esteja de boa-fé.",
+    "mandado de injunção, isento de custas, salvo comprovada má-fé.",
+    "habeas data, isento de custas, salvo comprovada má-fé."
+   ],
+   "gabarito": "A",
+   "comentario": "A ação popular serve ao cidadão que quer anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural. O autor fica isento de custas e do ônus da sucumbência, salvo comprovada má-fé.",
+   "comentarios": [
+    "O art. 5º, LXXIII, dá a ação a qualquer cidadão e só afasta a isenção se a má-fé for comprovada.",
+    "A ação é essa, mas a regra é a isenção de custas. A cobrança depende de má-fé comprovada.",
+    "O mandado de injunção cabe quando falta norma que torne viável o exercício de um direito.",
+    "O habeas data serve para conhecer ou corrigir informações da própria pessoa em bancos de dados."
+   ],
+   "dica": "Veja o que ela pretende proteger: um direito só dela ou um bem que é de todos?",
+   "fonte": "CF, art. 5º, LXXIII",
+   "trecho": "qualquer cidadão é parte legítima para propor ação popular que vise a anular ato lesivo ao patrimônio público",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Ação popular: cidadão, ato lesivo, sem custas, salvo má-fé."
+  },
+  {
+   "numero": 21,
+   "materia": "Conhecimentos específicos",
+   "assunto": "normas",
+   "enunciado": "Uma avenida tem três faixas no mesmo sentido. Odete dirige pela faixa do meio e percebe que o carro de trás quer ultrapassá-la. Segundo o art. 30 do CTB, ela deverá:",
+   "alternativas": [
+    "passar para a faixa da direita, sem acelerar a marcha.",
+    "passar para a faixa da esquerda, sem acelerar a marcha.",
+    "manter-se na faixa em que está e acelerar a marcha.",
+    "manter-se na faixa em que está, sem acelerar a marcha."
+   ],
+   "gabarito": "D",
+   "comentario": "O art. 30 separa duas situações. Quem está na faixa da esquerda vai para a da direita. Quem está nas demais faixas permanece onde está. Nas duas, é proibido acelerar.",
+   "comentarios": [
+    "Essa é a conduta de quem circula pela faixa da esquerda. Odete está na do meio.",
+    "O Código não manda ninguém ir para a esquerda ao ser ultrapassado. Isso fecharia a passagem.",
+    "Permanecer na faixa está de acordo com a lei, mas acelerar é vedado nas duas situações.",
+    "É a regra do inciso II, para quem circula pelas demais faixas: ficar nela e não acelerar."
+   ],
+   "dica": "O artigo trata de modo diferente a faixa da esquerda e as demais. Localize a de Odete.",
+   "fonte": "CTB, art. 30, II",
+   "trecho": "se estiver circulando pelas demais faixas, manter-se naquela na qual está circulando, sem acelerar a marcha",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "verbo",
+    null
+   ],
+   "macete": "Na esquerda, saia para a direita. Nas demais, fique. Nunca acelere."
+  },
+  {
+   "numero": 22,
+   "materia": "Conhecimentos específicos",
+   "assunto": "normas",
+   "enunciado": "Em uma rodovia de pista única e mão dupla, Sandro segue atrás de um caminhão lento. O trecho é reto, plano e com boa visibilidade, e ele está chegando a um cruzamento. Quanto à ultrapassagem nesse ponto, o CTB a considera:",
+   "alternativas": [
+    "permitida, porque há visibilidade suficiente no trecho.",
+    "proibida, por ocorrer nas proximidades de interseção.",
+    "permitida, se Sandro indicar a manobra com antecedência.",
+    "proibida, por se tratar de rodovia com pista única."
+   ],
+   "gabarito": "B",
+   "comentario": "O art. 33 proíbe ultrapassar nas interseções e suas proximidades. O cruzamento é uma interseção, e nem a boa visibilidade nem a seta afastam a proibição. A pista única, sozinha, não impede a manobra.",
+   "comentarios": [
+    "A visibilidade importa em curvas e aclives. Perto da interseção, a manobra é vedada do mesmo modo.",
+    "O art. 33 veda a ultrapassagem nas interseções e suas proximidades, qualquer que seja a visibilidade.",
+    "Sinalizar é dever de quem ultrapassa em local permitido. A seta não libera um ponto proibido.",
+    "Em pista única e mão dupla a ultrapassagem é possível, fora dos trechos que a lei e a sinalização vedam."
+   ],
+   "dica": "O enunciado descreve vários dados da via. Descubra qual deles o Código trata como impedimento.",
+   "fonte": "CTB, art. 33",
+   "trecho": "Nas interseções e suas proximidades, o condutor não poderá efetuar ultrapassagem.",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Cruzamento à frente: não ultrapasse, nem com visão livre."
+  },
+  {
+   "numero": 23,
+   "materia": "Conhecimentos específicos",
+   "assunto": "normas",
+   "enunciado": "Uma equipe estuda as regras do CTB para veículos de socorro, de polícia e de fiscalização. Analise as afirmativas.\n\nI. Ao ouvirem o alarme sonoro, os pedestres deverão aguardar no passeio e atravessar só depois que o veículo passar.\nII. O alarme sonoro e a iluminação intermitente só poderão ser usados na efetiva prestação de serviço de urgência.\nIII. Cabe ao Prefeito dispor sobre a aplicação dessas regras especiais aos veículos oficiais descaracterizados.\n\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "A",
+   "comentario": "As duas primeiras repetem o art. 29, VII, alíneas b e c. A terceira troca a autoridade: em situações especiais, quem pode dispor sobre os veículos descaracterizados é a autoridade máxima federal de segurança pública.",
+   "comentarios": [
+    "As duas trazem o texto do art. 29, VII, b e c. A terceira erra a autoridade competente.",
+    "A afirmativa III atribui ao Prefeito um ato que o § 4º reserva à autoridade máxima federal de segurança pública.",
+    "A afirmativa III erra a autoridade, e a I ficou de fora, embora repita a regra sobre os pedestres.",
+    "Duas afirmativas estão de acordo com a lei, mas a que cita o Prefeito contraria o § 4º do art. 29."
+   ],
+   "dica": "Nas duas primeiras, confira a conduta. Na última, confira quem tem o poder de decidir.",
+   "fonte": "CTB, art. 29, VII, b e c, e § 4º",
+   "trecho": "ato da autoridade máxima federal de segurança pública poderá dispor sobre a aplicação das exceções",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao"
+   ]
+  },
+  {
+   "numero": 24,
+   "materia": "Conhecimentos específicos",
+   "assunto": "snt",
+   "enunciado": "Em uma aula sobre o Sistema Nacional de Trânsito, a professora apresentou quatro frases sobre o Conselho Nacional de Trânsito (Contran). De acordo com o CTB, assinale a INCORRETA.",
+   "alternativas": [
+    "Tem sede no Distrito Federal e é composto de Ministros de Estado.",
+    "Tem como Secretário-Executivo o dirigente do órgão máximo executivo de trânsito da União.",
+    "Dá direito a voto aos representantes de entidades setoriais convidados para suas reuniões.",
+    "É presidido pelo Ministro a que estiver subordinado o órgão máximo executivo de trânsito da União."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 10-A permite convidar representantes de órgãos e entidades setoriais, mas sem direito a voto. A banca retirou o \"sem\". As outras frases seguem o caput e os §§ 3º-A e 5º do art. 10.",
+   "comentarios": [
+    "O art. 10 traz a sede no Distrito Federal e a composição por Ministros de áreas como saúde e educação.",
+    "O § 5º do art. 10 entrega a Secretaria-Executiva a esse dirigente.",
+    "Os convidados participam das reuniões sem direito a voto, conforme o art. 10-A.",
+    "É a regra do § 3º-A do art. 10: a presidência acompanha a subordinação do órgão da União."
+   ],
+   "dica": "Confira o papel de cada um: quem compõe, quem preside, quem secretaria e quem vota.",
+   "fonte": "CTB, art. 10, caput e §§ 3º-A e 5º, e art. 10-A",
+   "trecho": "Poderão ser convidados a participar de reuniões do Contran, sem direito a voto",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Convidado do Contran fala, mas não vota."
+  },
+  {
+   "numero": 25,
+   "materia": "Conhecimentos específicos",
+   "assunto": "snt",
+   "enunciado": "O órgão executivo de trânsito de um Município recebeu a cobrança dos dados estatísticos locais, usados na estatística geral de trânsito do país. O diretor quer saber se o envio é escolha do Município e de quanto em quanto tempo ocorre. Segundo o art. 19 do CTB, o fornecimento é:",
+   "alternativas": [
+    "facultativo, mês a mês.",
+    "obrigatório, mês a mês.",
+    "obrigatório, ano a ano.",
+    "facultativo, ano a ano."
+   ],
+   "gabarito": "B",
+   "comentario": "O § 3º do art. 19 determina que os órgãos executivos de trânsito e rodoviários de todos os entes forneçam, obrigatoriamente, mês a mês, os dados estatísticos. A banca troca o dever por faculdade e o mês pelo ano.",
+   "comentarios": [
+    "A periodicidade é essa, mas o envio não é escolha: a lei usa a palavra \"obrigatoriamente\".",
+    "O § 3º reúne os dois pontos: o fornecimento é dever dos órgãos e acontece mês a mês.",
+    "O dever existe, porém a lei fixou envio mensal, e não anual.",
+    "O § 3º diz o contrário nos dois pontos: há obrigação, e ela se cumpre mês a mês."
+   ],
+   "dica": "São duas decisões: se há dever e qual é o intervalo. Resolva uma de cada vez.",
+   "fonte": "CTB, art. 19, X e § 3º",
+   "trecho": "fornecerão, obrigatoriamente, mês a mês, os dados estatísticos",
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "numero",
+    "verbo"
+   ],
+   "macete": "Estatística de trânsito: obrigatória e mensal."
+  },
+  {
+   "numero": 26,
+   "materia": "Conhecimentos específicos",
+   "assunto": "infracoes",
+   "enunciado": "Heloísa mora em Jaguaribe, onde seu carro está licenciado, e foi multada por infração cometida em outro Estado. Ela quer recorrer sem viajar até lá. Conforme o art. 287 do CTB, o recurso poderá ser apresentado:",
+   "alternativas": [
+    "à Polícia Militar da cidade em que foi cometida a infração.",
+    "ao Contran, por envolver órgãos de Estados diferentes.",
+    "ao órgão da União que mantém o registro das infrações.",
+    "ao órgão de trânsito da residência ou domicílio da infratora."
+   ],
+   "gabarito": "D",
+   "comentario": "Se a infração ocorre em localidade diversa daquela do licenciamento do veículo, o recurso pode ser entregue ao órgão de trânsito da residência ou domicílio do infrator. Esse órgão o remete, de pronto, à autoridade que impôs a penalidade.",
+   "comentarios": [
+    "A Polícia Militar fiscaliza mediante convênio. Ela não recebe recurso de multa pelo art. 287.",
+    "O Contran é órgão normativo e consultivo. Receber recurso de multa de infrator não é papel dele.",
+    "Manter o registro das infrações é tarefa administrativa e não faz desse órgão o destino do recurso.",
+    "É a facilidade do art. 287. Quem recebe o recurso deve remetê-lo à autoridade que aplicou a penalidade."
+   ],
+   "dica": "A regra existe para facilitar a vida de quem foi multado longe de casa.",
+   "fonte": "CTB, art. 287, caput e parágrafo único",
+   "trecho": "o recurso poderá ser apresentado junto ao órgão ou entidade de trânsito da residência ou domicílio do infrator",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "macete": "Multa longe de casa: entregue o recurso perto de casa, e o órgão o encaminha."
+  },
+  {
+   "numero": 27,
+   "materia": "Conhecimentos específicos",
+   "assunto": "infracoes",
+   "enunciado": "Um ônibus com registrador instantâneo de velocidade e tempo, o tacógrafo, envolveu-se em um sinistro com vítima. No local estão o agente de trânsito, o delegado, o dono da empresa e o perito oficial encarregado do levantamento. Segundo o CTB, o disco do aparelho poderá ser retirado somente:",
+   "alternativas": [
+    "pelo agente de trânsito.",
+    "pelo delegado de polícia.",
+    "pelo perito oficial.",
+    "pelo proprietário do veículo."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 279 reserva a retirada do disco, ou da unidade que armazena o registro, ao perito oficial encarregado do levantamento pericial. A regra protege a prova. A banca oferece autoridades que também atuam no caso.",
+   "comentarios": [
+    "O agente atende a ocorrência e sinaliza o local, mas não pode retirar o disco do aparelho.",
+    "O delegado conduz a investigação. O recolhimento do registro, porém, é ato do perito.",
+    "O CTB diz \"somente o perito oficial encarregado do levantamento pericial\".",
+    "O dono tem interesse no resultado, e a lei afasta justamente o risco de a prova ser alterada."
+   ],
+   "dica": "O registro do aparelho serve de prova. Lembre a quem a lei confia essa prova.",
+   "fonte": "CTB, art. 279",
+   "trecho": "somente o perito oficial encarregado do levantamento pericial poderá retirar o disco ou unidade armazenadora do registro",
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "macete": "Sinistro com vítima e tacógrafo: só o perito mexe no disco."
+  },
+  {
+   "numero": 28,
+   "materia": "Conhecimentos específicos",
+   "assunto": "sinalizacao",
+   "enunciado": "Um Município desenhou por conta própria uma placa triangular azul, que não consta do CTB nem da legislação complementar, e quer instalá-la nas ruas. Não há autorização para uso experimental. De acordo com o art. 80 do CTB, a utilização dessa placa é:",
+   "alternativas": [
+    "vedada, por não estar prevista nas normas de trânsito.",
+    "permitida, se houver lei municipal que a aprove.",
+    "permitida, se ficar restrita às vias locais.",
+    "vedada, salvo se instalada junto a outra placa oficial."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 80 manda usar a sinalização prevista no Código e na legislação complementar e veda qualquer outra. A única abertura é o uso experimental autorizado pelo órgão máximo executivo de trânsito da União, afastado no enunciado.",
+   "comentarios": [
+    "A sinalização é padronizada em todo o país. O art. 80 veda a utilização de qualquer outra.",
+    "Lei municipal não cria sinal de trânsito. O padrão vem do CTB e das normas do Contran.",
+    "A proibição não depende do tipo de via. Ela vale também nas vias locais.",
+    "O Código não traz essa ressalva. Pôr a placa ao lado de uma oficial não a torna regular."
+   ],
+   "dica": "Pergunte quem define os sinais de trânsito no país e que espaço sobra para a criação local.",
+   "fonte": "CTB, art. 80, caput e § 2º",
+   "trecho": "destinada a condutores e pedestres, vedada a utilização de qualquer outra",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Placa fora do CTB e das normas do Contran não entra na via."
+  },
+  {
+   "numero": 29,
+   "materia": "Conhecimentos específicos",
+   "assunto": "habilitacao",
+   "enunciado": "Rute é taxista e exerce atividade remunerada ao veículo. Seu irmão Davi dirige só para uso próprio. Os dois já têm CNH e vão se submeter de novo ao exame de aptidão física e mental para renová-la. Conforme o art. 147 do CTB, nessa renovação, a avaliação psicológica:",
+   "alternativas": [
+    "será incluída nos exames de ambos.",
+    "será incluída apenas no exame de Davi.",
+    "será dispensada nos exames de ambos.",
+    "será incluída apenas no exame de Rute."
+   ],
+   "gabarito": "D",
+   "comentario": "Pelo § 3º do art. 147, quem exerce atividade remunerada ao veículo passa pela avaliação psicológica sempre que faz o exame de aptidão. Para os demais, ela aparece apenas no exame da primeira habilitação.",
+   "comentarios": [
+    "Davi não exerce atividade remunerada. Para ele, a avaliação só era exigida na primeira habilitação.",
+    "Inverte a regra. É o motorista profissional que repete a avaliação a cada exame.",
+    "A dispensa alcança só Davi. Rute, que trabalha ao volante, repete a avaliação.",
+    "Ela exerce atividade remunerada ao veículo e, por isso, repete a avaliação sempre que faz o exame."
+   ],
+   "dica": "Repare no que diferencia os dois irmãos e na etapa da habilitação em que estão.",
+   "fonte": "CTB, art. 147, § 3º",
+   "trecho": "incluindo-se esta avaliação para os demais candidatos apenas no exame referente à primeira habilitação",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Vive do volante: psicológico sempre. Os demais: só na primeira habilitação."
+  },
+  {
+   "numero": 30,
+   "materia": "Conhecimentos específicos",
+   "assunto": "crimes",
+   "enunciado": "Um grupo de estudos fez quatro anotações sobre a suspensão da habilitação aplicada pelo juiz nos crimes de trânsito. Conforme o CTB, assinale a INCORRETA.",
+   "alternativas": [
+    "Pode ser imposta de forma isolada ou junto com outras penalidades.",
+    "Começa a correr mesmo que o condenado esteja recolhido à prisão pela condenação.",
+    "Será aplicada ao reincidente em crime do CTB, sem prejuízo das demais sanções penais.",
+    "Será comunicada ao Contran e ao órgão de trânsito do Estado em que o réu tem domicílio."
+   ],
+   "gabarito": "B",
+   "comentario": "O § 2º do art. 293 diz que a penalidade não se inicia enquanto o sentenciado estiver recolhido a estabelecimento prisional por condenação penal. As outras frases seguem os arts. 292, 296 e 295.",
+   "comentarios": [
+    "O art. 292 admite a imposição isolada ou cumulativa com outras penalidades.",
+    "É o contrário: a suspensão não se inicia durante o recolhimento por efeito de condenação penal.",
+    "O art. 296 manda o juiz aplicar a suspensão ao reincidente, além das outras sanções.",
+    "O art. 295 prevê a comunicação pela autoridade judiciária a esses dois órgãos."
+   ],
+   "dica": "Confira quatro pontos: como se aplica, quando começa, a quem se impõe e a quem se comunica.",
+   "fonte": "CTB, arts. 292, 293, § 2º, 295 e 296",
+   "trecho": "não se inicia enquanto o sentenciado, por efeito de condenação penal, estiver recolhido a estabelecimento prisional",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "macete": "Preso pela condenação: o prazo da suspensão só começa depois."
+  },
+  {
+   "numero": 31,
+   "materia": "Conhecimentos específicos",
+   "assunto": "res1",
+   "enunciado": "Em uma fiscalização de rotina, sem sinistro, o agente convida Gilmar a soprar o etilômetro. Ele não apresenta nenhum sinal de alteração e alega que, por isso, não pode ser submetido ao procedimento. Segundo a Resolução Contran nº 1.031/2026, a alegação:",
+   "alternativas": [
+    "procede, pois são exigidos ao menos dois sinais de alteração.",
+    "procede, pois fora de sinistro o teste depende de ordem judicial.",
+    "não procede, pois qualquer condutor fiscalizado pode ser submetido.",
+    "não procede, pois o teste é obrigatório para todo condutor abordado."
+   ],
+   "gabarito": "C",
+   "comentario": "O § 1º do art. 2º permite submeter ao procedimento, a critério do agente, qualquer condutor alvo de fiscalização, mesmo sem nenhum sinal de alteração. A banca mistura essa regra com a dos dois sinais, que serve para comprovar o estado sem o aparelho.",
+   "comentarios": [
+    "Os dois sinais servem para constatar a alteração sem aparelho. Não são condição para propor o teste.",
+    "A resolução não pede ordem judicial. A fiscalização é procedimento de rotina dos órgãos de trânsito.",
+    "A norma alcança qualquer condutor fiscalizado, ainda que ele não mostre sinal algum de alteração.",
+    "A norma diz que ele poderá ser submetido, a critério do agente. Não manda testar todos os abordados."
+   ],
+   "dica": "Diferencie o que autoriza o teste do que comprova a alteração sem o aparelho.",
+   "fonte": "Res. Contran 1.031/2026, art. 2º, § 1º",
+   "trecho": "ainda que não apresente nenhum sinal de alteração da capacidade psicomotora",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "verbo"
+   ],
+   "macete": "Teste: qualquer condutor fiscalizado. Dois sinais: para comprovar sem aparelho."
+  },
+  {
+   "numero": 32,
+   "materia": "Conhecimentos específicos",
+   "assunto": "jr1",
+   "enunciado": "Lauro dirigia o carro da prima quando foi autuado e assinou o auto de infração, que trazia a data final para a defesa. Ele não é o proprietário nem o principal condutor identificado do veículo. Pela Resolução Contran nº 918/2022, esse auto assinado:",
+   "alternativas": [
+    "não vale como notificação da autuação, pois Lauro não é proprietário nem principal condutor.",
+    "vale como notificação da autuação, pois basta a assinatura de quem dirigia o veículo.",
+    "vale como notificação da autuação, pois basta trazer a data final para a defesa.",
+    "não vale como notificação da autuação, pois auto assinado nunca tem esse efeito."
+   ],
+   "gabarito": "A",
+   "comentario": "O § 5º do art. 3º faz o auto valer como notificação da autuação quando quem assina é o condutor e também o proprietário ou o principal condutor identificado, e o auto traz a data final da defesa. Falta a Lauro a primeira condição; por isso, o órgão ainda deve expedir a notificação.",
+   "comentarios": [
+    "Falta a ligação com o veículo que a norma exige de quem assina. O órgão ainda expedirá a notificação.",
+    "A assinatura do condutor só basta quando ele também é proprietário ou principal condutor identificado.",
+    "A data final da defesa é uma das condições, mas não a única. Importa também quem assinou.",
+    "O auto assinado pode ter esse efeito, quando as condições do § 5º aparecem juntas."
+   ],
+   "dica": "A norma pede condições somadas. Confira quem assinou e o que constava do auto.",
+   "fonte": "Res. Contran 918/2022, art. 3º, § 5º",
+   "trecho": "O AIT valerá como NA quando for assinado pelo condutor",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "palavra"
+   ],
+   "macete": "Auto vale como notificação: condutor que é dono ou principal condutor, mais a data da defesa."
+  },
+  {
+   "numero": 33,
+   "materia": "Conhecimentos específicos",
+   "assunto": "jm1",
+   "enunciado": "Um agente revisa placas de regulamentação e marcas no pavimento. Conforme os volumes I e IV do Manual Brasileiro de Sinalização de Trânsito, analise as afirmativas.\n\nI. A placa R-28 indica que a via de sentido único passa a ter duplo sentido de circulação.\nII. A linha de retenção é branca e mostra ao condutor o limite em que deve parar o veículo.\nIII. A linha que indica proibição de estacionamento ou parada ao longo da pista é branca.\n\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "I e II, apenas.",
+    "II e III, apenas.",
+    "I, II e III."
+   ],
+   "gabarito": "B",
+   "comentario": "A R-28 avisa o começo do duplo sentido, e a linha de retenção, branca, marca onde parar. A linha que proíbe estacionar ou parar é amarela. A banca trocou apenas a cor, que é o ponto mais cobrado do volume IV.",
+   "comentarios": [
+    "Falta a afirmativa II, que descreve bem a linha de retenção: branca e com a função de limitar a parada.",
+    "As duas repetem o Manual. A III erra a cor, porque a linha de proibição de estacionar é amarela.",
+    "A afirmativa III erra a cor, e a I, que ficou de fora, está de acordo com o volume I.",
+    "Nem todas valem: a marca que proíbe estacionar ou parar é amarela, e não branca."
+   ],
+   "dica": "Na sinalização horizontal, confira primeiro a cor e só depois a função da linha.",
+   "fonte": "Manual Brasileiro de Sinalização de Trânsito, volume I (R-28) e volume IV (LRE e LPP), edição de 2022",
+   "trecho": "a via de sentido único de circulação passa a ser de sentido duplo",
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Linha que proíbe estacionar é amarela. Linha que manda parar no cruzamento é branca."
+  },
+  {
+   "numero": 34,
+   "materia": "Conhecimentos específicos",
+   "assunto": "di1",
+   "enunciado": "Uma lei exige que a interdição de estabelecimento seja feita por termo escrito e fundamentado. A autoridade competente encontrou a irregularidade prevista em lei, mas interditou uma oficina só com uma ordem falada. Segundo a Lei nº 4.717/1965, a falta dessa formalidade é vício de:",
+   "alternativas": [
+    "forma.",
+    "motivo.",
+    "competência.",
+    "finalidade."
+   ],
+   "gabarito": "A",
+   "comentario": "O vício de forma é a omissão, ou a observância incompleta ou irregular, de formalidades indispensáveis à existência ou seriedade do ato. O enunciado afasta os outros defeitos: a autoridade era competente e a irregularidade existia.",
+   "comentarios": [
+    "A lei exigia termo escrito, e a ordem foi verbal. Faltou formalidade indispensável ao ato.",
+    "O motivo é o fato e o direito que justificam o ato. A irregularidade existia e estava prevista em lei.",
+    "O enunciado informa que a autoridade podia interditar. O defeito não está em quem agiu.",
+    "O desvio de finalidade ocorre quando se busca fim diverso do previsto. Nada no caso indica isso."
+   ],
+   "dica": "Elimine os elementos que o próprio enunciado diz estarem em ordem.",
+   "fonte": "Lei 4.717/1965, art. 2º, b, e parágrafo único, b",
+   "trecho": "o vício de forma consiste na omissão ou na observância incompleta ou irregular de formalidades",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Quem: competência. Como: forma. Por quê: motivo. Para quê: finalidade."
+  },
+  {
+   "numero": 35,
+   "materia": "Conhecimentos específicos",
+   "assunto": "di1",
+   "enunciado": "No uso do poder hierárquico, a diretora de um órgão federal delegou a um chefe de setor a assinatura de autorizações, por um ano. Passados três meses, ela quer retomar a tarefa. Pela Lei nº 9.784/1999, a delegação pode ser revogada:",
+   "alternativas": [
+    "somente ao fim do prazo fixado no ato.",
+    "somente com a concordância do chefe de setor.",
+    "a qualquer tempo, pela autoridade delegada.",
+    "a qualquer tempo, pela autoridade delegante."
+   ],
+   "gabarito": "D",
+   "comentario": "O § 2º do art. 14 diz que o ato de delegação é revogável a qualquer tempo pela autoridade delegante. O prazo fixado não prende quem delegou. A banca troca delegante, quem transfere, por delegada, quem recebe.",
+   "comentarios": [
+    "A duração consta do ato, mas não impede a revogação antes do fim. A lei diz a qualquer tempo.",
+    "A lei não pede a concordância de quem recebeu a tarefa. A decisão cabe a quem delegou.",
+    "Autoridade delegada é a que recebe a tarefa. A lei dá o poder de revogar à que a transferiu.",
+    "Quem transfere a competência continua titular dela e pode retomá-la quando quiser."
+   ],
+   "dica": "Observe com cuidado o final das palavras: \"-ante\" é quem age, \"-ada\" é quem recebe.",
+   "fonte": "Lei 9.784/1999, art. 14, § 2º",
+   "trecho": "é revogável a qualquer tempo pela autoridade delegante",
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "macete": "Delegante dá e pode tomar de volta, a qualquer tempo."
+  },
+  {
+   "numero": 36,
+   "materia": "Conhecimentos específicos",
+   "assunto": "gu8",
+   "enunciado": "Mateus nasceu em Angola, país de língua portuguesa, mora no Brasil e quer se naturalizar pela regra constitucional própria dos originários desses países. Nos termos do art. 12 da Constituição, exige-se dele apenas:",
+   "alternativas": [
+    "residência por cinco anos ininterruptos e idoneidade moral.",
+    "residência por mais de quinze anos ininterruptos e ausência de condenação penal.",
+    "residência por um ano ininterrupto e idoneidade moral.",
+    "residência permanente e reciprocidade em favor de brasileiros."
+   ],
+   "gabarito": "C",
+   "comentario": "Para os originários de países de língua portuguesa, a Constituição pede só um ano ininterrupto de residência e idoneidade moral. As erradas trazem um prazo inventado e as regras de outros dois casos do mesmo artigo.",
+   "comentarios": [
+    "O segundo requisito existe, mas o prazo é de um ano, e não de cinco.",
+    "Essa é a regra dos estrangeiros de qualquer nacionalidade, no art. 12, II, b.",
+    "É o texto do art. 12, II, a, feito para os originários de países de língua portuguesa.",
+    "Essa é a regra dos portugueses do § 1º, que recebem direitos de brasileiro sem se naturalizar."
+   ],
+   "dica": "O artigo traz regras separadas para grupos diferentes. Identifique o grupo de Mateus.",
+   "fonte": "CF, art. 12, II, a",
+   "trecho": "exigidas aos originários de países de língua portuguesa apenas residência por um ano ininterrupto e idoneidade moral",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Língua portuguesa: 1 ano e idoneidade. Qualquer nacionalidade: mais de 15 anos e sem condenação penal."
+  },
+  {
+   "numero": 37,
+   "materia": "Conhecimentos específicos",
+   "assunto": "di2",
+   "enunciado": "A comerciante Zenaide, que paga tributos na cidade, quer examinar as contas do Município e questionar a legitimidade de uma despesa. Conforme o art. 31 da Constituição, essas contas ficarão, anualmente, à disposição:",
+   "alternativas": [
+    "de qualquer contribuinte, durante trinta dias.",
+    "de qualquer contribuinte, durante sessenta dias.",
+    "apenas dos Vereadores, durante sessenta dias.",
+    "apenas dos Vereadores, durante trinta dias."
+   ],
+   "gabarito": "B",
+   "comentario": "O § 3º do art. 31 deixa as contas dos Municípios por sessenta dias, todo ano, à disposição de qualquer contribuinte, que pode questionar a legitimidade delas nos termos da lei. A banca mexe no prazo e em quem pode examinar.",
+   "comentarios": [
+    "Quem pode examinar está de acordo com a regra, mas o prazo é o dobro: sessenta dias.",
+    "O § 3º reúne os dois dados: sessenta dias por ano e acesso a qualquer contribuinte.",
+    "O prazo confere, mas o exame é aberto a qualquer contribuinte, e não só aos Vereadores.",
+    "Erra nos dois pontos: o prazo é de sessenta dias, e o exame cabe a qualquer contribuinte."
+   ],
+   "dica": "Confira dois dados: quem pode examinar as contas e por quantos dias.",
+   "fonte": "CF, art. 31, § 3º",
+   "trecho": "As contas dos Municípios ficarão, durante sessenta dias, anualmente, à disposição de qualquer contribuinte",
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "palavra",
+    "palavra"
+   ],
+   "macete": "Contas do Município: 60 dias por ano, para qualquer contribuinte."
+  },
+  {
+   "numero": 38,
+   "materia": "Conhecimentos específicos",
+   "assunto": "gu2",
+   "enunciado": "Um Município prepara um curso para seus agentes de trânsito sobre a segurança viária, prevista no art. 144, § 10, da Constituição. O texto diz que ela compreende a educação, a engenharia e a fiscalização de trânsito, além de outras atividades previstas em lei, que assegurem ao cidadão o direito:",
+   "alternativas": [
+    "ao transporte coletivo gratuito.",
+    "à livre escolha do meio de transporte.",
+    "à indenização por danos no trânsito.",
+    "à mobilidade urbana eficiente."
+   ],
+   "gabarito": "D",
+   "comentario": "O inciso I do § 10 liga a educação, a engenharia e a fiscalização de trânsito ao direito à mobilidade urbana eficiente. As outras opções falam de temas próximos, mas não estão nesse dispositivo.",
+   "comentarios": [
+    "O § 10 não fala em gratuidade. O tema aparece em outra parte da Constituição, ligado ao idoso.",
+    "Escolher como se deslocar não aparece no texto. O inciso trata de um resultado para a cidade.",
+    "A reparação de danos segue outras regras. O § 10 cuida de atividades preventivas e de fiscalização.",
+    "É a expressão usada no inciso I do § 10, incluído pela Emenda Constitucional 82/2014."
+   ],
+   "dica": "Pense no resultado que educação, engenharia e fiscalização, juntas, trazem para quem circula.",
+   "fonte": "CF, art. 144, § 10, I",
+   "trecho": "que assegurem ao cidadão o direito à mobilidade urbana eficiente",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "macete": "Segurança viária: educação, engenharia e fiscalização, para uma mobilidade urbana eficiente."
+  },
+  {
+   "numero": 39,
+   "materia": "Conhecimentos específicos",
+   "assunto": "di3",
+   "enunciado": "Noêmia, servidora da Prefeitura, usou a influência do cargo para defender, junto a colegas de outro setor, a aprovação do alvará da loja de um primo. Ela não pediu nem recebeu vantagem. Segundo o Código Penal, a conduta corresponde ao crime de:",
+   "alternativas": [
+    "advocacia administrativa.",
+    "tráfico de influência.",
+    "corrupção passiva.",
+    "condescendência criminosa."
+   ],
+   "gabarito": "A",
+   "comentario": "O art. 321 pune o funcionário que patrocina interesse privado perante a administração, valendo-se dessa qualidade. O crime existe mesmo sem vantagem. O nome engana, porque não é preciso ser advogado.",
+   "comentarios": [
+    "Ela defendeu interesse particular dentro da administração, valendo-se da condição de funcionária.",
+    "Exige pedir, cobrar ou obter vantagem a pretexto de influir em ato de funcionário. Não houve isso.",
+    "Exige solicitar, receber ou aceitar promessa de vantagem indevida em razão da função. Não houve.",
+    "É deixar de responsabilizar subordinado que cometeu infração, ou não comunicar o fato, por indulgência."
+   ],
+   "dica": "Repare que não houve vantagem. O ponto do caso é de quem é o interesse defendido.",
+   "fonte": "Código Penal, art. 321; comparar com os arts. 317, 320 e 332",
+   "trecho": "Patrocinar, direta ou indiretamente, interesse privado perante a administração pública",
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "macete": "Advocacia administrativa: o servidor advoga por interesse privado dentro da repartição."
+  },
+  {
+   "numero": 40,
+   "materia": "Conhecimentos específicos",
+   "assunto": "gu3",
+   "enunciado": "Nilo caminhava por uma rua deserta e viu um ciclista gravemente ferido, atropelado pouco antes por um carro que fugiu. Podia ajudar sem risco pessoal, mas foi embora sem prestar assistência nem pedir socorro à autoridade pública. A conduta de Nilo corresponde:",
+   "alternativas": [
+    "a fato sem crime, pois só o motorista tinha o dever de socorrer.",
+    "ao crime de omissão de socorro do Código de Trânsito Brasileiro.",
+    "ao crime de omissão de socorro do Código Penal.",
+    "ao crime de abandono de incapaz do Código Penal."
+   ],
+   "gabarito": "C",
+   "comentario": "O art. 135 do Código Penal pune qualquer pessoa que deixa de prestar assistência a pessoa ferida, quando pode fazê-lo sem risco pessoal, ou não pede socorro à autoridade pública. A omissão de socorro do CTB, no art. 304, é própria do condutor do veículo no sinistro.",
+   "comentarios": [
+    "O dever de solidariedade do art. 135 alcança qualquer pessoa que possa ajudar sem risco pessoal.",
+    "O art. 304 do CTB fala do condutor do veículo, na ocasião do sinistro. Nilo era um pedestre.",
+    "Ele encontrou pessoa ferida, podia ajudar sem risco e nem sequer pediu socorro à autoridade.",
+    "Esse crime exige que a vítima esteja sob cuidado, guarda, vigilância ou autoridade de quem abandona."
+   ],
+   "dica": "Verifique qual era o papel de Nilo no sinistro e se ele tinha algum vínculo com a vítima.",
+   "fonte": "Código Penal, art. 135; comparar com o art. 133 e com o CTB, art. 304",
+   "trecho": "Deixar de prestar assistência, quando possível fazê-lo sem risco pessoal",
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "macete": "Condutor no sinistro: CTB. Quem passa e não ajuda: Código Penal."
+  }
+ ]
+}

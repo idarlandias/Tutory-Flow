@@ -1,0 +1,499 @@
+{
+ "chave": "quiz-ctb-anexo-i-definicoes-2",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "Definições do Anexo I, parte 2",
+ "assunto": "CTB Anexo I - Conceitos e definicoes",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "CTB, Lei 9.503/1997, Anexo I, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Pares que a banca troca",
+   "pontos": [
+    {
+     "texto": "Charrete leva pessoas. Carroça leva carga. As duas são de tração animal.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Ponte liga margens de superfície líquida. Viaduto transpõe depressão de terreno ou é passagem superior.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Reboque é engatado atrás. Semirreboque se apoia na unidade tratora ou se liga a ela por articulação.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Trator trabalha no campo ou na obra e traciona. Caminhão-trator só traciona ou arrasta outro veículo.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  },
+  {
+   "titulo": "Partes da via",
+   "pontos": [
+    {
+     "texto": "Ilha ordena os fluxos na interseção. Canteiro central separa duas pistas. Refúgio protege o pedestre na travessia.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "A pista se distingue das calçadas, ilhas e canteiros centrais por separador ou por diferença de nível.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  },
+  {
+   "titulo": "O que o órgão faz",
+   "pontos": [
+    {
+     "texto": "Regulamentar a via é definir as regras por sinalização. Operar é monitorar a fluidez. Fiscalizar é controlar o cumprimento das normas.",
+     "base": "CTB, Anexo I"
+    },
+    {
+     "texto": "Gestos e apitos dos agentes completam a sinalização ou se sobrepõem a ela.",
+     "base": "CTB, Anexo I"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que é bordo da pista?",
+   "verso": "A margem da pista, que pode ser demarcada por linhas longitudinais de bordo.",
+   "base": "CTB, Anexo I, Bordo da pista"
+  },
+  {
+   "id": "c02",
+   "frente": "O que são marcas viárias?",
+   "verso": "Sinais formados por linhas, marcações, símbolos ou legendas, apostos ao pavimento da via.",
+   "base": "CTB, Anexo I, Marcas viárias"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é logradouro público?",
+   "verso": "Espaço livre destinado pela municipalidade à circulação, parada ou estacionamento de veículos, ou à circulação de pedestres.",
+   "base": "CTB, Anexo I, Logradouro público"
+  },
+  {
+   "id": "c04",
+   "frente": "Para o CTB, bicicleta é similar a ciclomotor?",
+   "verso": "Não. É veículo de propulsão humana, com duas rodas, e não é similar a motocicleta, motoneta ou ciclomotor.",
+   "base": "CTB, Anexo I, Bicicleta"
+  },
+  {
+   "id": "c05",
+   "frente": "O que são vias e áreas de pedestres?",
+   "verso": "Vias ou conjunto de vias destinadas à circulação prioritária de pedestres.",
+   "base": "CTB, Anexo I, Vias e áreas de pedestres"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem pode emitir sons por apito para orientar o trânsito?",
+   "verso": "Exclusivamente os agentes da autoridade de trânsito nas vias.",
+   "base": "CTB, Anexo I, Sons por apito"
+  },
+  {
+   "id": "c07",
+   "frente": "O que é trailer?",
+   "verso": "Reboque ou semirreboque tipo casa, acoplado à traseira de automóvel ou camionete, para alojamento ou atividade comercial.",
+   "base": "CTB, Anexo I, Trailer"
+  },
+  {
+   "id": "c08",
+   "frente": "O que significa Renach?",
+   "verso": "Registro Nacional de Carteiras de Habilitação.",
+   "base": "CTB, Anexo I, Renach"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O veículo de tração animal destinado ao transporte de pessoas é definido no Anexo I do CTB como:",
+   "alternativas": [
+    "carroça",
+    "carro de mão",
+    "reboque",
+    "charrete",
+    "ciclo"
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I, Charrete",
+   "trecho": "CHARRETE - veículo de tração animal destinado ao transporte de pessoas",
+   "explicacao": "Dois veículos de tração animal aparecem no Anexo I, e a diferença está no que levam: charrete, pessoas; carroça, carga. A banca copia uma definição e troca o nome pelo vizinho.",
+   "comentarios": [
+    "A carroça também é de tração animal, mas é destinada ao transporte de carga.",
+    "O carro de mão é de propulsão humana e transporta pequenas cargas.",
+    "O reboque é destinado a ser engatado atrás de um veículo automotor.",
+    "A charrete reúne os dois dados da definição: tração animal e transporte de pessoas.",
+    "O ciclo tem pelo menos duas rodas e propulsão humana, e não tração animal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "São duas pistas no enunciado: quem puxa e o que é transportado.",
+   "macete": "Carroça leva carga. Charrete leva gente."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Segundo o Anexo I do CTB, o dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos, conhecido como olho-de-gato, é o:",
+   "alternativas": [
+    "catadióptrico",
+    "etilômetro",
+    "pisca-alerta",
+    "foco de pedestres",
+    "dispositivo de segurança"
+   ],
+   "correta": "A",
+   "base": "CTB, Anexo I, Catadióptrico",
+   "trecho": "dispositivo de reflexão e refração da luz utilizado na sinalização de vias e veículos (olho-de-gato)",
+   "explicacao": "O catadióptrico não produz luz: ele reflete e refrata a luz que recebe. A banca coloca ao lado dele itens que emitem luz ou que têm nome técnico parecido.",
+   "comentarios": [
+    "É o nome técnico do olho-de-gato, que devolve a luz do farol e marca vias e veículos.",
+    "O etilômetro é o aparelho que mede o teor alcoólico no ar alveolar.",
+    "O pisca-alerta é luz intermitente do veículo, usada em caráter de advertência.",
+    "O foco de pedestres é indicação luminosa de permissão ou impedimento de locomoção na faixa.",
+    "Esse é um conceito geral: elemento que dá mais segurança ao usuário e o alerta sobre perigo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense em um item que só aparece quando o farol bate nele.",
+   "macete": "Olho-de-gato no Código se chama catadióptrico."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção. Essa é a definição, no Anexo I do CTB, de:",
+   "alternativas": [
+    "refúgio",
+    "canteiro central",
+    "ilha",
+    "acostamento",
+    "marca viária"
+   ],
+   "correta": "C",
+   "base": "CTB, Anexo I, Ilha",
+   "trecho": "obstáculo físico, colocado na pista de rolamento, destinado à ordenação dos fluxos de trânsito em uma interseção",
+   "explicacao": "Ilha e canteiro central são obstáculos físicos. A ilha ordena fluxos na interseção, e o canteiro separa duas pistas. A banca conta com a semelhança entre os dois e com a imagem do refúgio de pedestres.",
+   "comentarios": [
+    "O refúgio é a parte da via sinalizada e protegida para o pedestre durante a travessia.",
+    "O canteiro central também é obstáculo físico, mas separa duas pistas de rolamento.",
+    "A ilha ordena os fluxos em uma interseção. Essa finalidade é o que a separa dos vizinhos.",
+    "O acostamento é parte da via para parada em emergência e circulação de pedestres e bicicletas.",
+    "As marcas viárias são sinais apostos ao pavimento, e não obstáculo físico."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Dois itens da lista são obstáculos físicos. Observe para que cada um serve e onde fica.",
+   "macete": "Ilha ordena a interseção. Canteiro separa as pistas. Refúgio protege o pedestre."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Movimentos convencionais de braço, adotados exclusivamente pelos agentes de autoridades de trânsito nas vias, segundo o Anexo I do CTB, orientam, indicam o direito de passagem ou emitem ordens:",
+   "alternativas": [
+    "completando a sinalização, sem jamais se sobrepor a ela",
+    "sobrepondo-se ou completando outra sinalização ou norma do Código",
+    "somente na falta de outra sinalização no local",
+    "desde que confirmados por sons de apito",
+    "sobrepondo-se às placas, mas não ao semáforo"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Gestos de agentes",
+   "trecho": "sobrepondo-se ou completando outra sinalização ou norma constante deste Código",
+   "explicacao": "O gesto do agente se sobrepõe à sinalização ou à norma, ou as completa. Isso vale também para o semáforo. A banca tira a força do gesto com palavras como jamais, somente e desde que.",
+   "comentarios": [
+    "A definição diz que o gesto também se sobrepõe à sinalização. O jamais contraria o texto.",
+    "O gesto do agente pode prevalecer sobre a sinalização ou servir de complemento a ela.",
+    "O gesto vale mesmo onde há sinalização. Ele se sobrepõe a ela ou a completa.",
+    "O apito tem definição própria. O gesto não depende dele para valer.",
+    "A definição fala em outra sinalização, sem ressalvar o semáforo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    null,
+    "palavra",
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Lembre o que acontece quando há um agente no cruzamento com o semáforo funcionando.",
+   "macete": "Gesto do agente completa ou se sobrepõe. Vale até contra o semáforo."
+  },
+  {
+   "id": "q05",
+   "enunciado": "O monitoramento técnico, baseado nos conceitos de engenharia de tráfego, das condições de fluidez, de estacionamento e de parada na via, de forma a reduzir as interferências, é definido no Anexo I do CTB como:",
+   "alternativas": [
+    "fiscalização",
+    "patrulhamento viário",
+    "policiamento ostensivo de trânsito",
+    "regulamentação da via",
+    "operação de trânsito"
+   ],
+   "correta": "E",
+   "base": "CTB, Anexo I, Operação de trânsito",
+   "trecho": "monitoramento técnico, baseado nos conceitos de engenharia de tráfego, das condições de fluidez, de estacionamento e de parada na via, de forma a reduzir as interferências",
+   "explicacao": "As palavras monitoramento técnico e engenharia de tráfego apontam para a operação de trânsito. Fiscalizar é controlar o cumprimento das normas. A banca confunde as funções que o agente exerce no mesmo local.",
+   "comentarios": [
+    "Fiscalização é controlar o cumprimento das normas por meio do poder de polícia administrativa de trânsito.",
+    "O patrulhamento viário é função dos agentes de trânsito para garantir a segurança viária.",
+    "Essa função é exercida pelas Polícias Militares, para prevenir e reprimir atos ligados à segurança pública.",
+    "Regulamentar a via é implantar sinalização de regulamentação, com sentido, estacionamento, horários e dias.",
+    "A operação acompanha a fluidez e reduz interferências, como veículos quebrados ou mal estacionados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Separe quem cuida da fluidez de quem controla o cumprimento das normas.",
+   "macete": "Operação cuida da fluidez. Fiscalização cobra a norma."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Na entrada da cidade há uma obra de construção civil destinada a transpor uma depressão de terreno, sem nenhum curso de água embaixo. Pelo Anexo I do CTB, essa obra é:",
+   "alternativas": [
+    "um viaduto",
+    "uma ponte",
+    "uma passarela",
+    "uma passagem de nível",
+    "uma passagem subterrânea"
+   ],
+   "correta": "A",
+   "base": "CTB, Anexo I, Viaduto",
+   "trecho": "obra de construção civil destinada a transpor uma depressão de terreno ou servir de passagem superior",
+   "explicacao": "Ponte liga margens de superfície líquida. Viaduto transpõe depressão de terreno ou é passagem superior. O caso avisa que não há água, e esse é o dado que decide.",
+   "comentarios": [
+    "O viaduto transpõe depressão de terreno ou serve de passagem superior.",
+    "A ponte liga margens opostas de uma superfície líquida. No caso, não há água.",
+    "A passarela é destinada à transposição de vias, em desnível aéreo, para uso de pedestres.",
+    "Passagem de nível é o cruzamento, no mesmo nível, entre uma via e uma linha férrea.",
+    "Essa obra fica em desnível subterrâneo, e serve a pedestres ou veículos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja o que existe embaixo da obra descrita.",
+   "macete": "Água embaixo: ponte. Terreno ou via embaixo: viaduto."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Uma carreta é formada por um caminhão-trator e por uma unidade de carga de dois eixos, que se apoia nele e se liga por articulação. Pelo Anexo I do CTB, essa unidade de carga é um:",
+   "alternativas": [
+    "reboque",
+    "trailer",
+    "semirreboque",
+    "trator",
+    "veículo articulado"
+   ],
+   "correta": "C",
+   "base": "CTB, Anexo I, Semi-reboque",
+   "trecho": "veículo de um ou mais eixos que se apóia na sua unidade tratora ou é a ela ligado por meio de articulação",
+   "explicacao": "Reboque vai engatado atrás. Semirreboque se apoia na unidade tratora ou é ligado a ela por articulação. A banca descreve o apoio e oferece o nome mais popular ou o da combinação inteira.",
+   "comentarios": [
+    "O reboque é engatado atrás de um veículo automotor. A definição dele não fala em apoio na unidade tratora.",
+    "O trailer é reboque ou semirreboque tipo casa, usado como alojamento ou em atividade comercial.",
+    "O que define o semirreboque é o apoio na unidade tratora ou a ligação por articulação.",
+    "O trator é veículo automotor para trabalho agrícola, de construção e pavimentação, e para tracionar.",
+    "Veículo articulado é a combinação inteira, com um automotor. A pergunta é só sobre a unidade de carga."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare se o peso fica só engatado ou também apoiado no veículo da frente.",
+   "macete": "Reboque engata. Semirreboque apoia."
+  },
+  {
+   "id": "q08",
+   "enunciado": "A combinação de veículos acoplados, sendo um deles automotor, recebe no Anexo I do CTB o nome de veículo:",
+   "alternativas": [
+    "misto",
+    "especial",
+    "de grande porte",
+    "articulado",
+    "de carga"
+   ],
+   "correta": "D",
+   "base": "CTB, Anexo I, Veículo articulado",
+   "trecho": "VEÍCULO ARTICULADO - combinação de veículos acoplados, sendo um deles automotor",
+   "explicacao": "Articulado é a combinação de veículos acoplados com um automotor. Os outros nomes tratam da finalidade, do porte ou das características de um veículo. A banca mistura combinação com classificação.",
+   "comentarios": [
+    "O veículo misto é um só: automotor destinado ao transporte simultâneo de carga e passageiro.",
+    "O veículo especial tem características diferenciadas para função especial, com arranjos de carroceria ou equipamento.",
+    "Grande porte se define por peso ou lotação: mais de dez mil quilogramas ou mais de vinte passageiros.",
+    "A definição é curta: veículos acoplados, e um deles é automotor.",
+    "Veículo de carga é o destinado ao transporte de carga, e pode transportar dois passageiros, fora o condutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "O enunciado descreve um conjunto. Veja qual nome fala de conjunto.",
+   "macete": "Articulado: veículos acoplados, um deles com motor."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um órgão implantou sinalização que define o sentido de direção, o tipo de estacionamento, os horários e os dias em uma rua. Pelo Anexo I do CTB, o órgão competente com circunscrição sobre a via realizou:",
+   "alternativas": [
+    "a operação de trânsito",
+    "a regulamentação da via",
+    "a fiscalização da via",
+    "o licenciamento da via",
+    "o patrulhamento viário"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Regulamentação da via",
+   "trecho": "implantação de sinalização de regulamentação pelo órgão ou entidade competente com circunscrição sobre a via, definindo, entre outros, sentido de direção, tipo de estacionamento, horários e dias",
+   "explicacao": "A sequência ajuda: o órgão regulamenta a via com sinalização, opera o trânsito e fiscaliza o cumprimento. Definir sentido, estacionamento e horário por sinalização é regulamentar.",
+   "comentarios": [
+    "A operação de trânsito é o monitoramento técnico da fluidez, do estacionamento e da parada.",
+    "Regulamentar a via é implantar a sinalização que define sentido, estacionamento, horários e dias.",
+    "Fiscalizar é controlar o cumprimento das normas. No caso, a norma do local ainda estava sendo definida.",
+    "Licenciamento é procedimento anual, relativo a obrigações do proprietário de veículo.",
+    "Patrulhamento viário é função dos agentes de trânsito para garantir a segurança viária."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense na ordem das coisas: primeiro se define a regra do local, depois se acompanha e se cobra.",
+   "macete": "Regulamentar define a regra. Operar acompanha. Fiscalizar cobra."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Parte da via normalmente utilizada para a circulação de veículos, segundo o Anexo I do CTB, a pista é identificada por elementos separadores ou por diferença de nível em relação:",
+   "alternativas": [
+    "às calçadas, aos acostamentos ou às faixas de trânsito",
+    "às ciclofaixas, às ilhas ou aos canteiros centrais",
+    "aos lotes lindeiros, às calçadas ou às faixas de domínio",
+    "aos bordos, às ilhas ou às marcas viárias longitudinais",
+    "às calçadas, às ilhas ou aos canteiros centrais"
+   ],
+   "correta": "E",
+   "base": "CTB, Anexo I, Pista",
+   "trecho": "identificada por elementos separadores ou por diferença de nível em relação às calçadas, ilhas ou aos canteiros centrais",
+   "explicacao": "A pista se separa das calçadas, das ilhas e dos canteiros centrais por elementos separadores ou por diferença de nível. A banca põe na lista partes da própria pista, como faixa de trânsito e ciclofaixa.",
+   "comentarios": [
+    "Faixas de trânsito são divisões da própria pista, e o acostamento não está na definição.",
+    "A ciclofaixa é parte da pista de rolamento. No lugar dela, a definição cita as calçadas.",
+    "Lote lindeiro e faixa de domínio ficam fora da via. A definição cita também ilhas e canteiros centrais.",
+    "O bordo é a margem da pista e as marcas ficam no pavimento. Nenhum dos dois é citado como limite.",
+    "São os três elementos da definição. Eles ficam ao lado ou no meio da pista e não recebem circulação de veículos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    "lista",
+    null
+   ],
+   "dica": "Imagine a rua vista de cima e note o que fica ao lado ou no meio dela, fora do caminho dos carros.",
+   "macete": "Limites da pista: calçada, ilha e canteiro central."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O CTB traz regras diferentes conforme a rodovia fique dentro ou fora do perímetro urbano. Segundo o Anexo I, perímetro urbano é o limite entre:",
+   "alternativas": [
+    "um Município e outro Município",
+    "a via urbana e a via de trânsito rápido",
+    "a área urbana e a área rural",
+    "a rodovia e a estrada",
+    "a pista e a faixa de domínio"
+   ],
+   "correta": "C",
+   "base": "CTB, Anexo I, Perímetro urbano",
+   "trecho": "PERÍMETRO URBANO - limite entre área urbana e área rural",
+   "explicacao": "Perímetro urbano separa a área urbana da área rural. O conceito importa para regras como a do farol aceso de dia em rodovia de pista simples. A banca troca área por via ou por divisa de Município.",
+   "comentarios": [
+    "A divisa entre Municípios não é o perímetro urbano. Cada um deles pode ter área urbana e área rural.",
+    "A via de trânsito rápido é uma via urbana. A definição fala em áreas, e não em tipos de via.",
+    "A definição tem só esses dois termos: área urbana de um lado e área rural do outro.",
+    "Rodovia e estrada são vias rurais. A diferença entre elas é a pavimentação.",
+    "A faixa de domínio é a superfície lindeira às vias rurais. Não define perímetro urbano."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre a classificação das vias em dois grandes grupos e pense em áreas, e não em pistas.",
+   "macete": "Perímetro urbano: de um lado cidade, do outro campo."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um veículo automotor foi construído para realizar trabalho agrícola, de construção e pavimentação e também para tracionar outros veículos e equipamentos. Pelo Anexo I do CTB, trata-se de um:",
+   "alternativas": [
+    "caminhão-trator",
+    "trator",
+    "caminhão",
+    "utilitário",
+    "quadriciclo"
+   ],
+   "correta": "B",
+   "base": "CTB, Anexo I, Trator",
+   "trecho": "veículo automotor construído para realizar trabalho agrícola, de construção e pavimentação e tracionar outros veículos e equipamentos",
+   "explicacao": "Trator trabalha no campo ou na obra e também puxa. Caminhão-trator só traciona ou arrasta outro. A banca aposta na palavra tracionar, que aparece nas duas definições.",
+   "comentarios": [
+    "O caminhão-trator é destinado só a tracionar ou arrastar outro veículo. Trabalho agrícola não entra.",
+    "A definição junta o trabalho agrícola ou de obra com a função de tracionar veículos e equipamentos.",
+    "O caminhão transporta carga, com peso bruto total acima de 3.500 kg, e pode tracionar outro veículo.",
+    "O utilitário é veículo misto, marcado pela versatilidade do uso, inclusive fora de estrada.",
+    "O quadriciclo tem quatro rodas e limite de massa, para transportar passageiros ou cargas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A função de puxar aparece em mais de uma definição. Procure o que mais o veículo faz.",
+   "macete": "Trator trabalha e puxa. Caminhão-trator só puxa."
+  }
+ ]
+}

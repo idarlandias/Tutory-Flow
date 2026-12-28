@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-gu-fe-publica",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Crimes contra a fé pública (CP, arts. 289 a 311-A)",
+ "assunto": "Crimes contra a fe publica (art. 289 ao 311)",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código Penal, arts. 289 a 311-A, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Moeda falsa",
+   "pontos": [
+    {
+     "texto": "Guardar, trocar, vender ou emprestar moeda falsa tem a mesma pena de fabricar: reclusão de 3 a 12 anos, e multa.",
+     "base": "CP, art. 289, § 1º"
+    },
+    {
+     "texto": "Ter aparelho especialmente destinado a falsificar moeda já é crime: reclusão de 2 a 6 anos, e multa.",
+     "base": "CP, art. 291"
+    }
+   ]
+  },
+  {
+   "titulo": "Documento",
+   "pontos": [
+    {
+     "texto": "Testamento particular, livros mercantis e título ao portador contam como documento público. Cartão de crédito ou débito conta como particular.",
+     "base": "CP, arts. 297, § 2º, e 298, parágrafo único"
+    },
+    {
+     "texto": "Declaração falsa na Carteira de Trabalho tem a pena da falsificação de documento público, e não a da falsidade ideológica.",
+     "base": "CP, art. 297, § 3º, II"
+    },
+    {
+     "texto": "Usar papel falsificado por outro tem a mesma pena da falsificação.",
+     "base": "CP, art. 304"
+    },
+    {
+     "texto": "Destruir ou esconder documento verdadeiro também é crime: supressão de documento.",
+     "base": "CP, art. 305"
+    }
+   ]
+  },
+  {
+   "titulo": "Identidade, veículo e concurso",
+   "pontos": [
+    {
+     "texto": "Dar nome falso à polícia é crime de falsa identidade, mesmo com alegação de autodefesa.",
+     "base": "CP, art. 307; Súmula 522 do STJ"
+    },
+    {
+     "texto": "Comércio clandestino feito em casa conta como atividade comercial e leva a pena do sinal adulterado para 4 a 8 anos.",
+     "base": "CP, art. 311, §§ 3º e 4º"
+    },
+    {
+     "texto": "Fraude em concurso: 1 a 4 anos, ou 2 a 6 se houver dano à administração. Funcionário público tem aumento de um terço.",
+     "base": "CP, art. 311-A"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem empresta o próprio documento de identidade para outro usar comete crime?",
+   "verso": "Sim. O art. 308 pune também quem cede o documento, próprio ou de terceiro.",
+   "base": "CP, art. 308"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o aumento para o funcionário público que falsifica documento valendo-se do cargo?",
+   "verso": "A sexta parte.",
+   "base": "CP, art. 297, § 1º"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem, em razão de função pública, certifica fato falso para alguém obter vantagem comete qual crime?",
+   "verso": "Certidão ou atestado ideologicamente falso: detenção, de dois meses a um ano.",
+   "base": "CP, art. 301"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual é o crime de quem reconhece firma falsa no exercício de função pública?",
+   "verso": "Falso reconhecimento de firma ou letra.",
+   "base": "CP, art. 300"
+  },
+  {
+   "id": "c05",
+   "frente": "Quando o médico que dá atestado falso também paga multa?",
+   "verso": "Quando age com o fim de lucro.",
+   "base": "CP, art. 302, parágrafo único"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o aumento para quem adultera sinal de veículo no exercício da função pública?",
+   "verso": "Um terço.",
+   "base": "CP, art. 311, § 1º"
+  },
+  {
+   "id": "c07",
+   "frente": "Quais fins a falsidade ideológica exige?",
+   "verso": "Prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.",
+   "base": "CP, art. 299"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Na mochila de Jonas, guardas encontram notas falsas de boa qualidade, que ele sabia serem falsas e guardava para um amigo. Ele não fabricou nem gastou nenhuma. Pelo Código Penal, Jonas:",
+   "alternativas": [
+    "responde com pena menor, detenção de seis meses a dois anos, e multa.",
+    "não responde, porque a nota ainda não entrou em circulação.",
+    "não responde, porque as notas eram do amigo.",
+    "responde com a mesma pena de quem fabrica, reclusão de três a doze anos, e multa.",
+    "responde com reclusão de um a cinco anos, por documento particular falso."
+   ],
+   "correta": "D",
+   "base": "CP, art. 289, § 1º",
+   "trecho": "por conta própria ou alheia, importa ou exporta, adquire, vende, troca, cede, empresta, guarda ou introduz na circulação moeda falsa",
+   "explicacao": "O § 1º do art. 289 pune com a mesma pena da fabricação quem, por conta própria ou alheia, guarda moeda falsa. A pena menor do § 2º só serve para quem recebeu a nota de boa-fé e a repassou depois de descobrir a falsidade.",
+   "comentarios": [
+    "Essa pena é de quem recebeu a nota de boa-fé e a repassou depois de conhecer a falsidade, no § 2º.",
+    "O crime não depende de circulação. Guardar a moeda falsa já basta, no § 1º.",
+    "O § 1º fala em conta própria ou alheia. Guardar para outra pessoa também é crime.",
+    "O § 1º do art. 289 inclui quem guarda moeda falsa, por conta própria ou alheia, na pena do caput.",
+    "Moeda não é documento particular. Ela tem crime próprio, com pena bem maior, no art. 289."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Leia a lista de verbos que vem logo depois da fabricação de moeda.",
+   "macete": "Moeda falsa: guardar vale o mesmo que fabricar, reclusão de 3 a 12 anos, e multa."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Na casa de Célia há um aparelho feito especialmente para falsificar moeda. Nenhuma nota chegou a ser produzida. Segundo o Código Penal, possuir o aparelho é:",
+   "alternativas": [
+    "ato preparatório sem punição, por não haver nota falsa.",
+    "crime próprio, com reclusão de dois a seis anos, e multa.",
+    "tentativa de moeda falsa, com pena reduzida.",
+    "crime de moeda falsa, com reclusão de três a doze anos.",
+    "crime somente se o aparelho tiver sido comprado por ela."
+   ],
+   "correta": "B",
+   "base": "CP, art. 291",
+   "trecho": "possuir ou guardar maquinismo, aparelho, instrumento ou qualquer objeto especialmente destinado à falsificação de moeda",
+   "explicacao": "O art. 291 pune os petrechos: quem fabrica, adquire, fornece, possui ou guarda objeto especialmente destinado à falsificação de moeda. É crime próprio, com reclusão de dois a seis anos, e multa, mesmo sem nenhuma nota pronta.",
+   "comentarios": [
+    "O art. 291 pune a própria posse do aparelho. Não é preciso produzir nenhuma nota.",
+    "É o crime de petrechos para falsificação de moeda, do art. 291, que pune até quem só possui ou guarda.",
+    "Não é tentativa. O legislador criou um crime separado para os petrechos, no art. 291.",
+    "Essa é a pena de quem falsifica, guarda ou circula a moeda, no art. 289. O aparelho está no art. 291.",
+    "O art. 291 também pune quem fabrica, fornece, possui ou guarda, a título oneroso ou gratuito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "numero",
+    "palavra"
+   ],
+   "dica": "Veja se a lei espera a nota falsa ficar pronta ou se age antes disso.",
+   "macete": "Aparelho para falsificar moeda: só possuir já é crime, reclusão de 2 a 6 anos, e multa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Para os efeitos penais, o art. 297, § 2º, do Código Penal equipara a documento público:",
+   "alternativas": [
+    "o testamento particular.",
+    "o cartão de crédito.",
+    "o contrato de aluguel entre vizinhos.",
+    "a carta assinada por um particular.",
+    "o recibo de venda entre particulares."
+   ],
+   "correta": "A",
+   "base": "CP, art. 297, § 2º",
+   "trecho": "o título ao portador ou transmissível por endosso, as ações de sociedade comercial, os livros mercantis e o testamento particular",
+   "explicacao": "A lista de equiparados tem cinco itens: documento de entidade paraestatal, título ao portador ou transmissível por endosso, ações de sociedade comercial, livros mercantis e testamento particular. O nome do último engana, e a banca aproveita.",
+   "comentarios": [
+    "Apesar do nome, o § 2º do art. 297 equipara o testamento particular a documento público.",
+    "O cartão de crédito ou débito é equiparado a documento particular, no art. 298, parágrafo único.",
+    "Contrato entre particulares é documento particular e não está na lista do § 2º.",
+    "Carta de particular não está entre os equiparados do § 2º do art. 297.",
+    "Recibo entre particulares é documento particular. O § 2º não o inclui na lista."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "lista",
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "Lembre os cinco itens da lista do § 2º. Nem sempre o nome do papel mostra como a lei o trata.",
+   "macete": "Testamento particular vale como documento público. Cartão de crédito vale como particular."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Uma pessoa fabrica um cartão de crédito falso com os dados de outra. Sobre a falsificação do cartão, o Código Penal a trata como falsificação de documento:",
+   "alternativas": [
+    "público, com reclusão de dois a seis anos, e multa.",
+    "particular, com detenção de um a três anos, e multa.",
+    "particular, com reclusão de um a cinco anos, e multa.",
+    "público, com reclusão de um a cinco anos, e multa.",
+    "bancário, com reclusão de três a doze anos, e multa."
+   ],
+   "correta": "C",
+   "base": "CP, art. 298, parágrafo único",
+   "trecho": "equipara-se a documento particular o cartão de crédito ou débito",
+   "explicacao": "O parágrafo único do art. 298 equipara o cartão de crédito ou débito a documento particular. A pena é de reclusão de um a cinco anos, e multa.",
+   "comentarios": [
+    "Essa é a pena da falsificação de documento público, no art. 297. O cartão é equiparado a particular.",
+    "A classificação confere, mas a pena do art. 298 é reclusão de um a cinco anos, e multa.",
+    "O art. 298, parágrafo único, equipara o cartão a documento particular, com a pena do caput.",
+    "A pena confere, mas a lei equipara o cartão a documento particular.",
+    "A lei não cria a categoria de documento bancário, e a pena citada é a de moeda falsa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre em qual artigo da falsidade documental está a regra do cartão.",
+   "macete": "Cartão de crédito ou débito falso: documento particular, reclusão de 1 a 5 anos, e multa."
+  },
+  {
+   "id": "q05",
+   "enunciado": "O dono de uma loja anota na Carteira de Trabalho de um empregado declaração falsa sobre o contrato. O art. 297, § 3º, do Código Penal manda aplicar a ele a pena da:",
+   "alternativas": [
+    "falsificação de documento particular.",
+    "falsidade ideológica em documento particular.",
+    "certidão ideologicamente falsa.",
+    "supressão de documento.",
+    "falsificação de documento público."
+   ],
+   "correta": "E",
+   "base": "CP, art. 297, § 3º, II",
+   "trecho": "na Carteira de Trabalho e Previdência Social do empregado ou em documento que deva produzir efeito perante a previdência social, declaração falsa",
+   "explicacao": "O conteúdo é que é falso, e isso lembra a falsidade ideológica. Mas a lei colocou o caso da Carteira de Trabalho no art. 297, § 3º, com a pena da falsificação de documento público: reclusão de dois a seis anos, e multa.",
+   "comentarios": [
+    "A Carteira de Trabalho está tratada no art. 297, que é o do documento público.",
+    "Seria essa a ideia do art. 299, mas a Carteira de Trabalho tem regra própria no art. 297, § 3º.",
+    "O art. 301 trata de quem atesta ou certifica em razão de função pública, o que não é o caso.",
+    "Supressão é destruir ou ocultar documento verdadeiro, no art. 305. Aqui houve anotação falsa.",
+    "O § 3º, II, do art. 297 pune com essa pena quem insere declaração falsa na Carteira de Trabalho."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Há uma regra especial para documento ligado ao trabalho e à previdência.",
+   "macete": "Declaração falsa na Carteira de Trabalho: pena da falsificação de documento público, 2 a 6 anos."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma blitz, Rogério apresenta carteira de habilitação que sabe ser falsa, comprada de um falsificador. Ele não participou da falsificação. Pelo Código Penal, Rogério responde por:",
+   "alternativas": [
+    "uso de documento falso, com metade da pena da falsificação.",
+    "uso de documento falso, com a pena prevista para a falsificação.",
+    "falsificação de documento público, com aumento de um sexto.",
+    "falsa identidade, com detenção de três meses a um ano, ou multa.",
+    "uso de documento alheio, com detenção de quatro meses a dois anos."
+   ],
+   "correta": "B",
+   "base": "CP, art. 304",
+   "trecho": "Fazer uso de qualquer dos papéis falsificados ou alterados, a que se referem os arts. 297 a 302",
+   "explicacao": "Rogério usou documento falsificado por outro, e isso é o art. 304. A pena é a mesma da falsificação, e a habilitação é documento público, com reclusão de dois a seis anos, e multa.",
+   "comentarios": [
+    "O crime confere, mas o art. 304 aplica a pena da falsificação inteira, sem reduzir.",
+    "O art. 304 pune quem usa o papel falsificado e aplica a pena cominada à falsificação.",
+    "Ele não falsificou, e o aumento de um sexto é para funcionário público que se vale do cargo.",
+    "A falsa identidade do art. 307 não envolve papel falso. Aqui houve uso de documento falsificado.",
+    "O art. 308 trata de documento de identidade alheia, usado como próprio. O de Rogério é falsificado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe quem fez o papel de quem o mostrou. Depois lembre como a lei fixa a pena do segundo.",
+   "macete": "Usou papel falso: art. 304, com a pena da falsificação."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Para prejudicar um sócio, Lúcia destrói um contrato particular verdadeiro, do qual não podia dispor. Conforme o Código Penal, a conduta é:",
+   "alternativas": [
+    "supressão de documento, com reclusão de dois a seis anos, e multa.",
+    "falsificação de documento particular, com reclusão de um a cinco anos.",
+    "falsidade ideológica, com reclusão de um a três anos, e multa.",
+    "supressão de documento, com reclusão de um a cinco anos, e multa.",
+    "fato sem crime, porque só o documento público é protegido."
+   ],
+   "correta": "D",
+   "base": "CP, art. 305",
+   "trecho": "Destruir, suprimir ou ocultar, em benefício próprio ou de outrem, ou em prejuízo alheio, documento público ou particular verdadeiro",
+   "explicacao": "O art. 305 pune quem destrói, suprime ou oculta documento verdadeiro de que não podia dispor. A pena muda conforme o papel: reclusão de um a cinco anos no particular e de dois a seis anos no público, sempre com multa.",
+   "comentarios": [
+    "O crime confere, mas essa pena é do documento público. O contrato era particular.",
+    "Falsificar é fabricar ou alterar. Lúcia destruiu um documento verdadeiro.",
+    "Na falsidade ideológica há declaração falsa ou omitida no documento. Aqui o papel foi destruído.",
+    "O art. 305 traz essa pena quando o documento verdadeiro destruído é particular.",
+    "O art. 305 protege documento público ou particular, desde que verdadeiro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    "conceito",
+    null,
+    "palavra"
+   ],
+   "dica": "O papel era verdadeiro e deixou de existir. Procure o crime que protege a prova.",
+   "macete": "Sumiu com documento verdadeiro: supressão, 2 a 6 anos se público, 1 a 5 se particular."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Abordado pela polícia, Everton diz o nome de outra pessoa, sem mostrar documento, para esconder que é procurado. Alega que agiu em autodefesa. Segundo o art. 307 do Código Penal e a Súmula 522 do STJ, a conduta é:",
+   "alternativas": [
+    "crime de falsa identidade, mesmo com a alegação de autodefesa.",
+    "fato atípico, porque ninguém é obrigado a produzir prova contra si.",
+    "crime de uso de documento falso, mesmo sem apresentar papel.",
+    "crime de falsidade ideológica, por mentir a uma autoridade.",
+    "contravenção penal, por não ter havido prejuízo."
+   ],
+   "correta": "A",
+   "base": "CP, art. 307; Súmula 522 do STJ",
+   "trecho": "A conduta de atribuir-se falsa identidade perante autoridade policial é típica, ainda que em situação de alegada autodefesa.",
+   "explicacao": "A Súmula 522 do STJ diz que a conduta é típica, ou seja, é crime, ainda que haja alegação de autodefesa. Como não houve documento, o caso é de falsa identidade, com detenção de três meses a um ano, ou multa.",
+   "comentarios": [
+    "É o que diz a Súmula 522 do STJ para quem se atribui falsa identidade perante a autoridade policial.",
+    "O direito ao silêncio existe, mas não autoriza dar nome falso. A Súmula 522 considera a conduta típica.",
+    "O uso de documento falso do art. 304 exige um papel falsificado ou alterado.",
+    "A falsidade ideológica do art. 299 exige documento com declaração falsa ou omitida.",
+    "A conduta está no Código Penal, como crime do art. 307. Ele não exige prejuízo efetivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "São duas perguntas: houve algum papel, e a desculpa da autodefesa funciona?",
+   "macete": "Nome falso para a polícia é crime, mesmo com desculpa de autodefesa."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Em casa, de forma clandestina, Nélio vende com habitualidade peças de veículos cujo sinal identificador devia saber adulterado. Pelo art. 311 do Código Penal, a pena dele é de reclusão de:",
+   "alternativas": [
+    "três a seis anos, e multa, pois a venda em casa não conta como atividade comercial.",
+    "três a seis anos, e multa, pois a pena maior exige empresa registrada.",
+    "quatro a oito anos, e multa, pois a venda em casa conta como atividade comercial.",
+    "um a quatro anos, e multa, pois as peças não são o veículo inteiro.",
+    "dois a seis anos, e multa, pois ele não fez a adulteração."
+   ],
+   "correta": "C",
+   "base": "CP, art. 311, §§ 2º, III, 3º e 4º",
+   "trecho": "qualquer forma de comércio irregular ou clandestino, inclusive aquele exercido em residência",
+   "explicacao": "O comércio clandestino feito em casa conta como atividade comercial, pelo § 4º do art. 311. Por isso vale a pena do § 3º, de quatro a oito anos, e não a do caput, de três a seis.",
+   "comentarios": [
+    "O § 4º diz o contrário: o comércio exercido em residência também é equiparado.",
+    "A lei inclui qualquer forma de comércio irregular ou clandestino, sem exigir registro.",
+    "O § 4º equipara o comércio clandestino em residência à atividade comercial, e o § 3º fixa essa pena.",
+    "O inciso III do § 2º fala no veículo, em suas combinações ou partes. Peça também conta.",
+    "O § 2º, III, pune quem vende o que devesse saber adulterado, mesmo sem ter feito a adulteração."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "lista",
+    "conceito"
+   ],
+   "dica": "Confira o que os parágrafos do artigo equiparam a atividade comercial.",
+   "macete": "Sinal adulterado: 3 a 6 anos. No comércio, mesmo clandestino e em casa: 4 a 8."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um funcionário público facilita a um candidato o acesso ao conteúdo sigiloso de um concurso, sem dano à administração pública. Pelo art. 311-A do Código Penal, a pena é de reclusão de:",
+   "alternativas": [
+    "um a quatro anos, e multa, sem nenhum aumento.",
+    "dois a seis anos, e multa, com aumento de um terço.",
+    "um a quatro anos, e multa, com aumento de um sexto.",
+    "dois a quatro anos, e multa, com aumento de metade.",
+    "um a quatro anos, e multa, com aumento de um terço."
+   ],
+   "correta": "E",
+   "base": "CP, art. 311-A, §§ 1º e 3º",
+   "trecho": "Aumenta-se a pena de 1/3 (um terço) se o fato é cometido por funcionário público.",
+   "explicacao": "Quem permite ou facilita o acesso recebe a mesma pena de quem divulga: reclusão de um a quatro anos, e multa. Como o agente é funcionário público, há aumento de um terço. A pena de dois a seis anos só vale quando há dano à administração.",
+   "comentarios": [
+    "A pena-base confere, mas o § 3º aumenta a pena em um terço quando o agente é funcionário público.",
+    "Dois a seis anos só se aplica quando resulta dano à administração pública, e o caso diz que não houve.",
+    "Um sexto é o aumento da falsificação de documento por funcionário. No art. 311-A, a fração é outra.",
+    "Nem a pena nem a fração são do art. 311-A. O aumento por ser funcionário é menor que metade.",
+    "O § 1º aplica a pena do caput a quem facilita o acesso, e o § 3º aumenta um terço para funcionário público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Resolva em duas etapas: houve dano? Quem praticou a conduta?",
+   "macete": "Fraude em concurso: 1 a 4 anos. Com dano à administração, 2 a 6. Funcionário público, mais 1/3."
+  }
+ ]
+}

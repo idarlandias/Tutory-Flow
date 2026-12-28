@@ -1,0 +1,561 @@
+{
+ "chave": "quiz-gu-prisao-e-flagrante",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Prisão, cautelares e flagrante (CPP, arts. 282 a 310)",
+ "assunto": "Prisao, medidas cautelares e flagrante (CPP art. 282 ao 310)",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código de Processo Penal, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Força, algemas e mandado",
+   "pontos": [
+    {
+     "texto": "Força na prisão só a indispensável, em caso de resistência ou de tentativa de fuga do preso.",
+     "base": "CPP, art. 284"
+    },
+    {
+     "texto": "Algemas: só com resistência, fundado receio de fuga ou perigo à integridade física, e com justificativa por escrito.",
+     "base": "Decreto 8.858/2016, art. 2º"
+    },
+    {
+     "texto": "A prisão pode ser feita em qualquer dia e a qualquer hora, respeitada a inviolabilidade do domicílio.",
+     "base": "CPP, art. 283, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Flagrante, papel por papel",
+   "pontos": [
+    {
+     "texto": "Logo após vai com perseguição (impróprio). Logo depois vai com ser encontrado com objetos (presumido).",
+     "base": "CPP, art. 302, III e IV"
+    },
+    {
+     "texto": "Falta de testemunha do crime não impede o auto. Assinam, com o condutor, pelo menos duas pessoas que viram a apresentação do preso.",
+     "base": "CPP, art. 304, § 2º"
+    },
+    {
+     "texto": "Nota de culpa: em até 24 horas, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas.",
+     "base": "CPP, art. 306, § 2º"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "Na investigação, o juiz não decreta cautelar por conta própria. Precisa de representação do delegado ou de requerimento do Ministério Público.",
+     "base": "CPP, art. 282, § 2º"
+    },
+    {
+     "texto": "Audiência de custódia: em 24 horas e, no texto em vigor, por videoconferência. A forma presencial é a exceção.",
+     "base": "CPP, art. 310, caput e § 13"
+    },
+    {
+     "texto": "Prisão especial é só o lugar separado da prisão comum. Os outros direitos e deveres são iguais aos do preso comum.",
+     "base": "CPP, art. 295, §§ 1º e 5º"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem decreta medida cautelar no curso da investigação, e a pedido de quem?",
+   "verso": "O juiz, por representação da autoridade policial ou a requerimento do Ministério Público.",
+   "base": "CPP, art. 282, § 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando a força é permitida na prisão?",
+   "verso": "Só a indispensável, no caso de resistência ou de tentativa de fuga do preso.",
+   "base": "CPP, art. 284"
+  },
+  {
+   "id": "c03",
+   "frente": "Um policial pode cumprir mandado registrado no CNJ fora da área do juiz que o expediu?",
+   "verso": "Pode. Qualquer agente policial pode efetuar a prisão, ainda que fora da competência territorial daquele juiz.",
+   "base": "CPP, art. 289-A, § 1º"
+  },
+  {
+   "id": "c04",
+   "frente": "Não há autoridade no lugar da prisão. O que se faz com o preso?",
+   "verso": "Ele é logo apresentado à autoridade do lugar mais próximo.",
+   "base": "CPP, art. 308"
+  },
+  {
+   "id": "c05",
+   "frente": "Até quando dura o flagrante na infração permanente?",
+   "verso": "Enquanto não cessar a permanência.",
+   "base": "CPP, art. 303"
+  },
+  {
+   "id": "c06",
+   "frente": "Presos provisórios ficam junto com os condenados?",
+   "verso": "Não. Ficam separados dos que já estiverem definitivamente condenados.",
+   "base": "CPP, art. 300"
+  },
+  {
+   "id": "c07",
+   "frente": "O que a nota de culpa informa?",
+   "verso": "O motivo da prisão, o nome do condutor e os das testemunhas.",
+   "base": "CPP, art. 306, § 2º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Durante a investigação criminal, antes de haver processo, as medidas cautelares do art. 282 do CPP serão decretadas:",
+   "alternativas": [
+    "pelo juiz, de ofício, sempre que achar necessário.",
+    "pelo delegado, com comunicação ao juiz e ao Ministério Público em 24 horas.",
+    "pelo juiz, por representação do delegado ou requerimento do Ministério Público.",
+    "pelo Ministério Público, por representação do delegado.",
+    "pelo juiz, somente a pedido do Ministério Público."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 282, § 2º",
+   "trecho": "por representação da autoridade policial ou mediante requerimento do Ministério Público",
+   "explicacao": "Quem decreta é sempre o juiz, mas na investigação ele precisa ser provocado: pela representação do delegado ou pelo requerimento do Ministério Público. A banca gosta de dizer que o juiz decreta de ofício, o que o § 2º não permite nessa fase.",
+   "comentarios": [
+    "A lei não dá ao juiz essa iniciativa na investigação. Ele decreta por representação do delegado ou a requerimento do Ministério Público.",
+    "O delegado representa pela medida, mas quem a decreta é o juiz.",
+    "É a regra do § 2º para o curso da investigação criminal: o juiz decreta depois de provocado por um dos dois.",
+    "O Ministério Público requer a medida. Decretar é tarefa do juiz.",
+    "A lei também aceita a representação da autoridade policial. A palavra somente deixa o delegado de fora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    null,
+    "orgao",
+    "palavra"
+   ],
+   "dica": "Separe duas perguntas: quem decide e quem pede.",
+   "macete": "Cautelar na investigação: delegado representa, MP requer, juiz decreta."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma equipe localizou na rua, às 23 horas de um domingo, um homem com mandado de prisão em vigor. Quanto ao dia e à hora, o CPP estabelece que a prisão:",
+   "alternativas": [
+    "poderá ser feita, respeitada a inviolabilidade do domicílio.",
+    "só poderá ser feita durante o dia, mesmo na via pública.",
+    "só poderá ser feita em dia útil, salvo flagrante.",
+    "dependerá de autorização do juiz de plantão.",
+    "poderá ser feita, inclusive com entrada em casa à noite."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 283, § 2º",
+   "trecho": "A prisão poderá ser efetuada em qualquer dia e a qualquer hora",
+   "explicacao": "A prisão pode ser feita em qualquer dia e hora. O limite é a inviolabilidade do domicílio, que não está em jogo quando a pessoa está na rua. A banca leva para a prisão o horário que vale para a entrada em casa.",
+   "comentarios": [
+    "O § 2º permite a prisão em qualquer dia e a qualquer hora, com respeito às restrições do domicílio.",
+    "A restrição ao período noturno protege a casa. Na rua, a prisão cabe a qualquer hora.",
+    "O Código fala em qualquer dia. Domingo e feriado não impedem o cumprimento do mandado.",
+    "O mandado já é a ordem do juiz. Nenhuma autorização extra é pedida por causa do horário.",
+    "A lei ressalva a inviolabilidade do domicílio. À noite, o mandado não autoriza entrar sem consentimento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "palavra",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Repare no lugar em que o homem foi encontrado. O limite de horário protege um espaço específico.",
+   "macete": "Prisão: qualquer dia, qualquer hora. O que tem horário é a casa."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Um guarda municipal efetua uma prisão em flagrante, e o preso se debate para fugir. De acordo com o art. 284 do CPP, o emprego de força:",
+   "alternativas": [
+    "é livre, por se tratar de prisão em flagrante.",
+    "é permitido só na resistência, e não na tentativa de fuga.",
+    "depende de autorização do delegado de plantão.",
+    "é permitido, desde que limitado ao indispensável.",
+    "é proibido em qualquer situação."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 284",
+   "trecho": "salvo a indispensável no caso de resistência ou de tentativa de fuga do preso",
+   "explicacao": "A regra é não usar força. A exceção é a força indispensável, em dois casos: resistência ou tentativa de fuga do preso. A banca retira um dos casos ou troca indispensável por qualquer força.",
+   "comentarios": [
+    "O flagrante não libera a força. A regra do art. 284 vale para toda prisão.",
+    "A lei cita os dois casos: resistência e tentativa de fuga do preso.",
+    "O Código não pede autorização. Ele mede a força pelo que for indispensável no momento.",
+    "A tentativa de fuga é um dos dois casos da lei, e a força admitida é apenas a indispensável.",
+    "A proibição tem ressalva: a força indispensável no caso de resistência ou de tentativa de fuga."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "lista",
+    "orgao",
+    null,
+    "palavra"
+   ],
+   "dica": "A lei proíbe primeiro e depois abre uma exceção. Procure a medida da força e os casos em que ela cabe.",
+   "macete": "Força só a indispensável: resistência ou tentativa de fuga."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Pelo Decreto 8.858/2016, o emprego de algemas é permitido apenas em casos de resistência, de fundado receio de fuga ou de perigo à integridade física. Além disso, o uso deve ser:",
+   "alternativas": [
+    "autorizado antes pelo juiz.",
+    "justificado por escrito.",
+    "justificado de forma verbal.",
+    "comunicado em 24 horas à Defensoria.",
+    "filmado por câmera corporal."
+   ],
+   "correta": "B",
+   "base": "Decreto 8.858/2016, art. 2º",
+   "trecho": "justificada a sua excepcionalidade por escrito",
+   "explicacao": "O decreto trata a algema como exceção. Além de um dos três motivos, exige que a excepcionalidade seja justificada por escrito. A banca troca a justificativa escrita por autorização prévia ou por explicação verbal.",
+   "comentarios": [
+    "O decreto não pede ordem judicial prévia. Ele exige que o agente justifique o uso por escrito.",
+    "O art. 2º admite as algemas nesses casos, justificada a excepcionalidade por escrito.",
+    "A explicação falada não basta. A norma pede a justificativa por escrito.",
+    "Esse prazo lembra a cópia do auto de flagrante para a Defensoria. Para a algema, a exigência é justificar por escrito.",
+    "O decreto não fala em filmagem. A exigência é a justificativa escrita da excepcionalidade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense no que permite conferir, depois do fato, se havia motivo para algemar.",
+   "macete": "Algema: resistência, fuga ou perigo, com motivo no papel."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Rosana, grávida, foi presa e entrou em trabalho de parto no hospital, escoltada por uma equipe. De acordo com o CPP, durante o trabalho de parto, o uso de algemas é:",
+   "alternativas": [
+    "permitido, se houver receio de fuga.",
+    "permitido, se o crime for hediondo.",
+    "permitido, se o médico autorizar.",
+    "permitido, com justificativa por escrito.",
+    "vedado pelo Código."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 292, parágrafo único",
+   "trecho": "É vedado o uso de algemas em mulheres grávidas durante os atos médico-hospitalares preparatórios para a realização do parto e durante o trabalho de parto",
+   "explicacao": "O parágrafo único do art. 292 veda algemas nos atos preparatórios do parto, durante o trabalho de parto e no puerpério imediato. É vedação sem exceção no texto, e a banca costuma acrescentar uma ressalva de fuga ou de crime grave.",
+   "comentarios": [
+    "O receio de fuga é motivo na regra geral das algemas. Durante o trabalho de parto, a vedação não traz essa ressalva.",
+    "A lei não olha para o crime cometido. A vedação protege toda mulher em trabalho de parto.",
+    "A autorização médica não aparece no texto. O uso é vedado em qualquer caso.",
+    "A justificativa escrita vale para os casos gerais. Aqui o Código simplesmente veda o uso.",
+    "O texto diz que é vedado o uso de algemas em mulheres grávidas durante o trabalho de parto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "orgao",
+    "conceito",
+    null
+   ],
+   "dica": "Lembre se a lei, nesse momento, abre alguma exceção para quem faz a escolta.",
+   "macete": "Antes, durante e logo após o parto: sem algemas."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma patrulha encontra homem procurado por crime inafiançável, com mandado de prisão expedido, mas não tem o documento em mãos. Segundo o art. 287 do CPP, a falta de exibição do mandado:",
+   "alternativas": [
+    "impede a prisão até que o documento chegue.",
+    "não impede a prisão, e ele é apresentado logo ao juiz do mandado.",
+    "não impede a prisão, e ele é apresentado ao Ministério Público.",
+    "impede a prisão, salvo se houver duas testemunhas.",
+    "só não impediria a prisão se o crime fosse afiançável."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 287",
+   "trecho": "a falta de exibição do mandado não obstará a prisão",
+   "explicacao": "Na infração inafiançável, a falta de exibição do mandado não impede a prisão. Em troca, o preso é imediatamente apresentado ao juiz que expediu o mandado, para a audiência de custódia. A banca troca o tipo de infração ou quem recebe o preso.",
+   "comentarios": [
+    "Para infração inafiançável, a lei diz que a falta de exibição não obstará a prisão.",
+    "O art. 287 permite a prisão e manda apresentar o preso de imediato ao juiz que expediu o mandado.",
+    "A prisão é possível, mas a apresentação é ao juiz que tiver expedido o mandado.",
+    "O artigo não trata de testemunhas. O que decide é a infração ser inafiançável.",
+    "A troca foi feita na natureza da infração: a lei fala em infração inafiançável."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "orgao",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O que pesa aqui é a natureza do crime e quem deve ver o preso logo em seguida.",
+   "macete": "Inafiançável: sem o papel, prende e leva logo ao juiz do mandado."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Guardas perseguem, sem interrupção, o autor de um roubo cometido em Itaitinga e o alcançam já no território de Pacatuba. Conforme o art. 290 do CPP, eles:",
+   "alternativas": [
+    "devem parar na divisa e avisar a polícia de Pacatuba.",
+    "podem prendê-lo e levá-lo direto de volta a Itaitinga.",
+    "podem prendê-lo só com ordem do juiz de Pacatuba.",
+    "podem prendê-lo e o apresentam logo à autoridade de Pacatuba.",
+    "podem prendê-lo só se ele estiver armado."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 290",
+   "trecho": "o executor poderá efetuar-lhe a prisão no lugar onde o alcançar, apresentando-o imediatamente à autoridade local",
+   "explicacao": "Se o réu, perseguido, passa para o território de outro município ou comarca, o executor pode prendê-lo onde o alcançar e deve apresentá-lo imediatamente à autoridade local. A divisa não interrompe a perseguição. A banca troca a autoridade que recebe o preso.",
+   "comentarios": [
+    "A lei permite a prisão no lugar onde o perseguido for alcançado, mesmo em outro município.",
+    "A prisão é possível, mas a apresentação imediata é à autoridade local, do lugar da captura.",
+    "A perseguição em curso dispensa nova ordem. A autoridade local recebe o preso depois da captura.",
+    "É o art. 290: prisão no lugar onde o alcançar, com apresentação imediata à autoridade local.",
+    "O artigo não exige arma. Basta que o réu esteja sendo perseguido e passe a outro território."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    "orgao",
+    null,
+    "palavra"
+   ],
+   "dica": "São duas respostas: se a divisa para a perseguição e a quem o preso é levado primeiro.",
+   "macete": "Passou da divisa? Prende onde alcançar e apresenta à autoridade de lá."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Com mandado de prisão, o executor chega à noite à casa em que o procurado entrou. O morador é intimado e não o entrega. Não há flagrante. Segundo o art. 293 do CPP, o executor:",
+   "alternativas": [
+    "guardará as saídas e entrará à força logo que amanheça.",
+    "entrará à força na hora, com duas testemunhas.",
+    "entrará à força na hora, por já ter mandado.",
+    "irá embora e pedirá novo mandado ao juiz.",
+    "guardará as saídas por 24 horas e depois irá embora."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 293",
+   "trecho": "fará guardar todas as saídas, tornando a casa incomunicável, e, logo que amanheça, arrombará as portas e efetuará a prisão",
+   "explicacao": "À noite, o executor cerca a casa, guarda todas as saídas e espera amanhecer para arrombar as portas. De dia, convoca duas testemunhas e entra à força. A banca mistura o que se faz de dia com o que se faz à noite.",
+   "comentarios": [
+    "O artigo manda guardar todas as saídas, tornar a casa incomunicável e arrombar as portas logo que amanheça.",
+    "Entrar à força com duas testemunhas é o que se faz de dia. À noite, a casa é cercada.",
+    "O mandado não autoriza entrar à noite sem consentimento. O Código manda esperar amanhecer.",
+    "O mandado continua válido. O executor guarda as saídas e cumpre a ordem de manhã.",
+    "Não há prazo de 24 horas nesse artigo. As portas são arrombadas logo que amanheça."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "numero"
+   ],
+   "dica": "O horário muda tudo. Separe o que se faz enquanto está escuro e o que se faz depois.",
+   "macete": "Noite: cerca a casa. Amanheceu: arromba e prende."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Logo após um assalto, testemunhas apontam o autor, que corre. A guarda o persegue sem parar e o prende vinte minutos depois, em situação que faz presumir ser ele o autor. Esse flagrante é chamado de:",
+   "alternativas": [
+    "próprio, porque o crime tinha acabado de ocorrer.",
+    "presumido, porque a autoria ainda será provada.",
+    "impróprio, porque houve perseguição logo após o fato.",
+    "esperado, porque a equipe já aguardava o crime.",
+    "preparado, porque a equipe provocou a fuga."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 302, III",
+   "trecho": "é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa",
+   "explicacao": "Perseguição iniciada logo após o crime, em situação que faça presumir a autoria, é o flagrante impróprio, do inciso III. Se ninguém o perseguisse e ele fosse encontrado com objetos do crime, seria o presumido. A banca troca um pelo outro.",
+   "comentarios": [
+    "No próprio, a pessoa é pega cometendo a infração ou quando acaba de cometê-la. Aqui houve perseguição.",
+    "O presumido pede que a pessoa seja encontrada, logo depois, com instrumentos, armas, objetos ou papéis.",
+    "O inciso III descreve quem é perseguido, logo após, em situação que faça presumir ser autor da infração.",
+    "No flagrante esperado, os agentes sabem antes e aguardam a ação. O caso mostra reação a um crime já ocorrido.",
+    "No preparado, alguém induz a pessoa a cometer o crime. Nada disso aconteceu no caso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Observe como a equipe chegou até ele: correndo atrás desde o começo ou por um encontro posterior.",
+   "macete": "Impróprio: perseguido, logo após. Presumido: encontrado, logo depois."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Um guarda conduz um preso em flagrante à delegacia. Ninguém viu o crime além do próprio guarda. Segundo o art. 304 do CPP, a falta de testemunhas da infração:",
+   "alternativas": [
+    "impede o auto, e o preso deve ser solto.",
+    "não impede o auto, que será assinado só pelo condutor.",
+    "não impede o auto, se o preso confessar o crime.",
+    "não impede o auto, com uma testemunha da apresentação.",
+    "não impede o auto, com duas testemunhas da apresentação."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 304, § 2º",
+   "trecho": "A falta de testemunhas da infração não impedirá o auto de prisão em flagrante",
+   "explicacao": "A falta de testemunhas do crime não impede o auto. Nesse caso, com o condutor, assinam pelo menos duas pessoas que tenham testemunhado a apresentação do preso à autoridade. São testemunhas da entrega, e não do crime. A banca mexe no número e no que elas viram.",
+   "comentarios": [
+    "O § 2º diz o contrário: essa falta não impedirá o auto de prisão em flagrante.",
+    "A assinatura do condutor não basta. É preciso somar pelo menos duas pessoas que viram a apresentação do preso.",
+    "A lei não pede confissão. Ela pede duas pessoas que tenham testemunhado a apresentação do preso.",
+    "O número da lei é outro: pelo menos duas pessoas devem ter testemunhado a apresentação do preso.",
+    "Com o condutor, devem assinar pelo menos duas pessoas que tenham testemunhado a apresentação do preso à autoridade."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    "numero",
+    null
+   ],
+   "dica": "Existe testemunha do crime e testemunha de um momento que vem depois dele.",
+   "macete": "Sem testemunha do crime: assinam duas que viram a apresentação do preso."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Feito o auto de prisão em flagrante, o preso recebe a nota de culpa. De acordo com o art. 306, § 2º, do CPP, esse documento é assinado pela autoridade e traz o motivo da prisão, o nome do condutor e:",
+   "alternativas": [
+    "o do juiz competente.",
+    "os das testemunhas.",
+    "o do defensor público.",
+    "o do promotor de justiça.",
+    "os dos familiares avisados."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 306, § 2º",
+   "trecho": "a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas",
+   "explicacao": "A nota de culpa diz ao preso por que foi preso e por quem: motivo, condutor e testemunhas. É entregue mediante recibo, em até 24 horas da prisão. A banca acrescenta itens que não estão no texto, como valor da fiança ou nome do juiz.",
+   "comentarios": [
+    "O juiz recebe o auto de prisão, mas o nome dele não faz parte da nota de culpa.",
+    "O § 2º completa a lista com os nomes das testemunhas, ao lado do motivo e do nome do condutor.",
+    "A Defensoria recebe cópia do auto se o preso não indicar advogado. A nota de culpa não traz esse nome.",
+    "O Ministério Público é comunicado da prisão, mas a nota de culpa cita condutor e testemunhas.",
+    "A comunicação à família é outra providência do art. 306. Ela não entra na nota de culpa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    null,
+    "lista",
+    "lista",
+    "lista"
+   ],
+   "dica": "O documento existe para o preso entender a própria prisão. Lembre os três dados que ele traz.",
+   "macete": "Nota de culpa: motivo, condutor e testemunhas, em 24 horas, com recibo."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Pela redação em vigor do art. 310 do CPP, com a mudança da Lei 15.358/2026, a audiência de custódia será realizada, em regra:",
+   "alternativas": [
+    "por videoconferência em tempo real.",
+    "de forma presencial, no fórum.",
+    "de forma presencial, na delegacia.",
+    "por escrito, com base no auto de prisão.",
+    "por vídeo gravado, enviado ao juiz."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 310, caput e § 13",
+   "trecho": "por meio de videoconferência em tempo real",
+   "explicacao": "A Lei 15.358/2026 pôs no caput do art. 310 a videoconferência em tempo real e deixou a forma presencial para situações excepcionais de força maior, por decisão justificada. Material antigo ensina o inverso. Há ações no STF contra partes dessa lei, então vale acompanhar.",
+   "comentarios": [
+    "O caput prevê a audiência por meio de videoconferência em tempo real. A presencial ficou para a força maior.",
+    "No texto atual, a forma presencial é exceção: depende de situação excepcional de força maior, com decisão justificada.",
+    "A audiência é do juiz, e não do delegado. Pela lei em vigor, ela ocorre em regra por vídeo.",
+    "A custódia exige audiência com o preso, e não só leitura de papéis. A lei fala em vídeo em tempo real.",
+    "A videoconferência deve ser em tempo real. Uma gravação não permite o contato entre o juiz e o preso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O texto mudou em 2026. Lembre a forma que o caput do artigo passou a prever para essa audiência.",
+   "macete": "Custódia no texto de 2026: vídeo é a regra, presencial é a exceção."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Nos termos do art. 295 do CPP, a prisão especial, antes de condenação definitiva, consiste exclusivamente:",
+   "alternativas": [
+    "no cumprimento da prisão em casa.",
+    "na dispensa do uso de algemas.",
+    "no direito a visitas sem limite de dia nem de horário.",
+    "no recolhimento em local distinto da prisão comum.",
+    "no recolhimento apenas durante a noite."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 295, § 1º",
+   "trecho": "consiste exclusivamente no recolhimento em local distinto da prisão comum",
+   "explicacao": "A prisão especial é apenas o recolhimento em local distinto da prisão comum. Não dá outros privilégios: o § 5º diz que os demais direitos e deveres são os mesmos do preso comum. A banca vende a prisão especial como prisão domiciliar ou regime mais brando.",
+   "comentarios": [
+    "Prisão domiciliar é outro instituto. A especial é recolhimento em local distinto da prisão comum.",
+    "O § 1º não trata de algemas. O que distingue a prisão especial é o local do recolhimento.",
+    "Os outros direitos e deveres são os mesmos do preso comum, como diz o § 5º do artigo.",
+    "É a definição do § 1º do art. 295, com a palavra exclusivamente: muda o local, e nada mais.",
+    "Recolhimento noturno é medida cautelar diversa da prisão. A prisão especial é prisão em local separado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A lei usa a palavra exclusivamente: muda uma coisa só, e o resto é igual ao do preso comum.",
+   "macete": "Prisão especial é lugar separado, e só isso."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Uma unidade recebe Otávio, já condenado em definitivo, e Raul, preso provisoriamente à espera de julgamento. Pelo art. 300 do CPP, as pessoas presas provisoriamente:",
+   "alternativas": [
+    "poderão ficar com os condenados, se faltar vaga.",
+    "poderão ficar separados, se o advogado pedir.",
+    "ficarão separados dos definitivamente condenados.",
+    "ficarão separados só nos crimes sem violência.",
+    "ficarão com os condenados até a audiência de custódia."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 300",
+   "trecho": "As pessoas presas provisoriamente ficarão separadas das que já estiverem definitivamente condenadas",
+   "explicacao": "O art. 300 usa verbo de obrigação: os presos provisórios ficarão separados dos definitivamente condenados, nos termos da lei de execução penal. A regra não depende de pedido, de crime ou de vaga. A banca suaviza o verbo.",
+   "comentarios": [
+    "A lei não traz exceção por falta de vaga. O verbo é ficarão separados.",
+    "A separação é obrigação de quem prende, e não um favor que depende de pedido.",
+    "É a redação do art. 300, que manda separar uns dos outros, nos termos da lei de execução penal.",
+    "O tipo de crime não muda a regra. A separação alcança todas as pessoas presas provisoriamente.",
+    "Não há esse período de mistura. A separação vale desde o início da prisão provisória."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    "verbo",
+    null,
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Um ainda aguarda julgamento e o outro já tem condenação final. Veja se a lei aconselha ou manda.",
+   "macete": "Provisório separado de condenado definitivo: ficarão, e não poderão."
+  }
+ ]
+}

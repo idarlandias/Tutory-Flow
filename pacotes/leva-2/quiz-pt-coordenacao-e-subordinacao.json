@@ -1,0 +1,450 @@
+{
+ "chave": "quiz-pt-coordenacao-e-subordinacao",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Coordenação e subordinação",
+ "assunto": "Termos da oracao, coordenacao e subordinacao",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Período composto por subordinação",
+  "url": "https://www.todamateria.com.br/periodo-composto-por-subordinacao/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Coordenadas: o sentido manda",
+   "pontos": [
+    {
+     "texto": "\"Não só... mas também\" soma ideias. A oração é aditiva, apesar do mas.",
+     "base": "Coordenada aditiva"
+    },
+    {
+     "texto": "Pois depois do verbo conclui (portanto). Pois antes do verbo explica (porque).",
+     "base": "Pois conclusivo e explicativo"
+    },
+    {
+     "texto": "Depois de uma ordem, porque explica. Entre dois fatos em que um produz o outro, porque indica causa.",
+     "base": "Explicativa e causal"
+    }
+   ]
+  },
+  {
+   "titulo": "Substantivas e adjetivas",
+   "pontos": [
+    {
+     "texto": "Troque a oração por \"isso\". Se a frase já tem sujeito, \"isso\" é objeto. Se não tem, \"isso\" é o sujeito.",
+     "base": "Subjetiva e objetiva direta"
+    },
+    {
+     "texto": "Oração que explica um nome depois de dois-pontos é apositiva.",
+     "base": "Substantiva apositiva"
+    },
+    {
+     "texto": "Onde que equivale a \"na qual\" é pronome relativo, e a oração é adjetiva.",
+     "base": "Adjetiva com onde"
+    }
+   ]
+  },
+  {
+   "titulo": "Adverbiais e reduzidas",
+   "pontos": [
+    {
+     "texto": "Por mais que e ainda que indicam concessão. Caso e contanto que indicam condição.",
+     "base": "Concessiva e condicional"
+    },
+    {
+     "texto": "Como pode indicar causa, comparação ou conformidade. Troque por já que, tal qual ou conforme.",
+     "base": "Valores de como"
+    },
+    {
+     "texto": "Oração reduzida não tem conjunção e usa infinitivo, gerúndio ou particípio. Desenvolva para achar o sentido.",
+     "base": "Orações reduzidas"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "\"Não só... mas também\" indica o quê?",
+   "verso": "Soma. A oração é coordenada aditiva.",
+   "base": "Coordenada aditiva"
+  },
+  {
+   "id": "c02",
+   "frente": "Em \"está, pois, preparado\", o que pois expressa?",
+   "verso": "Conclusão. Equivale a portanto, porque vem depois do verbo.",
+   "base": "Pois conclusivo"
+  },
+  {
+   "id": "c03",
+   "frente": "\"Ficou decidido que haverá aula\": qual a função da oração com que?",
+   "verso": "Sujeito. Isso ficou decidido: oração substantiva subjetiva.",
+   "base": "Substantiva subjetiva"
+  },
+  {
+   "id": "c04",
+   "frente": "\"Faço um pedido: que ninguém saia\": que oração é essa?",
+   "verso": "Substantiva apositiva. Ela explica o termo pedido.",
+   "base": "Substantiva apositiva"
+  },
+  {
+   "id": "c05",
+   "frente": "\"À medida que\" indica o quê?",
+   "verso": "Proporção. Os dois fatos avançam juntos.",
+   "base": "Adverbial proporcional"
+  },
+  {
+   "id": "c06",
+   "frente": "\"Terminada a obra\" é oração de que tipo?",
+   "verso": "Reduzida de particípio, com sentido de tempo: quando a obra terminar.",
+   "base": "Orações reduzidas"
+  },
+  {
+   "id": "c07",
+   "frente": "Qual conjunção é condicional: caso ou embora?",
+   "verso": "Caso, que equivale a se. Embora é concessiva.",
+   "base": "Condicional e concessiva"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um boletim da guarda elogiou o trabalho de Renata durante a feira: \"A agente não só orientou os pedestres, mas também sinalizou a travessia\". Um leitor disse que havia oposição entre as duas ações, por causa da palavra \"mas\".\nA segunda oração do período é coordenada:",
+   "alternativas": [
+    "adversativa.",
+    "aditiva.",
+    "alternativa.",
+    "conclusiva."
+   ],
+   "correta": "B",
+   "base": "Coordenada aditiva: não só... mas também",
+   "explicacao": "Classifique pelo sentido, e não pela palavra solta. O par \"não só... mas também\" equivale a \"e\": orientou e sinalizou. A banca usa o mas para puxar você para a oposição.",
+   "comentarios": [
+    "Sozinho, mas indica oposição. Dentro do par \"não só... mas também\", ele soma.",
+    "O par \"não só... mas também\" soma as ações: ela orientou e sinalizou. A ideia é de adição.",
+    "Não há escolha entre as ações. Renata fez as duas coisas.",
+    "A sinalização não é conclusão tirada da orientação. São dois fatos somados."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Tente trocar o par de expressões por uma única conjunção e veja se o sentido se mantém.",
+   "macete": "Não só... mas também = e. Soma, não oposição."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Na véspera da prova, o instrutor escreveu no grupo da turma: \"Ivo leu o edital inteiro e fez todos os simulados; está, pois, preparado\". Um colega respondeu que \"pois\" sempre serve para explicar.\nNo recado, a oração com \"pois\" expressa:",
+   "alternativas": [
+    "conclusão.",
+    "explicação.",
+    "oposição.",
+    "condição."
+   ],
+   "correta": "A",
+   "base": "Pois conclusivo",
+   "explicacao": "A posição ajuda: entre vírgulas e depois do verbo, pois equivale a portanto. Antes do verbo, como em \"descanse, pois amanhã há prova\", ele explica.",
+   "comentarios": [
+    "O preparo é o resultado tirado do estudo. O pois vem depois do verbo e equivale a portanto.",
+    "Pois explica quando vem antes do verbo da sua oração. Aqui ele vem depois e vale por portanto.",
+    "Estar preparado não contraria o estudo feito. Pelo contrário, é o que se espera dele.",
+    "A frase não traz hipótese. O estudo já ocorreu, e dele se tira uma consequência lógica."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Troque a palavra por \"portanto\" e depois por \"porque\". Só uma das trocas mantém a frase.",
+   "macete": "Pois depois do verbo conclui. Pois antes do verbo explica."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Uma professora ditou quatro frases com \"porque\" e pediu que a turma separasse as que indicam a causa de um fato da que apenas traz uma justificativa.\nAssinale a frase em que a oração com \"porque\" é coordenada explicativa.",
+   "alternativas": [
+    "A aula acabou cedo porque faltou energia.",
+    "A rua alagou porque o bueiro entupiu.",
+    "Davi faltou porque perdeu o ônibus.",
+    "Não buzine, porque ali há um hospital."
+   ],
+   "correta": "D",
+   "base": "Porque explicativo e porque causal",
+   "explicacao": "Na causa, um fato produz o outro: o bueiro entupiu, e por isso a rua alagou. Na explicação, justifica-se uma ordem ou um pedido, em geral com vírgula: não buzine, porque ali há um hospital.",
+   "comentarios": [
+    "A falta de energia provocou o fim da aula. É a causa do fato, e a oração é adverbial causal.",
+    "O bueiro entupido produziu o alagamento. A relação é de causa e efeito.",
+    "Perder o ônibus provocou a falta. A oração indica a causa e é subordinada adverbial.",
+    "Depois da ordem \"não buzine\", a oração justifica por que se pede silêncio. É explicativa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte, em cada frase, se o segundo fato produziu o primeiro.",
+   "macete": "Depois de ordem ou pedido, porque explica. Entre dois fatos, um produz o outro: causa."
+  },
+  {
+   "id": "q04",
+   "enunciado": "A ata de uma reunião registrou o mesmo fato de dois modos: I. \"A comissão decidiu que a rua seria fechada.\" II. \"Ficou decidido que a rua seria fechada.\" O secretário quer classificar a oração \"que a rua seria fechada\" em cada frase.\nEla é subordinada substantiva, em I e em II, nessa ordem:",
+   "alternativas": [
+    "subjetiva e objetiva direta.",
+    "objetiva direta nos dois casos.",
+    "objetiva direta e subjetiva.",
+    "subjetiva nos dois casos."
+   ],
+   "correta": "C",
+   "base": "Substantiva subjetiva e objetiva direta",
+   "explicacao": "Troque a oração por \"isso\". A comissão decidiu isso: há sujeito, e \"isso\" é objeto direto. Isso ficou decidido: \"isso\" é o sujeito. A mudança do verbo muda a função.",
+   "comentarios": [
+    "A ordem está trocada. Em I, já existe o sujeito a comissão, e a oração completa o verbo.",
+    "Em II, ninguém aparece decidindo. A oração inteira é o que ficou decidido, ou seja, o sujeito.",
+    "Em I, a comissão decidiu isso: objeto direto. Em II, isso ficou decidido: sujeito.",
+    "Em I, o sujeito é a comissão. A oração é aquilo que ela decidiu, o objeto direto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Troque a oração por \"isso\" e pergunte se a frase já tem outro sujeito.",
+   "macete": "Já tem sujeito? A oração é objeto. Não tem? A oração é o sujeito."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Antes do plantão de fim de ano, o chefe reuniu a equipe e deixou um recado no quadro: \"Faço um pedido: que ninguém saia sem avisar\". Uma agente quis saber que nome tem a oração depois dos dois-pontos.\nEssa oração é subordinada substantiva:",
+   "alternativas": [
+    "apositiva.",
+    "objetiva direta.",
+    "completiva nominal.",
+    "predicativa."
+   ],
+   "correta": "A",
+   "base": "Substantiva apositiva",
+   "explicacao": "A frase já está completa em \"Faço um pedido\". O que vem depois só esclarece qual é o pedido. Oração que explica um nome, em geral depois de dois-pontos, é apositiva.",
+   "comentarios": [
+    "A oração diz qual é o pedido. Ela explica um termo citado antes, papel do aposto.",
+    "O objeto direto de faço é um pedido. A oração vem depois e explica esse termo.",
+    "A completiva nominal viria com preposição: \"o pedido de que ninguém saia\".",
+    "A predicativa vem depois do verbo ser: \"O pedido é que ninguém saia\". Aqui não há esse verbo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Observe se a primeira parte já tem sentido completo e o que a segunda faz com ela.",
+   "macete": "Nome, dois-pontos e oração que o explica: apositiva."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Para avisar os moradores, a prefeitura publicou: \"A rua onde fica a escola será recapeada em janeiro\". Um estudante sublinhou o trecho \"onde fica a escola\" e buscou a classificação dele.\nA oração sublinhada é subordinada:",
+   "alternativas": [
+    "adjetiva explicativa.",
+    "adverbial de lugar.",
+    "adjetiva restritiva.",
+    "substantiva subjetiva."
+   ],
+   "correta": "C",
+   "base": "Oração adjetiva com onde",
+   "explicacao": "Teste a troca: a rua na qual fica a escola. Se cabe \"na qual\", onde é pronome relativo, e a oração é adjetiva. Como não há vírgulas, ela restringe: é só aquela rua.",
+   "comentarios": [
+    "A explicativa viria entre vírgulas. Sem elas, o trecho limita o sentido: só a rua da escola.",
+    "Onde retoma o substantivo rua. Por isso a oração caracteriza um nome, como um adjetivo.",
+    "Onde retoma rua e equivale a \"na qual\". A oração, sem vírgulas, diz de qual rua se fala.",
+    "O sujeito de \"será recapeada\" é a rua. A oração não pode ser trocada por \"isso\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Veja se a palavra \"onde\" pode ser trocada por \"na qual\".",
+   "macete": "Coube \"o qual\" ou \"na qual\"? Adjetiva. Sem vírgula, restringe. Com vírgula, explica."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No relato de uma abordagem, lê-se: \"Por mais que o agente explicasse a regra, o condutor não a aceitava\". O redator quer saber que relação existe entre os dois fatos antes de resumir o trecho.\nA oração \"Por mais que o agente explicasse a regra\" indica:",
+   "alternativas": [
+    "causa.",
+    "proporção.",
+    "finalidade.",
+    "concessão."
+   ],
+   "correta": "D",
+   "base": "Adverbial concessiva",
+   "explicacao": "Por mais que tem o mesmo valor de embora: embora o agente explicasse a regra, o condutor não a aceitava. A concessão traz um fato que faria esperar outro resultado.",
+   "comentarios": [
+    "A explicação não provocou a recusa. Esperava-se justamente o contrário.",
+    "A frase não diz que a recusa crescia junto com a explicação. As ideias se contrariam.",
+    "A oração não mostra o objetivo do condutor. Ela traz um fato contrário ao resultado.",
+    "A explicação deveria convencer, mas não impediu a recusa. Obstáculo que não impede é concessão."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte se o segundo fato é o que se esperava depois do primeiro.",
+   "macete": "Embora, ainda que, mesmo que, por mais que: concessão."
+  },
+  {
+   "id": "q08",
+   "enunciado": "A palavra \"como\" abre orações de sentidos diferentes, e a banca gosta de explorar isso. Leia as quatro frases tiradas do caderno de um candidato.\nAssinale aquela em que \"como\" indica conformidade.",
+   "alternativas": [
+    "Como estava doente, Lia faltou ao curso.",
+    "Preencha o auto como o manual determina.",
+    "O guarda corria como um atleta.",
+    "Ninguém sabe como o carro caiu ali."
+   ],
+   "correta": "B",
+   "base": "Como: conformidade, causa e comparação",
+   "explicacao": "Troque como por outra conjunção. Conforme o manual determina: conformidade. Já que estava doente: causa. Tal qual um atleta: comparação. A troca mostra o sentido.",
+   "comentarios": [
+    "A doença é o motivo da falta. Como equivale a já que e indica causa.",
+    "O preenchimento segue o que o manual manda. Como equivale a conforme.",
+    "A frase põe lado a lado o guarda e um atleta. Como indica comparação.",
+    "A oração completa o verbo saber e indica o modo. Não segue norma nem modelo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Troque \"como\" por \"conforme\" em cada frase e veja onde o sentido não muda.",
+   "macete": "Como = já que: causa. Como = tal qual: comparação. Como = conforme: conformidade."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um repórter descreveu o fim do dia na avenida: \"À medida que anoitecia, o movimento diminuía\". O editor pediu que ele explicasse a relação entre os dois fatos antes de cortar a frase.\nA oração \"À medida que anoitecia\" é subordinada adverbial:",
+   "alternativas": [
+    "proporcional.",
+    "consecutiva.",
+    "conformativa.",
+    "condicional."
+   ],
+   "correta": "A",
+   "base": "Adverbial proporcional",
+   "explicacao": "À medida que mostra dois fatos que crescem ou diminuem juntos, como à proporção que. Não confunda com \"na medida em que\", que tem valor de causa.",
+   "comentarios": [
+    "Os dois fatos avançam juntos: quanto mais anoitecia, mais o movimento diminuía.",
+    "A consecutiva traria o resultado, como em \"anoiteceu tanto que a rua esvaziou\".",
+    "A oração não indica acordo com regra ou opinião. Ela mostra dois fatos que mudam juntos.",
+    "Não há hipótese. O anoitecer estava acontecendo, e a frase conta isso como fato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Reescreva a frase com \"quanto mais\" e veja se o sentido se mantém.",
+   "macete": "À medida que = à proporção que. Os dois fatos andam juntos."
+  },
+  {
+   "id": "q10",
+   "enunciado": "O aviso no portão de um parque dizia: \"Terminada a obra, a pista de caminhada será liberada\". A coordenadora quer saber como se classifica a oração \"Terminada a obra\", que não traz conjunção.\nEla é subordinada adverbial:",
+   "alternativas": [
+    "reduzida de gerúndio, com sentido de tempo.",
+    "reduzida de particípio, com sentido de concessão.",
+    "desenvolvida, com sentido de condição.",
+    "reduzida de particípio, com sentido de tempo."
+   ],
+   "correta": "D",
+   "base": "Oração reduzida de particípio",
+   "trecho": "introduzidas por formas nominais (infinitivo, gerúndio ou particípio)",
+   "explicacao": "A oração reduzida não tem conjunção e usa o verbo no infinitivo, no gerúndio ou no particípio. Para achar o sentido, desenvolva: quando a obra terminar, a pista será liberada.",
+   "comentarios": [
+    "O gerúndio seria terminando. A forma terminada é particípio.",
+    "A forma verbal é o particípio, mas o fim da obra não contraria a liberação da pista.",
+    "A desenvolvida teria conjunção e verbo conjugado, como \"quando a obra terminar\".",
+    "Terminada é particípio, e a oração equivale a \"quando a obra terminar\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Observe a forma do verbo e tente reescrever a oração começando com uma conjunção.",
+   "macete": "Reduzida: sem conjunção, com infinitivo (-r), gerúndio (-ndo) ou particípio (-do)."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Em uma campanha de férias, a empresa de ônibus escreveu: \"É importante revisar os freios antes da viagem\". Um passageiro reescreveu a frase assim: \"É importante que se revisem os freios antes da viagem\".\nNa frase original, a oração \"revisar os freios antes da viagem\" é subordinada substantiva:",
+   "alternativas": [
+    "objetiva direta, reduzida de infinitivo.",
+    "subjetiva, reduzida de infinitivo.",
+    "predicativa, reduzida de infinitivo.",
+    "subjetiva, desenvolvida."
+   ],
+   "correta": "B",
+   "base": "Substantiva subjetiva reduzida",
+   "explicacao": "Isso é importante: a oração inteira faz papel de sujeito. Como o verbo está no infinitivo e não há conjunção, ela é reduzida. A versão do passageiro tem que e verbo conjugado, por isso é desenvolvida.",
+   "comentarios": [
+    "O verbo ser não pede objeto direto. A oração responde a \"o que é importante?\".",
+    "O que é importante? Revisar os freios. A oração é o sujeito, e o verbo está no infinitivo.",
+    "O predicativo é importante. A oração é aquilo que recebe essa qualidade.",
+    "A desenvolvida é a versão do passageiro, com que e verbo conjugado. A original usa o infinitivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Faça duas perguntas: que função a oração tem e em que forma está o verbo dela?",
+   "macete": "É importante, é preciso, é necessário mais oração: a oração é o sujeito."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Ao corrigir um exercício, o professor achou um erro em uma das quatro classificações propostas pela turma para as orações iniciais dos períodos.\nAssinale a classificação INCORRETA.",
+   "alternativas": [
+    "\"Assim que o sinal abriu, a fila andou\": temporal.",
+    "\"Já que choveu, o treino foi adiado\": causal.",
+    "\"Caso o sinal falhe, avise a central\": concessiva.",
+    "\"Para que todos ouvissem, ele gritou\": final."
+   ],
+   "correta": "C",
+   "base": "Adverbiais: condição, tempo, causa e finalidade",
+   "explicacao": "Caso traz hipótese: se o sinal falhar, avise a central. Concessiva seria \"embora o sinal falhe\". O enunciado pede a incorreta, então as três classificações certas devem ser descartadas.",
+   "comentarios": [
+    "Assim que equivale a logo que. A oração diz quando a fila andou, e a classificação está certa.",
+    "Já que introduz o motivo do adiamento. A chuva é a causa, e a classificação está certa.",
+    "Caso equivale a se e apresenta uma hipótese. A oração é condicional, e não concessiva.",
+    "Para que mostra o objetivo do grito. A oração indica finalidade, e a classificação está certa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque cada conjunção por outra mais comum e confira se o nome dado combina com o sentido.",
+   "macete": "Caso = se: condição. Embora: concessão."
+  }
+ ]
+}

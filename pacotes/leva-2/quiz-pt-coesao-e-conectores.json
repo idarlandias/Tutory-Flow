@@ -1,0 +1,491 @@
+{
+ "chave": "quiz-pt-coesao-e-conectores",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Coesão, coerência e conectores",
+ "assunto": "Estrutura textual: coesao, coerencia e progressao tematica",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "TSE, Manual de Revisão e Padronização de Publicações, 2ª edição. As frases de exemplo são originais",
+  "url": "https://www.tse.jus.br/institucional/catalogo-de-publicacoes/arquivos/manual_de_revisao_web",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "O mesmo conector, valores diferentes",
+   "pontos": [
+    {
+     "texto": "“Como” pode indicar causa (já que), comparação (igual a) ou conformidade (conforme). A troca revela o valor.",
+     "base": "Conjunções subordinativas"
+    },
+    {
+     "texto": "“Desde que” com fato ocorrido indica tempo. Com verbo no subjuntivo, indica condição.",
+     "base": "Conjunções subordinativas"
+    },
+    {
+     "texto": "“Pois” antes do verbo explica. Depois do verbo, entre vírgulas, conclui.",
+     "base": "Conjunções coordenativas"
+    }
+   ]
+  },
+  {
+   "titulo": "Pares que se confundem",
+   "pontos": [
+    {
+     "texto": "“Na medida em que” vale “porque”. “À medida que” vale “à proporção que”. Evite misturar as duas formas.",
+     "base": "Manual de Revisão do TSE"
+    },
+    {
+     "texto": "“Porquanto” vale “porque”. “Conquanto” vale “embora” e pede o subjuntivo.",
+     "base": "Conjunções subordinativas"
+    },
+    {
+     "texto": "“Posto que” significa “embora”. O Manual do TSE recomenda não usá-lo com o sentido de “porque”.",
+     "base": "Manual de Revisão do TSE"
+    }
+   ]
+  },
+  {
+   "titulo": "Retomar e ordenar",
+   "pontos": [
+    {
+     "texto": "Na linguagem padrão, “onde” fica para lugar físico. Para tempo, ideia ou situação, use “em que”.",
+     "base": "Manual de Revisão do TSE"
+    },
+    {
+     "texto": "Para ordenar frases, procure “esse”, “ele”, “com isso” e “porém”. Elas dependem do que veio antes.",
+     "base": "Coesão referencial"
+    },
+    {
+     "texto": "Na progressão linear, a novidade de uma frase vira o assunto da próxima. No tema constante, o assunto fica igual.",
+     "base": "Progressão temática"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "“Na medida em que” e “à medida que” querem dizer o mesmo?",
+   "verso": "Não. A primeira indica causa. A segunda indica proporção.",
+   "base": "Manual de Revisão do TSE"
+  },
+  {
+   "id": "c02",
+   "frente": "O que significa “posto que” na norma-padrão?",
+   "verso": "Embora, ainda que. O uso no sentido de “porque” deve ser evitado.",
+   "base": "Manual de Revisão do TSE"
+  },
+  {
+   "id": "c03",
+   "frente": "“Porquanto” ou “conquanto”: qual indica causa?",
+   "verso": "“Porquanto”. O outro indica concessão, como “embora”.",
+   "base": "Conjunções subordinativas"
+  },
+  {
+   "id": "c04",
+   "frente": "Quando “pois” indica conclusão?",
+   "verso": "Quando vem depois do verbo: “Está, pois, encerrado”.",
+   "base": "Conjunções coordenativas"
+  },
+  {
+   "id": "c05",
+   "frente": "O que é um hiperônimo?",
+   "verso": "A palavra de sentido geral que abrange outras: “veículo” abrange carro, moto e ônibus.",
+   "base": "Coesão lexical"
+  },
+  {
+   "id": "c06",
+   "frente": "Como descobrir a primeira frase de um parágrafo embaralhado?",
+   "verso": "É a que não depende de nenhuma anterior: sem “esse”, sem “ele” e sem “porém”.",
+   "base": "Ordem das frases"
+  },
+  {
+   "id": "c07",
+   "frente": "“O dia onde nos conhecemos” está de acordo com a norma-padrão?",
+   "verso": "Não. Dia é tempo, e não lugar. O padrão é “o dia em que nos conhecemos”.",
+   "base": "Manual de Revisão do TSE"
+  },
+  {
+   "id": "c08",
+   "frente": "“Nem por isso” indica causa?",
+   "verso": "Não. Indica contraste: o resultado esperado não aconteceu.",
+   "base": "Conectores"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "A palavra “como” muda de valor conforme a frase. Assinale a alternativa em que ela indica conformidade, ou seja, em que pode ser trocada por “conforme”.",
+   "alternativas": [
+    "Como o pneu furou, a equipe chegou atrasada.",
+    "O irmão mais novo é calmo como o pai.",
+    "Como previa o edital, a prova começou às oito.",
+    "Ninguém soube explicar como o portão se abriu.",
+    "Tanto o guarda como o vigia assinaram a ata."
+   ],
+   "correta": "C",
+   "base": "Conjunção conformativa",
+   "explicacao": "Só na frase do edital algo acontece de acordo com uma previsão. Nas outras, a troca por “conforme” estraga o sentido, porque ali a palavra indica causa, comparação, modo ou adição.",
+   "comentarios": [
+    "Aqui “como” abre a frase e equivale a “já que”: o pneu furado é a causa do atraso.",
+    "A frase põe lado a lado os dois: o irmão é calmo do mesmo jeito que o pai. É comparação.",
+    "O início às oito está de acordo com o que o edital previa. “Conforme previa o edital” mantém o sentido.",
+    "Nesta frase, “como” quer dizer “de que modo” e introduz uma pergunta indireta.",
+    "O par “tanto... como” soma dois elementos, com valor de adição: um e outro assinaram."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Faça a troca por “conforme” em todas as frases e veja em qual delas o sentido se mantém.",
+   "macete": "“Como”: já que (causa), igual a (comparação), conforme (conformidade). Troque e descubra."
+  },
+  {
+   "id": "q02",
+   "enunciado": "A locução “desde que” pode indicar tempo ou condição. Assinale a frase em que ela indica tempo.",
+   "alternativas": [
+    "Desde que a ponte foi aberta, a viagem ficou mais curta.",
+    "Desde que haja vaga, o aluno poderá trocar de turma.",
+    "O portão será aberto desde que o vigia autorize.",
+    "Desde que use capacete, você pode ir na garupa.",
+    "A reunião será hoje, desde que todos confirmem."
+   ],
+   "correta": "A",
+   "base": "Conjunção temporal",
+   "explicacao": "Com verbo no indicativo e fato já ocorrido (“foi aberta”), “desde que” marca tempo. Com verbo no subjuntivo (“haja”, “autorize”, “use”, “confirmem”), marca condição e vale “contanto que”.",
+   "comentarios": [
+    "Marca o ponto de partida de um fato já ocorrido: a partir do momento em que a ponte foi aberta.",
+    "A troca depende de haver vaga. “Desde que” equivale a “se” e vem com subjuntivo.",
+    "A autorização é a exigência para abrir. O valor é de condição, e não de momento.",
+    "Usar capacete é o requisito para ir na garupa. Troque por “contanto que” e o sentido permanece.",
+    "A reunião só acontece se houver confirmação de todos. É uma condição, com o verbo no subjuntivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare no modo do verbo que vem depois da locução: fato ocorrido ou hipótese?",
+   "macete": "“Desde que” com indicativo conta tempo; com subjuntivo põe condição."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Leia: “O prazo terminou na sexta-feira; o pedido entregue hoje está, pois, atrasado”. Nessa frase, a palavra “pois”:",
+   "alternativas": [
+    "indica causa e pode ser trocada por “porque”.",
+    "indica oposição e pode ser trocada por “porém”.",
+    "indica explicação e pode ser trocada por “já que”.",
+    "indica condição e pode ser trocada por “caso”.",
+    "indica conclusão e pode ser trocada por “portanto”."
+   ],
+   "correta": "E",
+   "base": "Conjunção conclusiva",
+   "explicacao": "A posição decide o valor. Antes do verbo, “pois” explica: “Corra, pois está tarde”. Depois do verbo, entre vírgulas, conclui: “está, pois, atrasado”. A banca oferece a explicação porque é o uso mais comum.",
+   "comentarios": [
+    "O atraso não é a causa do fim do prazo: é o que se deduz dele. “Pois” causal viria antes do verbo.",
+    "As duas partes caminham na mesma direção: o prazo acabou, e o pedido está atrasado. Não há contraste.",
+    "A explicação costuma vir com “pois” no começo da oração, antes do verbo. Aqui ele está depois.",
+    "Nada fica na dependência de uma hipótese. O fim do prazo é um fato já dado.",
+    "Vem depois do verbo, entre vírgulas, e apresenta o que se deduz da informação anterior."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Veja onde a palavra está: antes ou depois do verbo da sua oração?",
+   "macete": "“Pois” antes do verbo explica; depois do verbo conclui."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No trecho “O contrato foi encerrado na medida em que a empresa deixou de cumprir o combinado”, a locução “na medida em que” pode ser trocada, sem mudar o sentido, por:",
+   "alternativas": [
+    "à medida que.",
+    "uma vez que.",
+    "ainda que.",
+    "a fim de que.",
+    "contanto que."
+   ],
+   "correta": "B",
+   "base": "Na medida em que",
+   "explicacao": "Na norma-padrão, “na medida em que” indica causa e vale “porque”, “uma vez que”. Já “à medida que” indica proporção. A troca entre as duas é a pegadinha mais comum nesse ponto.",
+   "comentarios": [
+    "As duas se parecem, mas esta indica proporção: um fato cresce junto com o outro. No trecho há uma razão, e não um ritmo.",
+    "A quebra do combinado é a causa do fim do contrato. O Manual de Revisão do TSE dá as duas como equivalentes.",
+    "Indicaria um obstáculo sem efeito. No trecho, o descumprimento teve efeito: levou ao fim do contrato.",
+    "Indicaria finalidade. Ninguém encerrou o contrato para que a empresa deixasse de cumprir o combinado.",
+    "Indicaria condição e pediria o subjuntivo. O descumprimento é fato ocorrido, e o trecho o apresenta como motivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte ao trecho: por que o contrato acabou? Ou seria: em que ritmo ele acabou?",
+   "macete": "“Na medida em que” é porque; “à medida que” é à proporção que."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Assinale a alternativa que completa a frase com coerência: “O recurso foi aceito, ______ trazia provas novas; e, ______ fosse longo, foi lido em uma só sessão”.",
+   "alternativas": [
+    "conquanto / porquanto",
+    "contudo / porquanto",
+    "para que / conquanto",
+    "porquanto / conquanto",
+    "porquanto / contanto que"
+   ],
+   "correta": "D",
+   "base": "Porquanto e conquanto",
+   "explicacao": "“Porquanto” vale “porque” e introduz a causa. “Conquanto” vale “embora” e pede o subjuntivo, como em “fosse”. A semelhança no som é a armadilha: são sentidos bem diferentes.",
+   "comentarios": [
+    "Os dois conectores estão invertidos: “conquanto” admite um obstáculo, e “porquanto” dá a razão.",
+    "“Contudo” oporia a aceitação às provas novas, que são o motivo dela. E “porquanto” não admite o obstáculo do tamanho.",
+    "A segunda palavra serve, mas “para que” indica finalidade e pediria o verbo no subjuntivo.",
+    "As provas novas são a causa de aceitar, e o tamanho é o obstáculo que não impediu a leitura em uma sessão.",
+    "A primeira palavra serve, mas “contanto que” criaria uma condição: só seria lido se fosse longo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Primeiro descubra a relação de cada lacuna: qual é a razão e qual é o obstáculo vencido?",
+   "macete": "Porquanto: porque. Conquanto: embora, com verbo no subjuntivo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "As frases abaixo formam um parágrafo, mas estão fora de ordem.\nI. Esse ganho, porém, durou pouco: em agosto, o aparelho quebrou.\nII. Em março, uma escola instalou um bebedouro novo no pátio.\nIII. Com a novidade, os alunos pararam de comprar água na cantina, e a fila do lanche diminuiu.\nIV. Sem ele, a espera voltou a ser a de antes.\nA ordem que forma um texto coeso e coerente é:",
+   "alternativas": [
+    "II, I, III, IV.",
+    "II, III, I, IV.",
+    "II, III, IV, I.",
+    "III, II, I, IV.",
+    "I, II, III, IV."
+   ],
+   "correta": "B",
+   "base": "Ordem das frases",
+   "explicacao": "As pistas estão no começo de cada frase: “Com a novidade” depende do bebedouro, “Esse ganho” depende da melhora, e “Sem ele” depende da quebra. Só uma sequência atende às três ligações.",
+   "comentarios": [
+    "“Esse ganho” ficaria sem nada para retomar, porque a melhora da fila só seria contada depois.",
+    "O fato abre o texto, a melhora vem em seguida, “Esse ganho” a retoma, e “Sem ele” retoma o aparelho quebrado.",
+    "“Sem ele” apareceria antes de o aparelho quebrar, e o leitor não saberia por que a escola ficou sem o bebedouro.",
+    "“Com a novidade” precisa retomar algo já dito. Abrindo o parágrafo, não se sabe qual é a novidade.",
+    "O texto não pode começar por “Esse ganho, porém”: o pronome e o conector dependem de uma frase anterior."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Sublinhe, em cada frase, a palavra que depende de algo já dito. A que não depende de nada abre o texto.",
+   "macete": "Frase com “esse”, “ele” ou “porém” nunca abre o parágrafo."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Observe: “Os agentes recolheram um capacete, uma jaqueta e um par de luvas. Os objetos ficaram guardados no posto”. Na segunda frase, a retomada é feita por meio de:",
+   "alternativas": [
+    "um pronome pessoal, que substitui os três nomes citados antes.",
+    "um antônimo, que se opõe ao sentido dos nomes citados antes.",
+    "uma elipse, que omite os nomes sem pôr outra palavra no lugar.",
+    "um termo de sentido mais amplo, que engloba os nomes citados antes.",
+    "um conectivo, que indica a consequência da ação dos agentes."
+   ],
+   "correta": "D",
+   "base": "Coesão lexical",
+   "explicacao": "Para não repetir os três nomes, o texto usa uma palavra geral que abrange todos. É a coesão lexical por hiperônimo. As erradas citam outros recursos de coesão que não aparecem na frase.",
+   "comentarios": [
+    "Pronome pessoal seria “eles”. “Objetos” é um substantivo, usado para reunir os itens anteriores.",
+    "Não há oposição de sentidos. Capacete, jaqueta e luvas são, todos, objetos.",
+    "Na elipse o termo desaparece: “Ficaram guardados no posto”. Aqui há uma palavra escrita no lugar.",
+    "“Objetos” é o hiperônimo: nomeia o conjunto a que pertencem capacete, jaqueta e luvas.",
+    "“Os objetos” não liga orações nem indica consequência. É o sujeito da segunda frase."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare o sentido de “objetos” com o de capacete, jaqueta e luvas. Que relação existe entre eles?",
+   "macete": "Hiperônimo é o guarda-chuva: a palavra geral que cobre as particulares."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Na linguagem padrão, “onde” retoma apenas lugar físico. Assinale a frase em que essa palavra foi empregada corretamente.",
+   "alternativas": [
+    "A rua onde moro ficará fechada no domingo.",
+    "Foi um ano onde todos tiveram de economizar.",
+    "Apresentou um argumento onde ninguém acreditou.",
+    "É uma situação onde a pressa atrapalha bastante.",
+    "Adotaram uma regra onde o atraso gera desconto."
+   ],
+   "correta": "A",
+   "base": "Emprego de “onde”",
+   "explicacao": "O Manual de Revisão do TSE limita “onde” aos casos em que há indicação de lugar físico. Para tempo, ideia ou situação, usam-se “em que”, “no qual” e formas parecidas.",
+   "comentarios": [
+    "“Onde” retoma “a rua”, um lugar físico. Equivale a “em que” ou “na qual” moro.",
+    "“Um ano” é tempo, e não lugar. A forma padrão é “um ano em que todos tiveram de economizar”.",
+    "“Argumento” não é lugar físico. Como se acredita em algo, o padrão é “um argumento em que ninguém acreditou”.",
+    "“Situação” é uma ideia, e não um lugar. O adequado é “uma situação em que a pressa atrapalha”.",
+    "“Regra” não é lugar físico. Fica melhor “uma regra pela qual” ou “segundo a qual o atraso gera desconto”."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Para cada frase, pergunte: dá para pisar ali? O termo retomado é um lugar de verdade?",
+   "macete": "Só use “onde” se der para pôr os pés lá."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Na progressão linear, a informação nova de uma frase passa a ser o assunto da frase seguinte. Assinale o trecho construído dessa forma.",
+   "alternativas": [
+    "O parque abre às seis. O parque fecha às vinte. O parque tem entrada gratuita.",
+    "O parque é grande. É, de fato, um parque enorme. Trata-se de um parque extenso.",
+    "O parque tem um lago. A padaria abre cedo. O ônibus mudou de cor ontem.",
+    "O parque foi reformado. Ele recebeu bancos novos. Ele ganhou também mais luz.",
+    "O parque tem um lago. O lago abriga garças. As garças atraem fotógrafos."
+   ],
+   "correta": "E",
+   "base": "Progressão temática linear",
+   "explicacao": "No trecho do lago, cada novidade vira ponto de partida da frase seguinte, como elos de uma corrente. Nos outros trechos, ou o assunto fica igual, ou nada se acrescenta, ou não há ligação.",
+   "comentarios": [
+    "O assunto não muda: as três frases partem de “O parque”. É a progressão com tema constante.",
+    "As frases repetem a mesma informação com outras palavras. O texto fica parado, sem progressão.",
+    "Cada frase traz um assunto solto, sem retomar a anterior. Falta ligação entre elas.",
+    "O pronome mantém o mesmo assunto, o parque, do começo ao fim. O tema é constante, e não linear.",
+    "“Lago” é novidade na primeira frase e assunto na segunda; com “garças” acontece o mesmo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Compare o fim de cada frase com o começo da próxima e procure uma corrente.",
+   "macete": "Linear: o fim de uma frase vira o começo da outra. Constante: todas começam igual."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em um aviso, lê-se: “Em caso de incêndio, não use o elevador. A energia pode ser cortada”. As duas frases não têm conector entre elas, mas o sentido permite uni-las, trocando o ponto por vírgula, com:",
+   "alternativas": [
+    "portanto.",
+    "embora.",
+    "pois.",
+    "contudo.",
+    "para que."
+   ],
+   "correta": "C",
+   "base": "Relação sem conector",
+   "explicacao": "A relação de sentido existe mesmo sem palavra de ligação. A primeira frase dá a ordem, e a segunda explica o motivo, valor de “pois” ou “porque”. Quem lê a segunda como resultado marca o conector de conclusão.",
+   "comentarios": [
+    "Inverteria a relação: o corte de energia não é conclusão da proibição, e sim o motivo dela.",
+    "Criaria uma ressalva, como se o corte de energia fosse um obstáculo à proibição. Ele é a razão dela.",
+    "A segunda frase explica por que não se deve usar o elevador: ele pode parar sem energia.",
+    "Oporia as duas frases, mas elas apontam para o mesmo lado: há perigo, então não use.",
+    "Daria a ideia de finalidade, como se deixar de usar o elevador servisse para cortar a energia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Qual das duas frases responde à pergunta “por quê?”",
+   "macete": "Depois de uma ordem, a frase que diz o motivo pede “pois” ou “porque”."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O Manual de Revisão do TSE recomenda evitar “o mesmo” no lugar de um pronome ou de um substantivo. Para corrigir a frase “O condutor entregou o documento, e o agente devolveu o mesmo em seguida”, deve-se trocar a segunda parte por:",
+   "alternativas": [
+    "e o agente o devolveu em seguida.",
+    "e o agente lhe devolveu em seguida.",
+    "e o agente devolveu ele em seguida.",
+    "e o agente os devolveu em seguida.",
+    "e o agente devolveu esse mesmo em seguida."
+   ],
+   "correta": "A",
+   "base": "Emprego de “o mesmo”",
+   "explicacao": "Quem devolve devolve algo: o documento é objeto direto e, por isso, é retomado por “o”. “Lhe” serviria para a pessoa que recebe. A correção precisa acertar a função e o número.",
+   "comentarios": [
+    "O pronome “o” retoma “o documento”, objeto direto de “devolver”, e dispensa a expressão condenada.",
+    "“Lhe” indicaria a quem se devolveu, e não o que foi devolvido. Faltaria retomar “o documento”.",
+    "Na norma-padrão, “ele” não funciona como objeto direto do verbo. O pronome adequado é “o”.",
+    "O pronome está no plural, mas “o documento” está no singular. A retomada exige a mesma forma.",
+    "A expressão que se queria evitar continua ali, só que acompanhada de outro pronome."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte ao verbo: devolveu o quê? Ou devolveu a quem? O pronome depende da resposta.",
+   "macete": "O quê? Use o, a, os, as. A quem? Use lhe, lhes."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Leia o parágrafo: “A oficina atende só com hora marcada, ou seja, quem chega sem aviso não é recebido. Além disso, fecha às quintas-feiras. Nem por isso perde clientes”. Sobre os conectores, considere:\nI. “Ou seja” introduz um esclarecimento do que foi dito.\nII. “Além disso” acrescenta uma informação à anterior.\nIII. “Nem por isso” introduz a causa do que foi dito.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "Valor dos conectores no parágrafo",
+   "explicacao": "“Nem por isso” quebra uma expectativa: com tantas restrições, seria de esperar que a oficina perdesse clientes, e isso não acontece. O valor é de contraste, e não de causa. As duas primeiras descrições estão certas.",
+   "comentarios": [
+    "A primeira afirmação é verdadeira, mas a segunda também: “Além disso” soma mais uma restrição.",
+    "“Além disso” tem mesmo valor de adição, mas “ou seja” também foi bem descrito, como esclarecimento.",
+    "“Nem por isso” não traz causa: mostra que as restrições não tiveram o efeito esperado.",
+    "“Ou seja” explica o que é a hora marcada, e “Além disso” soma o fechamento às quintas. Só a terceira falha.",
+    "A terceira afirmação é falsa. “Nem por isso” contraria a expectativa de que a oficina perdesse clientes."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Julgue uma afirmação de cada vez, trocando o conector por outro de sentido conhecido.",
+   "macete": "“Por isso” conclui; “nem por isso” contraria o que se esperava."
+  }
+ ]
+}

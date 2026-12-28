@@ -1,0 +1,571 @@
+{
+ "chave": "quiz-di-crimes-contra-o-patrimonio",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Crimes contra o patrimônio (CP, arts. 155 a 183)",
+ "assunto": "Crimes contra o patrimonio (art. 155 ao 183)",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código Penal, arts. 155 a 183, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Furto e roubo",
+   "pontos": [
+    {
+     "texto": "Dois grupos no furto. Fios, cabos e arrombamento: 2 a 8 anos. Celular, arma, animal e veículo levado a outro Estado: 4 a 10 anos.",
+     "base": "CP, art. 155, §§ 4º a 8º"
+    },
+    {
+     "texto": "Réu primário e coisa de pequeno valor: detenção no lugar da reclusão, pena menor ou só multa.",
+     "base": "CP, art. 155, § 2º"
+    },
+    {
+     "texto": "O roubo se consuma com a inversão da posse, mesmo com perseguição imediata e recuperação da coisa.",
+     "base": "STJ, Súmula 582"
+    },
+    {
+     "texto": "Roubo com morte, o latrocínio, tem pena de 24 a 30 anos, e multa. O mínimo antigo era de 20.",
+     "base": "CP, art. 157, § 3º, II"
+    }
+   ]
+  },
+  {
+   "titulo": "Extorsão e sequestro",
+   "pontos": [
+    {
+     "texto": "Prender a vítima para ela mesma sacar ou transferir: 6 a 12 anos, além da multa.",
+     "base": "CP, art. 158, § 3º"
+    },
+    {
+     "texto": "Sequestrar para pedir resgate: 8 a 15 anos. Se passa de 24 horas, 12 a 20 anos.",
+     "base": "CP, art. 159"
+    }
+   ]
+  },
+  {
+   "titulo": "Sem violência",
+   "pontos": [
+    {
+     "texto": "Como a coisa chegou ao agente? Tirou, é furto. A vítima enganada entregou, é estelionato. Já estava com ele, é apropriação indébita.",
+     "base": "CP, arts. 155, 168 e 171"
+    },
+    {
+     "texto": "Ceder conta bancária para dinheiro de crime tem as penas do estelionato, com ou sem pagamento.",
+     "base": "CP, art. 171, § 2º, VII"
+    },
+    {
+     "texto": "Receptação no comércio: 3 a 8 anos, e basta que o comerciante deva saber da origem.",
+     "base": "CP, art. 180, § 1º"
+    },
+    {
+     "texto": "Os arts. 181 e 182, sobre crimes entre parentes, continuam impressos no Código, mas o STF os afastou em 18/11/2026, com efeito dali em diante.",
+     "base": "STF, ADPFs 1.185 e 1.241"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Desviar energia elétrica pode ser furto?",
+   "verso": "Sim. A lei equipara à coisa móvel a energia elétrica ou qualquer outra que tenha valor econômico.",
+   "base": "CP, art. 155, § 3º"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual a pena do furto de veículo levado para outro Estado?",
+   "verso": "Reclusão de 4 a 10 anos, e multa.",
+   "base": "CP, art. 155, § 5º"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem recebe pena menor na extorsão mediante sequestro?",
+   "verso": "O concorrente que denuncia o crime à autoridade e facilita a libertação do sequestrado. A redução é de um a dois terços.",
+   "base": "CP, art. 159, § 4º"
+  },
+  {
+   "id": "c04",
+   "frente": "Qual a pena da receptação simples?",
+   "verso": "Reclusão de 2 a 6 anos, e multa, desde a Lei 15.397/2026.",
+   "base": "CP, art. 180"
+  },
+  {
+   "id": "c05",
+   "frente": "O receptador responde se o autor do furto é desconhecido?",
+   "verso": "Sim. A receptação é punível ainda que desconhecido ou isento de pena o autor do crime anterior.",
+   "base": "CP, art. 180, § 4º"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual a pena do estelionato na forma básica?",
+   "verso": "Reclusão de 1 a 5 anos, e multa.",
+   "base": "CP, art. 171"
+  },
+  {
+   "id": "c07",
+   "frente": "O roubo que restringe a liberdade da vítima tem aumento?",
+   "verso": "Sim, de um terço até metade, se o agente mantém a vítima em seu poder.",
+   "base": "CP, art. 157, § 2º, V"
+  },
+  {
+   "id": "c08",
+   "frente": "O comércio de peças feito em casa afasta a receptação qualificada?",
+   "verso": "Não. A lei equipara à atividade comercial o comércio irregular ou clandestino, inclusive em residência.",
+   "base": "CP, art. 180, § 2º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em uma feira, sem violência e sem que a dona percebesse, Ademir, sozinho, tirou um celular da bolsa aberta de uma cliente e foi embora. Com a redação dada pela Lei 15.397/2026, a pena para o furto de aparelho de telefonia celular é de reclusão de:",
+   "alternativas": [
+    "1 a 6 anos, e multa.",
+    "2 a 8 anos, e multa.",
+    "6 a 10 anos, e multa.",
+    "4 a 10 anos, e multa.",
+    "4 a 8 anos, e multa."
+   ],
+   "correta": "D",
+   "base": "CP, art. 155, § 6º, II",
+   "trecho": "de aparelho de telefonia celular, de computador, inclusive portátil ou do tipo prancheta",
+   "explicacao": "Desde 2026, o objeto furtado pesa na pena. Celular, computador, arma de fogo, explosivo, animal de produção ou doméstico ficam em 4 a 10 anos. Não é preciso rompimento nem mais de uma pessoa.",
+   "comentarios": [
+    "Essa é a pena do furto simples, no caput. O celular ganhou previsão própria, com pena maior.",
+    "Essa faixa é de outras formas qualificadas, como rompimento de obstáculo ou furto de fios e cabos. O celular está em outro parágrafo.",
+    "Essa é a pena do roubo, que exige violência, grave ameaça ou redução da resistência. No caso, nada disso ocorreu.",
+    "O art. 155, § 6º, II, colocou nessa faixa a subtração de celular, computador e dispositivo semelhante.",
+    "Essa é a pena do estelionato por fraude eletrônica. Aqui houve subtração de um aparelho, sem fraude contra a vítima."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A lei de 2026 passou a olhar para o objeto levado, e não só para o modo de levar.",
+   "macete": "Furtou celular: 4 a 10 anos, mesmo sem arrombar nada.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Réu primário, Bento furtou uma ferramenta de pequeno valor, em um caso de furto simples. O art. 155, § 2º, do Código Penal permite que o juiz:",
+   "alternativas": [
+    "declare extinta a punibilidade, se a vítima aceitar as desculpas.",
+    "troque a reclusão por detenção, diminua a pena ou aplique somente a multa.",
+    "diminua a pena de um sexto a um terço, sem aplicar outra medida.",
+    "aplique somente prisão simples, por ser o valor pequeno.",
+    "aplique o benefício, desde que a coisa tenha sido devolvida."
+   ],
+   "correta": "B",
+   "base": "CP, art. 155, § 2º",
+   "trecho": "o juiz pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços, ou aplicar somente a pena de multa",
+   "explicacao": "É o furto privilegiado. Os dois requisitos precisam aparecer juntos. A Súmula 511 do STJ admite o privilégio até no furto qualificado, se a qualificadora for de ordem objetiva.",
+   "comentarios": [
+    "O parágrafo não extingue a punibilidade nem depende da vítima. Ele só suaviza a pena.",
+    "São as três opções da lei para o réu primário que furta coisa de pequeno valor. A diminuição é de um a dois terços.",
+    "A diminuição aqui é de um a dois terços, e ela é só uma das três opções dadas ao juiz.",
+    "Prisão simples é pena de contravenção. O furto continua sendo crime, mesmo de coisa de pequeno valor.",
+    "A lei pede duas coisas: ser primário e ser de pequeno valor a coisa. A devolução não é requisito."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "conceito",
+    "lista"
+   ],
+   "dica": "A lei dá ao juiz mais de uma opção. Procure a lista completa.",
+   "macete": "Primário e pequeno valor: detenção, menos pena ou só multa.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Sozinho e sem violência, um homem subtraiu cabos usados no fornecimento de energia elétrica de uma avenida. Ele não integra organização criminosa. O art. 155, § 8º, do Código Penal prevê para o furto desse objeto reclusão de:",
+   "alternativas": [
+    "4 a 10 anos, e multa, como no furto de celular.",
+    "1 a 6 anos, e multa, como no furto simples.",
+    "2 a 8 anos, e multa, faixa própria para fios e cabos.",
+    "6 a 12 anos, e multa, por atingir serviço essencial.",
+    "3 a 8 anos, e multa, como na receptação qualificada."
+   ],
+   "correta": "C",
+   "base": "CP, art. 155, § 8º",
+   "trecho": "se a subtração for de fios, cabos ou equipamentos utilizados para fornecimento ou transmissão de energia elétrica",
+   "explicacao": "Vale guardar os dois grupos. Fios e cabos ficam em 2 a 8 anos, ao lado das qualificadoras clássicas. Celular, arma, animal e veículo levado para outro Estado ficam em 4 a 10 anos.",
+   "comentarios": [
+    "Os dois objetos ficaram em parágrafos diferentes. Fios, cabos e equipamentos de energia têm faixa menor que a do celular.",
+    "A lei separou o furto de fios e cabos do furto simples, porque ele atinge o serviço de muita gente.",
+    "O § 8º cita fios, cabos ou equipamentos de energia elétrica, telefonia ou transferência de dados, com essa pena.",
+    "Essa faixa é do roubo contra bens de serviços públicos essenciais, no art. 157, § 1º-A. Aqui não houve violência.",
+    "Essa é a pena de quem recebe ou vende produto de crime no comércio. O homem do caso foi o autor da subtração."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A lei separou os objetos furtados em grupos de pena. Lembre em qual deles ficaram os cabos.",
+   "macete": "Cabo: 2 a 8. Celular: 4 a 10.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em um supermercado com câmeras e fiscais, Nilson escondeu produtos na roupa e foi detido na saída. A defesa alegou crime impossível, por causa da vigilância. Segundo a Súmula 567 do STJ, o sistema de vigilância:",
+   "alternativas": [
+    "torna o furto impossível, pois o meio é sempre ineficaz.",
+    "torna o furto impossível, se houver segurança no interior da loja.",
+    "transforma a conduta em simples infração administrativa.",
+    "só impede a punição quando o valor dos produtos é pequeno.",
+    "não torna, por si só, impossível a configuração do furto."
+   ],
+   "correta": "E",
+   "base": "STJ, Súmula 567; CP, art. 17",
+   "trecho": "Sistema de vigilância realizado por monitoramento eletrônico ou por existência de segurança no interior",
+   "explicacao": "Crime impossível exige falha absoluta do meio ou do objeto. Uma loja vigiada ainda pode ser furtada, porque a câmera falha e o fiscal se distrai. A expressão por si só é o que decide a súmula.",
+   "comentarios": [
+    "A vigilância dificulta, mas não garante que o crime falhará. A ineficácia do meio não é absoluta.",
+    "A súmula cita também a segurança no interior do estabelecimento e chega à conclusão oposta.",
+    "A existência de câmeras não muda a natureza do fato. A tentativa de furto continua sendo crime.",
+    "A súmula não trata do valor. O pequeno valor é discutido em outra regra, a do furto privilegiado.",
+    "O STJ entende que câmeras ou seguranças, sozinhos, não caracterizam o crime impossível do art. 17."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte se é totalmente impossível furtar em uma loja com câmeras.",
+   "macete": "Loja vigiada não é crime impossível.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em um roubo de carteira, o agente ameaçou a vítima com arma de fogo de uso restrito. Não houve lesão nem morte, e ele não integra organização criminosa. Pelo art. 157, § 2º-B, do Código Penal:",
+   "alternativas": [
+    "a pena prevista no caput é aplicada em dobro.",
+    "a pena é aumentada de um terço até metade.",
+    "a pena é aumentada de dois terços.",
+    "a pena é aplicada em triplo.",
+    "a pena é a do caput, sem alteração alguma."
+   ],
+   "correta": "A",
+   "base": "CP, art. 157, § 2º-B",
+   "trecho": "com emprego de arma de fogo de uso restrito ou proibido, aplica-se em dobro a pena prevista no caput deste artigo",
+   "explicacao": "São três degraus. Arma branca aumenta de um terço até metade. Arma de fogo aumenta dois terços. Arma de fogo de uso restrito ou proibido dobra a pena do caput.",
+   "comentarios": [
+    "Arma de fogo de uso restrito ou proibido leva à regra mais severa: dobra-se a pena do caput, que é de 6 a 10 anos.",
+    "Esse é o aumento do emprego de arma branca, como faca, e de outros casos do § 2º.",
+    "Esse é o aumento do emprego de arma de fogo em geral. A de uso restrito ou proibido tem regra própria.",
+    "O triplo é para o roubo com violência ou grave ameaça por integrante de organização criminosa ultraviolenta, milícia ou grupo paramilitar.",
+    "O tipo de arma pesa na pena. A lei diferencia arma branca, arma de fogo e arma de fogo de uso restrito ou proibido."
+   ],
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O tipo de arma sobe um degrau de cada vez. Localize em qual degrau está esta.",
+   "macete": "Faca: um terço até metade. Fogo: dois terços. Restrito: dobro.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Com grave ameaça, Júlio tomou a mochila de um estudante e correu. Foi perseguido de imediato e preso a um quarteirão, com a mochila recuperada. Conforme a Súmula 582 do STJ, o roubo:",
+   "alternativas": [
+    "foi tentado, pois a coisa foi recuperada logo em seguida.",
+    "foi tentado, pois faltou a posse mansa e pacífica da mochila.",
+    "foi consumado, pois houve a inversão da posse do bem.",
+    "só se consumaria se ele saísse da vista da vítima.",
+    "foi consumado, mas a pena é reduzida pela recuperação do bem."
+   ],
+   "correta": "C",
+   "base": "STJ, Súmula 582; CP, art. 157",
+   "trecho": "Consuma-se o crime de roubo com a inversão da posse do bem mediante emprego de violência ou grave ameaça",
+   "explicacao": "A linha entre tentativa e consumação é a inversão da posse. Se o agente chegou a ter a coisa consigo, o roubo está consumado, mesmo com perseguição imediata e recuperação do bem.",
+   "comentarios": [
+    "A recuperação imediata não impede a consumação. O que conta é a posse ter mudado de mãos.",
+    "A súmula dispensa expressamente a posse mansa e pacífica. Exigir isso é a troca mais comum nas provas.",
+    "A mochila passou às mãos dele por meio de grave ameaça. A consumação ocorreu, ainda que por pouco tempo.",
+    "A súmula diz ser prescindível a posse desvigiada. A perseguição imediata não transforma o fato em tentativa.",
+    "Recuperar a coisa por ação da polícia não reduz a pena. A redução depende de ato voluntário e não alcança crime com ameaça."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja se a mochila chegou a sair das mãos da vítima para as dele.",
+   "macete": "Trocou de mãos, consumou.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Durante um roubo, o assaltante Gaspar atirou no dono do comércio para levar o dinheiro, e a vítima morreu. Ele não integra organização criminosa. Com a redação dada pela Lei 15.397/2026, a pena é de reclusão de:",
+   "alternativas": [
+    "20 a 30 anos, e multa.",
+    "24 a 30 anos, e multa.",
+    "12 a 30 anos, sem multa.",
+    "7 a 18 anos, e multa.",
+    "20 a 40 anos, e multa."
+   ],
+   "correta": "B",
+   "base": "CP, art. 157, § 3º, II",
+   "trecho": "morte, a pena é de reclusão, de 24 (vinte e quatro) a 30 (trinta) anos, e multa",
+   "explicacao": "Latrocínio é roubo com morte, e não homicídio. Está entre os crimes contra o patrimônio. O material antigo traz 20 anos de mínimo, e a banca pode usar esse número como isca.",
+   "comentarios": [
+    "Essa era a pena anterior do roubo com resultado morte. A Lei 15.397/2026 elevou o mínimo.",
+    "É a pena atual do latrocínio, nome dado ao roubo em que da violência resulta morte. Só o mínimo mudou.",
+    "Essa é a pena do homicídio qualificado. A morte causada pela violência do roubo tem regra própria no art. 157.",
+    "Essa é a pena do roubo com lesão corporal grave. No caso, houve morte.",
+    "Essa é a pena quando o autor integra organização criminosa ultraviolenta, milícia ou grupo paramilitar, no contexto dessa atuação."
+   ],
+   "pegadinhas": [
+    "numero",
+    null,
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "A lei de 2026 mexeu em uma das pontas da pena do latrocínio.",
+   "macete": "Latrocínio: 24 a 30 anos desde 2026.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um criminoso rendeu Tarcísio, manteve-o no carro por duas horas e o obrigou a fazer transferências pelo celular. Prender a vítima era necessário para obter o dinheiro. Não houve lesão. Segundo o art. 158, § 3º, do Código Penal, a pena é de reclusão de:",
+   "alternativas": [
+    "4 a 10 anos, além da multa.",
+    "8 a 15 anos, sem multa.",
+    "1 a 3 anos, sem multa.",
+    "12 a 20 anos, sem multa.",
+    "6 a 12 anos, além da multa."
+   ],
+   "correta": "E",
+   "base": "CP, art. 158, § 3º",
+   "trecho": "Se o crime é cometido mediante a restrição da liberdade da vítima, e essa condição é necessária para a obtenção da vantagem econômica",
+   "explicacao": "No sequestro relâmpago, a própria vítima é forçada a agir, com senha ou transferência, enquanto está presa. Na extorsão mediante sequestro, o preço é o resgate. Cada uma tem seu artigo e sua pena.",
+   "comentarios": [
+    "Essa é a pena da extorsão simples. A restrição da liberdade, quando necessária para obter a vantagem, tem pena maior.",
+    "Essa é a pena da extorsão mediante sequestro, em que a pessoa é sequestrada para se obter vantagem como preço do resgate.",
+    "Essa é a pena do sequestro ou cárcere privado sem fim econômico. Aqui a prisão servia para conseguir dinheiro.",
+    "Essa faixa é da extorsão mediante sequestro com mais de 24 horas ou outra circunstância do § 1º do art. 159.",
+    "É a extorsão com restrição da liberdade da vítima, conhecida como sequestro relâmpago."
+   ],
+   "pegadinhas": [
+    "numero",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Observe quem entrega o dinheiro e se há pedido de resgate a outra pessoa.",
+   "macete": "Sequestro relâmpago é extorsão: 6 a 12 anos, além da multa.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Para exigir resgate da família, dois homens sequestraram um comerciante de 40 anos e o soltaram, sem lesões, 30 horas depois. Eles não integram organização criminosa. Pelo art. 159 do Código Penal, a duração do sequestro:",
+   "alternativas": [
+    "não altera a pena, que continua a ser a do caput.",
+    "eleva a pena, porque passou de 24 horas.",
+    "só elevaria a pena se passasse de 15 dias.",
+    "só elevaria a pena se a vítima fosse maior de 60 anos.",
+    "reduz a pena, porque a vítima foi solta sem lesões."
+   ],
+   "correta": "B",
+   "base": "CP, art. 159, § 1º",
+   "trecho": "Se o seqüestro dura mais de 24 (vinte e quatro) horas",
+   "explicacao": "O § 1º reúne hipóteses que elevam a pena para 12 a 20 anos: mais de 24 horas, vítima menor de 18 ou maior de 60 anos, ou crime por quadrilha. Uma delas é suficiente.",
+   "comentarios": [
+    "A pena do caput é de 8 a 15 anos. O § 1º a eleva quando o sequestro dura mais de 24 horas.",
+    "Com mais de 24 horas, a pena sobe para reclusão de 12 a 20 anos. Foram 30 horas, acima do marco da lei.",
+    "O marco de 15 dias é do sequestro ou cárcere privado do art. 148, sem fim de resgate.",
+    "A idade da vítima é outra hipótese do mesmo parágrafo. A duração acima de 24 horas basta sozinha.",
+    "Soltar a vítima ilesa não está entre as causas de redução. A lei reduz a pena do concorrente que denuncia e facilita a libertação."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "numero",
+    "lista",
+    "conceito"
+   ],
+   "dica": "Existem dois marcos de tempo no Código para privação de liberdade. Veja qual vale quando há resgate.",
+   "macete": "Resgate e mais de 24 horas: 12 a 20 anos.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Contratado para consertar bicicletas, o mecânico Heleno recebeu uma delas da cliente, com autorização para guardá-la na oficina. Depois decidiu ficar com ela e a vendeu como sua a um conhecido. Quanto à cliente, ele cometeu:",
+   "alternativas": [
+    "furto com abuso de confiança, pois a cliente confiava nele.",
+    "estelionato, pois a cliente entregou a bicicleta enganada.",
+    "receptação, pois ele vendeu coisa que não lhe pertencia.",
+    "apropriação indébita, com pena aumentada de um terço.",
+    "apropriação indébita, sem nenhuma causa de aumento."
+   ],
+   "correta": "D",
+   "base": "CP, art. 168, caput e § 1º, III",
+   "trecho": "em razão de ofício, emprego ou profissão",
+   "explicacao": "A pergunta que separa os crimes é como a coisa chegou às mãos do agente. Se ele tirou, é furto. Se a vítima foi enganada e entregou, é estelionato. Se recebeu direito e depois não devolveu, é apropriação indébita.",
+   "comentarios": [
+    "No furto, a coisa é subtraída de quem a tem. Aqui a bicicleta foi entregue a ele de forma legítima.",
+    "Não houve engano na entrega. A intenção de ficar com a coisa surgiu depois, quando ele já tinha a posse.",
+    "A receptação supõe coisa que já vinha de um crime. A bicicleta chegou a ele por entrega legítima da dona.",
+    "Ele já tinha a posse e passou a agir como dono. O aumento vem de ter recebido a coisa em razão da profissão.",
+    "O crime é esse, mas a lei aumenta a pena quando a coisa foi recebida em razão de ofício, emprego ou profissão."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "lista"
+   ],
+   "dica": "Pergunte como a bicicleta chegou até ele e por que motivo estava com ele.",
+   "macete": "Já tinha a posse e virou dono: apropriação indébita. Pela profissão, mais um terço.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Ivonete achou na calçada uma carteira perdida, com dinheiro e documentos do dono. Ficou com tudo para si. A lei dá um prazo para restituir a coisa achada ao dono ou entregá-la à autoridade competente. Esse prazo é de:",
+   "alternativas": [
+    "5 dias.",
+    "10 dias.",
+    "15 dias.",
+    "30 dias.",
+    "60 dias."
+   ],
+   "correta": "C",
+   "base": "CP, art. 169, parágrafo único, II",
+   "trecho": "deixando de restituí-la ao dono ou legítimo possuidor ou de entregá-la à autoridade competente, dentro no prazo de quinze dias",
+   "explicacao": "O ditado achado não é roubado engana. Quem acha coisa perdida e fica com ela comete crime, com detenção de 1 mês a 1 ano, ou multa. Não é furto, porque a coisa não foi tirada de ninguém.",
+   "comentarios": [
+    "O prazo da lei é maior. Cinco dias é, por exemplo, o prazo da denúncia com réu preso.",
+    "O art. 169 não usa esse número. Dez dias é o prazo geral do inquérito com indiciado preso.",
+    "Passado esse prazo sem devolver ou entregar à autoridade, há apropriação de coisa achada.",
+    "O prazo da coisa achada é a metade disso. Trinta dias é o prazo geral do inquérito com indiciado solto.",
+    "A lei dá bem menos tempo. O prazo de sessenta dias aparece na perempção da ação penal privada."
+   ],
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "É um dos prazos curtos do Código Penal, contado em dias.",
+   "macete": "Achou, devolva: a lei dá 15 dias.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Mediante pagamento, Rosilda emprestou sua conta bancária para que passasse por ela dinheiro que sabia ser fruto de golpes. Ela não participou dos golpes. Conforme o Código Penal, com a Lei 15.397/2026, a cessão da conta:",
+   "alternativas": [
+    "está prevista entre as condutas punidas com as penas do estelionato.",
+    "é apenas infração administrativa, apurada pelo banco.",
+    "só é punida se a pessoa também aplicou os golpes.",
+    "só é punida quando a conta é cedida de graça.",
+    "é punida como furto mediante fraude eletrônica."
+   ],
+   "correta": "A",
+   "base": "CP, art. 171, § 2º, VII",
+   "trecho": "cede, gratuita ou onerosamente, conta bancária para que nela transitem recursos destinados ao financiamento de atividade criminosa ou que dela sejam fruto",
+   "explicacao": "É a chamada conta laranja. A novidade de 2026 fechou uma brecha: não é preciso provar que a pessoa aplicou o golpe. Ceder a conta com essa finalidade já é crime, de graça ou por dinheiro.",
+   "comentarios": [
+    "O art. 171, § 2º, VII, pune quem cede conta bancária para o trânsito de recursos de atividade criminosa ou fruto dela.",
+    "A lei transformou essa cessão em crime. O banco pode tomar suas medidas, mas elas não excluem a pena.",
+    "A lei pune a cessão da conta em si. Quem não participou do golpe também pode responder.",
+    "O texto diz gratuita ou onerosamente. Com ou sem pagamento, a conduta é a mesma para a lei.",
+    "A lei colocou a conduta no artigo do estelionato. Rosilda não subtraiu nada por meio eletrônico."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "palavra",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Lembre a novidade de 2026 sobre quem empresta a própria conta.",
+   "macete": "Conta laranja, paga ou de graça, tem pena de estelionato.",
+   "conferido": true
+  },
+  {
+   "id": "q13",
+   "enunciado": "No comércio de peças usadas, Valter comprava motos sem documento, por preço muito baixo, desmontava e vendia as partes na loja. Pelas circunstâncias, devia saber que eram produto de crime. A conduta configura receptação:",
+   "alternativas": [
+    "simples, com reclusão de 2 a 6 anos, e multa.",
+    "culposa, com detenção de 1 mês a 1 ano, ou multa.",
+    "impunível, enquanto não se descobrir quem furtou as motos.",
+    "em dobro, por se tratar de peças de veículo automotor.",
+    "qualificada, com reclusão de 3 a 8 anos, e multa."
+   ],
+   "correta": "E",
+   "base": "CP, art. 180, § 1º",
+   "trecho": "no exercício de atividade comercial ou industrial, coisa que deve saber ser produto de crime",
+   "explicacao": "No comércio, a exigência de cuidado é maior. Basta que o comerciante deva saber da origem criminosa. O comércio irregular ou feito em casa também conta como atividade comercial.",
+   "comentarios": [
+    "Essa é a forma do caput, em que o agente sabe da origem criminosa. O exercício do comércio leva a outra regra.",
+    "A forma culposa alcança quem compra ou recebe sem ligação com atividade comercial. Valter agia no comércio.",
+    "A receptação é punível ainda que desconhecido ou isento de pena o autor do crime de que proveio a coisa.",
+    "A lei prevê pena em dobro em casos como bens públicos ou fios e cabos. Peças de veículo não estão nessa regra.",
+    "O § 1º pune mais quem desmonta ou vende, em atividade comercial, coisa que deve saber ser produto de crime."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "lista",
+    null
+   ],
+   "dica": "Repare onde e com que frequência ele fazia isso. A atividade muda a forma do crime.",
+   "macete": "Receptação no comércio: 3 a 8 anos, mesmo em casa ou irregular.",
+   "conferido": true
+  },
+  {
+   "id": "q14",
+   "enunciado": "Irritado com uma multa, um motorista chutou de propósito e quebrou a porta de uma viatura do Município. Não houve violência contra pessoas. Pelos arts. 163 e 167 do Código Penal, ele responde por dano:",
+   "alternativas": [
+    "simples, e a ação penal depende de queixa do Município.",
+    "qualificado, e a ação penal não depende de queixa.",
+    "qualificado, e a ação penal depende de queixa do prefeito.",
+    "simples, com pena em dobro por ser bem público.",
+    "qualificado, desde que o prejuízo seja considerável."
+   ],
+   "correta": "B",
+   "base": "CP, arts. 163, parágrafo único, III, e 167",
+   "trecho": "Nos casos do art. 163, do inciso IV do seu parágrafo e do art. 164, somente se procede mediante queixa",
+   "explicacao": "São duas etapas. Primeiro, o dano a bem do Município é qualificado. Depois, a ação: a queixa só é exigida no dano simples e no do inciso IV. No bem público, o Ministério Público age sem pedido.",
+   "comentarios": [
+    "O dano ao patrimônio do Município é qualificado, e a queixa só é exigida em outras hipóteses do artigo.",
+    "O patrimônio do Município está no inciso III do parágrafo único. O art. 167 não inclui esse inciso entre os casos de queixa.",
+    "A queixa vale para o dano simples e para o inciso IV. O dano a bem público fica fora dessa lista.",
+    "A lei não dobra a pena do dano nesse caso. Ela cria forma qualificada, com detenção de 6 meses a 3 anos, e multa.",
+    "O prejuízo considerável é outra hipótese, a do inciso IV. O bem do Município basta sozinho."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "lista",
+    "conceito",
+    "lista"
+   ],
+   "dica": "Confira quais incisos aparecem no artigo que trata da ação penal do dano.",
+   "macete": "Bem do Município: dano qualificado e ação pública.",
+   "conferido": true
+  }
+ ]
+}

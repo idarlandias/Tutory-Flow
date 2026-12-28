@@ -1,0 +1,557 @@
+{
+ "chave": "quiz-ctb-competencias-de-quem-e",
+ "origem": "pacote",
+ "tema": "transito",
+ "nome": "De quem é a competência? (CTB, arts. 12 a 24)",
+ "assunto": "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)",
+ "rotulo": "CTB",
+ "fonte": {
+  "nome": "CTB, Lei 9.503/1997, arts. 12 a 24, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Quem decide e quem executa",
+   "pontos": [
+    {
+     "texto": "O Contran aprova a sinalização. O órgão máximo executivo da União elabora a proposta e a submete a ele.",
+     "base": "CTB, arts. 12, XI, e 19, XVIII"
+    },
+    {
+     "texto": "Na intervenção no órgão estadual, a União assume a execução e o Contran aprova.",
+     "base": "CTB, art. 19, § 1º"
+    },
+    {
+     "texto": "Conflito no âmbito dos Municípios é do Cetran. No âmbito da União, dos Estados e do DF, é do Contran.",
+     "base": "CTB, arts. 12, XIV, e 14, IX"
+    }
+   ]
+  },
+  {
+   "titulo": "Recursos",
+   "pontos": [
+    {
+     "texto": "O Cetran julga recurso contra decisão da Jari e contra decisão estadual de inaptidão permanente.",
+     "base": "CTB, art. 14, V"
+    },
+    {
+     "texto": "A Jari julga, pede informações e avisa os órgãos sobre problemas que se repetem nas autuações.",
+     "base": "CTB, art. 17"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem fiscaliza onde",
+   "pontos": [
+    {
+     "texto": "PRF: rodovias e estradas federais. Rodovia estadual: órgão executivo rodoviário do Estado.",
+     "base": "CTB, arts. 20 e 21"
+    },
+    {
+     "texto": "São privativas do Estado as infrações ligadas a cadastro, registro e exame toxicológico periódico.",
+     "base": "CTB, art. 22, § 2º"
+    },
+    {
+     "texto": "Com convênio, a PM fiscaliza junto com os demais agentes, e não no lugar deles.",
+     "base": "CTB, art. 23, III"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem estabelece as diretrizes para o policiamento ostensivo de trânsito no Estado?",
+   "verso": "O órgão executivo estadual, em conjunto com as Polícias Militares.",
+   "base": "CTB, art. 22, IV"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem avoca processos sobre conflitos de competência ou circunscrição?",
+   "verso": "O Contran.",
+   "base": "CTB, art. 12, XIII"
+  },
+  {
+   "id": "c03",
+   "frente": "Quem credencia órgãos ou entidades para atividades previstas na legislação de trânsito?",
+   "verso": "O órgão executivo de trânsito do Estado ou do DF, na forma de norma do Contran.",
+   "base": "CTB, art. 22, X"
+  },
+  {
+   "id": "c04",
+   "frente": "Quem administra o fundo nacional destinado à segurança e à educação de trânsito?",
+   "verso": "O órgão máximo executivo de trânsito da União.",
+   "base": "CTB, art. 19, XII"
+  },
+  {
+   "id": "c05",
+   "frente": "Quem organiza e mantém o Renaest?",
+   "verso": "O órgão máximo executivo de trânsito da União.",
+   "base": "CTB, art. 19, XXXII"
+  },
+  {
+   "id": "c06",
+   "frente": "Quem indica um representante para a comissão examinadora de candidato com deficiência física?",
+   "verso": "O Cetran ou, no Distrito Federal, o Contrandife.",
+   "base": "CTB, art. 14, VI"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem dá apoio administrativo e financeiro à Jari?",
+   "verso": "O órgão ou entidade junto ao qual ela funciona.",
+   "base": "CTB, art. 16, parágrafo único"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Um novo dispositivo de sinalização foi elaborado e está pronto para análise. Segundo o art. 12, XI, do CTB, aprovar, complementar ou alterar os dispositivos de sinalização e os dispositivos e equipamentos de trânsito compete:",
+   "alternativas": [
+    "ao órgão máximo executivo de trânsito da União",
+    "ao Contran",
+    "ao Cetran",
+    "aos órgãos executivos de trânsito dos Estados e do Distrito Federal",
+    "aos órgãos executivos rodoviários"
+   ],
+   "correta": "B",
+   "base": "CTB, arts. 12, XI, e 19, XVIII",
+   "trecho": "aprovar, complementar ou alterar os dispositivos de sinalização e os dispositivos e equipamentos de trânsito",
+   "explicacao": "O órgão máximo executivo da União elabora e submete a proposta de sinalização. O Contran aprova, complementa ou altera. A banca aproveita que os dois aparecem no mesmo processo e troca quem prepara por quem decide.",
+   "comentarios": [
+    "Esse órgão elabora a proposta e a submete ao Contran (art. 19, XVIII). A aprovação não é dele.",
+    "O art. 12, XI, dá a aprovação ao Contran, que é o órgão máximo normativo do Sistema.",
+    "O Cetran elabora normas no âmbito da sua competência, mas não aprova dispositivos de sinalização para o país.",
+    "O órgão estadual cuida de habilitação, registro e fiscalização. Aprovar dispositivos de sinalização é do Contran.",
+    "O órgão rodoviário implanta, mantém e opera a sinalização na sua via. Não aprova dispositivos novos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "No processo há quem prepara a proposta e quem decide. A pergunta usa um verbo de decisão.",
+   "macete": "Sinalização nova: a União elabora, o Contran aprova."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Uma Jari precisa rever o seu regimento e procura as diretrizes que deve observar. Segundo o art. 12, VI, do CTB, estabelecer as diretrizes do regimento das Jari compete:",
+   "alternativas": [
+    "ao Cetran",
+    "ao órgão junto ao qual a Jari funciona",
+    "ao órgão máximo executivo de trânsito da União",
+    "ao Contran",
+    "ao Governador do Estado ou do Distrito Federal"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 12, VI",
+   "trecho": "estabelecer as diretrizes do regimento das JARI",
+   "explicacao": "A Jari tem regimento próprio, segue as diretrizes do Contran e recebe apoio do órgão junto ao qual funciona. A banca troca quem dá a diretriz por quem dá o apoio ou por quem julga o recurso seguinte.",
+   "comentarios": [
+    "O Cetran julga recursos contra decisões das Jari, mas não estabelece as diretrizes do regimento delas.",
+    "Esse órgão dá apoio administrativo e financeiro à Jari. As diretrizes do regimento vêm do Contran.",
+    "A lei não dá essa tarefa ao órgão executivo da União. Ela está na lista de competências do Contran.",
+    "É o inciso VI do art. 12. A Jari tem regimento próprio, mas segue as diretrizes do Contran.",
+    "O Governador nomeia os membros do Cetran e do Contrandife. Não trata do regimento das Jari."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Três órgãos se relacionam com a Jari: um dá apoio, um julga depois dela e outro dá as diretrizes.",
+   "macete": "Jari: diretriz do Contran, apoio do órgão, recurso para o Cetran."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Surgiu um conflito de competência entre o órgão executivo de trânsito de um Estado e um órgão de trânsito da União. Segundo o CTB, dirimir esse conflito compete:",
+   "alternativas": [
+    "ao Contran",
+    "ao Cetran",
+    "às Jari",
+    "ao órgão máximo executivo de trânsito da União",
+    "às Câmaras Temáticas do Contran"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 12, XIV",
+   "trecho": "dirimir conflitos sobre circunscrição e competência de trânsito no âmbito da União, dos Estados e do Distrito Federal",
+   "explicacao": "A divisão é pela esfera envolvida. No âmbito dos Municípios, decide o Cetran. No âmbito da União, dos Estados e do Distrito Federal, decide o Contran. A banca usa o mesmo verbo e muda só quem está em conflito.",
+   "comentarios": [
+    "Conflito no âmbito da União, dos Estados e do Distrito Federal é resolvido pelo Contran, no art. 12, XIV.",
+    "O Cetran dirime conflitos no âmbito dos Municípios. Com União e Estado envolvidos, a competência é do Contran.",
+    "As Jari julgam recursos de infratores contra penalidades. Não resolvem conflito entre órgãos.",
+    "O órgão executivo da União é parte do conflito no caso, e a lei entrega a solução ao Contran.",
+    "As Câmaras Temáticas estudam e oferecem sugestões. Elas não decidem conflitos de competência."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Observe quais entes estão em conflito. É isso que define quem resolve.",
+   "macete": "Briga entre Municípios: Cetran. Envolveu União, Estado ou DF: Contran."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O recurso de uma candidata à habilitação foi deferido, e os exames dela serão reavaliados. Segundo o art. 14, XI, do CTB, designar junta especial de saúde para examiná-la compete:",
+   "alternativas": [
+    "aos órgãos executivos de trânsito dos Estados e do Distrito Federal",
+    "às Jari",
+    "ao Contran",
+    "ao órgão máximo executivo de trânsito da União",
+    "ao Cetran"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 14, XI",
+   "trecho": "designar, em caso de recursos deferidos e na hipótese de reavaliação dos exames, junta especial de saúde para examinar os candidatos à habilitação",
+   "explicacao": "Depois de deferido o recurso, a reavaliação é feita por junta especial de saúde designada pelo Cetran. A banca oferece o órgão estadual, que cuida da habilitação no dia a dia, ou a Jari, que só julga penalidade.",
+   "comentarios": [
+    "O órgão estadual realiza e controla o processo de habilitação. A junta especial, após o recurso, é designada pelo Cetran.",
+    "As Jari julgam recursos contra penalidades de trânsito. Não designam junta de saúde.",
+    "O Contran normatiza os exames e a habilitação, mas não designa a junta que examina um caso concreto.",
+    "Esse órgão autoriza os peritos examinadores, mas a designação da junta especial está no art. 14, para o Cetran.",
+    "O inciso XI do art. 14 dá ao Cetran, e ao Contrandife no Distrito Federal, a designação da junta especial de saúde."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "O caso já passou por recurso. Pense em quem atua nessa fase, e não na rotina da habilitação.",
+   "macete": "Recurso deferido em exame de habilitação: junta especial designada pelo Cetran."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Nos exames do órgão executivo estadual, um condutor foi considerado permanentemente inapto por exame de aptidão física. Segundo o art. 14, V, b, do CTB, julgar o recurso contra essa decisão compete:",
+   "alternativas": [
+    "às Jari",
+    "ao Contran",
+    "ao Cetran",
+    "ao órgão máximo executivo de trânsito da União",
+    "ao próprio órgão estadual, em decisão final"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 14, V, b",
+   "trecho": "dos órgãos e entidades executivos estaduais, nos casos de inaptidão permanente constatados nos exames de aptidão física, mental ou psicológica",
+   "explicacao": "O Cetran julga dois tipos de recurso: contra decisões das Jari e contra decisões do órgão executivo estadual em caso de inaptidão permanente. A banca explora a ideia de que todo recurso começa na Jari.",
+   "comentarios": [
+    "A Jari julga recurso de infrator contra penalidade. Inaptidão em exame não é penalidade de trânsito.",
+    "O recurso não sobe ao Contran. O art. 14, V, b, dá esse julgamento ao Cetran.",
+    "A alínea b manda ao Cetran o recurso contra decisão estadual de inaptidão permanente.",
+    "O órgão executivo da União não julga recurso de exame de habilitação. A competência é do Cetran.",
+    "A decisão recorrida é dele. A lei prevê o julgamento pelo Cetran, do qual não cabe outro recurso administrativo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pergunte se a decisão contestada é uma penalidade por infração ou outra coisa.",
+   "macete": "Cetran julga dois recursos: o da decisão da Jari e o da inaptidão permanente."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Além de julgar os recursos interpostos pelos infratores, segundo o art. 17 do CTB, compete às Jari:",
+   "alternativas": [
+    "encaminhar aos órgãos executivos informações sobre problemas que se repitam nas autuações",
+    "aplicar penalidade aos agentes que cometerem falhas repetidas nas autuações",
+    "julgar os recursos interpostos contra as decisões do Cetran sobre penalidades",
+    "estabelecer normas para o enquadramento das condutas previstas no Código",
+    "executar a fiscalização de trânsito nas vias do órgão junto ao qual funciona"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 17, III",
+   "trecho": "informações sobre problemas observados nas autuações e apontados em recursos, e que se repitam sistematicamente",
+   "explicacao": "A Jari julga recursos, pede informações complementares e encaminha aos órgãos informações sobre problemas que se repetem nas autuações. A banca transforma o aviso em punição ou entrega a ela tarefas de outro órgão.",
+   "comentarios": [
+    "É o inciso III: a Jari avisa os órgãos sobre falhas de autuação que se repetem de forma sistemática.",
+    "A Jari informa os problemas, mas não pune agente. O art. 17 não lhe dá poder disciplinar.",
+    "O caminho é o contrário: o Cetran julga recurso contra decisão da Jari, e dali não cabe outro.",
+    "Normatizar o enquadramento de condutas é competência do Contran, no art. 12, VIII.",
+    "Fiscalizar é do órgão executivo e dos agentes. A Jari é colegiado de julgamento de recursos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "verbo",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "A Jari é um colegiado de julgamento. Avalie qual tarefa combina com quem lê muitos recursos.",
+   "macete": "Jari faz três coisas: julga, pede informação e avisa sobre erro repetido."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Expedir a permissão internacional para conduzir veículo, mediante delegação aos órgãos executivos dos Estados e do Distrito Federal ou a entidade habilitada, compete, segundo o CTB:",
+   "alternativas": [
+    "ao Contran",
+    "à Polícia Rodoviária Federal",
+    "ao órgão máximo executivo de trânsito da União",
+    "ao Ministério das Relações Exteriores",
+    "ao Cetran"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 19, XX",
+   "trecho": "expedir a permissão internacional para conduzir veículo e o certificado de passagem nas alfândegas mediante delegação aos órgãos executivos dos Estados e do Distrito Federal",
+   "explicacao": "O titular da competência é o órgão máximo executivo de trânsito da União, que delega a execução. O documento pode sair pelo Estado, mas por delegação. A banca troca o titular por órgão normativo ou por ministério.",
+   "comentarios": [
+    "O Contran é órgão normativo e consultivo. A expedição de documento é ato executivo do órgão da União.",
+    "A PRF atua em rodovias e estradas federais. A expedição da permissão internacional não está no art. 20.",
+    "O art. 19, XX, dá a competência ao órgão da União, que pode delegar a expedição a Estados e entidade habilitada.",
+    "As relações exteriores têm assento no Contran, mas a expedição é do órgão máximo executivo de trânsito da União.",
+    "O Cetran é órgão normativo, consultivo e coordenador no Estado. Não expede documento de condutor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Quem delega é o dono da competência. O enunciado já diz quem recebe a delegação.",
+   "macete": "Permissão internacional: competência da União, entrega por delegação."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma sindicância comprovou deficiência técnica no órgão executivo de trânsito de um Estado. Segundo o art. 19, § 1º, do CTB, a execução total ou parcial das atividades desse órgão poderá ser assumida, até que as irregularidades sejam sanadas:",
+   "alternativas": [
+    "pelo Contran, mediante aprovação do órgão executivo de trânsito da União",
+    "pelo Cetran do Estado, mediante aprovação do Governador",
+    "pela Polícia Rodoviária Federal, mediante convênio com o Estado",
+    "pelo órgão executivo de trânsito da União, sem aprovação do Contran",
+    "pelo órgão executivo de trânsito da União, mediante aprovação do Contran"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 19, § 1º",
+   "trecho": "o órgão executivo de trânsito da União, mediante aprovação do CONTRAN, assumirá diretamente ou por delegação, a execução total ou parcial das atividades do órgão executivo de trânsito estadual",
+   "explicacao": "Comprovada a deficiência por sindicância, o órgão executivo da União assume as atividades do órgão estadual, com aprovação do Contran, até sanar as irregularidades. A banca inverte quem aprova e quem executa.",
+   "comentarios": [
+    "Os papéis foram invertidos. O Contran aprova e o órgão executivo da União assume as atividades.",
+    "O Cetran coordena no Estado, mas não assume a execução. A lei fala no órgão da União, com aval do Contran.",
+    "A PRF não substitui o órgão estadual. O § 1º não fala em convênio, e sim em assunção pelo órgão da União.",
+    "O órgão está certo, mas a aprovação do Contran é exigida pelo § 1º.",
+    "O § 1º dá a execução ao órgão da União e condiciona a medida à aprovação do Contran."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "palavra",
+    null
+   ],
+   "dica": "Um órgão autoriza e outro põe a mão na massa. Lembre qual é normativo e qual é executivo.",
+   "macete": "Intervenção no Detran: a União assume, o Contran aprova."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No âmbito das rodovias e estradas federais, segundo o art. 20 do CTB, é competência da Polícia Rodoviária Federal:",
+   "alternativas": [
+    "implantar e operar os dispositivos de sinalização da rodovia",
+    "realizar perícia administrativa nos locais de sinistros de trânsito",
+    "julgar os recursos contra as multas que ela aplicar",
+    "registrar e licenciar os veículos que circulam na rodovia",
+    "estabelecer as normas regulamentares do Código de Trânsito"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 20, XIII",
+   "trecho": "realizar perícia administrativa nos locais de sinistros de trânsito",
+   "explicacao": "A PRF patrulha, fiscaliza, autua, aplica penalidades e faz perícia administrativa nos locais de sinistro das rodovias e estradas federais. Quem cuida da sinalização é o órgão rodoviário. A banca mistura polícia e engenharia.",
+   "comentarios": [
+    "Implantar, manter e operar a sinalização da rodovia é do órgão executivo rodoviário, no art. 21, III.",
+    "É o inciso XIII do art. 20, dentro das rodovias e estradas federais.",
+    "Quem julga o recurso é a Jari que funciona junto ao órgão. A PRF aplica a penalidade.",
+    "Registro e licenciamento são do órgão executivo estadual, por delegação da União, no art. 22, III.",
+    "Estabelecer as normas regulamentares do Código é competência do Contran, no art. 12, I."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Separe quem policia a rodovia de quem cuida da estrutura dela e de quem julga recursos.",
+   "macete": "PRF patrulha e periciona. Órgão rodoviário sinaliza e opera."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Em uma rodovia estadual, um caminhão é flagrado com excesso de peso e de dimensões. Segundo o art. 21, VIII, do CTB, fiscalizar, autuar e aplicar as penalidades relativas a essas infrações, no âmbito de sua circunscrição, compete:",
+   "alternativas": [
+    "à Polícia Rodoviária Federal",
+    "ao Cetran",
+    "ao órgão executivo de trânsito da União",
+    "ao órgão executivo rodoviário do Estado",
+    "às Jari"
+   ],
+   "correta": "D",
+   "base": "CTB, art. 21, VIII",
+   "trecho": "relativas a infrações por excesso de peso, dimensões e lotação dos veículos, bem como notificar e arrecadar as multas que aplicar",
+   "explicacao": "Duas chaves resolvem: a via é rodovia estadual e a infração é de peso e dimensões. Isso leva ao órgão executivo rodoviário do Estado, no art. 21. A banca põe a PRF, que só atua no âmbito federal.",
+   "comentarios": [
+    "A PRF atua nas rodovias e estradas federais. O caso é de rodovia estadual.",
+    "O Cetran acompanha e coordena as atividades no Estado, mas não autua nem aplica multa.",
+    "O órgão da União supervisiona e coordena. A fiscalização da rodovia estadual é do órgão rodoviário do Estado.",
+    "O art. 21 trata dos órgãos executivos rodoviários, e o inciso VIII cita excesso de peso, dimensões e lotação.",
+    "A Jari só julga recurso contra a penalidade já aplicada. Ela não fiscaliza nem autua."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Olhe para o tipo de via e para a esfera dela antes de escolher o órgão.",
+   "macete": "Rodovia estadual: órgão rodoviário do Estado. Rodovia federal: entra a PRF."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O órgão municipal de trânsito precisa dos dados cadastrais de veículos e condutores para notificar os infratores. Segundo o art. 22, XIV, do CTB, fornecer esses dados aos órgãos municipais compete:",
+   "alternativas": [
+    "aos órgãos executivos de trânsito dos Estados e do Distrito Federal",
+    "ao órgão máximo executivo de trânsito da União",
+    "ao Cetran",
+    "à Polícia Rodoviária Federal",
+    "ao Contran"
+   ],
+   "correta": "A",
+   "base": "CTB, art. 22, XIV",
+   "trecho": "fornecer, aos órgãos e entidades executivos de trânsito e executivos rodoviários municipais, os dados cadastrais dos veículos registrados e dos condutores habilitados",
+   "explicacao": "O órgão executivo estadual registra os veículos e habilita os condutores. Por isso, ele fornece os dados cadastrais aos órgãos municipais, para notificação e cobrança de multas. A banca oferece o órgão da União, que mantém os registros nacionais.",
+   "comentarios": [
+    "É o inciso XIV do art. 22. Quem registra e habilita repassa os dados ao Município.",
+    "O art. 19, XIV, trata do fluxo nacional de informações. O repasse específico aos órgãos municipais está no art. 22, XIV.",
+    "O Cetran articula e coordena os órgãos no Estado. A entrega de dados cadastrais não é tarefa dele.",
+    "A PRF fiscaliza rodovias federais. O cadastro de veículos registrados e condutores habilitados não é repassado por ela.",
+    "O Contran edita normas. O fornecimento de dados aos Municípios é ato do órgão executivo estadual."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "O artigo citado reúne as competências de quem registra veículos e habilita condutores no dia a dia.",
+   "macete": "Município multa, Estado fornece o cadastro."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um condutor da categoria D não fez o exame toxicológico periódico, e já se passaram mais de 30 dias do vencimento do prazo. A infração é a do art. 165-D do CTB. Segundo o art. 22, § 2º, sem convênio de delegação, executar a fiscalização e autuar essa infração compete privativamente:",
+   "alternativas": [
+    "aos órgãos executivos de trânsito dos Municípios",
+    "ao órgão máximo executivo de trânsito da União",
+    "aos órgãos executivos de trânsito dos Estados e do Distrito Federal",
+    "às Polícias Militares",
+    "ao Cetran"
+   ],
+   "correta": "C",
+   "base": "CTB, art. 22, § 2º",
+   "trecho": "executar a fiscalização de trânsito, autuar e aplicar as medidas administrativas e penalidades previstas nos arts. 165-D, 233, 240, 241, 242 e 243",
+   "explicacao": "As privativas do Estado giram em torno de cadastro, registro e exame: arts. 165-D, 233, 240, 241, 242, 243 e § 5º do art. 330. As do Município giram em torno da via. A banca troca uma lista pela outra.",
+   "comentarios": [
+    "O Município tem a própria lista de privativas, no art. 24, § 4º, e o art. 165-D não está nela.",
+    "O órgão da União comunica ao condutor o vencimento do exame, mas a autuação do art. 165-D é privativa do Estado.",
+    "O § 2º do art. 22 lista o art. 165-D entre as infrações privativas dos órgãos estaduais e do Distrito Federal.",
+    "A Polícia Militar só fiscaliza quando e conforme convênio firmado. Não tem competência privativa no CTB.",
+    "O Cetran não autua. É órgão normativo, consultivo e coordenador, que também julga recursos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pense se a infração tem ligação com a rua ou com o cadastro do condutor.",
+   "macete": "Privativas do Estado: cadastro e registro do veículo ou do condutor e exame toxicológico periódico."
+  },
+  {
+   "id": "q13",
+   "enunciado": "A Polícia Militar firmou convênio com o órgão executivo de trânsito para fiscalizar as vias. Segundo o art. 23, III, do CTB, os policiais militares executarão a fiscalização:",
+   "alternativas": [
+    "em substituição aos demais agentes credenciados",
+    "concomitantemente com os demais agentes credenciados",
+    "com exclusividade nas vias urbanas do Município",
+    "somente na ausência dos demais agentes credenciados",
+    "em nome próprio, sem vínculo com o órgão de trânsito"
+   ],
+   "correta": "B",
+   "base": "CTB, art. 23, III",
+   "trecho": "como agente do órgão ou entidade executivos de trânsito ou executivos rodoviários, concomitantemente com os demais agentes credenciados",
+   "explicacao": "Com convênio, o policial militar age como agente do órgão executivo e ao lado dos demais agentes credenciados. A banca usa exclusividade ou substituição para excluir o agente de trânsito da própria função.",
+   "comentarios": [
+    "O convênio não afasta os outros agentes. A lei fala em atuação concomitante.",
+    "O convênio soma forças. A PM atua ao mesmo tempo que os outros agentes, como agente do órgão.",
+    "Não há exclusividade. Os agentes credenciados continuam a fiscalizar as mesmas vias.",
+    "A atuação da PM não é reserva dos outros. Ela ocorre junto com eles, nos termos do convênio.",
+    "A PM atua como agente do órgão executivo de trânsito ou rodoviário, e não em nome próprio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "palavra",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Avalie o que acontece com os agentes de trânsito depois que o convênio é assinado.",
+   "macete": "PM na fiscalização: com convênio e junto com os outros agentes."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Planejar e implantar medidas para redução da circulação de veículos e reorientação do tráfego, com o objetivo de diminuir a emissão global de poluentes, compete, segundo o CTB:",
+   "alternativas": [
+    "aos órgãos executivos de trânsito dos Estados e do Distrito Federal",
+    "aos órgãos executivos rodoviários",
+    "à Polícia Rodoviária Federal",
+    "ao Contran",
+    "aos órgãos executivos de trânsito dos Municípios"
+   ],
+   "correta": "E",
+   "base": "CTB, art. 24, XVI",
+   "trecho": "planejar e implantar medidas para redução da circulação de veículos e reorientação do tráfego, com o objetivo de diminuir a emissão global de poluentes",
+   "explicacao": "Vários órgãos fiscalizam a emissão de poluentes de cada veículo. Já reduzir a circulação e reorientar o tráfego para diminuir a emissão global está só no art. 24, do Município. A banca explora essa semelhança.",
+   "comentarios": [
+    "O Estado fiscaliza o nível de emissão dos veículos (art. 22, XV). Reduzir a circulação e reorientar o tráfego é do Município.",
+    "O órgão rodoviário também fiscaliza emissão (art. 21, XIII), mas a medida de reorientar o tráfego está no art. 24.",
+    "A PRF fiscaliza emissão nas rodovias federais (art. 20, XI). A competência descrita não está no artigo dela.",
+    "O Contran edita normas. Planejar e implantar a redução da circulação é ato executivo do Município.",
+    "É o inciso XVI do art. 24, que só aparece na lista de competências do Município."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Fiscalizar a fumaça de um veículo é diferente de mudar o tráfego de uma cidade.",
+   "macete": "Fumaça do veículo: vários fiscalizam. Mexer no tráfego para poluir menos: Município."
+  }
+ ]
+}

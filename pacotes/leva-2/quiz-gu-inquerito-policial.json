@@ -1,0 +1,493 @@
+{
+ "chave": "quiz-gu-inquerito-policial",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Inquérito policial (CPP, arts. 4º a 23)",
+ "assunto": "Inquerito policial (CPP art. 4 ao 23)",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código de Processo Penal, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Como começa e quem conduz",
+   "pontos": [
+    {
+     "texto": "Se o delegado indefere o pedido de abertura do inquérito, cabe recurso para o chefe de Polícia. Não é para o juiz nem para o Ministério Público.",
+     "base": "CPP, art. 5º, § 2º"
+    },
+    {
+     "texto": "Ao saber da infração, a autoridade policial vai ao local e cuida para que nada seja alterado até a chegada dos peritos criminais.",
+     "base": "CPP, art. 6º, I"
+    },
+    {
+     "texto": "O indiciamento é ato privativo do delegado de polícia, sempre fundamentado, e indica autoria, materialidade e circunstâncias.",
+     "base": "Lei 12.830/2013, art. 2º, § 6º"
+    }
+   ]
+  },
+  {
+   "titulo": "Pedidos e requisições",
+   "pontos": [
+    {
+     "texto": "Dados cadastrais de vítima ou suspeito, em crimes como sequestro e tráfico de pessoas: o Ministério Público ou o delegado requisita direto, e a resposta vem em 24 horas.",
+     "base": "CPP, art. 13-A"
+    },
+    {
+     "texto": "Sinal de localização, no tráfico de pessoas: depende de autorização judicial. Se o juiz não se manifesta em 12 horas, a autoridade requisita direto e comunica o juiz na hora.",
+     "base": "CPP, art. 13-B, caput e § 4º"
+    },
+    {
+     "texto": "Ofendido e indiciado podem pedir diligência, mas quem decide se ela será feita é a autoridade policial.",
+     "base": "CPP, art. 14"
+    }
+   ]
+  },
+  {
+   "titulo": "Onde a banca troca",
+   "pontos": [
+    {
+     "texto": "O inquérito tem o sigilo necessário, mas o advogado vê o que já está documentado. A restrição é para diligência em andamento ainda não juntada.",
+     "base": "CPP, art. 20; Lei 8.906/1994, art. 7º, XIV e § 11"
+    },
+    {
+     "texto": "Não se opõe suspeição ao delegado nos atos do inquérito. Ele é que deve se declarar suspeito, se houver motivo legal.",
+     "base": "CPP, art. 107"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem julga o recurso contra a recusa de abrir inquérito?",
+   "verso": "O chefe de Polícia.",
+   "base": "CPP, art. 5º, § 2º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quais são os dois limites da reprodução simulada dos fatos?",
+   "verso": "Ela não pode contrariar a moralidade nem a ordem pública.",
+   "base": "CPP, art. 7º"
+  },
+  {
+   "id": "c03",
+   "frente": "Em quanto tempo a empresa deve atender à requisição de dados cadastrais do art. 13-A?",
+   "verso": "Em 24 horas.",
+   "base": "CPP, art. 13-A, parágrafo único"
+  },
+  {
+   "id": "c04",
+   "frente": "No tráfico de pessoas, em quanto tempo o inquérito deve ser instaurado?",
+   "verso": "Em no máximo 72 horas, contadas do registro da ocorrência policial.",
+   "base": "CPP, art. 13-B, § 3º"
+  },
+  {
+   "id": "c05",
+   "frente": "O inquérito já foi arquivado por falta de base. A polícia pode voltar a pesquisar?",
+   "verso": "Pode, se tiver notícia de outras provas.",
+   "base": "CPP, art. 18"
+  },
+  {
+   "id": "c06",
+   "frente": "O inquérito acompanha a denúncia?",
+   "verso": "Sim, sempre que servir de base a ela ou à queixa.",
+   "base": "CPP, art. 12"
+  },
+  {
+   "id": "c07",
+   "frente": "Atestado de antecedentes pode citar inquérito instaurado contra quem pediu?",
+   "verso": "Não. A autoridade policial não pode mencionar essa anotação.",
+   "base": "CPP, art. 20, parágrafo único"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma vítima requereu a abertura de inquérito em crime de ação pública. O delegado indeferiu o requerimento por despacho. Pelo Código de Processo Penal, contra essa decisão cabe recurso para:",
+   "alternativas": [
+    "o juiz competente.",
+    "o Ministério Público.",
+    "o Tribunal de Justiça.",
+    "o chefe de Polícia.",
+    "o Secretário de Justiça."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 5º, § 2º",
+   "trecho": "caberá recurso para o chefe de Polícia",
+   "explicacao": "O Código cria um recurso dentro da própria polícia: do despacho que indefere o requerimento de abertura cabe recurso para o chefe de Polícia. A banca troca esse órgão por outros que também atuam no caso, como o juiz e o Ministério Público.",
+   "comentarios": [
+    "O juiz pode requisitar inquérito, mas a lei não o coloca como destino deste recurso. O destino é o chefe de Polícia.",
+    "O Ministério Público pode requisitar o inquérito por conta própria, mas não julga este recurso, que vai ao chefe de Polícia.",
+    "A recusa do delegado é ato administrativo. O Código manda o recurso ao chefe de Polícia, e não a um tribunal.",
+    "É o que diz o art. 5º, § 2º: do despacho que indefere a abertura do inquérito cabe recurso para o chefe de Polícia.",
+    "O Código não cita secretário. A autoridade que recebe o recurso é o chefe de Polícia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    null,
+    "orgao"
+   ],
+   "dica": "Pense se a revisão dessa recusa sai da polícia ou fica dentro dela.",
+   "macete": "Delegado negou abrir inquérito? Recurso para o chefe de Polícia."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Guardas municipais avisam a delegacia sobre um homicídio em uma praça. Logo que tiver conhecimento do fato, a autoridade policial deverá dirigir-se ao local e:",
+   "alternativas": [
+    "cuidar para que nada se altere até a chegada dos peritos criminais.",
+    "apreender os objetos ligados ao fato antes da chegada dos peritos.",
+    "liberar a área assim que o corpo for removido pela equipe de socorro.",
+    "recolher os vestígios e entregá-los pessoalmente ao juiz.",
+    "aguardar ordem do Ministério Público para isolar o local."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 6º, I",
+   "trecho": "providenciando para que não se alterem o estado e conservação das coisas",
+   "explicacao": "O art. 6º, I, manda preservar a cena até a chegada dos peritos criminais. Os objetos só são apreendidos depois de liberados por eles, como diz o inciso II. A banca inverte essa ordem.",
+   "comentarios": [
+    "O inciso I manda providenciar para que não se alterem o estado e a conservação das coisas até a chegada dos peritos criminais.",
+    "A apreensão vem depois: o inciso II fala em apreender os objetos após liberados pelos peritos criminais.",
+    "A preservação vai até a chegada dos peritos criminais. A retirada do corpo não encerra esse dever.",
+    "A coleta é tarefa de perito, e o vestígio vai para a central de custódia. Ao delegado cabe primeiro preservar o local.",
+    "O dever nasce logo que a autoridade tem conhecimento da infração. Não depende de ordem do Ministério Público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pergunte a si mesmo quem precisa ver a cena antes de qualquer outra pessoa mexer nela.",
+   "macete": "Primeiro preservar, depois o perito, só então apreender."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Para verificar se o crime foi praticado de determinado modo, o delegado pensa em fazer a reprodução simulada dos fatos. Segundo o CPP, essa medida:",
+   "alternativas": [
+    "depende de autorização do juiz da causa.",
+    "é obrigatória nos crimes dolosos contra a vida.",
+    "pode ser feita, se não contrariar a moralidade ou a ordem pública.",
+    "só cabe depois de oferecida a denúncia pelo Ministério Público.",
+    "só cabe quando não houver testemunha do fato."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 7º",
+   "trecho": "desde que esta não contrarie a moralidade ou a ordem pública",
+   "explicacao": "O art. 7º deixa a autoridade policial fazer a reprodução simulada, com um limite: ela não pode contrariar a moralidade ou a ordem pública. A banca costuma criar autorização judicial ou restringir a medida a certos crimes.",
+   "comentarios": [
+    "O art. 7º dá a decisão à própria autoridade policial. Não há exigência de autorização judicial.",
+    "O verbo da lei é poderá. A reprodução é uma faculdade, qualquer que seja o crime.",
+    "É a regra do art. 7º: a autoridade poderá proceder à reprodução, desde que não contrarie a moralidade ou a ordem pública.",
+    "O artigo está no título do inquérito e serve para apurar como foi o crime. Não precisa haver denúncia.",
+    "A lei não condiciona a medida à falta de testemunhas. O limite é a moralidade e a ordem pública."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "verbo",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "A lei autoriza a medida e coloca um limite. Pense em que tipo de cena a lei quer evitar.",
+   "macete": "Reprodução simulada: pode, sem ferir a moralidade nem a ordem pública."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O prazo do inquérito terminou, o fato é de difícil elucidação e o indiciado está solto. Nessa situação, o CPP permite que a autoridade policial:",
+   "alternativas": [
+    "prorrogue o inquérito por conta própria, por mais 30 dias.",
+    "arquive os autos até que surja prova nova.",
+    "peça ao juiz a prisão do indiciado para ganhar mais tempo.",
+    "requeira ao chefe de Polícia a fixação de novo prazo.",
+    "requeira ao juiz a devolução dos autos para novas diligências."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 10, § 3º",
+   "trecho": "a autoridade poderá requerer ao juiz a devolução dos autos, para ulteriores diligências",
+   "explicacao": "O art. 10, § 3º, pede duas condições: fato de difícil elucidação e indiciado solto. Então o delegado requer ao juiz a devolução dos autos, e as diligências são feitas no prazo que o juiz marcar. A banca troca quem fixa o prazo e a situação do indiciado.",
+   "comentarios": [
+    "O delegado não prorroga sozinho. Ele requer a devolução dos autos, e o prazo é marcado pelo juiz.",
+    "A autoridade policial não pode mandar arquivar autos de inquérito, nem de forma provisória. É o que diz o art. 17.",
+    "Prisão não serve para ampliar prazo de investigação. O caminho da lei é requerer a devolução dos autos.",
+    "O chefe de Polícia julga o recurso contra a recusa de abrir inquérito. O novo prazo é marcado pelo juiz.",
+    "É o art. 10, § 3º: a autoridade poderá requerer a devolução, e as diligências são feitas no prazo marcado pelo juiz."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "O delegado não decide sozinho quanto tempo a mais terá. Procure quem marca esse tempo.",
+   "macete": "Caso difícil e indiciado solto: pede os autos de volta, e o juiz marca o prazo."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Investiga-se uma extorsão mediante sequestro. O delegado precisa dos dados cadastrais de um suspeito, guardados por uma empresa privada. De acordo com o art. 13-A do CPP, ele poderá:",
+   "alternativas": [
+    "requisitá-los à empresa, que tem 72 horas para atender.",
+    "requisitá-los à empresa, que tem 24 horas para atender.",
+    "requisitá-los somente a órgãos públicos, nunca a empresas.",
+    "obtê-los apenas com autorização judicial prévia.",
+    "obtê-los apenas por meio de pedido do Ministério Público."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 13-A, caput e parágrafo único",
+   "trecho": "será atendida no prazo de 24 (vinte e quatro) horas",
+   "explicacao": "Para dados cadastrais nesses crimes, a requisição é direta: o membro do Ministério Público ou o delegado pede ao órgão público ou à empresa privada, que responde em 24 horas. A autorização judicial aparece no artigo seguinte, para sinal de localização. A banca mistura os dois.",
+   "comentarios": [
+    "A requisição direta existe, mas o prazo é outro: 24 horas. As 72 horas são do prazo para instaurar inquérito no tráfico de pessoas.",
+    "O delegado pode requisitar de empresas da iniciativa privada, e a requisição será atendida no prazo de 24 horas.",
+    "A lei alcança quaisquer órgãos do poder público e também empresas da iniciativa privada.",
+    "A autorização judicial é exigida para o sinal de localização do art. 13-B. Para dados cadastrais, a requisição é direta.",
+    "A lei dá o mesmo poder ao membro do Ministério Público e ao delegado de polícia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "palavra",
+    "palavra",
+    "palavra"
+   ],
+   "dica": "Dado cadastral é diferente de sinal de localização. Só um deles passa antes pelo juiz.",
+   "macete": "Cadastro (13-A): direto, em 24 horas. Sinal (13-B): passa pelo juiz."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em investigação de tráfico de pessoas, o delegado pediu autorização judicial para que a operadora fornecesse o sinal que permite localizar a vítima. Passaram-se 12 horas sem manifestação do juiz. Nesse caso, a autoridade:",
+   "alternativas": [
+    "deve esperar a decisão do juiz, sem outra saída.",
+    "deve pedir a autorização ao Ministério Público.",
+    "requisitará os meios às empresas, com imediata comunicação ao juiz.",
+    "requisitará os meios às empresas, sem avisar o juiz.",
+    "considerará negado o pedido e encerrará a diligência."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 13-B, § 4º",
+   "trecho": "Não havendo manifestação judicial no prazo de 12 (doze) horas",
+   "explicacao": "A regra é a autorização judicial. Se o juiz não se manifesta em 12 horas, a lei permite que a autoridade requisite direto às empresas, com imediata comunicação ao juiz. A banca apaga a comunicação ou troca o que acontece depois do silêncio.",
+   "comentarios": [
+    "A lei prevê saída para esse silêncio: depois de 12 horas, a autoridade requisita às empresas.",
+    "O Ministério Público não substitui o juiz. Passadas as 12 horas, a própria autoridade requisita às empresas.",
+    "É o texto do § 4º: sem manifestação em 12 horas, a autoridade requisita os meios técnicos e comunica o juiz de imediato.",
+    "A requisição direta é permitida, mas a lei exige imediata comunicação ao juiz.",
+    "O silêncio não vale como negativa. Ele abre a possibilidade de requisição direta às empresas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "A vítima corre risco. Pense no que a lei faz com o silêncio do juiz e se ele fica sabendo depois.",
+   "macete": "Juiz calado por 12 horas: requisita direto e avisa o juiz na mesma hora."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Durante o inquérito, o indiciado pediu ao delegado que ouvisse mais uma testemunha. De acordo com o art. 14 do CPP, essa diligência:",
+   "alternativas": [
+    "será realizada, ou não, a juízo da autoridade.",
+    "será sempre realizada, por força da ampla defesa.",
+    "não pode ser pedida pelo indiciado, só pelo ofendido.",
+    "só pode ser feita com autorização do juiz.",
+    "só pode ser feita se o Ministério Público concordar."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 14",
+   "trecho": "será realizada, ou não, a juízo da autoridade",
+   "explicacao": "O ofendido, o representante legal e o indiciado podem requerer diligências, mas a realização fica a juízo da autoridade. A banca transforma o pedido em ordem ou nega ao indiciado o direito de pedir.",
+   "comentarios": [
+    "O art. 14 permite o requerimento e deixa a decisão com a autoridade policial: a diligência será realizada, ou não.",
+    "O pedido não obriga. A lei diz que a diligência será realizada, ou não, a juízo da autoridade.",
+    "O artigo cita o ofendido, o representante legal dele e também o indiciado.",
+    "Ouvir testemunha no inquérito não depende do juiz. A decisão é da autoridade policial.",
+    "O art. 14 não pede a concordância do Ministério Público. Quem decide é a autoridade que preside o inquérito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "palavra",
+    "lista",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pedir é uma coisa, mandar é outra. Veja quem tem a palavra final na investigação.",
+   "macete": "No inquérito a parte pede, e a autoridade decide se faz."
+  },
+  {
+   "id": "q08",
+   "enunciado": "O promotor recebeu o inquérito e quer devolvê-lo à polícia. Segundo o art. 16 do CPP, o Ministério Público só poderá requerer essa devolução para:",
+   "alternativas": [
+    "correção de erros de escrita do relatório.",
+    "diligências úteis, ainda que dispensáveis à denúncia.",
+    "indiciamento de pessoa que o delegado não apontou.",
+    "arquivamento dos autos pela própria polícia.",
+    "novas diligências, imprescindíveis ao oferecimento da denúncia."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 16",
+   "trecho": "novas diligências, imprescindíveis ao oferecimento da denúncia",
+   "explicacao": "O art. 16 limita a devolução a um motivo: novas diligências imprescindíveis ao oferecimento da denúncia. A palavra imprescindíveis decide a questão. Diligência apenas útil ou correção de forma não cabe no texto.",
+   "comentarios": [
+    "Erro de escrita não impede a denúncia. A lei exige diligência nova e imprescindível.",
+    "O texto usa a palavra imprescindíveis. Diligência dispensável não justifica a devolução.",
+    "O indiciamento é ato privativo do delegado. O art. 16 fala de novas diligências, e não de ordem para indiciar.",
+    "A autoridade policial não pode mandar arquivar inquérito. Devolver com esse fim contraria o art. 17.",
+    "É o único motivo aceito pelo art. 16: diligência nova, sem a qual não dá para oferecer a denúncia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "A lei limita a devolução para não esticar a investigação à toa. O motivo tem de pesar no próximo passo do promotor.",
+   "macete": "Devolução do inquérito: só para diligência imprescindível à denúncia."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Cristiano pediu à delegacia um atestado de antecedentes. Há um inquérito instaurado contra ele, ainda em andamento. No atestado, a autoridade policial:",
+   "alternativas": [
+    "deverá mencionar o inquérito, por ser informação oficial.",
+    "não poderá mencionar o inquérito.",
+    "poderá mencionar o inquérito, se o crime for doloso.",
+    "poderá mencionar o inquérito, se houver indiciamento.",
+    "deverá consultar o juiz antes de mencionar o inquérito."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 20, parágrafo único",
+   "trecho": "não poderá mencionar quaisquer anotações referentes a instauração de inquérito contra os requerentes",
+   "explicacao": "O parágrafo único do art. 20 proíbe mencionar, no atestado, anotações sobre instauração de inquérito contra quem pede. A proibição não tem ressalva por tipo de crime. A banca costuma inventar uma exceção.",
+   "comentarios": [
+    "A lei manda o contrário: a autoridade não poderá mencionar a instauração do inquérito.",
+    "O parágrafo único do art. 20 veda quaisquer anotações sobre instauração de inquérito contra o requerente.",
+    "O Código não separa crime doloso de culposo. A vedação vale para qualquer inquérito.",
+    "O indiciamento não abre exceção. O texto proíbe quaisquer anotações sobre a instauração do inquérito.",
+    "Não há consulta ao juiz prevista. A proibição é direta e se dirige à autoridade policial."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "verbo",
+    null,
+    "conceito",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Inquérito ainda não é condenação. Pense no que isso muda para quem pede o documento.",
+   "macete": "Atestado de antecedentes não fala de inquérito."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Ao fim da apuração, reuniram-se provas de quem praticou o crime e de como ele ocorreu. Nos termos da Lei 12.830/2013, o indiciamento do investigado é ato:",
+   "alternativas": [
+    "privativo do Ministério Público, com fundamentação.",
+    "privativo do juiz, a pedido do delegado.",
+    "privativo do delegado, sem necessidade de fundamentação.",
+    "privativo do delegado, por ato fundamentado.",
+    "comum ao delegado, ao escrivão e ao investigador."
+   ],
+   "correta": "D",
+   "base": "Lei 12.830/2013, art. 2º, § 6º",
+   "trecho": "O indiciamento, privativo do delegado de polícia, dar-se-á por ato fundamentado",
+   "explicacao": "A Lei 12.830/2013 diz que o indiciamento é privativo do delegado e se dá por ato fundamentado, com análise técnico-jurídica que indique autoria, materialidade e circunstâncias. A banca troca o titular do ato ou retira a fundamentação.",
+   "comentarios": [
+    "Ao Ministério Público cabe a denúncia. O indiciamento é privativo do delegado de polícia.",
+    "O juiz não indicia. A lei reserva o ato ao delegado de polícia.",
+    "O titular é o delegado, mas a lei exige ato fundamentado, com análise técnico-jurídica do fato.",
+    "É a redação do art. 2º, § 6º: ato privativo do delegado de polícia e fundamentado.",
+    "A palavra da lei é privativo. Escrivão e investigador não indiciam."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "conceito",
+    null,
+    "lista"
+   ],
+   "dica": "Lembre quem conduz o inquérito e o que a Lei 12.830 exige na forma desse ato.",
+   "macete": "Indiciar: só o delegado, e sempre com fundamento."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Analise as afirmativas sobre o inquérito policial no CPP.\nI. As peças do inquérito serão reduzidas a escrito ou datilografadas.\nII. O investigado pode opor suspeição à autoridade policial nos atos do inquérito.\nIII. O Ministério Público dispensará o inquérito se a representação já trouxer elementos que o habilitem a promover a ação penal.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "III, apenas.",
+    "I e II, apenas.",
+    "I e III, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "CPP, arts. 9º, 39, § 5º, e 107",
+   "trecho": "Não se poderá opor suspeição às autoridades policiais nos atos do inquérito",
+   "explicacao": "O inquérito é escrito (art. 9º) e dispensável (art. 39, § 5º). Já a suspeição não pode ser oposta ao delegado, embora ele deva se declarar suspeito se houver motivo legal (art. 107). Por isso só a afirmativa II está errada.",
+   "comentarios": [
+    "A afirmativa III também reproduz a lei: com elementos suficientes na representação, o inquérito é dispensado.",
+    "A afirmativa I também está de acordo com o Código, que exige as peças por escrito.",
+    "A afirmativa II contraria o art. 107: não se poderá opor suspeição às autoridades policiais no inquérito.",
+    "Os arts. 9º e 39, § 5º, confirmam as duas. A afirmativa II cai diante do art. 107.",
+    "A afirmativa II impede essa conclusão, porque o art. 107 proíbe opor suspeição nos atos do inquérito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "lista",
+    "lista",
+    "lista",
+    null,
+    "lista"
+   ],
+   "dica": "Uma das afirmativas dá ao investigado um poder que, no texto da lei, vira dever do próprio delegado.",
+   "macete": "Inquérito é escrito e dispensável, e nele não se opõe suspeição ao delegado."
+  },
+  {
+   "id": "q12",
+   "enunciado": "O inquérito corre em sigilo. Com procuração, a advogada do investigado pede acesso aos autos. Há depoimentos já juntados e uma diligência em andamento, ainda não documentada. Pelo Estatuto da Advocacia, a autoridade:",
+   "alternativas": [
+    "pode negar o acesso a todos os autos, por causa do sigilo.",
+    "pode limitar o acesso só quanto à diligência em andamento.",
+    "deve mostrar também o que ainda não foi documentado.",
+    "deve exigir autorização judicial para mostrar os depoimentos.",
+    "pode adiar o acesso até o oferecimento da denúncia."
+   ],
+   "correta": "B",
+   "base": "Lei 8.906/1994, art. 7º, XIV e §§ 10 e 11",
+   "trecho": "a autoridade competente poderá delimitar o acesso do advogado aos elementos de prova relacionados a diligências em andamento",
+   "explicacao": "O advogado pode examinar os autos de investigação, e nos sigilosos precisa de procuração. A autoridade só pode limitar o acesso ao que se refere a diligência em andamento e ainda não documentada, quando houver risco para ela. O sigilo não fecha os autos inteiros à defesa.",
+   "comentarios": [
+    "O sigilo não fecha os autos à defesa com procuração. A limitação alcança só a diligência em andamento.",
+    "O § 11 permite delimitar o acesso aos elementos ligados a diligências em andamento e ainda não documentados.",
+    "A lei permite reservar a diligência em andamento quando houver risco para a eficiência ou a finalidade dela.",
+    "O direito de exame vem direto da lei. Nos autos sigilosos, o que se exige é a procuração.",
+    "O exame vale já durante a investigação, inclusive para autos em andamento. Não se espera a denúncia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "verbo",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Separe o que já está no papel do que ainda está sendo feito na rua.",
+   "macete": "Já documentado, a defesa vê. Em andamento, pode ficar reservado."
+  }
+ ]
+}

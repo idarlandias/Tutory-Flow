@@ -1,0 +1,504 @@
+{
+ "chave": "quiz-di-ilicitude-e-culpabilidade",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Tipicidade, ilicitude e culpabilidade (CP, arts. 13 a 25)",
+ "assunto": "Tipicidade, ilicitude, culpabilidade e punibilidade",
+ "tambem": [
+  "Dos crimes: teoria do crime (CP art. 13 ao 25)"
+ ],
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código Penal, arts. 13 a 25, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Do ato ao resultado",
+   "pontos": [
+    {
+     "texto": "Causa nova que produz o resultado sozinha corta a imputação dele, mas não apaga o que o agente já fez.",
+     "base": "CP, art. 13, § 1º"
+    },
+    {
+     "texto": "O dever de agir nasce da lei, da responsabilidade assumida ou do risco que a própria pessoa criou. Também é preciso poder agir.",
+     "base": "CP, art. 13, § 2º"
+    },
+    {
+     "texto": "Impedir o resultado por vontade própria afasta a tentativa. O agente responde só pelos atos já praticados.",
+     "base": "CP, art. 15"
+    },
+    {
+     "texto": "Só não se pune a tentativa se a falha do meio ou do objeto for absoluta. Falha relativa deixa a tentativa punível.",
+     "base": "CP, art. 17"
+    }
+   ]
+  },
+  {
+   "titulo": "Dolo e culpa",
+   "pontos": [
+    {
+     "texto": "O dolo é a regra. A culpa só é punida quando a lei prevê a forma culposa daquele crime.",
+     "base": "CP, art. 18, parágrafo único"
+    },
+    {
+     "texto": "Quem assume o risco age com dolo. Quem prevê e confia que vai evitar age com culpa.",
+     "base": "CP, art. 18"
+    },
+    {
+     "texto": "Pelo resultado que agrava a pena, o agente só responde se o causou ao menos por culpa.",
+     "base": "CP, art. 19"
+    }
+   ]
+  },
+  {
+   "titulo": "Ilicitude",
+   "pontos": [
+    {
+     "texto": "São quatro causas: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
+     "base": "CP, art. 23"
+    },
+    {
+     "texto": "O excesso é punido nas duas formas, doloso e culposo, e em qualquer das quatro causas.",
+     "base": "CP, art. 23, parágrafo único"
+    },
+    {
+     "texto": "Na defesa de refém, basta o risco de agressão, mas os requisitos do caput continuam valendo.",
+     "base": "CP, art. 25, parágrafo único"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O que o Código Penal considera causa do resultado?",
+   "verso": "A ação ou omissão sem a qual o resultado não teria ocorrido.",
+   "base": "CP, art. 13"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando o crime está consumado?",
+   "verso": "Quando nele se reúnem todos os elementos de sua definição legal.",
+   "base": "CP, art. 14, I"
+  },
+  {
+   "id": "c03",
+   "frente": "Até quando a reparação do dano vale como arrependimento posterior?",
+   "verso": "Até o recebimento da denúncia ou da queixa, por ato voluntário e em crime sem violência ou grave ameaça à pessoa.",
+   "base": "CP, art. 16"
+  },
+  {
+   "id": "c04",
+   "frente": "Quais são as três formas da culpa?",
+   "verso": "Imprudência, negligência e imperícia.",
+   "base": "CP, art. 18, II"
+  },
+  {
+   "id": "c05",
+   "frente": "O perigo do estado de necessidade pode ser só iminente?",
+   "verso": "O texto da lei fala em perigo atual. A palavra iminente aparece na legítima defesa.",
+   "base": "CP, arts. 24 e 25"
+  },
+  {
+   "id": "c06",
+   "frente": "O que ocorre se era razoável exigir o sacrifício do direito ameaçado?",
+   "verso": "O estado de necessidade não se completa, mas a pena poderá ser reduzida de um a dois terços.",
+   "base": "CP, art. 24, § 2º"
+  },
+  {
+   "id": "c07",
+   "frente": "Desistência voluntária e arrependimento eficaz têm o mesmo efeito?",
+   "verso": "Sim. Nos dois, o agente só responde pelos atos já praticados. Muda o momento: parar a execução ou impedir o resultado.",
+   "base": "CP, art. 15"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Durval atirou em Nestor com intenção de matar, e a vítima foi internada fora de perigo. Na mesma noite, um incêndio acidental no hospital, sem ligação com o ferimento, matou Nestor. Pelo art. 13, § 1º, do Código Penal, Durval:",
+   "alternativas": [
+    "responde por homicídio consumado, pois a vítima só estava internada por causa dele.",
+    "não responde por crime algum, pois a causa nova apaga os fatos anteriores.",
+    "responde pelos fatos anteriores, mas não pela morte causada pelo incêndio.",
+    "responde por homicídio culposo, pois o incêndio não foi desejado por ele.",
+    "responde por homicídio consumado, com a pena diminuída de um a dois terços."
+   ],
+   "correta": "C",
+   "base": "CP, art. 13, § 1º",
+   "trecho": "exclui a imputação quando, por si só, produziu o resultado; os fatos anteriores, entretanto, imputam-se a quem os praticou",
+   "explicacao": "A causa que surge depois e produz o resultado sozinha corta a imputação da morte. O que já tinha sido feito não desaparece, e por isso sobra a tentativa. A troca comum é dizer que o agente fica livre de tudo.",
+   "comentarios": [
+    "A relação com o tiro é só parcial. O incêndio, por si só, produziu a morte, e isso afasta a imputação do resultado.",
+    "Os fatos anteriores continuam puníveis. A lei só exclui a imputação do resultado causado pelo fato novo.",
+    "O incêndio produziu a morte por si só. O resultado não é imputado, mas a tentativa de homicídio já praticada continua.",
+    "O tiro foi doloso, e a morte pelo incêndio não lhe é imputada nem por dolo nem por culpa.",
+    "Essa diminuição é da tentativa, e não existe para crime consumado. Aqui a morte nem é atribuída a ele."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe duas coisas: o resultado final e o que o agente já tinha feito antes dele.",
+   "macete": "Causa nova que age sozinha corta o resultado, mas não apaga o que já foi feito.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Em um sítio, Gláucia acendeu uma fogueira perto da rede em que um visitante dormia. Viu o fogo se aproximar dele, podia apagá-lo sem risco e nada fez. O visitante se queimou. O dever de agir de Gláucia existe porque ela:",
+   "alternativas": [
+    "tinha por lei obrigação de cuidado, proteção ou vigilância sobre o visitante.",
+    "assumiu, por contrato, a responsabilidade de impedir o resultado.",
+    "estava presente, e toda pessoa presente responde pelo resultado do crime.",
+    "era dona do sítio, e a propriedade do imóvel basta para criar o dever.",
+    "criou, com seu comportamento anterior, o risco de o resultado ocorrer."
+   ],
+   "correta": "E",
+   "base": "CP, art. 13, § 2º, c",
+   "trecho": "com seu comportamento anterior, criou o risco da ocorrência do resultado",
+   "explicacao": "O dever de agir tem três origens: a lei, a responsabilidade assumida e o risco criado pelo próprio agente. Quem acendeu o fogo criou o perigo. Também era preciso poder agir, e ela podia.",
+   "comentarios": [
+    "Esse dever é de quem a lei encarrega do cuidado, como os pais em relação aos filhos. O caso não mostra essa obrigação legal.",
+    "Ela não assumiu compromisso de proteger ninguém. Essa hipótese serve, por exemplo, para a babá contratada.",
+    "A simples presença não cria o dever de impedir o resultado. A lei lista três origens para esse dever.",
+    "A propriedade não aparece na lista do art. 13, § 2º. O dever nasceu da conduta dela, e não do título do imóvel.",
+    "Quem cria o risco passa a ter o dever de impedir o resultado. Podia agir e não agiu, por isso a omissão tem relevância penal."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    "lista",
+    null
+   ],
+   "dica": "Pergunte de onde nasceu o dever: da lei, de um compromisso ou da própria conduta dela.",
+   "macete": "Dever de agir: lei, compromisso ou risco criado.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Com intenção de matar, Ivaldo feriu Rômulo e encerrou o ataque certo de que a morte viria. Arrependido, levou-o depressa ao hospital, e o socorro impediu a morte. Rômulo ficou com lesões. Pelo Código Penal, Ivaldo responde:",
+   "alternativas": [
+    "pelas lesões que causou, pois o arrependimento foi eficaz.",
+    "por tentativa de homicídio, pois a vítima sobreviveu ao ataque.",
+    "por homicídio, com a pena reduzida pelo arrependimento posterior.",
+    "por nenhum crime, pois salvar a vítima apaga todos os atos anteriores.",
+    "por homicídio culposo, pois ele mudou de intenção depois do ataque."
+   ],
+   "correta": "A",
+   "base": "CP, art. 15",
+   "trecho": "impede que o resultado se produza, só responde pelos atos já praticados",
+   "explicacao": "Quem para no meio da execução desiste. Quem já terminou a execução e evita o resultado tem arrependimento eficaz. Nos dois casos a lei tira a tentativa e deixa os atos já praticados.",
+   "comentarios": [
+    "Ele terminou a execução e impediu o resultado por vontade própria. Só responde pelos atos já praticados.",
+    "Na tentativa, o resultado falha por circunstância alheia à vontade do agente. Aqui foi ele mesmo quem o impediu.",
+    "O arrependimento posterior supõe crime consumado sem violência à pessoa. O homicídio nem chegou a se consumar.",
+    "A lei mantém a responsabilidade pelos atos já praticados. As lesões continuam puníveis.",
+    "Não houve morte, e a agressão foi dolosa desde o começo. Mudar de ideia não transforma dolo em culpa."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Veja quem evitou a morte: um fato de fora ou o próprio agressor.",
+   "macete": "Impediu o resultado por vontade própria: responde só pelo que já fez.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Mediante grave ameaça, Clóvis tomou a carteira de uma passageira. No dia seguinte, antes de qualquer denúncia, devolveu tudo por vontade própria. A redução de pena do arrependimento posterior:",
+   "alternativas": [
+    "é cabível, pois a coisa foi restituída antes do recebimento da denúncia.",
+    "não é cabível, pois o crime foi cometido com grave ameaça à pessoa.",
+    "não é cabível, pois a devolução deveria ocorrer no mesmo dia do crime.",
+    "é cabível, e a devolução voluntária extingue a punibilidade do agente.",
+    "depende de a vítima aceitar por escrito a restituição da coisa."
+   ],
+   "correta": "B",
+   "base": "CP, art. 16",
+   "trecho": "Nos crimes cometidos sem violência ou grave ameaça à pessoa, reparado o dano ou restituída a coisa",
+   "explicacao": "O arrependimento posterior tem requisitos que precisam aparecer juntos: crime sem violência ou grave ameaça à pessoa, reparação ou restituição, ato voluntário e momento certo. Um roubo com ameaça falha logo no primeiro.",
+   "comentarios": [
+    "O momento está certo, mas falta outro requisito. O benefício não alcança crime cometido com grave ameaça.",
+    "O art. 16 só vale para crime sem violência ou grave ameaça à pessoa. O roubo com ameaça fica fora do benefício.",
+    "A lei não pede devolução no mesmo dia. O limite de tempo é o recebimento da denúncia ou da queixa.",
+    "O art. 16 apenas reduz a pena de um a dois terços. Além disso, o caso nem preenche os requisitos do benefício.",
+    "O art. 16 não exige aceitação escrita da vítima. Ele olha para a natureza do crime, o ato voluntário e o momento."
+   ],
+   "pegadinhas": [
+    "lista",
+    null,
+    "numero",
+    "conceito",
+    "lista"
+   ],
+   "dica": "Antes de olhar a data da devolução, observe como o crime foi praticado.",
+   "macete": "Violência ou grave ameaça à pessoa fecha a porta do arrependimento posterior.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Querendo matar um desafeto, Otacílio atirou contra ele na cama. A perícia provou que o homem já estava morto havia horas, por causa natural. Quanto à tentativa de homicídio, Otacílio:",
+   "alternativas": [
+    "responde com a pena do crime consumado, diminuída de um a dois terços.",
+    "responde com pena reduzida, pois a impropriedade do objeto era só relativa.",
+    "não é punido, porque desistiu por vontade própria de prosseguir.",
+    "não é punido, porque a absoluta impropriedade do objeto torna o crime impossível.",
+    "não é punido, porque o erro sobre a ilicitude do fato isenta de pena."
+   ],
+   "correta": "D",
+   "base": "CP, art. 17",
+   "trecho": "por ineficácia absoluta do meio ou por absoluta impropriedade do objeto, é impossível consumar-se o crime",
+   "explicacao": "O crime impossível pode vir do meio, que não funciona de jeito nenhum, ou do objeto, que não existe como bem protegido. A palavra que decide é absoluta. Se a falha for só relativa, há tentativa punível.",
+   "comentarios": [
+    "Essa é a pena da tentativa punível. Quando é impossível consumar o crime, a tentativa não é punida.",
+    "Um corpo sem vida é objeto absolutamente impróprio para o homicídio. Não havia vida a proteger naquele momento.",
+    "Ele não desistiu de nada e praticou o que queria. O que faltou foi a possibilidade de o crime acontecer.",
+    "Não se mata quem já está morto. O art. 17 afasta a punição da tentativa quando o objeto é absolutamente impróprio.",
+    "Ele sabia que matar é proibido. O engano foi sobre a vítima estar viva, o que leva ao crime impossível."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pergunte se aquele resultado ainda podia acontecer no momento do disparo.",
+   "macete": "Meio ou objeto só impede a punição da tentativa quando a falha é absoluta.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em uma loja, Zuleica esbarrou por descuido em uma vitrine e a quebrou. O art. 163 do Código Penal pune o dano, mas não prevê forma culposa. Quanto ao crime de dano, Zuleica:",
+   "alternativas": [
+    "responde pelo crime, pois a imprudência equivale a assumir o risco.",
+    "responde pelo crime, com a pena do dano doloso reduzida pela metade.",
+    "não responde pelo crime, pois a forma culposa só é punida se a lei a prevê.",
+    "não responde pelo crime, pois agiu em exercício regular de direito.",
+    "responde pelo crime, pois todo resultado danoso é punido a título de culpa."
+   ],
+   "correta": "C",
+   "base": "CP, art. 18, parágrafo único",
+   "trecho": "Salvo os casos expressos em lei, ninguém pode ser punido por fato previsto como crime, senão quando o pratica dolosamente",
+   "explicacao": "O dolo é a regra e a culpa é a exceção. Se o artigo do crime não fala em forma culposa, o descuido não gera aquele crime. O dano no trânsito ou na loja, sem intenção, se resolve no cível.",
+   "comentarios": [
+    "Assumir o risco é dolo. A imprudência é culpa, e a culpa só é punida quando a lei traz essa forma de modo expresso.",
+    "Não existe essa redução no Código. Sem forma culposa prevista em lei, não há crime de dano por descuido.",
+    "A regra é punir apenas o dolo. A culpa é exceção e precisa estar expressa na lei. Resta só o dever civil de indenizar.",
+    "Quebrar vitrine alheia por descuido não é exercício de direito. O que falta aqui é o dolo exigido pelo tipo.",
+    "O Código diz o contrário: salvo casos expressos em lei, só se pune quem age com dolo."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Lembre qual é a regra e qual é a exceção entre dolo e culpa.",
+   "macete": "Dolo é regra; culpa só com previsão expressa.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em uma disputa de velocidade em rua movimentada, Laércio percebeu que podia matar um pedestre. Continuou acelerando e pensou que, se alguém morresse, não faria diferença para ele. Um pedestre morreu. Quanto à morte, houve:",
+   "alternativas": [
+    "culpa consciente, pois ele previu a morte e confiou na própria habilidade.",
+    "dolo eventual, pois ele assumiu o risco de produzir o resultado.",
+    "culpa por negligência, pois faltou apenas o cuidado que a via exigia.",
+    "dolo direto, pois a morte do pedestre era o objetivo da disputa.",
+    "caso fortuito, pois a presença de pedestres não dependia da vontade dele."
+   ],
+   "correta": "B",
+   "base": "CP, art. 18, I",
+   "trecho": "quando o agente quis o resultado ou assumiu o risco de produzi-lo",
+   "explicacao": "Nas duas figuras parecidas, o agente prevê o resultado. No dolo eventual, ele aceita que aconteça. Na culpa consciente, confia que vai evitar. A frase do enunciado sobre não fazer diferença é o sinal da aceitação.",
+   "comentarios": [
+    "Na culpa consciente, a pessoa confia que vai evitar o resultado. Ele não confiou em nada: aceitou que a morte ocorresse.",
+    "Ele previu a morte e a aceitou. O art. 18, I, trata como doloso o crime de quem assume o risco de produzir o resultado.",
+    "Houve mais que falta de cuidado. Ele previu o resultado e foi indiferente a ele, o que é assumir o risco.",
+    "O objetivo dele era correr, e não matar. No dolo direto, o agente quer o resultado.",
+    "A rua era movimentada e ele previu a morte. Resultado previsto e aceito não é obra do acaso."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare na atitude dele diante do que previu, e não só no fato de ter previsto.",
+   "macete": "Previu e aceitou: dolo eventual. Previu e confiou que evitaria: culpa consciente.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Alguns crimes têm a pena agravada por um resultado mais grave, como a lesão corporal seguida de morte. Segundo o art. 19 do Código Penal, pelo resultado que agrava especialmente a pena só responde o agente que o houver causado:",
+   "alternativas": [
+    "com dolo direto, pois a culpa não agrava a pena.",
+    "ainda que sem dolo e sem culpa, pelo nexo causal.",
+    "ao menos dolosamente, no início da execução.",
+    "por imprudência apenas, e não por imperícia.",
+    "ao menos culposamente."
+   ],
+   "correta": "E",
+   "base": "CP, art. 19",
+   "trecho": "Pelo resultado que agrava especialmente a pena, só responde o agente que o houver causado ao menos culposamente",
+   "explicacao": "Ninguém recebe a pena maior só porque o resultado aconteceu. É preciso, no mínimo, culpa. A banca costuma trocar culposamente por dolosamente, ou dizer que basta o nexo causal.",
+   "comentarios": [
+    "A lei não exige dolo quanto ao resultado mais grave. A culpa já é suficiente para o agente responder por ele.",
+    "O nexo causal sozinho não basta. O art. 19 afasta a responsabilidade objetiva, isto é, sem dolo nem culpa.",
+    "A palavra da lei é outra. O mínimo exigido quanto ao resultado agravador é a culpa.",
+    "A culpa tem três formas: imprudência, negligência e imperícia. O art. 19 não escolhe uma delas.",
+    "O mínimo é a culpa. Se o resultado mais grave não veio nem por culpa do agente, ele não responde por essa parte."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "lista",
+    null
+   ],
+   "dica": "A lei fixa um mínimo de ligação entre a vontade ou o descuido do agente e o resultado mais grave.",
+   "macete": "Resultado que agrava a pena: no mínimo, culpa.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "O guarda municipal Teobaldo reagiu a uma agressão injusta com meios moderados e dominou o agressor. Já com o homem algemado e sem oferecer perigo, deu-lhe vários golpes por raiva. Sobre os golpes finais, é correto afirmar que:",
+   "alternativas": [
+    "estão cobertos pela legítima defesa, porque a agressão inicial foi injusta.",
+    "estão cobertos pelo estrito cumprimento de dever legal da função de guarda.",
+    "só geram punição se o excesso for doloso, pois o culposo é tolerado.",
+    "configuram excesso, e o agente responde por ele, seja doloso ou culposo.",
+    "são impuníveis, pois a reação começou de forma moderada e necessária."
+   ],
+   "correta": "D",
+   "base": "CP, art. 23, parágrafo único",
+   "trecho": "em qualquer das hipóteses deste artigo, responderá pelo excesso doloso ou culposo",
+   "explicacao": "A reação começou legítima e deixou de ser quando a agressão terminou. Daí em diante há excesso. A lei pune o excesso doloso e o culposo em todas as excludentes, e não só na legítima defesa.",
+   "comentarios": [
+    "A defesa vale enquanto há agressão atual ou iminente. Com o agressor dominado, não havia mais o que repelir.",
+    "Nenhum dever legal manda bater em pessoa já dominada. O que passa do necessário fica fora da excludente.",
+    "A lei pune as duas formas de excesso. O culposo não foi deixado de fora.",
+    "Quem passa do limite da excludente responde pelo excesso, nas duas formas. A regra vale para todas as hipóteses do art. 23.",
+    "O começo correto não protege o que veio depois. A moderação precisa existir durante toda a reação."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "conceito"
+   ],
+   "dica": "Divida a cena em dois momentos: antes e depois de o agressor ser dominado.",
+   "macete": "Acabou a agressão, acabou a defesa. O que passa disso é excesso.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Durante um incêndio, o bombeiro Aristides, em serviço e com equipamento adequado, empurrou um morador que saía e tomou a passagem para fugir do fogo. O morador se feriu. Quanto ao estado de necessidade, Aristides:",
+   "alternativas": [
+    "não pode alegá-lo, pois tinha o dever legal de enfrentar o perigo.",
+    "pode alegá-lo, pois o perigo era atual e ele não o provocou.",
+    "não pode alegá-lo, pois o estado de necessidade só protege direito alheio.",
+    "pode alegá-lo, com a pena reduzida de um sexto a um terço.",
+    "pode alegá-lo, desde que indenize depois o morador ferido."
+   ],
+   "correta": "A",
+   "base": "CP, art. 24, § 1º",
+   "trecho": "Não pode alegar estado de necessidade quem tinha o dever legal de enfrentar o perigo",
+   "explicacao": "Para a maioria das pessoas, salvar-se em um incêndio pode ser estado de necessidade. Para quem a lei manda enfrentar o fogo, não. O caso traz os requisitos do caput para esconder o impedimento do parágrafo.",
+   "comentarios": [
+    "O dever legal de enfrentar o perigo impede a alegação. É o caso do bombeiro em serviço diante do incêndio.",
+    "Esses requisitos aparecem no caput, mas o § 1º cria um impedimento para quem tem o dever legal de enfrentar o perigo.",
+    "O art. 24 protege direito próprio ou alheio. O impedimento dele vem do dever legal da função.",
+    "A redução do art. 24, § 2º, tem outra fração e não socorre quem tinha o dever legal de enfrentar o perigo.",
+    "A indenização não cria a excludente. A lei veda a alegação a quem tinha o dever legal de enfrentar o perigo."
+   ],
+   "pegadinhas": [
+    null,
+    "lista",
+    "palavra",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Olhe para a função da pessoa antes de conferir os requisitos do perigo.",
+   "macete": "Quem tem o dever legal de enfrentar o perigo não alega estado de necessidade.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Durante um assalto, um criminoso mantém uma cliente refém e aponta a arma para ela. Um agente de segurança pública, observados os requisitos da legítima defesa, atira e neutraliza o criminoso. Segundo o parágrafo único do art. 25 do Código Penal:",
+   "alternativas": [
+    "a conduta é estado de necessidade, pois o bem protegido era de outra pessoa.",
+    "a excludente só vale se o refém já tiver sofrido lesão antes da reação.",
+    "considera-se em legítima defesa o agente que repele agressão ou risco de agressão ao refém.",
+    "a excludente dispensa o uso moderado dos meios necessários pelo agente.",
+    "a excludente depende de autorização judicial prévia para o disparo."
+   ],
+   "correta": "C",
+   "base": "CP, art. 25, parágrafo único",
+   "trecho": "o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante a prática de crimes",
+   "explicacao": "A regra não cria licença livre para atirar. Ela diz que a defesa do refém é legítima defesa e mantém os requisitos do caput. A troca mais comum é cortar o risco de agressão ou dispensar a moderação.",
+   "comentarios": [
+    "A legítima defesa também protege direito de outra pessoa. O Código trata esse caso de forma expressa como legítima defesa.",
+    "A lei fala em agressão ou risco de agressão. Não é preciso esperar que o refém seja ferido.",
+    "O parágrafo único, incluído em 2019, inclui o risco de agressão à vítima refém durante a prática de crimes.",
+    "O texto manda observar os requisitos do caput, e um deles é o uso moderado dos meios necessários.",
+    "A lei não exige ordem judicial. Exige os requisitos do caput e a agressão, ou o risco dela, contra o refém."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    null,
+    "lista",
+    "lista"
+   ],
+   "dica": "O parágrafo depende do caput. Veja o que ele acrescenta e o que ele mantém.",
+   "macete": "Refém: vale agressão ou risco de agressão, sempre com os requisitos do caput.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Algumas causas afastam a ilicitude. Outras afastam a culpabilidade, e o fato continua ilícito. Assinale a situação que exclui a ilicitude, por estar prevista no art. 23 do Código Penal:",
+   "alternativas": [
+    "coação moral irresistível sofrida por quem pratica o fato.",
+    "erro inevitável sobre a ilicitude do fato cometido pelo agente.",
+    "embriaguez completa por força maior, com incapacidade inteira.",
+    "doença mental que retira por inteiro o entendimento do agente.",
+    "exercício regular de direito por quem pratica o fato."
+   ],
+   "correta": "E",
+   "base": "CP, arts. 21, 22, 23, 26 e 28",
+   "trecho": "em estrito cumprimento de dever legal ou no exercício regular de direito",
+   "explicacao": "A lista do art. 23 tem quatro causas: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. Quando a lei diz isento de pena, o assunto costuma ser culpabilidade.",
+   "comentarios": [
+    "A coação irresistível está no art. 22. Só o autor da coação é punido, porque não se podia exigir outra conduta do coagido.",
+    "Esse erro está no art. 21 e isenta de pena. Ele afasta a culpabilidade, e o fato continua ilícito.",
+    "Essa hipótese está no art. 28, § 1º, e isenta de pena por falta de imputabilidade.",
+    "A inimputabilidade do art. 26 afasta a culpabilidade. Não consta da lista das causas que excluem a ilicitude.",
+    "O art. 23, III, traz o estrito cumprimento de dever legal e o exercício regular de direito como causas de exclusão da ilicitude."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Compare as expressões da lei: não há crime em um grupo, isento de pena no outro.",
+   "macete": "Ilicitude, quatro causas: necessidade, defesa, dever legal e direito regular.",
+   "conferido": true
+  }
+ ]
+}

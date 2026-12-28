@@ -1,0 +1,433 @@
+{
+ "chave": "quiz-di-erro-e-imputabilidade",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Erro e imputabilidade (CP, arts. 20 a 28)",
+ "assunto": "Erro de tipo, erro de proibicao e imputabilidade penal",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código Penal, arts. 20 a 28, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "As formas de erro",
+   "pontos": [
+    {
+     "texto": "Erro de tipo tira sempre o dolo. Se era evitável, a pessoa responde por culpa, desde que o crime tenha forma culposa.",
+     "base": "CP, art. 20"
+    },
+    {
+     "texto": "Imaginar uma agressão que não existe, por erro justificado, isenta de pena. É a legítima defesa putativa, ou imaginária.",
+     "base": "CP, art. 20, § 1º"
+    },
+    {
+     "texto": "No erro sobre a pessoa, valem as qualidades de quem o agente queria atingir.",
+     "base": "CP, art. 20, § 3º"
+    },
+    {
+     "texto": "O desconhecimento da lei não serve de desculpa. O que a lei examina é se a pessoa podia saber que o fato era proibido.",
+     "base": "CP, art. 21"
+    }
+   ]
+  },
+  {
+   "titulo": "Coação e ordem",
+   "pontos": [
+    {
+     "texto": "Coação irresistível: só responde quem coagiu.",
+     "base": "CP, art. 22"
+    },
+    {
+     "texto": "A ordem do superior só protege se não for manifestamente ilegal. Ordem claramente ilegal pune os dois.",
+     "base": "CP, art. 22"
+    }
+   ]
+  },
+  {
+   "titulo": "Imputabilidade",
+   "pontos": [
+    {
+     "texto": "Inteiramente incapaz isenta de pena. Não inteiramente capaz permite reduzir a pena de um a dois terços.",
+     "base": "CP, art. 26"
+    },
+    {
+     "texto": "A idade se confere na data da ação ou omissão, e não na data do resultado.",
+     "base": "CP, arts. 4º e 27"
+    },
+    {
+     "texto": "Emoção e paixão não excluem a imputabilidade. A embriaguez voluntária ou culposa também não.",
+     "base": "CP, art. 28"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O erro sobre a situação de fato que nasce de culpa isenta de pena?",
+   "verso": "Não, se o fato é punível como crime culposo.",
+   "base": "CP, art. 20, § 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "Quem responde quando um terceiro provoca o erro?",
+   "verso": "O terceiro que determina o erro.",
+   "base": "CP, art. 20, § 2º"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual o efeito do erro inevitável sobre a ilicitude do fato?",
+   "verso": "Isenta de pena. Se fosse evitável, poderia diminuir a pena.",
+   "base": "CP, art. 21"
+  },
+  {
+   "id": "c04",
+   "frente": "A quais normas ficam sujeitos os menores de 18 anos?",
+   "verso": "Às normas da legislação especial, como o Estatuto da Criança e do Adolescente.",
+   "base": "CP, art. 27"
+  },
+  {
+   "id": "c05",
+   "frente": "Em que momento se avalia a doença mental do agente?",
+   "verso": "Ao tempo da ação ou da omissão.",
+   "base": "CP, art. 26"
+  },
+  {
+   "id": "c06",
+   "frente": "Embriaguez acidental que só diminui a capacidade tem qual efeito?",
+   "verso": "A pena pode ser reduzida de um a dois terços.",
+   "base": "CP, art. 28, § 2º"
+  },
+  {
+   "id": "c07",
+   "frente": "A emoção pode ter algum efeito na pena?",
+   "verso": "Sim, em casos previstos em lei, como a violenta emoção logo depois de injusta provocação no homicídio. Ela só não afasta a imputabilidade.",
+   "base": "CP, arts. 28, I, e 121, § 1º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em área de caça autorizada, Firmino ouviu um barulho no mato e, sem conferir, atirou certo de que era um animal. Matou uma pessoa que colhia frutos. Com um cuidado simples, teria evitado o engano. Pelo Código Penal, Firmino:",
+   "alternativas": [
+    "não responde por crime algum, pois o erro de tipo sempre isenta de pena.",
+    "responde por homicídio culposo, pois o erro podia ser evitado com cuidado.",
+    "responde por homicídio doloso, com a pena diminuída de um sexto a um terço.",
+    "responde por homicídio doloso, pois quem atira sempre assume o risco de matar.",
+    "responde por tentativa de homicídio, pois não queria o resultado morte."
+   ],
+   "correta": "B",
+   "base": "CP, art. 20",
+   "trecho": "exclui o dolo, mas permite a punição por crime culposo, se previsto em lei",
+   "explicacao": "No erro de tipo, a pessoa não sabe que está realizando o que a lei descreve. O dolo cai sempre. A culpa só cai se o erro era inevitável. A palavra que engana é sempre, como se todo erro de tipo livrasse de pena.",
+   "comentarios": [
+    "O erro de tipo exclui o dolo, mas a punição por culpa continua possível quando a lei prevê a forma culposa.",
+    "O engano sobre ser pessoa exclui o dolo. Como era evitável e o homicídio tem forma culposa, resta a punição por culpa.",
+    "Essa redução é a do erro evitável sobre a ilicitude do fato. Ele sabia que matar é proibido e se enganou sobre o alvo.",
+    "Ele acreditava atirar em um animal. Sem saber que havia uma pessoa, falta o dolo de matar alguém.",
+    "A morte ocorreu, então não há tentativa. A falta de vontade de matar leva à análise da culpa."
+   ],
+   "pegadinhas": [
+    "palavra",
+    null,
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Pergunte sobre o que ele se enganou e se um cuidado comum teria evitado o engano.",
+   "macete": "Erro de tipo: o dolo sai sempre; a culpa fica se o erro era evitável.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "À noite, em rua deserta, Belmiro viu um desafeto que o ameaçara de morte correr em sua direção com um objeto que parecia uma arma. Reagiu e o feriu. Era só um celular, mas as circunstâncias justificavam por inteiro o engano. Belmiro:",
+   "alternativas": [
+    "responde por lesão dolosa, pois a agressão nunca existiu de fato.",
+    "responde por lesão culposa, pois todo erro sobre o perigo revela descuido.",
+    "tem a pena reduzida de um a dois terços, pois supôs agressão inexistente.",
+    "é isento de pena, pois a agressão foi real e a defesa foi moderada.",
+    "é isento de pena, pois supôs, por erro justificado, situação que tornaria a ação legítima."
+   ],
+   "correta": "E",
+   "base": "CP, art. 20, § 1º",
+   "trecho": "É isento de pena quem, por erro plenamente justificado pelas circunstâncias, supõe situação de fato que, se existisse, tornaria a ação legítima",
+   "explicacao": "Putativa quer dizer imaginária. A pessoa pensa que está em legítima defesa e não está. Se o erro é justificado, há isenção de pena. Se nasce de culpa e o crime tem forma culposa, ela responde por essa forma.",
+   "comentarios": [
+    "A lei protege quem erra de modo justificado sobre a situação de fato. Se a agressão fosse real, a reação seria legítima.",
+    "Só há culpa quando o erro deriva dela. O caso diz que o engano era plenamente justificado.",
+    "A lei não fala em redução nesse caso. O erro plenamente justificado leva à isenção de pena.",
+    "A agressão não foi real, e sim imaginada. A isenção vem do erro justificado, chamado de legítima defesa putativa.",
+    "É a descriminante putativa. Se a situação imaginada existisse, a ação seria legítima, e o erro era plenamente justificado."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Imagine que a cena fosse como ele pensou. A reação dele seria permitida?",
+   "macete": "Putativa é imaginária: erro justificado isenta; erro por culpa pode punir como culposo.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Querendo a morte de um paciente, um médico trocou o conteúdo de um frasco e mandou a enfermeira aplicá-lo como remédio. Ela não tinha como desconfiar, aplicou, e o paciente morreu. Pela regra do erro determinado por terceiro:",
+   "alternativas": [
+    "responde pelo crime o médico, que determinou o erro da enfermeira.",
+    "respondem os dois como coautores, pois ambos causaram a morte.",
+    "responde só a enfermeira, pois foi ela quem aplicou o conteúdo do frasco.",
+    "ninguém responde, pois o erro da enfermeira contamina todo o fato.",
+    "respondem os dois, e a enfermeira tem a pena reduzida pela metade."
+   ],
+   "correta": "A",
+   "base": "CP, art. 20, § 2º",
+   "trecho": "Responde pelo crime o terceiro que determina o erro",
+   "explicacao": "Quem engana outra pessoa para que ela pratique o fato responde pelo crime. É como se usasse as mãos de alguém. Se a pessoa enganada tivesse agido com descuido, poderia responder pela forma culposa.",
+   "comentarios": [
+    "O art. 20, § 2º, dirige a responsabilidade ao terceiro que determina o erro. A enfermeira agiu enganada e sem culpa.",
+    "Falta à enfermeira o vínculo de vontade com o crime. Quem é enganado sem culpa não concorre de propósito para ele.",
+    "O ato material foi dela, mas ela serviu de instrumento sem saber. A lei mira quem criou o erro.",
+    "O erro protege quem errou, e não quem o provocou. O médico queria a morte e montou o engano.",
+    "Não há essa redução na regra do erro determinado por terceiro. Ela não teve dolo nem culpa."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Descubra quem sabia de tudo e quem foi usado como instrumento.",
+   "macete": "Quem determina o erro responde pelo crime.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Valdemar decidiu matar o próprio irmão. No escuro, confundiu a pessoa e matou um vizinho muito parecido, que nada tinha a ver com a briga. Segundo o art. 20, § 3º, do Código Penal, o erro quanto à pessoa:",
+   "alternativas": [
+    "isenta de pena, pois a morte do vizinho não era desejada.",
+    "exclui o dolo, e ele responde por homicídio culposo contra o vizinho.",
+    "não isenta de pena, e se consideram as qualidades do irmão, que ele queria atingir.",
+    "não isenta de pena, e se consideram as qualidades do vizinho, que foi atingido.",
+    "não isenta de pena, mas a reduz de um sexto a um terço, por ser evitável."
+   ],
+   "correta": "C",
+   "base": "CP, art. 20, § 3º",
+   "trecho": "Não se consideram, neste caso, as condições ou qualidades da vítima, senão as da pessoa contra quem o agente queria praticar o crime",
+   "explicacao": "A lei olha para a vítima que estava na cabeça do agente. Se ele queria matar o irmão, as regras que pesam por causa do parentesco se aplicam, mesmo que o morto seja outro.",
+   "comentarios": [
+    "A lei diz que esse erro não isenta de pena. Valdemar queria matar uma pessoa e matou uma pessoa.",
+    "O dolo de matar permanece. Trocar uma vítima por outra não transforma o homicídio em culposo.",
+    "A lei despreza as condições da vítima real e usa as da pessoa visada. É como se o irmão tivesse sido atingido.",
+    "É o contrário do texto. As condições da vítima atingida não são consideradas nesse erro.",
+    "Essa fração é do erro sobre a ilicitude do fato. O erro quanto à pessoa não traz redução alguma."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Há duas pessoas na história: a visada e a atingida. A lei escolhe uma delas.",
+   "macete": "Erro sobre a pessoa: vale a vítima que ele queria, não a que ele atingiu.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Acusado de um crime, Sinval alegou que não sabia que a conduta era proibida. Para o Código Penal, o erro sobre a ilicitude do fato é considerado evitável quando o agente age sem a consciência da ilicitude, mas:",
+   "alternativas": [
+    "já foi condenado antes por crime da mesma natureza.",
+    "tem o ensino médio completo ou formação superior.",
+    "confessa o fato espontaneamente perante a autoridade.",
+    "lhe era possível, nas circunstâncias, ter ou atingir essa consciência.",
+    "a lei que proíbe a conduta foi publicada há mais de um ano."
+   ],
+   "correta": "D",
+   "base": "CP, art. 21, parágrafo único",
+   "trecho": "quando lhe era possível, nas circunstâncias, ter ou atingir essa consciência",
+   "explicacao": "Evitável é o erro de quem podia ter percebido ou se informado. A consequência é só uma possível diminuição de pena. Já o erro inevitável isenta de pena. Alegar que não conhecia a lei, por si só, não serve de desculpa.",
+   "comentarios": [
+    "A condenação anterior não é o critério do parágrafo único. A lei olha para a possibilidade de conhecer a proibição.",
+    "A escolaridade pode ajudar o juiz a avaliar o caso, mas a lei não a usa como critério.",
+    "A confissão não tem relação com esse erro. O que conta é a consciência que ele podia ter na hora do fato.",
+    "Esse é o critério da lei. Se dava para saber ou descobrir que era proibido, o erro é evitável.",
+    "A lei não fixa prazo de publicação para medir esse erro. O critério é a possibilidade concreta de conhecer a proibição."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "numero"
+   ],
+   "dica": "Evitável vem de evitar. Pense no que a pessoa podia ter feito antes de agir.",
+   "macete": "Dava para saber que era proibido? Então o erro era evitável.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Criminosos prenderam a família do gerente Honorato e avisaram que a matariam se ele não abrisse o cofre da empresa. Sem outra saída, ele abriu, e o dinheiro foi levado. Sobre a responsabilidade penal, o Código Penal estabelece que:",
+   "alternativas": [
+    "Honorato responde pelo crime, com a pena reduzida de um a dois terços.",
+    "Honorato e os criminosos respondem pelo crime, cada um pela sua parte.",
+    "só é punível o autor da coação, pois ela era irresistível.",
+    "ninguém é punível, pois a coação torna o fato lícito para todos.",
+    "Honorato responde pelo crime, pois só a coação física afasta a pena."
+   ],
+   "correta": "C",
+   "base": "CP, art. 22",
+   "trecho": "Se o fato é cometido sob coação irresistível",
+   "explicacao": "Na coação moral irresistível, a pessoa ainda age, mas não se pode exigir dela outra conduta. Por isso não há culpabilidade. Se a pressão pudesse ser vencida, o coagido responderia, com possível atenuante.",
+   "comentarios": [
+    "A coação foi irresistível. Nesse caso a lei não reduz a pena do coagido: só pune o autor da coação.",
+    "Sob coação irresistível, não se podia exigir dele outra conduta. Só quem o coagiu responde.",
+    "O art. 22 afasta a punição de quem age sob coação irresistível e a mantém para quem coagiu.",
+    "O fato continua ilícito, e os autores da coação respondem por ele. A coação só afasta a culpabilidade do coagido.",
+    "A lei fala em coação irresistível, sem exigir que seja física. A ameaça grave à família é coação moral irresistível."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "palavra"
+   ],
+   "dica": "Veja se era razoável exigir dele outra atitude naquele momento.",
+   "macete": "Coação irresistível: pune-se quem coage, não quem é coagido.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "O superior mandou o guarda Leôncio bater em um detido já algemado, só para castigá-lo. Leôncio obedeceu. Pelo art. 22 do Código Penal, a obediência hierárquica:",
+   "alternativas": [
+    "não o favorece, pois a ordem era manifestamente ilegal.",
+    "isenta-o de pena, pois a ordem veio de superior hierárquico.",
+    "exclui a ilicitude do fato, por estrito cumprimento de dever legal.",
+    "transfere toda a responsabilidade ao superior que deu a ordem.",
+    "isenta-o de pena, desde que ele tenha recebido a ordem por escrito."
+   ],
+   "correta": "A",
+   "base": "CP, art. 22",
+   "trecho": "em estrita obediência a ordem, não manifestamente ilegal, de superior hierárquico",
+   "explicacao": "O ponto que decide é a expressão não manifestamente ilegal. Se qualquer servidor perceberia que a ordem é ilegal, quem obedece também responde. A banca costuma esconder isso com a frase cumpria ordens.",
+   "comentarios": [
+    "A lei só protege quem cumpre ordem não manifestamente ilegal. Castigar um detido dominado é ilegalidade evidente.",
+    "A origem da ordem não basta. Ela também não pode ser manifestamente ilegal, e esta era.",
+    "Não há dever legal de castigar preso. A ordem ilegal do chefe não vira dever previsto em lei.",
+    "Isso só ocorre quando a ordem não é manifestamente ilegal. Aqui respondem quem mandou e quem executou.",
+    "A lei não trata da forma escrita. O que importa é se a ilegalidade da ordem salta aos olhos."
+   ],
+   "pegadinhas": [
+    null,
+    "lista",
+    "conceito",
+    "conceito",
+    "lista"
+   ],
+   "dica": "Não basta existir um chefe. Observe a qualidade da ordem que ele deu.",
+   "macete": "Ordem claramente ilegal não protege quem obedece.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "A perícia concluiu que Jacira, por perturbação de saúde mental, não era inteiramente capaz de entender o caráter ilícito do que fez. Havia, porém, algum entendimento. Diante do art. 26, parágrafo único, do Código Penal, a pena:",
+   "alternativas": [
+    "será excluída, pois qualquer perturbação mental isenta de pena.",
+    "será aumentada, pela periculosidade revelada no laudo pericial.",
+    "não sofre alteração, pois só a incapacidade inteira tem efeito na lei.",
+    "pode ser reduzida de um sexto a um terço.",
+    "pode ser reduzida de um a dois terços."
+   ],
+   "correta": "E",
+   "base": "CP, art. 26, parágrafo único",
+   "trecho": "A pena pode ser reduzida de um a dois terços",
+   "explicacao": "A lei usa duas expressões quase iguais. Inteiramente incapaz isenta de pena. Não inteiramente capaz só permite reduzir a pena. A diferença está no lugar da negação.",
+   "comentarios": [
+    "A isenção exige incapacidade inteira. Aqui a capacidade era só reduzida.",
+    "A lei não prevê aumento. A capacidade diminuída leva a uma possível redução.",
+    "A capacidade parcial também tem efeito. O parágrafo único cuida justamente dessa hipótese.",
+    "Essa fração aparece no erro de proibição evitável e na participação de menor importância. Aqui é outra.",
+    "É a fração do semi-imputável, isto é, de quem não era inteiramente capaz de entender ou de se controlar."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "palavra",
+    "numero",
+    null
+   ],
+   "dica": "Compare: inteiramente incapaz e não inteiramente capaz não dizem a mesma coisa.",
+   "macete": "Inteiramente incapaz isenta; não inteiramente capaz reduz de um a dois terços.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um dia antes de completar 18 anos, Caíque atirou em um rival. A vítima morreu três dias depois, quando ele já era maior. Quanto ao homicídio, de acordo com o Código Penal, Caíque é:",
+   "alternativas": [
+    "imputável, pois já tinha 18 anos quando a vítima morreu.",
+    "inimputável, pois era menor no momento da ação.",
+    "imputável, pois sabia que matar é crime e agiu com dolo.",
+    "inimputável, pois a maioridade penal só começa aos 21 anos.",
+    "imputável, com a pena reduzida de um a dois terços pela idade."
+   ],
+   "correta": "B",
+   "base": "CP, arts. 4º e 27",
+   "trecho": "Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado",
+   "explicacao": "A questão junta dois artigos. O art. 27 diz que menor de 18 anos é inimputável. O art. 4º diz qual data conta: a da ação, e não a do resultado. Ele responde por ato infracional, pelo Estatuto da Criança e do Adolescente.",
+   "comentarios": [
+    "A data da morte não decide. O crime se considera praticado no momento da ação, e nele Caíque era menor.",
+    "O art. 4º fixa o tempo do crime na ação ou omissão. Naquele dia ele tinha 17 anos, e vale a legislação especial.",
+    "Para o menor de 18 anos, a lei não pergunta se ele entendia o fato. A idade basta para a inimputabilidade.",
+    "A lei fala em menores de 18 anos. A idade de 21 anos não define a imputabilidade.",
+    "Não há essa redução por idade. Quem é menor na hora da ação fica fora do Código Penal quanto à pena."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "numero",
+    "conceito"
+   ],
+   "dica": "Descubra qual das duas datas da história a lei usa para situar o crime no tempo.",
+   "macete": "Idade se mede no dia da ação, não no dia do resultado.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Sobre a emoção, a paixão e a embriaguez no Código Penal, analise:\nI. A emoção e a paixão não excluem a imputabilidade penal.\nII. A embriaguez culposa não exclui a imputabilidade penal.\nIII. A embriaguez por caso fortuito, que apenas reduz a capacidade do agente, isenta de pena.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "III, apenas.",
+    "II e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "CP, art. 28",
+   "trecho": "Não excluem a imputabilidade penal",
+   "explicacao": "A regra é que emoção, paixão e embriaguez voluntária ou culposa não livram ninguém. A exceção é a embriaguez acidental: se tira toda a capacidade, isenta. Se tira só parte dela, a pena pode ser reduzida.",
+   "comentarios": [
+    "A afirmativa II também é verdadeira. A embriaguez voluntária e a culposa não excluem a imputabilidade.",
+    "A afirmativa III é falsa. Se a capacidade foi só reduzida, a pena pode ser diminuída, mas não há isenção.",
+    "A afirmativa III troca redução por isenção. Só a embriaguez completa e acidental, com incapacidade inteira, isenta.",
+    "As duas repetem o art. 28, I e II. A terceira falha, porque a capacidade só reduzida leva a possível redução da pena.",
+    "A afirmativa III é falsa. O § 2º do art. 28 prevê redução de um a dois terços, e não isenção."
+   ],
+   "pegadinhas": [
+    "lista",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Na terceira afirmativa, compare quanto da capacidade foi perdida com o efeito indicado.",
+   "macete": "Embriaguez acidental: perdeu tudo, isenta; perdeu parte, reduz.",
+   "conferido": true
+  }
+ ]
+}

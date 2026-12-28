@@ -1,0 +1,492 @@
+{
+ "chave": "quiz-pt-termos-da-oracao",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Termos da oração em frases de prova",
+ "assunto": "Termos da oracao, coordenacao e subordinacao",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Toda Matéria, Termos constituintes da oração",
+  "url": "https://www.todamateria.com.br/termos-constituintes-da-oracao/",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Sujeito: onde a banca esconde",
+   "pontos": [
+    {
+     "texto": "Sujeito depois do verbo continua sendo sujeito. \"Faltaram o supervisor e dois agentes\" tem sujeito composto.",
+     "base": "Sujeito composto"
+    },
+    {
+     "texto": "No oculto, o verbo revela a pessoa: recebi, eu. No indeterminado, ninguém sabe quem agiu: roubaram a placa.",
+     "base": "Oculto e indeterminado"
+    },
+    {
+     "texto": "Haver, no sentido de existir, não tem sujeito. Existir tem, e concorda com ele.",
+     "base": "Haver e existir"
+    }
+   ]
+  },
+  {
+   "titulo": "Objeto, predicativo e complemento",
+   "pontos": [
+    {
+     "texto": "Os pronomes me, te, nos e vos podem ser objeto direto ou indireto. Quem decide é o verbo.",
+     "base": "Pronomes oblíquos"
+    },
+    {
+     "texto": "Predicativo do objeto é a qualidade que sobra quando o objeto vira pronome: considerou-o confuso.",
+     "base": "Predicativo do objeto"
+    },
+    {
+     "texto": "Termo com preposição que completa adjetivo é complemento nominal: confiante no resultado.",
+     "base": "Complemento nominal"
+    },
+    {
+     "texto": "Com nome de ação, o termo agente é adjunto adnominal, e o paciente é complemento nominal.",
+     "base": "Agente e paciente"
+    }
+   ]
+  },
+  {
+   "titulo": "Aposto, vocativo e predicado",
+   "pontos": [
+    {
+     "texto": "Vocativo chama, aposto explica. O mesmo nome muda de função conforme a frase.",
+     "base": "Aposto e vocativo"
+    },
+    {
+     "texto": "Predicado verbo-nominal tem ação e estado: voltaram exaustos.",
+     "base": "Predicado verbo-nominal"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Em \"Alugam-se salas\", qual é a função de salas?",
+   "verso": "Sujeito. A frase equivale a \"salas são alugadas\".",
+   "base": "Se apassivador"
+  },
+  {
+   "id": "c02",
+   "frente": "Confiante no resultado: que função tem \"no resultado\"?",
+   "verso": "Complemento nominal, porque completa o adjetivo confiante.",
+   "base": "Complemento nominal"
+  },
+  {
+   "id": "c03",
+   "frente": "Protesto dos motoristas: adjunto ou complemento?",
+   "verso": "Adjunto adnominal. Os motoristas são os agentes do protesto.",
+   "base": "Agente e paciente"
+  },
+  {
+   "id": "c04",
+   "frente": "Como achar o predicativo do objeto?",
+   "verso": "Troque o objeto por pronome. A qualidade que sobra é o predicativo: considerou-o confuso.",
+   "base": "Predicativo do objeto"
+  },
+  {
+   "id": "c05",
+   "frente": "Em \"Há vagas\", vagas é sujeito?",
+   "verso": "Não. É objeto direto, porque haver no sentido de existir não tem sujeito.",
+   "base": "Haver impessoal"
+  },
+  {
+   "id": "c06",
+   "frente": "O que é predicado verbo-nominal?",
+   "verso": "É o que tem dois núcleos, um verbo e um nome: Os agentes voltaram exaustos.",
+   "base": "Predicado"
+  },
+  {
+   "id": "c07",
+   "frente": "Tremia de frio: que circunstância é?",
+   "verso": "Causa. Tremia por causa do frio.",
+   "base": "Adjunto adverbial"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Em \"Faltaram à reunião o supervisor e dois agentes\", o sujeito é:",
+   "alternativas": [
+    "simples.",
+    "oculto.",
+    "composto.",
+    "indeterminado.",
+    "inexistente."
+   ],
+   "correta": "C",
+   "base": "Sujeito composto",
+   "trecho": "é formado por dois ou mais núcleos",
+   "explicacao": "O sujeito está depois do verbo. Na ordem direta, fica: O supervisor e dois agentes faltaram à reunião. Com dois núcleos, é composto. A banca inverte a frase para fazer pensar em sujeito indeterminado.",
+   "comentarios": [
+    "O sujeito simples tem um só núcleo. Aqui há dois: supervisor e agentes.",
+    "O sujeito está escrito na frase. Ele só aparece depois do verbo, o que não o torna oculto.",
+    "Quem faltou? O supervisor e dois agentes. São dois núcleos: supervisor e agentes.",
+    "O verbo no plural concorda com quem faltou, e a frase diz quem foi: o supervisor e dois agentes.",
+    "O verbo faltar tem sujeito. A oração só fica sem sujeito com verbo impessoal, como chover."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Ponha a frase na ordem direta, com o sujeito antes do verbo, e conte os núcleos.",
+   "macete": "Conte os núcleos, não as pessoas: um núcleo, simples; dois ou mais, composto."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Assinale a frase em que o sujeito é oculto.",
+   "alternativas": [
+    "Recebi o uniforme novo hoje.",
+    "Roubaram a placa da esquina.",
+    "Faz muito calor no pátio.",
+    "Chegou o guincho da prefeitura.",
+    "O cão e o gato fugiram."
+   ],
+   "correta": "A",
+   "base": "Sujeito oculto",
+   "trecho": "é aquele que não aparece de forma explícita",
+   "explicacao": "No sujeito oculto, a pessoa não aparece, mas o verbo a revela. Em recebi, só pode ser eu. Não confunda com roubaram, sem referência anterior, em que ninguém sabe quem agiu.",
+   "comentarios": [
+    "A terminação do verbo mostra quem recebeu: eu. O sujeito não está escrito, mas se sabe quem é.",
+    "O verbo está na terceira pessoa do plural, sem dizer quem roubou. O sujeito é indeterminado.",
+    "Fazer, ao indicar clima, é impessoal. A oração não tem sujeito.",
+    "O sujeito está escrito depois do verbo: o guincho da prefeitura. É sujeito simples.",
+    "Os dois núcleos, cão e gato, estão escritos na frase. É sujeito composto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte quem fez a ação. Depois veja se a terminação do verbo, sozinha, responde.",
+   "macete": "Oculto: não aparece, mas o verbo conta. Indeterminado: nem o verbo conta."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Assinale a frase em que o predicado é verbo-nominal.",
+   "alternativas": [
+    "A rua parece calma de manhã.",
+    "O guarda apitou duas vezes.",
+    "O motorista ficou nervoso.",
+    "Os agentes voltaram exaustos do plantão.",
+    "A equipe guardou os cones."
+   ],
+   "correta": "D",
+   "base": "Predicado verbo-nominal",
+   "trecho": "apresenta dois núcleos",
+   "explicacao": "O predicado verbo-nominal junta uma ação e um estado. Os agentes voltaram e estavam exaustos. Com verbo de ligação, como parecer e ficar, não há ação, e o predicado é nominal.",
+   "comentarios": [
+    "Parecer é verbo de ligação. O núcleo é só o nome calma, e o predicado é nominal.",
+    "Só há a ação de apitar, sem estado do sujeito. O predicado é verbal.",
+    "Ficar, aqui, é verbo de ligação. O núcleo é nervoso, e o predicado é nominal.",
+    "Há uma ação, voltaram, e um estado do sujeito, exaustos. São dois núcleos: um verbo e um nome.",
+    "Há apenas a ação de guardar e o seu objeto. O predicado é verbal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Em cada frase, conte os núcleos do predicado e veja se são verbos, nomes ou os dois.",
+   "macete": "Ação mais estado: verbo-nominal. Só ação: verbal. Só estado: nominal."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Em \"A chefia considerou o relatório confuso\", o termo \"confuso\" é:",
+   "alternativas": [
+    "predicativo do sujeito.",
+    "predicativo do objeto.",
+    "adjunto adnominal.",
+    "adjunto adverbial.",
+    "objeto direto."
+   ],
+   "correta": "B",
+   "base": "Predicativo do objeto",
+   "trecho": "atribui uma característica ao objeto",
+   "explicacao": "A chefia fez um juízo sobre o relatório. O teste do pronome resolve: considerou-o confuso. Como a palavra sobra depois da troca, ela é predicativo, e não adjunto adnominal.",
+   "comentarios": [
+    "A qualidade não é da chefia, que é o sujeito. Quem recebe a qualidade é o relatório.",
+    "Confuso é o estado que a chefia atribuiu ao relatório, e o relatório é o objeto direto.",
+    "Troque por pronome: a chefia considerou-o confuso. Confuso fica fora do pronome, então não é adjunto.",
+    "Confuso não indica tempo, lugar nem modo da ação. É uma qualidade dada ao relatório.",
+    "O objeto direto é o relatório. Confuso é o que se diz desse objeto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Troque \"o relatório\" por um pronome e veja o que acontece com a palavra destacada.",
+   "macete": "Trocou o objeto por pronome e a qualidade sobrou? É predicativo do objeto."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em \"A candidata estava confiante no resultado\", o termo \"no resultado\" é:",
+   "alternativas": [
+    "objeto indireto.",
+    "adjunto adverbial.",
+    "adjunto adnominal.",
+    "predicativo do sujeito.",
+    "complemento nominal."
+   ],
+   "correta": "E",
+   "base": "Complemento nominal de adjetivo",
+   "explicacao": "Confiante em quê? No resultado. A palavra que pede o termo é um adjetivo, e não o verbo estar. Se a frase fosse \"A candidata confiava no resultado\", o termo seria objeto indireto.",
+   "comentarios": [
+    "O objeto indireto completa verbo. Aqui quem pede o complemento é o adjetivo confiante.",
+    "O termo não indica lugar, apesar do no. Ele diz em que a candidata confia.",
+    "O adjunto adnominal acompanha substantivo. Confiante é adjetivo.",
+    "O predicativo é confiante, o estado da candidata. O termo no resultado completa esse adjetivo.",
+    "O termo completa o sentido do adjetivo confiante. Quem completa adjetivo é complemento nominal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Descubra qual palavra pede esse termo e a que classe ela pertence.",
+   "macete": "Completa verbo: objeto. Completa adjetivo ou advérbio: complemento nominal."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Em \"O protesto dos motoristas parou a avenida\", o termo \"dos motoristas\" é:",
+   "alternativas": [
+    "adjunto adnominal.",
+    "complemento nominal.",
+    "objeto indireto.",
+    "agente da passiva.",
+    "adjunto adverbial."
+   ],
+   "correta": "A",
+   "base": "Adjunto adnominal: termo agente",
+   "trecho": "o adjunto adnominal tem função de agente (quem executa a ação)",
+   "explicacao": "O nome protesto indica ação, e os motoristas são quem a pratica. Com termo agente, temos adjunto adnominal. Com termo paciente, teríamos complemento nominal, como em \"a remoção dos carros\".",
+   "comentarios": [
+    "Os motoristas praticam o protesto. Termo agente ligado a um substantivo é adjunto adnominal.",
+    "Seria complemento nominal se os motoristas sofressem a ação. Aqui, são eles que protestam.",
+    "O termo está ligado ao substantivo protesto, e não ao verbo parar.",
+    "A frase está na voz ativa. O agente da passiva só existe quando o verbo está na passiva.",
+    "O termo não traz circunstância de tempo, lugar ou modo. Ele acompanha um substantivo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pergunte se os motoristas praticam ou sofrem o protesto.",
+   "macete": "Agente: adjunto adnominal. Paciente: complemento nominal."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase em que \"Marcos\" é aposto.",
+   "alternativas": [
+    "Marcos, feche o portão.",
+    "Marcos fechou o portão.",
+    "Só um porteiro veio hoje: Marcos.",
+    "O chefe elogiou Marcos.",
+    "O portão foi fechado por Marcos."
+   ],
+   "correta": "C",
+   "base": "Aposto",
+   "trecho": "explica ou especifica outro termo da oração",
+   "explicacao": "O aposto explica ou identifica um termo que já apareceu. O porteiro que veio é Marcos. O mesmo nome muda de função conforme a frase, e é isso que a questão cobra.",
+   "comentarios": [
+    "Marcos é a pessoa chamada, separada por vírgula. É vocativo.",
+    "Marcos pratica a ação de fechar, e o verbo concorda com ele. É sujeito.",
+    "Marcos explica quem é o porteiro citado antes. O termo que identifica outro termo é aposto.",
+    "Marcos completa o verbo elogiar sem preposição. É objeto direto.",
+    "A frase está na voz passiva, e Marcos é quem age. É agente da passiva."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja em qual frase o nome repete, em outras palavras, um termo já citado.",
+   "macete": "Vocativo chama. Aposto explica. Sujeito manda no verbo."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em \"O supervisor nos elogiou e nos deu folga\", a palavra \"nos\" é, nessa ordem:",
+   "alternativas": [
+    "objeto indireto e objeto direto.",
+    "objeto direto nos dois casos.",
+    "objeto indireto nos dois casos.",
+    "sujeito e objeto direto.",
+    "objeto direto e objeto indireto."
+   ],
+   "correta": "E",
+   "base": "Pronome oblíquo como objeto",
+   "explicacao": "O pronome nos serve para os dois objetos, e quem decide é o verbo. Troque por \"os agentes\": elogiou os agentes, sem preposição; deu folga aos agentes, com preposição.",
+   "comentarios": [
+    "A ordem está trocada. Quem elogia, elogia alguém. Quem dá folga, dá folga a alguém.",
+    "No segundo verbo, o objeto direto já é folga. O pronome diz a quem a folga foi dada.",
+    "Elogiar não pede preposição. Diz-se \"elogiou os agentes\", e o primeiro pronome é objeto direto.",
+    "O sujeito dos dois verbos é o supervisor. O pronome nos completa os verbos.",
+    "Elogiar alguém não pede preposição. Já dar algo pede a alguém, e nós somos esse alguém."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Troque o pronome por \"os agentes\" e veja se cada verbo pede preposição.",
+   "macete": "Me, te, nos e vos valem para os dois objetos. Quem decide é o verbo."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Assinale a frase em que a expressão com \"de\" é adjunto adverbial de causa.",
+   "alternativas": [
+    "O fiscal voltou de ônibus.",
+    "O idoso tremia de frio.",
+    "A turma saiu de madrugada.",
+    "O aluno gosta de música.",
+    "O cano de ferro quebrou."
+   ],
+   "correta": "B",
+   "base": "Adjunto adverbial de causa",
+   "explicacao": "A preposição de tem muitos valores, e só o sentido resolve. Tremer de frio é tremer por causa do frio. Nas outras frases, a expressão indica meio, tempo, matéria ou completa o verbo.",
+   "comentarios": [
+    "A expressão mostra o meio usado para voltar. É adjunto adverbial de meio.",
+    "O frio é o motivo de tremer. A expressão indica causa: tremia por causa do frio.",
+    "A expressão diz quando a turma saiu. É adjunto adverbial de tempo.",
+    "Gostar pede a preposição de. A expressão completa o verbo e é objeto indireto.",
+    "A expressão diz de que é feito o cano. Ligada ao substantivo, é adjunto adnominal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Tente trocar \"de\" por \"por causa de\" em cada frase.",
+   "macete": "Coube \"por causa de\"? O adjunto adverbial é de causa."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Compare: I. \"Há três escolas nesta rua.\" II. \"Existem três escolas nesta rua.\" O termo \"três escolas\" é, em I e em II, nessa ordem:",
+   "alternativas": [
+    "sujeito e objeto direto.",
+    "sujeito nos dois casos.",
+    "objeto direto nos dois casos.",
+    "objeto direto e sujeito.",
+    "predicativo e sujeito."
+   ],
+   "correta": "D",
+   "base": "Haver e existir: função do termo",
+   "explicacao": "As frases dizem o mesmo, mas a análise muda. Existem está no plural porque concorda com o sujeito, três escolas. Há fica no singular porque não tem sujeito, e o termo é objeto direto.",
+   "comentarios": [
+    "A ordem está trocada. O verbo que tem sujeito é existir, e ele até vai para o plural.",
+    "Haver, nesse sentido, é impessoal e fica no singular. Em I, não há sujeito.",
+    "Existir concorda com três escolas e está no plural. Em II, o termo é sujeito.",
+    "Haver, no sentido de existir, não tem sujeito, e o termo é objeto direto. Existir tem sujeito.",
+    "Haver não é verbo de ligação nessa frase. O termo o completa como objeto direto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Compare a forma dos dois verbos: qual deles concorda com \"três escolas\"?",
+   "macete": "Haver (existir): sem sujeito. Existir: com sujeito, e concorda com ele."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Em \"Alugam-se salas no centro\", o termo \"salas\" é:",
+   "alternativas": [
+    "sujeito.",
+    "objeto direto.",
+    "objeto indireto.",
+    "agente da passiva.",
+    "predicativo do sujeito."
+   ],
+   "correta": "A",
+   "base": "Sujeito paciente com \"se\"",
+   "explicacao": "O se torna a frase passiva: salas são alugadas. O termo que sofre a ação é o sujeito, e por isso o verbo está no plural. A banca oferece objeto direto porque o termo vem depois do verbo.",
+   "comentarios": [
+    "A frase equivale a \"salas são alugadas\". Salas é o sujeito e leva o verbo para o plural.",
+    "Seria objeto direto na voz ativa: alugam salas. Com o se apassivador, passa a sujeito.",
+    "Não há preposição ligada ao verbo. Alugar pede complemento sem preposição.",
+    "As salas não alugam ninguém. Elas sofrem a ação, e quem aluga não aparece na frase.",
+    "Alugar não é verbo de ligação, e salas não é qualidade nem estado de outro termo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Reescreva a frase com o verbo ser e observe com quem o verbo concorda.",
+   "macete": "Deu para dizer \"são alugadas\"? Então o termo é sujeito."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Analise as afirmativas.\nI. Em \"O carro parou na esquina\", o verbo parar é intransitivo.\nII. Em \"O agente parou o carro\", o verbo parar é transitivo direto.\nIII. Em \"O agente continua atento\", o verbo continuar é transitivo direto.\nEstá correto o que se afirma em:",
+   "alternativas": [
+    "I, apenas.",
+    "II, apenas.",
+    "I e III, apenas.",
+    "I e II, apenas.",
+    "I, II e III."
+   ],
+   "correta": "D",
+   "base": "O tipo do verbo muda com a frase",
+   "trecho": "O mesmo verbo pode ser empregado com predicações verbais diferentes.",
+   "explicacao": "O verbo não tem tipo fixo. Parar aparece sem complemento em I e com objeto direto em II. Continuar indica estado que permanece, por isso é de ligação.",
+   "comentarios": [
+    "A afirmativa II também é verdadeira: o carro completa o verbo sem preposição.",
+    "A afirmativa I também é verdadeira: na esquina só indica lugar, e o verbo tem sentido completo.",
+    "A III é falsa. Continuar liga o sujeito ao estado atento, e não a um objeto.",
+    "Parar não pede complemento em I e pede objeto direto em II. Em III, continuar é verbo de ligação.",
+    "A III é falsa: continuar, nessa frase, é verbo de ligação, e atento é predicativo do sujeito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Analise o verbo dentro de cada frase: há complemento, circunstância ou estado?",
+   "macete": "Não decore o tipo do verbo. Olhe o que vem com ele na frase."
+  }
+ ]
+}

@@ -1,0 +1,504 @@
+{
+ "chave": "quiz-di-infracao-penal-e-concurso-de-pessoas",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Infração penal e concurso de pessoas (CP, arts. 13 a 31)",
+ "assunto": "Infracao penal: elementos, especies e sujeitos",
+ "tambem": [
+  "Concurso de pessoas"
+ ],
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Código Penal, arts. 13 a 31, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Infração penal",
+   "pontos": [
+    {
+     "texto": "Crime tem reclusão ou detenção. Contravenção tem prisão simples ou multa, isoladas ou juntas.",
+     "base": "Lei de Introdução ao CP, art. 1º"
+    },
+    {
+     "texto": "Material exige o resultado. Formal descreve o resultado e o dispensa. Mera conduta nem descreve resultado.",
+     "base": "Doutrina, biblioteca digital do STJ"
+    },
+    {
+     "texto": "No crime permanente, a consumação dura no tempo. A lei mais grave se aplica se entrar em vigor antes de a permanência acabar.",
+     "base": "STF, Súmula 711"
+    },
+    {
+     "texto": "O Estado é sujeito passivo de todo crime. O titular do bem atingido muda conforme o caso.",
+     "base": "Doutrina, conceito de sujeito passivo"
+    }
+   ]
+  },
+  {
+   "titulo": "Quem concorre para o crime",
+   "pontos": [
+    {
+     "texto": "Coautor pratica a conduta descrita na lei. Partícipe induz, instiga ou auxilia sem praticá-la.",
+     "base": "TJDFT, Doutrina na Prática"
+    },
+    {
+     "texto": "O concurso pede vínculo de vontades. Sem ele, há autoria colateral, e cada um responde pelo que causou.",
+     "base": "TJDFT, Doutrina na Prática"
+    }
+   ]
+  },
+  {
+   "titulo": "As regras do Código",
+   "pontos": [
+    {
+     "texto": "Participação de menor importância: a pena pode cair de um sexto a um terço.",
+     "base": "CP, art. 29, § 1º"
+    },
+    {
+     "texto": "Quem quis crime menos grave recebe a pena dele, com aumento até metade se o pior era previsível.",
+     "base": "CP, art. 29, § 2º"
+    },
+    {
+     "texto": "Condição pessoal só passa para o outro se for elementar do crime.",
+     "base": "CP, art. 30"
+    },
+    {
+     "texto": "Ajuste e auxílio, em regra, só são punidos se o crime chega pelo menos à tentativa.",
+     "base": "CP, art. 31"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Uma lei prevê detenção ou multa. É crime ou contravenção?",
+   "verso": "Crime. Basta a previsão de reclusão ou detenção, mesmo com a multa como alternativa.",
+   "base": "Lei de Introdução ao CP, art. 1º"
+  },
+  {
+   "id": "c02",
+   "frente": "O que é crime próprio?",
+   "verso": "É o que exige uma condição especial do autor, como ser funcionário público no peculato. Admite coautoria.",
+   "base": "TJDFT, Doutrina na Prática"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual a diferença entre induzir e instigar?",
+   "verso": "Induzir faz nascer a ideia do crime. Instigar reforça uma ideia que já existe.",
+   "base": "TJDFT, Doutrina na Prática"
+  },
+  {
+   "id": "c04",
+   "frente": "O que é autoria mediata?",
+   "verso": "É usar, para executar o crime, uma pessoa sem culpabilidade ou enganada. Responde quem está por trás.",
+   "base": "TJDFT, Doutrina na Prática"
+  },
+  {
+   "id": "c05",
+   "frente": "O concurso de pessoas exige combinação prévia?",
+   "verso": "Não. Exige que as pessoas queiram contribuir para o mesmo crime.",
+   "base": "TJDFT, Doutrina na Prática"
+  },
+  {
+   "id": "c06",
+   "frente": "Em que medida responde quem concorre para o crime?",
+   "verso": "Incide nas penas do crime, na medida de sua culpabilidade.",
+   "base": "CP, art. 29"
+  },
+  {
+   "id": "c07",
+   "frente": "O que acontece na autoria incerta?",
+   "verso": "Não se sabe qual dos agentes, sem vínculo entre si, causou o resultado. Os dois respondem por tentativa.",
+   "base": "TJDFT, Doutrina na Prática"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Uma lei nova criou uma infração penal e previu para ela, de forma isolada, apenas a pena de multa. Pela Lei de Introdução ao Código Penal, essa infração é:",
+   "alternativas": [
+    "crime, pois toda infração penal prevista em lei é crime.",
+    "crime de menor potencial, por não admitir pena de prisão.",
+    "infração administrativa, pois não há pena de privação de liberdade.",
+    "contravenção, pois a lei prevê isoladamente a pena de multa.",
+    "contravenção, pois a lei prevê detenção em regime aberto."
+   ],
+   "correta": "D",
+   "base": "Lei de Introdução ao CP, art. 1º",
+   "trecho": "a infração penal a que a lei comina, isoladamente, pena de prisão simples ou de multa",
+   "explicacao": "A diferença entre crime e contravenção está na pena. Crime tem reclusão ou detenção. Contravenção tem prisão simples ou multa. Por essa lei, a multa prevista sozinha indica contravenção.",
+   "comentarios": [
+    "Infração penal é gênero. Dentro dele estão o crime e a contravenção, separados pela pena prevista.",
+    "Para ser crime, a lei precisa prever reclusão ou detenção. A multa prevista de forma isolada indica outra espécie.",
+    "O enunciado diz que a infração é penal. A multa também é pena, e a falta de prisão não a torna administrativa.",
+    "Prisão simples ou multa, sozinhas ou juntas, marcam a contravenção. Para essa lei, crime é a infração com reclusão ou detenção.",
+    "A espécie está certa, mas o motivo não. Detenção é pena de crime, e o caso prevê somente multa."
+   ],
+   "pegadinhas": [
+    "palavra",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "No Brasil, o que separa as duas espécies de infração penal é o tipo de pena prevista.",
+   "macete": "Reclusão ou detenção: crime. Prisão simples ou só multa: contravenção.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Adulto, Gildo praticou um furto na companhia de um adolescente. Na defesa, alegou que não corrompeu ninguém, pois o jovem já tinha cometido atos infracionais. Segundo a Súmula 500 do STJ, a corrupção de menores do art. 244-B do ECA é crime:",
+   "alternativas": [
+    "formal, e não depende da prova da efetiva corrupção do menor.",
+    "material, e só se consuma com a prova da efetiva corrupção do menor.",
+    "material, e se afasta quando o menor já tem ato infracional anterior.",
+    "formal, mas exige laudo que comprove a corrupção moral do menor.",
+    "culposo, pois o adulto não tinha intenção de corromper o menor."
+   ],
+   "correta": "A",
+   "base": "STJ, Súmula 500; ECA, art. 244-B",
+   "trecho": "A configuração do crime do art. 244-B do ECA independe da prova da efetiva corrupção do menor",
+   "explicacao": "Crime formal é o que se consuma com a conduta, mesmo que o resultado descrito não aconteça. O STJ aplicou essa ideia à corrupção de menores. Por isso, o argumento de que o jovem já era envolvido não ajuda a defesa.",
+   "comentarios": [
+    "No crime formal, a consumação não espera o resultado. Basta praticar a infração com o menor ou induzi-lo a praticá-la.",
+    "A súmula diz o oposto. Se fosse material, seria preciso provar que o jovem foi mesmo corrompido.",
+    "O passado do adolescente não afasta o crime, porque a prova da efetiva corrupção é dispensada.",
+    "Exigir laudo sobre a corrupção seria exigir a prova do resultado, que a súmula dispensa.",
+    "A discussão da súmula é sobre o momento da consumação. O crime continua doloso."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense se a lei precisa esperar o resultado para considerar o crime completo.",
+   "macete": "Formal: a conduta já consuma. Material: precisa do resultado.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Conforme a doutrina, os crimes podem ser materiais, formais ou de mera conduta, de acordo com a relação entre a conduta e o resultado. A violação de domicílio, em que basta entrar sem consentimento na casa alheia, costuma ser citada como crime:",
+   "alternativas": [
+    "material, pois exige dano efetivo à casa ou ao morador.",
+    "formal, pois a lei descreve um resultado que não precisa ocorrer.",
+    "de mera conduta, pois a lei descreve só o comportamento, sem resultado.",
+    "material, pois a simples entrada altera o mundo exterior.",
+    "formal, pois se consuma quando o morador percebe a invasão."
+   ],
+   "correta": "C",
+   "base": "Doutrina, biblioteca digital do STJ; CP, art. 150",
+   "trecho": "Trata-se de tipo isento de resultado naturalístico",
+   "explicacao": "A pergunta é sempre a mesma: a lei fala em resultado? Se fala e exige, o crime é material. Se fala e dispensa, é formal. Se nem fala, é de mera conduta. O homicídio é material, e a violação de domicílio é de mera conduta.",
+   "comentarios": [
+    "O crime material precisa de um resultado concreto, como a morte no homicídio. A violação de domicílio não descreve nenhum.",
+    "No crime formal, a lei menciona um resultado e dispensa a sua ocorrência. Aqui a lei nem descreve resultado.",
+    "O tipo pune o simples entrar ou permanecer. Não há resultado concreto a esperar, por isso a conduta esgota o crime.",
+    "A entrada é a própria conduta, e não um resultado separado dela. Falta o resultado que marca o crime material.",
+    "A consumação não depende da percepção do morador. Basta entrar ou permanecer contra a vontade de quem de direito."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Leia o que a lei descreve e procure se há algum resultado além do comportamento.",
+   "macete": "Exige resultado: material. Dispensa: formal. Nem descreve: mera conduta.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Um grupo manteve uma pessoa em cárcere por dois meses. No segundo mês, com a vítima ainda presa, entrou em vigor uma lei que aumentou a pena desse crime. Pela Súmula 711 do STF, a lei mais grave:",
+   "alternativas": [
+    "não se aplica, pois a lei penal nunca pode prejudicar o réu.",
+    "aplica-se, pois entrou em vigor antes de cessar a permanência.",
+    "não se aplica, pois vale a lei do dia em que a vítima foi presa.",
+    "aplica-se só ao segundo mês, com uma pena para cada período.",
+    "aplica-se, desde que a vítima faça um pedido expresso ao juiz."
+   ],
+   "correta": "B",
+   "base": "STF, Súmula 711",
+   "trecho": "A lei penal mais grave aplica-se ao crime continuado ou ao crime permanente",
+   "explicacao": "Crime permanente é aquele cuja consumação se estende no tempo pela vontade do agente, como o cárcere privado. Se a lei muda no meio e o agente continua, vale a lei nova, mesmo mais dura.",
+   "comentarios": [
+    "A lei nova não está voltando ao passado. O crime ainda estava sendo cometido quando ela entrou em vigor.",
+    "O crime permanente se prolonga no tempo. Quem continuou o cárcere já sob a lei nova responde por ela.",
+    "Isso serviria para crime que se consuma em um só instante. No permanente, a consumação dura enquanto a vítima está presa.",
+    "O crime permanente é um só. Não se divide a pena por período, e a lei mais grave vale para o crime todo.",
+    "A lei aplicável não depende de pedido da vítima. O que decide é a data em que terminou a permanência."
+   ],
+   "pegadinhas": [
+    "palavra",
+    null,
+    "conceito",
+    "conceito",
+    "lista"
+   ],
+   "dica": "Pergunte se o crime já tinha acabado no dia em que a lei nova começou a valer.",
+   "macete": "Crime permanente segue a lei em vigor quando ele termina.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "A bicicleta de Zenaide foi furtada. A doutrina ensina que, em todo crime, há um sujeito passivo constante, também chamado de formal, e um sujeito passivo eventual, também chamado de material. No caso, eles são, nessa ordem:",
+   "alternativas": [
+    "Zenaide e o Estado.",
+    "o Ministério Público e Zenaide.",
+    "o autor do furto e Zenaide.",
+    "a sociedade e o Ministério Público.",
+    "o Estado e Zenaide."
+   ],
+   "correta": "E",
+   "base": "Doutrina, conceito de sujeito passivo",
+   "trecho": "é o titular do interesse penalmente protegido",
+   "explicacao": "Constante é quem está sempre lá: o Estado, que criou a norma violada. Eventual é quem varia de um crime para outro: o titular do bem atingido. A banca inverte a ordem ou troca vítima por quem acusa.",
+   "comentarios": [
+    "A ordem foi invertida. Zenaide é a vítima deste crime em particular, e não a que aparece em todos eles.",
+    "O Ministério Público é quem acusa na ação pública. Ele não é a vítima formal do crime.",
+    "O autor do furto é o sujeito ativo, isto é, quem pratica a conduta. Não é sujeito passivo.",
+    "Nenhum dos dois ocupa o lugar indicado. A dona da bicicleta é a titular do bem atingido e tem de aparecer na resposta.",
+    "O Estado é atingido por todo crime, porque a norma penal é dele. Zenaide é a titular do bem violado neste furto."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    "conceito",
+    "orgao",
+    null
+   ],
+   "dica": "Constante é o que se repete em todos os crimes. Eventual muda de caso para caso.",
+   "macete": "Constante: o Estado. Eventual: o dono do bem atingido.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "O falso testemunho é citado como crime de mão própria, porque exige atuação pessoal da testemunha. Quanto ao concurso de pessoas, o entendimento apresentado pelo TJDFT é que o crime de mão própria:",
+   "alternativas": [
+    "não admite, em regra, coautoria, mas admite participação.",
+    "não admite, em regra, coautoria nem participação.",
+    "admite coautoria e participação, como qualquer crime comum.",
+    "admite coautoria, mas não admite participação.",
+    "admite as duas, desde que todos sejam funcionários públicos."
+   ],
+   "correta": "A",
+   "base": "TJDFT, Doutrina na Prática, crimes de mão própria",
+   "trecho": "não há incompatibilidade com o instituto da participação",
+   "explicacao": "No crime próprio, a lei pede uma qualidade do autor, e cabe coautoria. No de mão própria, pede atuação pessoal, que ninguém faz por outro. Por isso, em regra, só sobra a participação para as demais pessoas.",
+   "comentarios": [
+    "Só a pessoa indicada na lei pode praticar o ato. Outra pessoa, porém, pode induzir, instigar ou auxiliar, como partícipe.",
+    "A participação é admitida. Quem convence a testemunha a mentir pode responder como partícipe.",
+    "A coautoria esbarra na natureza do crime: ninguém pode depor no lugar da testemunha.",
+    "As posições estão invertidas. A dificuldade está na coautoria, e não na participação.",
+    "Ser funcionário público é qualidade exigida em certos crimes próprios. Não é o traço do crime de mão própria."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense se duas pessoas conseguem dividir o ato de depor em juízo.",
+   "macete": "Próprio: cabe coautor. Mão própria: em regra, só partícipe.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Sabendo do plano de furto, Adalgisa emprestou uma escada ao amigo, que foi sozinho ao local, entrou na casa e levou os objetos. Ela não esteve na casa nem recebeu parte do produto. Quanto ao furto, Adalgisa é:",
+   "alternativas": [
+    "coautora, pois realizou parte da conduta descrita na lei.",
+    "autora mediata, pois usou o amigo como instrumento do crime.",
+    "partícipe, por auxílio material prestado a quem executou o crime.",
+    "partícipe, por instigação, pois reforçou a vontade do amigo.",
+    "estranha ao crime, pois não ficou com nenhuma parte dos objetos."
+   ],
+   "correta": "C",
+   "base": "CP, art. 29; TJDFT, Doutrina na Prática, modalidades",
+   "trecho": "colaborar de alguma forma com a execução do crime",
+   "explicacao": "A participação pode ser moral, por induzimento ou instigação, ou material, por auxílio. O partícipe conhece o plano e ajuda, mas não realiza a conduta principal. Quem empresta a ferramenta entra no auxílio.",
+   "comentarios": [
+    "Ela não subtraiu nada. Coautor é quem pratica, junto com outro, a conduta descrita na norma.",
+    "Na autoria mediata, o executor é pessoa sem culpabilidade ou enganada. O amigo sabia de tudo e agiu por decisão própria.",
+    "Ela colaborou de forma consciente, sem praticar a subtração. Emprestar o meio usado no crime é participação material.",
+    "Instigar é reforçar com palavras uma ideia já existente. O que ela fez foi fornecer um objeto para a execução.",
+    "Receber parte do produto não é requisito. Basta concorrer de qualquer modo para o crime."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "lista"
+   ],
+   "dica": "Veja se ela realizou a subtração, reforçou a ideia ou forneceu um meio.",
+   "macete": "Induzir cria a ideia, instigar reforça, auxiliar ajuda na prática.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Em um furto praticado por três pessoas, o juiz reconheceu que a participação de Edite foi de menor importância. Segundo o art. 29, § 1º, do Código Penal, a pena dela:",
+   "alternativas": [
+    "deve ser substituída por multa, diante da pouca colaboração.",
+    "pode ser diminuída de um a dois terços.",
+    "pode ser aumentada até metade, se previsível o crime.",
+    "pode ser diminuída de um sexto a um terço.",
+    "deve ser igual à dos autores, pois todos concorreram para o crime."
+   ],
+   "correta": "D",
+   "base": "CP, art. 29, § 1º",
+   "trecho": "Se a participação for de menor importância, a pena pode ser diminuída de um sexto a um terço",
+   "explicacao": "Duas frações dominam a parte geral: de um a dois terços e de um sexto a um terço. A participação de menor importância usa a mais curta, a mesma do erro de proibição evitável.",
+   "comentarios": [
+    "A lei não manda trocar a pena por multa. O efeito previsto é a possível diminuição da pena.",
+    "Essa fração é da tentativa, do semi-imputável e do arrependimento posterior. Aqui a fração é menor.",
+    "O aumento até metade é da outra regra, a de quem quis participar de crime menos grave.",
+    "É a fração do art. 29, § 1º. Ela alcança o partícipe de colaboração pequena para o crime.",
+    "Todos incidem no mesmo crime, mas na medida da culpabilidade de cada um. A lei permite pena menor para ela."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    null,
+    "palavra"
+   ],
+   "dica": "Há duas frações famosas na parte geral. Associe a mais branda ou a mais forte ao caso.",
+   "macete": "Menor importância, menor desconto: um sexto a um terço.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Rogério combinou com um comparsa apenas o furto de uma casa que julgavam vazia. Sem combinar nada com ele, o comparsa encontrou o morador e o matou. Provou-se que esse resultado era previsível para Rogério. Pelo art. 29, § 2º, do Código Penal, Rogério responde:",
+   "alternativas": [
+    "pela pena do crime mais grave, na mesma medida que o comparsa.",
+    "pela pena do furto, aumentada até metade.",
+    "pela pena do furto, sem aumento algum.",
+    "pela pena do crime mais grave, diminuída de um a dois terços.",
+    "por crime nenhum, pois o comparsa se desviou do que foi combinado."
+   ],
+   "correta": "B",
+   "base": "CP, art. 29, § 2º",
+   "trecho": "ser-lhe-á aplicada a pena deste; essa pena será aumentada até metade, na hipótese de ter sido previsível o resultado mais grave",
+   "explicacao": "É a cooperação dolosamente distinta: cada um queria um crime diferente. Quem quis o menos grave fica com a pena dele. A previsibilidade do resultado mais grave só traz um aumento, até metade.",
+   "comentarios": [
+    "A lei protege quem quis participar só de crime menos grave. Ele recebe a pena do crime que quis, com aumento.",
+    "Aplica-se a pena do crime que ele quis. Como o resultado mais grave era previsível, ela é aumentada até metade.",
+    "Essa seria a solução se o resultado mais grave não fosse previsível. O caso diz que era.",
+    "A lei não parte do crime mais grave. Parte da pena do crime menos grave, que era o desejado.",
+    "O desvio do comparsa não apaga o furto que Rogério quis e ajudou a praticar."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Primeiro identifique o crime que ele quis. Depois veja o efeito de o resultado ser previsível.",
+   "macete": "Quis o menos grave: pena dele. Era previsível o pior: mais até metade.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Duas pessoas praticaram juntas o mesmo furto. Uma delas é reincidente, e a reincidência não faz parte da descrição do crime de furto. De acordo com o art. 30 do Código Penal, essa condição:",
+   "alternativas": [
+    "comunica-se ao comparsa, pois o crime foi praticado em conjunto.",
+    "comunica-se ao comparsa, desde que ele soubesse da reincidência.",
+    "não se comunica e também deixa de valer para o próprio reincidente.",
+    "comunica-se, pois toda circunstância alcança todos os participantes.",
+    "não se comunica, pois é condição pessoal que não é elementar do crime."
+   ],
+   "correta": "E",
+   "base": "CP, art. 30",
+   "trecho": "Não se comunicam as circunstâncias e as condições de caráter pessoal, salvo quando elementares do crime",
+   "explicacao": "Elementar é o dado sem o qual o crime não existe como descrito, como ser funcionário público no peculato. O que é só pessoal, como a reincidência, não passa de um para outro.",
+   "comentarios": [
+    "Agir em conjunto não transfere condição pessoal. A regra do art. 30 é a incomunicabilidade.",
+    "O conhecimento só importa quando a condição é elementar do crime. A reincidência não é elementar do furto.",
+    "A condição continua valendo para quem a tem. O que a lei impede é passá-la para o outro.",
+    "A lei afasta as circunstâncias e condições pessoais, salvo quando elementares do crime.",
+    "A reincidência é da pessoa e não integra o tipo do furto. Por isso, fica só com quem a tem."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "palavra",
+    null
+   ],
+   "dica": "Pergunte se, tirando essa condição, o crime de furto deixaria de existir.",
+   "macete": "Pessoal não passa para o outro, a não ser que seja elementar.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Mediante pagamento, Lindomar combinou com outro homem a agressão a um desafeto. O contratado se arrependeu antes de sair de casa e nunca iniciou a execução. Nenhuma lei pune esse ajuste como crime próprio. Conforme o art. 31 do Código Penal, o ajuste:",
+   "alternativas": [
+    "não é punível, pois o crime não chegou, pelo menos, a ser tentado.",
+    "é punível como tentativa de lesão corporal, pois houve pagamento.",
+    "é punível como participação de menor importância na lesão corporal.",
+    "não é punível, pois o Código Penal nunca pune o simples ajuste.",
+    "é punível só para quem pagou, pois dele partiu a ideia do crime."
+   ],
+   "correta": "A",
+   "base": "CP, art. 31",
+   "trecho": "salvo disposição expressa em contrário, não são puníveis, se o crime não chega, pelo menos, a ser tentado",
+   "explicacao": "O Código, em regra, não pune só a preparação. O marco é o início da execução. Atenção à ressalva: a lei pode prever, de modo expresso, punição para o simples ajuste.",
+   "comentarios": [
+    "Sem início de execução, não há tentativa. Nesse caso, ajuste, determinação, instigação e auxílio não são puníveis.",
+    "O pagamento é preparação. A tentativa só existe depois de iniciada a execução do crime.",
+    "Não há participação punível sem crime ao menos tentado. A regra da menor importância supõe um crime em curso.",
+    "A lei ressalva disposição expressa em contrário. Há casos em que o próprio ajuste é crime, como a associação criminosa.",
+    "O art. 31 não distingue quem teve a ideia. Sem tentativa, nenhum dos atos listados é punido."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "palavra",
+    "conceito"
+   ],
+   "dica": "Encontre na história o começo da execução. Ele existiu?",
+   "macete": "Sem tentativa, combinar, mandar, incentivar e ajudar não têm punição, salvo lei expressa.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Sem saber um do outro, Tibério e Mauro atiraram ao mesmo tempo contra a mesma vítima. A perícia provou que o tiro de Tibério causou a morte e que o de Mauro acertou a vítima ainda viva, sem contribuir para a morte. Nessa autoria colateral:",
+   "alternativas": [
+    "ambos respondem por homicídio consumado, em coautoria.",
+    "ambos respondem por tentativa de homicídio, por falta de prova da causa.",
+    "Tibério responde por homicídio consumado, e Mauro, por homicídio tentado.",
+    "Tibério responde por homicídio consumado, e Mauro, como partícipe dele.",
+    "Tibério responde por homicídio consumado, e Mauro não responde."
+   ],
+   "correta": "C",
+   "base": "CP, arts. 14, II, e 29; TJDFT, Doutrina na Prática, autoria colateral",
+   "trecho": "duas ou mais pessoas intervêm na execução de um crime, buscando igual resultado",
+   "explicacao": "O concurso de pessoas pede vínculo de vontades, mesmo sem combinação prévia. Quando cada um age por si, a autoria é colateral. Se a perícia não descobrisse quem matou, os dois responderiam por tentativa.",
+   "comentarios": [
+    "Falta o vínculo de vontades entre eles. Sem isso não há coautoria, e cada um responde pelo que fez.",
+    "Essa solução é da autoria incerta. Aqui a perícia mostrou qual tiro causou a morte.",
+    "Sem vínculo entre os dois, não há concurso de pessoas. Cada um responde pelo resultado da sua própria conduta.",
+    "O partícipe colabora de forma consciente com o autor. Mauro nem sabia da existência do outro atirador.",
+    "Mauro atirou com intenção de matar uma pessoa viva. A morte não veio do seu tiro, mas há tentativa."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Verifique se um sabia da ação do outro e se foi possível identificar o tiro fatal.",
+   "macete": "Sem vínculo entre eles, cada um responde pelo que causou.",
+   "conferido": true
+  }
+ ]
+}

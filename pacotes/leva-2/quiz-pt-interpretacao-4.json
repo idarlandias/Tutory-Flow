@@ -1,0 +1,558 @@
+{
+ "chave": "quiz-pt-interpretacao-4",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Interpretação de textos, rodada 4",
+ "assunto": "Compreensao e interpretacao de textos",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "UFRGS, Cadernos do IL: artigo sobre inferência na leitura. Os textos de apoio são originais",
+  "url": "https://seer.ufrgs.br/cadernosdoil/article/download/24908/15015",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Artigo de opinião",
+   "pontos": [
+    {
+     "texto": "O autor pode concordar em parte com quem o contraria. “Em parte, é verdade” não é negar nem aceitar tudo.",
+     "base": "Concessão do autor"
+    },
+    {
+     "texto": "A tese resiste às ressalvas. Se o texto diz “não proponho acabar”, a alternativa que fala em acabar está fora.",
+     "base": "Tese"
+    },
+    {
+     "texto": "Metáfora se traduz por partes: quem é quem na imagem? Juros são o custo que cresce; o futuro é quem paga.",
+     "base": "Sentido figurado"
+    }
+   ]
+  },
+  {
+   "titulo": "Fábula",
+   "pontos": [
+    {
+     "texto": "A moral explica o desfecho. Teste cada frase: ela mostra por que o personagem se deu mal?",
+     "base": "Moral"
+    },
+    {
+     "texto": "Não saber de um perigo e não desconfiar dele são coisas diferentes. A banca troca um verbo pelo outro.",
+     "base": "Informação explícita"
+    }
+   ]
+  },
+  {
+   "titulo": "Texto de divulgação",
+   "pontos": [
+    {
+     "texto": "O autor costuma citar uma crença comum para corrigi-la. A alternativa errada repete a crença.",
+     "base": "Informação explícita"
+    },
+    {
+     "texto": "Separe o que cada elemento faz. Misturar o papel da internet com o do satélite é o erro plantado.",
+     "base": "Aplicação"
+    },
+    {
+     "texto": "Questão com duas respostas em sequência se resolve por eliminação: ache uma parte falsa e corte.",
+     "base": "Referência e conector"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O autor escreve: “Em parte, é verdade”. Ele concorda ou discorda?",
+   "verso": "Concorda parcialmente. Dizer que ele nega tudo ou aceita tudo é errar por exagero.",
+   "base": "Concessão"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando “como” indica causa?",
+   "verso": "Quando abre a oração e pode ser trocado por “já que”: “Como chovia, parei”.",
+   "base": "Conector"
+  },
+  {
+   "id": "c03",
+   "frente": "O que “daí” pode indicar quando liga duas ideias?",
+   "verso": "Consequência. Equivale a “por isso” ou “disso resulta”.",
+   "base": "Conector"
+  },
+  {
+   "id": "c04",
+   "frente": "Como achar a moral de uma fábula que não a escreve?",
+   "verso": "Pergunte que erro levou ao desfecho. A moral é o conselho que o evitaria.",
+   "base": "Fábula"
+  },
+  {
+   "id": "c05",
+   "frente": "“Ninguém sabe para que serve” prova que não serve?",
+   "verso": "Não. Mostra só que ninguém sabe. Concluir mais do que isso é falha de raciocínio.",
+   "base": "Inferência"
+  },
+  {
+   "id": "c06",
+   "frente": "O enunciado pede a INCORRETA. Qual é o erro mais comum?",
+   "verso": "Marcar a primeira frase verdadeira que aparece. Escreva V ou F ao lado de cada uma.",
+   "base": "Comando"
+  },
+  {
+   "id": "c07",
+   "frente": "Onde procurar o sentido de uma frase final enigmática?",
+   "verso": "No título e no começo do texto. O final costuma retomar a imagem de abertura.",
+   "base": "Sentido figurado"
+  }
+ ],
+ "textos": {
+  "t1": "Ninguém corta fita de conserto\n\nToda cidade sabe festejar o que começa. Há placa, discurso, banda, fita de cetim e uma tesoura que, passada a cerimônia, ninguém sabe onde foi parar. Falta inventar a festa do que continua. Não conheço quem tenha sido convidado para a solenidade de limpeza de uma calha, embora seja a calha limpa que livra o posto de saúde da goteira, e o corredor, do balde.\n\nA manutenção tem um defeito grave para quem vive de aplauso: quando dá certo, não aparece. A ponte que não caiu não vira notícia. O poste que acendeu ontem, como acendera anteontem, não rende fotografia. O bom conserto é invisível, e o que não se vê dificilmente se agradece. Daí nasce uma conta injusta: quem deixa estragar e depois reforma é lembrado pela reforma, enquanto quem cuidou para não estragar é acusado de não ter feito nada.\n\nCostuma-se responder que faltam recursos. Em parte, é verdade, e seria desonesto esconder. Mas a conta do descuido também chega, e chega maior. A telha que não se trocou leva o forro, o forro leva a fiação, e o que era serviço de uma manhã vira obra de um semestre. Adiar o reparo não é economizar: é tomar emprestado do futuro, a juros que o futuro não escolheu.\n\nHá ainda quem veja na manutenção um trabalho menor, próprio de quem não teve talento para criar. Discordo. Criar pede um instante de coragem; conservar pede coragem todos os dias, e sem plateia. A merendeira que confere a validade de cada lata, o servidor que testa o extintor que talvez nunca use, o morador que varre a frente de casa sabendo que amanhã haverá folhas de novo: essa gente sustenta o mundo no intervalo entre duas inaugurações.\n\nNão proponho acabar com as festas. Obra nova é bem-vinda, e uma cidade sem projetos também adoece. Proponho uma pergunta simples, a ser feita antes de cada fita cortada: quem vai cuidar disto na segunda-feira? Se houver resposta, que toque a banda. Se não houver, talvez seja melhor guardar a tesoura e procurar a chave de fenda.",
+  "t2": "O bode e a cerca\n\nNum pasto de serra, havia uma cerca velha que não parecia separar coisa alguma. De um lado dela, capim; do outro, capim também, e mais alto. Os animais se acostumaram a pastar até ali e a dar meia-volta.\n\nUm dia, chegou ao rebanho um bode moço, de barba curta e opinião comprida. Olhou a cerca, rodeou o mourão e perguntou para que servia. A ovelha não sabia. O carneiro também não. A cabra mais velha disse que tampouco sabia, mas que a cerca dera trabalho a alguém, e que ninguém carrega tanta madeira morro acima por distração.\n\n“Se vocês não sabem para que serve, é porque não serve para nada”, concluiu o bode, e foi aplaudido. A cabra ainda sugeriu que esperassem o fim das chuvas, quando o capim baixasse, para ver melhor o terreno. Acharam graça. Em uma manhã, a chifradas, derrubaram tudo.\n\nO capim do outro lado era, de fato, mais doce. Por três dias, o bode foi o herói do pasto. No quarto, avançou um pouco além dos outros, sem tirar os olhos da comida, e o chão acabou. O mato alto escondia a beira de um barranco.\n\nNão morreu, porque um espinheiro o segurou na metade da queda. Dali, com o pelo rasgado e a voz fina, gritou que alguém devia ter avisado.\n\n“Avisaram”, respondeu a cabra, lá de cima. “Estava escrito em madeira.”\n\nNa semana seguinte, o rebanho levantou a cerca de novo. O bode carregou o mourão mais pesado e, dessa vez, não fez perguntas. A cabra, porém, pediu que ele as fizesse: “Perguntar nunca foi o erro. O erro foi responder depressa”.",
+  "t3": "Quatro relógios no céu\n\nAbra o mapa do celular, e um ponto azul dirá onde você está. Parece que o aparelho perguntou a um satélite e recebeu a resposta. Não foi assim. Diante dos satélites, o celular não pergunta nada: apenas escuta.\n\nOs satélites de navegação funcionam, antes de tudo, como relógios muito precisos em órbita. Cada um deles transmite, sem parar, dados que permitem saber duas coisas: a posição em que ele se encontra e a hora em que o sinal partiu. O receptor do telefone compara essa hora com a da chegada e calcula quanto tempo o sinal levou. Como ele viaja à velocidade da luz, cerca de 300 mil quilômetros por segundo, basta multiplicar para descobrir a distância até o satélite.\n\nUma distância só não resolve: ela diz apenas que você está em algum ponto de uma enorme esfera em volta do satélite. Com três distâncias, as possibilidades já se reduzem a um lugar na superfície. Por que, então, o aparelho precisa de um quarto sinal? Porque o relógio do telefone é comum, e não atômico como os que estão em órbita. Um erro de um milionésimo de segundo representaria cerca de 300 metros a mais ou a menos na distância calculada. A medida do quarto satélite serve para corrigir essa falha.\n\nEntende-se, assim, por que a localização piora entre prédios altos. Os sinais podem bater nas paredes antes de alcançar o aparelho. O caminho fica mais longo, o tempo aumenta, e a conta põe você na rua ao lado. Dentro de um túnel é pior: o sinal nem chega.\n\nEntende-se também por que o ponto azul continua funcionando em uma estrada sem internet. A conexão é usada para baixar o mapa, e não para receber o sinal dos satélites. Quem salva o mapa antes da viagem perde os avisos de trânsito, que dependem da rede, mas não perde a localização. O céu continua dando a hora."
+ },
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O artigo “Ninguém corta fita de conserto” compara a atenção dada às inaugurações com a que recebe o trabalho de conservar. O ponto de vista defendido pelo autor é que:",
+   "texto": "t1",
+   "alternativas": [
+    "as festas de inauguração deveriam acabar, porque consomem o dinheiro dos reparos.",
+    "o cuidado contínuo com o que já existe merece mais valor do que costuma receber.",
+    "a falta de recursos explica por completo o mau estado dos prédios públicos.",
+    "as cidades deveriam parar de criar projetos até consertar o que está quebrado."
+   ],
+   "correta": "B",
+   "base": "Tese",
+   "trecho": "essa gente sustenta o mundo no intervalo entre duas inaugurações",
+   "explicacao": "A tese percorre todos os parágrafos: conservar é importante, custa menos e não é reconhecido. As erradas levam o autor a extremos que ele mesmo recusa no texto.",
+   "comentarios": [
+    "O último parágrafo diz “Não proponho acabar com as festas”. O autor também não afirma que elas consomem a verba dos reparos.",
+    "Resume o texto: a manutenção é invisível e injustiçada, mas é ela que “sustenta o mundo” entre duas inaugurações.",
+    "O autor aceita essa razão só “em parte” e logo mostra que o descuido sai mais caro.",
+    "O texto afirma que obra nova é bem-vinda e que “uma cidade sem projetos também adoece”."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O autor recusa algumas leituras extremas com todas as letras. Localize-as antes de responder.",
+   "macete": "Tese é o que sobra quando você tira os exemplos e as ressalvas."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Um professor pediu à turma que resumisse as opiniões do autor do artigo sobre a manutenção. Entre os resumos a seguir, assinale o que está INCORRETO de acordo com o texto.",
+   "texto": "t1",
+   "alternativas": [
+    "Quem reforma o que deixou estragar costuma ser mais lembrado do que quem evitou o estrago.",
+    "O adiamento de um pequeno reparo pode transformá-lo em uma obra maior e mais demorada.",
+    "O trabalho de conservar exige uma coragem repetida todos os dias, longe do público.",
+    "A alegação de que faltam recursos é falsa e serve apenas para esconder o descuido."
+   ],
+   "correta": "D",
+   "base": "Informação explícita",
+   "trecho": "Em parte, é verdade, e seria desonesto esconder.",
+   "explicacao": "O autor concorda parcialmente com quem fala em falta de recursos: “Em parte, é verdade”. O resumo infiel transforma a concordância parcial em negação total. Os outros três repetem ideias do texto.",
+   "comentarios": [
+    "O resumo é fiel ao segundo parágrafo, que chama isso de “conta injusta”. Por isso não é o que o enunciado pede.",
+    "Está de acordo com o texto: o serviço de uma manhã “vira obra de um semestre”.",
+    "Reproduz a ideia de que conservar “pede coragem todos os dias, e sem plateia”. O resumo é fiel.",
+    "É este que contraria o texto: o autor diz que a alegação é verdadeira “em parte” e que “seria desonesto esconder”."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O comando pede o resumo que o texto desmente. Confira o que o autor admite no terceiro parágrafo.",
+   "macete": "“Em parte é verdade” não vira “é falso” nem “é tudo verdade”."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No terceiro parágrafo, o autor recorre a uma imagem do mundo das dívidas: “Adiar o reparo não é economizar: é tomar emprestado do futuro, a juros que o futuro não escolheu”. Com essa imagem, ele afirma que o adiamento:",
+   "texto": "t1",
+   "alternativas": [
+    "deixa para quem vem depois um gasto maior, sem que essa pessoa tenha decidido.",
+    "obriga a administração a pedir empréstimos a bancos para concluir as obras.",
+    "permite guardar dinheiro hoje para investir em projetos mais importantes.",
+    "costuma ser a melhor saída quando a cidade já está muito endividada."
+   ],
+   "correta": "A",
+   "base": "Sentido figurado",
+   "trecho": "Adiar o reparo não é economizar: é tomar emprestado do futuro, a juros que o futuro não escolheu.",
+   "explicacao": "A metáfora se explica pelos exemplos vizinhos: a telha leva o forro, e o forro leva a fiação. O custo cresce como juros e recai sobre quem não decidiu adiar. As erradas tomam a dívida em sentido literal.",
+   "comentarios": [
+    "Os juros são o custo que cresce; “não escolheu” mostra que quem paga não é quem tomou a decisão.",
+    "É a leitura ao pé da letra. O futuro não é um banco; o empréstimo é uma imagem do custo adiado.",
+    "A frase nega isso logo no começo: “Adiar o reparo não é economizar”.",
+    "O texto não recomenda adiar em nenhuma situação, nem fala em cidade endividada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Traduza a imagem por partes: quem empresta, o que são os juros e quem vai pagar a conta."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No fim do artigo, o autor sugere que se faça, antes de cada inauguração, a pergunta: “quem vai cuidar disto na segunda-feira?”. Nesse contexto, “segunda-feira” representa:",
+   "texto": "t1",
+   "alternativas": [
+    "a data em que as obras públicas costumam ser entregues à população.",
+    "o prazo legal para que a administração apresente um plano de conservação.",
+    "os dias comuns, que vêm depois da festa e exigem cuidado constante.",
+    "o dia da semana em que há menos servidores disponíveis para o trabalho."
+   ],
+   "correta": "C",
+   "base": "Sentido no contexto",
+   "trecho": "Proponho uma pergunta simples, a ser feita antes de cada fita cortada: quem vai cuidar disto na segunda-feira?",
+   "explicacao": "A expressão contrasta com a festa da inauguração: passada a banda, chega a rotina. Um dia da semana está no lugar de todos os dias comuns. As erradas procuram uma data real onde há uma imagem.",
+   "comentarios": [
+    "A entrega é a festa da fita. A segunda-feira do texto vem depois dela, quando a banda já foi embora.",
+    "O texto não cita lei nem prazo. A expressão é uma imagem, não uma regra.",
+    "A pergunta opõe o dia da cerimônia à rotina. Segunda-feira é o começo do trabalho, quando não há plateia.",
+    "Nada se diz sobre número de servidores. A informação seria inventada pelo leitor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O que muda entre o dia da banda e o dia seguinte? O texto inteiro trabalha com esse contraste."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Releia: “O bom conserto é invisível, e o que não se vê dificilmente se agradece. Daí nasce uma conta injusta”. Nesse trecho, a palavra “Daí” estabelece com o que foi dito antes uma relação de:",
+   "texto": "t1",
+   "alternativas": [
+    "lugar, pois indica o local em que o conserto foi realizado.",
+    "consequência, pois apresenta o que resulta de o conserto não ser notado.",
+    "oposição, pois apresenta uma ideia contrária à invisibilidade do conserto.",
+    "tempo, pois informa o momento em que a reforma foi concluída."
+   ],
+   "correta": "B",
+   "base": "Valor de conector",
+   "trecho": "O bom conserto é invisível, e o que não se vê dificilmente se agradece. Daí nasce uma conta injusta",
+   "explicacao": "Troque “Daí” por “Disso resulta”: a frase mantém o sentido. A primeira ideia é a causa, a segunda é o efeito. O valor de lugar ou de tempo existe em outras frases, mas não nesta.",
+   "comentarios": [
+    "É o sentido mais comum da palavra, e por isso a armadilha. O que nasce ali é uma injustiça, não algo situado em um local.",
+    "“Daí” equivale a “disso”: a conta injusta resulta de não se ver e não se agradecer o bom conserto.",
+    "A conta injusta confirma a ideia anterior, não a contraria. Para opor, o texto usaria “mas” ou “porém”.",
+    "Nenhuma reforma específica está sendo narrada. O trecho encadeia ideias, não fatos no relógio."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Substitua a palavra por outra expressão e veja qual relação entre as duas ideias se mantém.",
+   "macete": "“Daí” que liga ideias equivale a “por isso”; “daí” que liga lugares equivale a “desse lugar”."
+  },
+  {
+   "id": "q06",
+   "enunciado": "A fábula costuma guardar um ensinamento, mesmo quando não o escreve em forma de moral. O ensinamento mais adequado à história do bode e da cerca é:",
+   "texto": "t2",
+   "alternativas": [
+    "Quem chega por último a um grupo deve obedecer sem fazer perguntas.",
+    "As construções antigas são sempre melhores do que as novas.",
+    "Antes de desfazer algo, convém descobrir a razão de ele existir.",
+    "A comida mais saborosa está sempre no lugar mais perigoso."
+   ],
+   "correta": "C",
+   "base": "Moral da fábula",
+   "trecho": "Perguntar nunca foi o erro. O erro foi responder depressa",
+   "explicacao": "A queda aconteceu porque o bode agiu antes de descobrir a função da cerca. A fala final da cabra confirma: o erro não foi perguntar, foi responder depressa. As erradas contrariam essa fala ou generalizam detalhes.",
+   "comentarios": [
+    "A própria cabra desmente essa leitura: “Perguntar nunca foi o erro”.",
+    "O texto não compara antigo e novo. O problema foi derrubar sem saber a razão, e “sempre” é exagero.",
+    "A cerca tinha motivo, o bode não o procurou e caiu no barranco de que ela mantinha os animais longe.",
+    "O capim era mais doce, mas isso é um detalhe da trama. A história não faz disso uma regra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Leia com atenção a última fala da cabra: ela separa o que foi erro do que não foi.",
+   "macete": "A moral da fábula explica o desfecho. Se a frase não explica a queda, não é a moral."
+  },
+  {
+   "id": "q07",
+   "enunciado": "O bode convence o rebanho com o seguinte raciocínio: “Se vocês não sabem para que serve, é porque não serve para nada”. Pelo desfecho da fábula, percebe-se que esse raciocínio falha porque:",
+   "texto": "t2",
+   "alternativas": [
+    "trata a falta de conhecimento sobre a cerca como prova de que ela era inútil.",
+    "parte da informação falsa de que a ovelha e o carneiro ignoravam a função da cerca.",
+    "ignora que a cabra mais velha tinha contado para que a cerca havia sido construída.",
+    "supõe que o capim do outro lado da cerca seria mais doce do que o de costume."
+   ],
+   "correta": "A",
+   "base": "Inferência",
+   "trecho": "Se vocês não sabem para que serve, é porque não serve para nada",
+   "explicacao": "O bode sai de uma premissa verdadeira, ninguém sabe, e chega a uma conclusão que não decorre dela, não serve. Desconhecer uma razão não é o mesmo que ela não existir. As erradas alteram os fatos narrados.",
+   "comentarios": [
+    "Ninguém saber a função mostra só que ninguém sabia. O barranco revelou que a função existia.",
+    "A informação era verdadeira: “A ovelha não sabia. O carneiro também não”. O erro está na conclusão.",
+    "A cabra disse que “tampouco sabia”. Ela só desconfiava de que houvesse um motivo.",
+    "Isso não faz parte do raciocínio citado e, além do mais, o texto confirma que o capim era mais doce."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe o que o bode sabia do que ele concluiu. O salto entre uma coisa e outra é o problema.",
+   "macete": "“Não sei” não é o mesmo que “não existe”."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Preso no espinheiro, o bode reclama que alguém devia ter avisado. A cabra responde: “Avisaram. Estava escrito em madeira”. No contexto da fábula, essa resposta significa que:",
+   "texto": "t2",
+   "alternativas": [
+    "havia uma placa com letras gravadas, que o mato alto encobria.",
+    "a cabra tinha gravado no mourão um alerta sobre o barranco.",
+    "o rebanho havia combinado de não contar ao bode sobre o perigo.",
+    "a própria cerca, feita de madeira, era o sinal do perigo."
+   ],
+   "correta": "D",
+   "base": "Sentido figurado",
+   "trecho": "Estava escrito em madeira.",
+   "explicacao": "A cerca era de madeira e marcava o limite antes do barranco. Dizer que o aviso estava “escrito em madeira” é afirmar que a cerca falava por si. As erradas procuram letras onde há uma imagem.",
+   "comentarios": [
+    "O mato escondia o barranco, não uma placa. “Escrito” está em sentido figurado.",
+    "Ela mesma havia dito que não sabia para que servia a cerca. Não poderia ter gravado o alerta.",
+    "Ninguém ali sabia do barranco, então não houve segredo. A resposta aponta para a cerca.",
+    "A cerca parada naquele ponto já dizia “não passe”. Quem a construiu deixou o aviso na forma da madeira."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure o que havia de madeira na história e pense no que o bode deixou de perceber."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O narrador apresenta o bode como um animal “de barba curta e opinião comprida”. A oposição entre “curta” e “comprida” serve para sugerir que ele:",
+   "texto": "t2",
+   "alternativas": [
+    "falava pouco, mas dizia coisas de grande importância para o grupo.",
+    "tinha pouca experiência, mas muita confiança no que pensava.",
+    "era o mais velho do rebanho, embora não aparentasse a idade.",
+    "mudava de ideia sempre que alguém do rebanho o contrariava."
+   ],
+   "correta": "B",
+   "base": "Sentido no contexto",
+   "trecho": "um bode moço, de barba curta e opinião comprida",
+   "explicacao": "A barba costuma marcar a idade do bode; curta, lembra juventude, o que o adjetivo “moço” confirma. A opinião comprida é a sobra de certezas. O contraste prepara o leitor para o erro que virá.",
+   "comentarios": [
+    "A história mostra um conselho desastroso, dado com pressa. “Comprida” não é elogio à qualidade da opinião.",
+    "A barba curta marca a pouca idade; a opinião comprida, a segurança exagerada de quem julga saber tudo.",
+    "O texto o chama de “bode moço”. A mais velha da história é a cabra.",
+    "Ele manteve a opinião mesmo depois da sugestão da cabra. A mudança só veio com a queda."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "A barba informa a idade do bode. E a opinião “comprida”, combina com essa idade?"
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma leitora recontou a fábula a um amigo e, sem perceber, alterou um fato da história. Assinale a alternativa que traz a informação INCORRETA de acordo com o texto.",
+   "texto": "t2",
+   "alternativas": [
+    "A cabra mais velha propôs que esperassem o capim baixar antes de decidir.",
+    "O bode só não morreu porque ficou preso em um espinheiro durante a queda.",
+    "A cabra mais velha sabia do barranco, mas preferiu não contar ao rebanho.",
+    "O bode carregou o mourão mais pesado quando o rebanho refez a cerca."
+   ],
+   "correta": "C",
+   "base": "Informação explícita",
+   "trecho": "A cabra mais velha disse que tampouco sabia",
+   "explicacao": "A cabra era prudente, não informada. Ela desconfiava porque ninguém carrega tanta madeira “por distração”, mas não conhecia o barranco. O reconto trocou desconfiança por conhecimento.",
+   "comentarios": [
+    "O fato está no texto: ela sugeriu esperar o fim das chuvas para ver melhor o terreno. O reconto é fiel.",
+    "É o que se narra no quinto parágrafo: o espinheiro o segurou na metade da queda. O reconto é fiel.",
+    "Este é o fato alterado: ela disse que “tampouco sabia” para que servia a cerca. Só desconfiava de que houvesse razão.",
+    "Está no último parágrafo: o rebanho levantou a cerca de novo, e o bode “carregou o mourão mais pesado”. O reconto é fiel."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Confira cada reconto na cena correspondente, com atenção ao que cada animal disse que sabia.",
+   "macete": "Desconfiar não é saber. A banca troca um verbo pelo outro."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O texto “Quatro relógios no céu” explica em linguagem simples um recurso que muita gente usa sem conhecer. A ideia central é que o celular descobre a localização:",
+   "texto": "t3",
+   "alternativas": [
+    "pelo tempo que os sinais dos satélites demoram para chegar até ele.",
+    "por meio de perguntas que ele envia aos satélites e das respostas deles.",
+    "graças à internet, sem a qual o ponto azul deixa de aparecer no mapa.",
+    "com mais precisão nas cidades, onde os prédios refletem os sinais."
+   ],
+   "correta": "A",
+   "base": "Ideia central",
+   "trecho": "compara essa hora com a da chegada e calcula quanto tempo o sinal levou",
+   "explicacao": "Tempo de viagem do sinal, distância e posição: essa sequência explica o título, o quarto satélite e os erros entre prédios. As erradas repetem crenças que o próprio texto corrige.",
+   "comentarios": [
+    "É o fio de todos os parágrafos, do título ao fim: os satélites dão a hora, e o tempo vira distância.",
+    "É justamente a impressão que o texto desfaz: o celular “não pergunta nada: apenas escuta”.",
+    "O último parágrafo separa as duas coisas: a rede serve para o mapa e os avisos, não para a localização.",
+    "O efeito é o contrário: a reflexão alonga o caminho do sinal e piora a localização."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense no título: por que o autor chama os satélites de relógios?"
+  },
+  {
+   "id": "q12",
+   "enunciado": "Três distâncias já reduzem as possibilidades a um lugar na superfície. Mesmo assim, segundo o texto, o celular precisa da medida de um quarto satélite para:",
+   "texto": "t3",
+   "alternativas": [
+    "substituir o satélite que estiver escondido atrás de prédios altos.",
+    "baixar o mapa da região quando não houver conexão com a rede.",
+    "aumentar a velocidade com que o sinal chega ao aparelho.",
+    "compensar a imprecisão do relógio comum que existe no telefone."
+   ],
+   "correta": "D",
+   "base": "Informação explícita",
+   "trecho": "A medida do quarto satélite serve para corrigir essa falha.",
+   "explicacao": "O texto faz a pergunta e responde em seguida: “Porque o relógio do telefone é comum, e não atômico”. A quarta medida corrige essa falha. As erradas juntam informações verdadeiras de outros parágrafos ao lugar errado.",
+   "comentarios": [
+    "Os prédios aparecem em outro parágrafo, como causa de erro. O texto não fala em satélite reserva.",
+    "Quem baixa o mapa é a internet. O sinal dos satélites não traz o mapa.",
+    "O sinal viaja à velocidade da luz, com ou sem o quarto satélite. Nada no texto fala em acelerá-lo.",
+    "O relógio do telefone não é atômico, e um erro mínimo vira centenas de metros. A quarta medida corrige isso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "O próprio texto faz essa pergunta. Leia a frase que começa com “Porque”.",
+   "macete": "Três satélites dão o lugar; o quarto acerta o relógio."
+  },
+  {
+   "id": "q13",
+   "enunciado": "Releia o trecho: “calcula quanto tempo o sinal levou. Como ele viaja à velocidade da luz, cerca de 300 mil quilômetros por segundo, basta multiplicar para descobrir a distância até o satélite”. A palavra “Como” e o pronome “ele” indicam, nessa ordem:",
+   "texto": "t3",
+   "alternativas": [
+    "comparação e “o satélite”.",
+    "causa e “o sinal”.",
+    "causa e “o receptor”.",
+    "comparação e “o sinal”."
+   ],
+   "correta": "B",
+   "base": "Referência e conector",
+   "trecho": "Como ele viaja à velocidade da luz",
+   "explicacao": "“Como” no início do período, trocável por “já que”, indica causa: por viajar a uma velocidade conhecida, basta multiplicar. E o único termo da frase anterior que viaja é o sinal. As erradas acertam só metade ou nenhuma parte.",
+   "comentarios": [
+    "Não se comparam duas coisas ali. E, se “ele” fosse o satélite, seria o satélite a viajar à velocidade da luz, o que o texto não diz.",
+    "“Como” equivale a “já que”, e quem viaja à velocidade da luz é o sinal, citado na frase anterior.",
+    "A relação de causa existe, mas o receptor está dentro do telefone. Ele calcula; não é ele que viaja.",
+    "O referente é esse mesmo, mas “Como” não compara: ele dá a razão de bastar uma multiplicação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Teste a troca de “Como” por “já que” e por “assim como”. Depois pergunte: o que é que viaja?",
+   "macete": "“Como” abrindo a frase e trocável por “já que” é causa."
+  },
+  {
+   "id": "q14",
+   "enunciado": "Marta vai dirigir por uma estrada sem internet e, na véspera, salva o mapa da região no celular. Com base no texto, durante a viagem ela:",
+   "texto": "t3",
+   "alternativas": [
+    "verá o mapa salvo, mas o ponto azul ficará parado no local da última conexão.",
+    "continuará recebendo os avisos de trânsito, porque eles ficam guardados no mapa.",
+    "saberá a sua posição no mapa, mas ficará sem os avisos de trânsito da rede.",
+    "precisará de internet ao menos uma vez por hora para corrigir a localização."
+   ],
+   "correta": "C",
+   "base": "Aplicação da informação",
+   "trecho": "perde os avisos de trânsito, que dependem da rede, mas não perde a localização",
+   "explicacao": "O texto separa os papéis: a rede baixa o mapa e traz avisos; os satélites dão a posição. Com o mapa salvo, só faltam os avisos. As erradas trocam o que depende da internet pelo que não depende.",
+   "comentarios": [
+    "O sinal dos satélites não depende da rede, então a posição continua sendo calculada.",
+    "O texto diz que os avisos “dependem da rede”. Salvar o mapa não os salva.",
+    "Une as duas partes da frase final: perde os avisos, “mas não perde a localização”.",
+    "Nenhum intervalo desse tipo aparece no texto. A correção vem do quarto satélite, não da rede."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Faça duas colunas: o que vem pela internet e o que vem dos satélites."
+  },
+  {
+   "id": "q15",
+   "enunciado": "O texto se encerra com a frase “O céu continua dando a hora”. Considerando a explicação feita ao longo dos parágrafos, essa frase quer dizer que:",
+   "texto": "t3",
+   "alternativas": [
+    "os satélites seguem transmitindo os sinais que permitem calcular a posição.",
+    "o motorista pode calcular as horas pela posição do sol na estrada.",
+    "o relógio do celular se torna atômico quando o aparelho fica sem rede.",
+    "a localização funciona melhor à noite, quando o céu está mais limpo."
+   ],
+   "correta": "A",
+   "base": "Sentido figurado",
+   "trecho": "O céu continua dando a hora.",
+   "explicacao": "A frase recupera o título: os satélites são relógios no céu. Mesmo sem internet, eles continuam enviando a informação de tempo que serve para calcular a posição. As erradas leem “céu” e “hora” ao pé da letra.",
+   "comentarios": [
+    "“Céu” está no lugar dos satélites, e “dar a hora” é o que eles fazem: informar o momento em que o sinal partiu.",
+    "O sol não aparece no texto. A frase retoma os relógios em órbita, anunciados no título.",
+    "O relógio do telefone é sempre comum. Atômicos são os que estão em órbita.",
+    "O texto não relaciona a precisão com o período do dia nem com as nuvens."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ligue a última frase ao título: quem são os relógios que estão no céu?",
+   "macete": "Final de texto costuma retomar o título. Leia um ao lado do outro."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "chave": "quiz-di-direitos-sociais",
+ "origem": "pacote",
+ "tema": "direito",
+ "nome": "Direitos sociais (CF, arts. 6º a 11)",
+ "assunto": "Direitos sociais (art. 6 ao 11)",
+ "rotulo": "Direito",
+ "fonte": {
+  "nome": "Constituição Federal, arts. 6º a 11, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Artigo 6º",
+   "pontos": [
+    {
+     "texto": "Alimentação, moradia e transporte estão na lista dos direitos sociais. Propriedade e liberdade não estão: elas são do art. 5º.",
+     "base": "CF, art. 6º"
+    },
+    {
+     "texto": "A renda básica familiar é direito do brasileiro em situação de vulnerabilidade social, em programa permanente. As regras de acesso ficam para a lei.",
+     "base": "CF, art. 6º, parágrafo único"
+    }
+   ]
+  },
+  {
+   "titulo": "Números do trabalhador",
+   "pontos": [
+    {
+     "texto": "Hora extra: no mínimo 50% acima da hora normal. Férias: pelo menos um terço a mais. Aviso prévio: no mínimo 30 dias.",
+     "base": "CF, art. 7º, XVI, XVII e XXI"
+    },
+    {
+     "texto": "Ação por créditos de trabalho: alcança cinco anos, mas só pode ser proposta até dois anos após o fim do contrato.",
+     "base": "CF, art. 7º, XXIX"
+    },
+    {
+     "texto": "O salário é irredutível, com uma saída: convenção ou acordo coletivo. Acordo individual não serve.",
+     "base": "CF, art. 7º, VI"
+    }
+   ]
+  },
+  {
+   "titulo": "Sindicato, greve e representação",
+   "pontos": [
+    {
+     "texto": "Um só sindicato por categoria na mesma base territorial, que não pode ser menor que a área de um Município.",
+     "base": "CF, art. 8º, II"
+    },
+    {
+     "texto": "O candidato a dirigente sindical não pode ser dispensado desde o registro da candidatura até um ano após o fim do mandato, se eleito, mesmo suplente. A falta grave é a exceção.",
+     "base": "CF, art. 8º, VIII"
+    },
+    {
+     "texto": "O representante dos empregados é para empresa com mais de duzentos empregados. Com duzentos exatos, a regra não se aplica.",
+     "base": "CF, art. 11"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual é o valor mínimo da remuneração do serviço extraordinário?",
+   "verso": "Cinquenta por cento acima da remuneração do serviço normal.",
+   "base": "CF, art. 7º, XVI"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual é o acréscimo mínimo nas férias anuais remuneradas?",
+   "verso": "Um terço a mais do que o salário normal.",
+   "base": "CF, art. 7º, XVII"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual é o prazo mínimo do aviso prévio?",
+   "verso": "Trinta dias, e ele é proporcional ao tempo de serviço, nos termos da lei.",
+   "base": "CF, art. 7º, XXI"
+  },
+  {
+   "id": "c04",
+   "frente": "Até que idade há assistência gratuita aos filhos em creches e pré-escolas?",
+   "verso": "Do nascimento até 5 anos de idade.",
+   "base": "CF, art. 7º, XXV"
+  },
+  {
+   "id": "c05",
+   "frente": "O aposentado filiado pode votar na eleição do sindicato?",
+   "verso": "Pode votar e também ser votado.",
+   "base": "CF, art. 8º, VII"
+  },
+  {
+   "id": "c06",
+   "frente": "A participação do sindicato na negociação coletiva é facultativa?",
+   "verso": "Não. É obrigatória.",
+   "base": "CF, art. 8º, VI"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem participa dos colegiados de órgãos públicos que discutem interesses profissionais ou previdenciários?",
+   "verso": "Trabalhadores e empregadores, os dois lados.",
+   "base": "CF, art. 10"
+  },
+  {
+   "id": "c08",
+   "frente": "Quem responde pelos abusos cometidos na greve?",
+   "verso": "Os responsáveis por eles, que ficam sujeitos às penas da lei.",
+   "base": "CF, art. 9º, § 2º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Para uma ação em uma feira livre, a equipe da Prefeitura preparou cartões com os direitos sociais do art. 6º da Constituição. Na conferência, percebeu que um dos cartões trazia um direito que está no caput do art. 5º, e não no art. 6º. Assinale a alternativa INCORRETA, isto é, a que NÃO traz um direito social do art. 6º:",
+   "alternativas": [
+    "O transporte.",
+    "A alimentação.",
+    "O lazer.",
+    "A propriedade."
+   ],
+   "correta": "D",
+   "base": "CF, arts. 5º, caput, e 6º",
+   "trecho": "São direitos sociais a educação, a saúde, a alimentação, o trabalho, a moradia, o transporte, o lazer",
+   "explicacao": "Alimentação, transporte e lazer estão na lista do art. 6º. A propriedade é direito do caput do art. 5º. A banca aposta na semelhança entre propriedade e moradia, que é direito social.",
+   "comentarios": [
+    "Faz parte da lista do art. 6º, ao lado de moradia e lazer.",
+    "Faz parte da lista do art. 6º, logo depois da saúde.",
+    "Faz parte da lista do art. 6º, embora muita gente se esqueça dele.",
+    "Está no caput do art. 5º. O direito social parecido, do art. 6º, é a moradia."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre os cinco direitos invioláveis que abrem o art. 5º e compare com os cartões.",
+   "macete": "Moradia é do art. 6º. Propriedade é do art. 5º."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Marlene perdeu a renda e vive em situação de vulnerabilidade social com dois filhos. No centro de assistência, perguntou o que a Constituição diz sobre renda para famílias como a dela. Conforme o parágrafo único do art. 6º, a renda básica familiar é direito de todo brasileiro nessa situação, garantido pelo poder público:",
+   "alternativas": [
+    "em programa permanente, com requisitos fixados em lei.",
+    "em programa temporário, com requisitos fixados em lei.",
+    "em programa permanente, sem requisitos de acesso.",
+    "em programa permanente, com requisitos fixados por decreto."
+   ],
+   "correta": "A",
+   "base": "CF, art. 6º, parágrafo único",
+   "trecho": "terá direito a uma renda básica familiar, garantida pelo poder público em programa permanente de transferência de renda",
+   "explicacao": "O parágrafo fala em programa permanente de transferência de renda e deixa as normas e os requisitos de acesso para a lei. A banca troca permanente por temporário e lei por outro ato.",
+   "comentarios": [
+    "O texto prevê programa permanente de transferência de renda, com normas e requisitos determinados em lei.",
+    "O programa é permanente. O caráter temporário não aparece no parágrafo.",
+    "Existem requisitos. A Constituição manda a lei fixar as normas e as condições de acesso.",
+    "O texto entrega as normas e os requisitos à lei, e não a um decreto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja duas coisas: se o programa tem data para acabar e quem define as regras de acesso.",
+   "macete": "Renda básica: programa permanente, regras na lei."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em dificuldade financeira, o dono de uma oficina propôs a Clóvis diminuir seu salário em 15%. Os dois assinariam um acordo individual, sem participação do sindicato. À luz do art. 7º, VI, da Constituição, essa redução é:",
+   "alternativas": [
+    "válida, porque o empregado concordou por escrito.",
+    "válida, porque ficou abaixo de vinte por cento.",
+    "inválida, porque a ressalva é para a negociação coletiva.",
+    "inválida, porque o salário não pode ser reduzido em caso algum."
+   ],
+   "correta": "C",
+   "base": "CF, art. 7º, VI",
+   "trecho": "irredutibilidade do salário, salvo o disposto em convenção ou acordo coletivo",
+   "explicacao": "O salário é irredutível, e a única saída do inciso é a negociação coletiva, por convenção ou acordo coletivo. O acordo individual fica de fora, mesmo com a assinatura do empregado.",
+   "comentarios": [
+    "A concordância individual não basta. O inciso só ressalva a convenção ou o acordo coletivo.",
+    "A Constituição não fixa porcentagem livre de redução. Ela exige negociação coletiva.",
+    "A irredutibilidade só cede ao disposto em convenção ou acordo coletivo, e aqui houve acordo individual.",
+    "Existe uma ressalva no inciso: convenção ou acordo coletivo. O em caso algum fecha demais."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    null,
+    "palavra"
+   ],
+   "dica": "Veja quem precisa estar na mesa para que o salário possa baixar.",
+   "macete": "Salário só baixa com negociação coletiva."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Tereza trabalha em uma padaria e recebe 20 reais por hora normal. Em dezembro, fez 10 horas extras por causa das encomendas. Não há norma coletiva com percentual maior. Aplicado o mínimo do art. 7º, XVI, da Constituição, ela deve receber por essas 10 horas:",
+   "alternativas": [
+    "200 reais.",
+    "300 reais.",
+    "220 reais.",
+    "400 reais."
+   ],
+   "correta": "B",
+   "base": "CF, art. 7º, XVI",
+   "trecho": "remuneração do serviço extraordinário superior, no mínimo, em cinqüenta por cento à do normal",
+   "explicacao": "A hora extra vale no mínimo 50% a mais que a normal. São 20 reais mais 10 reais, o que dá 30 reais por hora. Em 10 horas, o total é de 300 reais.",
+   "comentarios": [
+    "Esse valor paga as 10 horas como normais, sem o acréscimo mínimo de 50%.",
+    "Cada hora extra vale 20 reais mais 50%, ou seja, 30 reais. Dez horas somam 300 reais.",
+    "Aqui o acréscimo foi de só 10%. O mínimo constitucional é de 50% sobre a hora normal.",
+    "Esse total dobra a hora normal. O mínimo do inciso XVI é de 50%, e não de 100%."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    null,
+    "numero",
+    "numero"
+   ],
+   "dica": "Ache primeiro o valor de uma hora extra e só depois multiplique pelas horas.",
+   "macete": "Hora extra: a hora normal mais a metade dela, no mínimo."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma confeitaria quer contratar Igor, de 15 anos, para ajudar no balcão durante a tarde, em atividade sem perigo e sem insalubridade. O dono consultou o art. 7º, XXXIII, da Constituição antes de decidir. Segundo esse inciso, Igor:",
+   "alternativas": [
+    "pode trabalhar como empregado comum, por ser à tarde.",
+    "só pode trabalhar a partir dos 18 anos.",
+    "não pode trabalhar, nem como aprendiz.",
+    "pode trabalhar apenas na condição de aprendiz."
+   ],
+   "correta": "D",
+   "base": "CF, art. 7º, XXXIII",
+   "trecho": "de qualquer trabalho a menores de dezesseis anos, salvo na condição de aprendiz, a partir de quatorze anos",
+   "explicacao": "Antes dos 16 anos, só se trabalha como aprendiz, e a partir dos 14. Igor tem 15, então cabe a aprendizagem. Dos 16 aos 18, o trabalho é permitido, menos o noturno, o perigoso e o insalubre.",
+   "comentarios": [
+    "O trabalho comum começa aos 16 anos. O horário da tarde não muda a idade mínima.",
+    "Os 18 anos valem para trabalho noturno, perigoso ou insalubre, que não é o caso.",
+    "Como aprendiz ele pode, porque já passou dos 14 anos.",
+    "Aos 15 anos, a única porta é a aprendizagem, permitida a partir dos 14."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    "conceito",
+    null
+   ],
+   "dica": "São três idades no inciso. Localize em qual faixa o rapaz está.",
+   "macete": "14 aprendiz, 16 trabalho comum, 18 noite, perigo e insalubridade."
+  },
+  {
+   "id": "q06",
+   "enunciado": "O contrato de trabalho de Neide terminou em 10 de março de 2023. Em outubro de 2025, ela procurou um advogado para cobrar horas extras que nunca foram pagas. Nada interrompeu nem suspendeu o prazo. Pelo art. 7º, XXIX, da Constituição, a cobrança na Justiça:",
+   "alternativas": [
+    "está prescrita, porque passaram mais de dois anos do fim.",
+    "ainda é possível, porque o prazo após o fim é de cinco anos.",
+    "ainda é possível, porque o prazo após o fim é de três anos.",
+    "está prescrita, porque passou mais de um ano do fim."
+   ],
+   "correta": "A",
+   "base": "CF, art. 7º, XXIX",
+   "trecho": "com prazo prescricional de cinco anos para os trabalhadores urbanos e rurais, até o limite de dois anos após a extinção do contrato de trabalho",
+   "explicacao": "São dois prazos somados. A ação alcança créditos de cinco anos, mas tem de ser proposta em até dois anos após o fim do contrato. Aqui esse limite acabou em março de 2025.",
+   "comentarios": [
+    "O limite após a extinção do contrato é de dois anos, e ele terminou em março de 2025.",
+    "Os cinco anos medem quais créditos podem ser cobrados. Após o fim do contrato, o limite é de dois anos.",
+    "Três anos não aparecem no inciso. O limite após a extinção do contrato é de dois anos.",
+    "A conclusão coincide, mas o prazo está errado. O limite é de dois anos após o fim do contrato."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "numero",
+    "numero",
+    "numero"
+   ],
+   "dica": "O inciso tem dois números. Um olha para trás, o outro começa quando o contrato acaba.",
+   "macete": "Cinco para trás, dois para entrar com a ação."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Em uma cidade já existe o sindicato municipal dos comerciários. Um grupo de lojas do centro quer fundar outro sindicato da mesma categoria, com base só em dois bairros. Conforme o art. 8º, II, da Constituição, a proposta:",
+   "alternativas": [
+    "é possível, porque a fundação de sindicato é livre.",
+    "é possível, se a Prefeitura autorizar a nova base.",
+    "não é possível, porque a base mínima é o Município.",
+    "não é possível, porque a base mínima é o Estado."
+   ],
+   "correta": "C",
+   "base": "CF, art. 8º, II",
+   "trecho": "na mesma base territorial, que será definida pelos trabalhadores ou empregadores interessados, não podendo ser inferior à área de um Município",
+   "explicacao": "O inciso proíbe mais de uma organização sindical da mesma categoria na mesma base e fixa o tamanho mínimo dela: a área de um Município. Dois bairros ficam abaixo desse mínimo.",
+   "comentarios": [
+    "A lei não pode exigir autorização do Estado, mas a Constituição limita a quantidade e a base territorial.",
+    "A base é definida pelos trabalhadores ou empregadores interessados. O Poder Público não pode interferir.",
+    "Dois bairros são menos que a área de um Município, e já existe sindicato da categoria nessa base.",
+    "A conclusão coincide, mas o tamanho mínimo está errado. A Constituição fala em área de um Município."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    null,
+    "conceito"
+   ],
+   "dica": "Há duas barreiras no inciso: uma sobre a quantidade e outra sobre o tamanho da base.",
+   "macete": "Uma categoria, uma base, um sindicato. Base mínima: um Município."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Geraldo foi eleito suplente da direção do sindicato de sua categoria. O mandato terminou há oito meses, e a empresa quer dispensá-lo sem que ele tenha cometido falta grave. De acordo com o art. 8º, VIII, da Constituição, a dispensa é:",
+   "alternativas": [
+    "permitida, porque ele era apenas suplente.",
+    "permitida, porque a proteção acaba junto com o mandato.",
+    "vedada, porque a proteção dura dois anos após o mandato.",
+    "vedada, porque a proteção dura um ano após o mandato."
+   ],
+   "correta": "D",
+   "base": "CF, art. 8º, VIII",
+   "trecho": "se eleito, ainda que suplente, até um ano após o final do mandato, salvo se cometer falta grave nos termos da lei",
+   "explicacao": "A proteção começa no registro da candidatura e, para o eleito, vai até um ano após o fim do mandato. O suplente está incluído. Passaram só oito meses, e não houve falta grave.",
+   "comentarios": [
+    "O inciso protege o eleito ainda que suplente. O cargo de suplente não tira a garantia.",
+    "A proteção continua por um ano após o final do mandato, e só passaram oito meses.",
+    "A dispensa é mesmo proibida, mas o prazo foi trocado. Ela vai até um ano após o final do mandato.",
+    "O prazo ainda corre, o suplente está incluído e não houve falta grave, a única exceção."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "numero",
+    null
+   ],
+   "dica": "Confira se o suplente está protegido e quanto tempo passou desde o fim do mandato.",
+   "macete": "Do registro até um ano depois do mandato, suplente incluído."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Os trabalhadores de uma empresa de energia aprovaram greve por melhores salários. Moradores ficaram preocupados com os hospitais, que dependem do serviço. Quanto aos serviços essenciais durante a greve, o art. 9º da Constituição estabelece que:",
+   "alternativas": [
+    "a greve é proibida nos serviços essenciais.",
+    "a lei definirá esses serviços e o atendimento inadiável.",
+    "o empregador definirá quais serviços são essenciais.",
+    "a greve nesses serviços depende de autorização do Município."
+   ],
+   "correta": "B",
+   "base": "CF, art. 9º, § 1º",
+   "trecho": "A lei definirá os serviços ou atividades essenciais e disporá sobre o atendimento das necessidades inadiáveis da comunidade",
+   "explicacao": "A Constituição não proíbe a greve nos serviços essenciais. Ela manda a lei definir quais são e cuidar das necessidades inadiáveis da comunidade. A banca transforma cuidado em proibição.",
+   "comentarios": [
+    "O art. 9º não traz essa proibição. Ele assegura a greve e manda proteger as necessidades inadiáveis.",
+    "É o § 1º do art. 9º: a lei define os serviços essenciais e trata das necessidades inadiáveis da comunidade.",
+    "Quem define é a lei. A empresa não escolhe sozinha o que é essencial.",
+    "A decisão sobre a oportunidade da greve é dos trabalhadores. O art. 9º não prevê autorização."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Pense se a Constituição proibiu, liberou sem limite ou entregou o assunto a alguém.",
+   "macete": "Serviço essencial: a lei define e a comunidade não fica sem o inadiável."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Uma fábrica tem exatamente 200 empregados. Um deles exige a eleição de um representante para conversar direto com a direção e cita o art. 11 da Constituição. A empresa responde que ainda não está obrigada. Considerando só o texto constitucional, a empresa tem razão, porque o art. 11 alcança empresas com:",
+   "alternativas": [
+    "mais de trezentos empregados.",
+    "mais de quinhentos empregados.",
+    "mais de duzentos empregados.",
+    "pelo menos duzentos empregados."
+   ],
+   "correta": "C",
+   "base": "CF, art. 11",
+   "trecho": "Nas empresas de mais de duzentos empregados, é assegurada a eleição de um representante destes",
+   "explicacao": "O art. 11 fala em mais de duzentos empregados. Com duzentos exatos, a empresa ainda não passou do número. A banca explora a diferença entre mais de e a partir de.",
+   "comentarios": [
+    "O número foi trocado. O art. 11 fala em mais de duzentos empregados.",
+    "Quinhentos não aparece no art. 11. A garantia já vale acima de duzentos empregados.",
+    "A garantia só começa acima de duzentos, e a fábrica tem exatamente esse número.",
+    "Se fosse pelo menos duzentos, a fábrica estaria obrigada. O texto diz mais de duzentos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "numero",
+    "numero",
+    null,
+    "palavra"
+   ],
+   "dica": "Repare nas palavras que vêm antes do número, e não só no número.",
+   "macete": "Mais de 200: a regra começa no empregado 201."
+  }
+ ]
+}

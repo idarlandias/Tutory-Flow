@@ -1,0 +1,500 @@
+{
+ "chave": "quiz-pt-acentuacao-e-ortografia",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Acentuação e ortografia depois do Acordo",
+ "assunto": "Ortografia, acentuacao e emprego da crase",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Decreto 6.583/2008 (Acordo Ortográfico), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/D6583.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Hífen",
+   "pontos": [
+    {
+     "texto": "Hiper, inter e super levam hífen antes de r e de h. Vice e ex levam sempre.",
+     "base": "Acordo, Base XVI"
+    },
+    {
+     "texto": "Prefixo terminado em vogal, antes de r ou s, junta e dobra a letra: contrarregra, minissaia.",
+     "base": "Acordo, Base XVI"
+    },
+    {
+     "texto": "Mal leva hífen antes de vogal, h e l: mal-estar, mal-humorado. Antes das outras letras, junta: malfeito.",
+     "base": "Hífen com mal"
+    },
+    {
+     "texto": "Locuções não têm hífen: fim de semana, dia a dia. Exceções: cor-de-rosa, água-de-colônia, pé-de-meia.",
+     "base": "Acordo, Base XV"
+    }
+   ]
+  },
+  {
+   "titulo": "Acento",
+   "pontos": [
+    {
+     "texto": "Derivados de ter e vir: ele contém, eles contêm; ele intervém, eles intervêm.",
+     "base": "Acordo, Base IX, 5º"
+    },
+    {
+     "texto": "Depois de ditongo, i e u tônicos perderam o acento nas paroxítonas (feiura) e mantiveram nas oxítonas (Piauí).",
+     "base": "Acordo, Base X"
+    },
+    {
+     "texto": "Continuam pôr (verbo) e pôde (passado). Acabaram os acentos de para, polo, pelo e pela.",
+     "base": "Acordo, Bases VIII e IX"
+    }
+   ]
+  },
+  {
+   "titulo": "Palavras que se confundem",
+   "pontos": [
+    {
+     "texto": "Se não é \"caso não\". Senão é \"do contrário\" ou \"a não ser\".",
+     "base": "Senão e se não"
+    },
+    {
+     "texto": "Onde é lugar parado. Aonde acompanha verbo de movimento que pede a preposição a.",
+     "base": "Onde e aonde"
+    },
+    {
+     "texto": "Há marca o passado. A marca futuro e distância.",
+     "base": "Há e a"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Contra mais regra: como se escreve?",
+   "verso": "Contrarregra. O prefixo termina em vogal, e o r dobra.",
+   "base": "Acordo, Base XVI"
+  },
+  {
+   "id": "c02",
+   "frente": "Mal-feito ou malfeito?",
+   "verso": "Malfeito. Mal só leva hífen antes de vogal, h e l.",
+   "base": "Hífen com mal"
+  },
+  {
+   "id": "c03",
+   "frente": "Senão ou se não: \"Corra, ______ perderá o ônibus\"?",
+   "verso": "Senão, porque equivale a \"do contrário\".",
+   "base": "Senão e se não"
+  },
+  {
+   "id": "c04",
+   "frente": "Onde você vai ou aonde você vai?",
+   "verso": "Aonde. Ir pede a preposição a.",
+   "base": "Onde e aonde"
+  },
+  {
+   "id": "c05",
+   "frente": "Feiura tem acento?",
+   "verso": "Não. É paroxítona, e o u vem depois de ditongo.",
+   "base": "Acordo, Base X"
+  },
+  {
+   "id": "c06",
+   "frente": "Quais acentos diferenciais são obrigatórios em pôr e poder?",
+   "verso": "Pôr, verbo, e pôde, no passado.",
+   "base": "Acordo, Bases VIII e IX"
+  },
+  {
+   "id": "c07",
+   "frente": "Eles mantém ou eles mantêm?",
+   "verso": "Eles mantêm, com circunflexo. O agudo é do singular: ele mantém.",
+   "base": "Acordo, Base IX, 5º"
+  },
+  {
+   "id": "c08",
+   "frente": "“A causa por que lutou”: essa grafia está certa?",
+   "verso": "Sim. Por que, separado e sem acento, equivale a “pela qual”.",
+   "base": "Porquês"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Segundo o Acordo Ortográfico, assinale o grupo em que todas as palavras estão corretas quanto ao hífen.",
+   "alternativas": [
+    "interregional, vice-diretor, contrarregra",
+    "inter-regional, vice-diretor, contrarregra",
+    "inter-regional, vicediretor, contrarregra",
+    "inter-regional, vice-diretor, contra-regra",
+    "interregional, vicediretor, contra-regra"
+   ],
+   "correta": "B",
+   "base": "Acordo Ortográfico, Base XVI",
+   "explicacao": "São três regras. Hiper, inter e super levam hífen antes de r. Vice e ex levam sempre. Prefixo terminado em vogal, antes de r ou s, junta e dobra a letra: contrarregra, minissaia.",
+   "comentarios": [
+    "Inter termina em r, e regional começa com r. Nesse encontro, o hífen é obrigatório.",
+    "Inter leva hífen antes de r, vice sempre leva, e contra dobra o r da palavra seguinte.",
+    "Vice sempre pede hífen: vice-diretor, vice-presidente, vice-prefeito.",
+    "Contra termina em vogal, e regra começa com r. A letra dobra e o hífen some: contrarregra.",
+    "As três palavras estão erradas: o certo é inter-regional, vice-diretor e contrarregra."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Olhe a última letra do prefixo e a primeira letra da palavra que vem depois dele.",
+   "macete": "R com r, hífen: inter-regional. Vogal com r, dobra: contrarregra."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Assinale o grupo em que todas as palavras formadas com \"mal\" estão grafadas corretamente.",
+   "alternativas": [
+    "malestar, malfeito, malhumorado",
+    "mal-estar, mal-feito, mal-humorado",
+    "mal-estar, malfeito, malhumorado",
+    "malestar, mal-feito, mal-humorado",
+    "mal-estar, malfeito, mal-humorado"
+   ],
+   "correta": "E",
+   "base": "Hífen com mal",
+   "trecho": "O prefixo mal exige hífen antes de vogal, h e l",
+   "explicacao": "O prefixo mal leva hífen antes de vogal, h e l: mal-estar, mal-humorado, mal-lavado. Antes das outras consoantes, junta: malfeito, malcriado, malsucedido.",
+   "comentarios": [
+    "Antes de vogal e de h, mal pede hífen: mal-estar e mal-humorado.",
+    "Antes de f, mal se junta à palavra, sem hífen: malfeito.",
+    "Humorado começa com h, e por isso o hífen é obrigatório: mal-humorado.",
+    "Estar começa com vogal e pede hífen. Feito começa com f e dispensa: mal-estar, malfeito.",
+    "Mal leva hífen antes de vogal e de h. Antes de f, junta: malfeito."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Repare na primeira letra de cada palavra que vem depois de \"mal\".",
+   "macete": "Mal com hífen só antes de vogal, h e l."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Segundo o Acordo Ortográfico, assinale o grupo em que as três expressões estão corretas.",
+   "alternativas": [
+    "fim-de-semana, dia a dia, cor-de-rosa",
+    "fim de semana, dia-a-dia, cor-de-rosa",
+    "fim de semana, dia a dia, cor de rosa",
+    "fim de semana, dia a dia, cor-de-rosa",
+    "fim-de-semana, dia-a-dia, cor de rosa"
+   ],
+   "correta": "D",
+   "base": "Acordo Ortográfico, Base XV",
+   "explicacao": "O Acordo tirou o hífen das locuções em geral: fim de semana, dia a dia, mão de obra. Ficaram poucas exceções consagradas pelo uso, como cor-de-rosa, água-de-colônia e pé-de-meia.",
+   "comentarios": [
+    "Fim de semana é locução comum e fica sem hífen depois do Acordo.",
+    "Dia a dia perdeu o hífen com o Acordo, tanto como substantivo quanto como advérbio.",
+    "Cor-de-rosa está na lista de exceções consagradas e conserva o hífen.",
+    "Locução, em geral, não tem hífen. Cor-de-rosa é uma das exceções mantidas pelo uso.",
+    "O uso está invertido: o hífen sai das duas primeiras e fica em cor-de-rosa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre a regra geral das locuções e veja qual das três está na lista de exceções.",
+   "macete": "Locução sem hífen. Exceções da prova: cor-de-rosa, água-de-colônia, pé-de-meia."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Leia: \"Leve o documento, ______ não poderá entrar. ______ houver fila, a entrada será rápida.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "se não / Senão",
+    "senão / Senão",
+    "senão / Se não",
+    "se não / Se não",
+    "se não / Sinão"
+   ],
+   "correta": "C",
+   "base": "Senão e se não",
+   "trecho": "Equivale a exceto, salvo, a não ser, de outro modo, do contrário.",
+   "explicacao": "Troque por \"caso não\". Se couber, escreva separado: se não houver fila. Se o sentido for \"do contrário\" ou \"a não ser\", escreva junto: senão não poderá entrar.",
+   "comentarios": [
+    "As duas estão trocadas. \"Caso não\" só cabe na segunda lacuna.",
+    "A segunda traz uma condição: caso não haja fila. Condição se escreve separado, se não.",
+    "Na primeira, senão vale \"do contrário\". Na segunda, se não vale \"caso não\": caso não haja fila.",
+    "A primeira equivale a \"do contrário\", e não a \"caso não\". Escreve-se junto, senão.",
+    "A primeira pede senão, com o sentido de \"do contrário\". Já a grafia sinão não existe."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Tente pôr \"caso não\" em cada lacuna e veja onde a frase continua fazendo sentido.",
+   "macete": "Caso não = se não, separado. Do contrário = senão, junto."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Leia: \"Ninguém sabe ______ fica o posto nem ______ a equipe foi.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "onde / aonde",
+    "aonde / onde",
+    "onde / onde",
+    "aonde / aonde",
+    "de onde / aonde"
+   ],
+   "correta": "A",
+   "base": "Onde e aonde",
+   "trecho": "Significa a que lugar, lugar a que ou ao qual.",
+   "explicacao": "Onde equivale a \"em que lugar\". Aonde equivale a \"a que lugar\" e só aparece com verbos de movimento que pedem a preposição a, como ir e chegar.",
+   "comentarios": [
+    "Ficar indica lugar parado e pede onde. Ir indica movimento a um lugar e pede aonde.",
+    "As formas estão trocadas. O verbo de movimento é ir, na segunda lacuna.",
+    "Quem vai, vai a algum lugar. A preposição a se junta a onde na segunda lacuna.",
+    "Ficar não indica movimento. O posto fica em algum lugar, sem a preposição a.",
+    "De onde indica origem, e ficar não tem essa ideia. A primeira lacuna pede só onde."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Responda com um lugar: o posto fica \"em\" ou \"a\"? A equipe foi \"em\" ou \"a\"?",
+   "macete": "Aonde = a + onde. Só com verbo que pede a: ir, chegar."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Leia: \"O posto fechou ______ duas semanas, reabrirá daqui ______ três dias e fica ______ dois quilômetros do centro.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "a / a / a",
+    "há / há / a",
+    "há / a / há",
+    "há / a / a",
+    "a / há / há"
+   ],
+   "correta": "D",
+   "base": "Há e a",
+   "explicacao": "Troque por faz. Se couber, use há: fechou faz duas semanas. Em \"daqui a três dias\" e \"a dois quilômetros\", faz não cabe, e resta a preposição.",
+   "comentarios": [
+    "O fechamento já ocorreu. Tempo passado se escreve com o verbo haver: faz duas semanas, há duas semanas.",
+    "Daqui a três dias é futuro. O verbo haver só marca tempo que já passou.",
+    "Distância não se marca com haver. O posto fica a dois quilômetros do centro.",
+    "Tempo que passou pede há. Tempo que ainda virá e distância pedem a preposição a.",
+    "Está tudo trocado: o passado pede há, e o futuro e a distância pedem a."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Tente trocar cada lacuna por \"faz\".",
+   "macete": "Passado: há. Futuro e distância: a."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase correta quanto ao uso dos porquês, segundo a norma-padrão.",
+   "alternativas": [
+    "O agente faltou por que estava doente.",
+    "Ninguém sabe o por quê da demora.",
+    "Você não assinou a folha, por que?",
+    "Porque a rua está fechada hoje?",
+    "As ruas por que passamos estavam vazias."
+   ],
+   "correta": "E",
+   "base": "Porquês",
+   "trecho": "a causa por que (pela qual) lutou ainda não foi alcançada",
+   "explicacao": "Por que separado aparece em perguntas e também quando vale \"pelo qual\" e variações. Esse segundo uso é menos lembrado e costuma ser a resposta certa da prova.",
+   "comentarios": [
+    "A oração dá a causa da falta. O certo é porque, junto e sem acento.",
+    "Depois do artigo o, a palavra é substantivo e significa motivo: o porquê, junto e com acento.",
+    "No fim da frase, o que é tônico e recebe acento: por quê?",
+    "Em pergunta direta, escreve-se separado: por que a rua está fechada?",
+    "Por que equivale a \"pelas quais\": as ruas pelas quais passamos. Nesse caso, é separado e sem acento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Tente trocar por \"pelas quais\", \"o motivo\" ou \"já que\" em cada frase.",
+   "macete": "Pelo qual, pela qual: por que, separado e sem acento."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Leia: \"______ o sinal abriu, o carro em ______ estado saiu e foi ______ conduzido até a oficina.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "Mau / mal / mal",
+    "Mal / mau / mal",
+    "Mal / mal / mau",
+    "Mal / mau / mau",
+    "Mau / mau / mal"
+   ],
+   "correta": "B",
+   "base": "Mal e mau",
+   "trecho": "Mal cheguei ao colégio, os portões fecharam.",
+   "explicacao": "Mau é o contrário de bom: mau estado. Mal é o contrário de bem: mal conduzido. E mal também pode ser conjunção, com o sentido de \"assim que\", caso em que a troca por bem não funciona.",
+   "comentarios": [
+    "Assim que se diz com l: mal o sinal abriu. E o contrário de bom estado é mau estado.",
+    "A primeira vale \"assim que\". A segunda qualifica estado, e a terceira modifica conduzido.",
+    "A segunda e a terceira estão trocadas: bom estado, mau estado; bem conduzido, mal conduzido.",
+    "Conduzido pede advérbio. O contrário é bem conduzido, então o certo é mal conduzido.",
+    "Mau é sempre adjetivo e não introduz oração. No sentido de assim que, escreve-se mal."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Teste bom, bem e \"assim que\" em cada lacuna.",
+   "macete": "Mau, bom. Mal, bem. E mal também é \"assim que\"."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Leia: \"A regra ______ uma exceção, e os dois setores ______ o prazo antigo.\" Segundo a norma-padrão, as lacunas são preenchidas, nessa ordem, por:",
+   "alternativas": [
+    "contêm / mantém",
+    "contém / mantém",
+    "contém / mantêm",
+    "contêm / mantêm",
+    "contem / mantêm"
+   ],
+   "correta": "C",
+   "base": "Acordo Ortográfico, Base IX, 5º, c",
+   "explicacao": "Os derivados de ter e vir têm acento nas duas formas da terceira pessoa: agudo no singular, circunflexo no plural. Assim, ele contém e eles contêm, ele mantém e eles mantêm.",
+   "comentarios": [
+    "Os acentos estão trocados. O circunflexo marca o plural, e o plural está em os dois setores.",
+    "O segundo sujeito está no plural: os dois setores mantêm, com circunflexo.",
+    "Com sujeito no singular, conter e manter levam acento agudo. No plural, circunflexo.",
+    "O primeiro sujeito é a regra, no singular: contém, com acento agudo.",
+    "No sentido de incluir, a forma no singular é acentuada: a regra contém."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ache o sujeito de cada verbo e veja se está no singular ou no plural.",
+   "macete": "Derivados de ter e vir: ele com agudo, eles com circunflexo."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Assinale o grupo em que todas as palavras são acentuadas pela mesma regra.",
+   "alternativas": [
+    "café, júri, baú",
+    "túnel, saída, você",
+    "herói, órgão, público",
+    "trânsito, médico, lâmpada",
+    "país, açúcar, também"
+   ],
+   "correta": "D",
+   "base": "Acordo Ortográfico, Bases VIII a XI",
+   "explicacao": "A pergunta não é se a palavra tem acento, e sim por quê. Ache a sílaba tônica de cada uma. No grupo certo, ela cai sempre na antepenúltima sílaba.",
+   "comentarios": [
+    "Café é oxítona terminada em e, júri é paroxítona terminada em i, e baú tem u tônico em hiato.",
+    "Túnel é paroxítona terminada em l, saída tem hiato, e você é oxítona terminada em e.",
+    "Herói tem ditongo aberto no fim, órgão é paroxítona em ão, e público é proparoxítona.",
+    "A sílaba tônica das três é a antepenúltima. São proparoxítonas, e todas têm acento.",
+    "País tem i tônico em hiato, açúcar é paroxítona em r, e também é oxítona em em."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Marque a sílaba mais forte de cada palavra e veja se ela cai na mesma posição.",
+   "macete": "Sílaba tônica na antepenúltima: sempre tem acento."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Segundo o Acordo Ortográfico, assinale o grupo em que todas as palavras estão corretas.",
+   "alternativas": [
+    "Piauí, saúde, feiura",
+    "Piaui, saúde, feiura",
+    "Piauí, saúde, feiúra",
+    "Piauí, saude, feiura",
+    "Piaui, saude, feiúra"
+   ],
+   "correta": "A",
+   "base": "Acordo Ortográfico, Base X",
+   "explicacao": "I e u tônicos depois de ditongo perderam o acento só nas paroxítonas, como feiura e baiuca. Nas oxítonas, ele continua, como em Piauí. Saúde não tem ditongo antes do u, por isso segue acentuada.",
+   "comentarios": [
+    "Piauí é oxítona e mantém o acento. Saúde tem hiato. Feiura perdeu o acento depois de ditongo.",
+    "Piauí é oxítona, com i tônico no fim da palavra. O Acordo manteve esse acento.",
+    "Em feiura, paroxítona, o u tônico vem depois do ditongo ei. O acento caiu.",
+    "Em saúde, o u tônico fica sozinho na sílaba, depois de vogal. O acento é obrigatório.",
+    "Os acentos estão invertidos: Piauí e saúde têm, e feiura não tem mais."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Veja se há um ditongo antes da vogal tônica e em que posição está a sílaba forte.",
+   "macete": "Depois de ditongo: Piauí (oxítona) tem acento, feiura (paroxítona) não tem."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Segundo o Acordo Ortográfico, assinale a frase em que a acentuação está correta.",
+   "alternativas": [
+    "O ônibus pára aqui para pegar passageiros.",
+    "O ônibus para aqui para pegar passageiros.",
+    "O guarda precisa por o cone na pista.",
+    "O pólo industrial fica perto da ponte.",
+    "Ontem, o fiscal não pode vir ao posto."
+   ],
+   "correta": "B",
+   "base": "Acordo Ortográfico, Bases VIII e IX",
+   "explicacao": "O Acordo acabou com quase todos os acentos que só diferenciavam palavras: para, polo, pelo. Dois ficaram obrigatórios: pôr, verbo, e pôde, passado de poder.",
+   "comentarios": [
+    "O acento que separava o verbo da preposição acabou. Hoje se escreve para nos dois casos.",
+    "O verbo parar perdeu o acento, e as duas palavras hoje se escrevem do mesmo jeito.",
+    "O verbo pôr manteve o circunflexo, que o separa da preposição por.",
+    "Polo, substantivo, perdeu o acento com o Acordo, assim como pelo e pela.",
+    "Ontem indica passado. A forma é pôde, com circunflexo; pode é do presente."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Lembre quais acentos diferenciais o Acordo manteve e quais ele eliminou.",
+   "macete": "Ficaram pôr e pôde. Saíram para, pelo, pela e polo."
+  }
+ ]
+}

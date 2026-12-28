@@ -1,0 +1,491 @@
+{
+ "chave": "quiz-pt-pontuacao",
+ "origem": "pacote",
+ "tema": "portugues",
+ "nome": "Pontuação em frases de prova",
+ "assunto": "Pontuacao",
+ "rotulo": "Português",
+ "fonte": {
+  "nome": "Manual de Redação da Presidência da República, 3ª edição, portal gov.br",
+  "url": "https://www.gov.br/cvm/pt-br/assuntos/noticias/anexos/2020/20201222_Manual_Redacao_Presidencia.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Vírgula obrigatória",
+   "pontos": [
+    {
+     "texto": "Oração deslocada para o começo termina em vírgula: Encerrado o plantão, os agentes saíram.",
+     "base": "Oração deslocada"
+    },
+    {
+     "texto": "O vocativo é sempre separado: Motoristas, reduzam a velocidade.",
+     "base": "Vocativo"
+    },
+    {
+     "texto": "A intercalação pede duas vírgulas, uma para abrir e outra para fechar.",
+     "base": "Intercalação"
+    },
+    {
+     "texto": "Antes de mas ligando orações, há vírgula. Depois de mas, só se houver intercalação.",
+     "base": "Conjunção adversativa"
+    }
+   ]
+  },
+  {
+   "titulo": "Vírgula proibida",
+   "pontos": [
+    {
+     "texto": "Não há vírgula entre sujeito e verbo, nem quando o sujeito é uma oração: Quem corre se arrisca.",
+     "base": "Manual, item 11.9.1"
+    },
+    {
+     "texto": "Não se separa um nome do seu complemento: medo de atravessar.",
+     "base": "Manual, item 11.9.1"
+    }
+   ]
+  },
+  {
+   "titulo": "Outros sinais",
+   "pontos": [
+    {
+     "texto": "O ponto e vírgula separa itens que já têm vírgula dentro deles.",
+     "base": "Manual, item 11.9.2"
+    },
+    {
+     "texto": "Os dois-pontos abrem lista, fala, citação ou esclarecimento.",
+     "base": "Manual, item 11.9.3"
+    },
+    {
+     "texto": "Aspas podem marcar ironia. Reticências marcam ideia interrompida. O travessão abre fala no diálogo.",
+     "base": "Aspas, reticências e travessão"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "\"Quem estuda, passa\" está bem pontuado?",
+   "verso": "Não. \"Quem estuda\" é o sujeito, e não se separa sujeito de verbo.",
+   "base": "Sujeito em forma de oração"
+  },
+  {
+   "id": "c02",
+   "frente": "Quando a vírgula do começo da frase é facultativa?",
+   "verso": "Quando separa um adjunto adverbial curto: Hoje, a ponte está fechada.",
+   "base": "Adjunto adverbial curto"
+  },
+  {
+   "id": "c03",
+   "frente": "Qual a diferença entre \"Ana, a chefe saiu\" e \"Ana, a chefe, saiu\"?",
+   "verso": "Na primeira, Ana é chamada. Na segunda, Ana é a chefe.",
+   "base": "Vocativo e aposto"
+  },
+  {
+   "id": "c04",
+   "frente": "Quando usar ponto e vírgula em uma lista?",
+   "verso": "Quando os itens já têm vírgula interna.",
+   "base": "Manual, item 11.9.2"
+  },
+  {
+   "id": "c05",
+   "frente": "A vírgula vem antes ou depois de mas?",
+   "verso": "Antes: O sinal abriu, mas o ônibus não saiu.",
+   "base": "Conjunção adversativa"
+  },
+  {
+   "id": "c06",
+   "frente": "O que as reticências indicam em uma fala cortada?",
+   "verso": "Interrupção da ideia, hesitação ou desistência.",
+   "base": "Reticências"
+  },
+  {
+   "id": "c07",
+   "frente": "Por que uma vírgula só não serve na intercalação?",
+   "verso": "Porque ela separa o sujeito do verbo. A intercalação precisa abrir e fechar.",
+   "base": "Intercalação"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Assinale a frase pontuada corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "Encerrado, o plantão os agentes guardaram as viaturas.",
+    "Encerrado o plantão, os agentes, guardaram as viaturas.",
+    "Encerrado o plantão os agentes guardaram, as viaturas.",
+    "Encerrado o plantão os agentes, guardaram as viaturas.",
+    "Encerrado o plantão, os agentes guardaram as viaturas."
+   ],
+   "correta": "E",
+   "base": "Vírgula: oração reduzida deslocada",
+   "trecho": "Encerrado o prazo, os municípios ficam impedidos",
+   "explicacao": "A oração \"Encerrado o plantão\" indica quando os agentes guardaram as viaturas. Como está antes da principal, é separada por vírgula, logo depois da última palavra dela.",
+   "comentarios": [
+    "A vírgula cortou a oração reduzida ao meio. Ela vai até a palavra plantão.",
+    "A segunda vírgula separa o sujeito, os agentes, do verbo guardaram.",
+    "Falta a vírgula depois de plantão, e a que aparece separa o verbo do seu objeto.",
+    "Falta a vírgula depois de plantão, e a que aparece separa o sujeito do verbo.",
+    "A oração reduzida vem antes da principal e termina na vírgula. Nada separa o sujeito do verbo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Descubra onde termina a primeira oração e onde começa o sujeito da segunda.",
+   "macete": "Oração deslocada para o começo: a vírgula vem no fim dela."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Assinale a frase em que a vírgula e o ponto e vírgula foram usados corretamente.",
+   "alternativas": [
+    "Vieram Ana, de Itaitinga; Caio, de Jaguaribe; e Rui, de Fortaleza.",
+    "Vieram Ana; de Itaitinga, Caio; de Jaguaribe, e Rui; de Fortaleza.",
+    "Vieram; Ana, de Itaitinga; Caio, de Jaguaribe; e Rui, de Fortaleza.",
+    "Vieram Ana, de Itaitinga; Caio; de Jaguaribe; e Rui, de Fortaleza.",
+    "Vieram Ana, de Itaitinga; Caio, de Jaguaribe; e Rui; de Fortaleza."
+   ],
+   "correta": "A",
+   "base": "Ponto e vírgula em lista com vírgulas internas",
+   "trecho": "separa estruturas coordenadas já portadoras de vírgulas internas",
+   "explicacao": "Quando cada item da lista já tem vírgula, o ponto e vírgula separa os itens. Assim, o leitor entende que são três pessoas, e não seis elementos soltos.",
+   "comentarios": [
+    "A vírgula separa cada nome da sua cidade, e o ponto e vírgula separa uma pessoa da outra.",
+    "Os sinais estão trocados. O ponto e vírgula separou cada pessoa da própria cidade.",
+    "O ponto e vírgula depois de vieram separa o verbo do sujeito, o que não é permitido.",
+    "O ponto e vírgula depois de Caio separa o nome da cidade dele. Ali cabe só a vírgula.",
+    "O ponto e vírgula depois de Rui quebra o padrão da lista. O certo é \"Rui, de Fortaleza\"."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Pense em cada pessoa com a sua cidade como um único item da lista.",
+   "macete": "Item com vírgula dentro: ponto e vírgula entre os itens."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Em \"O candidato deve levar três itens: documento, caneta e água\", os dois-pontos servem para:",
+   "alternativas": [
+    "introduzir a fala de alguém.",
+    "separar orações coordenadas.",
+    "anunciar uma enumeração.",
+    "indicar um verbo omitido.",
+    "marcar uma citação textual."
+   ],
+   "correta": "C",
+   "base": "Dois-pontos: enumeração",
+   "explicacao": "Os dois-pontos abrem o que foi anunciado: uma lista, uma fala, uma citação ou um esclarecimento. A expressão \"três itens\" anuncia a lista que vem a seguir.",
+   "comentarios": [
+    "Ninguém fala na frase. Depois do sinal vem uma lista de objetos.",
+    "Depois do sinal não há oração, porque não há verbo. Há só três nomes.",
+    "Depois de \"três itens\", os dois-pontos abrem a lista que diz quais são eles.",
+    "A omissão de verbo é marcada pela vírgula, como em \"Um levou água; o outro, café\".",
+    "Não há trecho copiado de outro texto, nem aspas. Há uma lista do próprio autor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Olhe o que vem depois do sinal e a que termo da primeira parte isso se liga.",
+   "macete": "Dois-pontos abrem: lista, fala, citação ou explicação."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Leia: O ônibus quebrou, e a \"pressa\" do motorista durou três horas. As aspas em \"pressa\" indicam:",
+   "alternativas": [
+    "fala de outra pessoa.",
+    "ironia.",
+    "título de obra.",
+    "palavra estrangeira.",
+    "palavra inventada."
+   ],
+   "correta": "B",
+   "base": "Aspas: ironia",
+   "trecho": "queremos transmitir ironia, dúvida, surpresa ou crítica",
+   "explicacao": "As aspas podem avisar que a palavra não está no sentido comum. Três horas de demora são o oposto de pressa, e esse contraste cria a ironia.",
+   "comentarios": [
+    "A frase não cita ninguém. A palavra é do próprio autor, usada com outro sentido.",
+    "Quem demora três horas não tem pressa. As aspas mostram que a palavra quer dizer o contrário.",
+    "Pressa não é nome de livro, filme ou música na frase. É uma palavra comum.",
+    "Pressa é palavra da língua portuguesa e não precisaria de aspas por esse motivo.",
+    "Pressa já existe no idioma. As aspas marcam o sentido, e não uma criação do autor."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Compare o sentido da palavra com o tempo informado na frase.",
+   "macete": "Aspas em palavra comum que diz o contrário do fato: ironia."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Em um diálogo escrito em linhas separadas e sem aspas, o sinal usado para marcar a mudança de quem fala é:",
+   "alternativas": [
+    "o hífen.",
+    "o ponto e vírgula.",
+    "o parêntese.",
+    "o travessão.",
+    "o asterisco."
+   ],
+   "correta": "D",
+   "base": "Travessão no diálogo",
+   "trecho": "indicar a mudança de interlocutor nos diálogos",
+   "explicacao": "O travessão indica a mudança de interlocutor no diálogo e também pode isolar uma explicação no meio da frase. A banca o confunde com o hífen, que é mais curto e só liga partes de palavras.",
+   "comentarios": [
+    "O hífen é menor e serve para unir elementos de palavras, como em guarda-chuva.",
+    "O ponto e vírgula separa partes de uma mesma frase. Ele não abre fala.",
+    "Os parênteses isolam uma informação acessória. Eles não indicam troca de interlocutor.",
+    "O travessão abre a fala de cada pessoa e mostra ao leitor que o interlocutor mudou.",
+    "O asterisco costuma remeter a uma nota. Ele não é sinal de diálogo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Lembre como as falas dos personagens aparecem em um conto.",
+   "macete": "Travessão abre fala. Hífen une palavra."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Compare: I. \"Paulo, o agente chegou.\" II. \"Paulo, o agente, chegou.\" É correto afirmar que:",
+   "alternativas": [
+    "em I, alguém avisa Paulo; em II, Paulo é o agente.",
+    "em I, Paulo é o agente; em II, alguém avisa Paulo.",
+    "nas duas, Paulo é o agente que chegou.",
+    "nas duas, alguém avisa Paulo da chegada.",
+    "em I, há erro, pois falta uma vírgula."
+   ],
+   "correta": "A",
+   "base": "Vírgula, vocativo e aposto",
+   "explicacao": "Uma vírgula muda tudo. Em I, Paulo é vocativo, e o agente é o sujeito. Em II, Paulo é o sujeito, e \"o agente\", entre vírgulas, é aposto.",
+   "comentarios": [
+    "Em I, Paulo é chamado, e quem chegou foi o agente. Em II, \"o agente\" explica quem é Paulo.",
+    "Os sentidos estão trocados. Com uma vírgula, Paulo é vocativo. Com duas, o agente é aposto.",
+    "Em I, Paulo só recebe o aviso. O sujeito do verbo chegou é o agente.",
+    "Em II, ninguém é chamado. A frase conta que Paulo, que é agente, chegou.",
+    "A frase está correta. Uma vírgula basta para separar o vocativo que abre a frase."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Em cada frase, pergunte quem chegou.",
+   "macete": "Chamou: vocativo. Explicou entre vírgulas: aposto."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Assinale a frase pontuada corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "O sinal abriu mas, o ônibus não saiu.",
+    "O sinal, abriu mas o ônibus não saiu.",
+    "O sinal abriu, mas o ônibus, não saiu.",
+    "O sinal abriu, mas, o ônibus não saiu.",
+    "O sinal abriu, mas o ônibus não saiu."
+   ],
+   "correta": "E",
+   "base": "Vírgula antes de mas",
+   "explicacao": "Antes de mas, porém e contudo, quando ligam orações, há vírgula. Depois de mas, só haveria vírgula se viesse um trecho intercalado, como em \"mas, por sorte, ninguém caiu\".",
+   "comentarios": [
+    "A vírgula está do lado errado da conjunção. Ela vem antes de mas.",
+    "A vírgula separa o sujeito, o sinal, do verbo abriu. E falta a vírgula antes de mas.",
+    "A segunda vírgula separa o sujeito, o ônibus, do verbo saiu.",
+    "Não há termo intercalado depois de mas. A segunda vírgula sobra.",
+    "A vírgula vem antes da conjunção adversativa mas, que liga duas orações opostas."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Ache a conjunção e confira de que lado dela a vírgula deve ficar.",
+   "macete": "Vírgula antes de mas, não depois."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Assinale a frase pontuada corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "O agente, depois da reunião voltou ao posto.",
+    "O agente depois da reunião, voltou ao posto.",
+    "O agente, depois da reunião, voltou ao posto.",
+    "O agente, depois, da reunião voltou ao posto.",
+    "O agente depois, da reunião, voltou ao posto."
+   ],
+   "correta": "C",
+   "base": "Vírgula: intercalação entre sujeito e verbo",
+   "explicacao": "O sujeito é o agente, e o verbo é voltou. O que entra no meio precisa de duas vírgulas, uma para abrir e outra para fechar. Com uma só, o sujeito fica separado do verbo.",
+   "comentarios": [
+    "Falta fechar a intercalação. Uma vírgula sozinha ali separa o sujeito do verbo.",
+    "Falta abrir a intercalação. A vírgula que sobrou fica entre o sujeito e o verbo.",
+    "O trecho intercalado fica entre duas vírgulas, e o sujeito se liga ao verbo sem corte.",
+    "As vírgulas partiram a expressão \"depois da reunião\", que deve ficar inteira.",
+    "A intercalação começa em \"depois\", e não em \"da reunião\". A expressão foi cortada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Retire a expressão de tempo. O que sobra deve formar uma frase sem vírgula.",
+   "macete": "Intercalação é porta: abre com vírgula e fecha com vírgula."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Assinale a frase em que a vírgula é obrigatória, segundo a norma-padrão.",
+   "alternativas": [
+    "Hoje, a ponte está fechada.",
+    "Amanhã, haverá simulado.",
+    "Aqui, ninguém buzina.",
+    "Motoristas, reduzam a velocidade.",
+    "À noite, a rua fica vazia."
+   ],
+   "correta": "D",
+   "base": "Vírgula obrigatória e facultativa",
+   "explicacao": "O vocativo não faz parte da oração e por isso é sempre isolado. Já o adjunto adverbial curto, no começo da frase, aceita a vírgula ou a dispensa.",
+   "comentarios": [
+    "Hoje é adjunto adverbial curto no começo da frase. A vírgula pode sair sem erro.",
+    "Amanhã é adjunto curto, de uma palavra só. A vírgula é opcional.",
+    "Aqui é adjunto de lugar, curto e deslocado. A vírgula apenas dá destaque.",
+    "Motoristas são as pessoas chamadas. O vocativo é sempre separado por vírgula.",
+    "À noite é adjunto curto. \"À noite a rua fica vazia\" também está correto."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Retire a vírgula de cada frase e pergunte que papel tem a primeira palavra.",
+   "macete": "Vocativo: vírgula sempre. Adjunto curto no começo: vírgula se quiser."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Assinale a frase em que a vírgula está errada porque separa um nome do seu complemento.",
+   "alternativas": [
+    "A moradora, de medo, não atravessou a avenida.",
+    "A moradora tinha medo, de atravessar a avenida.",
+    "A moradora, atravessou a avenida com medo.",
+    "A moradora atravessou, a avenida com medo.",
+    "Com medo, a moradora não atravessou a avenida."
+   ],
+   "correta": "B",
+   "base": "Vírgula entre nome e complemento",
+   "trecho": "entre verbos ou nomes e seus complementos",
+   "explicacao": "A proibição não vale só para sujeito, verbo e objeto. Um nome como medo, necessidade ou certeza também não se separa do seu complemento.",
+   "comentarios": [
+    "De medo indica causa e está intercalado. As duas vírgulas estão corretas.",
+    "Medo pede complemento: medo de quê? De atravessar a avenida. A vírgula corta essa ligação.",
+    "Há erro, mas de outro tipo: a vírgula separa o sujeito do verbo.",
+    "Há erro, mas de outro tipo: a vírgula separa o verbo do objeto direto.",
+    "A expressão está deslocada para o começo da frase, e a vírgula está correta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Procure o substantivo que ficou com o sentido incompleto antes da vírgula.",
+   "macete": "Sujeito, verbo, nome e complementos andam juntos, sem vírgula."
+  },
+  {
+   "id": "q11",
+   "enunciado": "Em \"Eu ia avisar, mas... deixe para lá\", as reticências indicam:",
+   "alternativas": [
+    "interrupção do que se ia dizer.",
+    "corte em um texto citado.",
+    "fim de uma pergunta indireta.",
+    "começo de uma enumeração.",
+    "omissão do verbo da oração."
+   ],
+   "correta": "A",
+   "base": "Reticências: interrupção",
+   "trecho": "Reticências na interrupção de ideias",
+   "explicacao": "Depois de \"mas\", viria uma explicação, que a pessoa preferiu não dar. As reticências mostram essa parada, que pode sugerir dúvida, hesitação ou desistência.",
+   "comentarios": [
+    "A pessoa começa a explicar e desiste. As reticências marcam a ideia que ficou no meio.",
+    "Esse uso existe em citações, em geral com parênteses ou colchetes. Aqui não há texto citado.",
+    "A frase não pergunta nada, nem de forma indireta. A pessoa desiste de dar uma explicação.",
+    "Quem anuncia uma lista são os dois-pontos. Depois do sinal não há lista nenhuma.",
+    "A omissão do verbo é marcada pela vírgula. As reticências, aqui, param a frase inteira."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Imagine a frase falada e pense no que acontece com a voz logo depois de \"mas\".",
+   "macete": "Reticências: a ideia parou no meio ou ficou no ar."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Assinale a frase pontuada corretamente, segundo a norma-padrão.",
+   "alternativas": [
+    "Quem estaciona na calçada, atrapalha os pedestres.",
+    "Quem estaciona, na calçada atrapalha os pedestres.",
+    "Quem estaciona na calçada atrapalha os pedestres.",
+    "Quem, estaciona na calçada atrapalha os pedestres.",
+    "Quem estaciona na calçada atrapalha, os pedestres."
+   ],
+   "correta": "C",
+   "base": "Vírgula e sujeito em forma de oração",
+   "explicacao": "Troque a oração por \"ele\": Ele atrapalha os pedestres. O sujeito pode ser longo e ter verbo próprio, mas a regra não muda: nada de vírgula entre ele e o verbo.",
+   "comentarios": [
+    "A vírgula separa o sujeito, que é uma oração inteira, do verbo atrapalha.",
+    "A vírgula sozinha corta o sujeito ao meio e separa o verbo estaciona do lugar.",
+    "\"Quem estaciona na calçada\" é o sujeito de atrapalha. Entre sujeito e verbo não há vírgula.",
+    "A vírgula separa quem, sujeito de estaciona, do seu verbo.",
+    "A vírgula separa o verbo atrapalha do objeto direto, os pedestres."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Troque a parte que começa com \"quem\" pela palavra \"ele\" e releia.",
+   "macete": "Troque a oração por \"ele\": ele atrapalha. Sem vírgula antes do verbo."
+  }
+ ]
+}
