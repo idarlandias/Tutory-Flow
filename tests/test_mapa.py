@@ -135,8 +135,8 @@ def test_destaque_da_troca_e_montado_pelo_template(cliente):
     """A palavra trocada sai em <strong> escrito pelo template; o texto do
     arquivo passa pelo escape do Jinja (nada de |safe)."""
     html = cliente.get("/mapa").text
-    assert re.search(r'<strong class="[^"]*text-rose-400">poderá</strong>', html)
-    assert re.search(r'<strong class="[^"]*text-emerald-400">deverá</strong>', html)
+    assert re.search(r'<strong class="troca-errada">poderá</strong>', html)
+    assert re.search(r'<strong class="troca-certa">deverá</strong>', html)
     assert "<mark>" not in html
     fonte = (mapa.ARQUIVO.parents[1] / "templates" / "mapa.html").read_text(encoding="utf-8")
     assert "|safe" not in fonte and "| safe" not in fonte

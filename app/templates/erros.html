@@ -64,7 +64,7 @@
   {# ---------- registrar ---------- #}
   <details id="registrar" class="bloco secao resto"{% if not p.total %} open{% endif %}>
     <summary><h2>Registrar um erro</h2>{{ ico('baixo') }}</summary>
-    <form method="post" action="/erros" class="formulario">
+    <form method="post" action="/erros" class="formulario de-erro">
       <label class="cx">Assunto
         <select name="assunto_id" required>
           {% for a in assuntos %}<option value="{{ a.id }}">{{ a.disciplina.nome|pt }}: {{ a.nome|pt }}</option>

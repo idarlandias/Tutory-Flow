@@ -25,8 +25,7 @@ from app.config import BASE_DIR
 
 TEMPLATES = Path(BASE_DIR) / "app" / "templates"
 
-PAINEL = ["desempenho.html"]
-PAINEL_NOVO = ["dashboard.html", "agenda.html"]
+PAINEL = ["dashboard.html", "agenda.html", "desempenho.html"]
 LEITURA = ["cobertura.html", "apostas.html", "erros.html", "cronograma.html"]
 
 
@@ -42,20 +41,8 @@ def _fonte(nome: str) -> str:
 @pytest.mark.parametrize("arquivo", PAINEL)
 def test_telas_de_painel_usam_a_tela_grande(arquivo):
     fonte = _fonte(arquivo)
-    assert "2xl:max-w-[1760px]" in fonte, (
-        f"{arquivo} e painel: em monitor grande tem que crescer, "
-        "senao sobra faixa vazia dos dois lados"
-    )
-    # o header acompanha o conteudo, senao a barra fica deslocada do corpo
-    assert fonte.count("2xl:max-w-[1760px]") >= 2, (
-        f"{arquivo}: o header precisa da mesma largura do main"
-    )
-
-
-@pytest.mark.parametrize("arquivo", PAINEL_NOVO)
-def test_painel_na_base_nova_usa_a_tela_grande(arquivo):
-    fonte = _fonte(arquivo)
     assert "{% block largura %} tela{% endblock %}" in fonte, "o topo acompanha o conteudo"
+    # sem crescer, sobra faixa vazia dos dois lados em monitor grande
     assert "centro tela" in fonte
     assert ".centro.tela { max-width: 1760px; }" in _monitor_grande()
 
@@ -94,12 +81,12 @@ def test_meta_empilha_cronometro_e_botoes_no_celular():
 
 
 def test_desempenho_nao_empurra_a_tela_do_celular():
-    """Duas causas ja vazaram a largura aqui: a grade sem grid-cols-1 e a
+    """Duas causas ja vazaram a largura aqui: a tabela de seis colunas e a
     disciplina (nome comprido) sem poder encolher ao lado do assunto."""
     fonte = _fonte("desempenho.html")
-    assert '<div class="grid grid-cols-1 gap-4 lg:grid-cols-3">' in fonte
+    assert "<table" not in fonte, "tabela larga so cabia rolando para o lado"
+    visual = (Path(BASE_DIR) / "app" / "static" / "visual.css").read_text(encoding="utf-8")
+    assert "*, *::before, *::after { box-sizing: border-box; min-width: 0; }" in visual
     bloco = fonte[fonte.index("Assuntos mais fracos"):]
     bloco = bloco[:bloco.index("</ul>")]
-    assert "shrink-0 text-xs" not in bloco, "a disciplina voltou a nao encolher"
-    assert bloco.count("block truncate") == 2
-
+    assert 'class="cresce"' in bloco and "nowrap" not in bloco
