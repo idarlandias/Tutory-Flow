@@ -615,6 +615,29 @@ trocado. A meta de lei seca da tela Hoje abre o bloco.
 - **Tabela de infracoes** (`/lei-seca/infracoes`): arts. 162 a 255, com coluna para esconder.
 - Tabela nova no banco: `lei_seca_tentativas`.
 
+### Sessao do dia, licoes e voltas (`/sessao`, `/licoes`, `/voltas`)
+
+O metodo do app, tirado de pesquisa sobre como se aprende para prova. As fontes, com numero, limite
+e endereco, estao em `app/dados/metodo_fontes.yaml` e na tela `/metodo`.
+
+- **Sessao** (`app/services/metodo.py`): voce escolhe 25, 50 ou 90 minutos e o app leva de um passo ao
+  outro: o que vence hoje, materia nova e um fechamento misturado de 10 questoes. Materia nova comeca
+  pela pergunta (licao, ou quiz e depois so o que faltou). O nucleo vem primeiro, e no maximo um bloco
+  de apoio fecha a sessao.
+- **Licao** (`app/licoes/`, `app/services/licoes.py`): um bloco de lei em 3 a 7 ideias. Caso para
+  tentar, regra em portugues claro com desenho, letra da lei, a troca da banca, macete quando ha um
+  bom, e um mapa que volta com buracos. Formato e regras em `app/licoes/_LEIAME.md`. Entra tambem pelo
+  banco (`quiz_pacotes`, tipo `licao`).
+- **Voltas** (`app/services/voltas.py`): cada resposta leva um grau de certeza. Errou, volta amanha, e
+  o erro dito com certeza passa na frente. Acertou sem certeza, volta em 2 dias. Tres acertos com
+  certeza em dias diferentes, aprendida. Nada e marcado para depois da prova.
+- **Dose**: os blocos ate a prova se repartem por ponto do edital, com um bloco no minimo por assunto,
+  para nenhuma disciplina zerar. Abaixo de 50% a disciplina ganha peso; com 80% e a quota feita, o
+  assunto sai da fila. Em `/metodo` da para trocar o plano ativo por um montado assim; o antigo fica
+  guardado e nada muda sem a confirmacao na tela.
+- Tabelas novas, criadas sozinhas no boot: `voltas`, `respostas_metodo` e `sessoes_metodo`. Nenhuma
+  tabela antiga muda. Nao ha chamada a API paga.
+
 ## Estrutura
 
 ```
@@ -627,6 +650,7 @@ app/
   routers/         # paginas, planos, metas, desempenho
   services/        # planner, scheduler, revisao, stats, seed, conteudo, estudo
   conteudo/        # resumo, flashcards e questoes por assunto (YAML)
+  licoes/          # licoes de lei: caso, regra, desenho e mapa (YAML)
   templates/       # Jinja2 + HTMX
   static/          # cronometro (Alpine) e css
 seeds/             # editais em YAML

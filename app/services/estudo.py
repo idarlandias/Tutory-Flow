@@ -31,6 +31,7 @@ from app.models import (
     Plano,
     ProvaEstudo,
     RespostaEstudo,
+    RespostaMetodo,
 )
 from app.services import conteudo as acervo
 from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, Cartao, Conteudo, Questao
@@ -243,20 +244,29 @@ def anotar_erro(
     return True
 
 
-def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int:
+def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None, voltar: bool = True) -> int:
     """Corrige a prova e manda os erros para o caderno. Devolve quantos erros
-    entraram no caderno (0 quando o assunto nao esta no plano ativo)."""
+    entraram no caderno (0 quando o assunto nao esta no plano ativo).
+
+    Com `voltar`, a questao errada tambem ganha dia para voltar (services/voltas)."""
+    from app.services import voltas
+
     if prova.concluida_em:
         return 0
     conteudo = acervo.por_chave(prova.conteudo_chave)
     # a meta pode ter sido apagada por um replanejamento: so liga se existir
     meta = db.get(Meta, prova.meta_id) if prova.meta_id else None
     assunto = _assunto_no_plano(db, plano, conteudo.assuntos, meta) if conteudo else None
+    # quiz comecado numa sessao e terminado aqui: o que foi respondido la ja tem volta
+    ja_marcadas = set(db.scalars(select(RespostaMetodo.chave).where(
+        RespostaMetodo.em >= prova.criada_em, RespostaMetodo.sessao_id.is_not(None))))
     acertos = 0
     no_caderno = 0
     for resposta in prova.respostas:
         questao = acervo.questao(resposta.questao_chave)
         resposta.correta = bool(questao and resposta.marcada == questao.correta)
+        if voltar and questao is not None and f"q:{questao.chave}" not in ja_marcadas:
+            voltas.registrar(db, voltas.chave_da_questao(questao.chave), resposta.correta, None, "quiz")
         if resposta.correta:
             acertos += 1
             continue

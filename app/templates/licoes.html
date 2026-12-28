@@ -1,0 +1,24 @@
+{% extends "visual_base.html" %}
+{% block titulo %}Lições · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block palco %}
+<header class="campo sessao-topo"><div class="centro">
+  <h1>Lições de lei</h1>
+  <p class="sub">Um caso, sua tentativa, a regra em português claro e o desenho. A letra da lei vem no fim, já com sentido.</p>
+</div></header>
+<div class="centro">
+  {% if proxima %}
+  <div class="sobe"><a class="grande" href="/licao/{{ proxima.chave }}"><span class="fala"><b>{{ proxima.nome }}</b><small>{{ proxima.minutos }} minutos, {{ proxima.ideias | length }} ideias</small></span><span class="redondo">{{ ico('seta') }}</span></a></div>
+  {% endif %}
+  <p class="fraco" style="margin-top: 18px">{{ feitas }} de {{ itens | length }} feitas</p>
+  <div class="novos">
+    {% for i in itens %}
+    <a class="linha-quiz" href="/licao/{{ i.licao.chave }}">{{ figura('icone-' ~ i.licao.tema, '', 112) }}
+      <span class="cresce"><b>{{ i.licao.nome }}</b><small>{{ i.licao.promessa }}</small></span>
+      {% if i.feita %}<span class="ok">{{ ico('certo') }}<span class="so-voz">feita</span></span>{% else %}{{ ico('seta') }}{% endif %}</a>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

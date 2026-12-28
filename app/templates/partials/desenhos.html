@@ -1,0 +1,154 @@
+{# Desenhos das licoes, feitos para o app: a licao so traz os dados (ver
+   app/services/licoes.py) e a cena sai daqui, sempre com a mesma cara.
+   As cores vao no proprio traco porque a cena e a mesma no claro e no escuro.
+   O texto dentro da cena tem 15px ou mais num celular de 360px. #}
+
+{% set COR = {'A': '#2f7fd1', 'B': '#ffc52e', 'C': '#e8695f', 'D': '#7a5bd0'} %}
+
+{# visto de cima, de frente para o alto, com o centro em 0,0 #}
+{% macro veiculo(tipo, cor='#2f7fd1') -%}
+{%- if tipo == 'moto' -%}
+<rect x="-3.5" y="-24" width="7" height="48" rx="3.5" fill="#1b2a31"/><rect x="-11" y="-13" width="22" height="4" rx="2" fill="#1b2a31"/>
+<rect x="-7" y="-9" width="14" height="24" rx="6" fill="{{ cor }}"/><circle cy="0" r="7.5" fill="#f4f7f7" stroke="#1b2a31" stroke-width="2"/>
+{%- elif tipo == 'bicicleta' -%}
+<rect x="-1.5" y="-25" width="3" height="50" rx="1.5" fill="#1b2a31"/><rect x="-12" y="-13" width="24" height="3" rx="1.5" fill="#1b2a31"/>
+<ellipse cy="3" rx="9" ry="7" fill="{{ cor }}"/><circle cy="0" r="6.5" fill="#f4f7f7" stroke="#1b2a31" stroke-width="2"/>
+{%- elif tipo == 'pedestre' -%}
+<ellipse cx="-5" cy="-7" rx="3.5" ry="6" fill="#1b2a31"/><ellipse cx="5" cy="6" rx="3.5" ry="6" fill="#1b2a31"/>
+<ellipse rx="15" ry="7.5" fill="{{ cor }}"/><circle r="6.5" fill="#6b4630"/>
+{%- elif tipo in ('onibus', 'bonde') -%}
+<rect x="-17" y="-42" width="34" height="84" rx="7" fill="{{ cor }}" stroke="#1b2a31" stroke-width="2"/><rect x="-13" y="-38" width="26" height="9" rx="3" fill="#1b2a31"/>
+<rect x="-9" y="-18" width="18" height="14" rx="3" fill="#ffffff" opacity=".55"/><rect x="-9" y="12" width="18" height="14" rx="3" fill="#ffffff" opacity=".55"/>
+{%- elif tipo == 'caminhao' -%}
+<rect x="-14" y="-41" width="28" height="22" rx="6" fill="{{ cor }}" stroke="#1b2a31" stroke-width="2"/><rect x="-11" y="-37" width="22" height="8" rx="3" fill="#1b2a31"/>
+<rect x="-17" y="-17" width="34" height="58" rx="3" fill="#dfe6e8" stroke="#1b2a31" stroke-width="2"/><path d="M-17 -2h34M-17 12h34M-17 26h34" stroke="#9fb0b6" stroke-width="2"/>
+{%- else -%}
+{%- set lata = '#ffffff' if tipo in ('viatura', 'ambulancia') else cor -%}
+<rect x="-15" y="-27" width="30" height="54" rx="10" fill="{{ lata }}" stroke="#1b2a31" stroke-width="2"/>
+<path d="M-11 -11q11 -7 22 0l-2 9h-18z" fill="#1b2a31"/><path d="M-10 19q10 5 20 0l-1 -6h-18z" fill="#1b2a31"/>
+{%- if tipo in ('viatura', 'ambulancia') -%}
+<path d="M-15 -14v28M15 -14v28" stroke="{{ '#e8695f' if tipo == 'ambulancia' else '#2f5fd1' }}" stroke-width="5"/>
+<rect x="-11" y="1" width="11" height="7" rx="2" fill="#e5352b"/><rect x="0" y="1" width="11" height="7" rx="2" fill="{{ '#e5352b' if tipo == 'ambulancia' else '#2f5fd1' }}"/>
+<path d="M-19 -3l-7 -5M-20 5h-8M19 -3l7 -5M20 5h8" stroke="#ffc52e" stroke-width="3" stroke-linecap="round"/>
+{%- endif -%}
+{%- endif -%}
+{%- endmacro %}
+
+{# um veiculo no lugar: giro, letra em pe e o sinal de quem passa ou espera #}
+{% macro posto(v, x, y, giro, frente=60) -%}
+<g transform="translate({{ x }} {{ y }})">
+  <g transform="rotate({{ giro }})">
+    {% if v.estado == 'passa' and v.get('vira') %}
+    <path d="M0 -32v-14q0 -14 {{ '14' if v.vira == 'direita' else '-14' }} -14h{{ '22' if v.vira == 'direita' else '-22' }}" fill="none" stroke="#5fdc9d" stroke-width="8" stroke-linecap="round"/>
+    <path d="M{{ '34 -72l16 12l-16 12z' if v.vira == 'direita' else '-34 -72l-16 12l16 12z' }}" fill="#5fdc9d"/>
+    {% elif v.estado == 'passa' %}
+    <path d="M0 -34V-{{ frente }}" stroke="#5fdc9d" stroke-width="8" stroke-linecap="round"/><path d="M-12 -{{ frente }}h24l-12 -17z" fill="#5fdc9d"/>
+    {% elif v.estado == 'espera' %}<path d="M-20 -37h40" stroke="#ff6b5e" stroke-width="8" stroke-linecap="round"/>{% endif %}
+    {{ veiculo(v.tipo, COR.get(v.nome, '#8fa3aa')) }}
+  </g>
+  {% if v.nome %}<circle r="12.5" fill="#ffffff" stroke="#1b2a31" stroke-width="2"/><text y="6" text-anchor="middle" font-family="Overpass, sans-serif" font-size="17" font-weight="900" fill="#12303a">{{ v.nome }}</text>{% endif %}
+</g>
+{%- endmacro %}
+
+{% macro cruzamento(d) -%}
+<svg viewBox="0 0 320 236" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="320" height="236" fill="#4f9a6d"/>
+  {% if d.forma == 'rodovia' %}
+  <path d="M116 236V160h88v76z" fill="#c9d3d2"/><path d="M122 236V150h76v86z" fill="#46555c"/><path d="M160 236V176" stroke="#ffffff" stroke-width="4" stroke-dasharray="12 10"/>
+  <rect y="58" width="320" height="120" fill="#5d6d74"/><rect y="66" width="320" height="104" fill="#36444b"/>
+  <path d="M0 74h320M0 162h122M198 162h122" stroke="#ffffff" stroke-width="3"/><path d="M0 115h320M0 121h320" stroke="#ffc52e" stroke-width="3"/>
+  <rect x="210" y="16" width="96" height="30" rx="6" fill="#1f6b45" stroke="#ffffff" stroke-width="2"/><text x="258" y="37" text-anchor="middle" font-family="Overpass, sans-serif" font-size="17" font-weight="800" fill="#ffffff">Rodovia</text>
+  {% elif d.forma == 'lote' %}
+  <rect y="58" width="320" height="124" fill="#c9d3d2"/><rect y="70" width="320" height="100" fill="#46555c"/><path d="M0 120h320" stroke="#ffc52e" stroke-width="4" stroke-dasharray="14 11"/>
+  <rect x="136" y="170" width="92" height="66" fill="#d8c7a4"/><path d="M136 176v60M228 176v60" stroke="#8a7a58" stroke-width="5"/>
+  <rect x="24" y="192" width="86" height="44" rx="4" fill="#f0e6d2" stroke="#8a7a58" stroke-width="3"/><path d="M18 196l49 -20 49 20z" fill="#b5523f"/>
+  {% elif d.forma == 'rotatoria' %}
+  <path d="M110 0h100v236h-100zM0 68h320v100H0z" fill="#c9d3d2"/><circle cx="160" cy="118" r="96" fill="#c9d3d2"/>
+  <path d="M120 0h80v236h-80zM0 78h320v80H0z" fill="#46555c"/><circle cx="160" cy="118" r="88" fill="#46555c"/>
+  <path d="M160 0v24M160 212v24M0 118h64M256 118h64" stroke="#ffc52e" stroke-width="4" stroke-dasharray="10 8"/>
+  <circle cx="160" cy="118" r="34" fill="#c9d3d2"/><circle cx="160" cy="118" r="28" fill="#3b7f58"/>
+  <path d="M178 108a20 20 0 1 0 1 18" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round"/><path d="M186 112l4 15l-19 -4z" fill="#ffffff"/>
+  {% else %}
+  <path d="M108 0h104v236h-104zM0 66h320v104H0z" fill="#c9d3d2"/><path d="M118 0h84v236h-84zM0 76h320v84H0z" fill="#46555c"/>
+  <path d="M160 0v62M160 174v62M0 118h104M216 118h104" stroke="#ffc52e" stroke-width="4" stroke-dasharray="12 9"/>
+  {% endif %}
+  {% for v in d.veiculos | sort(attribute='estado') %}
+  {% if v.em == 'dentro' %}
+    {% if v.estado == 'passa' %}<path d="M137 173q44 21 73 -12" fill="none" stroke="#5fdc9d" stroke-width="8" stroke-linecap="round"/><path d="M205 151l19 -9l-3 21z" fill="#5fdc9d"/>{% endif %}
+    {{ posto({'tipo': v.tipo, 'nome': v.nome, 'estado': ''}, 107, 148, 150) }}
+  {% elif v.em == 'sul' %}{{ posto(v, 182 if d.forma != 'rodovia' else 179, 206 if d.forma != 'rotatoria' else 209, 0, 84) }}
+  {% elif v.em == 'leste' %}{{ posto(v, 268, 97 if d.forma != 'rodovia' else 94, 270, 88) }}
+  {% elif v.em == 'oeste' %}{{ posto(v, 52, 139 if d.forma != 'rodovia' else 142, 90, 88) }}
+  {% else %}{{ posto(v, 138, 32, 180, 84) }}{% endif %}
+  {% endfor %}
+</svg>
+{%- endmacro %}
+
+{% macro pista(d) -%}
+{%- set X = {'esquerda': 122, 'direita': 190, 'lateral': 254} -%}
+{%- set Y = {'frente': 56, 'meio': 124, 'atras': 196} -%}
+<svg viewBox="0 0 320 236" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <rect width="320" height="236" fill="#4f9a6d"/>
+  {% if d.lateral == 'calcada' %}<rect x="224" width="62" height="236" fill="#d5dcdb"/><path d="M226 0v236" stroke="#8f9da0" stroke-width="5"/>
+  {% elif d.lateral == 'acostamento' %}<rect x="224" width="62" height="236" fill="#66767d"/>
+  {% elif d.lateral == 'ciclofaixa' %}<rect x="224" width="62" height="236" fill="#a9483e"/>{% endif %}
+  <rect x="88" width="136" height="236" fill="#46555c"/>
+  <path d="M92 0v236{{ 'M220 0v236' if d.lateral != 'calcada' }}" stroke="#ffffff" stroke-width="4"/>
+  {% set tinta = '#ffc52e' if d.sentidos == 'dois' else '#ffffff' %}
+  {% if d.linha == 'tracejada' %}<path d="M156 0v236" stroke="{{ tinta }}" stroke-width="5" stroke-dasharray="20 16"/>
+  {% elif d.linha == 'continua' %}<path d="M156 0v236" stroke="{{ tinta }}" stroke-width="5"/>
+  {% elif d.linha == 'dupla' %}<path d="M152 0v236M160 0v236" stroke="{{ tinta }}" stroke-width="4"/>{% endif %}
+  {% set lado = {'calcada': 'Calçada', 'acostamento': 'Acostamento', 'ciclofaixa': 'Ciclofaixa'}.get(d.lateral, '') %}
+  {% if lado %}<text transform="translate(303 118) rotate(-90)" y="6" text-anchor="middle" font-family="Overpass, sans-serif" font-size="17" font-weight="800" fill="#ffffff">{{ lado }}</text>{% endif %}
+  {% for v in d.veiculos %}{{ posto(v, X[v.faixa], Y[v.pos], 180 if v.rumo == 'desce' else 0, 66) }}{% endfor %}
+</svg>
+{%- endmacro %}
+
+{% macro desenho(d) -%}
+{% if d %}
+<figure class="desenho d-{{ d.tipo }}" role="group" aria-label="{{ d.descricao }}">
+{% if d.tipo == 'cruzamento' %}{{ cruzamento(d) }}
+{% elif d.tipo == 'pista' %}{{ pista(d) }}
+{% elif d.tipo == 'placas' %}
+  <ul class="placas">{% for i in d.itens %}<li><span class="placa-vel{{ ' curta' if i.valor | length > 2 }}">{{ i.valor }}</span><span><b>{{ i.nome }}</b>{% if i.detalhe %}<small>{{ i.detalhe }}</small>{% endif %}</span></li>{% endfor %}</ul>
+{% elif d.tipo == 'regua' %}
+  <ol class="faixas">{% for m in d.marcos %}<li class="{{ m.tom }}" style="--tam: {{ (100 * loop.index / (d.marcos | length)) | round | int }}%"><i aria-hidden="true"></i><span><b>{{ m.ate }}</b> {{ m.nome }}{% if m.detalhe %}<small>{{ m.detalhe }}</small>{% endif %}</span></li>{% endfor %}</ol>
+{% elif d.tipo == 'compara' %}
+  <div class="lados{{ ' tres' if d.lados | length > 2 }}">{% for l in d.lados %}<div class="{{ l.tom }}"><b>{{ l.titulo }}</b><ul>{% for x in l.itens %}<li>{{ x }}</li>{% endfor %}</ul></div>{% endfor %}</div>
+{% elif d.tipo == 'ordem' %}
+  <ol class="escada">{% for i in d.itens %}<li>{% if i.veiculo %}<svg viewBox="-46 -30 92 60" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect x="-46" y="-30" width="92" height="60" rx="14" fill="#5f727a"/><g transform="rotate(90)">{{ veiculo(i.veiculo, ['#2f7fd1', '#ffc52e', '#e8695f', '#7a5bd0'][loop.index0 % 4]) }}</g></svg>{% else %}<i>{{ loop.index }}</i>{% endif %}<span><b>{{ i.nome }}</b>{% if i.detalhe %}<small>{{ i.detalhe }}</small>{% endif %}</span></li>{% endfor %}</ol>
+{% else %}
+  <p class="numerao"><b>{{ d.valor }}</b><span>{{ d.nome }}</span></p>
+{% endif %}
+</figure>
+{% endif %}
+{%- endmacro %}
+
+{# O mapa: um tronco (a rua) e os ramos saindo dele. Uma coluna no celular,
+   para a letra nao encolher; duas em tela larga. Com `buracos`, a palavra
+   vira botao e quem confere e lei-seca.js. #}
+{% macro mapa(licao, buracos=false) -%}
+<div class="mapa-lei">
+  <p class="centro-mapa">{{ licao.centro }}</p>
+  <ul class="ramos">
+    {% for ramo in licao.ramos %}
+    {% set r = loop.index0 %}
+    <li class="ramo r-{{ r + 1 }}">
+      <h3>{{ ramo.titulo }}</h3>
+      <ul>
+        {% for folha in ramo.folhas %}
+        {% set f = loop.index0 %}
+        <li>{% for texto, some in folha %}{% if some and buracos %}<button type="button" class="lacuna" data-lacuna="{{ r }}.{{ f }}.{{ loop.index0 }}" data-palavra="{{ texto }}" aria-label="palavra escondida">?</button>{% elif some %}<b>{{ texto }}</b>{% else %}{{ texto }}{% endif %}{% endfor %}</li>
+        {% endfor %}
+      </ul>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+{%- endmacro %}
+
+{# o mesmo mapa em frases, para o botao Ouvir #}
+{% macro mapa_falado(licao) -%}
+<p>{{ licao.centro }}</p>
+{% for ramo in licao.ramos %}<p>{{ ramo.titulo }}: {% for folha in ramo.folhas %}{% for texto, _ in folha %}{{ texto }}{% endfor %}. {% endfor %}</p>{% endfor %}
+{%- endmacro %}

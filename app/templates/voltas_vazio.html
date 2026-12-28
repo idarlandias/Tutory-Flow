@@ -1,0 +1,18 @@
+{% extends "visual_base.html" %}
+{% block titulo %}Voltas · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, semaforo %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block palco %}
+<header class="campo"><div class="centro">
+  <h1>Nenhuma volta para hoje</h1>
+  <p class="sub">{% if proxima %}A próxima é em {{ proxima.strftime('%d/%m') }}. {% endif %}O que você erra ou acerta sem certeza aparece aqui no dia certo.</p>
+</div></header>
+<div class="centro">
+  <div class="dupla" style="margin-top: 18px">
+    <p class="azulejo"><span class="topo">{{ resumo.aprendendo }}</span><span>Aprendendo</span></p>
+    <p class="azulejo"><span class="topo">{{ resumo.aprendidas }}</span><span>Aprendidas</span></p>
+  </div>
+  <div class="acoes"><a class="b1" href="/sessao">Fazer a sessão de hoje</a><a class="b2" href="/licoes">Ver as lições</a></div>
+</div>
+{% endblock %}

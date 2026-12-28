@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 from app.leis import vigencia
 from app.config import BASE_DIR
 from app.models import Meta, Plano, StatusMeta
-from app.services import temas
+from app.services import licoes, temas
 
 templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
 
@@ -157,6 +157,7 @@ templates.env.filters["textoprova"] = _texto_de_prova
 templates.env.globals["lei_seca_da"] = _lei_seca_da
 templates.env.globals["vigencia"] = vigencia
 templates.env.globals["conteudo_do"] = _conteudo_do
+templates.env.globals["licoes_do"] = lambda conteudo: [x for nome in conteudo.assuntos for x in licoes.do_assunto(nome)]
 templates.env.filters["etiquetas"] = _etiquetas
 templates.env.filters["sem_etiqueta"] = _sem_etiqueta
 templates.env.filters["hm"] = _fmt_hm

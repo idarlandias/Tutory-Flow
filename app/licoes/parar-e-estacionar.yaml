@@ -1,0 +1,285 @@
+chave: parar-e-estacionar
+nome: Parar ou estacionar
+promessa: A diferença que decide a questão, e as distâncias que a banca troca.
+assunto: "Infracoes de transito: classificacao (art. 161-255)"
+rotulo: CTB
+tema: transito
+minutos: 9
+ordem: 40
+fonte:
+  nome: Lei 9.503/1997 (CTB), Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: diferenca
+    titulo: Gente é parada, carga é estacionamento
+    tente:
+      caso: Rua com estacionamento proibido. Um caminhão encosta por cinco minutos, com o motorista dentro, para descarregar caixas.
+      enunciado: Para a lei, isso é
+      alternativas: ["Parada, porque é rápido", "Parada, porque o motorista não saiu", "Estacionamento, porque é carga"]
+      correta: C
+      comentarios:
+        - O relógio não decide. O que decide é para que o veículo está ali.
+        - Motorista ao volante não transforma descarga em parada.
+        - Carga e descarga são consideradas estacionamento, mesmo rápidas.
+    entenda:
+      claro:
+        - Parada é só o tempo de alguém subir ou descer. Carga ou descarga, por mais rápida que seja, é estacionamento.
+        - Onde é proibido estacionar, ainda dá para parar, se não atrapalhar carros nem pedestres.
+      desenho:
+        tipo: compara
+        descricao: "Parada: embarque ou desembarque de passageiros, pelo tempo indispensável. Estacionamento: carga ou descarga, e o que passar desse tempo."
+        lados:
+          - { titulo: Parada, tom: ok, itens: [Passageiro sobe ou desce, Só o tempo indispensável] }
+          - { titulo: Estacionamento, tom: quase, itens: [Carga ou descarga, Ficar além desse tempo] }
+      lei:
+        - artigo: ctb-47
+          onde: [caput, parágrafo único]
+          marcar: ["tempo indispensável para embarque ou desembarque de passageiros", "carga ou descarga", "considerada estacionamento"]
+      troca:
+        de: considerada estacionamento
+        para: considerada parada
+        aviso: Carga é sempre estacionamento, mesmo rápida.
+    perguntas:
+      - id: q1
+        enunciado: A operação de carga ou descarga, segundo o CTB, é considerada
+        alternativas: [parada, estacionamento, "parada, se durar até cinco minutos", imobilização temporária]
+        correta: B
+        comentarios:
+          - "Trocaram: parada é para passageiros."
+          - Art. 47, parágrafo único.
+          - A lei não traz esse prazo.
+          - A lei não usa essa expressão aqui.
+      - id: q2
+        enunciado: Quando proibido o estacionamento na via, a parada deverá restringir-se ao tempo
+        alternativas:
+          - máximo de dois minutos.
+          - indispensável para embarque ou desembarque de passageiros.
+          - necessário para carga ou descarga.
+        correta: B
+        comentarios:
+          - Não há minutos na lei.
+          - Art. 47, desde que não perturbe veículos nem pedestres.
+          - Carga ou descarga é estacionamento, que ali é proibido.
+
+  - id: posicao
+    titulo: Carro em paralelo, moto em pé
+    tente:
+      caso: Rua comum, sem sinalização de vaga. Você vai estacionar uma moto.
+      enunciado: Em que posição ela fica em relação ao meio-fio?
+      alternativas: [Paralela, Perpendicular]
+      correta: B
+      comentarios:
+        - Paralelo é a posição do carro.
+        - Moto fica de frente ou de costas para a guia, em ângulo reto.
+    entenda:
+      claro:
+        - O carro fica no sentido do fluxo, paralelo e junto à guia. A moto fica perpendicular à guia.
+        - Se a rua tem acostamento, todos ficam fora da pista de rolamento.
+      desenho:
+        tipo: compara
+        descricao: "Carro: no sentido do fluxo, paralelo e junto ao meio-fio. Moto: perpendicular e junto ao meio-fio."
+        lados:
+          - { titulo: Carro, itens: [Sentido do fluxo, Paralelo à guia] }
+          - { titulo: Moto, itens: [Perpendicular à guia, "Salvo sinalização em contrário"] }
+      lei:
+        - artigo: ctb-48
+          onde: [caput, "§ 2º"]
+          marcar: ["no sentido do fluxo, paralelo", "duas rodas", "posição perpendicular"]
+      troca:
+        de: posição perpendicular
+        para: posição paralela
+        aviso: A banca dá à moto a posição do carro.
+    perguntas:
+      - id: q1
+        enunciado: O estacionamento dos veículos motorizados de duas rodas será feito em posição
+        alternativas:
+          - paralela à guia da calçada e junto a ela.
+          - perpendicular à guia da calçada e junto a ela, salvo sinalização que determine outra condição.
+          - perpendicular à guia da calçada, sem exceção.
+          - livre, a critério do condutor.
+        correta: B
+        comentarios:
+          - Paralela é a posição dos demais veículos.
+          - Art. 48, § 2º.
+          - A sinalização pode determinar outra condição.
+          - Há regra expressa.
+      - id: q2
+        enunciado: Em via com acostamento, o veículo estacionado deve ficar
+        alternativas: [na pista de rolamento, fora da pista de rolamento]
+        correta: B
+        comentarios:
+          - Na pista é justamente o que a lei proíbe.
+          - Art. 48, § 1º. Vale também para parada e carga.
+
+  - id: afastado
+    titulo: Meio metro, um metro
+    tente:
+      caso: Um carro está estacionado a 70 centímetros do meio-fio.
+      enunciado: Qual é a infração?
+      alternativas: [Nenhuma, Leve, Grave]
+      correta: B
+      comentarios:
+        - A partir de 50 centímetros já há infração.
+        - De 50 centímetros a 1 metro, leve.
+        - Grave é acima de 1 metro.
+    entenda:
+      claro:
+        - De 50 centímetros a 1 metro, leve. Passou de 1 metro, estacionado vira grave.
+        - Se for só parada, acima de 1 metro é média.
+      desenho:
+        tipo: regua
+        descricao: "De 50 centímetros a 1 metro, leve. Mais de 1 metro estacionado, grave. Mais de 1 metro só parado, média."
+        inicio: meio-fio
+        marcos:
+          - { ate: "50 cm a 1 m", nome: leve, detalhe: Parado ou estacionado, tom: ok }
+          - { ate: "Mais de 1 m", nome: média, detalhe: Se for parada, tom: quase }
+          - { ate: "Mais de 1 m", nome: grave, detalhe: Se for estacionamento, tom: nao }
+      lei:
+        - artigo: ctb-181
+          onde: [II, "II, infração", III, "III, infração"]
+          marcar: ["de cinqüenta centímetros a um metro", "leve", "a mais de um metro", "grave"]
+        - artigo: ctb-182
+          onde: [caput, III, "III, infração"]
+          marcar: ["Parar", "média"]
+      troca:
+        de: a mais de um metro
+        para: a mais de cinquenta centímetros
+        aviso: Ela mistura as duas medidas. Cinquenta centímetros é onde começa a leve.
+    perguntas:
+      - id: q1
+        enunciado: Estacionar o veículo afastado da guia da calçada a mais de um metro é infração
+        alternativas: [leve, média, grave, gravíssima]
+        correta: C
+        comentarios:
+          - Leve é de 50 centímetros a 1 metro.
+          - Média é parar, e não estacionar, a mais de 1 metro.
+          - Art. 181, III.
+          - Não chega a gravíssima.
+      - id: q2
+        enunciado: E apenas parar o veículo a mais de um metro da guia?
+        alternativas: [Média, Grave]
+        correta: A
+        comentarios:
+          - Art. 182, III. A mais de 1 metro, parar pesa menos que estacionar.
+          - Grave é estacionar.
+
+  - id: distancias
+    titulo: Esquina 5 metros, ponto de ônibus 10
+    tente:
+      caso: Não há nenhuma marca no chão. Você quer estacionar perto de uma placa de ponto de ônibus.
+      enunciado: Que distância precisa respeitar?
+      alternativas: ["5 metros, só antes", "10 metros, antes e depois", "15 metros, antes e depois"]
+      correta: B
+      comentarios:
+        - Cinco metros é a distância da esquina.
+        - Dez metros para cada lado do marco do ponto.
+        - A lei diz dez.
+    entenda:
+      claro:
+        - Esquina pede 5 metros. Ponto de ônibus sem marca no chão pede 10, antes e depois.
+        - Nos dois casos, infração média, com remoção do veículo.
+      desenho:
+        tipo: compara
+        descricao: "Esquina: a menos de 5 metros é proibido. Ponto de ônibus sem marca no chão: 10 metros antes e depois."
+        lados:
+          - { titulo: Esquina, tom: quase, itens: [Menos de 5 metros, Infração média] }
+          - { titulo: Ponto de ônibus, tom: quase, itens: [10 metros antes e depois, Infração média] }
+      lei:
+        - artigo: ctb-181
+          onde: [caput, I, "I, infração", XIII, "XIII, infração"]
+          marcar: ["a menos de cinco metros", "dez metros antes e depois", "média"]
+      troca:
+        de: a menos de cinco metros
+        para: a menos de dez metros
+        aviso: Ela troca o número da esquina com o do ponto.
+    perguntas:
+      - id: q1
+        enunciado: É infração estacionar nas esquinas e a menos de quantos metros do bordo do alinhamento da via transversal?
+        alternativas: [Três, Cinco, Dez, Quinze]
+        correta: B
+        comentarios:
+          - O número da lei é cinco.
+          - Art. 181, I, infração média.
+          - Dez é o do ponto de ônibus.
+          - Esse número não aparece aqui.
+      - id: q2
+        enunciado: Na falta de sinalização horizontal no ponto de ônibus, o trecho proibido vai de
+        alternativas: ["cinco metros antes a cinco metros depois do marco", "dez metros antes a dez metros depois do marco", "dez metros antes, apenas"]
+        correta: B
+        comentarios:
+          - Cinco é o da esquina.
+          - Art. 181, XIII.
+          - Vale antes e depois.
+
+  - id: pesadas
+    titulo: Só duas são gravíssimas
+    tente:
+      caso: "Quatro carros estacionados: em fila dupla, na calçada, numa ponte e numa vaga de idoso sem credencial."
+      enunciado: Qual comete infração gravíssima?
+      alternativas: [O da fila dupla, O da calçada, O da ponte, O da vaga de idoso]
+      correta: D
+      comentarios:
+        - Fila dupla é grave.
+        - Passeio é grave.
+        - Ponte, viaduto e túnel, grave.
+        - Vaga reservada sem credencial é gravíssima.
+    entenda:
+      claro:
+        - No art. 181 há só duas gravíssimas. Vaga reservada sem credencial e pista de rolamento de estrada, rodovia, via rápida ou com acostamento.
+        - Fila dupla, calçada, ciclovia, cruzamento, ponte, viaduto e túnel são graves.
+      desenho:
+        tipo: compara
+        descricao: "Gravíssimas: vaga de pessoa com deficiência ou idoso sem credencial, e pista de rolamento de estrada, rodovia, trânsito rápido ou via com acostamento. Graves: fila dupla, passeio, ciclovia, cruzamento, ponte, viaduto e túnel."
+        lados:
+          - { titulo: Gravíssima, tom: nao, itens: [Vaga reservada sem credencial, "Pista de estrada, rodovia, via rápida ou com acostamento"] }
+          - { titulo: Grave, tom: quase, itens: [Fila dupla, Calçada e ciclovia, Cruzamento, "Ponte, viaduto e túnel"] }
+      lei:
+        - artigo: ctb-181
+          onde: [V, "V, infração", XI, "XI, infração", XX, "XX, infração"]
+          marcar: ["na pista de rolamento", "gravíssima", "em fila dupla", "grave;", "sem credencial"]
+      troca:
+        de: em fila dupla
+        para: em fila dupla, infração gravíssima
+        aviso: Fila dupla irrita tanto que parece gravíssima. É grave.
+    perguntas:
+      - id: q1
+        enunciado: Estacionar nas vagas reservadas às pessoas com deficiência ou idosos, sem credencial, é infração
+        alternativas: [média, grave, gravíssima, leve]
+        correta: C
+        comentarios:
+          - A natureza é gravíssima.
+          - Grave é a fila dupla.
+          - Art. 181, XX, com multa e remoção.
+          - A natureza é gravíssima.
+      - id: q2
+        enunciado: Estacionar ao lado de outro veículo em fila dupla é infração
+        alternativas: [média, grave, gravíssima]
+        correta: B
+        comentarios:
+          - É grave.
+          - Art. 181, XI.
+          - Gravíssimas são só vaga reservada e pista de rolamento de via rápida ou com acostamento.
+
+mapa:
+  centro: Parar ou estacionar
+  ramos:
+    - titulo: O que é
+      folhas:
+        - "Passageiro sobe ou desce: **parada**"
+        - "Carga ou descarga: **estacionamento**"
+    - titulo: Posição
+      folhas:
+        - "Carro **paralelo** à guia"
+        - "Moto **perpendicular** à guia"
+    - titulo: Distâncias
+      folhas:
+        - "Esquina: **5** metros"
+        - "Ponto de ônibus: **10** metros, antes e depois"
+        - "Da guia, 50 cm a 1 m: **leve**"
+        - "Estacionado a mais de 1 m: **grave**"
+    - titulo: Gravíssimas
+      folhas:
+        - "Vaga reservada sem **credencial**"
+        - "Pista de **rolamento** de estrada, rodovia, via rápida ou com acostamento"

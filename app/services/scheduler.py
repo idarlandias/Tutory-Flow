@@ -56,6 +56,10 @@ def replanejar(
 ) -> ResultadoReplanejamento:
     """Redistribui as metas pendentes do plano a partir de hoje."""
     hoje = hoje or date.today()
+    if plano.opcoes and plano.opcoes.ordem == "metodo":
+        from app.services import metodo
+
+        return metodo.replanejar(db, plano, hoje)
     limite = horizonte(plano)
     capacidade = plano.capacidade
     reserva = minutos_lei_seca(plano)

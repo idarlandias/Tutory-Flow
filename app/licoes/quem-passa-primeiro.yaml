@@ -1,0 +1,366 @@
+chave: quem-passa-primeiro
+nome: Quem passa primeiro
+promessa: Em 9 minutos você resolve qualquer questão de cruzamento sem placa, da rotatória à ambulância.
+assunto: "Normas gerais de circulacao e conduta (art. 26-67)"
+rotulo: CTB
+tema: transito
+minutos: 9
+ordem: 10
+fonte:
+  nome: Lei 9.503/1997 (CTB), Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: direita
+    titulo: Sem placa, vale a direita
+    tente:
+      caso: Cruzamento de duas ruas comuns, sem placa e sem semáforo. O carro A vem de baixo. O carro B vem do lado direito dele. Chegam juntos.
+      enunciado: Quem passa primeiro?
+      desenho:
+        tipo: cruzamento
+        descricao: Cruzamento visto de cima. O carro A vem de baixo e o carro B vem da direita.
+        veiculos:
+          - { em: sul, nome: A }
+          - { em: leste, nome: B }
+      alternativas: [O carro A, O carro B, Quem chegar mais rápido]
+      correta: B
+      comentarios:
+        - O B está à direita do A. Quem vê alguém chegando pela sua direita espera.
+        - O B vem pela direita do A, então a preferência é dele.
+        - A lei não premia pressa. Sem placa, decide a posição, e não a velocidade.
+    entenda:
+      claro:
+        - Sem placa nem semáforo, olhe para a sua direita. Se vem alguém por lá, a vez é dele.
+        - É a regra geral. Ela fica para quando não é rotatória nem caso de uma só das vias ser rodovia.
+      desenho:
+        tipo: cruzamento
+        descricao: O carro B, que vem pela direita do carro A, passa. O carro A espera.
+        veiculos:
+          - { em: sul, nome: A, estado: espera }
+          - { em: leste, nome: B, estado: passa }
+      lei:
+        - artigo: ctb-29
+          onde: [III, "III, c"]
+          marcar: ["local não sinalizado", "pela direita do condutor"]
+      troca:
+        de: pela direita do condutor
+        para: pela esquerda do condutor
+        aviso: A frase continua soando certa. Leia até o fim e confira o lado.
+    perguntas:
+      - id: q1
+        enunciado: Em cruzamento não sinalizado, sem rodovia e sem rotatória, tem preferência de passagem o veículo que vier
+        alternativas:
+          - pela esquerda do condutor.
+          - pela direita do condutor.
+          - pela via mais larga.
+          - em maior velocidade.
+        correta: B
+        comentarios:
+          - "Lado trocado: a lei diz direita."
+          - É a regra dos demais casos, art. 29, III, c.
+          - Largura da via não aparece na lei como critério.
+          - Velocidade não dá preferência a ninguém.
+      - id: q2
+        enunciado: Você dirige por uma rua local e chega a um cruzamento sem nenhuma sinalização. À sua esquerda vem uma moto. À sua direita, ninguém. De quem é a vez?
+        alternativas: [Sua, Da moto, De quem buzinar primeiro]
+        correta: A
+        comentarios:
+          - Você está à direita da moto. Quem espera é ela.
+          - A moto vem pela sua esquerda. Para ela, você é quem vem pela direita.
+          - Buzina não dá preferência.
+      - id: q3
+        enunciado: "Certo ou errado: quando veículos se aproximam de local não sinalizado, a regra da direita vale em todos os casos, inclusive na rotatória."
+        alternativas: [Certo, Errado]
+        correta: B
+        comentarios:
+          - Rotatória e rodovia têm regra própria.
+          - "A direita fica para \"os demais casos\". Na rotatória passa quem já circula por ela."
+
+  - id: rotatoria
+    titulo: Rotatória é de quem já está nela
+    tente:
+      caso: O carro A quer entrar numa rotatória sem placa. O carro B já está girando dentro dela.
+      enunciado: O A está à direita do B. Quem passa?
+      desenho:
+        tipo: cruzamento
+        forma: rotatoria
+        descricao: Rotatória vista de cima. O carro A chega por baixo e o carro B já circula dentro dela.
+        veiculos:
+          - { em: sul, nome: A }
+          - { em: dentro, nome: B }
+      alternativas: ["O A, porque vem pela direita", "O B, porque já está na rotatória"]
+      correta: B
+      comentarios:
+        - Aqui a direita não vale. A rotatória tem regra própria.
+        - Quem está dentro passa primeiro. Quem chega espera.
+    entenda:
+      claro:
+        - Na rotatória, a direita não manda. Manda quem já está circulando dentro dela.
+        - "Pense assim: se quem entra tivesse a vez, a rotatória encheria e travaria."
+      desenho:
+        tipo: cruzamento
+        forma: rotatoria
+        descricao: O carro B, dentro da rotatória, passa. O carro A, que quer entrar, espera.
+        veiculos:
+          - { em: sul, nome: A, estado: espera }
+          - { em: dentro, nome: B, estado: passa }
+      lei:
+        - artigo: ctb-29
+          onde: [III, "III, b"]
+          marcar: ["local não sinalizado", "aquele que estiver circulando por ela"]
+      troca:
+        de: aquele que estiver circulando por ela
+        para: aquele que for nela ingressar
+        aviso: A banca troca quem está dentro por quem vai entrar.
+    perguntas:
+      - id: q1
+        enunciado: No caso de rotatória não sinalizada, terá preferência de passagem
+        alternativas:
+          - o veículo que nela for ingressar.
+          - o veículo que vier pela direita.
+          - o veículo que estiver circulando por ela.
+          - o veículo de maior porte.
+        correta: C
+        comentarios:
+          - Quem entra é justamente quem espera.
+          - A direita vale nos demais casos, e não na rotatória.
+          - É a letra do art. 29, III, b.
+          - Porte não dá preferência; dá responsabilidade.
+      - id: q2
+        enunciado: Um ônibus vai entrar na rotatória e um carro pequeno já circula por ela. Não há placa. Quem espera?
+        alternativas: [O carro, O ônibus]
+        correta: B
+        comentarios:
+          - O carro já está na rotatória, então a vez é dele.
+          - Tamanho não muda nada. Quem vai entrar espera.
+
+  - id: rodovia
+    titulo: Quem vem pela rodovia passa
+    tente:
+      caso: Uma rua simples cruza uma rodovia. Não há placa. O carro A vem pela rua, e o B vem pela rodovia, do lado esquerdo do A.
+      enunciado: Quem passa primeiro?
+      desenho:
+        tipo: cruzamento
+        forma: rodovia
+        descricao: Rua cruzando uma rodovia. O carro A vem pela rua, de baixo. O carro B vem pela rodovia, da esquerda.
+        veiculos:
+          - { em: sul, nome: A }
+          - { em: oeste, nome: B }
+      alternativas: ["O A, porque está à direita do B", "O B, porque está na rodovia"]
+      correta: B
+      comentarios:
+        - A direita não decide quando só uma das vias é rodovia.
+        - Só um dos fluxos vem da rodovia, e é ele que passa.
+    entenda:
+      claro:
+        - Se só uma das vias é rodovia, quem está nela passa. Não importa o lado.
+        - Então são dois casos especiais, rodovia e rotatória. Fora deles, olhe a direita.
+      desenho:
+        tipo: cruzamento
+        forma: rodovia
+        descricao: O carro B, que vem pela rodovia, passa. O carro A, que vem pela rua, espera, mesmo estando à direita do B.
+        veiculos:
+          - { em: sul, nome: A, estado: espera }
+          - { em: oeste, nome: B, estado: passa }
+      lei:
+        - artigo: ctb-29
+          onde: [III, "III, a"]
+          marcar: ["apenas um fluxo", "proveniente de rodovia"]
+      troca:
+        de: apenas um fluxo ser proveniente de rodovia
+        para: ambos os fluxos serem provenientes de rodovia
+        aviso: Com duas rodovias a regra não ajuda, e volta a valer a direita.
+      macete:
+        frase: "Roda, roda, direita."
+        letras:
+          - { letra: a, vale: "Rodovia: passa quem vem por ela" }
+          - { letra: b, vale: "Rotatória: passa quem já está nela" }
+          - { letra: c, vale: "Direita: em todo o resto" }
+    perguntas:
+      - id: q1
+        enunciado: Em local não sinalizado, quando apenas um dos fluxos vem de rodovia, a preferência é
+        alternativas:
+          - de quem vier pela direita.
+          - de quem estiver circulando pela rodovia.
+          - de quem estiver na via de menor velocidade.
+          - do veículo mais lento.
+        correta: B
+        comentarios:
+          - A direita fica para os demais casos.
+          - Art. 29, III, a.
+          - É o contrário do que a regra protege.
+          - Lentidão não dá preferência.
+      - id: q2
+        enunciado: Em local não sinalizado, qual regra fica para os demais casos, quando as outras duas não se aplicam?
+        alternativas:
+          - A de quem circula pela rodovia
+          - A de quem já está na rotatória
+          - A de quem vem pela direita do condutor
+        correta: C
+        comentarios:
+          - É a alínea a, só quando apenas um fluxo vem de rodovia.
+          - É a alínea b, só na rotatória.
+          - "Roda, roda, direita: alíneas a, b e c do inciso III."
+
+  - id: urgencia
+    titulo: Ambulância com sirene e luz
+    tente:
+      caso: Uma ambulância vem atrás de você em serviço de urgência, com a sirene e a luz piscando ligadas.
+      enunciado: O que você faz?
+      desenho:
+        tipo: pista
+        sentidos: um
+        linha: tracejada
+        descricao: Duas faixas no mesmo sentido. A ambulância vem atrás do carro A, na faixa da esquerda.
+        veiculos:
+          - { faixa: esquerda, pos: frente, tipo: carro, nome: A }
+          - { faixa: esquerda, pos: atras, tipo: ambulancia }
+      alternativas:
+        - Vou para a direita e, se precisar, paro
+        - Acelero para não atrapalhar
+        - Vou para a esquerda e paro
+      correta: A
+      comentarios:
+        - "Deixe a esquerda livre: vá para a direita e pare, se necessário."
+        - Acelerar não abre caminho, e a lei manda ir para a direita.
+        - A esquerda é a faixa que precisa ficar livre.
+    entenda:
+      claro:
+        - Com sirene e luz ligadas, todos liberam a esquerda e vão para a direita, parando se for preciso.
+        - Para circular e parar livremente, a viatura precisa dos dois, som e luz. Para estacionar, basta a luz.
+        - Mesmo com prioridade, ela cruza em velocidade reduzida e com cuidado.
+      desenho:
+        tipo: compara
+        descricao: "Livre circulação e parada pedem som e luz. Livre estacionamento pede só a luz."
+        lados:
+          - { titulo: Circular e parar, tom: ok, itens: [Sirene ligada, Luz piscando] }
+          - { titulo: Estacionar, tom: quase, itens: [Só a luz piscando] }
+      lei:
+        - artigo: ctb-29
+          onde: ["VII, a", "VII, d", "VII, e", "VII, f"]
+          marcar:
+            - faixa da esquerda
+            - velocidade reduzida
+            - livre circulação e de parada
+            - livre estacionamento
+      troca:
+        de: velocidade reduzida
+        para: velocidade livre
+        aviso: Prioridade não é passe livre para correr no cruzamento.
+    perguntas:
+      - id: q1
+        enunciado: Para a prerrogativa de livre estacionamento, o veículo de urgência precisa estar identificado por
+        alternativas:
+          - alarme sonoro, somente.
+          - alarme sonoro e iluminação intermitente.
+          - iluminação intermitente.
+          - nenhum dispositivo, se for oficial.
+        correta: C
+        comentarios:
+          - Som sozinho não aparece em nenhuma das duas alíneas.
+          - Os dois juntos valem para livre circulação e parada.
+          - Art. 29, VII, f. Para estacionar, basta a luz.
+          - Sem identificação não há prerrogativa.
+      - id: q2
+        enunciado: "Certo ou errado: mesmo com som e luz acionados, a viatura em urgência deve passar no cruzamento com velocidade reduzida."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - "Art. 29, VII, d. Passa primeiro, mas devagar e com cuidado."
+          - "A prioridade não dispensa a velocidade reduzida."
+      - id: q3
+        enunciado: Com a sirene e a luz da ambulância acionadas, os outros condutores devem deixar livre a passagem
+        alternativas:
+          - pela faixa da direita, indo para a esquerda.
+          - pela faixa da esquerda, indo para a direita da via.
+          - pelo acostamento.
+        correta: B
+        comentarios:
+          - Lados trocados.
+          - E parando, se necessário. Art. 29, VII, a.
+          - O acostamento não é citado nesta regra.
+
+  - id: porte
+    titulo: O maior cuida do menor
+    tente:
+      caso: "Na mesma avenida andam um caminhão, uma moto, uma bicicleta e um pedestre."
+      enunciado: Pela lei, quem responde pela segurança de quem?
+      desenho:
+        tipo: ordem
+        descricao: "Caminhão, moto, bicicleta e pedestre, do maior para o menor."
+        itens:
+          - { nome: Caminhão, veiculo: caminhao }
+          - { nome: Moto, veiculo: moto }
+          - { nome: Bicicleta, veiculo: bicicleta }
+          - { nome: Pedestre, veiculo: pedestre }
+      alternativas:
+        - Cada um por si
+        - O maior pelo menor, e todos pelo pedestre
+        - O pedestre, que deve sair da frente
+      correta: B
+      comentarios:
+        - A lei cria uma ordem de responsabilidade.
+        - "Maior cuida do menor, motor cuida de quem não tem motor, e todos cuidam do pedestre."
+        - "É o contrário: o pedestre é o mais protegido."
+    entenda:
+      claro:
+        - "Quem machuca mais, cuida mais. O maior responde pelo menor, e o motorizado pelo que não tem motor."
+        - "No fim da escada está o pedestre: todos, juntos, cuidam dele."
+      desenho:
+        tipo: ordem
+        descricao: "Escada da responsabilidade. O de maior porte cuida do menor, o motorizado cuida do não motorizado e todos cuidam do pedestre."
+        itens:
+          - { nome: Maior porte, detalhe: cuida do menor, veiculo: caminhao }
+          - { nome: Motorizado, detalhe: cuida do não motorizado, veiculo: moto }
+          - { nome: Não motorizado, detalhe: "junto com os outros, cuida do pedestre", veiculo: bicicleta }
+          - { nome: Pedestre, detalhe: protegido por todos, veiculo: pedestre }
+      lei:
+        - artigo: ctb-29
+          onde: ["§ 2º"]
+          marcar: ["ordem decrescente", "maior porte", "incolumidade dos pedestres"]
+      troca:
+        de: ordem decrescente
+        para: ordem crescente
+        aviso: "Uma palavra vira a escada de ponta-cabeça. Decrescente é do maior para o menor."
+    perguntas:
+      - id: q1
+        enunciado: Quanto à segurança no trânsito, os veículos de maior porte serão sempre responsáveis pela segurança dos menores, os motorizados pelos não motorizados e, juntos, pela incolumidade
+        alternativas:
+          - dos passageiros.
+          - dos pedestres.
+          - dos ciclistas.
+          - das cargas.
+        correta: B
+        comentarios:
+          - A lei termina a lista em outra pessoa.
+          - É a letra do § 2º do art. 29.
+          - O ciclista já entrou como não motorizado.
+          - Carga não aparece no parágrafo.
+      - id: q2
+        enunciado: "Certo ou errado: a responsabilidade pela segurança segue ordem crescente, em que o veículo menor responde pelo maior."
+        alternativas: [Certo, Errado]
+        correta: B
+        comentarios:
+          - A ordem está invertida.
+          - "É decrescente: o maior responde pelo menor."
+
+mapa:
+  centro: Quem passa primeiro?
+  ramos:
+    - titulo: Sem placa
+      folhas:
+        - "Só uma via é rodovia: quem vem pela **rodovia**"
+        - "Na rotatória: quem **já está nela**"
+        - "No resto: quem vem pela **direita**"
+    - titulo: Urgência
+      folhas:
+        - "Circular e parar: **som e luz**"
+        - "Estacionar: só a **luz**"
+        - "Cruza em velocidade **reduzida**"
+        - "Você libera a **esquerda**"
+    - titulo: Responsabilidade
+      folhas:
+        - "Maior cuida do **menor**"
+        - "Motorizado cuida do **não motorizado**"
+        - "Todos cuidam do **pedestre**"

@@ -1,0 +1,62 @@
+{% extends "visual_base.html" %}
+{# Como o metodo funciona, de onde ele vem e a dose ate a prova. #}
+{% block titulo %}Como funciona · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico %}
+{% from "partials/certezas.html" import certezas as quadro %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block palco %}
+<header class="campo"><div class="centro">
+  <h1>Como o Tutory faz você lembrar</h1>
+  <p class="sub">Reler dá sensação de saber. O que segura até a prova é puxar da cabeça, corrigir e voltar em outro dia.</p>
+</div></header>
+<div class="centro">
+  <ol class="pecas" style="margin-top: 26px">
+    <li><b>Tente antes de ler</b>Um caso primeiro. Seu cérebro lê a regra procurando a resposta.</li>
+    <li><b>Entenda sem decorar</b>Regra em português claro, desenho e só então a letra da lei, com a palavra que a banca troca.</li>
+    <li><b>Responda sem olhar</b>Dez questões por assunto. Dominado é 80%.</li>
+    <li><b>Diga quanta certeza tem</b>Acerto no chute não conta como sabido.</li>
+    <li><b>Volte no dia certo</b>Errou, volta amanhã. Ficou em dúvida, em 2 dias. Três acertos com certeza em dias diferentes, está aprendido.</li>
+    <li><b>Feche misturado</b>Dez questões de matérias diferentes, como na prova.</li>
+  </ol>
+
+  <section class="secao">
+    <h2>Suas respostas até aqui</h2>
+    {{ quadro(certezas) }}
+    <div class="dupla">
+      <a class="azulejo" href="/voltas"><span class="topo">{{ voltas.hoje }}</span><span>Voltas para hoje</span></a>
+      <p class="azulejo"><span class="topo">{{ voltas.aprendidas }}</span><span>Aprendidas, de {{ voltas.aprendidas + voltas.aprendendo }}</span></p>
+    </div>
+  </section>
+
+  {% if dose %}
+  <section class="secao">
+    <h2>A dose até a prova</h2>
+    <p class="fraco" style="margin-top: 6px">Quanto mais pontos a matéria vale e pior você está nela, mais blocos ela recebe. Nenhuma fica em zero.</p>
+    <table class="dose">
+      <thead><tr><th>Matéria</th><th>Blocos</th><th>Assuntos no plano atual</th><th>Pelo método</th></tr></thead>
+      <tbody>{% for d in dose.linhas %}<tr><td>{{ d.nome|semordem|pt }}</td><td class="num">{{ d.blocos }}</td><td class="num {{ 'nao' if d.no_plano < d.assuntos }}">{{ d.no_plano }} de {{ d.assuntos }}</td><td class="num {{ 'ok' if d.no_metodo == d.assuntos }}">{{ d.no_metodo }} de {{ d.assuntos }}</td></tr>{% endfor %}</tbody>
+    </table>
+    {% if no_metodo %}
+    <p class="vem" style="margin-top: 18px">{{ ico('certo') }} Seu plano já segue o método.</p>
+    {% else %}
+    <p style="margin-top: 16px">O plano atual marca dia para <b>{{ dose.no_plano }} de {{ dose.assuntos }}</b> assuntos. Pelo método, com as mesmas horas, seriam <b>{{ dose.no_metodo }}</b>.</p>
+    <form method="post" action="/metodo/plano" style="margin-top: 14px" data-confirmar="Trocar o plano ativo pelo do método? O atual fica guardado em Planos e o que você já estudou vai junto.">
+      <button class="b2">Passar meu plano para o método</button>
+    </form>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  <section class="secao" style="margin-bottom: 30px">
+    <h2>De onde isso vem</h2>
+    <p class="fraco" style="margin: 6px 0 12px">Quase tudo foi medido com estudantes universitários. Não achei estudo com concurseiro brasileiro.</p>
+    {% for e in evidencias %}
+    <details class="prova-c"><summary>{{ e.afirma }}</summary>
+      <p>{{ e.achado }}</p>{% if e.limite %}<p class="fraco">{{ e.limite }}</p>{% endif %}
+      <p class="fonte">{% for f in e.fontes %}<a href="{{ f.url }}" target="_blank" rel="noopener">{{ f.nome }}</a>{{ ', ' if not loop.last }}{% endfor %}</p>
+    </details>
+    {% endfor %}
+  </section>
+</div>
+{% endblock %}

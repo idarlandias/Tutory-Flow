@@ -5,8 +5,29 @@
 {% from "partials/telas.html" import des, barra, anel as anel_de %}
 <div class="agora-grade">
 <div class="agora-col">
-  {# ---------- o que estudar agora: o botao principal da tela ---------- #}
-  {% if agora %}
+  {# ---------- a sessao do dia: o botao principal da tela de hoje ---------- #}
+  {% if sessao %}
+  <a class="grande" href="{{ '/sessao/agora' if sessao.aberta else '/sessao' }}">
+    <span class="fala"><span class="olho">{{ 'Sessão aberta' if sessao.aberta else ('Sessão feita hoje' if sessao.feitas else 'Faça agora') }}</span>
+      <b>{{ 'Continuar a sessão' if sessao.aberta else ('Fazer mais uma' if sessao.feitas else 'Sessão de hoje') }}</b>
+      <small>{% if sessao.aberta %}Passo {{ sessao.passo }} de {{ sessao.passos }}{% else %}{% if sessao.voltas %}{{ sessao.voltas }} {{ 'volta' if sessao.voltas == 1 else 'voltas' }} do que você errou, {% endif %}{{ 'matéria nova' if sessao.voltas else 'Matéria nova' }} e mini-simulado{% endif %}</small></span>
+    <span class="redondo">{{ des('tocar') }}</span>
+  </a>
+  {% endif %}
+
+  {# ---------- a meta do plano: em outro dia, o botao grande e ela ---------- #}
+  {% if agora and sessao %}
+  {% set m = agora.meta %}
+  {% set ls = lei_seca_da(m) %}
+  {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
+  <h2 class="escolher">Se preferir escolher</h2>
+  <a class="linha-quiz" href="#meta-{{ m.id }}" x-data x-on:click="$dispatch('iniciar-meta', {{ m.id }})">
+    {{ figura('icone-' ~ tema_do_assunto(m.assunto).chave, '', 112) }}
+    <span class="cresce"><b>{{ (ls.rotulo if ls else m.rotulo)|pt }}</b>
+      <small>{{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) }}, {{ m.minutos | hm }}{% if agora.atrasada %}, atrasada, era {{ m.data.strftime('%d/%m') }}{% endif %}</small></span>
+    {{ ico('seta') }}
+  </a>
+  {% elif agora %}
   {% set m = agora.meta %}
   {% set ls = lei_seca_da(m) %}
   {% set estudo = conteudo_do(m.assunto.nome) if m.assunto else none %}
@@ -24,7 +45,8 @@
   </p>
   {% endif %}
   {% if agora.nota %}<p class="fraco sob-grande">{{ agora.nota|pt }}</p>{% endif %}
-  {% if ls or estudo or (m.assunto and m.assunto.material_url) %}
+  {% endif %}
+  {% if agora and (ls or estudo or (m.assunto and m.assunto.material_url)) %}
   <div class="atalhos">
     {% if ls %}<a href="/lei-seca/{{ ls.bloco.chave }}">Treinar {{ ls.bloco.rotulo }}</a>{% endif %}
     {% if estudo %}
@@ -37,7 +59,7 @@
     {% if m.assunto and m.assunto.material_url %}<a href="{{ m.assunto.material_url }}" target="_blank" rel="noopener">Material {{ des('fora') }}</a>{% endif %}
   </div>
   {% endif %}
-  {% else %}
+  {% if not agora and not sessao %}
   <a class="grande" href="/?dia={{ dia + timedelta(days=1) }}">
     <span class="fala"><span class="olho">{{ 'Dia fechado' if anel.metas else 'Dia livre' }}</span><b>{{ 'Tudo feito neste dia' if anel.metas else 'Nada agendado para este dia' }}</b>
       <small>Quer adiantar? Ver o dia seguinte</small></span>

@@ -5,7 +5,7 @@ uma linha e ele aparece no app em segundos, sem publicar versao nova. Nada
 aqui chama servico de fora.
 
 O formato e o dos arquivos de app/conteudo (tipo "assunto") e de app/simulados
-(tipo "simulado"), em JSON, com exigencias a mais, porque ninguem revisa o
+(tipo "simulado") e de app/licoes (tipo "licao"), em JSON, com exigencias a mais, porque ninguem revisa o
 pacote num pull request:
   - comentario em TODA alternativa;
   - `origem: pacote` e `aviso` no assunto;
@@ -31,11 +31,12 @@ from sqlalchemy.orm import Session
 
 from app.models import PacoteQuiz
 from app.services import conteudo as acervo
+from app.services import licoes
 from app.services import simulado as provas
 
 log = logging.getLogger("tutory.pacotes")
 
-ASSUNTO, SIMULADO = "assunto", "simulado"
+ASSUNTO, SIMULADO, LICAO = "assunto", "simulado", "licao"
 LIMITE_DE_LETRAS = 600_000  # um pacote de 60 questoes comentadas tem uns 100 mil
 LIMITE_POR_TEXTO = 6_000
 MAXIMO_DE_QUESTOES = 120
@@ -65,8 +66,8 @@ def _textos(valor, onde: str):
 def conferir(tipo: str, dados: dict):
     """Valida um pacote. Devolve o `Conteudo` ou o `Simulado` pronto para uso,
     ou levanta `PacoteInvalido` com o motivo."""
-    if tipo not in (ASSUNTO, SIMULADO):
-        raise PacoteInvalido(f"tipo deve ser {ASSUNTO!r} ou {SIMULADO!r} (veio {tipo!r})")
+    if tipo not in (ASSUNTO, SIMULADO, LICAO):
+        raise PacoteInvalido(f"tipo deve ser {ASSUNTO!r}, {SIMULADO!r} ou {LICAO!r} (veio {tipo!r})")
     if not isinstance(dados, dict):
         raise PacoteInvalido("o pacote deve ser um objeto JSON")
     chave = str(dados.get("chave", ""))[:80]
@@ -84,6 +85,8 @@ def conferir(tipo: str, dados: dict):
     try:
         if tipo == ASSUNTO:
             pronto = acervo.montar(dados, chave or "pacote", do_banco=True)
+        elif tipo == LICAO:
+            pronto = licoes.montar(dados, chave or "pacote", do_banco=True)
         else:
             pronto = provas.montar(dados, chave or "pacote", do_banco=True)
     except (acervo.ConteudoInvalido, provas.SimuladoInvalido) as erro:
@@ -91,9 +94,10 @@ def conferir(tipo: str, dados: dict):
     except (AttributeError, TypeError, KeyError, IndexError) as erro:
         raise PacoteInvalido(f"{chave}: campo com formato inesperado ({erro})") from None
 
-    if len(chave) > (80 if tipo == ASSUNTO else 40):  # tamanho das colunas de progresso
+    if len(chave) > {ASSUNTO: 80, LICAO: 60, SIMULADO: 40}[tipo]:  # tamanho das colunas de progresso
         raise PacoteInvalido(f"{chave}: chave comprida demais")
-    repetida = acervo.do_repositorio(chave) if tipo == ASSUNTO else provas.do_repositorio(chave)
+    dono = {ASSUNTO: acervo, LICAO: licoes, SIMULADO: provas}[tipo]
+    repetida = dono.do_repositorio(chave)
     if repetida:
         raise PacoteInvalido(f"{chave}: ja existe um arquivo do app com esta chave")
     if not 0 < len(pronto.questoes) <= MAXIMO_DE_QUESTOES:
@@ -175,7 +179,8 @@ def sincronizar(db: Session, agora: float | None = None) -> None:
         _lido_em = agora or 1e-9
         log.warning("pacotes de quiz nao foram lidos: %s", type(erro).__name__)
         return
-    conteudos, simulados, ruins = {}, {}, {}
+    prontos: dict[str, dict] = {ASSUNTO: {}, SIMULADO: {}, LICAO: {}}
+    ruins = {}
     for linha in linhas:
         try:
             pronto = conferir(linha.tipo, json.loads(linha.dados))
@@ -185,7 +190,8 @@ def sincronizar(db: Session, agora: float | None = None) -> None:
             ruins[linha.chave] = str(erro)
             log.warning("pacote %s ficou de fora: %s", linha.chave, erro)
             continue
-        (conteudos if linha.tipo == ASSUNTO else simulados)[linha.chave] = pronto
-    acervo.usar_do_banco(conteudos)
-    provas.usar_do_banco(simulados)
+        prontos[linha.tipo][linha.chave] = pronto
+    acervo.usar_do_banco(prontos[ASSUNTO])
+    provas.usar_do_banco(prontos[SIMULADO])
+    licoes.usar_do_banco(prontos[LICAO])
     _defeitos, _marca = ruins, marca
