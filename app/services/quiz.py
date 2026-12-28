@@ -91,7 +91,9 @@ def do_inicio(db: Session, plano: Plano | None, metas: list[Meta]) -> dict | Non
     if aberta:
         conteudo = acervo.por_chave(aberta.conteudo_chave)
         feitas = sum(1 for r in aberta.respostas if r.marcada)
-        return _cartao(conteudo, "Continuar o quiz", f"{feitas} de {len(aberta.respostas)} respondidas", aberta)
+        total = len(aberta.respostas)
+        falta = "Falta ver o resultado" if feitas == total else f"{feitas} de {total} respondidas"
+        return _cartao(conteudo, "Continuar o quiz", falta, aberta)
     itens = assuntos(db, plano, com_cartoes=False)
     por_chave = {i["conteudo"].chave: i for i in itens}
     for meta in metas:

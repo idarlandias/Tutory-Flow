@@ -50,7 +50,20 @@ questoes:
     base: "CTB, art. 61, § 1º, I, b"
     trecho: "citacao literal da lei"      # obrigatorio quando a base e lei
     explicacao: "por que a certa e certa"
+    comentarios: ["...", "...", "...", "...", "..."]    # o porque de CADA alternativa, na ordem do arquivo
+    conferido: false                      # opcional: mostra "A conferir" na correcao
+    motivo: "por que falta conferir"      # opcional, junto de `conferido: false`
 ```
+
+**Comentario por alternativa.** Toda questao explica cada alternativa: na errada, qual
+detalhe foi trocado; na certa, o que a confirma. Vai em `comentarios`, na propria questao,
+ou em `comentarios/<chave>.json`, quando o arquivo da questao e gerado ou e antigo. O JSON
+guarda a impressao digital das alternativas: quem muda uma alternativa e esquece o
+comentario recebe erro no boot, e nao um comentario trocado na tela. Comentario nao cita
+letra ("a letra B"), porque o quiz embaralha as alternativas.
+
+`tema` (opcional, no topo do arquivo) escolhe o cenario do quiz; sem ele, vale o `rotulo` e
+as palavras do nome. Lista em `app/services/temas.py`.
 
 O mini-simulado sorteia 10 questoes e embaralha as alternativas a cada
 tentativa; por isso o assunto precisa de pelo menos 10 questoes, e nenhuma
@@ -119,3 +132,18 @@ Ela pega citacao inventada, artigo trocado e lei alterada. Nao pega enunciado
 ambiguo nem alternativa "errada" que tambem possa ser defendida. Isso e
 leitura humana: se uma questao parecer errada, confira o `trecho` e corrija o
 arquivo.
+
+## Quiz pelo banco
+
+O mesmo formato, em JSON, tambem pode chegar pela tabela `quiz_pacotes`, sem publicar o
+app: uma linha por assunto (`tipo` = `assunto`) ou por prova (`tipo` = `simulado`, no
+formato de `app/simulados/*.yaml`). Aparece em ate 10 segundos. As exigencias sao maiores,
+porque ninguem revisa a linha num pull request: comentario em toda alternativa, `origem:
+pacote`, `aviso`, nada de HTML nem link fora de `fonte.url`. Linha com defeito fica de fora
+e a tela Estudo diz qual.
+
+```
+python -m scripts.quiz_pacote conferir pacote.json
+python -m scripts.quiz_pacote sql pacote.json      # comando para o editor do Supabase
+python -m scripts.quiz_pacote gravar pacote.json   # direto no banco do .env
+```

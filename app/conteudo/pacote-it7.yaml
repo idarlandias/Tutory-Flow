@@ -193,11 +193,11 @@ questoes:
     isca inverte as quantidades ou troca o presidente. Dica: Dois da casa, um da Procuradoria. Quem é do Direito
     preside.'
   comentarios:
-  - É a composição atual do art. 192.
+  - O art. 192, com a redação da Lei 867/2023, pede dois servidores e um membro da Procuradoria Geral, que preside.
   - As quantidades estão invertidas, e a presidência também.
-  - A Câmara não participa da comissão.
-  - São dois servidores, não um.
-  - Falta o membro da Procuradoria.
+  - 'Os dois servidores estão certos, mas trocou o órgão: o presidente vem da Procuradoria Geral, e não da Câmara.'
+  - 'A presidência está certa, mas falta gente: são dois servidores, e não um, mais o membro da Procuradoria Geral.'
+  - O total de três está certo, mas falta o membro da Procuradoria Geral, e é ele quem preside, não o mais antigo.
 - id: q02
   enunciado: 'Um servidor de Itaitinga saiu da repartição no meio do expediente, sem autorização do chefe imediato,
     e não tinha punição anterior. Com base nos arts. 158, I, e 169 do Estatuto, a penalidade para essa conduta é
@@ -213,9 +213,9 @@ questoes:
   explicacao: 'O art. 169 pune essa proibição com advertência. A demissão é para faltas graves, como abandono de
     cargo. Dica: Falta pequena e primeira vez: comece pelas penas leves.'
   comentarios:
-  - Demissão é para falta grave.
+  - Demissão é para faltas graves, como o abandono de cargo. Sair uma vez sem autorização é punido com advertência.
   - É a pena do art. 169 para a proibição do art. 158, I.
-  - Essa pena é de quem já está aposentado.
+  - Essa pena é de quem já está aposentado. O servidor do caso está na ativa, e o art. 169 prevê advertência.
   - A multa substitui a suspensão, e a base não é o ano.
   - Essa pena é de quem ocupa função ou cargo em comissão.
 - id: q03
@@ -233,10 +233,10 @@ questoes:
     continua trabalhando. Dica: Pagou multa, trabalha. Foi suspenso, fica em casa.'
   comentarios:
   - 30 dias é o limite do que o chefe da repartição aplica.
-  - Na conversão, ele trabalha.
-  - Teto e efeito da conversão estão certos.
-  - O teto não é 120 dias.
-  - A conversão é em multa, não em advertência.
+  - 'O teto e a multa estão certos, mas a última parte não: na conversão em multa, o servidor continua trabalhando.'
+  - O art. 170 fixa o teto de 90 dias e permite trocar a suspensão por multa, com o servidor trabalhando.
+  - 'A conversão em multa está certa, mas o teto foi trocado: a suspensão vai até 90 dias, não 120.'
+  - 'Trocou os dois dados: o teto é de 90 dias, e a suspensão se converte em multa, não em advertência.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q04
@@ -253,11 +253,11 @@ questoes:
   explicacao: 'A pena máxima fica com a autoridade máxima, o Chefe do Executivo. A comissão apura e faz o relatório,
     mas não pune. Dica: Quem nomeia é quem demite.'
   comentarios:
-  - O servidor é do Executivo.
-  - O chefe aplica só as penas menores.
-  - A comissão propõe, não aplica.
+  - O servidor é da administração direta, ligada ao Executivo. Por isso, a demissão cabe ao Prefeito, e não à Câmara.
+  - O chefe imediato aplica só as penas menores. A demissão, que é a pena máxima, fica com o Prefeito.
+  - A comissão apura os fatos e faz o relatório, mas não pune. Quem aplica a demissão é o Prefeito.
   - É a autoridade que aplica demissão e cassação.
-  - O Procurador-Geral não aplica essa pena.
+  - O Procurador-Geral não aplica demissão. A pena máxima fica com o Chefe do Executivo, que é o Prefeito.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q05
@@ -275,11 +275,12 @@ questoes:
     Sair uma vez sem autorização dá advertência, e as outras três condutas são direitos. Dica: A palavra "grave"
     já aponta a pena.'
   comentarios:
-  - Essa falta é punida com advertência.
-  - Recorrer é direito do servidor.
-  - Pedir remoção é direito do servidor.
-  - A lei permite desistir a qualquer tempo.
-  - Está no inciso VI do art. 171.
+  - Sair uma vez do serviço sem autorização é falta punida com advertência. Não está entre os casos de demissão
+    do art. 171.
+  - Recorrer de decisão desfavorável é direito do servidor, e não infração. Não pode gerar demissão.
+  - Pedir remoção para outra unidade é direito do servidor, e não infração. Não pode gerar demissão.
+  - 'Desistir do afastamento é direito do servidor: a lei permite a qualquer tempo. Não é infração.'
+  - A insubordinação grave em serviço está no inciso VI do art. 171, na lista das condutas punidas com demissão.
 - id: q06
   enunciado: 'Em Itaitinga, um servidor faltou de propósito por 35 dias seguidos. Outro faltou 60 dias salteados
     em 12 meses, sem justificativa. Pelo Estatuto, as condutas são, nessa ordem:'
@@ -294,11 +295,12 @@ questoes:
   explicacao: 'Mais de 30 dias seguidos, com intenção, é abandono. Sessenta dias salteados em 12 meses é inassiduidade
     habitual. As duas levam à demissão. Dica: Olhe o calendário: dias em sequência ou espalhados?'
   comentarios:
-  - Cada conduta está com o seu nome.
-  - Faltas salteadas não são abandono.
+  - Mais de 30 dias seguidos, de propósito, é abandono de cargo. Já 60 dias salteados em 12 meses é inassiduidade
+    habitual.
+  - 'O primeiro caso está certo, mas o segundo não: 60 faltas salteadas em 12 meses são inassiduidade habitual.'
   - Faltas seguidas por mais de 30 dias são abandono.
-  - A ordem está invertida.
-  - A segunda conduta também leva à demissão.
+  - 'Os nomes estão certos, mas a ordem foi invertida: faltas seguidas são abandono, e salteadas são inassiduidade.'
+  - 'O abandono está certo, mas a segunda conduta não é leve: é inassiduidade habitual e também leva à demissão.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q07
@@ -315,11 +317,12 @@ questoes:
   explicacao: 'São até 60 dias mais 60, e o pagamento continua, porque o afastamento não é pena. Ele só protege
     a apuração. Dica: Afastar não é punir: por isso continua recebendo.'
   comentarios:
-  - O pagamento é mantido.
-  - Prazo e pagamento estão certos.
-  - O prazo é de 60 dias e admite prorrogação.
-  - O prazo inicial não é 90 dias.
-  - Erra o prazo e o pagamento.
+  - 'O prazo está certo, mas o pagamento não: esse afastamento não é pena, por isso a remuneração continua.'
+  - O art. 190 prevê até 60 dias, com prorrogação por igual prazo. A remuneração continua, porque afastar não é
+    punir.
+  - 'O pagamento está certo, mas o prazo não: são até 60 dias, e a lei admite prorrogação por igual prazo.'
+  - 'A prorrogação e o pagamento estão certos, mas o prazo inicial foi trocado: são até 60 dias, não 90.'
+  - 'Errou tudo: são até 60 dias, com prorrogação por igual prazo, e a servidora continua recebendo.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q08
@@ -336,11 +339,12 @@ questoes:
   explicacao: 'Uma apuração não impede a outra: o mesmo fato pode gerar indenização, pena criminal e punição disciplinar.
     Dica: Um fato, três portas. Todas podem se abrir.'
   comentarios:
-  - São independentes e podem somar.
-  - A primeira parte está errada.
-  - As duas partes estão certas.
-  - As sanções podem ser somadas.
-  - A pena criminal não exclui a disciplinar.
+  - 'Errou as duas partes: as três responsabilidades são independentes, e o mesmo fato pode gerar mais de uma sanção.'
+  - 'A soma das sanções está certa, mas as responsabilidades são independentes: uma apuração não impede a outra.'
+  - O mesmo fato pode gerar indenização, pena criminal e punição disciplinar, porque uma apuração não impede a outra.
+  - 'A independência está certa, mas o limite foi inventado: as sanções civil, penal e administrativa podem ser
+    somadas.'
+  - 'A independência está certa, mas a exclusão não: a pena criminal pode ser somada à punição administrativa.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q09
@@ -374,11 +378,11 @@ questoes:
   explicacao: 'Quanto mais grave a pena, maior o prazo: 180 dias, 2 anos e 5 anos. No Regimento da Guarda os prazos
     são outros, então leia qual lei o enunciado cita. Dica: Pena leve prescreve em dias. As outras, em anos.'
   comentarios:
-  - Trocou advertência com suspensão.
-  - Pôs cinco anos na advertência.
-  - Pôs cinco anos na suspensão.
-  - A ordem dos prazos acompanha a gravidade.
-  - Nenhum item ficou no lugar certo.
+  - 'A demissão está certa, mas trocou as outras: a advertência prescreve em 180 dias, e a suspensão, em 2 anos.'
+  - 'A suspensão está certa, mas trocou as outras: 5 anos é o prazo da demissão, e 180 dias, o da advertência.'
+  - 'A advertência está certa, mas trocou as outras: 5 anos é o prazo da demissão, e 2 anos, o da suspensão.'
+  - 'O prazo cresce com a gravidade: 180 dias para advertência, 2 anos para suspensão e 5 anos para demissão.'
+  - 'Errou os três prazos: 5 anos é da demissão, 180 dias é da advertência, e 2 anos é da suspensão.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q10
@@ -395,10 +399,12 @@ questoes:
   explicacao: 'Um indiciado tem 10 dias. Havendo dois ou mais, o prazo é comum e dobra para 20 dias. Dica: Um réu,
     dez. Dois réus, vinte.'
   comentarios:
-  - 5 dias é do rito sumário.
-  - 10 dias é para um só indiciado.
-  - 15 dias é para quem foi citado por edital.
-  - 30 dias não é prazo de defesa.
-  - É o prazo comum para dois ou mais.
+  - 'Trocou o prazo: 5 dias é do rito sumário. Com dois indiciados no mesmo processo, o prazo é de 20 dias, comum
+    aos dois.'
+  - O prazo comum está certo, mas 10 dias valem para um só indiciado. Com dois ou mais, ele dobra para 20.
+  - 'Trocou o prazo: 15 dias é para quem foi citado por edital. Aqui a citação foi pessoal, e o prazo comum é de
+    20 dias.'
+  - 'O prazo comum está certo, mas o número não: a defesa de dois ou mais indiciados tem 20 dias, não 30.'
+  - Havendo dois ou mais indiciados, o prazo de defesa dobra de 10 para 20 dias e corre junto para todos.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.

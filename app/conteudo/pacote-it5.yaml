@@ -188,8 +188,9 @@ questoes:
   comentarios:
   - 'É a definição do art. 44: muda a unidade e o cargo continua o mesmo.'
   - Readaptação ajusta o cargo à limitação de saúde do servidor.
-  - Recondução é a volta ao cargo anterior.
-  - Reversão é a volta do aposentado.
+  - Recondução é a volta ao cargo anterior. Mudar de unidade, sem mudar de cargo, é remoção, segundo o art. 44.
+  - 'Reversão é a volta do aposentado ao serviço. O enunciado fala de quem está trabalhando e só muda de unidade:
+    remoção.'
   - Redistribuição não é o nome usado nesse artigo.
 - id: q02
   enunciado: 'Suponha que Marina tenha assinado o termo de posse em uma sexta-feira e que a semana seguinte não
@@ -207,11 +208,12 @@ questoes:
     é a sexta-feira. Quem conta o próprio dia da assinatura chega à quinta. Dica: O dia da assinatura não entra
     na conta.'
   comentarios:
-  - Esse é o 1º dia útil, não o 5º.
-  - É o 5º dia útil depois da assinatura.
+  - A segunda-feira é só o 1º dia útil depois da posse. O limite é o 5º dia útil, que cai na sexta-feira.
+  - O dia da assinatura não conta. De segunda a sexta são cinco dias úteis, e o quinto é o limite para entrar em
+    exercício.
   - Esse resultado conta o dia da posse, que fica fora.
-  - Esse é o 3º dia útil.
-  - Esse já é o 10º dia útil.
+  - A quarta-feira é o 3º dia útil depois da posse. Ainda faltam dois para chegar ao limite, que é o 5º dia útil.
+  - Essa sexta-feira já é o 10º dia útil. O prazo é de 5 dias úteis e termina uma semana antes.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q03
@@ -246,11 +248,13 @@ questoes:
     favorável gera reintegração. A troca mais comum é entre reversão e reintegração. Dica: Integrar de novo quem
     saiu errado é reintegrar.'
   comentarios:
-  - Pôs a reversão no lugar do aproveitamento.
-  - Trocou a reversão com a reintegração.
-  - Cada figura está com o seu caso.
+  - Trocou a reversão com o aproveitamento. Quem estava em disponibilidade volta por aproveitamento, e o aposentado,
+    por reversão.
+  - Trocou a reversão com a reintegração. O aposentado que recuperou a saúde reverte, e quem ganha na Justiça é
+    reintegrado.
+  - Disponibilidade termina em aproveitamento, aposentadoria por invalidez em reversão e decisão judicial em reintegração.
   - Pôs a reintegração no lugar do aproveitamento.
-  - Só repete a ordem da lista.
+  - Só repete a ordem da lista e erra as três. O certo é aproveitamento, reversão e reintegração, nessa ordem.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q04
@@ -268,10 +272,11 @@ questoes:
     o número continua certo. Dica: Leia a palavra antes do número: mínimo ou máximo?'
   comentarios:
   - O número está certo, mas 5% é o piso, não o teto.
-  - O percentual não é 10%.
+  - 'O percentual foi trocado: a palavra mínimo está certa, mas a reserva do art. 15 é de 5% por cargo, não de 10%.'
   - No edital, 20% é o teto do arredondamento, não a reserva do art. 15.
-  - É o piso do art. 15, aplicado por cargo.
-  - O percentual não é 2%.
+  - O art. 15 reserva no mínimo 5% das vagas em cada cargo. O número e a palavra mínimo estão certos.
+  - 'O percentual foi trocado: o piso do art. 15 é de 5% por cargo. Uma reserva de 2% ficaria abaixo do mínimo da
+    lei.'
 - id: q05
   enunciado: 'Pela Lei nº 386/2010, NÃO é causa de vacância do cargo público em Itaitinga:'
   alternativas:
@@ -285,10 +290,10 @@ questoes:
   explicacao: 'Na remoção o servidor leva o cargo com ele, então nada fica vago. Promoção e readaptação confundem,
     mas nas duas o servidor deixa um cargo e ocupa outro. Dica: Pergunte: alguém deixou o cargo ou só mudou de sala?'
   comentarios:
-  - Na promoção o cargo anterior fica livre.
+  - 'A promoção causa vacância: o servidor deixa um cargo e ocupa outro, e o cargo anterior fica livre.'
   - Na readaptação o servidor passa a outro cargo.
   - Quem assume cargo que não pode acumular deixa o antigo.
-  - A aposentadoria deixa o cargo vago.
+  - 'A aposentadoria causa vacância: o servidor sai do serviço e deixa o cargo vago. A questão pede o que não causa.'
   - A remoção muda só a unidade e não está na lista.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
@@ -307,10 +312,13 @@ questoes:
     é outra hipótese do mesmo parágrafo, não uma exigência a mais. Dica: Procure o "ou" na lei: uma das hipóteses
     basta.'
   comentarios:
-  - É o que garante o § 2º do art. 44.
-  - A remoção não tira as vantagens.
+  - O § 2º do art. 44 garante a remoção para acompanhar o cônjuge servidor designado de ofício, sem perda de direitos
+    ou vantagens.
+  - 'O direito à remoção está certo, mas a perda foi inventada: o servidor removido mantém todos os direitos e vantagens
+    do cargo.'
   - A designação de ofício do cônjuge servidor é justamente o motivo.
-  - O caso é de remoção, não de licença.
+  - 'O direito foi trocado: para acompanhar o cônjuge designado de ofício, o art. 44 dá remoção, e não licença sem
+    remuneração.'
   - O mandato eletivo é alternativa, e não condição extra.
 - id: q07
   enunciado: 'Segundo o Estatuto dos Servidores de Itaitinga, a Comissão que avalia o servidor em estágio probatório
@@ -327,11 +335,12 @@ questoes:
     parecer, mas quem decide é a autoridade municipal. Dica: Três na Comissão, um da Procuradoria: o mesmo desenho
     aparece no processo disciplinar.'
   comentarios:
-  - São três membros, e um da Procuradoria.
-  - É a formação descrita no Estatuto.
-  - São três, não dois.
-  - Quem designa é o Chefe do Executivo.
-  - A lei exige um membro da Procuradoria.
+  - 'O total foi trocado: a Comissão tem três membros, não cinco, e só um deles vem da Procuradoria Geral.'
+  - O Estatuto prevê três membros designados pelo Chefe do Executivo, e um deles vem da Procuradoria Geral.
+  - 'O membro da Procuradoria está certo, mas o total foi trocado: a Comissão tem três membros, não dois.'
+  - O número está certo, mas quem designa os membros é o Chefe do Executivo, e não a Câmara. Um deles é da Procuradoria
+    Geral.
+  - 'O número está certo, mas a origem não: um dos três membros tem de vir da Procuradoria Geral.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q08
@@ -349,11 +358,11 @@ questoes:
     A exoneração de ofício é para quem tomou posse e não entrou em exercício. Dica: Antes da posse, some o ato.
     Depois da posse, sai o servidor.'
   comentarios:
-  - Só abandona cargo quem já o ocupa.
+  - Só abandona cargo quem já o ocupa. Sem posse ele não virou servidor, então a nomeação é que perde o efeito.
   - Isso vale para quem tomou posse e não entrou em exercício.
   - É a consequência de não tomar posse no prazo.
-  - Disponibilidade é para servidor estável.
-  - A prorrogação é única.
+  - Disponibilidade é para servidor estável que ficou sem cargo. Quem não tomou posse nem chegou a ser servidor.
+  - A prorrogação é única, e ele já a usou. Vencido o prazo sem posse, o ato de provimento fica sem efeito.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q09
@@ -370,10 +379,11 @@ questoes:
     até ser aproveitado em cargo compatível. Dica: Disponível está o servidor, porque o cargo sumiu.'
   comentarios:
   - Isso é o afastamento por interesse particular.
-  - Comissionado não tem estabilidade.
-  - Isso é a cessão.
-  - São as duas causas da disponibilidade.
-  - Isso é a licença para tratamento de saúde.
+  - Comissionado não tem estabilidade, e a disponibilidade só protege o servidor estável que ficou sem cargo.
+  - Trabalhar em outro órgão público é cessão. Na disponibilidade, o estável ficou sem cargo e espera ser aproveitado.
+  - 'São as duas causas da disponibilidade: cargo extinto ou declarado desnecessário. O servidor estável espera
+    o aproveitamento.'
+  - Afastar-se para tratar da saúde é licença. A disponibilidade depende do fim do cargo, e não da saúde do servidor.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q10
@@ -390,10 +400,11 @@ questoes:
     erradas mexem na exigência de concurso, no número ou na palavra mínimo. Dica: Duas informações na frase: confira
     as duas.'
   comentarios:
-  - Cargo em comissão não depende de concurso.
-  - Os 30% são piso, não teto.
-  - A reserva é só de uma parte dos cargos.
-  - O percentual é 30%.
-  - As duas partes estão certas.
+  - 'O piso de 30% está certo, mas a exigência de concurso foi inventada: cargo em comissão é de livre nomeação.'
+  - 'A livre nomeação está certa, mas trocou mínimo por máximo: os 30% para efetivos são piso, não teto.'
+  - 'A livre nomeação está certa, mas a reserva para efetivos é só de uma parte dos cargos: no mínimo 30%, e não
+    todos.'
+  - 'O percentual foi trocado: a parte reservada a servidores efetivos é de no mínimo 30%, não de 50%.'
+  - 'As duas partes conferem com o Estatuto: a nomeação é livre, e no mínimo 30% dos cargos cabem a servidores efetivos.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.

@@ -163,10 +163,18 @@ um plano para o outro e casado pelo nome. O acento entra so na hora de mostrar:
   texto longo vindo dos seeds (descricao de evento do cronograma) ainda pode faltar um "é".
 - Valor gravado nao muda: motivo do erro e titulo de revisao continuam sem acento no banco.
 
-**Tela Estudo.** Lista na ordem do plano, agrupada por materia. Em cada assunto: anel azul
-(quanto dos cartoes ja foi aprendido), resultado do ultimo mini-simulado (icone + numero +
-palavra) e tres botoes do mesmo tamanho. No mini-simulado, os dez numeros das questoes cabem
-em uma linha no celular.
+**Base visual nova** (`visual_base.html`, `partials/quiz.html`, `app/static/visual.css`,
+`cena.js`, `quiz.js`). Estudo, assunto, quiz, resultado e simulados usam esta base; as
+outras telas seguem na `base.html` ate serem convertidas. Ela nao usa Tailwind nem CDN de
+estilo. Cada materia tem um **tema** (`app/services/temas.py`): cor do topo, icone e um
+cenario 3D de dia e de noite, conforme o tema claro ou escuro. As imagens
+(`app/static/cenas/`, 1,5 MB no total, cerca de 60 KB por tela) saem dos modelos em
+`assets/cenas/`. `cena.js` da profundidade ao cenario com WebGL quando o celular inclina; em
+aparelho fraco, com economia de dados ou com "reduzir movimento" ligado, fica a imagem parada.
+`quiz.js` troca de questao sem recarregar; sem JavaScript, tudo funciona com formularios e links.
+
+**Quiz na tela Hoje.** O cartao do topo leva, nesta ordem, ao quiz que ficou pela metade, ao
+do assunto do dia, ao que chegou agora ou ao proximo da fila (`app/services/quiz.py`).
 
 ### 6. Agenda da semana
 
@@ -424,9 +432,11 @@ numa barra fixa embaixo.
    o cartao de volta no mesmo dia; *Dificil* mantem o intervalo; *Acertei* aumenta. Os
    intervalos sao 1, 3, 7, 14 e 30 dias. A tela Hoje avisa quando ha cartao vencido, e
    `/estudo/revisar` junta os vencidos de todos os assuntos.
-3. **Mini-simulado**: 10 questoes sorteadas, com as alternativas embaralhadas a cada
-   tentativa. Passa com 80% (8 de 10). Depois da entrega vem o gabarito comentado, com a
-   base legal, a citacao literal da lei e a explicacao. Cada erro vai para o caderno de
+3. **Quiz** (o mini-simulado): 10 questoes sorteadas, com as alternativas embaralhadas a
+   cada tentativa. Tocou, corrigiu: a tela mostra o porque de **cada** alternativa, a base
+   legal e a citacao da lei. Por isso a primeira resposta e a que vale. Passa com 80% (8 de
+   10). No resultado, *Refazer as que errei* abre uma rodada so com elas (tipo `erros` em
+   `provas_estudo`), que treina e nao conta para o dominado. Cada erro vai para o caderno de
    erros com a resposta certa. Aberto a partir de uma meta de exercicio ou de revisao, o
    resultado conclui a meta com um toque.
 
@@ -444,6 +454,10 @@ O que mora onde:
 - `app/services/estudo.py`: as caixas dos flashcards e a correcao do mini-simulado.
 - Tabelas novas, criadas sozinhas no boot: `cartoes_estudo`, `provas_estudo` e
   `respostas_estudo`. Nenhuma tabela antiga muda. Nao ha chamada a API paga.
+- `quiz_pacotes` (criada no boot): quiz que chega **pelo banco**, sem publicar o app. Mesmo
+  formato, em JSON, validado por `app/services/pacotes.py` na entrada e a cada leitura. Ver
+  `app/conteudo/_LEIAME.md`, "Quiz pelo banco", e `scripts/quiz_pacote.py`. No Postgres, o
+  boot liga o Row Level Security nas tabelas do app que estiverem sem ele.
 
 **De onde vem o conteudo.** Do texto oficial da lei, escrito em portugues simples. As
 questoes sao originais; nada e copiado de banco de questoes, curso ou prova anterior.
@@ -505,7 +519,7 @@ Assuntos com conteudo escrito aqui, com citacao conferida (23 dos 131 da trilha)
 
 ### Conteudo de pacote (importado da pagina de estudos)
 
-Alem dos 23 acima, `app/conteudo/pacote-*.yaml` traz os 58 assuntos da pagina "Estudo
+Alem dos 23 acima, `app/conteudo/pacote-*.yaml` traz os 64 assuntos da pagina "Estudo
 transito e guarda" (582 questoes, 910 cartoes), gerados por
 `scripts/importar_pacote.py conteudo.json`. Com eles, **os 131 assuntos da trilha**
 tem conteudo.
@@ -526,7 +540,7 @@ O que muda em relacao ao conteudo escrito aqui:
 
 ### Simulado completo (`/simulado`, `app/services/simulado.py`)
 
-A prova inteira feita dentro do app, com o relogio do edital. As tres provas do pacote moram
+A prova inteira feita dentro do app, com o relogio do edital. As seis provas do pacote moram
 em `app/simulados/<id>.yaml`, geradas pelo mesmo `scripts/importar_pacote.py`:
 
 | Arquivo | Prova | Questoes | Alternativas | Tempo | Para passar |
@@ -534,6 +548,7 @@ em `app/simulados/<id>.yaml`, geradas pelo mesmo `scripts/importar_pacote.py`:
 | `sim-t` | Itaitinga, agente de transito (IDIB) | 50 | 5 | 4h | 35 de 70 pontos e o minimo em cada materia |
 | `sim-g` | Itaitinga, guarda municipal (IDIB) | 50 | 5 | 4h | 35 de 70 pontos e o minimo em cada materia |
 | `sim-j` | Jaguaribe, agente de transito (Consulpam) | 40 | 4 | 3h | 50 de 100 pontos e pelo menos 1 acerto em cada grupo |
+| `sim-it1` a `sim-it3` | Treino so da materia Itaitinga | 15 | 5 | 30min | 8 de 15 (meta de dominio: 12) |
 
 - **Ordem fixa.** Diferente do mini-simulado, nada e sorteado nem embaralhado: questoes e
   alternativas ficam na ordem da prova. A quebra de linha e o destaque do enunciado sao
@@ -545,7 +560,9 @@ em `app/simulados/<id>.yaml`, geradas pelo mesmo `scripts/importar_pacote.py`:
 - **Aprovacao.** Precisa do minimo de pontos no total **e** do minimo de acertos em cada
   materia da regra. Em Jaguaribe a regra so tem dois grupos (gerais e especificos); a materia
   original de cada questao fica em `area`.
-- **Gabarito comentado.** Alternativa certa, a marcada, comentario, dica, fonte, botao Ouvir e
+- **Tela.** `/simulado/<chave>` e a largada, com a regra e um botao; o relogio so liga em
+  "Comecar". Marcar fica na questao, "Entregar" passa antes pelo mapa (`?confirma=1`).
+- **Gabarito comentado.** Alternativa certa, a marcada, o porque de cada uma, comentario, dica, fonte, botao Ouvir e
   link para o conteudo do assunto (`/estudo/pacote-<assunto>`). As questoes 17, 20, 27, 31 e
   33 do `sim-j` levam o selo "sem segunda conferencia" (`conferido: false`).
 - **Caderno de erros.** Questao errada entra quando o assunto dela esta no plano ativo. Em

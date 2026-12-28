@@ -182,14 +182,15 @@ questoes:
   - o salário mínimo, somado às gratificações.
   correta: A
   base: Lei 386/2010, arts. 57 e 62
-  explicacao: 'Vencimento é a base e remuneração é a soma da base com as vantagens. A primeira alternativa define
-    o vencimento, e é nela que mais se erra. Dica: Remuneração é a palavra maior e o valor maior.'
+  explicacao: 'Vencimento é a base e remuneração é a soma da base com as vantagens. A alternativa que fala em valor
+    básico, sem vantagem, define o vencimento, e é nela que mais se erra. Dica: Remuneração é a palavra maior e
+    o valor maior.'
   comentarios:
-  - É a base mais as vantagens.
-  - Esse é o valor líquido, não a remuneração.
-  - Isso é o vencimento.
-  - Indenização é só um tipo de vantagem.
-  - A base é o vencimento, não o salário mínimo.
+  - 'Remuneração é a soma: o vencimento, que é a base do cargo, mais as vantagens que o servidor recebe.'
+  - Tirar os descontos dá o valor líquido. A remuneração se forma somando as vantagens ao vencimento.
+  - O valor básico do cargo, sem vantagem, é o vencimento. A remuneração é maior, porque soma as vantagens.
+  - Indenização é só um tipo de vantagem. Falta a base, que é o vencimento do cargo, para formar a remuneração.
+  - 'A base foi trocada: a remuneração parte do vencimento do cargo, e não do salário mínimo.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q02
@@ -222,11 +223,12 @@ questoes:
   explicacao: 'Quem roda com meio próprio recebe transporte, quem se muda recebe ajuda de custo e quem viaja recebe
     diária. A troca comum é entre mudança e viagem. Dica: Mudou de vez, ajuda. Vai e volta, diária.'
   comentarios:
-  - Trocou a mudança com a viagem.
-  - Cada gasto está com a sua indenização.
-  - Trocou o transporte com a diária.
-  - Pôs a ajuda de custo no uso do veículo.
-  - Só repete a ordem da lista.
+  - 'O transporte está certo, mas trocou os outros dois: mudança de domicílio dá ajuda de custo, e viagem a serviço
+    dá diária.'
+  - Veículo próprio gera transporte, mudança definitiva gera ajuda de custo, e viagem a serviço gera diária.
+  - 'A ajuda de custo está certa, mas trocou os outros dois: o veículo próprio dá transporte, e a viagem dá diária.'
+  - 'A diária está certa, mas trocou os outros dois: o veículo próprio dá transporte, e a mudança dá ajuda de custo.'
+  - Só repete a ordem da lista e erra as três. O certo é transporte, ajuda de custo e diária, nessa ordem.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q03
@@ -243,11 +245,11 @@ questoes:
   explicacao: 'Atraso de até uma hora custa um terço do dia. Perder o dia inteiro é a regra da falta sem motivo.
     Dica: Falta tira o dia. Atraso tira um terço.'
   comentarios:
-  - Essa é a regra da falta injustificada.
-  - A fração não é a metade.
+  - Perder o dia inteiro é a regra da falta sem motivo. O atraso de até uma hora custa só um terço do dia.
+  - 'A fração foi trocada: o atraso de até uma hora tira um terço da remuneração do dia, não a metade.'
   - É a fração prevista para atraso de até uma hora.
   - A lei fixa uma fração do dia, não o tempo exato.
-  - A fração não é um quarto.
+  - 'A fração foi trocada: para atraso de até uma hora, o art. 59 manda descontar um terço do dia, não um quarto.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q04
@@ -264,11 +266,13 @@ questoes:
   explicacao: 'São 50% a mais e, em regra, duas horas por dia. O limite pode dobrar se o interesse público exigir.
     O 25% é do adicional noturno. Dica: Noite, perigo e extra: o percentual cresce nessa ordem.'
   comentarios:
-  - 25% é o adicional noturno.
-  - 30% é a periculosidade.
-  - O limite é por dia, não por semana.
-  - Percentual e limite estão certos.
-  - Nem o percentual nem o limite conferem.
+  - 'O limite está certo, mas o percentual foi trocado: 25% é do adicional noturno. A hora extra tem acréscimo de
+    50%.'
+  - 'O limite está certo, mas o percentual foi trocado: 30% é da periculosidade. A hora extra tem acréscimo de 50%.'
+  - 'O percentual está certo, mas o limite foi trocado: são duas horas por dia, e não quatro por semana.'
+  - O art. 89 prevê acréscimo de 50% sobre a hora normal e limite, em regra, de duas horas por dia.
+  - 'Os dois dados foram trocados: o acréscimo é de 50%, não de 100%, e o limite é de duas horas por dia, não de
+    uma.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q05
@@ -285,11 +289,12 @@ questoes:
   explicacao: 'Cada mês vale 1/12, e a sobra de 15 dias ou mais conta como mês inteiro. Como sobraram 20 dias, os
     7 meses viram 8. Dica: Sobrou 15 ou mais? Some um mês.'
   comentarios:
-  - Faltou contar meses completos.
-  - Esqueceu que 20 dias contam como um mês.
-  - 'A lei não usa meio mês: arredonda.'
-  - Isso só vale para o ano inteiro.
-  - São 7 meses mais 1 pela fração de 20 dias.
+  - 'Tirou um mês da conta. São 7 meses completos, e a sobra de 20 dias ainda soma mais um: 8/12.'
+  - Contou só os meses completos. A sobra de 20 dias passa de 15 e vale mais um mês, o que dá 8/12.
+  - 'O Estatuto não usa meio mês: sobra de 15 dias ou mais conta como mês inteiro. Com 20 dias, a conta sobe para
+    8/12.'
+  - Os 12/12 são de quem trabalhou o ano inteiro. Ela somou 7 meses e 20 dias, que contam como 8 meses.
+  - São 7 meses completos mais 1 pela sobra de 20 dias, já que 15 dias ou mais contam como mês inteiro.
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q06
@@ -305,11 +310,12 @@ questoes:
   explicacao: 'A regra especial é de 20 dias a cada semestre e não aceita acumular. A acumulação de até dois períodos
     é da regra geral de 30 dias. Dica: Radiação não espera: descanso duas vezes por ano.'
   comentarios:
-  - Os dois dados estão certos.
-  - Essa é a regra geral.
-  - A acumulação é proibida nesse caso.
-  - São 20 dias, não 15.
-  - O descanso é a cada semestre.
+  - A regra especial do art. 94 dá 20 dias de férias a cada semestre e não permite acumular períodos.
+  - Os 30 dias por ano com acúmulo de até dois períodos são a regra geral. Com raios X, são 20 dias por semestre,
+    sem acumular.
+  - 'Os 20 dias por semestre estão certos, mas o acúmulo não: quem opera raios X não pode acumular férias.'
+  - 'A proibição de acumular está certa, mas o número foi trocado: são 20 dias por semestre, não 15.'
+  - 'Os 40 dias não são tirados de uma só vez: o descanso é dividido em 20 dias a cada semestre.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q07
@@ -343,11 +349,12 @@ questoes:
   explicacao: 'Casamento são oito dias, morte de tio são dois e doação de sangue é um. A troca mais comum é dar
     oito dias também pela morte do tio. Dica: Quanto mais perto da vida do servidor, mais dias.'
   comentarios:
-  - Só repete a ordem da lista.
-  - Os três estão certos.
-  - Nenhum item ficou no lugar certo.
-  - Trocou a morte do tio com a doação.
-  - Trocou o casamento com a morte do tio.
+  - 'A morte de tio está certa, com dois dias, mas trocou as outras: casamento são oito dias, e doação de sangue
+    é um.'
+  - Casamento dá oito dias, morte de tio dá dois, e doação de sangue dá um. Os três prazos seguem o art. 121.
+  - 'Errou os três prazos: o casamento dá oito dias, não dois, a morte de tio dá dois, e a doação de sangue dá um.'
+  - 'O casamento está certo, mas trocou os outros dois: morte de tio são dois dias, e doação de sangue é um.'
+  - 'A doação está certa, mas trocou as outras: os oito dias são do casamento, e a morte de tio dá dois.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q08
@@ -366,10 +373,10 @@ questoes:
     já cumprido. Sem pagamento é o afastamento por interesse particular. Dica: Interesse da administração paga.
     Interesse particular não.'
   comentarios:
-  - Esse afastamento é pago.
-  - O estágio probatório tem de estar cumprido.
-  - As duas condições estão no art. 117.
-  - Erra o pagamento e o momento.
+  - 'O momento está certo, mas o pagamento não: o afastamento para estudo, no interesse da administração, é remunerado.'
+  - 'O pagamento está certo, mas o momento não: o servidor precisa já ter cumprido o estágio probatório.'
+  - 'O art. 117 traz as duas condições: o afastamento para estudo é remunerado e exige o estágio probatório já cumprido.'
+  - 'Errou as duas partes: o afastamento para estudo é remunerado e só vem depois do estágio probatório.'
   - Na volta, ele deve ficar por período igual, não sair.
 - id: q09
   enunciado: 'Nasceu o filho de um servidor de Itaitinga. Segundo a Lei nº 386/2010, a licença-paternidade será
@@ -385,11 +392,11 @@ questoes:
   explicacao: 'São cinco dias seguidos e pagos. Oito dias é a ausência por casamento, a troca mais provável. Dica:
     Pai: cinco dedos da mão. Casamento: oito.'
   comentarios:
-  - São cinco dias corridos, não três úteis.
-  - A licença é paga.
-  - Oito dias é por casamento.
-  - Prazo e pagamento estão certos.
-  - O Estatuto não dá quinze dias.
+  - 'O pagamento está certo, mas o prazo foi trocado: são cinco dias consecutivos, e não três dias úteis.'
+  - 'Os cinco dias consecutivos estão certos, mas o pagamento foi trocado: a licença-paternidade é remunerada.'
+  - 'O prazo foi trocado: oito dias é a ausência por casamento. A licença-paternidade é de cinco dias.'
+  - O art. 114 dá cinco dias consecutivos de licença-paternidade, e o servidor continua recebendo.
+  - 'O prazo foi trocado: a licença-paternidade do Estatuto é de cinco dias consecutivos, e não de quinze.'
   conferido: false
   motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
 - id: q10
@@ -407,10 +414,11 @@ questoes:
     só ajuda o Vereador. A Constituição traz a mesma regra no art. 38, II. Dica: Prefeito sai e escolhe. Vereador
     pode ficar.'
   comentarios:
-  - Prefeito não acumula com o cargo.
-  - Essa hipótese é do Vereador.
-  - A lei permite escolher.
-  - 'O vínculo continua: é afastamento.'
+  - Prefeito não acumula com o cargo efetivo. Ela se afasta e escolhe uma das duas remunerações, em vez de receber
+    ambas.
+  - A compatibilidade de horários só ajuda o Vereador. Quem é eleito Prefeito sempre se afasta do cargo.
+  - 'O afastamento está certo, mas a falta de opção não: a lei permite escolher a remuneração do cargo efetivo.'
+  - O vínculo com o cargo efetivo continua. O mandato de Prefeito gera afastamento, e não exoneração.
   - É a regra do Prefeito no Estatuto e na Constituição.
   conferido: false
   motivo: O artigo do Estatuto vem só do material do curso. A regra é a mesma do art. 38, II, da Constituição.

@@ -80,7 +80,7 @@ questoes:
   - 'Inverteu os dois últimos: o Quarto Anel é com a capital.'
   - 'Inverteu o primeiro e o último: a lagoa é com Pacatuba.'
   - A capital não faz divisa por serrotes. Ela é a do Quarto Anel.
-  - Errou os três marcos.
+  - 'Errou os três marcos: os serrotes são com Guaiúba, o Quarto Anel é com Fortaleza, e a lagoa é com Pacatuba.'
 - numero: 3
   materia: Itaitinga
   assunto: it10
@@ -105,7 +105,7 @@ questoes:
   fonte: LC Estadual 18/1999, art. 1º; IPECE, Perfil Municipal 2017
   conferido: true
   comentarios:
-  - A I está certa, mas a II também está.
+  - 'A I está certa, mas falta a II: no perfil do IPECE, a região de planejamento é mesmo a Grande Fortaleza.'
   - 'A III é a única errada: a mesorregião é a Metropolitana de Fortaleza.'
   - A lei cita Itaitinga, e o perfil traz Grande Fortaleza.
   - A II está certa, mas a III troca a mesorregião.
@@ -130,8 +130,8 @@ questoes:
   comentarios:
   - Guaiúba era distrito de Pacatuba e virou Município em 1987.
   - Itapó é o antigo nome de Itaitinga, não a origem de Gereraú.
-  - Monguba era outro distrito de Pacatuba.
-  - É o distrito de origem no registro do IBGE.
+  - Monguba também foi distrito de Pacatuba, por isso confunde. Mas Gereraú foi desmembrado de Pavuna.
+  - No registro do IBGE, a Lei 1.153/1951 criou Gereraú com terras tiradas do distrito de Pavuna.
   - Água Verde foi distrito de Pacatuba e depois ficou com Guaiúba.
 - numero: 5
   materia: Itaitinga
@@ -153,10 +153,10 @@ questoes:
   conferido: true
   comentarios:
   - Cinco é um terço. A lei pede a maioria dos membros.
-  - Certa. Oito é a maioria de quinze.
+  - Certa. A lei pede a maioria dos membros. Metade de 15 é 7,5, e o primeiro número inteiro acima é 8.
   - Dez são dois terços, quórum para dar o título de Cidadão Honorário e para derrubar o parecer das contas.
   - Doze são quatro quintos, fração que a regra não usa.
-  - A lei não exige a assinatura de todos.
+  - A lei não exige a assinatura de todos os vereadores. Basta a maioria dos membros, que em 15 são 8.
 - numero: 6
   materia: Itaitinga
   assunto: it3
@@ -180,7 +180,7 @@ questoes:
   - O corte mínimo de 20% já foi feito. A lei passa ao degrau seguinte.
   - A lista da lei não fala em suspender concursos.
   - Certa. É o inciso II, logo depois do corte de comissionados.
-  - A lista da lei não fala em reduzir salário.
+  - Reduzir salário não está na lista da lei. Depois do corte de comissionados, vem a exoneração dos não estáveis.
 - numero: 7
   materia: Itaitinga
   assunto: it2
@@ -199,11 +199,11 @@ questoes:
   fonte: LOM, arts. 8º, XV, XVIII, XIX e XXII, e 9º, X
   conferido: true
   comentarios:
-  - Certa. Está no art. 9º, X.
-  - 'É privativa: art. 8º, XIX.'
+  - Certa. Está no art. 9º, X, entre as concorrentes, porque saúde e alimento interessam também ao Estado e à União.
+  - 'O verbo fiscalizar confunde, mas cuidar dos cemitérios privados é competência privativa: art. 8º, XIX.'
   - 'É privativa: art. 8º, XVIII. Concorrente é dar a licença para abrir.'
-  - 'É privativa: art. 8º, XV, e.'
-  - 'É privativa: art. 8º, XXII.'
+  - Carga e descarga são competência privativa do Município, no art. 8º, XV, e. A questão pede a concorrente.
+  - 'Registro, vacinação e captura de animais são competência privativa: art. 8º, XXII. A questão pede a concorrente.'
 - numero: 8
   materia: Itaitinga
   assunto: it8
@@ -223,7 +223,7 @@ questoes:
   fonte: 'LOM, art. 64 e parágrafo único; cálculo: 3.000 × 0,05 = 150'
   conferido: true
   comentarios:
-  - Trinta é 1%. A fração é 5%.
+  - 'O referendo está certo, mas o número não: 30 é só 1% do eleitorado do bairro. A lei pede 5%, que são 150.'
   - O número está certo, mas o passo seguinte é o referendo, não a sanção.
   - Trezentos são 10%, e a consulta prevista é o referendo.
   - Mil é um terço, fração que vale para vereadores.
@@ -247,11 +247,11 @@ questoes:
   fonte: 'Lei 386/2010, art. 15; edital 03/2026, item 8.1; cálculo: 60 x 0,05 = 3 e 40 x 0,05 = 2'
   conferido: true
   comentarios:
-  - 5% de 60 são 3, não 2.
-  - 5 é o total dos dois cargos juntos.
-  - A conta foi feita em cada cargo.
-  - Isso é 10%.
-  - Isso é 20%.
+  - 'O segundo cargo está certo, mas o primeiro não: 5% de 60 vagas são 3, e não 2.'
+  - 'O 5 é o total dos dois cargos juntos. A conta é feita cargo a cargo: 3 vagas em um e 2 no outro.'
+  - 'A conta é feita em cada cargo, com o mínimo de 5%: em 60 vagas são 3, e em 40 vagas são 2.'
+  - Esses números correspondem a 10% das vagas. O mínimo do art. 15 é de 5% por cargo, o que dá 3 e 2.
+  - Esses números correspondem a 20% das vagas. O mínimo do art. 15 é de 5% por cargo, o que dá 3 e 2.
 - numero: 10
   materia: Itaitinga
   assunto: it4
@@ -270,11 +270,12 @@ questoes:
   fonte: Lei 386/2010, art. 117, § 2º
   conferido: true
   comentarios:
-  - O prazo é igual ao do afastamento.
-  - A lei não usa metade do tempo.
+  - 'O prazo foi trocado: a espera é igual ao tempo do afastamento. Ela ficou 3 anos fora, então espera 3 anos.'
+  - Isso seria a metade do tempo que ela ficou fora. A lei pede período igual ao do afastamento, que foi de 3 anos.
   - 2 anos é prazo do afastamento por interesse particular.
-  - É o mesmo tempo em que ela ficou afastada.
-  - 4 anos é o teto do afastamento.
+  - A nova ausência só cabe depois de período igual ao do afastamento. Ela ficou 3 anos fora, então espera 3 anos.
+  - 'Os 4 anos são o limite de cada afastamento, e não a espera. O prazo é igual ao tempo que ela ficou fora: 3
+    anos.'
 - numero: 11
   materia: Itaitinga
   assunto: it6
@@ -300,11 +301,12 @@ questoes:
   fonte: Lei 386/2010, arts. 92 e 93
   conferido: false
   comentarios:
-  - O limite é de duas etapas.
-  - São as duas que repetem a regra da lei.
-  - As duas trazem um detalhe trocado.
-  - A falta não se desconta das férias.
-  - A II e a IV estão erradas.
+  - 'A I está certa, mas a II trocou o número: as férias se dividem em até duas etapas, não três.'
+  - 'A I e a III repetem a regra da lei: 30 dias consecutivos e acúmulo de até dois períodos por necessidade do
+    serviço.'
+  - 'As duas erram: as férias se dividem em até duas etapas, não três, e as faltas não são descontadas delas.'
+  - 'A I e a III estão certas, mas a IV não: as faltas ao serviço não são descontadas do período de férias.'
+  - 'A II e a IV não podem entrar: são até duas etapas, não três, e as faltas não são descontadas das férias.'
 - numero: 12
   materia: Itaitinga
   assunto: it5
@@ -333,11 +335,11 @@ questoes:
   fonte: Lei 386/2010, arts. 5º a 11
   conferido: false
   comentarios:
-  - Trocou classe com carreira.
-  - Cada termo está com o seu significado.
-  - Pôs a classe no lugar da referência.
-  - Pôs a carreira no lugar da referência.
-  - Só repete a ordem da lista.
+  - 'A referência está certa, mas trocou os outros dois: a classe junta cargos, e a carreira junta classes.'
+  - Referência é a posição na tabela, classe é o conjunto de cargos, e carreira é o conjunto de classes.
+  - 'A carreira está certa, mas trocou os outros dois: a posição na tabela é a referência, e a classe junta cargos.'
+  - 'A classe está certa, mas trocou os outros dois: a posição na tabela é a referência, e a carreira junta classes.'
+  - Só repete a ordem da lista e erra os três. O certo é referência, classe e carreira, nessa ordem.
 - numero: 13
   materia: Itaitinga
   assunto: it9
@@ -358,7 +360,7 @@ questoes:
   conferido: true
   comentarios:
   - É a suspensão da primeira infração média, antes de haver reincidência.
-  - É a suspensão da primeira infração grave.
+  - Os 5 dias são da primeira infração grave. Na infração média, a primeira reincidência dá 3 dias.
   - É a suspensão da segunda reincidência em média.
   - É o segundo degrau das infrações médias, para a primeira reincidência.
   - É a suspensão da primeira reincidência em infração grave.
@@ -415,8 +417,9 @@ questoes:
   fonte: Lei 1.025/2025, art. 1º, parágrafo único
   conferido: true
   comentarios:
-  - Essa é a Sexta-feira Santa.
+  - Essa é a Sexta-feira Santa. Corpus Christi cai na quinta-feira depois do domingo da Santíssima Trindade.
   - Essa é a Quinta-feira Santa, antes da Páscoa.
-  - É a regra do parágrafo único do art. 1º.
+  - O parágrafo único do art. 1º fixa essa quinta-feira. Como ela depende do domingo da Trindade, o dia muda a cada
+    ano.
   - O domingo de referência está certo, mas o dia da semana é quinta-feira.
   - Santo Antônio tem data fixa, 13 de junho, e não serve de referência para Corpus Christi.
