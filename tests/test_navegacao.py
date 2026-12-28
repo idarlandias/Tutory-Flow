@@ -67,8 +67,8 @@ def test_menu_e_details_nativo_e_nao_depende_de_javascript(cliente):
     assert "<summary" in bloco
     for destino in NO_MENU:
         assert f'href="{destino}"' in bloco, f"{destino} deveria estar dentro do menu"
-    # os do dia a dia NAO podem ter ido parar dentro do menu
-    for destino in SOLTOS:
+    # os do dia a dia NAO podem ficar so dentro do menu
+    for destino in BARRA_DE_BAIXO:
         assert f'href="{destino}"' not in bloco
 
 
@@ -98,9 +98,12 @@ def test_agenda_saiu_da_barra_de_baixo_mas_continua_visivel_no_celular(cliente):
     """Quem sai da barra de baixo nao pode ficar escondido tambem na de cima
     (hidden sm:inline), senao a tela some para quem esta no telefone."""
     html = cliente.get("/").text
-    i = html.index('href="/agenda"')
-    link = html[html.rindex("<a", 0, i):html.index(">", i)]
-    assert "hidden" not in link, "a Agenda ficou inalcancavel no celular"
+    corpo = html[html.index('<main'):]
+    i = corpo.index('href="/agenda"')
+    link = corpo[corpo.rindex("<a", 0, i):corpo.index(">", i)]
+    assert "hidden" not in link and "so-largo" not in link, "a Agenda ficou inalcancavel no celular"
+    # e o menu "Mais" tambem leva a ela
+    assert 'href="/agenda"' in html[html.index('class="menu-mais'):html.index("<main")]
 
 
 def test_telas_de_estudo_acendem_a_aba_estudo(cliente):

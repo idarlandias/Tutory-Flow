@@ -17,7 +17,8 @@ from tests.test_visual import CLARO, ESCURO, _contraste
 ESTATICO = BASE_DIR / "app" / "static"
 MOLDES = BASE_DIR / "app" / "templates"
 FOLHAS = sorted(ESTATICO.glob("telas*.css"))
-NOVAS = ["estudo_cartoes.html", "lei_seca.html", "lei_seca_bloco.html", "lei_seca_infracoes.html"]
+NOVAS = ["estudo_cartoes.html", "lei_seca.html", "lei_seca_bloco.html", "lei_seca_infracoes.html",
+         "dashboard.html", "agenda.html", "trilha.html", "erros.html"]
 CTB = "ctb-normas-de-circulacao"
 
 
@@ -134,3 +135,84 @@ def test_telas_do_grupo_estudo_acendem_a_aba_estudo(cliente):
         barra = html[html.index('class="barra-baixo'):]
         assert re.search(r'<a href="/estudo" aria-current="page"', barra), rota
         assert barra[:barra.index("</nav>")].count('aria-current="page"') == 1
+
+
+# ------------------------------------------------- Hoje, Agenda, Trilha, Erros
+@pytest.fixture(scope="module")
+def com_plano(cliente):
+    from datetime import date
+
+    from app.database import SessionLocal
+    from app.models import Edital
+
+    with SessionLocal() as db:
+        edital = db.query(Edital).filter(Edital.nome.like("%Trilha%")).first().id
+    cliente.post("/planos", data={
+        "edital_id": edital, "nome": "Plano Telas", "data_inicio": date.today().isoformat(), "ordem": "trilha",
+        "minimo_semanal": "true", "revisao": "enxuta",
+        **{f"minutos_{d}": 120 for d in ("seg", "ter", "qua", "qui", "sex", "sab", "dom")},
+    })
+    return cliente
+
+
+def test_hoje_tem_um_botao_principal_que_liga_o_cronometro_da_meta(com_plano):
+    html = com_plano.get("/").text
+    assert html.count('class="grande"') == 1
+    grande = html[html.index('class="grande"'):]
+    grande = grande[:grande.index("</a>")]
+    alvo = re.search(r'href="#(meta-\d+)"', grande).group(1)
+    assert "iniciar-meta" in grande and f'id="{alvo}"' in html
+    # o cronometro precisa existir antes de o Alpine procurar por ele, e o
+    # fragmento recarrega sozinho quando uma meta e concluida
+    ordem = [html.index(s) for s in ("htmx.min.js", "/static/app.js?v=", "alpinejs")]
+    assert ordem == sorted(ordem)
+    assert html.count('hx-trigger="metaConcluida from:body"') == 2
+    assert "cartao-quiz" in com_plano.get("/fragmentos/agora").text, "o quiz sumiria ao concluir uma meta"
+
+
+def test_agenda_guarda_os_ganchos_do_arrastar(com_plano):
+    html = com_plano.get("/agenda").text
+    assert html.count('class="coluna-dia" data-dia="') == 7 and 'id="agenda-dias"' in html
+    assert re.search(r'class="bloco-meta" data-meta-id="\d+"', html) and 'id="agenda-status"' in html
+    ordem = [html.index(s) for s in ("Sortable.min.js", "/static/app.js?v=")]
+    assert ordem == sorted(ordem)
+    # as classes que o app.js poe tem que existir na folha
+    js = (ESTATICO / "app.js").read_text(encoding="utf-8")
+    css = (ESTATICO / "telas-dia.css").read_text(encoding="utf-8")
+    for classe in ("fantasma", "pego", "estado", "bloco-travado"):
+        assert classe in js and f".{classe} {{" in css, classe
+
+
+def test_trilha_e_uma_estrada_com_a_etapa_da_vez_aberta(com_plano):
+    html = com_plano.get("/trilha").text
+    assert html.count('<details class="etapa" open>') == 1 and html.count("você está aqui") == 1
+    assert html.count('class="placa"') == html.count('<li class="parada') >= 3
+    assert "Chegada" in html
+    for tema in ("dia", "noite"):
+        r = com_plano.get(f"/static/estrada-{tema}.svg")
+        assert r.status_code == 200 and "svg" in r.headers["content-type"]
+
+
+def test_caderno_de_erros_esconde_a_anotacao_e_o_farol_muda(com_plano):
+    vazio = com_plano.get("/erros").text
+    assert "Caderno vazio" in vazio and "semaforo-a" in vazio and '<details id="registrar" class="bloco secao resto" open>' in vazio
+    assunto = re.search(r'<option value="(\d+)"', vazio).group(1)
+    dado = {"assunto_id": assunto, "motivo": "confundi", "questao": "Pergunta X", "anotacao": "Resposta Y"}
+    com_plano.post("/erros", data={**dado, "data_erro": "2026-01-01"})
+    html = com_plano.get("/erros").text
+    assert "semaforo-r" in html and 'href="#rever"' in html
+    i = html.index('class="resto lembrete"')
+    assert html.index("Pergunta X") < i < html.index("Resposta Y"), "a resposta entregue antes de lembrar"
+    assert 'data-confirmar="Tirar este erro do caderno?"' in html
+    com_plano.post(re.search(r'action="(/erros/\d+/revisado)"', html).group(1))
+    assert "semaforo-g" in com_plano.get("/erros").text
+
+
+@pytest.mark.parametrize("nome, tema", [
+    ("1. CTB - Codigo de Transito Brasileiro", "transito"), ("3. Resolucoes do CONTRAN", "sinalizacao"),
+    ("4. Guarda Municipal - leis e processo penal", "guarda"), ("Paralelo - Lingua Portuguesa", "portugues"),
+    ("Minimo - Conhecimentos de Itaitinga", "itaitinga"), ("Minimo - Raciocinio Logico e Matematica", "logica"),
+    ("Minimo - Informatica", "informatica"), ("2. Direito - comum as tres provas", "direito"),
+])
+def test_cada_disciplina_do_plano_tem_o_seu_tema(nome, tema):
+    assert temas.da_disciplina(nome).chave == tema

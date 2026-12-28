@@ -25,8 +25,14 @@ from app.config import BASE_DIR
 
 TEMPLATES = Path(BASE_DIR) / "app" / "templates"
 
-PAINEL = ["dashboard.html", "agenda.html", "desempenho.html"]
+PAINEL = ["desempenho.html"]
+PAINEL_NOVO = ["dashboard.html", "agenda.html"]
 LEITURA = ["cobertura.html", "apostas.html", "erros.html", "cronograma.html"]
+
+
+def _monitor_grande() -> str:
+    css = (Path(BASE_DIR) / "app" / "static" / "telas-dia.css").read_text(encoding="utf-8")
+    return css.partition("@media (min-width: 1536px) {")[2].partition("\n}")[0]
 
 
 def _fonte(nome: str) -> str:
@@ -46,9 +52,17 @@ def test_telas_de_painel_usam_a_tela_grande(arquivo):
     )
 
 
+@pytest.mark.parametrize("arquivo", PAINEL_NOVO)
+def test_painel_na_base_nova_usa_a_tela_grande(arquivo):
+    fonte = _fonte(arquivo)
+    assert "{% block largura %} tela{% endblock %}" in fonte, "o topo acompanha o conteudo"
+    assert "centro tela" in fonte
+    assert ".centro.tela { max-width: 1760px; }" in _monitor_grande()
+
+
 @pytest.mark.parametrize("arquivo", LEITURA)
 def test_telas_de_leitura_nao_sao_alargadas(arquivo):
-    assert "2xl:max-w-" not in _fonte(arquivo), (
+    assert "2xl:max-w-" not in _fonte(arquivo) and "centro tela" not in _fonte(arquivo), (
         f"{arquivo} e tela de leitura: alargar faz o olho perder a linha ao "
         "voltar. Largura nao e ganho por si."
     )
@@ -65,18 +79,18 @@ def test_o_container_ocupa_a_largura_disponivel():
 def test_a_lateral_do_hoje_vira_duas_colunas_na_tela_grande():
     """Com 3 metas no dia, a coluna da esquerda acaba cedo e sobra um vazio
     enorme embaixo dela. Em duas colunas a lateral preenche esse vazio."""
-    fonte = _fonte("dashboard.html")
-    assert "2xl:grid-cols-4" in fonte
-    assert "2xl:col-span-2" in fonte and "2xl:grid-cols-2" in fonte
+    assert '<aside class="lado">' in _fonte("dashboard.html")
+    assert ".lado { display: grid; grid-template-columns: 1fr 1fr;" in _monitor_grande()
 
 
 def test_meta_empilha_cronometro_e_botoes_no_celular():
     """Ao lado do texto, o cronometro e os botoes deixavam o titulo da meta
-    com meia tela (quatro linhas num celular de 390px). No celular eles
-    descem para uma linha propria; de sm para cima voltam para o lado."""
+    com meia tela (quatro linhas num celular de 390px). Eles moram numa linha
+    propria, fora da linha do titulo."""
     fonte = _fonte("partials/meta_item.html")
-    assert "flex-col gap-2.5 sm:flex-row" in fonte
-    assert "sm:flex-col sm:items-end" in fonte
+    alto = fonte[fonte.index('<div class="alto">'):fonte.index("{% if meta.atrasada or")]
+    assert "<h3>" in alto and "<button" not in alto and "formatado()" not in alto
+    assert fonte.index('<div class="pe">') < fonte.index("formatado()")
 
 
 def test_desempenho_nao_empurra_a_tela_do_celular():

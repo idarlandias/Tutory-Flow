@@ -14,10 +14,13 @@ from sqlalchemy.orm import Session
 from app.leis import vigencia
 from app.config import BASE_DIR
 from app.models import Meta, Plano, StatusMeta
+from app.services import temas
 
 templates = Jinja2Templates(directory=str(BASE_DIR / "app" / "templates"))
 
 DIAS_PT = ["Segunda", "Terça", "Quarta", "Quinta", "Sexta", "Sábado", "Domingo"]
+MESES_PT = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro",
+            "outubro", "novembro", "dezembro"]
 ROTULO_TIPO = {
     "teoria": "Teoria",
     "exercicio": "Exercício",
@@ -132,7 +135,11 @@ templates.env.filters["hm"] = _fmt_hm
 templates.env.filters["brl"] = _brl
 templates.env.filters["pct"] = _pct
 templates.env.filters["pt"] = _pt
+templates.env.filters["semordem"] = temas.sem_ordem
+templates.env.globals["tema_do_assunto"] = temas.do_assunto
+templates.env.globals["tema_da_disciplina"] = temas.da_disciplina
 templates.env.globals["DIAS_PT"] = DIAS_PT
+templates.env.globals["MESES_PT"] = MESES_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
 templates.env.globals["timedelta"] = timedelta
 

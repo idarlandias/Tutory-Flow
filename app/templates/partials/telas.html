@@ -1,0 +1,56 @@
+{# Pecas das telas do dia a dia e de acompanhamento, sobre a base visual nova.
+   Os icones que o quiz ja tem continuam em partials/quiz.html. #}
+{% from "partials/quiz.html" import figura %}
+
+{% macro des(nome, classe='') -%}
+{%- set DESENHOS = {
+  'tocar': 'M8 5.5v13l10.5-6.5z',
+  'alerta': 'M12 4 3 20h18zM12 10v4.5M12 17.2v.1',
+  'calendario': 'M4 6h16v14H4zM4 10.5h16M8.5 3.5V8M15.5 3.5V8',
+  'relogio': 'M12 4a8.5 8.5 0 1 0 .01 0zM12 8v5l3.2 2',
+  'lapis': 'M4 20h4L19 9l-4-4L4 16zM13 7l4 4',
+  'mais': 'M12 5v14M5 12h14',
+  'lixo': 'M5 7h14M9.5 7V4.5h5V7M7 7l1 13h8l1-13',
+  'circulo': 'M12 4.5a7.5 7.5 0 1 0 .01 0z',
+  'meio': 'M12 4.5a7.5 7.5 0 1 0 .01 0zM12 4.5v15',
+  'sobe': 'M12 19V6M6.5 11.5 12 6l5.5 5.5',
+  'desce': 'M12 5v13M6.5 12.5 12 18l5.5-5.5',
+  'pegar': 'M9 6v.1M9 12v.1M9 18v.1M15 6v.1M15 12v.1M15 18v.1',
+  'fora': 'M14 5h5v5M19 5l-8 8M10 6H5v13h13v-5',
+  'bandeira': 'M6 21V4M6 5h11l-2 4 2 4H6',
+} -%}
+<svg class="ico {{ classe }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ DESENHOS[nome] }}"/></svg>
+{%- endmacro %}
+
+{# barra de quantidade. `cor`: '' (neutra), ok, quase, nao #}
+{% macro barra(pct, cor='', dito='') -%}
+<span class="trilho {{ cor }}"{% if dito %} role="img" aria-label="{{ dito }}"{% endif %}><i style="width: {{ [[pct, 0] | max, 100] | min | round(1) }}%"></i></span>
+{%- endmacro %}
+
+{# anel de progresso: um numero so no meio #}
+{% macro anel(pct, legenda='') -%}
+<div class="anel" role="img" aria-label="{{ pct | round | int }}% {{ legenda }}">
+  {% if pct > 0 %}<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" aria-hidden="true"><path d="M50 6a44 44 0 1 1-.01 0" stroke-dasharray="{{ ([pct, 100] | min * 2.7646) | round(1) }} 400"/></svg>{% endif %}
+  <span class="miolo"><b>{{ pct | round | int }}%</b><span>{{ legenda }}</span></span>
+</div>
+{%- endmacro %}
+
+{# Selo de incidencia: a fatia medida do assunto dentro da disciplina e em
+   quais provas da amostra ele apareceu. Sem medicao nao ha selo: "0%" leria
+   como "nao cai", e o que a amostra diz e "nao apareceu nestas provas". #}
+{% macro incidencia(assunto) -%}
+{%- if assunto and assunto.provas -%}
+{%- set inc = assunto.incidencia -%}
+<span class="selo2 {{ 'nao' if inc >= 15 else ('quase' if inc >= 8) }}" title="Incidência medida nas provas anteriores da Consulpam: {{ inc | round(0) | int }}% da disciplina, presente em {{ assunto.provas }} provas da amostra{% if assunto.tendencia %}, tendência de {{ assunto.tendencia }}{% endif %}">
+  {%- if inc > 0 %}{{ inc | round(0) | int }}% {% endif %}em {{ assunto.provas }}
+  {%- if assunto.tendencia == 'alta' %}{{ des('sobe') }}<span class="so-voz"> em alta</span>{% elif assunto.tendencia == 'baixa' %}{{ des('desce') }}<span class="so-voz"> em queda</span>{% endif -%}
+</span>
+{%- endif -%}
+{%- endmacro %}
+
+{# as provas a que um assunto serve: a letra sempre escrita, a cor so reforca #}
+{% macro provas(fichas, curto=false) -%}
+{%- for f in fichas -%}
+<span class="letra-prova" title="{{ f.apelido|pt }}"><i style="background: {{ f.cor }}"></i>{{ f.sigla if curto else (f.apelido|pt) }}</span>
+{% endfor -%}
+{%- endmacro %}
