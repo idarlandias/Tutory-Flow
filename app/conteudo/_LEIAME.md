@@ -53,7 +53,24 @@ questoes:
     comentarios: ["...", "...", "...", "...", "..."]    # o porque de CADA alternativa, na ordem do arquivo
     conferido: false                      # opcional: mostra "A conferir" na correcao
     motivo: "por que falta conferir"      # opcional, junto de `conferido: false`
+    pegadinhas: [numero, orgao, null, conceito, null]   # opcional: o que foi trocado em cada errada
+    dica: "pista para antes de responder" # opcional
+    macete: "frase para decorar"          # opcional
 ```
+
+**Pegadinha, dica e macete.** Os tres campos sao opcionais; sem eles a tela nao muda.
+
+- `pegadinhas` tem um item por alternativa, na ordem do arquivo. Na certa, `null`, e tambem
+  onde nenhum tipo cabe. Os tipos e o nome de cada um na tela: `verbo` (Verbo trocado),
+  `numero` (Número ou prazo trocado), `orgao` (Órgão trocado), `conceito` (Conceito
+  trocado), `lista` (Lista mexida) e `palavra` (Palavra que fecha). Tipo desconhecido,
+  lista de outro tamanho ou tipo na certa faz o app recusar o arquivo. O tipo aparece na
+  correcao e entra na soma "O que mais te derruba" (`app/services/pegadinhas.py`), no
+  resultado do quiz e em Desempenho. A soma le as respostas ja gravadas: questao que ganha
+  o campo depois passa a contar sozinha.
+- `dica` abre no botao "Ver dica", antes de responder, e some depois. Nao pode entregar a
+  resposta nem citar letra ou posicao de alternativa.
+- `macete` aparece no quadro "Para decorar", so depois de responder.
 
 **Comentario por alternativa.** Toda questao explica cada alternativa: na errada, qual
 detalhe foi trocado; na certa, o que a confirma. Vai em `comentarios`, na propria questao,
@@ -96,6 +113,8 @@ O mesmo importador gera, do campo `simulados` do pacote, um arquivo por prova em
 `app/simulados/`. Tambem nao se edita a mao. La as alternativas NAO sao reordenadas (prova
 tem ordem fixa), o gabarito e a letra do pacote e cada questao traz `materia` (a da regra de
 aprovacao), `assunto` (id do pacote: `pt1` aponta para `pacote-pt1` daqui) e `conferido`.
+`pegadinhas` e `macete` valem como no quiz; na prova, a `dica` (que as provas antigas usam
+como conselho de correcao) e o `macete` so aparecem na correcao, nunca durante a prova.
 Quem le e valida e `app/services/simulado.py`; `tests/test_simulado.py` confere que todo
 `assunto` citado tem arquivo `pacote-*.yaml` nesta pasta.
 

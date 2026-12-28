@@ -169,6 +169,7 @@ def ver_prova(
                             "letra": letra,
                             "texto": texto,
                             "comentario": questao.comentario_de(letra),
+                            "pegadinha": acervo.PEGADINHAS.get(questao.pegadinha(letra), ""),
                             "certa": letra == questao.gabarito,
                             "marcada": letra == r.marcada,
                         }

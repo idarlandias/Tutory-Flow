@@ -120,6 +120,18 @@ def _texto_de_prova(texto: str | None) -> Markup:
     return Markup(_DESTAQUE.sub(r'<strong class="destaque">\1</strong>', seguro))
 
 
+def _o_que_derruba(plano):
+    """Os erros somados por tipo de pegadinha, para a tela Desempenho. Usa a
+    sessao do plano: a tela pede com uma linha so, e o router nao muda."""
+    from sqlalchemy.orm import object_session
+
+    from app.services import pegadinhas
+
+    sessao = object_session(plano) if plano is not None else None
+    return pegadinhas.somar(sessao) if sessao is not None else []
+
+
+templates.env.globals["o_que_derruba"] = _o_que_derruba
 templates.env.globals["estatico"] = _estatico
 templates.env.globals["cenas"] = _cena
 

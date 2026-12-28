@@ -1,6 +1,6 @@
 {% extends "visual_base.html" %}
 {% block titulo %}Resultado · {{ simulado.nome }} · Tutory-Flow{% endblock %}
-{% from "partials/quiz.html" import ico, semaforo, ouvir, velocidade, corrigidas, a_conferir %}
+{% from "partials/quiz.html" import ico, semaforo, ouvir, velocidade, corrigidas, decorar, a_conferir %}
 {% block tema %}{{ tema.chave }}{% endblock %}
 {% block topo %}{% endblock %}
 {% block barra %}{% endblock %}
@@ -90,6 +90,7 @@
           <div class="explica" id="comentario-{{ q.numero }}">
             <div class="corpo"><p class="preserva">{{ q.comentario | textoprova }}</p></div>
             {% if q.dica %}<p class="dica"><b>Dica</b> {{ q.dica | textoprova }}</p>{% endif %}
+            {{ decorar(q.macete) }}
             {{ vig.resposta(simulado.chave ~ '/' ~ q.numero) }}
             {% if not q.conferido %}{{ a_conferir('Questão sem segunda conferência na fonte oficial.') }}{% endif %}
             <p class="fonte">Fonte: {{ q.fonte | textoprova }}</p>

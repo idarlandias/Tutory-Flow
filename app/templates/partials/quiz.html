@@ -12,6 +12,7 @@
   'bandeira': 'M6 21V4M6 5h11l-2 4 2 4H6',
   'som': 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
   'pausa': 'M8 5v14M16 5v14',
+  'dica': 'M9 18h6M10 21.5h4M8.6 14.8a6 6 0 1 1 6.8 0c-.6.5-.9 1-.9 1.7V18h-5v-1.5c0-.7-.3-1.2-.9-1.7z',
   'tema': 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z',
 } -%}
 <svg class="ico {{ classe }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ DESENHOS[nome] }}"/></svg>
@@ -55,7 +56,9 @@
 {%- endmacro %}
 
 {# alternativas ja corrigidas: o que voce marcou, a certa e o porque de cada
-   uma. `itens`: letra, texto, certa, marcada, comentario #}
+   uma. `itens`: letra, texto, certa, marcada, comentario, pegadinha (nome do
+   que a banca trocou, ou vazio). Na que voce marcou o tipo e uma etiqueta; nas
+   outras erradas, so o comeco do comentario. #}
 {% macro corrigidas(itens) -%}
 <ul class="alternativas">
   {% for a in itens %}
@@ -64,13 +67,28 @@
     <div class="texto">
       {% if a.certa and a.marcada %}<p class="selo">{{ a.letra }}, você acertou</p>
       {% elif a.certa %}<p class="selo">{{ a.letra }}, a certa</p>
-      {% elif a.marcada %}<p class="selo">{{ a.letra }}, a que você marcou</p>{% endif %}
+      {% elif a.marcada %}<p class="selo">{{ a.letra }}, a que você marcou</p>
+      {% if a.pegadinha %}<p class="tipo">{{ a.pegadinha }}</p>{% endif %}{% endif %}
       <p class="diz">{{ a.texto | textoprova }}</p>
-      {% if a.comentario %}<p class="porque">{{ a.comentario }}</p>{% endif %}
+      {% set tipo = a.pegadinha if not a.marcada and not a.certa else '' %}
+      {% if a.comentario or tipo %}<p class="porque">{% if tipo %}<b>{{ tipo }}.</b> {% endif %}{{ a.comentario }}</p>{% endif %}
     </div>
   </li>
   {% endfor %}
 </ul>
+{%- endmacro %}
+
+{# pista para antes de responder. <details> nativo: abre sem JavaScript #}
+{% macro ver_dica(texto) -%}
+{% if texto %}<details class="ver-dica">
+  <summary>{{ ico('dica') }} Ver dica</summary>
+  <p>{{ texto | textoprova }}</p>
+</details>{% endif %}
+{%- endmacro %}
+
+{# frase para guardar, depois de responder #}
+{% macro decorar(texto) -%}
+{% if texto %}<p class="decorar"><b>Para decorar</b> {{ texto | textoprova }}</p>{% endif %}
 {%- endmacro %}
 
 {% macro a_conferir(motivo='') -%}

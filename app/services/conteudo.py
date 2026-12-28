@@ -53,6 +53,16 @@ LETRAS = "ABCDE"
 # cinco e o das demais. Vale por questao, nao por arquivo.
 QUANTAS_ALTERNATIVAS = (4, 5)
 ORIGEM_PACOTE = "pacote"
+# O que a banca trocou na alternativa errada -> nome na tela. A soma por tipo e
+# o conselho de cada um ficam em app/services/pegadinhas.py.
+PEGADINHAS = {
+    "verbo": "Verbo trocado",
+    "numero": "Número ou prazo trocado",
+    "orgao": "Órgão trocado",
+    "conceito": "Conceito trocado",
+    "lista": "Lista mexida",
+    "palavra": "Palavra que fecha",
+}
 QUESTOES_DO_MINI = 10
 _DESTAQUE = re.compile(r"\*\*(.+?)\*\*", re.S)
 CHAVE_VALIDA = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
@@ -96,6 +106,10 @@ class Questao:
     comentarios: tuple[str, ...] = ()
     conferido: bool = True
     motivo: str = ""  # por que falta conferir
+    # tipo da pegadinha de cada alternativa, na ordem do arquivo ("" = nenhum)
+    pegadinhas: tuple[str, ...] = ()
+    dica: str = ""  # pista para ANTES de responder
+    macete: str = ""  # frase para decorar, para DEPOIS de responder
 
     @property
     def letras(self) -> str:
@@ -109,6 +123,10 @@ class Questao:
     def comentario(self, letra: str) -> str:
         """O comentario da alternativa `letra` (letra do arquivo), ou vazio."""
         return self.comentarios[LETRAS.index(letra)] if self.comentarios else ""
+
+    def pegadinha(self, letra: str) -> str:
+        """O tipo da pegadinha da alternativa `letra` (letra do arquivo), ou vazio."""
+        return pegadinha_de(self.pegadinhas, letra)
 
 
 @dataclass(frozen=True)
@@ -198,6 +216,38 @@ def comentarios_da_questao(
     if not isinstance(proprios, list) or len(proprios) != len(alternativas):
         raise ConteudoInvalido(f"{onde}: precisa de um comentario por alternativa")
     return tuple(_texto(c, f"{onde}.comentarios[{i}]") for i, c in enumerate(proprios))
+
+
+def pegadinhas_da_questao(
+    lista, alternativas: tuple[str, ...], correta: str, onde: str
+) -> tuple[str, ...]:
+    """O tipo de pegadinha de cada alternativa, na ordem do arquivo, com ""
+    onde o arquivo traz null. Sem o campo, ou so com null, devolve ()."""
+    if lista is None:
+        return ()
+    if not isinstance(lista, list) or len(lista) != len(alternativas):
+        raise ConteudoInvalido(
+            f"{onde}: pegadinhas precisa de um item por alternativa ({len(alternativas)}), "
+            "com null onde nao houver tipo"
+        )
+    for i, tipo in enumerate(lista):
+        if tipo is not None and (not isinstance(tipo, str) or tipo not in PEGADINHAS):
+            raise ConteudoInvalido(
+                f"{onde}: pegadinhas[{i}] desconhecida ({tipo!r}); use um de {list(PEGADINHAS)} ou null"
+            )
+    certa = LETRAS.index(correta)
+    if lista[certa] is not None:
+        raise ConteudoInvalido(
+            f"{onde}: pegadinhas[{certa}] e a alternativa certa e deve ser null (veio {lista[certa]!r})"
+        )
+    return tuple(tipo or "" for tipo in lista) if any(lista) else ()
+
+
+def pegadinha_de(pegadinhas: tuple[str, ...], letra: str) -> str:
+    """O tipo da alternativa `letra`. Vazio tambem quando a letra gravada nao
+    existe mais, porque a questao mudou depois da resposta."""
+    i = LETRAS.find(letra) if letra else -1
+    return pegadinhas[i] if 0 <= i < len(pegadinhas) else ""
 
 
 def ler_arquivo(caminho: Path) -> Conteudo:
@@ -294,6 +344,9 @@ def montar(dados: dict, nome: str, extras: dict | None = None, do_banco: bool = 
                 ),
                 conferido=conferido_q,
                 motivo=" ".join(str(q.get("motivo") or "").split()),
+                pegadinhas=pegadinhas_da_questao(q.get("pegadinhas"), alternativas, correta, onde),
+                dica=_texto(q["dica"], f"{onde}.dica") if q.get("dica") else "",
+                macete=_texto(q["macete"], f"{onde}.macete") if q.get("macete") else "",
             )
         )
     sobrando = set(extras) - {str(q.get("id")) for q in dados.get("questoes") or []}
