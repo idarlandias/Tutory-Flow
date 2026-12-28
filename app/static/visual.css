@@ -420,6 +420,29 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 .filtros a { display: inline-flex; align-items: center; min-height: 48px; padding: 2px 16px 0; border: 2px solid var(--linha); border-radius: 24px; font-weight: 700; text-decoration: none; }
 .filtros a[aria-current] { background: var(--botao); border-color: var(--botao); color: var(--botao-tinta); }
 
+/* --------------------------------------------------------- flashcards */
+.virar { margin-top: 18px; }
+.virar > summary { cursor: pointer; list-style: none; }
+.virar > summary::-webkit-details-marker { display: none; }
+.virar[open] > summary { display: none; }
+.verso { padding: 20px 18px; border: 3px solid var(--certo); border-radius: 24px; background: var(--certo-leve); }
+.verso .cabeca { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.verso .cabeca h2 { font-size: 20px; color: var(--certo); }
+.verso .diz { margin-top: 10px; font-size: 20px; line-height: 1.42; font-weight: 600; }
+.verso .fonte { margin-top: 8px; }
+.verso .aviso-lei { margin-top: 14px; }
+.tres { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 10px; }
+.sabia {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 68px;
+  padding: 8px 4px; border: 2px solid var(--linha); border-radius: 18px; background: var(--caixa);
+  font-weight: 900; line-height: 1.15; text-align: center; white-space: nowrap;
+}
+.sabia small { font-size: 13px; font-weight: 600; color: var(--tinta2); }
+.sabia.errei { border-color: var(--errado); color: var(--errado); }
+.sabia.dificil { border-color: var(--aviso); color: var(--aviso); }
+.sabia.acertei { border-color: var(--certo); color: var(--certo); }
+.campo.fechada { background: var(--certo-campo); color: #fff; }
+
 /* --------------------------------------------- resumo e anotacoes */
 .bloco { margin-top: 14px; padding: 18px; border-radius: 22px; background: var(--caixa2); }
 .bloco .cabeca { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
@@ -447,6 +470,10 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
   .folha .b1 { padding: 8px 14px; }
 }
 @media (max-width: 374px) {
+  .verso { padding: 18px 12px; }
+  .tres { gap: 6px; }
+  .sabia { padding: 8px 2px; }
+  .sabia small { font-size: 12px; }
   .heroi h1 { font-size: 32px; }
   .heroi h1.medio { font-size: 26px; }
   .heroi h1.longo { font-size: 22px; }
@@ -462,11 +489,15 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 /* ------------------------------------------------------------ movimento */
 @media (hover: hover) {
   button.alt:hover, .b2:hover, .mapa a:hover { border-color: var(--tinta); }
+  .sabia:hover { background: var(--caixa2); }
   .linha-quiz:hover b, .materia li a:hover .cresce { text-decoration: underline; text-underline-offset: 4px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .cena canvas { transition: opacity .5s; }
   button:active:not(:disabled), a.b1:active, a.grande:active { transform: scale(.98); }
+  /* o cartao vira: a resposta chega girando no eixo de cima */
+  .virar[open] .verso { animation: vira .34s cubic-bezier(.2, .8, .3, 1); transform-origin: 50% 0; }
+  @keyframes vira { from { transform: perspective(900px) rotateX(-72deg); opacity: 0; } }
   .nova .folha { animation: sobe .26s cubic-bezier(.2, .9, .3, 1.15); }
   .nova .folha .farol { animation: acende .38s .08s cubic-bezier(.3, 1.6, .5, 1) backwards; }
   .nova.acertou .alt.certa { animation: pula .34s ease-out; }

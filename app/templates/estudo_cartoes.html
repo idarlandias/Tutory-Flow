@@ -1,26 +1,22 @@
-{% extends "base.html" %}
+{% extends "visual_base.html" %}
+{# Flashcards, na base visual do quiz: tela de foco, um cartao por vez. #}
 {% block titulo %}Flashcards · Tutory-Flow{% endblock %}
-{% block largura %}max-w-xl{% endblock %}
+{% from "partials/quiz.html" import velocidade %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}{% endblock %}
+{% block cabeca %}<script defer src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js"></script>{% endblock %}
 
-{% from "partials/ouvir.html" import velocidade_ouvir %}
-
-{% block conteudo %}
-<p class="mb-2 text-xs text-slate-500">
-  {% if conteudo %}<a href="/estudo/{{ conteudo.chave }}" class="hover:text-sky-400">&larr; {{ conteudo.rotulo|pt }} &middot; resumo</a>
-  {% else %}<a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a>{% endif %}
-</p>
-<div class="mb-4">
-  <h1 class="text-xl font-semibold leading-snug">Flashcards</h1>
-  <p class="text-sm text-slate-400">{{ (conteudo.titulo|pt) if conteudo else 'Revisão do dia: cartões vencidos de todos os assuntos' }}</p>
-</div>
-
-{# fora do cartao: ele e trocado por HTMX a cada resposta, o controle fica #}
-<div class="mb-2 flex justify-end">{{ velocidade_ouvir() }}</div>
-
+{% block palco %}
 {% include "partials/cartao.html" %}
 
-<p class="mt-4 text-xs leading-relaxed text-slate-500">
-  Tente responder de cabeça antes de abrir. Errei: o cartão volta ainda hoje.
-  Difícil: fica no mesmo intervalo. Acertei: o intervalo cresce.
-</p>
+<div class="centro" style="margin-top: 22px; padding-bottom: 40px">
+  {# fora do cartao: ele e trocado por HTMX a cada resposta, o controle fica #}
+  {{ velocidade() }}
+  <p class="fraco" style="margin-top: 14px">
+    Tente responder de cabeça antes de abrir. Errei: o cartão volta ainda hoje.
+    Difícil: fica no mesmo intervalo. Acertei: o intervalo cresce.
+  </p>
+</div>
 {% endblock %}
