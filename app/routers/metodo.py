@@ -14,7 +14,8 @@ from app.database import get_db
 from app.models import OpcoesPlano, Plano, ProvaEstudo, RegrasPlano, RespostaMetodo, SessaoMetodo, Volta
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
-from app.services import licoes, metodo, temas, voltas
+from app.exatas import catalogo
+from app.services import exatas, licoes, metodo, temas, voltas
 from app.services.conteudo import LETRAS
 from app.services.licoes import Licao
 
@@ -302,6 +303,7 @@ def volta_corrigida(volta_id: int, request: Request, r: int = Query(..., ge=0), 
 PORQUES = {
     "voltas": "O que você errou ou acertou sem certeza volta em outro dia. É o que mais segura na memória.",
     "licao": "Um caso, uma tentativa, a regra em português claro e a letra da lei.",
+    "exatas": "Três contas com desenho: uma pronta, e você assume o resto aos poucos.",
     "resumo": "Agora sim, leia ou ouça só para tapar o que você errou.",
     "quiz": "Dez questões sem consultar, com o porquê de cada alternativa.",
     "misto": "Dez questões de matérias misturadas, como na prova.",
@@ -354,6 +356,15 @@ def seguir_sessao(db: Session = Depends(get_db)):
         return _ir(f"/licao/{passo['chave']}/ideia/1")
     if tipo == "resumo":
         return _ir("/sessao/resumo")
+    if tipo == "exatas":
+        hab = catalogo.POR_CHAVE.get(passo["chave"])
+        if hab is None:
+            metodo.concluir_passo(db, sessao, i)
+            db.commit()
+            return _ir("/sessao/agora")
+        treino = exatas.continuar(db, hab)
+        db.commit()
+        return _ir(f"/exatas/treino/{treino.id}")
     prova = db.get(ProvaEstudo, passo["prova"]) if passo.get("prova") else None
     if prova is None:
         try:

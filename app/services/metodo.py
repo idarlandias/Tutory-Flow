@@ -11,7 +11,8 @@ O app decide a dose. A regra e uma so, e da para conferir na mao:
      edital, depois o resto. Assunto dominado sai da fila.
 
 A sessao e: voltas do dia, um ou mais blocos novos e um mini-simulado misturado
-de 10 questoes no fim. Bloco com licao: licao e quiz. Bloco sem licao: quiz
+de 10 questoes no fim. Bloco com licao: licao e quiz. Bloco de matematica: tres
+contas de "Matematica na mao" e quiz. Bloco sem licao: quiz
 comentado primeiro e leitura curta do que errou depois.
 """
 from __future__ import annotations
@@ -39,7 +40,7 @@ from app.models import (
     TipoMeta,
 )
 from app.services import conteudo as acervo
-from app.services import estudo, licoes, temas, voltas
+from app.services import estudo, exatas, licoes, temas, voltas
 from app.services.conteudo import LETRAS, QUESTOES_DO_MINI
 
 ORDEM = "metodo"  # opcoes_plano.ordem do plano gerado por este modulo
@@ -49,6 +50,7 @@ MINUTO_POR_QUESTAO = 1.2
 FATIA_DAS_VOLTAS = 0.25
 CORTE, DOMINIO = 0.50, estudo.TAXA_PARA_PASSAR
 PESO_EM_RISCO, PESO_DOMINADA = 1.5, 0.6
+TREINOS, MINUTOS_DE_TREINO = 3, 9  # matematica: ver uma pronta, fechar a segunda, fazer a terceira
 LER_O_QUE_ERROU = 6  # minutos de leitura depois do quiz, em bloco sem licao
 FOLGA = 5  # minutos que a sessao pode passar do pedido para nao perder um bloco
 ESTUDAR = 10  # minutos de estudo que o calendario reserva por bloco
@@ -258,6 +260,10 @@ def montar(db: Session, plano: Plano, minutos: int, hoje: date | None = None) ->
         quiz = {"tipo": "quiz", "chave": conteudo.chave, "nome": conteudo.titulo, "minutos": _min(QUESTOES_DO_MINI)} | comum
         if licao:
             par = [{"tipo": "licao", "chave": licao.chave, "nome": licao.nome, "minutos": licao.minutos} | comum, quiz]
+        elif conta := exatas.do_assunto(db, assunto.nome):
+            # matematica se aprende fazendo: a conta passo a passo antes do quiz
+            par = [{"tipo": "exatas", "chave": conta.chave, "nome": conta.nome, "quantas": TREINOS, "feitos": 0,
+                    "minutos": MINUTOS_DE_TREINO} | comum, quiz]
         else:
             # sem licao pronta, as questoes comentadas ensinam primeiro e a
             # leitura vem depois, curta, so para tapar o que ele errou
@@ -346,6 +352,27 @@ def concluir_passo(db: Session, sessao: SessaoMetodo, i: int, plano: Plano | Non
     if all(p.get("feito") for p in passos):
         sessao.concluida_em = datetime.now()
     db.flush()
+
+
+def contar_treino(db: Session, chave: str, plano: Plano | None) -> None:
+    """Terminou uma conta de matematica: se e o passo da vez, avanca a sessao."""
+    sessao = aberta(db)
+    atual = passo_atual(sessao) if sessao else None
+    if atual is None or atual[1]["tipo"] != "exatas" or atual[1]["chave"] != chave:
+        return
+    i, passos = atual[0], sessao.passos
+    passos[i]["feitos"] += 1
+    sessao.passos = passos
+    if passos[i]["feitos"] >= passos[i]["quantas"]:
+        concluir_passo(db, sessao, i, plano)
+
+
+def treino_na_sessao(db: Session, chave: str) -> dict | None:
+    """O passo de matematica da sessao aberta que e desta conta, se houver:
+    o da vez ou, se ja acabou, o ultimo feito."""
+    sessao = aberta(db)
+    passos = [p for p in sessao.passos if p["tipo"] == "exatas" and p["chave"] == chave] if sessao else []
+    return next((p for p in passos if not p.get("feito")), passos[-1] if passos else None)
 
 
 def _dar_baixa(db: Session, plano: Plano, nome: str, minutos: int) -> None:

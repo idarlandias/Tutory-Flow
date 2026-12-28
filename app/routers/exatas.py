@@ -11,8 +11,9 @@ from app.database import get_db
 from app.exatas import catalogo
 from app.exatas.nucleo import LETRAS
 from app.models import TreinoExatas
-from app.routers.deps import templates
+from app.routers.deps import plano_ativo, templates
 from app.services import exatas as motor
+from app.services import metodo
 
 router = APIRouter(prefix="/exatas", tags=["exatas"])
 
@@ -60,12 +61,13 @@ def treinar(chave: str, do_zero: str = Form(""), db: Session = Depends(get_db)):
     return _ir(treino)
 
 
-def _tela(request: Request, treino: TreinoExatas, p, aviso: str = ""):
+def _tela(request: Request, db: Session, treino: TreinoExatas, p, aviso: str = ""):
     erros = motor.tropecos(treino)
     fim = treino.terminado_em is not None
     maquina = catalogo.POR_CHAVE[treino.habilidade].maquina
     chute = Fraction(treino.palpite) if treino.palpite else None
     return templates.TemplateResponse(request, "exatas_treino.html", {
+        "sessao": metodo.treino_na_sessao(db, treino.habilidade) if treino.modo != "misto" else None,
         "treino": treino, "p": p, "hab": catalogo.POR_CHAVE[treino.habilidade], "maquina": maquina, "fim": fim,
         "prova": treino.nivel == motor.PROVA, "titulo_nivel": motor.NIVEIS[treino.nivel],
         "palpitar": motor.falta_palpite(treino, p), "chute": chute,
@@ -91,7 +93,7 @@ def treino(treino_id: int, request: Request, vazio: bool = False, db: Session = 
     aviso = ""
     if vazio and t.passo < len(p.passos):
         aviso = "Escreva um número." if p.passos[t.passo].tipo == "numero" else "Toque em uma opção."
-    return _tela(request, t, p, aviso)
+    return _tela(request, db, t, p, aviso)
 
 
 @router.post("/treino/{treino_id}/{acao}")
@@ -102,6 +104,7 @@ def agir(
     if p is None:
         return RedirectResponse("/exatas", status_code=303)
     dito = resposta[0] if resposta else ""
+    aberto = t.terminado_em is None
     if acao == "palpite":
         motor.palpitar(t, p, dito)
     elif acao == "avancar":
@@ -117,5 +120,7 @@ def agir(
             return RedirectResponse(f"/exatas/treino/{t.id}?vazio=1", status_code=303)
     else:
         raise HTTPException(404, "Ação desconhecida")
+    if aberto and t.terminado_em is not None and t.modo != "misto":
+        metodo.contar_treino(db, t.habilidade, plano_ativo(db))
     db.commit()
     return _ir(t)

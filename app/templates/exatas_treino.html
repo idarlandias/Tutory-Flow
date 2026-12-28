@@ -34,7 +34,7 @@
 <header class="campo">
   <div class="centro">
     <div class="barra-q">
-      <a class="redondo" href="/exatas" aria-label="Sair. O que você fez fica guardado.">{{ ico('x') }}</a>
+      <a class="redondo" href="{{ '/sessao' if sessao else '/exatas' }}" aria-label="Sair. O que você fez fica guardado.">{{ ico('x') }}</a>
       {% if prova %}<span class="passos-nada"></span>{% else %}
       <div class="passos" role="img" aria-label="{{ treino.passo }} de {{ p.passos | length }} passos">
         {% for s in p.passos %}<i class="{{ ('errada' if loop.index0 in tropecados else 'certa') if loop.index0 < treino.passo else ('agora' if loop.index0 == treino.passo) }}"></i>{% endfor %}
@@ -167,8 +167,9 @@
 {% elif fim %}
 <div class="folha {{ 'certa' if treino.certa else 'errada' if prova }}"><div class="centro">
   <p class="fala" role="status"><b>{% if prova %}{{ 'Certa!' if treino.certa else 'Errada' }}{% elif treino.nivel == 1 %}Entendeu?{% elif treino.certa %}Sem tropeço!{% else %}Fechou{% endif %}</b>
-    {% if treino.nivel == 1 %}Agora com você{% elif prova and not treino.certa %}Veja onde a conta virou{% elif treino.certa %}Próxima com menos ajuda{% else %}Mais uma igual{% endif %}</p>
-  <form method="post" action="{{ '/exatas/misturar' if treino.modo == 'misto' else '/exatas/' ~ hab.chave ~ '/treinar' }}" data-troca><button class="b1" data-segue>Próxima {{ ico('seta') }}</button></form>
+    {% if sessao and sessao.feito %}Agora, dez questões do assunto{% elif treino.nivel == 1 %}Agora com você{% elif prova and not treino.certa %}Veja onde a conta virou{% elif treino.certa %}Próxima com menos ajuda{% else %}Mais uma igual{% endif %}</p>
+  {% if sessao and sessao.feito %}<a class="b1" href="/sessao/agora" data-segue>Seguir a sessão {{ ico('seta') }}</a>
+  {% else %}<form method="post" action="{{ '/exatas/misturar' if treino.modo == 'misto' else '/exatas/' ~ hab.chave ~ '/treinar' }}" data-troca><button class="b1" data-segue>Próxima {{ ico('seta') }}</button></form>{% endif %}
 </div></div>
 {% elif not prova and not escolher %}
 <div class="folha"><div class="centro">

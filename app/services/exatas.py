@@ -116,6 +116,13 @@ def seguinte(lista: list[Situacao]) -> Situacao:
     return next((s for s in lista if s.rever), None) or next((s for s in lista if not s.dominada), lista[0])
 
 
+def do_assunto(db: Session, nome: str) -> Habilidade | None:
+    """A conta que este assunto do plano pede agora; None se nao ha treino para
+    ele ou se tudo ja esta dominado e em dia."""
+    dele = [s for s in situacoes(db) if s.habilidade.assunto == nome and (s.rever or not s.dominada)]
+    return seguinte(dele).habilidade if dele else None
+
+
 # ---------------------------------------------------------------- treino
 def abrir(db: Session, hab: Habilidade, nivel: int, modo: str = "trilha", semente: int | None = None) -> TreinoExatas:
     """Um treino novo. O que ficou aberto na mesma habilidade e largado."""
@@ -137,8 +144,17 @@ def abrir(db: Session, hab: Habilidade, nivel: int, modo: str = "trilha", sement
     return treino
 
 
-def aberto(db: Session) -> TreinoExatas | None:
-    return db.scalar(select(TreinoExatas).where(TreinoExatas.terminado_em.is_(None)).order_by(TreinoExatas.id.desc()))
+def aberto(db: Session, chave: str = "") -> TreinoExatas | None:
+    busca = select(TreinoExatas).where(TreinoExatas.terminado_em.is_(None)).order_by(TreinoExatas.id.desc())
+    return db.scalar(busca.where(TreinoExatas.habilidade == chave) if chave else busca)
+
+
+def continuar(db: Session, hab: Habilidade) -> TreinoExatas:
+    """O treino aberto desta conta, ou um novo no degrau em que a pessoa esta."""
+    velho = aberto(db, hab.chave)
+    if velho and problema(velho):
+        return velho
+    return abrir(db, hab, next(s.nivel for s in situacoes(db) if s.habilidade is hab))
 
 
 def _fechar(treino: TreinoExatas, certa: bool) -> None:
