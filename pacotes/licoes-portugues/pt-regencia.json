@@ -1,0 +1,883 @@
+{
+ "chave": "pt-regencia",
+ "nome": "Regência: o que o verbo pede",
+ "promessa": "Descobrir se o verbo ou o nome pede preposição, qual é ela e onde a banca a esconde.",
+ "assunto": "Regencia de nomes e verbos e transitividade",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 208,
+ "fonte": {
+  "nome": "Manual de Redação Oficial do TJDFT, 2ª ed.; Manual de Comunicação do Senado; Ciberdúvidas",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/regencia-nominal",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "pergunta-ao-verbo",
+   "titulo": "Faça a pergunta certa ao verbo",
+   "tente": {
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O agente entregou o documento ao motorista.",
+     "blocos": [
+      {
+       "texto": "O agente",
+       "papel": ""
+      },
+      {
+       "texto": "entregou",
+       "papel": "verbo",
+       "tom": "foco"
+      },
+      {
+       "texto": "o documento",
+       "papel": ""
+      },
+      {
+       "texto": "ao motorista",
+       "papel": ""
+      }
+     ]
+    },
+    "caso": "O verbo está em amarelo. Veja o que vem depois dele.",
+    "enunciado": "Que complementos esse verbo tem na frase?",
+    "alternativas": [
+     "Tem um só, que é o documento.",
+     "Tem um só, que é ao motorista.",
+     "Dois: o documento e ao motorista."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Esse responde o quê. Falta o que responde a quem: ao motorista.",
+     "Esse responde a quem. Falta o que responde o quê: o documento.",
+     "Entregou o quê? O documento. Entregou a quem? Ao motorista."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Transitividade é o que o verbo pede para ficar completo. Quem conta isso é a pergunta que você faz a ele.",
+     "Se a pergunta sai sem preposição (o quê? quem?), o complemento é objeto direto. Se sai com preposição (de quê? a quem? em quê?), é objeto indireto.",
+     "Onde, quando e como não entram na conta. Em \"dormiu no sofá\", o lugar é um detalhe: quem dorme dorme."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Se a pergunta é o quê ou quem, o verbo é transitivo direto. Se é de quê ou a quem, é transitivo indireto. Se cabem as duas, é transitivo direto e indireto. Se não cabe nenhuma, é intransitivo.",
+     "pergunta": "Que pergunta o verbo faz para ficar completo?",
+     "saidas": [
+      {
+       "quando": "O quê? Quem?",
+       "entao": "Transitivo direto",
+       "exemplo": "Ela pintou o muro. Pintou o quê? O muro.",
+       "tom": "ok"
+      },
+      {
+       "quando": "De quê? A quem? Em quê?",
+       "entao": "Transitivo indireto",
+       "exemplo": "Ela gosta de música. Gosta de quê? De música.",
+       "tom": "quase"
+      },
+      {
+       "quando": "As duas",
+       "entao": "Transitivo direto e indireto",
+       "exemplo": "Ela deu o livro ao filho. Deu o quê? A quem?",
+       "tom": "ok"
+      },
+      {
+       "quando": "Nenhuma",
+       "entao": "Intransitivo",
+       "exemplo": "O bebê dormiu. Quem dorme dorme."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Ela deu o livro ao filho: transitivo direto e indireto. Ela lida com crianças: transitivo indireto. Ela está calma: verbo de ligação, porque só liga a pessoa a um estado.",
+      "marcar": [
+       "direto e indireto",
+       "transitivo indireto",
+       "verbo de ligação"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "transitivo direto e indireto",
+     "para": "transitivo indireto",
+     "aviso": "A banca mostra só o complemento com preposição e deixa você esquecer o outro. Faça as duas perguntas."
+    },
+    "macete": {
+     "frase": "Onde, quando e como são cenário. O quê e a quem são pedido do verbo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Na frase \"Os moradores confiam no novo vigia\", o verbo é",
+     "alternativas": [
+      "transitivo direto.",
+      "transitivo indireto.",
+      "transitivo direto e indireto.",
+      "intransitivo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O complemento vem com preposição (em + o = no). Direto não teria.",
+      "Quem confia confia em alguém. A preposição em faz o objeto ser indireto.",
+      "Há um complemento só: no novo vigia.",
+      "O verbo ficaria incompleto. Confiam em quem?"
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o verbo é intransitivo.",
+     "alternativas": [
+      "A escola comprou cadeiras novas.",
+      "O motorista precisa de ajuda.",
+      "Ela mostrou a rua ao visitante.",
+      "O bebê dormiu no carro."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Comprou o quê? Cadeiras novas. Transitivo direto.",
+      "Precisa de quê? De ajuda. Transitivo indireto.",
+      "Mostrou o quê? A quem? Pede dois complementos.",
+      "Quem dorme dorme. No carro só diz o lugar."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "No trecho \"O professor explicou a regra aos alunos\", o termo \"aos alunos\" exerce a função de",
+     "alternativas": [
+      "objeto indireto.",
+      "sujeito.",
+      "adjunto adverbial de lugar.",
+      "objeto direto."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Explicou a quem? Aos alunos. O complemento vem com a preposição a.",
+      "Quem explicou foi o professor. Ele é o sujeito.",
+      "Aos alunos não diz onde. Diz a quem.",
+      "O objeto direto é a regra: explicou o quê?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "muda-o-sentido",
+   "titulo": "Uma preposição, outro sentido",
+   "tente": {
+    "caso": "Duas mensagens no celular: \"Assisti ao jogo\" e \"Assisti o ferido\".",
+    "enunciado": "O que a pessoa fez em cada caso?",
+    "alternativas": [
+     "Ajudou no jogo e viu o ferido.",
+     "Viu o jogo e socorreu o ferido.",
+     "Viu o jogo e viu o ferido."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Está invertido. Quem vê, assiste a alguma coisa.",
+     "Assistir a é ver, presenciar. Assistir sem preposição é ajudar, socorrer.",
+     "O segundo não tem preposição. Aí o sentido é socorrer."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Assistir, aspirar e visar mudam de sentido conforme têm ou não a preposição a.",
+     "Com a: ver o jogo, desejar o cargo, ter uma meta. Sem ela: socorrer alguém, puxar o ar, mirar ou pôr visto.",
+     "Há exceções aceitas: assistir (socorrer) também aparece com a, e visar (ter meta) aparece sem ela, sobretudo antes de verbo. Em prova, o par mais seguro é o do quadro."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Assistir ao jogo é ver; assistir o ferido é socorrer. Aspirar ao cargo é desejar; aspirar o pó é sugar. Visar ao bem comum é ter como meta; visar o alvo é mirar.",
+     "lados": [
+      {
+       "titulo": "Assistir",
+       "itens": [
+        "ao jogo: ver, presenciar",
+        "o ferido: ajudar, socorrer"
+       ]
+      },
+      {
+       "titulo": "Aspirar",
+       "itens": [
+        "ao cargo: desejar",
+        "o pó, o ar: sugar, respirar"
+       ]
+      },
+      {
+       "titulo": "Visar",
+       "itens": [
+        "ao bem comum: ter como meta",
+        "o alvo: mirar",
+        "o cheque: pôr visto"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Ele aspira ao cargo de agente. O curso visa ao preparo dos novatos. Todos assistiram ao filme. O guarda assistiu o ferido.",
+      "marcar": [
+       "aspira ao",
+       "visa ao",
+       "assistiram ao",
+       "assistiu o"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "aspira ao cargo",
+     "para": "aspira o cargo",
+     "aviso": "Some só um \"a\", e a frase passa a dizer que alguém respira o cargo."
+    },
+    "macete": {
+     "frase": "Com \"ao\", fica na cabeça: ver, desejar, ter meta. Sem \"ao\", vira ação: socorrer, sugar, mirar."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o verbo aspirar quer dizer desejar e segue a norma-padrão.",
+     "alternativas": [
+      "A máquina nova aspirou o pó do tapete.",
+      "Ele aspirou o cheiro do café da manhã.",
+      "Ela aspira ao posto de chefe da equipe.",
+      "Ela aspira o posto de chefe da equipe."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Aqui aspirar é sugar. Não há preposição nem desejo.",
+      "Aqui aspirar é puxar o ar pelo nariz.",
+      "Quem deseja, aspira a alguma coisa: ao posto.",
+      "O sentido pretendido é desejar, mas falta a preposição a."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa correta quanto à regência, segundo a norma-padrão.",
+     "alternativas": [
+      "Os alunos assistiram um filme na sexta-feira.",
+      "Nós assistimos em um desfile na avenida.",
+      "Ana aspira um emprego perto de casa.",
+      "O curso visa ao preparo dos novos agentes."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "No sentido de ver, assistir pede a: assistiram a um filme.",
+      "A preposição de assistir, no sentido de ver, é a: assistimos a um desfile.",
+      "No sentido de desejar, aspirar pede a: aspira a um emprego.",
+      "Visar, no sentido de ter como meta, com a preposição a: ao preparo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O gerente visou o cheque, e só então o caixa pagou\", o verbo visar quer dizer",
+     "alternativas": [
+      "pôr visto em.",
+      "ter como meta.",
+      "desejar muito.",
+      "apontar a arma."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O gerente assinou, deu o visto, e o cheque pôde ser pago.",
+      "Ninguém tem um cheque como meta para o caixa pagar. O sentido não cabe.",
+      "Desejar é sentido de aspirar a. Aqui há um documento liberado.",
+      "Mirar também dispensa a preposição, mas ninguém mira um cheque para o caixa pagar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a-fala-engana",
+   "titulo": "Quatro verbos que a fala engana",
+   "tente": {
+    "caso": "Seu vizinho diz: \"Prefiro ônibus do que moto.\"",
+    "enunciado": "Como a frase fica na norma-padrão?",
+    "alternativas": [
+     "Prefiro mais ônibus do que moto.",
+     "Prefiro ônibus a moto.",
+     "Prefiro mais ônibus a moto."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ganhou um mais e continuou com o do que. Preferir não pede nenhum dos dois.",
+     "Preferir uma coisa a outra: ônibus a moto.",
+     "A preposição está certa, mas o mais sobra. Preferir já quer dizer gostar mais."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Preferir, obedecer e chegar pedem a preposição a. Implicar, no sentido de trazer consequência, não pede nenhuma.",
+     "Preferir já quer dizer gostar mais. Por isso não combina com mais nem com do que.",
+     "Na conversa, \"chegar em\" é o normal no Brasil, e \"implicar em\" também se ouve muito. Na prova, siga a coluna da norma-padrão. Em \"chegar ao posto\", o termo \"ao posto\" diz o lugar. Por isso muitas gramáticas chamam chegar de intransitivo, mesmo com o a."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Na fala: prefiro suco do que café, obedeceu o sinal, chegou no posto, implica em multa. Na norma-padrão: prefiro suco a café, obedeceu ao sinal, chegou ao posto, implica multa.",
+     "lados": [
+      {
+       "titulo": "Na fala",
+       "tom": "nao",
+       "itens": [
+        "prefiro suco do que café",
+        "obedeceu o sinal",
+        "chegou no posto",
+        "implica em multa"
+       ]
+      },
+      {
+       "titulo": "Na norma-padrão",
+       "tom": "ok",
+       "itens": [
+        "prefiro suco a café",
+        "obedeceu ao sinal",
+        "chegou ao posto",
+        "implica multa"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Estacionar ali implica multa. O motorista obedeceu ao agente. Chegamos ao terminal. Outro sentido: ela implica com o vizinho, ou seja, tem birra dele.",
+      "marcar": [
+       "implica multa",
+       "obedeceu ao",
+       "Chegamos ao",
+       "implica com"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "implica multa",
+     "para": "implica em multa",
+     "aviso": "O \"em\" vem de resultar em. Resultar pede em. Implicar, nesse sentido, vai direto."
+    },
+    "macete": {
+     "frase": "POC pede a. Implicar vai sozinho.",
+     "letras": [
+      {
+       "letra": "P",
+       "vale": "preferir uma coisa a outra"
+      },
+      {
+       "letra": "O",
+       "vale": "obedecer a alguém ou a uma regra"
+      },
+      {
+       "letra": "C",
+       "vale": "chegar a um lugar"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à regência, segundo a norma-padrão.",
+     "alternativas": [
+      "O novo horário implica em mudanças no trânsito.",
+      "O motorista não obedeceu o limite da avenida.",
+      "Prefiro andar a pé do que esperar o ônibus.",
+      "Chegamos ao posto antes do meio-dia."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "No sentido de trazer consequência, implicar vai direto: implica mudanças.",
+      "Obedecer pede a: não obedeceu ao limite.",
+      "Preferir pede a: prefiro andar a pé a esperar o ônibus.",
+      "Quem chega chega a um lugar: ao posto."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase, segundo a norma-padrão: \"A chuva implica ____ da viagem, e por isso ela prefere o ônibus ____ carro.\"",
+     "alternativas": [
+      "o atraso / ao",
+      "no atraso / ao",
+      "o atraso / do que o",
+      "no atraso / do que o"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Implica o atraso, sem preposição. Prefere uma coisa a outra: ao carro.",
+      "O segundo está certo. Implicar, no sentido de trazer consequência, não pede em.",
+      "O primeiro está certo. Preferir não se completa com do que.",
+      "As duas formas são da fala. A norma-padrão pede o atraso e ao carro."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O zelador implica com as bicicletas no corredor\", o verbo implicar quer dizer",
+     "alternativas": [
+      "trazer como consequência.",
+      "pôr alguém em um problema.",
+      "ter birra de alguma coisa.",
+      "obedecer a uma ordem."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Com esse sentido, o verbo vai direto, sem o com.",
+      "Com esse sentido, o usual é implicar alguém em algo.",
+      "Implicar com é antipatizar, ter má vontade.",
+      "Obedecer não é sentido de implicar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "esquecer-lembrar",
+   "titulo": "Os dois jeitos de esquecer e lembrar",
+   "tente": {
+    "caso": "Duas anotações na agenda: \"Esqueci a senha\" e \"Esqueci-me da senha\".",
+    "enunciado": "Qual delas segue a norma-padrão?",
+    "alternativas": [
+     "As duas.",
+     "Só a segunda.",
+     "Só a primeira."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Sem pronome, sem preposição. Com pronome, com preposição.",
+     "Ela está certa, mas a outra também. Sem o me, não há de.",
+     "Ela está certa, mas a outra também. Com o me, entra o de."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Esquecer e lembrar têm dois jeitos: sem pronome e sem preposição, ou com pronome e com \"de\".",
+     "Quem esquece esquece alguma coisa. Quem se esquece se esquece de alguma coisa. Com lembrar é igual.",
+     "O erro é misturar os dois jeitos: pôr o \"de\" sem o pronome, ou o pronome sem o \"de\". Isso vale para lembrar no sentido de vir à memória. No de avisar, é outro caso: lembrei o colega do horário."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Esqueci, sozinho, não pede preposição. Quando entra o pronome me, entra também a preposição de: esqueci-me de.",
+     "parcelas": [
+      {
+       "valor": "esqueci",
+       "nome": "sozinho, não pede preposição"
+      },
+      {
+       "valor": "me",
+       "nome": "o pronome (me, se, nos)"
+      }
+     ],
+     "total": {
+      "valor": "esqueci-me",
+      "nome": "agora pede \"de\": esqueci-me da senha"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Ela esqueceu o casaco. Ela se esqueceu do casaco. Lembrei o nome dele. Lembrei-me do nome dele.",
+      "marcar": [
+       "esqueceu o",
+       "se esqueceu do",
+       "Lembrei o",
+       "Lembrei-me do"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Ela esqueceu o casaco",
+     "para": "Ela esqueceu do casaco",
+     "aviso": "É como se fala, e por isso passa batido. Cadê o pronome? Sem ele, a norma-padrão não põe o de."
+    },
+    "macete": {
+     "frase": "Pronome e \"de\" andam de mãos dadas: ou vêm os dois, ou não vem nenhum."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à regência, segundo a norma-padrão.",
+     "alternativas": [
+      "Esqueci do seu aniversário na semana passada.",
+      "Ela se esqueceu do guarda-chuva na escola.",
+      "Lembrei-me o nome da rua agora há pouco.",
+      "Nós nos lembramos o caminho da praia."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Há de sem pronome. O certo é esqueci o seu aniversário ou esqueci-me do seu aniversário.",
+      "Há o pronome se e há a preposição de. Vieram os dois.",
+      "Há pronome sem de. O certo é lembrei-me do nome.",
+      "Há pronome sem de. O certo é nós nos lembramos do caminho."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Reescrevendo \"Lembrei o endereço\" com o verbo na forma pronominal, segundo a norma-padrão, temos:",
+     "alternativas": [
+      "Lembrei-me o endereço.",
+      "Lembrei-me ao endereço.",
+      "Lembrei do endereço.",
+      "Lembrei-me do endereço."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O pronome entrou, mas faltou o de.",
+      "A preposição que acompanha lembrar-se é de, não a.",
+      "Entrou o de, mas não o pronome. A frase não ficou pronominal.",
+      "O pronome me entrou e trouxe a preposição de."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que completa a frase, segundo a norma-padrão: \"Ele se esqueceu ____ recado, mas lembrou ____ horário.\"",
+     "alternativas": [
+      "do / do",
+      "o / do",
+      "do / o",
+      "o / o"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O primeiro está certo. Lembrou está sem pronome e dispensa o de.",
+      "Está trocado. O pronome está no primeiro verbo, e é ele que traz o de.",
+      "Se esqueceu tem pronome e pede de. Lembrou está sozinho e vai direto.",
+      "O segundo está certo. O primeiro tem o pronome se e pede do."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antes-do-que",
+   "titulo": "O que falta antes do \"que\"?",
+   "tente": {
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O livro que eu gosto sumiu.",
+     "blocos": [
+      {
+       "texto": "O livro",
+       "papel": ""
+      },
+      {
+       "texto": "que",
+       "papel": ""
+      },
+      {
+       "texto": "eu gosto",
+       "papel": ""
+      },
+      {
+       "texto": "sumiu",
+       "papel": ""
+      }
+     ]
+    },
+    "caso": "Muita gente fala assim. Na prova, falta uma peça nessa frase.",
+    "enunciado": "Como ela fica na norma-padrão?",
+    "alternativas": [
+     "O livro de que eu gosto sumiu.",
+     "O livro que eu gosto dele sumiu.",
+     "O livro em que eu gosto sumiu."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Quem gosta gosta de. A preposição passa para antes do que.",
+     "O de apareceu no lugar errado, com um dele que sobra. Ele vai antes do que.",
+     "Gostar não pede em. Pede de."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Se o verbo pede preposição, ela aparece antes do pronome relativo: que, quem, o qual.",
+     "Olhe o verbo que vem depois do \"que\" e refaça a frase na ordem normal: eu gosto do livro. A preposição que surgir vai para a frente.",
+     "Verbo que não pede preposição não manda nenhuma: o livro que comprei, porque comprei o livro. Se o \"que\" é o sujeito, também não entra nada: o aluno que precisa de ajuda."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O verbo gosto pede a preposição de, e ela fica antes do que: o livro de que eu gosto sumiu.",
+     "blocos": [
+      {
+       "texto": "O livro",
+       "papel": "o que sumiu"
+      },
+      {
+       "texto": "de",
+       "papel": "a peça que faltava",
+       "tom": "foco"
+      },
+      {
+       "texto": "que",
+       "papel": "retoma o livro"
+      },
+      {
+       "texto": "eu gosto",
+       "papel": "gostar de",
+       "tom": "ok"
+      },
+      {
+       "texto": "sumiu",
+       "papel": "outro verbo"
+      }
+     ],
+     "liga": {
+      "de": 4,
+      "para": 2,
+      "nome": "pede a preposição"
+     }
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Referir-se a: o caso a que me refiro. Precisar de: a ajuda de que preciso. Confiar em: a equipe em que confio. Conversar com: a moça com quem conversei. Comprar, sem preposição: o carro que comprei.",
+      "marcar": [
+       "a que me refiro",
+       "de que preciso",
+       "em que confio",
+       "com quem conversei"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a ajuda de que preciso",
+     "para": "a ajuda que preciso",
+     "aviso": "A frase sem a preposição soa natural, porque é assim que se fala. A banca conta com isso."
+    },
+    "macete": {
+     "frase": "Achou um \"que\"? Ponha no lugar dele o nome de antes e refaça a frase: eu gosto do livro. Surgiu preposição antes desse nome? Ela vai para antes do que."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa que completa a frase, segundo a norma-padrão: \"O problema ____ ele se referiu já foi resolvido.\"",
+     "alternativas": [
+      "que",
+      "de que",
+      "em que",
+      "a que"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Falta a preposição. Quem se refere se refere a.",
+      "De serviria para falar: o problema de que ele falou.",
+      "Em serviria para pensar: o problema em que ele pensou.",
+      "Ele se referiu ao problema. O a vai para antes do que."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa correta quanto à regência, segundo a norma-padrão.",
+     "alternativas": [
+      "A ajuda que preciso chegou tarde demais.",
+      "A rua de que falei fica perto da praça.",
+      "Os vizinhos de que confio moram ao lado.",
+      "O filme que assistimos ontem foi longo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Quem precisa precisa de: a ajuda de que preciso.",
+      "Falei da rua. O de aparece antes do que.",
+      "Confiar pede em: os vizinhos em que confio, ou em quem confio.",
+      "Assistir, no sentido de ver, pede a: o filme a que assistimos."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa que completa a frase: \"Os conselhos ____ me lembrei ajudaram na prova.\"",
+     "alternativas": [
+      "os quais",
+      "das quais",
+      "dos quais",
+      "aos quais"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Lembrar-se pede de. Aqui faltou a preposição.",
+      "A preposição está certa, mas conselhos é masculino: dos quais.",
+      "Lembrei-me dos conselhos. A preposição de e o masculino plural aparecem em dos quais.",
+      "A preposição de lembrar-se é de, não a."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nome-tambem-pede",
+   "titulo": "O nome também pede preposição",
+   "tente": {
+    "caso": "Bilhete no mural: \"Temos necessidade a mais cadeiras.\"",
+    "enunciado": "Que conserto a frase pede?",
+    "alternativas": [
+     "Temos necessidade em mais cadeiras.",
+     "Temos necessidade de mais cadeiras.",
+     "Temos necessidade com mais cadeiras."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Quem tem necessidade tem necessidade de. O em não serve.",
+     "Necessidade de alguma coisa. Quem pede a preposição é o nome.",
+     "O com não acompanha necessidade."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Substantivo e adjetivo também pedem preposição. É a regência nominal.",
+     "Quando o nome tem um verbo na família, a preposição costuma ser a mesma: obedecer a, obediência a; confiar em, confiança em; referir-se a, referência a.",
+     "O termo que completa o sentido do nome, com preposição, se chama complemento nominal: necessidade de cadeiras."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Pedem a: acesso, favorável, obediência. Pedem de: necessidade, capaz. Pede com: compatível. Pedem em: confiança, insistência.",
+     "itens": [
+      {
+       "valor": "a",
+       "nome": "acesso, favorável, obediência",
+       "detalhe": "acesso ao parque"
+      },
+      {
+       "valor": "de",
+       "nome": "necessidade, capaz",
+       "detalhe": "capaz de ajudar"
+      },
+      {
+       "valor": "com",
+       "nome": "compatível",
+       "detalhe": "compatível com o horário"
+      },
+      {
+       "valor": "em",
+       "nome": "confiança, insistência",
+       "detalhe": "confiança em você"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "O horário é compatível com o curso. Ele tem acesso ao prédio. Alguns nomes aceitam mais de uma: apto a dirigir ou apto para dirigir.",
+      "marcar": [
+       "compatível com",
+       "acesso ao",
+       "apto a",
+       "apto para"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "compatível com o curso",
+     "para": "compatível ao curso",
+     "aviso": "O a soa elegante e engana. Compatível pede com."
+    },
+    "macete": {
+     "frase": "Esqueceu a preposição do nome? Chame o verbo da família: confiar em, confiança em."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à regência nominal.",
+     "alternativas": [
+      "O horário é compatível ao meu trabalho.",
+      "Ela é favorável do novo horário da loja.",
+      "Ele está apto para dirigir ônibus escolar.",
+      "Ela é capaz a resolver o problema."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Compatível pede com: compatível com o meu trabalho.",
+      "Favorável pede a: favorável ao novo horário.",
+      "Apto aceita a ou para: apto a dirigir, apto para dirigir.",
+      "Capaz pede de: capaz de resolver."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase: \"O acesso ____ parque é livre, mas há necessidade ____ reparos.\"",
+     "alternativas": [
+      "ao / de",
+      "no / de",
+      "ao / em",
+      "no / em"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Acesso a: ao parque. Necessidade de: de reparos.",
+      "O segundo está certo. Quem tem acesso tem acesso a algum lugar.",
+      "O primeiro está certo. Necessidade pede de.",
+      "Nenhum dos dois nomes pede em."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"A cidade tem necessidade de praças\", o termo \"de praças\"",
+     "alternativas": [
+      "completa o verbo tem, que pede a preposição de.",
+      "mostra o dono da necessidade, com ideia de posse.",
+      "mostra o lugar em que a necessidade aparece.",
+      "completa o nome necessidade, que pede a preposição de."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo ter vai direto: tem o quê? Necessidade. Quem pede de é o nome.",
+      "Quem tem a necessidade é a cidade, não as praças.",
+      "As praças são o que falta, não o lugar.",
+      "Necessidade de quê? De praças. É o complemento nominal."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O que ele pede?",
+  "ramos": [
+   {
+    "titulo": "A pergunta ao verbo",
+    "folhas": [
+     "O quê? Quem? Objeto **direto**",
+     "De quê? A quem? Objeto **indireto**",
+     "Nenhuma: verbo **intransitivo**"
+    ]
+   },
+   {
+    "titulo": "Com \"a\", outro sentido",
+    "folhas": [
+     "Assistir ao jogo: **ver**",
+     "Aspirar ao cargo: **desejar**",
+     "Visar ao bem comum: ter como **meta**"
+    ]
+   },
+   {
+    "titulo": "A fala engana",
+    "folhas": [
+     "Prefiro suco **a** café",
+     "Obedecer **ao** sinal, chegar **ao** posto",
+     "Implica multa, **sem** preposição"
+    ]
+   },
+   {
+    "titulo": "Esquecer e lembrar",
+    "folhas": [
+     "Sozinho vai direto: esqueci **o** casaco",
+     "Com pronome: esqueci-me **do** casaco"
+    ]
+   },
+   {
+    "titulo": "Antes do \"que\"",
+    "folhas": [
+     "Gostar de: o livro **de que** gosto",
+     "Referir-se a: o caso **a que** me refiro"
+    ]
+   },
+   {
+    "titulo": "Nome também pede",
+    "folhas": [
+     "Necessidade **de**, capaz **de**",
+     "Acesso **a**, favorável **a**",
+     "Compatível **com**, confiança **em**"
+    ]
+   }
+  ]
+ }
+}

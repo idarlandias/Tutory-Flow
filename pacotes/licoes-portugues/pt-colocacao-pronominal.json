@@ -1,0 +1,870 @@
+{
+ "chave": "pt-colocacao-pronominal",
+ "nome": "Onde vai o pronome",
+ "promessa": "Olhar a palavra antes do verbo e dizer, sem errar o nome, onde o pronome fica.",
+ "assunto": "Colocacao pronominal",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 13,
+ "ordem": 212,
+ "fonte": {
+  "nome": "Manual de Padronização de Textos do STJ, Manual de Revisão do TSE e Manual de Redação Oficial do TJDFT",
+  "url": "https://scon.stj.jus.br/docs_intranet/comunicacao/interna/Manual_atualizado.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "nome-da-posicao",
+   "titulo": "Antes, no meio, depois: o nome certo",
+   "tente": {
+    "caso": "Na frase \"O motorista não se atrasou\", o pronome \"se\" está antes do verbo.",
+    "enunciado": "Como se chama essa posição?",
+    "alternativas": [
+     "Ênclise",
+     "Próclise",
+     "Mesóclise"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ênclise é depois do verbo: atrasou-se.",
+     "Pró é antes. O pronome vem antes do verbo atrasou.",
+     "Mesóclise é no meio do verbo: atrasar-se-á."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O pronome pequeno (me, te, se, nos, o, a, lhe) tem três lugares, e cada lugar tem um nome.",
+     "Antes do verbo é próclise. No meio do verbo é mesóclise. Depois do verbo é ênclise.",
+     "A banca gosta de acertar o motivo e trocar o nome, ou de acertar o nome e trocar a posição. Confira os dois antes de marcar."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três posições. Próclise, antes: não se atrasou. Mesóclise, no meio: atrasar-se-á. Ênclise, depois: atrasou-se.",
+     "lados": [
+      {
+       "titulo": "Próclise: antes",
+       "tom": "",
+       "itens": [
+        "Ele não se atrasou.",
+        "Já me avisaram."
+       ]
+      },
+      {
+       "titulo": "Mesóclise: no meio",
+       "tom": "",
+       "itens": [
+        "Atrasar-se-á quem sair tarde.",
+        "Avisar-me-ão amanhã."
+       ]
+      },
+      {
+       "titulo": "Ênclise: depois",
+       "tom": "",
+       "itens": [
+        "Atrasou-se dez minutos.",
+        "Avisaram-me ontem."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Próclise: ninguém nos viu. Mesóclise: ver-nos-ão na praça. Ênclise: viram-nos na praça.",
+      "marcar": [
+       "Próclise",
+       "Mesóclise",
+       "Ênclise"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Próclise: ninguém nos viu",
+     "para": "Ênclise: ninguém nos viu",
+     "aviso": "O exemplo está certo e o nome, trocado. É o erro que mais aparece nas alternativas deste assunto."
+    },
+    "macete": {
+     "frase": "Prólogo vem antes do livro. Mesa fica no meio da sala. Engate vai atrás do carro.",
+     "letras": [
+      {
+       "letra": "PRÓ",
+       "vale": "prólogo: antes do verbo"
+      },
+      {
+       "letra": "MESO",
+       "vale": "mesa: no meio do verbo"
+      },
+      {
+       "letra": "ÊN",
+       "vale": "engate: atrás do verbo"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Os alunos cumprimentaram-me na saída\", a colocação do pronome \"me\" é um caso de",
+     "alternativas": [
+      "próclise, porque ele vem antes do verbo.",
+      "mesóclise, porque ele vem no meio do verbo.",
+      "ênclise, porque ele vem antes do verbo.",
+      "ênclise, porque ele vem depois do verbo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O pronome está ligado ao fim do verbo, com hífen.",
+      "Cumprimentaram está inteiro, e o me vem depois. No meio seria cumprimentar-me-ão.",
+      "O nome está certo, mas a posição foi trocada.",
+      "Nome e posição combinam: cumprimentaram, depois me."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a frase em que ocorre mesóclise.",
+     "alternativas": [
+      "Avisar-me-ão da mudança de sala.",
+      "Vão avisar-me da mudança de sala.",
+      "Não me avisaram da mudança de sala.",
+      "Avisaram-me da mudança de sala."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O me entrou no meio de avisarão.",
+      "O me está depois de avisar. É ênclise ao infinitivo.",
+      "O me está antes do verbo. É próclise.",
+      "O me está depois do verbo. É ênclise."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"A direção pediu que a turma se sentasse\", ocorre ênclise.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O se vem antes de sentasse. O nome disso é próclise.",
+      "O se vem antes de sentasse. É próclise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "comeco-de-frase",
+   "titulo": "A frase não abre com me, te, lhe",
+   "tente": {
+    "caso": "Você vai escrever um bilhete para a diretora, na norma-padrão.",
+    "enunciado": "Qual começo você usa?",
+    "alternativas": [
+     "Me informaram que a aula mudou.",
+     "Nos informaram que a aula mudou.",
+     "Informaram-me que a aula mudou."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "É assim que se fala no dia a dia. Na norma-padrão, o pronome solto não abre a frase.",
+     "Trocou o pronome, mas ele continua abrindo a frase.",
+     "O verbo abre a frase, e o pronome vem depois dele."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Na norma-padrão, o pronome solto não é a primeira palavra da frase. O verbo passa na frente.",
+     "Na conversa, o brasileiro diz \"me ajuda aqui\", e todo mundo entende. A prova pede a norma-padrão: ajude-me aqui.",
+     "Cuidado com o se. Em \"Se chover, fico em casa\", ele quer dizer caso. É conjunção, não é pronome, e pode abrir a frase."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Entregaram-me o crachá. O verbo entregaram é a primeira palavra. Por isso o me vai para depois dele, com hífen.",
+     "blocos": [
+      {
+       "texto": "Entregaram",
+       "papel": "verbo, abre a frase",
+       "tom": "foco"
+      },
+      {
+       "texto": "me",
+       "papel": "pronome, depois, com hífen",
+       "tom": "ok"
+      },
+      {
+       "texto": "o crachá",
+       "papel": "o que foi entregue"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "empurra para depois"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Verbo no começo da frase pede o pronome depois dele: Disseram-nos a verdade. Empreste-me a caneta. Trata-se de um engano. Se o verbo estiver no futuro, o pronome entra no meio dele.",
+      "marcar": [
+       "Disseram-nos",
+       "Empreste-me",
+       "Trata-se"
+      ],
+      "base": "Manual do STJ; Manual de Revisão do TSE"
+     }
+    ],
+    "troca": {
+     "de": "Empreste-me a caneta",
+     "para": "Me empreste a caneta",
+     "aviso": "A frase da banca soa natural porque é como a gente fala. O ouvido aprova e a norma-padrão não."
+    },
+    "macete": {
+     "frase": "Pronome pequeno não puxa a fila."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à colocação do pronome, segundo a norma-padrão.",
+     "alternativas": [
+      "Me empresta a caneta azul, por favor.",
+      "Te esperamos na portaria do prédio.",
+      "Lhe enviaram os documentos na sexta.",
+      "Disseram-nos que a rua estava fechada."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O me abre a frase. A norma-padrão pede empresta-me.",
+      "O te abre a frase. A norma-padrão pede esperamos-te.",
+      "O lhe abre a frase. A norma-padrão pede enviaram-lhe.",
+      "O verbo abre a frase, e o pronome vem depois."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Entreguei-lhe as chaves ontem\", o pronome vem depois do verbo porque",
+     "alternativas": [
+      "o verbo está no futuro do presente.",
+      "o advérbio \"ontem\" atrai o pronome.",
+      "o verbo abre a frase, sem palavra antes.",
+      "o pronome \"lhe\" só pode vir depois."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Entreguei é passado. E futuro não aceita pronome depois dele.",
+      "Ontem vem depois do verbo. A palavra que atrai fica antes dele.",
+      "Pronome solto não começa a frase, então o verbo vai na frente.",
+      "O lhe também pode vir antes: não lhe entreguei."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a frase cujo começo está de acordo com a norma-padrão.",
+     "alternativas": [
+      "Se chover, a feira muda de lugar.",
+      "Me deram uma barraca na feira.",
+      "Lhe deram uma barraca na feira.",
+      "Te vi ontem na barraca da feira."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Este se quer dizer caso. É conjunção e pode abrir a frase.",
+      "O me é pronome e abre a frase. O certo é deram-me.",
+      "O lhe é pronome e abre a frase. O certo é deram-lhe.",
+      "O te é pronome e abre a frase. O certo é vi-te."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palavra-que-atrai",
+   "titulo": "A palavra que puxa o pronome",
+   "tente": {
+    "caso": "O aviso do mural diz: \"Ninguém avisou-me da reunião.\"",
+    "enunciado": "O que está fora da norma-padrão?",
+    "alternativas": [
+     "O me devia abrir a frase, antes de ninguém.",
+     "O me devia vir antes do verbo, por causa de ninguém.",
+     "Nada, porque depois do verbo o pronome cabe em toda frase."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Pronome solto não abre a frase.",
+     "Ninguém é palavra que atrai. O certo é ninguém me avisou.",
+     "Não cabe quando há palavra que atrai antes do verbo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Certas palavras, quando vêm antes do verbo, puxam o pronome para perto delas. É a próclise obrigatória.",
+     "Cinco grupos resolvem quase toda questão: negação, advérbio, relativo, indefinido e conjunção subordinativa.",
+     "A vírgula corta a força do advérbio. Hoje me avisaram. Hoje, avisaram-me. Sem palavra que atraia, no meio da frase, vale antes ou depois: a chefe me chamou, a chefe chamou-me."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Ninguém me avisou da reunião. A palavra ninguém puxa o me para antes do verbo avisou.",
+     "blocos": [
+      {
+       "texto": "Ninguém",
+       "papel": "palavra que atrai",
+       "tom": "foco"
+      },
+      {
+       "texto": "me",
+       "papel": "pronome, antes",
+       "tom": "ok"
+      },
+      {
+       "texto": "avisou",
+       "papel": "verbo"
+      },
+      {
+       "texto": "da reunião",
+       "papel": "assunto"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "puxa para antes"
+     }
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Negação: nunca me esqueci. Advérbio: já se apresentou. Relativo: o livro que me deram. Indefinido: alguém nos viu. Subordinativa: quando te chamaram, saí. Isso, isto e aquilo também puxam: isso me ajudou.",
+      "marcar": [
+       "nunca",
+       "já",
+       "livro que",
+       "alguém",
+       "quando"
+      ],
+      "base": "Manual do STJ; Manual de Revisão do TSE"
+     },
+     {
+      "nome": "A regra",
+      "texto": "A palavra que atrai fica antes do verbo. Substantivo não atrai, e artigo também não.",
+      "marcar": [
+       "antes do verbo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "já se apresentou",
+     "para": "já apresentou-se",
+     "aviso": "Outra troca da banca é no motivo: ela diz que já é conjunção ou pronome relativo. Já é advérbio."
+    },
+    "macete": {
+     "frase": "NARIS puxa o pronome como o nariz puxa o ar.",
+     "letras": [
+      {
+       "letra": "N",
+       "vale": "negação: não, nunca"
+      },
+      {
+       "letra": "A",
+       "vale": "advérbio sem vírgula: já, sempre, talvez"
+      },
+      {
+       "letra": "R",
+       "vale": "relativo: que, quem, cujo, onde"
+      },
+      {
+       "letra": "I",
+       "vale": "indefinido: alguém, ninguém, tudo"
+      },
+      {
+       "letra": "S",
+       "vale": "subordinativa: quando, se, porque, embora"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O fiscal já se apresentou ao diretor\", a próclise é obrigatória porque",
+     "alternativas": [
+      "\"já\" é conjunção subordinativa e atrai o pronome.",
+      "\"já\" é pronome relativo e atrai o pronome.",
+      "\"fiscal\" é o sujeito e atrai o pronome.",
+      "\"já\" é advérbio e atrai o pronome para antes."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Já não liga duas orações aqui. Ele marca o tempo de apresentou.",
+      "Relativo retoma um nome, como que e onde. Já não retoma nada.",
+      "Sujeito com substantivo não atrai. O fiscal apresentou-se está certo.",
+      "Já marca o tempo do verbo. É advérbio sem vírgula e puxa o se."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.",
+     "alternativas": [
+      "O livro que emprestaram-me sumiu ontem.",
+      "Quando chamaram-nos, a loja já fechava.",
+      "Alguém me procurou ontem na portaria.",
+      "Nunca esqueci-me daquele passeio."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O relativo que atrai: o livro que me emprestaram.",
+      "A conjunção quando atrai: quando nos chamaram.",
+      "Alguém é indefinido e atrai. O me veio antes.",
+      "Nunca é negação e atrai: nunca me esqueci."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"A rua onde nos encontramos fica perto daqui\", o que atrai o pronome \"nos\" é",
+     "alternativas": [
+      "o relativo \"onde\".",
+      "o substantivo \"rua\".",
+      "o advérbio \"perto\".",
+      "o verbo \"fica\"."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Onde retoma rua, é pronome relativo e puxa o nos.",
+      "Substantivo não atrai pronome.",
+      "Perto vem depois e acompanha o verbo fica.",
+      "Verbo não atrai, e fica pertence a outra oração."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: em \"Hoje, telefonaram-me do hospital\", o pronome está bem colocado, porque a vírgula corta a atração do advérbio.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Sem a vírgula, hoje puxaria o pronome: hoje me telefonaram. Com ela, o verbo recomeça e o me vai para depois.",
+      "Hoje só atrai quando não há vírgula. Aqui há, e o pronome fica depois do verbo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbo-no-futuro",
+   "titulo": "Futuro não deixa o pronome atrás",
+   "tente": {
+    "caso": "Você quer escrever, na norma-padrão, que a escola vai avisar você. O verbo no futuro abre a frase.",
+    "enunciado": "Qual forma você usa?",
+    "alternativas": [
+     "Avisará-me a escola.",
+     "Avisar-me-á a escola.",
+     "Me avisará a escola."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Futuro não aceita pronome depois dele.",
+     "O verbo abre a frase e está no futuro. O me entra no meio.",
+     "Pronome solto não abre a frase."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Verbo no futuro não aceita pronome depois dele. Ou o pronome vai para antes, ou entra no meio.",
+     "São dois futuros: avisará, que é o futuro do presente, e avisaria, que é o futuro do pretérito. A regra é a mesma para os dois.",
+     "Havendo palavra que atrai, ela ganha: não me avisará. Sem ela, e com o verbo abrindo a frase, use o meio: avisar-me-á."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Avisar, mais me, mais á. O verbo avisará se abre, o me entra no meio, e o resultado é avisar-me-á.",
+     "parcelas": [
+      {
+       "valor": "avisar",
+       "nome": "o verbo inteiro"
+      },
+      {
+       "valor": "me",
+       "nome": "o pronome, no meio"
+      },
+      {
+       "valor": "á",
+       "nome": "o fim do futuro"
+      }
+     ],
+     "total": {
+      "valor": "avisar-me-á",
+      "nome": "mesóclise"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Com palavra que atrai: não me avisará, quando me avisaria. Verbo abrindo a frase: avisar-me-á, avisar-me-ia. No meio da frase, sem palavra que atrai, valem as duas: a escola me avisará, a escola avisar-me-á. Depois de vírgula, use o meio: Amanhã, avisar-me-á.",
+      "marcar": [
+       "não me avisará",
+       "avisar-me-á, avisar-me-ia",
+       "valem as duas"
+      ],
+      "base": "Manual do STJ"
+     }
+    ],
+    "troca": {
+     "de": "avisar-me-á",
+     "para": "avisará-me",
+     "aviso": "A mesóclise soa estranha e a ênclise soa elegante. A banca conta com isso. Viu futuro com pronome grudado no fim? Risque."
+    },
+    "macete": {
+     "frase": "O futuro tranca a porta de trás. Entre pela frente ou pelo meio."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.",
+     "alternativas": [
+      "Entregarei-lhe o relatório amanhã.",
+      "Lhe entregarei o relatório amanhã.",
+      "Não entregar-lhe-ei o relatório amanhã.",
+      "Entregar-lhe-ei o relatório amanhã."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Futuro não aceita pronome depois dele.",
+      "Pronome solto não abre a frase.",
+      "Não atrai. Com ele, o pronome vai para antes: não lhe entregarei.",
+      "Verbo no futuro abrindo a frase. O pronome entra no meio."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A forma \"Diria-se que a praça encolheu\" está em desacordo com a norma-padrão porque",
+     "alternativas": [
+      "o pronome \"se\" deveria abrir a frase.",
+      "\"diria\" está no futuro e só aceita próclise.",
+      "\"diria\" está no futuro e não aceita ênclise.",
+      "o pronome \"se\" não acompanha o verbo dizer."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Pronome solto não abre a frase.",
+      "Sem palavra que atraia, e abrindo a frase, cabe a mesóclise: dir-se-ia.",
+      "É futuro do pretérito. O certo é dir-se-ia.",
+      "Acompanha: diz-se, dir-se-ia."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Complete, segundo a norma-padrão: \"Nunca ___ da ajuda que recebi.\"",
+     "alternativas": [
+      "esquecer-me-ei",
+      "esquecerei-me",
+      "me esquecer-ei",
+      "me esquecerei"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Nunca atrai, e a atração ganha da mesóclise.",
+      "Futuro não aceita pronome depois dele.",
+      "O verbo não se parte quando o pronome já está antes dele.",
+      "Nunca é negação e puxa o me para antes do verbo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lo-no-o",
+   "titulo": "O fim do verbo muda o pronome",
+   "tente": {
+    "caso": "Vou encontrar o diretor às dez. Para não repetir, você troca \"o diretor\" por um pronome.",
+    "enunciado": "Como fica?",
+    "alternativas": [
+     "Vou encontrar-lo às dez.",
+     "Vou encontrá-lo às dez.",
+     "Vou encontrar-no às dez."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Faltou tirar o r. Quando entra o lo, a letra final cai.",
+     "O r cai, o o vira lo, e o a final ganha acento.",
+     "No aparece depois de som nasal. Encontrar termina em r."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O pronome o, a, os, as muda de cara conforme o fim do verbo que vem antes dele.",
+     "Terminou em r, s ou z: a letra cai e entra lo, la, los, las. Encontrar mais o dá encontrá-lo.",
+     "Terminou em som nasal, como m, ão ou õe: entra no, na, nos, nas. Chamaram mais o dá chamaram-no. Terminou em vogal sem som nasal: fica o, a. Chamou-o."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Veja o fim do verbo. R, s ou z: a letra cai e entra lo. Som nasal: entra no. Vogal: fica o.",
+     "pergunta": "Como termina o verbo antes do pronome?",
+     "saidas": [
+      {
+       "quando": "Em r, s ou z",
+       "entao": "A letra cai e entra lo, la, los, las",
+       "exemplo": "vender + a = vendê-la. Fez + os = fê-los.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em som nasal",
+       "entao": "Entra no, na, nos, nas",
+       "exemplo": "chamaram + o = chamaram-no. Põe + a = põe-na.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em vogal",
+       "entao": "Fica o, a, os, as",
+       "exemplo": "chamou + o = chamou-o. Vendia + as = vendia-as.",
+       "tom": "ok"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Quero abrir a porta: quero abri-la. Compramos o pão: compramo-lo. Trouxeram a chave: trouxeram-na. Guardei os livros: guardei-os.",
+      "marcar": [
+       "abri-la",
+       "compramo-lo",
+       "trouxeram-na",
+       "guardei-os"
+      ],
+      "base": "Escola de Magistrados do TRF3; Acordo Ortográfico, Base VIII"
+     }
+    ],
+    "troca": {
+     "de": "trouxeram-na",
+     "para": "trouxeram-la",
+     "aviso": "O lo e o la ficam mais conhecidos, e a mão quer usar em todo verbo. Olhe a última letra antes."
+    },
+    "macete": {
+     "frase": "R, S e Z caem para o L entrar. Som de nariz chama o N."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Os vizinhos encontraram a carteira\", a troca de \"a carteira\" por um pronome resulta em",
+     "alternativas": [
+      "encontraram-a.",
+      "encontraram-la.",
+      "encontraram-na.",
+      "encontraram-lhe."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Depois de som nasal, o a vira na.",
+      "La entra depois de r, s ou z. Encontraram termina em som nasal.",
+      "O verbo termina em am, som nasal. Entra na.",
+      "Quem encontra, encontra algo, sem preposição. O lhe não serve."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Eles querem vender a casa\", a troca de \"a casa\" por um pronome resulta em",
+     "alternativas": [
+      "vendê-la.",
+      "vender-la.",
+      "vende-la.",
+      "vender-na."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O r cai, entra la, e o e final ganha acento.",
+      "Faltou tirar o r.",
+      "Faltou o acento. A palavra virou oxítona terminada em e.",
+      "Na entra depois de som nasal. Vender termina em r."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Compramos os ingressos ontem\", a troca de \"os ingressos\" por um pronome resulta em",
+     "alternativas": [
+      "compramos-los.",
+      "compramos-nos.",
+      "compramos-lhes.",
+      "compramo-los."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Faltou tirar o s do verbo.",
+      "Depois de s não entra nos. A letra cai e entra los.",
+      "Quem compra, compra algo, sem preposição. O lhes não serve.",
+      "O s de compramos cai e o os vira los."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "participio",
+   "titulo": "Dois verbos: olhe como o último termina",
+   "tente": {
+    "caso": "Três bilhetes usam o verbo avisar com um auxiliar.",
+    "enunciado": "Qual deles põe o pronome onde a norma-padrão não aceita?",
+    "alternativas": [
+     "Vão avisar-me da prova.",
+     "Estão avisando-me da prova.",
+     "Tinham avisado-me da prova."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Avisar é infinitivo e aceita o pronome depois dele.",
+     "Avisando é gerúndio e aceita o pronome depois dele.",
+     "Avisado é particípio e não carrega pronome."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Com dois verbos juntos, o que decide é a forma do último.",
+     "Infinitivo (avisar) e gerúndio (avisando) carregam o pronome atrás: vão avisar-me, estão avisando-me.",
+     "Particípio (avisado, visto, feito) não carrega. O pronome fica com o auxiliar: tinham-me avisado. Se houver palavra que atrai, vai para antes dele: não me tinham avisado. Sem o hífen, tinham me avisado também é aceito."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Tinham-me avisado. O me se liga ao auxiliar tinham. O particípio avisado não aceita pronome depois dele.",
+     "blocos": [
+      {
+       "texto": "Tinham",
+       "papel": "auxiliar",
+       "tom": "foco"
+      },
+      {
+       "texto": "me",
+       "papel": "o pronome fica aqui",
+       "tom": "ok"
+      },
+      {
+       "texto": "avisado",
+       "papel": "particípio: não carrega",
+       "tom": "nao"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 2,
+      "nome": "carrega"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Depois de infinitivo e de gerúndio, o pronome cabe: quero ajudá-lo, estou esperando-o. Depois de particípio, não cabe: tinham-me avisado. O pronome solto entre os dois verbos, como em vão me avisar, é comum no Brasil, e os manuais divergem sobre ele quando há palavra que atrai.",
+      "marcar": [
+       "quero ajudá-lo, estou esperando-o",
+       "tinham-me avisado",
+       "divergem"
+      ],
+      "base": "Manual do TJDFT; Manual do STJ; Manual de Revisão do TSE"
+     }
+    ],
+    "troca": {
+     "de": "tinham-me avisado",
+     "para": "tinham avisado-me",
+     "aviso": "A banca empurra o pronome para o fim, onde ele caberia com avisar ou avisando."
+    },
+    "macete": {
+     "frase": "Terminou em ado ou ido, o pronome não pega carona. Os irregulares também: visto, feito, dito."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase correta quanto à colocação do pronome, segundo a norma-padrão.",
+     "alternativas": [
+      "O porteiro vai entregar-nos a chave.",
+      "O porteiro tinha entregado-nos a chave.",
+      "O porteiro havia entregado-nos a chave.",
+      "Nos tinha entregado a chave o porteiro."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Entregar é infinitivo e aceita o pronome depois dele.",
+      "Entregado é particípio e não carrega pronome.",
+      "Mudou o auxiliar, mas entregado continua particípio.",
+      "Pronome solto não abre a frase."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A frase \"A loja tinha enviado-me o recibo\" foge da norma-padrão porque o pronome está",
+     "alternativas": [
+      "depois de um gerúndio.",
+      "depois de um particípio.",
+      "depois de um futuro.",
+      "depois de um infinitivo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Gerúndio seria enviando, e ele aceitaria o pronome.",
+      "Enviado é particípio. O certo é tinha-me enviado.",
+      "Futuro seria enviará. Enviado não é futuro.",
+      "Infinitivo seria enviar, e ele aceitaria o pronome."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a frase \"Estou esperando-o na portaria\" segue a norma-padrão.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Esperando é gerúndio, e gerúndio aceita o pronome depois dele.",
+      "O pronome não cabe depois de particípio. Esperando é gerúndio, e nele cabe."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Quem está antes do verbo?",
+  "ramos": [
+   {
+    "titulo": "O nome",
+    "folhas": [
+     "**Próclise**: antes, como o prólogo",
+     "**Mesóclise**: no meio, como a mesa",
+     "**Ênclise**: atrás, como o engate"
+    ]
+   },
+   {
+    "titulo": "Começo da frase",
+    "folhas": [
+     "O **verbo** abre: disseram-me",
+     "**Se** com sentido de caso pode abrir"
+    ]
+   },
+   {
+    "titulo": "NARIS puxa para antes",
+    "folhas": [
+     "**N**egação e **a**dvérbio sem vírgula",
+     "**R**elativo e **i**ndefinido",
+     "Conjunção **subordinativa**: quando, se",
+     "Com **vírgula**, o advérbio não puxa"
+    ]
+   },
+   {
+    "titulo": "Futuro",
+    "folhas": [
+     "Atrás, **não** cabe",
+     "Abre a frase: **no meio**, avisar-me-á"
+    ]
+   },
+   {
+    "titulo": "Fim do verbo",
+    "folhas": [
+     "R, s, z caem: **lo**, vendê-la",
+     "Som nasal: **no**, chamaram-no"
+    ]
+   },
+   {
+    "titulo": "Dois verbos",
+    "folhas": [
+     "**Infinitivo** e **gerúndio** carregam",
+     "**Particípio** não: tinham-me avisado"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "chave": "pt-semantica",
+ "nome": "Sentido das palavras",
+ "promessa": "Resolver sinônimo, antônimo, palavra parecida e sentido figurado com um teste rápido para cada um.",
+ "assunto": "Semantica: sentido dos vocabulos e campos semanticos",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 13,
+ "ordem": 203,
+ "fonte": {
+  "nome": "TJSC, Emprego de parônimos; TRF da 3ª Região, Parônimos; Manual de Comunicação do Senado; Infopédia e Ciberdúvidas (sinonímia, antonímia, polissemia)",
+  "url": "https://www.tjsc.jus.br/web/servidor/dicas-de-portugues/-/asset_publisher/0rjJEBzj2Oes/content/emprego-de-paronimos",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "sinonimo-na-frase",
+   "titulo": "Sinônimo se testa dentro da frase",
+   "tente": {
+    "caso": "O agente deu uma resposta firme, sem levantar a voz.",
+    "enunciado": "Qual palavra pode entrar no lugar de \"firme\" sem mudar o sentido?",
+    "alternativas": [
+     "grosseira",
+     "decidida",
+     "parada"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Troque e releia. Uma resposta grosseira é mal-educada, e a frase diz que ele nem levantou a voz.",
+     "\"Uma resposta decidida, sem levantar a voz\" mantém a ideia de segurança.",
+     "Um poste firme fica parado, mas uma resposta não. Esse sentido é de outra frase."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Sinônimo bom é o que entra na frase e não muda nada.",
+     "O dicionário dá vários sentidos para a mesma palavra. A frase escolhe um deles. Por isso, não decida olhando só a palavra solta.",
+     "Depois de trocar, confira também a força. Exausto e cansado andam na mesma direção, mas exausto é bem mais forte."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Troque a palavra e releia a frase inteira. Se nada mudou, é sinônimo ali. Se mudou a força, é só palavra vizinha. Se a frase ficou sem sentido ou virou outra coisa, largue.",
+     "pergunta": "Troquei a palavra e reli a frase inteira. O que mudou?",
+     "saidas": [
+      {
+       "quando": "Nada",
+       "entao": "É sinônimo nesta frase. Marque.",
+       "exemplo": "Resposta firme. Resposta decidida.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Mudou a força",
+       "entao": "É vizinha. Só serve se não houver melhor.",
+       "exemplo": "Chegou exausto. Chegou cansado.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Mudou a ideia",
+       "entao": "Não é sinônimo aqui. Largue.",
+       "exemplo": "Resposta firme. Resposta parada.",
+       "tom": "nao"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Quase não existe sinônimo perfeito. Duas palavras se trocam em algumas frases e não se trocam em outras.",
+      "marcar": [
+       "em algumas frases"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Prédio firme é prédio seguro. Resposta firme é resposta decidida. Mão firme é mão que não treme. A palavra é a mesma, e o sinônimo muda com a frase.",
+      "marcar": [
+       "seguro",
+       "decidida",
+       "que não treme"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "resposta firme",
+     "para": "resposta grosseira",
+     "aviso": "A banca oferece uma palavra do mesmo clima. Quem é firme pode até ser grosseiro, mas a frase não diz isso."
+    },
+    "macete": {
+     "frase": "Troque, releia, compare a força."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"A chuva deu uma trégua, e os agentes reabriram a ponte\", a palavra \"trégua\" tem o sentido de",
+     "alternativas": [
+      "ameaça",
+      "volta",
+      "pausa",
+      "surpresa"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Com ameaça de chuva, ninguém teria motivo para reabrir a ponte.",
+      "Se a chuva tivesse voltado, a ponte continuaria fechada.",
+      "A chuva parou por um tempo, e por isso a ponte reabriu. A troca funciona.",
+      "Uma surpresa não explicaria a reabertura da ponte."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O prazo era exíguo, e a equipe precisou trabalhar no fim de semana para entregar tudo\", a palavra \"exíguo\" pode ser trocada, sem mudar o sentido, por",
+     "alternativas": [
+      "curto",
+      "incerto",
+      "folgado",
+      "extenso"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Exíguo quer dizer pequeno, reduzido. O trabalho no fim de semana confirma que faltava tempo.",
+      "Incerto é o que não está definido. A palavra fala de tamanho, e não de dúvida.",
+      "É o contrário. Com prazo folgado, a equipe não correria.",
+      "É o contrário. Extenso é longo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Na frase \"A fiscalização foi rigorosa na véspera do feriado\", a palavra \"rigorosa\" NÃO pode ser substituída, sem mudar o sentido, por",
+     "alternativas": [
+      "severa",
+      "rígida",
+      "exigente",
+      "branda"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Fiscalização severa cobra com rigor. A troca funciona, e o enunciado pede a que não funciona.",
+      "Fiscalização rígida cobra com rigor. A troca funciona, e o enunciado pede a que não funciona.",
+      "Fiscalização exigente cobra com rigor. A troca funciona, e o enunciado pede a que não funciona.",
+      "Branda é suave, sem rigor. É o contrário no meio de três sinônimos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "paronimos",
+   "titulo": "Parecida no som, longe no sentido",
+   "tente": {
+    "caso": "O juiz assinou a ordem para devolver uma moto ao dono.",
+    "enunciado": "Como se chama essa ordem escrita do juiz?",
+    "alternativas": [
+     "Mandato",
+     "Mandado",
+     "Mandamento"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Mandato é o poder que alguém recebe para agir em nome de outro, como o do vereador. Também é o tempo no cargo.",
+     "Mandado é a ordem escrita do juiz. Pense em mandar.",
+     "Mandamento é uma regra ou um preceito. Não é o nome do papel que o juiz assina."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Muda uma letra ou duas, e a palavra vira outra. São os parônimos.",
+     "Eles se parecem na escrita e no som, mas o sentido é diferente. Parônimo não é sinônimo.",
+     "Na hora da dúvida, puxe uma palavra da mesma família que você já conhece. Quem comete infração infringe."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Infringir é desrespeitar a regra, infligir é aplicar a pena. Ratificar é confirmar, retificar é corrigir. Iminente é o que está para acontecer, eminente é ilustre.",
+     "lados": [
+      {
+       "titulo": "Infringir ou infligir",
+       "itens": [
+        "Infringir: desrespeitar a regra",
+        "Infligir: aplicar a pena"
+       ]
+      },
+      {
+       "titulo": "Ratificar ou retificar",
+       "itens": [
+        "Ratificar: confirmar",
+        "Retificar: corrigir"
+       ]
+      },
+      {
+       "titulo": "Iminente ou eminente",
+       "itens": [
+        "Iminente: está para acontecer",
+        "Eminente: ilustre, elevado"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "O condutor infringiu a norma, e a autoridade infligiu a multa. O chefe deferiu o pedido: aceitou. As opiniões diferem: não são iguais. Flagrante é o que se vê na hora, e fragrante é perfumado. Descrição é o ato de descrever, e discrição é a qualidade de quem é discreto.",
+      "marcar": [
+       "infringiu a norma",
+       "infligiu a multa",
+       "deferiu",
+       "diferem",
+       "fragrante",
+       "discrição"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "infringiu a norma",
+     "para": "infligiu a norma",
+     "aviso": "O ouvido aceita as duas. Quem desrespeita infringe, e quem castiga inflige."
+    },
+    "macete": {
+     "frase": "Cada palavra traz a pista dentro dela.",
+     "letras": [
+      {
+       "letra": "INFR",
+       "vale": "infringir é cometer INFRação"
+      },
+      {
+       "letra": "RET",
+       "vale": "retificar é deixar RETo, corrigir"
+      },
+      {
+       "letra": "IM",
+       "vale": "iminente é quase IMediato"
+      },
+      {
+       "letra": "E",
+       "vale": "eminente é Elevado"
+      },
+      {
+       "letra": "T",
+       "vale": "mandaTo tem Tempo para acabar"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa que completa a frase. A comissão ______ o edital, porque a data estava errada, e ______ o resultado, porque os nomes estavam certos.",
+     "alternativas": [
+      "retificou / ratificou",
+      "ratificou / retificou",
+      "retificou / retificou",
+      "ratificou / ratificou"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Data errada pede correção, que é retificar. Nomes certos pedem confirmação, que é ratificar.",
+      "Está invertido. Confirmaria a data errada e corrigiria os nomes certos.",
+      "A primeira serve. A segunda corrigiria nomes que já estavam certos.",
+      "A segunda serve. A primeira confirmaria uma data errada."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a frase em que a palavra foi usada no sentido correto.",
+     "alternativas": [
+      "A ponte rachou, e a queda parecia eminente.",
+      "Ela comprou um sabonete flagrante, com perfume de rosas.",
+      "O pedido foi deferido, e a folga já está marcada.",
+      "Ele pediu descrição, para ninguém comentar o caso."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O que está para acontecer é iminente. Eminente é ilustre, elevado.",
+      "O que tem perfume é fragrante. Flagrante é o que se vê na hora em que acontece, ou o que é evidente.",
+      "Deferir é atender ao pedido. A folga marcada combina com isso.",
+      "Quem não quer comentário pede discrição. Descrição é o ato de descrever."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O conselho infligiu uma pena a quem infringiu o regulamento\", as palavras \"infligiu\" e \"infringiu\" são",
+     "alternativas": [
+      "sinônimas, porque as duas falam de castigo.",
+      "antônimas, porque uma é o contrário da outra.",
+      "variantes, porque são duas grafias da mesma palavra.",
+      "parônimas, porque se parecem e têm sentidos diferentes."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Só infligir fala de aplicar castigo. Infringir é desrespeitar.",
+      "O contrário de desrespeitar é respeitar, e não aplicar uma pena.",
+      "Cada uma tem o seu sentido. Trocar uma pela outra estraga a frase.",
+      "Forma parecida e sentido diferente. É a definição de parônimo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "antonimo",
+   "titulo": "Contrário não é vizinho",
+   "tente": {
+    "caso": "O pedido de sinalização da rua foi recusado.",
+    "enunciado": "Qual é o antônimo de \"recusado\" nessa frase?",
+    "alternativas": [
+     "aceito",
+     "adiado",
+     "discutido"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Quem não recusa o pedido aceita. As duas palavras respondem à mesma pergunta, em pontas opostas.",
+     "Adiado fala de quando se decide. O pedido adiado ainda pode ser recusado.",
+     "Discutido fala da conversa. O pedido recusado também pode ter sido discutido."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Antônimo é a outra ponta da mesma linha. Palavra só diferente não é antônimo.",
+     "Pergunte de que assunto a palavra trata ali. Pode ser peso, tamanho, gravidade, resposta. O contrário tem de tratar do mesmo assunto.",
+     "O antônimo também depende da frase. A palavra \"leve\" tem um contrário diferente para a mala, para a falta e para o café."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "A mesma palavra, leve, muda de contrário. Mala leve, o contrário é pesada. Falta leve, o contrário é grave. Café leve, o contrário é forte. Sono leve, o contrário é profundo.",
+     "blocos": [
+      {
+       "texto": "mala leve",
+       "papel": "contrário: pesada",
+       "tom": "ok"
+      },
+      {
+       "texto": "falta leve",
+       "papel": "contrário: grave",
+       "tom": "quase"
+      },
+      {
+       "texto": "café leve",
+       "papel": "contrário: forte",
+       "tom": "foco"
+      },
+      {
+       "texto": "sono leve",
+       "papel": "contrário: profundo"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Prefixo ajuda a achar o contrário: feliz e infeliz, ligar e desligar, incluir e excluir. Mas confira o sentido. Descobrir a verdade é ficar sabendo dela, e não o contrário de cobrir.",
+      "marcar": [
+       "feliz e infeliz",
+       "ligar e desligar",
+       "incluir e excluir",
+       "confira o sentido"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "falta leve",
+     "para": "falta forte, como se fosse café",
+     "aviso": "A banca põe um contrário que existe, só que de outra frase. Falta leve faz par com falta grave."
+    },
+    "macete": {
+     "frase": "Imagine uma régua. Antônimo fica na outra ponta. Vizinho fica no meio ou em outra régua."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que as duas palavras são antônimas.",
+     "alternativas": [
+      "cauteloso e observador",
+      "veloz e apressado",
+      "cauteloso e imprudente",
+      "avenida e calçada"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "São vizinhas. Quem tem cautela costuma observar bem.",
+      "São vizinhas. As duas falam de pressa.",
+      "As duas falam de cuidado, uma com ele e outra sem ele.",
+      "São do mesmo assunto, a rua, mas uma não é o contrário da outra."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O fiscal considerou grave a falha no freio\", o antônimo de \"grave\" é",
+     "alternativas": [
+      "aguda",
+      "leve",
+      "séria",
+      "antiga"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Aguda é o contrário de grave quando se fala de som ou de voz. Aqui se fala de falha.",
+      "Falha grave e falha leve estão nas pontas da mesma régua, a da gravidade.",
+      "Séria é sinônimo de grave nessa frase.",
+      "Antiga fala de tempo. A frase fala do tamanho do problema."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"As vagas eram escassas no centro da cidade\", o antônimo de \"escassas\" é",
+     "alternativas": [
+      "raras",
+      "disputadas",
+      "distantes",
+      "abundantes"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Raras é sinônimo. Escasso é o que existe em pouca quantidade.",
+      "Vaga escassa costuma ser disputada. É consequência, e não contrário.",
+      "Distantes fala de lugar. A frase fala de quantidade.",
+      "Escassas é haver poucas. Abundantes é haver muitas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "figurado",
+   "titulo": "Dá para filmar a cena?",
+   "tente": {
+    "caso": "As três frases usam o mesmo verbo, estourar.",
+    "enunciado": "Em qual delas o verbo está em sentido figurado?",
+    "alternativas": [
+     "O pneu do caminhão estourou na subida.",
+     "O balão da festa estourou na janela.",
+     "O prazo da obra estourou em dezembro."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Dá para filmar o pneu estourando. O sentido é próprio.",
+     "Dá para filmar o balão estourando. O sentido é próprio.",
+     "Prazo não tem casca nem ar dentro. Estourar, aqui, é passar do limite."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ligue a câmera. Se a cena ao pé da letra não pode acontecer, ou não é o que a frase quis dizer, o sentido é figurado.",
+     "Sentido próprio também se chama denotação, ou sentido literal. Sentido figurado também se chama conotação.",
+     "O perigo é a imagem gasta, tão repetida que ninguém estranha. O prazo estourou, a conta não fecha, a ideia nasceu. Gasta ou não, continua figurada. Ideia que não se filma pode ser própria: o prazo acabou é próprio, o prazo estourou é figurado."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "Manhã na rua do mercado",
+     "trecho": "O padeiro abriu a porta às cinco, e o cheiro abriu o apetite da vizinhança. Às sete, o trânsito já engatinhava. Um agente apitou, e a fila andou.",
+     "marcas": [
+      {
+       "palavra": "abriu a porta",
+       "tom": "ok"
+      },
+      {
+       "palavra": "abriu o apetite",
+       "tom": "quase"
+      },
+      {
+       "palavra": "engatinhava",
+       "tom": "quase"
+      },
+      {
+       "palavra": "Um agente apitou",
+       "tom": "ok"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "No texto",
+      "texto": "Abriu a porta: a câmera filma a mão na maçaneta, sentido próprio. Abriu o apetite: nada se abre de verdade, sentido figurado. Engatinhava: trânsito não tem joelhos, e a palavra quer dizer que andava muito devagar. Um agente apitou: a câmera filma, sentido próprio.",
+      "marcar": [
+       "a mão na maçaneta",
+       "nada se abre de verdade",
+       "trânsito não tem joelhos"
+      ]
+     },
+     {
+      "nome": "A regra",
+      "texto": "Para explicar a imagem, ache a semelhança. Bebê que engatinha vai devagar, e o trânsito também ia. Em nomes como perna da mesa e braço da cadeira, a imagem se gastou tanto que há autores que já não a sentem como figura. Se aparecer um caso assim, compare com as outras alternativas antes de marcar.",
+      "marcar": [
+       "ache a semelhança"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "o trânsito já engatinhava",
+     "para": "o trânsito andava, em sentido literal",
+     "aviso": "A expressão é tão comum que o ouvido não estranha. Ligue a câmera antes de marcar."
+    },
+    "macete": {
+     "frase": "Denotação tem D de dicionário. Conotação tem C de contexto.",
+     "letras": [
+      {
+       "letra": "D",
+       "vale": "denotação, dicionário, ao pé da letra"
+      },
+      {
+       "letra": "C",
+       "vale": "conotação, contexto, sentido figurado"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que todas as palavras estão em sentido próprio.",
+     "alternativas": [
+      "O orçamento da obra encolheu em março.",
+      "O agente segurou o apito com a mão esquerda.",
+      "A notícia da mudança caiu como uma bomba.",
+      "O projeto da praça nasceu em uma conversa."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Imagem gasta. Orçamento não encolhe como roupa. Ele foi reduzido.",
+      "A câmera filma a mão, o apito e o gesto. Nada ali é imagem.",
+      "A notícia não caiu de lugar nenhum. A comparação com a bomba mostra o susto.",
+      "Imagem gasta. Projeto não nasce como gente. Ele começou."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A fila do posto era uma serpente que dobrava a esquina\", a palavra \"serpente\" está em sentido figurado e indica que a fila era",
+     "alternativas": [
+      "perigosa e difícil de evitar.",
+      "silenciosa e pouco notada.",
+      "rápida e bem organizada.",
+      "comprida e dobrada em curva."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Serpente pode lembrar perigo, mas a frase fala do formato, porque a fila dobrava a esquina.",
+      "Nada na frase fala de silêncio.",
+      "Nada na frase fala de rapidez. Dobrar a esquina mostra tamanho.",
+      "A semelhança está no corpo comprido que faz curva. \"Dobrava a esquina\" dá a pista."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"O novo chefe pisou no freio dos gastos\", a expressão \"pisou no freio\" está em sentido próprio.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Gasto não tem pedal. A frase quer dizer que o chefe diminuiu os gastos.",
+      "Gasto não tem pedal para o pé alcançar. A semelhança está em reduzir, como o freio faz com o carro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "polissemia-e-campo",
+   "titulo": "Uma palavra, muitos sentidos. Muitas palavras, um assunto",
+   "tente": {
+    "caso": "O ponto estava cheio, e o ônibus passou direto.",
+    "enunciado": "Em qual frase a palavra \"ponto\" tem esse mesmo sentido?",
+    "alternativas": [
+     "Desci no ponto errado e voltei a pé.",
+     "Faltou um ponto no fim da frase do aviso.",
+     "Errei uma questão e perdi um ponto."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Descer e voltar a pé mostram que é o lugar onde o ônibus para.",
+     "Esse ponto é o sinal que fecha a frase escrita.",
+     "Esse ponto é a nota da prova."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Polissemia é uma palavra com vários sentidos. Campo semântico, nas questões com lista de palavras, é um grupo de palavras ligadas pelo mesmo assunto.",
+     "Na polissemia, quem escolhe o sentido é a frase. Olhe as palavras vizinhas, como ônibus, prova ou agulha.",
+     "No campo, as palavras são parentes, e não gêmeas. Placa e semáforo são do trânsito, mas uma não é sinônimo da outra."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "De um lado, uma palavra só, ponto, com quatro sentidos: parada de ônibus, sinal da escrita, nota da prova e costura na pele. Do outro lado, quatro palavras diferentes, semáforo, faixa, placa e agente, ligadas pelo mesmo assunto, o trânsito.",
+     "lados": [
+      {
+       "titulo": "Polissemia: uma palavra só",
+       "tom": "quase",
+       "itens": [
+        "O ponto do ônibus: parada",
+        "O ponto final: sinal da escrita",
+        "Um ponto na prova: nota",
+        "Três pontos no joelho: costura"
+       ]
+      },
+      {
+       "titulo": "Campo semântico: um assunto só",
+       "tom": "ok",
+       "itens": [
+        "semáforo",
+        "faixa",
+        "placa",
+        "agente",
+        "O assunto que junta: trânsito"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Semáforo, faixa, placa e agente pertencem ao mesmo campo semântico, o do trânsito. Giz, caderno, recreio e professora pertencem ao campo da escola.",
+      "marcar": [
+       "mesmo campo semântico",
+       "campo da escola"
+      ]
+     },
+     {
+      "nome": "A regra",
+      "texto": "Os nomes variam. Há autores que chamam de campo lexical o grupo de palavras do mesmo assunto e deixam campo semântico para os vários sentidos de uma palavra. Não brigue com o nome. Se a questão mostrar uma lista de palavras, procure o assunto que junta todas.",
+      "marcar": [
+       "Os nomes variam",
+       "o assunto que junta todas"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "pertencem ao mesmo campo semântico",
+     "para": "são sinônimas",
+     "aviso": "Ser do mesmo assunto não é ter o mesmo sentido. Faixa e placa andam juntas e são coisas diferentes."
+    },
+    "macete": {
+     "frase": "Poli é muitos: muitos sentidos em uma palavra. Campo é terreno: muitas palavras no mesmo assunto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em qual alternativa a palavra \"linha\" tem o mesmo sentido que em \"A linha do bairro ganhou dois ônibus novos\"?",
+     "alternativas": [
+      "Comprei linha azul para pregar o botão da camisa.",
+      "Escreva o seu nome na primeira linha da folha.",
+      "O carro parou em cima da linha branca da rua.",
+      "De noite, a linha da praia passa de hora em hora."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É o fio de costura. O botão dá a pista.",
+      "É o traço da folha onde se escreve.",
+      "É a marca pintada na rua.",
+      "É o trajeto do transporte. \"Passa de hora em hora\" dá a pista."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No trecho \"A horta pedia água, a terra rachava, e as mudas murcharam antes da colheita\", as palavras \"horta\", \"terra\", \"mudas\" e \"colheita\"",
+     "alternativas": [
+      "são do mesmo campo semântico, o do cultivo.",
+      "são sinônimas, porque têm o mesmo sentido.",
+      "são parônimas, porque se parecem no som.",
+      "são antônimas, porque têm sentidos opostos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Cada uma tem o seu sentido, e o assunto que junta todas é o cultivo.",
+      "Troque terra por colheita e releia. A frase quebra.",
+      "Horta e colheita não se confundem no som nem na escrita.",
+      "Nenhuma está na ponta oposta da outra."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "As palavras \"multa\", \"autuação\" e \"infração\" são do campo semântico da fiscalização. Qual das palavras abaixo NÃO pertence a esse campo?",
+     "alternativas": [
+      "penalidade",
+      "flagrante",
+      "fragrante",
+      "notificação"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Penalidade é o castigo previsto para a infração. É do mesmo campo.",
+      "Flagrante é o que se comprova na hora em que acontece. O fiscal também flagra.",
+      "Fragrante quer dizer perfumado. O som engana, e o assunto é outro.",
+      "Notificação é o aviso que o infrator recebe. É do mesmo campo."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: em \"A cabeça do prego entortou\" e em \"Ela é a cabeça da equipe\", a palavra \"cabeça\" tem o mesmo sentido.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "No prego, é a extremidade larga. Na equipe, é quem comanda. As vizinhas mudam o sentido.",
+      "No prego, é uma parte do objeto. Na equipe, é a pessoa que comanda. Uma palavra, dois sentidos."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Troque a palavra e releia a frase",
+  "ramos": [
+   {
+    "titulo": "Sinônimo",
+    "folhas": [
+     "Entra na **frase** e não muda nada",
+     "Compare a **força**: exausto e cansado"
+    ]
+   },
+   {
+    "titulo": "Parônimo",
+    "folhas": [
+     "**Infringir**: desrespeitar. **Infligir**: aplicar pena",
+     "**Ratificar**: confirmar. **Retificar**: corrigir",
+     "**Iminente**: quase agora. **Eminente**: ilustre",
+     "**Mandado**: ordem. **Mandato**: poder dado a alguém"
+    ]
+   },
+   {
+    "titulo": "Antônimo",
+    "folhas": [
+     "A outra **ponta** da mesma régua",
+     "Vizinha não é **contrária**"
+    ]
+   },
+   {
+    "titulo": "Próprio ou figurado",
+    "folhas": [
+     "Aconteceu **ao pé da letra**: próprio",
+     "Palavra **emprestada** de outra cena: figurado",
+     "Imagem **gasta** também é figurada"
+    ]
+   },
+   {
+    "titulo": "Uma ou muitas",
+    "folhas": [
+     "**Polissemia**: uma palavra, muitos sentidos",
+     "**Campo semântico**: muitas palavras, um assunto"
+    ]
+   }
+  ]
+ }
+}

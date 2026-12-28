@@ -1,0 +1,850 @@
+{
+ "chave": "pt-vozes",
+ "nome": "Vozes do verbo: quem faz, quem sofre",
+ "promessa": "Achar a voz pelo sujeito, virar a frase sem mudar o tempo e não cair no \"se\" que engana.",
+ "assunto": "Vozes verbais: ativa e passiva",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 13,
+ "ordem": 213,
+ "fonte": {
+  "nome": "Manual de Redação da Presidência, 3ª ed. (o \"se\"), ClicaBrasil da Universidade do Texas, Gramatigalhas e Ciberdúvidas (vozes)",
+  "url": "https://www.laits.utexas.edu/clicabrasil/sites/laits.utexas.edu.clicabrasil/files/VOZ_PASSIVA.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "quem-faz-quem-sofre",
+   "titulo": "Quem faz e quem recebe",
+   "tente": {
+    "caso": "Duas frases da oficina: \"Caio lavou o carro.\" e \"Caio se lavou na pia.\"",
+    "enunciado": "O que muda para Caio na segunda frase?",
+    "alternativas": [
+     "Ele faz a ação e também a recebe.",
+     "Ele recebe a ação feita por outro.",
+     "Ele faz a ação em outra coisa."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Caio lava, e quem fica limpo é ele mesmo. O se aponta de volta para Caio.",
+     "Não há outra pessoa lavando Caio.",
+     "Isso é a primeira frase, em que a ação cai no carro."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ache o sujeito e pergunte: ele faz a ação ou recebe a ação?",
+     "Se faz, a voz é ativa. Se recebe, a voz é passiva. Se faz e recebe ao mesmo tempo, a voz é reflexiva.",
+     "Quem faz nem sempre é o sujeito. Em \"O carro foi lavado por Caio\", o sujeito é o carro, e ele só recebe. E cuidado: \"Caio levou um tombo\" é voz ativa, embora Caio sofra. A passiva precisa do verbo ser com particípio, ou do se."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "A mesma ação em três vozes. Ativa: Caio lavou o carro. Passiva: o carro foi lavado por Caio. Reflexiva: Caio se lavou.",
+     "lados": [
+      {
+       "titulo": "Ativa: o sujeito faz",
+       "tom": "",
+       "itens": [
+        "Caio lavou o carro.",
+        "Sujeito: Caio. Ele lava."
+       ]
+      },
+      {
+       "titulo": "Passiva: o sujeito recebe",
+       "tom": "",
+       "itens": [
+        "O carro foi lavado por Caio.",
+        "Sujeito: o carro. Ele é lavado."
+       ]
+      },
+      {
+       "titulo": "Reflexiva: faz e recebe",
+       "tom": "",
+       "itens": [
+        "Caio se lavou na pia.",
+        "Sujeito: Caio. Ele lava e é lavado."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Ativa: a mãe penteou a filha. Passiva: a filha foi penteada pela mãe. Reflexiva: a filha se penteou. Recíproca, quando um faz no outro: elas se pentearam uma à outra.",
+      "marcar": [
+       "Ativa",
+       "Passiva",
+       "Reflexiva"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Passiva: a filha foi penteada pela mãe",
+     "para": "Ativa: a filha foi penteada pela mãe",
+     "aviso": "Como a mãe faz a ação, a palavra ativa parece caber. Mas o sujeito é a filha, e ela só recebe."
+    },
+    "macete": {
+     "frase": "Olhe o verbo, não quem saiu machucado. Levou uma bolada: ativa. Foi atingido pela bola: passiva."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"As faixas foram pintadas pela equipe\", a voz é passiva porque",
+     "alternativas": [
+      "o sujeito \"a equipe\" pratica a ação de pintar.",
+      "o sujeito \"as faixas\" pratica e recebe a ação.",
+      "o sujeito \"as faixas\" recebe a ação de pintar.",
+      "o verbo está no passado e a ação já terminou."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A equipe pinta, mas não é o sujeito. O verbo combina com as faixas.",
+      "As faixas só recebem a tinta. Quem pinta é a equipe.",
+      "Foram combina com as faixas, e elas são pintadas.",
+      "Tempo não decide a voz. A equipe pintou as faixas também é passado e é ativa."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a frase que está na voz reflexiva.",
+     "alternativas": [
+      "A avó penteou o neto diante do espelho.",
+      "O menino se penteou diante do espelho.",
+      "O menino foi penteado pela avó dele.",
+      "Alugam-se vestidos de festa neste salão."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A avó faz, e o neto recebe. É ativa.",
+      "O menino penteia e é penteado. O se volta para ele.",
+      "O menino só recebe. É passiva.",
+      "Os vestidos não alugam a si mesmos. Eles são alugados. É passiva."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: em \"O pneu foi trocado pelo vizinho\", o sujeito da frase pratica a ação.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O sujeito é o pneu, e ele é trocado. Quem pratica é o vizinho, que não é o sujeito.",
+      "O sujeito é o pneu, e ele recebe a ação."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "virar-a-frase",
+   "titulo": "Virar a frase: da ativa para a passiva",
+   "tente": {
+    "caso": "Frase na voz ativa: \"A equipe pintou as faixas.\"",
+    "enunciado": "Qual é a mesma frase na voz passiva?",
+    "alternativas": [
+     "As faixas foi pintada pela equipe.",
+     "A equipe foi pintada pelas faixas.",
+     "As faixas foram pintadas pela equipe."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "As faixas é plural. O verbo e o particípio precisam ir para o plural.",
+     "Trocou os papéis. Quem pinta é a equipe.",
+     "Quem recebia virou sujeito, e o verbo combinou com ele."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Para virar a frase, quem recebe a ação vai para o começo e vira o sujeito.",
+     "O verbo vira ser mais particípio, e os dois combinam com o novo sujeito: as faixas foram pintadas. Quem faz a ação vai para o fim, com por, pelo ou pela.",
+     "Em regra, só vira a frase em que o verbo pede complemento sem preposição. \"Gostei do filme\" não vira, porque quem gosta, gosta de alguma coisa."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Quatro passos. As faixas, que recebem, viram sujeito. O verbo vira ser mais particípio. Os dois combinam com as faixas. A equipe vai para o fim, com pela.",
+     "itens": [
+      {
+       "nome": "Quem recebe vira o sujeito",
+       "detalhe": "as faixas"
+      },
+      {
+       "nome": "O verbo vira ser mais particípio",
+       "detalhe": "pintou: foi pintado"
+      },
+      {
+       "nome": "Os dois combinam com o sujeito",
+       "detalhe": "as faixas foram pintadas"
+      },
+      {
+       "nome": "Quem faz vai para o fim, com por",
+       "detalhe": "as faixas foram pintadas pela equipe"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Quem faz a ação, na passiva, se chama agente da passiva e vem com por, pelo ou pela: O bolo foi feito pela tia. Ele pode ficar de fora: O bolo foi feito ontem.",
+      "marcar": [
+       "agente da passiva",
+       "pela tia",
+       "ficar de fora"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "agente da passiva",
+     "para": "sujeito da frase",
+     "aviso": "Pela tia mostra quem faz a ação e, por isso, parece sujeito. O sujeito é o bolo, e o verbo combina com ele."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Passando para a voz passiva a frase \"O professor corrigiu as provas\", obtém-se:",
+     "alternativas": [
+      "O professor foi corrigido pelas provas.",
+      "As provas foram corrigido pelo professor.",
+      "A prova foi corrigida pelos professores.",
+      "As provas foram corrigidas pelo professor."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Trocou os papéis. Quem corrige é o professor.",
+      "O particípio também combina com as provas: corrigidas.",
+      "Trocou o número dos dois. Eram as provas e um professor.",
+      "O verbo e o particípio combinam com as provas, e o professor vai com pelo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O muro foi pintado pelos alunos\", o termo \"pelos alunos\" exerce a função de",
+     "alternativas": [
+      "agente da passiva.",
+      "objeto direto.",
+      "objeto indireto.",
+      "sujeito."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Os alunos fazem a ação, a frase está na passiva, e o termo vem com pelos.",
+      "Na passiva, quem recebia a ação virou sujeito. Não sobrou objeto direto.",
+      "Pintar não pede por. O termo mostra quem faz a ação.",
+      "O sujeito é o muro. O verbo foi combina com ele."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Passando para a voz ativa a frase \"A carta foi escrita por Lia\", obtém-se:",
+     "alternativas": [
+      "Lia escrevia a carta.",
+      "Escreveram a carta para Lia.",
+      "Lia tem escrito a carta.",
+      "Lia escreveu a carta."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Mudou o tempo. Foi escrita corresponde a escreveu.",
+      "Lia escreve. Nesta frase ela virou quem recebe a carta.",
+      "Tem escrito é outro tempo e dá ideia de repetição.",
+      "Lia volta a ser sujeito, e o tempo continua o mesmo."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Assinale a frase que NÃO pode ser passada para a voz passiva.",
+     "alternativas": [
+      "Os alunos viram o filme.",
+      "Os alunos escolheram o filme.",
+      "Os alunos gostaram do filme.",
+      "Os alunos comentaram o filme."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Quem vê, vê algo. O filme foi visto pelos alunos.",
+      "Quem escolhe, escolhe algo. O filme foi escolhido pelos alunos.",
+      "Quem gosta, gosta de algo. Com a preposição, a frase não vira.",
+      "Quem comenta, comenta algo. O filme foi comentado pelos alunos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ser-copia-o-tempo",
+   "titulo": "O verbo ser copia o tempo",
+   "tente": {
+    "caso": "Frase na voz ativa: \"O guarda orientava os pedestres.\"",
+    "enunciado": "Qual passiva mantém o mesmo tempo?",
+    "alternativas": [
+     "Os pedestres foram orientados pelo guarda.",
+     "Os pedestres eram orientados pelo guarda.",
+     "Os pedestres são orientados pelo guarda."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Foram corresponde a orientou.",
+     "Orientava e eram estão no mesmo tempo, o passado que durava.",
+     "São corresponde a orienta, no presente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ao virar a frase, o verbo ser fica no mesmo tempo que o verbo tinha.",
+     "Limpa vira é limpa. Limpou vira foi limpa. Limpava vira era limpa. Limpará vira será limpa. Limparia vira seria limpa.",
+     "Se já havia dois verbos, o auxiliar continua no lugar e o ser entra depois dele: está limpando vira está sendo limpa."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Cada tempo da ativa tem o seu par com o verbo ser. Limpou, foi limpa. Limpava, era limpa. Limpará, será limpa. Limparia, seria limpa.",
+     "pergunta": "Em que tempo está o verbo da ativa?",
+     "saidas": [
+      {
+       "quando": "limpou",
+       "entao": "foi",
+       "exemplo": "Ela limpou a sala. A sala foi limpa por ela.",
+       "tom": "ok"
+      },
+      {
+       "quando": "limpava",
+       "entao": "era",
+       "exemplo": "Ela limpava a sala. A sala era limpa por ela.",
+       "tom": "ok"
+      },
+      {
+       "quando": "limpará",
+       "entao": "será",
+       "exemplo": "Ela limpará a sala. A sala será limpa por ela.",
+       "tom": "ok"
+      },
+      {
+       "quando": "limparia",
+       "entao": "seria",
+       "exemplo": "Ela limparia a sala. A sala seria limpa por ela.",
+       "tom": "ok"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "A chefe assina o papel: o papel é assinado. A chefe assinará o papel: o papel será assinado. A chefe assinaria o papel: o papel seria assinado. A chefe está assinando o papel: o papel está sendo assinado.",
+      "marcar": [
+       "é assinado",
+       "será assinado",
+       "seria assinado",
+       "está sendo assinado"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "o papel será assinado",
+     "para": "o papel seria assinado",
+     "aviso": "É a troca que mais derruba nesta questão. As quatro alternativas ficam iguais, menos no tempo do ser."
+    },
+    "macete": {
+     "frase": "Tire o ser e diga a frase na ativa. Se o tempo mudou, a alternativa caiu."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Passando para a voz passiva a frase \"A prefeitura reformará a praça\", obtém-se:",
+     "alternativas": [
+      "A praça seria reformada pela prefeitura.",
+      "A praça foi reformada pela prefeitura.",
+      "A praça era reformada pela prefeitura.",
+      "A praça será reformada pela prefeitura."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Seria corresponde a reformaria.",
+      "Foi corresponde a reformou.",
+      "Era corresponde a reformava.",
+      "Reformará e será estão no futuro do presente."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Passando para a voz passiva a frase \"O vigia abriria o portão\", obtém-se:",
+     "alternativas": [
+      "O portão seria aberto pelo vigia.",
+      "O portão será aberto pelo vigia.",
+      "O portão era aberto pelo vigia.",
+      "O portão foi aberto pelo vigia."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Abriria e seria estão no futuro do pretérito.",
+      "Será corresponde a abrirá.",
+      "Era corresponde a abria.",
+      "Foi corresponde a abriu."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Passando para a voz passiva a frase \"Os moradores estão limpando o canal\", obtém-se:",
+     "alternativas": [
+      "O canal é limpo pelos moradores.",
+      "O canal estava sendo limpo pelos moradores.",
+      "O canal está sendo limpo pelos moradores.",
+      "O canal foi limpo pelos moradores."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É corresponde a limpam. Sumiu a ideia de ação em andamento.",
+      "Estava leva a frase para o passado.",
+      "O auxiliar está continua no presente, e o ser entra como sendo.",
+      "Foi corresponde a limparam."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "passiva-com-se",
+   "titulo": "Vendem-se casas: a passiva com se",
+   "tente": {
+    "caso": "Você vai pintar a placa de uma loja de bicicletas, na norma-padrão.",
+    "enunciado": "Qual placa está certa?",
+    "alternativas": [
+     "Vendem-se bicicletas.",
+     "Vende-se bicicletas.",
+     "Vendem-se bicicleta."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Bicicletas são vendidas. É plural, e o verbo combina.",
+     "Bicicletas é o sujeito e está no plural. O verbo tem de ir junto.",
+     "O verbo foi para o plural, e o sujeito ficou no singular."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Há dois jeitos de fazer a passiva: com ser e com se.",
+     "Com ser é a passiva analítica: casas são vendidas. Com se é a passiva sintética: vendem-se casas. Quem faz a ação não aparece na passiva com se. Esse se é a partícula apassivadora.",
+     "Nas duas, casas é o sujeito, e o verbo combina com ele. Na dúvida, passe para o verbo ser: casas são vendidas, então vendem-se casas."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "Vendem-se casas usadas. Casas usadas é o sujeito, no plural, e pede o verbo vendem no plural. O se avisa que a frase é passiva.",
+     "blocos": [
+      {
+       "texto": "Vendem",
+       "papel": "verbo no plural",
+       "tom": "foco"
+      },
+      {
+       "texto": "se",
+       "papel": "avisa que é passiva"
+      },
+      {
+       "texto": "casas usadas",
+       "papel": "sujeito, plural",
+       "tom": "ok"
+      }
+     ],
+     "liga": {
+      "de": 3,
+      "para": 1,
+      "nome": "manda em"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Analítica: ser mais particípio. As chaves foram achadas. Sintética: verbo mais se. Acharam-se as chaves. O tempo e o número são os mesmos nas duas. Há estudiosos que explicam esse se de outro modo, mas a prova cobra o verbo no plural.",
+      "marcar": [
+       "Analítica",
+       "Sintética",
+       "O tempo e o número"
+      ],
+      "base": "Manual de Redação da Presidência, 3ª ed. (concordância com se)"
+     }
+    ],
+    "troca": {
+     "de": "Acharam-se as chaves",
+     "para": "Achou-se as chaves",
+     "aviso": "O sujeito vem depois do verbo e parece complemento. Por isso o plural passa despercebido."
+    },
+    "macete": {
+     "frase": "ANAlítica é a comprida: foram achadas. Sintética começa com S, de se: acharam-se.",
+     "letras": [
+      {
+       "letra": "ANA",
+       "vale": "ser mais particípio"
+      },
+      {
+       "letra": "S",
+       "vale": "verbo mais se"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Consertaram-se os semáforos da avenida\", o verbo está na voz",
+     "alternativas": [
+      "reflexiva.",
+      "passiva sintética.",
+      "passiva analítica.",
+      "ativa."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Os semáforos não consertam a si mesmos.",
+      "Os semáforos foram consertados. A passiva foi feita com o se.",
+      "A analítica teria ser mais particípio: foram consertados.",
+      "Os semáforos são o sujeito e recebem a ação."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A frase \"Foram publicadas as listas\", na passiva com o pronome \"se\", fica:",
+     "alternativas": [
+      "Publicou-se as listas.",
+      "Publicam-se as listas.",
+      "Publicavam-se as listas.",
+      "Publicaram-se as listas."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "As listas é plural. O verbo tem de ir para o plural.",
+      "O tempo mudou para o presente.",
+      "Publicavam corresponde a eram publicadas.",
+      "Mesmo tempo e mesmo número de foram publicadas."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A frase \"As vagas serão divulgadas\", na passiva com o pronome \"se\", fica:",
+     "alternativas": [
+      "Divulgar-se-iam as vagas.",
+      "Divulgar-se-á as vagas.",
+      "Divulgar-se-ão as vagas.",
+      "Divulgaram-se as vagas."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Esse é o futuro do pretérito: seriam divulgadas.",
+      "As vagas é plural. O verbo tem de ir para o plural.",
+      "Futuro do presente e plural, como serão divulgadas.",
+      "Esse é o passado: foram divulgadas."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Assinale a frase correta quanto à concordância, segundo a norma-padrão.",
+     "alternativas": [
+      "Fazem-se cópias de chaves.",
+      "Aluga-se salas no centro.",
+      "Conserta-se relógios antigos.",
+      "Aceita-se encomendas de bolo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Cópias são feitas. O verbo vai para o plural.",
+      "Salas são alugadas. O certo é alugam-se.",
+      "Relógios são consertados. O certo é consertam-se.",
+      "Encomendas são aceitas. O certo é aceitam-se."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "se-que-nao-e-passiva",
+   "titulo": "Precisa-se de: aqui o se é outro",
+   "tente": {
+    "caso": "Duas placas na mesma obra: \"Precisa-se de pedreiros\" e \"Contratam-se pedreiros\".",
+    "enunciado": "Por que o verbo da primeira fica no singular?",
+    "alternativas": [
+     "Porque a obra vai chamar um pedreiro apenas.",
+     "Porque o de impede pedreiros de ser sujeito.",
+     "Porque todo verbo com se fica no singular."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A placa fala de pedreiros, no plural. O sentido não muda o verbo aqui.",
+     "Sujeito não vem com preposição. Sem sujeito para combinar, o verbo fica no singular.",
+     "A segunda placa prova o contrário: contratam-se."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Nem todo se faz passiva. O teste é passar para o verbo ser.",
+     "Contratam-se pedreiros vira pedreiros são contratados. Deu certo, é passiva, e o verbo combina.",
+     "Precisa-se de pedreiros não vira. O de está no caminho. Aí o se deixa o sujeito indeterminado, alguém precisa, e o verbo fica no singular. O nome desse se é índice de indeterminação do sujeito."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Tente passar para o verbo ser. Se der, é passiva e o verbo combina. Se não der e ninguém aparecer fazendo, o sujeito é indeterminado e o verbo fica no singular. Se a pessoa faz em si mesma, é reflexiva.",
+     "pergunta": "Dá para passar para ser mais particípio?",
+     "saidas": [
+      {
+       "quando": "Sim",
+       "entao": "Passiva: o verbo combina",
+       "exemplo": "Contratam-se pedreiros. Pedreiros são contratados.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Não, e ninguém faz",
+       "entao": "Sujeito indeterminado: verbo no singular",
+       "exemplo": "Precisa-se de pedreiros. Vive-se bem aqui.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Não, ele faz em si",
+       "entao": "Reflexiva: o se volta para o sujeito",
+       "exemplo": "O pedreiro se olhou no espelho.",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "No singular, por causa da preposição: precisa-se de ajuda, trata-se de casos antigos, assiste-se a muitos jogos. No plural, porque é passiva: vendem-se jogos, resolvem-se casos.",
+      "marcar": [
+       "precisa-se de",
+       "trata-se de",
+       "assiste-se a",
+       "vendem-se",
+       "resolvem-se"
+      ],
+      "base": "Manual de Redação da Presidência, 3ª ed. (concordância com se)"
+     }
+    ],
+    "troca": {
+     "de": "trata-se de casos antigos",
+     "para": "tratam-se de casos antigos",
+     "aviso": "O plural de casos puxa o verbo, mas o de está na frente. Com preposição, casos não é o sujeito."
+    },
+    "macete": {
+     "frase": "Viu de, a ou em depois do se? Pergunte quem faz. Ninguém aparece: singular. Alguém aparece: o verbo combina com ele, como em os alunos queixaram-se de dor."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase correta quanto à concordância, segundo a norma-padrão.",
+     "alternativas": [
+      "Precisam-se de voluntários na escola.",
+      "Necessitam-se de doações na campanha.",
+      "Assistem-se a muitos jogos no ginásio.",
+      "Trata-se de documentos muito antigos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Há preposição. O certo é precisa-se de voluntários.",
+      "Há preposição. O certo é necessita-se de doações.",
+      "Há preposição. O certo é assiste-se a muitos jogos.",
+      "Com o de, documentos não é sujeito. Verbo no singular."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Precisa-se de motoristas\", o pronome \"se\"",
+     "alternativas": [
+      "indetermina o sujeito, e o verbo fica no singular.",
+      "forma voz passiva, e \"motoristas\" é o sujeito.",
+      "forma voz passiva, e \"motoristas\" é o agente.",
+      "forma voz reflexiva, e o verbo fica no singular."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Alguém precisa, e a frase não diz quem.",
+      "O de impede motoristas de ser sujeito.",
+      "A passiva com se não mostra agente, e a frase não vira com ser.",
+      "Ninguém age sobre si mesmo nessa frase."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a frase em que o \"se\" forma voz passiva.",
+     "alternativas": [
+      "Acredita-se em dias melhores.",
+      "Ela se olhou no espelho da sala.",
+      "Necessita-se de reparos na ponte.",
+      "Plantaram-se árvores na praça."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Há a preposição em. O sujeito é indeterminado.",
+      "Ela olha e é vista por si mesma. É reflexiva.",
+      "Há a preposição de. O sujeito é indeterminado.",
+      "Árvores foram plantadas. A frase vira, e o verbo combina."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ter-mais-participio",
+   "titulo": "Ter mais particípio não é passiva",
+   "tente": {
+    "caso": "Duas frases: \"A turma tinha limpado a sala.\" e \"A sala tinha sido limpa pela turma.\"",
+    "enunciado": "Em qual delas o sujeito recebe a ação?",
+    "alternativas": [
+     "Nas duas, porque ambas têm particípio.",
+     "Só na primeira, com tinha limpado.",
+     "Só na segunda, com tinha sido limpa."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Particípio sozinho não faz passiva. Na primeira, a turma limpa.",
+     "O sujeito é a turma, e ela faz a ação. É ativa.",
+     "O sujeito é a sala. O sido é o verbo ser, e ele faz a passiva."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Particípio sozinho não prova passiva. Procure o verbo ser.",
+     "Ter ou haver mais particípio é um tempo composto. A turma tinha limpado a sala fala de algo que ela fez antes de outro fato. O sujeito continua fazendo, e a voz é ativa.",
+     "Para virar passiva, tem de aparecer o ser: a sala foi limpa, a sala tinha sido limpa. Há autores que aceitam passiva também com estar ou ficar. Na prova, o ser é o sinal seguro."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "Tinha, mais sido, mais limpa. O sido é o verbo ser no meio da locução, e é ele que faz a passiva.",
+     "parcelas": [
+      {
+       "valor": "tinha",
+       "nome": "marca o tempo"
+      },
+      {
+       "valor": "sido",
+       "nome": "é o verbo ser"
+      },
+      {
+       "valor": "limpa",
+       "nome": "particípio, combina com a sala"
+      }
+     ],
+     "total": {
+      "valor": "passiva",
+      "nome": "a sala tinha sido limpa"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Ativa: o vigia tinha trancado a porta, a escola tem feito reuniões, eles haviam saído. Passiva: a porta foi trancada, a porta tinha sido trancada.",
+      "marcar": [
+       "tinha trancado",
+       "tem feito",
+       "haviam saído",
+       "foi trancada",
+       "tinha sido trancada"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Ativa: o vigia tinha trancado a porta",
+     "para": "Passiva: o vigia tinha trancado a porta",
+     "aviso": "O particípio aparece nas duas vozes. Quem faz a passiva é o verbo ser."
+    },
+    "macete": {
+     "frase": "Particípio sem ser não faz passiva. Procure foi, era, será ou sido antes dele."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a frase que está na voz passiva.",
+     "alternativas": [
+      "Os alunos tinham entregado o trabalho.",
+      "O portão foi trancado pelo porteiro.",
+      "O porteiro havia trancado o portão.",
+      "A escola tem organizado muitas festas."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Os alunos entregam. Ter mais particípio é ativa.",
+      "O portão recebe a ação, e há o verbo ser: foi.",
+      "O porteiro tranca. Haver mais particípio é ativa.",
+      "A escola organiza. Ter mais particípio é ativa."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A equipe havia sinalizado o desvio\", o verbo está na voz",
+     "alternativas": [
+      "ativa, porque a equipe pratica a ação.",
+      "passiva, porque há verbo no particípio.",
+      "passiva, porque o desvio recebe a ação.",
+      "reflexiva, porque a equipe age em si mesma."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "A equipe é o sujeito e sinaliza. Havia sinalizado é tempo composto.",
+      "Particípio sozinho não prova passiva. Falta o ser.",
+      "O desvio recebe, mas não é o sujeito. A voz sai do sujeito.",
+      "A equipe age sobre o desvio."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Passando para a voz passiva a frase \"O vigia tinha fechado o portão\", obtém-se:",
+     "alternativas": [
+      "O portão foi fechado pelo vigia.",
+      "O portão era fechado pelo vigia.",
+      "O portão tem sido fechado pelo vigia.",
+      "O portão tinha sido fechado pelo vigia."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Foi corresponde a fechou. Sumiu o tinha.",
+      "Era corresponde a fechava.",
+      "Tem leva a frase para outro tempo. O auxiliar era tinha.",
+      "O tinha continua, e o ser entra como sido."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O sujeito faz ou recebe?",
+  "ramos": [
+   {
+    "titulo": "Três vozes",
+    "folhas": [
+     "**Ativa**: o sujeito faz",
+     "**Passiva**: o sujeito recebe",
+     "**Reflexiva**: faz e recebe"
+    ]
+   },
+   {
+    "titulo": "Virar a frase",
+    "folhas": [
+     "Quem recebe vira **sujeito**",
+     "Quem faz vai com **por**: agente da passiva",
+     "O verbo **ser** copia o tempo"
+    ]
+   },
+   {
+    "titulo": "Dois jeitos de passiva",
+    "folhas": [
+     "**Analítica**: casas são vendidas",
+     "**Sintética**: vendem-se casas",
+     "Nas duas, o verbo **combina** com casas"
+    ]
+   },
+   {
+    "titulo": "Se que não é passiva",
+    "folhas": [
+     "Com **preposição**: precisa-se de pedreiros",
+     "Verbo no **singular**",
+     "Em si mesmo: **reflexiva**"
+    ]
+   },
+   {
+    "titulo": "Ter mais particípio",
+    "folhas": [
+     "Tinha limpado: **ativa**",
+     "Tinha **sido** limpa: passiva"
+    ]
+   }
+  ]
+ }
+}

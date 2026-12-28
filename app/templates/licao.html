@@ -64,7 +64,7 @@
 <div class="centro licao-corpo">
   <p class="veredito{{ '' if acertou else ' errou' }}" role="status">{{ ico('certo' if acertou else 'x') }}
     <span><b>{{ 'Era isso' if acertou else 'Era outra: ' ~ ideia.tente.certa }}</b>{{ ideia.tente.comentarios[ideia.tente.correta] }}
-      {%- if not acertou %}<span class="marcou">Você marcou "{{ ideia.tente.alternativas[r] }}". {{ ideia.tente.comentarios[r] }}</span>{% endif %}</span></p>
+      {%- if not acertou %}<span class="marcou">Você marcou "{{ ideia.tente.alternativas[r].rstrip('.') }}". {{ ideia.tente.comentarios[r] }}</span>{% endif %}</span></p>
   {{ desenho(ideia.desenho) }}
   <div class="claro">{% for c in ideia.claro %}<p>{{ c }}</p>{% endfor %}</div>
   <div class="controles" style="margin-top: 14px">{{ ouvir('#falado') }}{{ velocidade() }}</div>
@@ -75,14 +75,16 @@
     {% if ideia.macete.letras %}<ul>{% for x in ideia.macete.letras %}<li><b>{{ x.letra }}</b> {{ x.vale }}</li>{% endfor %}</ul>{% endif %}
   </section>
   {% endif %}
+  {% if ideia.lei %}
   <section class="letra-lei">
     {% for t in ideia.lei %}
-    <p class="olho"{% if not loop.first %} style="margin-top: 14px"{% endif %}>Na letra da lei: {{ t.base }}</p>
+    <p class="olho"{% if not loop.first %} style="margin-top: 14px"{% endif %}>{{ t.rotulo }}</p>
     <div class="lei">
       {% for partes, nivel in t.linhas %}<p class="r{{ [nivel - t.linhas[0][1], 0] | max }}">{% for texto, forte in partes %}{% if forte %}<mark>{{ texto }}</mark>{% else %}{{ texto }}{% endif %}{% endfor %}</p>{% endfor %}
     </div>
     {% endfor %}
   </section>
+  {% endif %}
   {% if ideia.troca %}
   <section class="banca">
     <p class="olho">Como a banca troca</p>
@@ -98,7 +100,7 @@
   <p>{{ ideia.titulo }}.</p>{% if ideia.desenho %}<p>{{ ideia.desenho.descricao }}</p>{% endif %}
   {% for c in ideia.claro %}<p>{{ c }}</p>{% endfor %}
   {% if ideia.macete %}<p>Macete: {{ ideia.macete.frase }}</p>{% endif %}
-  {% for t in ideia.lei %}<p>Na letra da lei, {{ t.base }}: {{ t.texto }}</p>{% endfor %}
+  {% for t in ideia.lei %}<p>{{ t.nome }}{% if t.base %}, {{ t.base }}{% endif %}: {{ t.texto }}</p>{% endfor %}
   {% if ideia.troca %}<p>Como a banca troca: em vez de "{{ ideia.troca.de }}", ela escreve "{{ ideia.troca.para }}". {{ ideia.troca.aviso }}</p>{% endif %}
 </div>
 {{ seguir_com(rotulo_seguir) }}
@@ -167,7 +169,7 @@
     </ul>
   </section>
   <div class="acoes"><a class="b2" href="/licao/{{ licao.chave }}/mapa?lacunas=true">Completar o mapa agora</a></div>
-  <p class="fonte" style="margin: 22px 0">Texto da lei: <a href="{{ licao.fonte_url }}" target="_blank" rel="noopener">{{ licao.fonte_nome }}</a>, conferido em {{ licao.conferido_br }}.{% if licao.aviso %} {{ licao.aviso }}{% endif %}</p>
+  <p class="fonte" style="margin: 22px 0">{{ 'Regra conferida em' if licao.materia == 'portugues' else 'Texto da lei' }}: {% if licao.fonte_url %}<a href="{{ licao.fonte_url }}" target="_blank" rel="noopener">{{ licao.fonte_nome }}</a>{% else %}{{ licao.fonte_nome }}{% endif %}, {{ 'em' if licao.materia == 'portugues' else 'conferido em' }} {{ licao.conferido_br }}.{% if licao.aviso %} {{ licao.aviso }}{% endif %}</p>
 </div>
 <div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ '/sessao/agora' if na_sessao else '/licoes' }}">{{ 'Seguir a sessão' if na_sessao else 'Ver outras lições' }} {{ ico('seta') }}</a></div></div>
 {% endif %}

@@ -1,4 +1,6 @@
-# Lições de lei
+# Lições
+
+Quase tudo aqui fala de lição de lei. O que muda em Português está em "Lições de Português", no fim.
 
 Uma lição ensina um bloco de lei em 3 a 7 ideias, nesta ordem: um caso para tentar antes de ler, a regra em português claro com um desenho, a letra da lei com a palavra que a prova cobra em destaque, a troca que a banca faz e, quando há um bom, um macete. No fim vem um mapa. A regra de quando cada coisa volta está em `app/services/voltas.py` e o porquê, em `app/dados/metodo_fontes.yaml`.
 
@@ -38,3 +40,21 @@ O título da ideia não aparece na tela do caso: ele entrega a resposta.
 | `compara` | duas ou três coisas que se confundem |
 | `ordem` | passos ou lista em que a ordem importa |
 | `numero` | um número só |
+| `texto` | um texto curto (`trecho`, até 800 letras) com `marcas` numeradas e frases em `julga`; serve também de texto de apoio de uma pergunta, só com `trecho` |
+| `frase` | a frase em `blocos`, cada um com o seu `papel`; `liga` diz quem manda em quem (`de` e `para` são números de blocos) |
+| `soma` | peças que viram uma: `parcelas` e `total` (crase, hífen, mesóclise) |
+| `decisao` | a pergunta que se faz na prova e as `saidas` dela |
+
+## Lições de Português
+
+`materia: portugues` no topo troca a lei pela regra:
+
+- `entenda.regra` no lugar de `entenda.lei`: de 0 a 3 itens com `texto`, `marcar`, `base` (opcional) e `nome`, que é o rótulo na tela: `A regra`, `No texto` ou `Exemplos`. Sem regra escrita, o desenho é obrigatório.
+- `troca.de` pode sair da regra, do desenho de texto ou de frase, ou do caso.
+- Em `texto`, cada frase de `julga` leva um carimbo: `dito`, `conclui`, `extrapola`, `reduz`, `contradiz` ou `troca`. `marca` é o número do trecho que decide.
+- Texto de apoio de pergunta vai sem `marcas` e sem `julga`: eles entregam a resposta.
+- Textos e frases são escritos para o app. Notícia, livro, música e questão de prova não entram.
+- A regra é conferida em manual oficial ou gramático reconhecido. Onde os autores divergem, a lição avisa e nenhuma pergunta depende disso.
+- Teste de quem confere: quem lê só as alternativas, sem o texto, não pode acertar pelo bom senso.
+
+As lições prontas estão em `pacotes/licoes-portugues` e entram pelo banco. Elas precisam da versão do app que conhece `materia` e os quatro desenhos: numa versão mais antiga, ficam de fora e aparecem como defeito na tela Estudo.

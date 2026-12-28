@@ -5,20 +5,24 @@
 {% block tema %}{{ tema.chave }}{% endblock %}
 {% block palco %}
 <header class="campo sessao-topo"><div class="centro">
-  <h1>Lições de lei</h1>
-  <p class="sub">Um caso, sua tentativa, a regra em português claro e o desenho. A letra da lei vem no fim, já com sentido.</p>
+  <h1>Lições</h1>
+  <p class="sub">Um caso, sua tentativa, a regra em português claro e o desenho. A letra da lei, ou a regra de gramática, vem no fim, já com sentido.</p>
 </div></header>
 <div class="centro">
   {% if proxima %}
   <div class="sobe"><a class="grande" href="/licao/{{ proxima.chave }}"><span class="fala"><b>{{ proxima.nome }}</b><small>{{ proxima.minutos }} minutos, {{ proxima.ideias | length }} ideias</small></span><span class="redondo">{{ ico('seta') }}</span></a></div>
   {% endif %}
   <p class="fraco" style="margin-top: 18px">{{ feitas }} de {{ itens | length }} feitas</p>
+  {% if grupos | length > 1 %}<nav class="ir-para" aria-label="Matérias">{% for nome, do_grupo in grupos %}<a href="#m-{{ loop.index }}">{{ nome }}</a>{% endfor %}</nav>{% endif %}
+  {% for nome, do_grupo in grupos %}
+  {% if grupos | length > 1 %}<h2 class="materia-licoes" id="m-{{ loop.index }}">{{ nome }} <small>{{ do_grupo | selectattr('feita') | list | length }} de {{ do_grupo | length }}</small></h2>{% endif %}
   <div class="novos">
-    {% for i in itens %}
+    {% for i in do_grupo %}
     <a class="linha-quiz" href="/licao/{{ i.licao.chave }}">{{ figura('icone-' ~ i.licao.tema, '', 112) }}
       <span class="cresce"><b>{{ i.licao.nome }}</b><small>{{ i.licao.promessa }}</small></span>
       {% if i.feita %}<span class="ok">{{ ico('certo') }}<span class="so-voz">feita</span></span>{% else %}{{ ico('seta') }}{% endif %}</a>
     {% endfor %}
   </div>
+  {% endfor %}
 </div>
 {% endblock %}

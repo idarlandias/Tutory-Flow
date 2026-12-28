@@ -1,0 +1,835 @@
+{
+ "chave": "pt-periodo",
+ "nome": "Período: que oração é esta",
+ "promessa": "Dar o nome certo à oração com um teste rápido, mesmo quando ela vem encolhida.",
+ "assunto": "Termos da oracao, coordenacao e subordinacao",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 211,
+ "fonte": {
+  "nome": "Iva Svobodová, Sintaxe da língua portuguesa (Universidade Masaryk, 2014), cap. 5, Período composto",
+  "url": "https://digilib.phil.muni.cz/sites/default/files/pdf/131326.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "coordena-subordina",
+   "titulo": "Lado a lado ou uma dentro da outra",
+   "tente": {
+    "caso": "Frase 1: \"Abri a janela e liguei o ventilador.\" Frase 2: \"Quero que você abra a janela.\"",
+    "enunciado": "Em qual delas a primeira parte fica incompleta sem a segunda?",
+    "alternativas": [
+     "Na frase 1.",
+     "Na frase 2.",
+     "Nas duas frases."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "\"Abri a janela\" fica de pé sozinha. As duas ações andam lado a lado.",
+     "Quero o quê? Falta o objeto, e ele é a oração que vem depois. Ela é subordinada.",
+     "Na primeira, cada parte tem sentido sozinha."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Orações coordenadas andam lado a lado; a subordinada faz um papel dentro da outra.",
+     "Conte os verbos primeiro. Cada verbo, ou grupo de verbos que vale por um, é uma oração. \"Vai chover\" conta como um só.",
+     "\"Mas\" e \"embora\" marcam oposição e confundem. O teste é a mudança de lugar: a oração com \"embora\" pode ir para a frente ou para o fim. A que começa com \"mas\" fica presa em segundo lugar."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Coordenada: o sinal abriu, mas o carro não andou. Cada parte fica de pé sozinha. Subordinada: o guarda percebeu que o sinal abriu. A segunda parte é o objeto da primeira.",
+     "lados": [
+      {
+       "titulo": "Coordenada: lado a lado",
+       "tom": "ok",
+       "itens": [
+        "O sinal abriu, mas o carro não andou.",
+        "Uma não faz papel dentro da outra.",
+        "Conectivos: e, mas, ou, portanto."
+       ]
+      },
+      {
+       "titulo": "Subordinada: dentro da outra",
+       "tom": "quase",
+       "itens": [
+        "O guarda percebeu que o sinal abriu.",
+        "Faz papel de sujeito, objeto, adjetivo ou circunstância.",
+        "Conectivos: que, se, quando, embora."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Pode mudar de lugar: \"Embora chovesse, saímos.\" \"Saímos, embora chovesse.\" Não pode: \"Chovia, mas saímos.\" Ninguém diz \"Mas saímos, chovia.\"",
+      "marcar": [
+       "Embora chovesse, saímos",
+       "Chovia, mas saímos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Embora chovesse",
+     "para": "oração coordenada adversativa",
+     "aviso": "O sentido de oposição é parecido, e a banca aproveita. \"Mas\" coordena. \"Embora\" subordina."
+    },
+    "macete": {
+     "frase": "Coordenada é colega: anda ao lado. Subordinada é peça: encaixa na outra."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O período \"O guincho chegou, levantou o carro e liberou a pista\" é formado por",
+     "alternativas": [
+      "três orações coordenadas entre si.",
+      "duas orações coordenadas entre si.",
+      "uma principal e duas subordinadas.",
+      "uma oração só, com três sujeitos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Três verbos: chegou, levantou, liberou. Nenhuma oração faz papel dentro da outra.",
+      "Conte os verbos. São três.",
+      "Nenhuma delas é sujeito, objeto ou circunstância de outra. Elas só vêm em sequência.",
+      "Há três verbos, e o sujeito é um só: o guincho."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que há oração subordinada.",
+     "alternativas": [
+      "A chuva parou e o sol voltou.",
+      "Vendi a moto, mas guardei o capacete.",
+      "O médico disse que o braço sarou.",
+      "Corra agora ou perca o ônibus."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Duas ações somadas por \"e\", lado a lado.",
+      "\"Mas\" liga orações coordenadas.",
+      "Disse o quê? Que o braço sarou. A oração é o objeto de \"disse\".",
+      "\"Ou\" liga orações coordenadas."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Embora estivesse cansado, o motorista seguiu viagem\", a primeira oração é",
+     "alternativas": [
+      "coordenada adversativa.",
+      "coordenada conclusiva.",
+      "principal do período.",
+      "subordinada adverbial."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Adversativa teria \"mas\" ou \"porém\": \"Estava cansado, mas seguiu viagem.\"",
+      "Conclusiva teria \"logo\" ou \"portanto\". Seguir viagem não é conclusão do cansaço.",
+      "A principal é \"o motorista seguiu viagem\". A outra depende dela.",
+      "\"Embora\" subordina, e a oração pode mudar de lugar: \"O motorista seguiu viagem, embora estivesse cansado.\""
+     ]
+    }
+   ]
+  },
+  {
+   "id": "coordenadas",
+   "titulo": "Cinco sentidos, cinco nomes",
+   "tente": {
+    "caso": "Falta um conectivo: \"Estudou bem o trajeto, ___ não se perdeu.\"",
+    "enunciado": "Qual deles mostra que a segunda parte é conclusão da primeira?",
+    "alternativas": [
+     "no entanto",
+     "ou então",
+     "por isso"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "\"No entanto\" opõe. Quem estuda o trajeto tende a não se perder, e não há oposição.",
+     "\"Ou então\" dá escolha entre duas coisas.",
+     "Não se perder é o resultado de ter estudado. \"Por isso\" conclui."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A coordenada com conectivo recebe o nome do sentido que ele traz.",
+     "\"Pois\" tem dois empregos que a prova troca. No começo da oração, depois de uma ordem, ele justifica: \"Desça, pois a escada é firme.\" Depois do verbo, entre vírgulas, ele conclui: \"Choveu; o jogo foi, pois, adiado.\"",
+     "\"Pois\" e \"porque\" também podem dar causa, e os autores discutem o limite. Depois de ordem ou conselho, fique com explicativa."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Cinco placas. E: aditiva, soma. Mas: adversativa, opõe. Ou: alternativa, escolhe. Logo: conclusiva, conclui. Pois: explicativa, justifica.",
+     "itens": [
+      {
+       "valor": "e",
+       "nome": "Aditiva: soma",
+       "detalhe": "Freou e parou."
+      },
+      {
+       "valor": "mas",
+       "nome": "Adversativa: opõe",
+       "detalhe": "Freou, mas não parou."
+      },
+      {
+       "valor": "ou",
+       "nome": "Alternativa: escolhe",
+       "detalhe": "Freie ou desvie."
+      },
+      {
+       "valor": "logo",
+       "nome": "Conclusiva: conclui",
+       "detalhe": "Freou a tempo, logo não bateu."
+      },
+      {
+       "valor": "pois",
+       "nome": "Explicativa: justifica",
+       "detalhe": "Freie, pois há gente na pista."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Aditiva: e, nem, não só... mas também. Adversativa: mas, porém, contudo, todavia. Alternativa: ou, ora... ora. Conclusiva: logo, portanto, por isso. Explicativa: pois, porque, que.",
+      "marcar": [
+       "Aditiva",
+       "Adversativa",
+       "Alternativa",
+       "Conclusiva",
+       "Explicativa"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "ora... ora",
+     "para": "adversativa",
+     "aviso": "\"Ora o sinal abre, ora fecha\" mostra duas situações que se revezam. É alternativa. A banca chama de oposição."
+    },
+    "macete": {
+     "frase": "\"E\" soma, \"mas\" opõe, \"ou\" escolhe, \"logo\" conclui, \"pois\" explica."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Não buzine, pois há um hospital nesta rua\", a segunda oração é coordenada",
+     "alternativas": [
+      "conclusiva",
+      "explicativa",
+      "adversativa",
+      "alternativa"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O hospital não é a conclusão de não buzinar. É a razão do pedido.",
+      "\"Pois\" abre a oração e justifica a ordem que veio antes.",
+      "Não há oposição entre as duas ideias.",
+      "Não há duas opções para escolher."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Ora chove, ora faz sol nesta serra\", as orações são coordenadas",
+     "alternativas": [
+      "aditivas",
+      "adversativas",
+      "conclusivas",
+      "alternativas"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "As ações não se somam. Quando uma acontece, a outra não acontece.",
+      "O conectivo não é \"mas\" nem \"porém\". O par \"ora, ora\" marca alternância.",
+      "Uma não é resultado da outra.",
+      "O par \"ora, ora\" mostra que as situações se revezam."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em qual alternativa há oração coordenada conclusiva?",
+     "alternativas": [
+      "A pista secou, portanto a corrida vai começar.",
+      "A pista secou, porém a corrida não começou.",
+      "Ou a pista seca, ou a corrida não começa.",
+      "Seque a pista, pois a corrida vai começar."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Portanto\" mostra que começar é a conclusão tirada da pista seca.",
+      "\"Porém\" opõe. É adversativa.",
+      "O par \"ou, ou\" dá alternativas.",
+      "\"Pois\" justifica a ordem \"seque a pista\". É explicativa."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"O fiscal não multou nem advertiu o motorista\", o conectivo \"nem\"",
+     "alternativas": [
+      "opõe duas ações, e a oração é adversativa.",
+      "oferece uma escolha, e a oração é alternativa.",
+      "soma duas negações, e a oração é aditiva.",
+      "tira uma conclusão, e a oração é conclusiva."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "As duas negações vão na mesma direção.",
+      "Não é uma coisa ou outra. As duas deixaram de acontecer.",
+      "\"Nem\" vale por \"e não\": não multou e não advertiu.",
+      "Não advertir não é resultado de não multar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "substantivas",
+   "titulo": "O teste do \"isso\"",
+   "tente": {
+    "caso": "\"É preciso que todos usem cinto.\" Troque a parte que começa com \"que\" por \"isso\".",
+    "enunciado": "Que papel \"isso\" faz na frase nova?",
+    "alternativas": [
+     "Objeto: alguém precisa disso.",
+     "Sujeito: isso é preciso.",
+     "Qualidade: o cinto é isso."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O verbo da frase é \"é\", e não \"precisa\". Ninguém pratica a ação de precisar.",
+     "O que é preciso? Isso. A oração inteira faz o papel de sujeito.",
+     "A qualidade é \"preciso\", e ela já está na frase."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Se a oração inteira cabe em \"isso\", ela é substantiva, e o nome vem do papel que \"isso\" faz.",
+     "\"Isso é preciso\": sujeito, oração subjetiva. \"O guarda pediu isso\": objeto direto, oração objetiva direta. \"A verdade é isso\": predicativo, oração predicativa.",
+     "Cuidado com \"é preciso que\", \"é importante que\" e \"convém que\": o sujeito está no fim, e parece objeto. E veja quem pede o \"disso\": verbo, objetiva indireta; nome, como em \"tenho certeza de que ele vem\", completiva nominal."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Troque a oração por isso. Isso é preciso: subjetiva, faz o sujeito. Ele pediu isso: objetiva direta. A verdade é isso: predicativa. Ela gosta disso: objetiva indireta.",
+     "pergunta": "Troque a oração por \"isso\". Como ficou?",
+     "saidas": [
+      {
+       "quando": "Isso é preciso",
+       "entao": "Sujeito: subjetiva",
+       "exemplo": "É preciso que todos usem cinto.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Ele pediu isso",
+       "entao": "Objeto direto: objetiva direta",
+       "exemplo": "Ele pediu que todos saíssem.",
+       "tom": "quase"
+      },
+      {
+       "quando": "A verdade é isso",
+       "entao": "Predicativo: predicativa",
+       "exemplo": "A verdade é que o ônibus atrasou.",
+       "tom": ""
+      },
+      {
+       "quando": "Ela gosta disso",
+       "entao": "Objeto indireto: objetiva indireta",
+       "exemplo": "Ela gosta de que cheguem cedo.",
+       "tom": ""
+      }
+     ]
+    },
+    "troca": {
+     "de": "que todos usem cinto",
+     "para": "objeto direto de \"é preciso\"",
+     "aviso": "A oração vem depois, e a pergunta \"é preciso o quê?\" leva ao objeto. Ponha \"isso\" na frente: isso é preciso. É sujeito."
+    },
+    "macete": {
+     "frase": "\"Isso é preciso\", \"isso convém\": sujeito. \"Ele pediu isso\": objeto. \"O fato é isso\": predicativo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"É importante que o pedestre olhe para os dois lados\", a oração iniciada por \"que\" exerce a função de",
+     "alternativas": [
+      "objeto direto",
+      "predicativo",
+      "adjunto adverbial",
+      "sujeito"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo é \"é\", e ele não pede objeto.",
+      "O predicativo já está na frase: \"importante\".",
+      "A oração não diz quando, onde nem por quê.",
+      "Isso é importante. \"Isso\" é o sujeito, e ele ocupa o lugar da oração inteira."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O mecânico percebeu que o freio falhava\", a oração iniciada por \"que\" é subordinada substantiva",
+     "alternativas": [
+      "objetiva direta",
+      "subjetiva",
+      "predicativa",
+      "objetiva indireta"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O mecânico percebeu isso. \"Isso\" é o objeto direto de \"percebeu\".",
+      "O sujeito é \"o mecânico\".",
+      "Para ser predicativa, faltaria um verbo de ligação, como em \"O problema é que o freio falhava\".",
+      "Perceber não pede preposição: percebeu isso, e não \"percebeu disso\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"O problema é que a chave sumiu\", a oração iniciada por \"que\" é subordinada",
+     "alternativas": [
+      "substantiva subjetiva.",
+      "substantiva objetiva direta.",
+      "substantiva predicativa.",
+      "adjetiva restritiva."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O sujeito já está na frente do verbo: \"o problema\".",
+      "O verbo \"ser\" liga. Ele não pede objeto direto.",
+      "Nome, verbo \"ser\" e oração com \"que\": ela diz qual é o problema. É o predicativo.",
+      "O \"que\" não retoma nome nenhum e não vira \"o qual\". Vem logo depois do verbo."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em qual alternativa a oração iniciada por \"que\" pode ser trocada por \"isso\"?",
+     "alternativas": [
+      "O carro que comprei é usado.",
+      "O chefe avisou que o turno mudou.",
+      "A moça que ligou é minha prima.",
+      "O prédio que caiu era antigo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "\"Que comprei\" diz qual carro. O \"que\" retoma \"carro\".",
+      "O chefe avisou isso. A oração é o objeto direto.",
+      "\"Que ligou\" diz qual moça. O \"que\" retoma \"moça\".",
+      "\"Que caiu\" diz qual prédio. O \"que\" retoma \"prédio\"."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adjetivas",
+   "titulo": "O \"que\" que volta para o nome",
+   "tente": {
+    "caso": "Numa rua, umas casas têm muro e outras não têm. A prefeitura vai vistoriar apenas as que têm.",
+    "enunciado": "Qual frase conta isso?",
+    "alternativas": [
+     "As casas que têm muro serão vistoriadas.",
+     "As casas serão vistoriadas porque têm muro.",
+     "As casas, que têm muro, serão vistoriadas."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Sem vírgulas, o trecho escolhe uma parte: só as que têm muro.",
+     "Aqui o muro é o motivo, e a frase fala de todas as casas.",
+     "Com vírgulas, a frase diz que todas as casas têm muro."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A oração adjetiva gruda em um nome, e o \"que\" dela pode virar \"o qual\" ou \"a qual\".",
+     "Sem vírgulas é restritiva: separa uma parte do grupo. Com vírgulas é explicativa: acrescenta um dado que vale para o grupo todo ou para um ser único.",
+     "Ela diz qual ou como é o nome. Se a alternativa fala em causa ou consequência, desconfie: esse é o papel das adverbiais."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "As casas que têm muro serão vistoriadas. O que retoma as casas. Sem vírgulas, a oração que têm muro separa uma parte do grupo.",
+     "blocos": [
+      {
+       "texto": "As casas",
+       "papel": "nome que o \"que\" retoma",
+       "tom": "ok"
+      },
+      {
+       "texto": "que têm muro",
+       "papel": "adjetiva restritiva",
+       "tom": "foco"
+      },
+      {
+       "texto": "serão vistoriadas",
+       "papel": "resto da principal"
+      }
+     ],
+     "liga": {
+      "de": 2,
+      "para": 1,
+      "nome": "separa uma parte de"
+     }
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Restritiva: \"Os copos que quebraram foram trocados.\" Só alguns quebraram. Explicativa: \"O meu pai, que é pedreiro, fez o muro.\" O dado é um a mais.",
+      "marcar": [
+       "que quebraram",
+       "que é pedreiro"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "As casas que têm muro",
+     "para": "As casas, que têm muro,",
+     "aviso": "As vírgulas trocam o nome da oração e o sentido da frase. Antes de classificar, procure o par."
+    },
+    "macete": {
+     "frase": "Sem vírgula, só alguns. Com vírgula, o grupo inteiro."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Os candidatos que trouxeram caneta azul entraram primeiro\", a oração \"que trouxeram caneta azul\" é",
+     "alternativas": [
+      "substantiva objetiva direta e completa o verbo \"entraram\".",
+      "adjetiva explicativa e vale para todos os candidatos.",
+      "adverbial causal e dá o motivo de eles entrarem.",
+      "adjetiva restritiva e indica uma parte dos candidatos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Trocar por \"isso\" não funciona, e \"entraram\" não pede objeto direto.",
+      "Para explicar, a oração viria entre vírgulas.",
+      "O \"que\" vira \"os quais\" e retoma um nome. Ele não vale \"porque\".",
+      "O \"que\" retoma \"candidatos\", e a falta de vírgulas separa só os que trouxeram caneta azul."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em qual alternativa há oração adjetiva explicativa?",
+     "alternativas": [
+      "A biblioteca, que fica na praça, abre cedo.",
+      "Acho que a biblioteca abre aos sábados.",
+      "Abra a biblioteca, que já são oito horas.",
+      "Os livros que molharam foram para o lixo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O \"que\" vira \"a qual\", retoma \"biblioteca\", e a oração está entre vírgulas.",
+      "Acho isso. A oração é substantiva, objeto de \"acho\".",
+      "Esse \"que\" vale \"pois\" e justifica a ordem. É coordenada explicativa, e não adjetiva.",
+      "O \"que\" retoma \"livros\", mas sem vírgulas a oração restringe."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a frase \"Meu gato, que tem três patas, sobe no muro\" tem uma oração adjetiva explicativa.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O \"que\" retoma \"gato\", e as vírgulas mostram que é um dado a mais sobre ele.",
+      "Teste o \"que\": meu gato, o qual tem três patas. É adjetiva. Com as vírgulas, é explicativa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adverbiais",
+   "titulo": "Que circunstância a oração conta",
+   "tente": {
+    "caso": "\"Embora o pneu estivesse novo, o carro derrapou.\"",
+    "enunciado": "O que a primeira oração mostra?",
+    "alternativas": [
+     "O motivo de o carro ter derrapado.",
+     "Um fato que não impediu a derrapada.",
+     "Uma condição para o carro derrapar."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Pneu novo não é causa de derrapada. Causa seria \"porque o pneu estava careca\".",
+     "Com pneu novo, o esperado era não derrapar. Aconteceu mesmo assim. É concessão.",
+     "Condição teria \"se\" ou \"caso\". Aqui o fato já aconteceu."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A oração adverbial responde a uma pergunta sobre a principal, e a pergunta dá o nome.",
+     "Por quê? Causal. Para quê? Final. Em que condição? Condicional. Apesar de quê? Concessiva. Quando? Temporal.",
+     "Olhe o sentido, e não só a palavra. \"Como\" na frente costuma dar causa: \"Como choveu, a rua alagou.\" Em outro lugar, pode comparar ou valer \"conforme\"."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Que pergunta a oração responde? Por quê, causal. Para quê, final. Em que condição, condicional. Apesar de quê, concessiva.",
+     "pergunta": "Que pergunta a oração responde?",
+     "saidas": [
+      {
+       "quando": "Por quê?",
+       "entao": "Causal: porque, já que, como",
+       "exemplo": "Como choveu, a rua alagou.",
+       "tom": ""
+      },
+      {
+       "quando": "Para quê?",
+       "entao": "Final: para que, a fim de que",
+       "exemplo": "Acendeu a luz para que todos vissem.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Em que condição?",
+       "entao": "Condicional: se, caso",
+       "exemplo": "Caso chova, leve a capa.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Apesar de quê?",
+       "entao": "Concessiva: embora, ainda que",
+       "exemplo": "Embora chovesse, a rua secou.",
+       "tom": ""
+      }
+     ]
+    },
+    "troca": {
+     "de": "Embora o pneu estivesse novo",
+     "para": "oração adverbial causal",
+     "aviso": "A banca troca concessão por causa. Pergunte se o fato ajudou ou atrapalhou o resultado. Se atrapalhou e não impediu, é concessão."
+    },
+    "macete": {
+     "frase": "\"Porque\" causa, \"para que\" mira, \"se\" condiciona, \"embora\" não impede."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Caso a bateria acabe, use o cabo reserva\", a primeira oração é subordinada adverbial",
+     "alternativas": [
+      "causal",
+      "final",
+      "condicional",
+      "concessiva"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A bateria ainda não acabou. É uma possibilidade, e não a causa de um fato.",
+      "A oração não diz para que usar o cabo.",
+      "\"Caso\" vale \"se\": se a bateria acabar. Uma coisa depende da outra.",
+      "A bateria acabar não é obstáculo ao uso do cabo. É a condição para usá-lo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Como o elevador quebrou, os moradores subiram pela escada\", a primeira oração indica",
+     "alternativas": [
+      "comparação",
+      "finalidade",
+      "condição",
+      "causa"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Nada é comparado. \"Como\" vale \"já que\".",
+      "Quebrar não era o objetivo de ninguém.",
+      "O elevador já quebrou. É fato, e não hipótese.",
+      "Subiram pela escada por quê? Porque o elevador quebrou."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que há oração subordinada adverbial concessiva.",
+     "alternativas": [
+      "Se o mar acalmar, sairemos cedo.",
+      "Ainda que o mar acalme, ficaremos em casa.",
+      "Saímos cedo para que o sol não nos cansasse.",
+      "Já que o mar acalmou, sairemos cedo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "\"Se\" marca condição.",
+      "O mar calmo seria motivo para sair, e não vai mudar a decisão. É concessão.",
+      "\"Para que\" marca finalidade.",
+      "\"Já que\" marca causa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reduzidas",
+   "titulo": "A oração encolhida",
+   "tente": {
+    "caso": "\"O porteiro saiu a fim de comprar pão.\"",
+    "enunciado": "O que \"a fim de comprar pão\" mostra?",
+    "alternativas": [
+     "A condição para ele sair.",
+     "O que ele fez antes de sair.",
+     "O objetivo da saída."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Não há \"se\" nem ideia de condição. Ele saiu.",
+     "A compra vem depois da saída. É o que ele pretende fazer.",
+     "Saiu para quê? Para comprar pão. É a finalidade."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A oração reduzida não traz a conjunção, e o verbo fica no infinitivo, no gerúndio ou no particípio.",
+     "Para dar o nome, estique com um conectivo: \"por estar doente\" vira \"porque estava doente\", causal. Já \"a fim de\" vale \"para\" e responde a \"para quê?\". É finalidade: oração adverbial final.",
+     "Depois junte a forma do verbo. \"Comprar\" está no infinitivo. Nome completo: subordinada adverbial final, reduzida de infinitivo."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "A fim de, que indica finalidade, mais comprar, verbo no infinitivo, formam a oração adverbial final reduzida de infinitivo.",
+     "parcelas": [
+      {
+       "valor": "a fim de",
+       "nome": "o sentido: finalidade, o mesmo que \"para\""
+      },
+      {
+       "valor": "comprar",
+       "nome": "a forma do verbo: infinitivo"
+      }
+     ],
+     "total": {
+      "valor": "final",
+      "nome": "adverbial final, reduzida de infinitivo"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "\"Ao chegar, avise\": quando chegar, temporal. \"Por estar doente, faltou\": porque estava doente, causal. \"Terminada a prova, saímos\": quando a prova terminou, temporal.",
+      "marcar": [
+       "Ao chegar",
+       "Por estar doente",
+       "Terminada a prova"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "a fim de comprar pão",
+     "para": "adverbial causal, reduzida de infinitivo",
+     "aviso": "A banca erra uma das duas metades: o sentido ou a forma do verbo. Confira as duas antes de marcar."
+    },
+    "macete": {
+     "frase": "Olhe o fim do verbo para saber a forma da reduzida.",
+     "letras": [
+      {
+       "letra": "R",
+       "vale": "infinitivo: comprar, vender. Também comprarem"
+      },
+      {
+       "letra": "NDO",
+       "vale": "gerúndio: comprando, vendendo, saindo"
+      },
+      {
+       "letra": "DO",
+       "vale": "particípio: comprado, vendido. Irregular: feito"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O eletricista desligou a chave a fim de evitar um choque\", a oração iniciada por \"a fim de\" é subordinada adverbial",
+     "alternativas": [
+      "causal, reduzida de infinitivo.",
+      "final, reduzida de particípio.",
+      "concessiva, reduzida de infinitivo.",
+      "final, reduzida de infinitivo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A forma do verbo está certa, o sentido não. \"A fim de\" indica objetivo.",
+      "O sentido está certo, a forma não. Particípio seria \"evitado\".",
+      "Concessão seria \"apesar de\". Aqui há objetivo.",
+      "Desligou para quê? Para evitar um choque. E \"evitar\" está no infinitivo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"Por estar com febre, o cobrador faltou ao trabalho\", a primeira oração indica",
+     "alternativas": [
+      "causa",
+      "finalidade",
+      "condição",
+      "concessão"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Estique: porque estava com febre. A febre é a razão da falta.",
+      "Ele não faltou para ter febre.",
+      "A febre é fato, e não hipótese.",
+      "Concessão teria um obstáculo que não impede: \"Apesar de estar com febre, foi trabalhar.\""
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Terminado o jogo, a torcida foi embora\", a primeira oração equivale a",
+     "alternativas": [
+      "para que o jogo terminasse.",
+      "embora o jogo terminasse.",
+      "quando o jogo terminou.",
+      "caso o jogo terminasse."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A torcida não foi embora com o objetivo de acabar o jogo.",
+      "O fim do jogo não é obstáculo para ir embora.",
+      "Primeiro o jogo terminou, depois a torcida saiu. É tempo, em uma reduzida de particípio.",
+      "O jogo terminou de fato. Não é hipótese."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Que oração é esta?",
+  "ramos": [
+   {
+    "titulo": "Coordenadas",
+    "folhas": [
+     "**Aditiva**: e, nem",
+     "**Adversativa**: mas, porém",
+     "**Alternativa**: ou, ora... ora",
+     "**Conclusiva**: logo, portanto",
+     "**Explicativa**: pois, depois de ordem"
+    ]
+   },
+   {
+    "titulo": "Substantivas: cabe \"isso\"",
+    "folhas": [
+     "**Subjetiva**: isso é preciso",
+     "**Objetiva direta**: pediu isso",
+     "**Predicativa**: a verdade é isso"
+    ]
+   },
+   {
+    "titulo": "Adjetivas: cabe \"o qual\"",
+    "folhas": [
+     "**Restritiva**: sem vírgulas, uma parte",
+     "**Explicativa**: com vírgulas, o grupo todo"
+    ]
+   },
+   {
+    "titulo": "Adverbiais",
+    "folhas": [
+     "**Causal**: por quê?",
+     "**Final**: para quê?",
+     "**Condicional**: se, caso",
+     "**Concessiva**: embora, não impede"
+    ]
+   },
+   {
+    "titulo": "Reduzidas",
+    "folhas": [
+     "**Estique** com o conectivo e dê o nome",
+     "Infinitivo em **R**, gerúndio em **NDO**"
+    ]
+   }
+  ]
+ }
+}

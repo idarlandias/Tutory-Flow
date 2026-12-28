@@ -1,0 +1,762 @@
+{
+ "chave": "pt-interpretacao-1",
+ "nome": "Interpretação: o que o texto prova",
+ "promessa": "Separar o que está no texto do que a banca inventou, e largar a alternativa que engana.",
+ "assunto": "Compreensao e interpretacao de textos",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 12,
+ "ordem": 200,
+ "fonte": {
+  "nome": "Textos escritos para esta lição; a prova de cada resposta está no próprio texto",
+  "url": "",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "dito-ou-conclui",
+   "titulo": "O texto é um terreno cercado",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A ciclofaixa da feira",
+     "trecho": "A prefeitura pintou a ciclofaixa em março. Em abril, os feirantes reclamaram que perderam o lugar de descarregar. Em maio, a pintura foi refeita dois metros adiante. Com o lugar de descarregar livre de novo, as reclamações pararam."
+    },
+    "caso": "A questão começa com \"infere-se do texto que\".",
+    "enunciado": "Qual frase você consegue provar com o texto?",
+    "alternativas": [
+     "A feira mudou de rua para abrir espaço para a ciclofaixa.",
+     "A mudança da pintura resolveu a queixa dos feirantes.",
+     "Os feirantes eram contra ter uma ciclofaixa perto da feira."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Quem mudou de lugar foi a pintura, dois metros adiante. O texto não fala em mudar a feira, e o lugar de descarregar ficou livre de novo.",
+     "Ninguém escreveu essa frase, mas o texto amarra os fatos. A pintura mudou, o lugar ficou livre e por isso as reclamações pararam.",
+     "A queixa era o lugar de descarregar. Ela parou com a ciclofaixa ainda ali perto. Ser contra a ciclofaixa é intenção que o texto não conta."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A resposta certa está dentro do texto ou amarrada a algo que está dentro.",
+     "\"Segundo o texto\" pede o que está escrito, dito com outras palavras. \"Infere-se\" pede o que os trechos provam quando você junta um com o outro.",
+     "Um fato que vem depois do outro ainda não é causa. Aqui dá para concluir porque o texto liga os dois: com o lugar livre de novo, as reclamações pararam."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A ciclofaixa da feira",
+     "trecho": "A prefeitura pintou a ciclofaixa em março. Em abril, os feirantes reclamaram que perderam o lugar de descarregar. Em maio, a pintura foi refeita dois metros adiante. Com o lugar de descarregar livre de novo, as reclamações pararam.",
+     "marcas": [
+      {
+       "palavra": "perderam o lugar de descarregar",
+       "tom": "quase"
+      },
+      {
+       "palavra": "refeita dois metros adiante",
+       "tom": "ok"
+      },
+      {
+       "palavra": "Com o lugar de descarregar livre de novo, as reclamações pararam",
+       "tom": "ok"
+      }
+     ],
+     "julga": [
+      {
+       "como": "dito",
+       "marca": 2,
+       "frase": "A pintura mudou de ponto.",
+       "nota": "Trocou as palavras, não a ideia."
+      },
+      {
+       "como": "conclui",
+       "marca": 3,
+       "frase": "A mudança resolveu a queixa.",
+       "nota": "Os trechos 2 e 3, juntos, provam."
+      },
+      {
+       "como": "extrapola",
+       "marca": 1,
+       "frase": "Os feirantes não queriam ciclofaixa.",
+       "nota": "A queixa era só o lugar de descarregar."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Segundo o texto, de acordo com o autor, o texto afirma: procure a frase escrita. Infere-se, depreende-se, conclui-se, é possível deduzir: junte os trechos e veja o que eles provam.",
+      "marcar": [
+       "Segundo o texto",
+       "Infere-se",
+       "conclui-se"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "perderam o lugar de descarregar",
+     "para": "não queriam a ciclofaixa",
+     "aviso": "A banca pega um fato do texto e cola nele uma intenção que ninguém declarou."
+    },
+    "macete": {
+     "frase": "Pôs o dedo no trecho que prova? Marque. Não achou o trecho? Largue."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O radar e o painel",
+      "trecho": "O radar da avenida ficou desligado por duas semanas, e a velocidade média foi de 48 para 49 quilômetros por hora. Na semana em que ele voltou a funcionar, a prefeitura instalou ao lado um painel que mostra ao motorista a velocidade do carro. A média caiu para 41."
+     },
+     "enunciado": "Infere-se do texto que a velocidade média na avenida",
+     "alternativas": [
+      "subiu bastante no período em que o radar ficou desligado.",
+      "passou do limite no período em que o radar ficou desligado.",
+      "caiu por causa do painel, e não por causa do radar.",
+      "variou pouco no período em que o radar ficou desligado."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É o que a gente espera, mas os números dizem outra coisa. A média foi de 48 para 49.",
+      "A média foi de 49, mas o texto não informa qual é o limite da avenida.",
+      "O radar voltou e o painel chegou na mesma semana. O texto não separa o efeito de um do efeito do outro.",
+      "De 48 para 49 é um quilômetro por hora de diferença. Quem junta os dois números chega a esta frase."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O radar e o painel",
+      "trecho": "O radar da avenida ficou desligado por duas semanas, e a velocidade média foi de 48 para 49 quilômetros por hora. Na semana em que ele voltou a funcionar, a prefeitura instalou ao lado um painel que mostra ao motorista a velocidade do carro. A média caiu para 41."
+     },
+     "enunciado": "De acordo com o texto, depois que o radar voltou a funcionar, a velocidade média",
+     "alternativas": [
+      "ficou abaixo da registrada antes do desligamento.",
+      "voltou à que era registrada antes do desligamento.",
+      "ficou acima da registrada antes do desligamento.",
+      "continuou igual à registrada durante o desligamento."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Antes era 48 e passou a 41. A frase diz o mesmo com outras palavras.",
+      "Antes era 48. Com o radar de volta, a média foi para 41.",
+      "Antes era 48, e 41 é menos.",
+      "Durante o desligamento a média era 49. Ela caiu para 41."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Dona Lúcia só atravessa na faixa, mesmo quando a rua está vazia. Diz que o corpo aprende o caminho e, no dia em que a rua estiver cheia, ele vai sozinho."
+     },
+     "enunciado": "Certo ou errado: depreende-se que, para Dona Lúcia, usar a faixa com a rua vazia é um treino para a rua cheia.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O corpo aprende com a repetição e depois vai sozinho. A frase junta as duas partes da fala dela.",
+      "É o que a fala dela prova. O corpo aprende na rua vazia e age sozinho na rua cheia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "extrapola",
+   "titulo": "A alternativa que pula a cerca",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O pedido da escola",
+     "trecho": "Na escola do bairro, metade dos alunos chega a pé. A direção pediu à prefeitura uma faixa elevada em frente ao portão. O pedido foi feito em fevereiro e ainda não teve resposta."
+    },
+    "caso": "Duas das frases abaixo têm prova no texto. A outra parece ter, mas não tem.",
+    "enunciado": "Qual delas o texto NÃO prova?",
+    "alternativas": [
+     "Parte dos alunos da escola não vai a pé para a aula.",
+     "A escola espera resposta da prefeitura desde fevereiro.",
+     "A rua do portão ainda não tem faixa de pedestres."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O texto prova. Se metade chega a pé, a outra parte chega de outro jeito.",
+     "Está escrito, na última frase, com outras palavras.",
+     "O texto conta que a escola pediu uma faixa elevada. Pode já haver uma faixa comum ali. Ele não diz se há."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Extrapolar é pular a cerca: a frase é possível, até provável, mas o texto não sustenta.",
+     "Essa armadilha pega quem conhece o assunto, porque a cabeça completa o texto com o que já viu na rua.",
+     "Desconfie de intenção, de previsão e de fato novo que ninguém contou."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O pedido da escola",
+     "trecho": "Na escola do bairro, metade dos alunos chega a pé. A direção pediu à prefeitura uma faixa elevada em frente ao portão. O pedido foi feito em fevereiro e ainda não teve resposta.",
+     "marcas": [
+      {
+       "palavra": "metade dos alunos chega a pé",
+       "tom": "quase"
+      },
+      {
+       "palavra": "uma faixa elevada em frente ao portão",
+       "tom": "quase"
+      },
+      {
+       "palavra": "ainda não teve resposta",
+       "tom": "ok"
+      }
+     ],
+     "julga": [
+      {
+       "como": "dito",
+       "marca": 3,
+       "frase": "O pedido segue sem resposta.",
+       "nota": ""
+      },
+      {
+       "como": "conclui",
+       "marca": 1,
+       "frase": "Parte dos alunos não vai a pé.",
+       "nota": "Se metade vai a pé, a outra parte não vai."
+      },
+      {
+       "como": "extrapola",
+       "marca": 3,
+       "frase": "A prefeitura não se importa.",
+       "nota": "Silêncio é fato. Descaso é opinião de quem lê."
+      },
+      {
+       "como": "extrapola",
+       "marca": 2,
+       "frase": "A rua não tem faixa nenhuma.",
+       "nota": "Pediram a elevada. A comum pode já existir, e o texto não conta."
+      }
+     ]
+    },
+    "troca": {
+     "de": "ainda não teve resposta",
+     "para": "ainda não teve resposta, por descaso",
+     "aviso": "O fato continua lá, só que com um julgamento pendurado nele."
+    },
+    "macete": {
+     "frase": "Verdade na vida não é prova no texto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O calçadão",
+      "trecho": "Com o calçadão da rua da praia, a lanchonete ganhou espaço e dobrou o número de mesas. A farmácia, porém, perdeu os clientes que chegavam de carro e paravam na porta."
+     },
+     "enunciado": "Com base no texto, é correto afirmar que o calçadão",
+     "alternativas": [
+      "fez a lanchonete atender o dobro de clientes.",
+      "levou a farmácia a procurar outro endereço.",
+      "tirou da farmácia mais do que deu à lanchonete.",
+      "deu à lanchonete espaço para o dobro de mesas."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O que dobrou foi o número de mesas. Quantos clientes sentam nelas, o texto não conta.",
+      "A farmácia perdeu clientes. O que ela fez depois disso não aparece no texto.",
+      "O texto mostra um ganho e uma perda, mas não mede nem compara os dois.",
+      "Está na primeira frase. Com o calçadão, ela ganhou espaço e dobrou o número de mesas."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "Câmera no uniforme",
+      "trecho": "Os agentes passaram a usar câmera no uniforme em janeiro. Em junho, o número de queixas contra eles era a metade do registrado em dezembro."
+     },
+     "enunciado": "Qual afirmação o texto NÃO permite fazer?",
+     "alternativas": [
+      "Em dezembro, os agentes ainda trabalhavam sem a câmera.",
+      "De janeiro a junho, as queixas caíram mês a mês.",
+      "Em dezembro, houve o dobro das queixas de junho.",
+      "Em junho, ainda havia queixas contra os agentes."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O texto permite. Eles passaram a usar a câmera em janeiro.",
+      "O texto só dá o número de dezembro e o de junho. O caminho entre os dois pode ter tido subidas, e ele não conta.",
+      "O texto permite. Se junho teve a metade de dezembro, dezembro teve o dobro de junho.",
+      "O texto permite. Caiu para a metade, e metade não é zero."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O ônibus das seis atrasou três vezes nesta semana. Os passageiros pediram uma reunião com a empresa, que ainda não marcou a data."
+     },
+     "enunciado": "Certo ou errado: o texto permite afirmar que a empresa se recusou a receber os passageiros.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Ainda não marcar é fato. Recusar é uma decisão, e o texto não conta que ela foi tomada.",
+      "O texto só diz que a reunião ainda não foi marcada. A recusa seria um fato novo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reduz",
+   "titulo": "A alternativa que mostra só um canto",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O cruzamento da igreja",
+     "trecho": "O cruzamento da igreja ficou mais seguro por três motivos. O semáforo ganhou tempo para pedestre, a prefeitura podou a árvore que escondia a placa, e um agente passou a ficar ali na saída da escola."
+    },
+    "caso": "A questão pede a frase que resume por que o cruzamento melhorou.",
+    "enunciado": "Qual você marcaria?",
+    "alternativas": [
+     "Três mudanças no semáforo deixaram o cruzamento mais seguro.",
+     "Um agente na saída da escola deixou o cruzamento mais seguro.",
+     "Medidas de três tipos deixaram o cruzamento mais seguro."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "São três motivos, mas só um é do semáforo. Ficaram de fora a poda e o agente.",
+     "O agente é um dos três motivos. Ficaram de fora o semáforo e a poda.",
+     "O texto abre com \"três motivos\": semáforo, poda e agente. Esta frase cobre os três."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Reduzir é mostrar só um canto do terreno. A frase vem do texto, mas a pergunta quer o todo.",
+     "É a errada mais difícil de largar, porque você acha a frase no texto e se anima.",
+     "Antes de marcar, pergunte se ficou texto importante de fora. Se ficou, procure a que junta tudo."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "O cruzamento da igreja",
+     "trecho": "O cruzamento da igreja ficou mais seguro por três motivos. O semáforo ganhou tempo para pedestre, a prefeitura podou a árvore que escondia a placa, e um agente passou a ficar ali na saída da escola.",
+     "marcas": [
+      {
+       "palavra": "por três motivos",
+       "tom": "ok"
+      },
+      {
+       "palavra": "O semáforo ganhou tempo para pedestre",
+       "tom": "quase"
+      },
+      {
+       "palavra": "podou a árvore",
+       "tom": "quase"
+      },
+      {
+       "palavra": "um agente passou a ficar ali",
+       "tom": "quase"
+      }
+     ],
+     "julga": [
+      {
+       "como": "conclui",
+       "marca": 1,
+       "frase": "Um conjunto de mudanças deu segurança.",
+       "nota": "Cobre os trechos 2, 3 e 4."
+      },
+      {
+       "como": "reduz",
+       "marca": 4,
+       "frase": "O agente resolveu o problema.",
+       "nota": "Somem o semáforo e a poda."
+      }
+     ]
+    },
+    "troca": {
+     "de": "ficou mais seguro por três motivos",
+     "para": "ficou mais seguro por causa do agente",
+     "aviso": "Nada do que ela diz do agente é mentira. O erro é apresentar uma parte como se fosse o todo."
+    },
+    "macete": {
+     "frase": "Pediu resumo? Meia verdade é alternativa errada."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "A oficina",
+      "trecho": "Para abrir a oficina, Joana fez um curso à noite, juntou dinheiro por oito meses e ganhou do tio as primeiras ferramentas. Na inauguração, ela disse que a oficina era da família inteira."
+     },
+     "enunciado": "Qual alternativa resume melhor o texto?",
+     "alternativas": [
+      "Joana abriu a oficina com esforço próprio e a ajuda de um parente.",
+      "Joana abriu a oficina com dinheiro emprestado e o apoio do tio.",
+      "Joana abriu a oficina com o que aprendeu e o que economizou.",
+      "Joana abriu a oficina em sociedade com o tio, dono das ferramentas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Junta o esforço dela, que foi o curso e o dinheiro guardado, e a ajuda do tio, que deu as ferramentas.",
+      "O dinheiro, ela mesma juntou por oito meses. O texto não fala em empréstimo.",
+      "É verdade, mas mostra só um canto. A ajuda do tio ficou de fora.",
+      "O tio deu as ferramentas. Dizer que a oficina é da família inteira não faz dele sócio."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "O aplicativo",
+      "trecho": "O aplicativo da prefeitura serve para avisar de buraco na rua, pedir poda de árvore e denunciar carro parado em vaga de idoso. Nos primeiros dias, quase todos os pedidos foram sobre buracos."
+     },
+     "enunciado": "Qual alternativa resume para que serve o aplicativo?",
+     "alternativas": [
+      "Para o morador enviar dúvidas e sugestões à prefeitura.",
+      "Para o morador pedir conserto de buraco e poda de árvore.",
+      "Para o morador denunciar quem para em vaga de idoso.",
+      "Para o morador levar pedidos e denúncias à prefeitura."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Parece um resumo, mas o texto não fala em dúvida nem em sugestão. Ele fala em pedidos e em denúncia.",
+      "São dois dos três usos. Faltou a denúncia do carro parado em vaga de idoso.",
+      "É só um dos três usos. Os buracos e a poda ficaram de fora.",
+      "Cobre os três usos da primeira frase. Buraco e poda são pedidos, e o carro na vaga é denúncia."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "troca-a-peca",
+   "titulo": "As palavras são do texto, a peça foi trocada",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A ponte",
+     "trecho": "O movimento na ponte caiu porque o pedágio da rodovia foi suspenso. Com a rodovia de graça, os caminhões deixaram de cortar caminho pela cidade."
+    },
+    "caso": "As três alternativas aproveitam palavras do texto.",
+    "enunciado": "Por que o movimento na ponte caiu?",
+    "alternativas": [
+     "Porque a cidade proibiu os caminhões de cortar caminho.",
+     "Porque a ponte passou a cobrar pedágio dos caminhões.",
+     "Porque a rodovia deixou de cobrar pedágio dos caminhões."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Os caminhões deixaram de cortar caminho porque a rodovia ficou de graça. O texto não fala em proibição.",
+     "Trocou o lugar e o fato. O pedágio era da rodovia e foi suspenso.",
+     "O pedágio da rodovia foi suspenso. De graça, ela compensa, e os caminhões param de cortar pela cidade."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A banca monta a frase com palavras do texto e mexe em uma ou duas peças.",
+     "Como as palavras são conhecidas, o olho passa direto. Confira peça por peça: quem, o quê, onde e por quê.",
+     "Uma troca comum é a da causa. Ache o \"porque\", o \"por isso\" e o \"com isso\" e veja de que lado está cada fato."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A ponte",
+     "trecho": "O movimento na ponte caiu porque o pedágio da rodovia foi suspenso. Com a rodovia de graça, os caminhões deixaram de cortar caminho pela cidade.",
+     "marcas": [
+      {
+       "palavra": "porque o pedágio da rodovia foi suspenso",
+       "tom": "ok"
+      },
+      {
+       "palavra": "deixaram de cortar caminho pela cidade",
+       "tom": "ok"
+      }
+     ],
+     "julga": [
+      {
+       "como": "conclui",
+       "marca": 2,
+       "frase": "Os caminhões passaram a ir pela rodovia.",
+       "nota": ""
+      },
+      {
+       "como": "contradiz",
+       "marca": 1,
+       "frase": "O pedágio subiu e esvaziou a ponte.",
+       "nota": "Suspenso é o contrário de mais caro."
+      },
+      {
+       "como": "troca",
+       "marca": 1,
+       "frase": "O pedágio da ponte foi suspenso.",
+       "nota": "Trocou o lugar. O pedágio era da rodovia."
+      }
+     ]
+    },
+    "troca": {
+     "de": "o pedágio da rodovia foi suspenso",
+     "para": "o pedágio da ponte foi suspenso",
+     "aviso": "Mudou uma palavra em seis. Quem lê correndo marca."
+    },
+    "macete": {
+     "frase": "Quem, o quê, onde, por quê: quatro dedos antes de marcar."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "Dia de chuva",
+      "trecho": "Como a chuva alagou o túnel, o desvio passou pela rua da escola. Por isso, a direção adiantou a saída dos alunos em vinte minutos."
+     },
+     "enunciado": "A saída dos alunos foi adiantada porque",
+     "alternativas": [
+      "os alunos demorariam mais na volta para casa.",
+      "a rua da escola tinha ficado alagada pela chuva.",
+      "o ônibus dos alunos costumava passar pelo túnel.",
+      "o trânsito desviado passou pela rua da escola."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Pode até ser, mas o texto não fala do tempo de volta dos alunos.",
+      "Trocou o lugar. Alagou o túnel, e a rua da escola recebeu o desvio.",
+      "O túnel está no texto, mas nada é dito sobre o ônibus dos alunos.",
+      "O \"por isso\" aponta para a frase anterior, que fala do desvio."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "Capacete",
+      "trecho": "Em 2024, de cada dez motociclistas feridos na cidade, sete estavam sem capacete. Em 2025, foram quatro em cada dez."
+     },
+     "enunciado": "Conclui-se do texto que, em 2025,",
+     "alternativas": [
+      "quatro em cada dez feridos estavam de capacete.",
+      "seis em cada dez feridos estavam de capacete.",
+      "quatro em cada dez motociclistas andavam sem capacete.",
+      "houve menos motociclistas feridos do que em 2024."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Inverteu a peça. Quatro em cada dez é a parte que estava sem capacete.",
+      "Quatro em cada dez estavam sem. Os outros seis, então, estavam de capacete.",
+      "Trocou quem. O dado é sobre os motociclistas feridos, e não sobre todos os que andam na cidade.",
+      "O texto dá a parte sem capacete em cada dez feridos. O total de feridos de cada ano não aparece."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "O fiscal explicou que a multa não foi pela velocidade, e sim pelo celular na mão."
+     },
+     "enunciado": "Certo ou errado: segundo o fiscal, o que gerou a multa foi a velocidade, e não o celular na mão.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "As duas peças trocaram de lugar. O fiscal disse que foi o celular, e não a velocidade.",
+      "O \"não foi\" tira a velocidade, e o \"e sim\" deixa só o celular. A frase inverteu os dois."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "palavra-absoluta",
+   "titulo": "Sempre, nunca, todos, só",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A avenida",
+     "trecho": "A nova sinalização reduziu as batidas na avenida. Na maior parte dos dias, o trânsito flui bem. Em dia de jogo, porém, a fila volta."
+    },
+    "caso": "As três frases falam da mesma avenida. Só uma respeita o tamanho do que o texto disse.",
+    "enunciado": "Qual combina com o texto?",
+    "alternativas": [
+     "O trânsito da avenida ainda trava na maioria dos dias.",
+     "As batidas deixaram de acontecer na avenida.",
+     "O trânsito da avenida anda bem na maioria dos dias."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Não tem palavra absoluta e mesmo assim está errada. Na maior parte dos dias, o trânsito flui bem.",
+     "Reduzir não é acabar. O texto não diz que as batidas sumiram.",
+     "\"Na maioria dos dias\" tem o mesmo tamanho de \"na maior parte dos dias\"."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Palavra absoluta não deixa exceção. Ela só serve se o texto também não deixar.",
+     "Nas provas de 2026 destas duas bancas que lemos, a frase absoluta apareceu várias vezes como errada. Mas nem toda é.",
+     "Por isso a palavra é um alarme, e não a resposta: ela manda você voltar ao texto e medir."
+    ],
+    "desenho": {
+     "tipo": "texto",
+     "titulo": "A avenida",
+     "trecho": "A nova sinalização reduziu as batidas na avenida. Na maior parte dos dias, o trânsito flui bem. Em dia de jogo, porém, a fila volta.",
+     "marcas": [
+      {
+       "palavra": "reduziu",
+       "tom": "quase"
+      },
+      {
+       "palavra": "Na maior parte dos dias",
+       "tom": "ok"
+      },
+      {
+       "palavra": "porém, a fila volta",
+       "tom": "ok"
+      }
+     ],
+     "julga": [
+      {
+       "como": "dito",
+       "marca": 2,
+       "frase": "Em geral, o trânsito flui bem.",
+       "nota": "Em geral tem o tamanho de maior parte."
+      },
+      {
+       "como": "extrapola",
+       "marca": 1,
+       "frase": "As batidas acabaram.",
+       "nota": "Reduzir não é acabar."
+      },
+      {
+       "como": "contradiz",
+       "marca": 3,
+       "frase": "O trânsito sempre flui bem.",
+       "nota": "Em dia de jogo, não."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Fecham a porta: sempre, nunca, todos, nenhum, só, apenas, acabar, impedir, eliminar. Deixam uma fresta: em geral, costuma, pode, quase, a maioria, tende a, contribui para.",
+      "marcar": [
+       "sempre, nunca, todos, nenhum, só",
+       "em geral, costuma, pode, quase"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "reduziu as batidas",
+     "para": "eliminou as batidas",
+     "aviso": "O sentido vai na mesma direção, só que longe demais."
+    },
+    "macete": {
+     "frase": "Falou sempre, nunca ou só? Confira se o texto também falou."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "Reciclagem",
+      "trecho": "O curso de reciclagem ajuda a diminuir a repetição das infrações, mas parte dos motoristas volta a cometer a mesma falta."
+     },
+     "enunciado": "Segundo o texto, o curso de reciclagem",
+     "alternativas": [
+      "contribui para que as mesmas faltas se repitam menos.",
+      "impede que os motoristas repitam a mesma falta.",
+      "costuma falhar com a maior parte dos motoristas.",
+      "tende a diminuir também as faltas de quem não o fez."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Contribuir tem o tamanho de \"ajuda a diminuir\".",
+      "Parte dos motoristas volta a cometer. Impedir fecha uma porta que o texto deixou aberta.",
+      "Não tem palavra absoluta e mesmo assim está errada. O texto diz parte dos motoristas, e parte não quer dizer a maior parte.",
+      "O texto fala da repetição entre os que cometeram a falta. Quem não fez o curso não aparece."
+     ]
+    },
+    {
+     "id": "q2",
+     "desenho": {
+      "tipo": "texto",
+      "titulo": "Aviso do curso noturno",
+      "trecho": "A aula começa às sete, e a porta fica aberta a noite toda. Nenhum aluno perde a presença por chegar atrasado, seja qual for o motivo. Perde a presença quem vai embora antes do fim da aula."
+     },
+     "enunciado": "De acordo com o aviso, o aluno que chega atrasado",
+     "alternativas": [
+      "perde a presença, se não explicar o motivo.",
+      "costuma perder a presença, se o atraso for grande.",
+      "fica com parte da presença daquela noite.",
+      "nunca perde a presença por causa do atraso."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O aviso não pede explicação. Vale \"seja qual for o motivo\".",
+      "\"Costuma\" parece prudente, mas o texto não abre exceção para atraso grande.",
+      "O texto não fala em presença pela metade. Pelo atraso, nenhum aluno perde a presença.",
+      "Aqui a palavra forte está certa, porque o texto também é absoluto. Nenhum aluno, seja qual for o motivo."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "texto",
+      "trecho": "Na blitz da ponte, os agentes pararam trinta carros. Nenhum dos motoristas estava com o licenciamento atrasado."
+     },
+     "enunciado": "Certo ou errado: segundo o texto, todos os motoristas parados na blitz estavam com o licenciamento em dia.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "A palavra \"todos\" acende o alarme, mas o texto a sustenta. Se nenhum estava atrasado, todos estavam em dia.",
+      "O alarme do \"todos\" manda conferir, e o texto confirma. Nenhum atrasado quer dizer todos em dia."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O texto é a cerca",
+  "ramos": [
+   {
+    "titulo": "Certa",
+    "folhas": [
+     "**Dita**: está escrito com outras palavras",
+     "**Concluída**: os trechos provam juntos"
+    ]
+   },
+   {
+    "titulo": "Errada",
+    "folhas": [
+     "**Extrapola**: pulou a cerca",
+     "**Reduz**: mostrou só um canto",
+     "**Contradiz**: diz o contrário",
+     "**Trocou a peça**: quem, onde ou por quê"
+    ]
+   },
+   {
+    "titulo": "Alarme",
+    "folhas": [
+     "**Sempre, nunca, todos, só**",
+     "**Porém** e **mas** mudam o rumo"
+    ]
+   },
+   {
+    "titulo": "Antes de marcar",
+    "folhas": [
+     "Ponha o **dedo** na frase que prova",
+     "Veja se ficou texto de **fora**"
+    ]
+   }
+  ]
+ }
+}

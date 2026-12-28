@@ -91,6 +91,66 @@ label.alt:has(input:focus-visible) { outline: 3px solid var(--tinta); outline-of
 .numerao { display: flex; align-items: center; gap: 16px; padding: 14px 18px; border-radius: 22px; background: var(--caixa2); font-weight: 700; line-height: 1.3; }
 .numerao b { flex: none; font-size: 44px; line-height: 1; padding-top: 5px; }
 
+/* ----------------------------------------- desenhos de Portugues */
+.d-texto, .d-frase, .d-soma, .d-decisao { overflow: visible; border-radius: 0; }
+.campo .d-frase, .campo .d-soma, .campo .d-decisao { padding: 14px 16px; border-radius: 22px; background: var(--fundo); color: var(--tinta); }
+.papel { position: relative; padding: 18px 18px 16px; border-radius: 6px 22px 22px 22px; border-left: 8px solid var(--amarelo); background: var(--fundo); color: var(--tinta); box-shadow: 0 0 0 2px var(--linha); }
+.papel b { display: block; margin-bottom: 6px; font-size: 18px; line-height: 1.25; }
+.papel p { font-size: 18px; line-height: 1.62; }
+.papel mark { padding: 3px 5px 1px; border-radius: 7px; background: var(--amarelo); color: #12303a; font-weight: 700; text-decoration: none; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.papel mark.ok { background: var(--certo-leve); color: var(--tinta); box-shadow: inset 0 -3px 0 var(--certo); }
+.papel mark.quase { background: var(--aviso-leve); color: var(--tinta); box-shadow: inset 0 -3px 0 var(--aviso); }
+.papel mark.nao { background: var(--errado-leve); color: var(--tinta); box-shadow: inset 0 -3px 0 var(--errado); }
+.papel mark i { display: inline-block; min-width: 22px; margin-right: 5px; padding: 2px 5px 0; border-radius: 11px; background: var(--tinta); color: var(--fundo); font-size: 14px; font-style: normal; font-weight: 900; line-height: 20px; text-align: center; }
+.junto { white-space: nowrap; }
+.julga { display: grid; gap: 10px; margin-top: 14px; }
+.julga li { display: flex; align-items: flex-start; gap: 12px; padding: 12px 14px; border-radius: 18px; background: var(--certo-leve); color: var(--tinta); line-height: 1.32; }
+.julga li.nao { background: var(--errado-leve); }
+.julga svg { width: 76px; height: 56px; padding: 0; flex: none; border-radius: 10px; background: #fff; }
+.julga li > span { min-width: 0; }
+.julga em { display: block; color: var(--certo); font-size: 15px; font-style: normal; font-weight: 900; }
+.julga .nao em { color: var(--errado); }
+.julga b { display: block; margin-top: 2px; font-size: 17px; font-weight: 800; }
+.blocos { display: flex; flex-wrap: wrap; gap: 8px; }
+.blocos li { max-width: 100%; padding: 11px 13px 9px; border-radius: 16px; background: var(--caixa2); color: var(--tinta); line-height: 1.2; text-align: center; }
+.blocos b { display: block; font-size: 20px; overflow-wrap: anywhere; }
+.blocos small { font-size: 15px; }
+.blocos .ok { background: var(--certo-leve); box-shadow: inset 0 -4px 0 var(--certo); }
+.blocos .quase { background: var(--aviso-leve); box-shadow: inset 0 -4px 0 var(--aviso); }
+.blocos .nao { background: var(--errado-leve); box-shadow: inset 0 -4px 0 var(--errado); }
+.blocos .foco { background: var(--amarelo); color: #12303a; }
+.blocos .sinal b { font-size: 26px; font-weight: 900; }
+.liga { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 12px; line-height: 1.25; }
+.liga b { padding: 7px 12px 5px; border-radius: 12px; background: #12303a; color: #fff; box-shadow: 0 0 0 2px var(--linha); }
+.liga span { position: relative; padding: 5px 26px 3px 8px; font-weight: 800; border-bottom: 4px solid var(--amarelo); }
+.liga span::after { content: ""; position: absolute; right: 0; bottom: -11px; border: 9px solid transparent; border-left: 14px solid var(--amarelo); border-right: 0; }
+.conta-soma { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px; }
+.conta-soma b { flex: 0 1 auto; min-width: 60px; padding: 16px 12px 10px; border-radius: 20px; background: var(--caixa2); color: var(--tinta); font-size: 28px; line-height: 1.1; text-align: center; white-space: nowrap; }
+.conta-soma.longa b { padding: 13px 11px 8px; border-radius: 16px; font-size: 21px; }
+.conta-soma b.ok { background: var(--certo-leve); box-shadow: inset 0 -5px 0 var(--certo); }
+.conta-soma b.nao { background: var(--errado-leve); box-shadow: inset 0 -5px 0 var(--errado); }
+.conta-soma b.quase { background: var(--aviso-leve); box-shadow: inset 0 -5px 0 var(--aviso); }
+.conta-soma i { color: var(--tinta2); font-size: 26px; font-style: normal; font-weight: 900; }
+.parcelas { display: grid; gap: 8px; margin-top: 14px; }
+.parcelas li { font-size: 17px; line-height: 1.35; }
+.parcelas b { margin-right: 4px; padding: 3px 9px 1px; border-radius: 8px; background: var(--caixa2); color: var(--tinta); }
+.pergunta-d { padding: 14px 18px 11px; border-radius: 20px; background: var(--amarelo); color: #12303a; font-size: 19px; font-weight: 900; line-height: 1.25; }
+.saidas { margin-left: 18px; padding-top: 4px; border-left: 5px solid var(--linha); }
+.saidas li { position: relative; padding: 12px 0 0 24px; color: var(--tinta); line-height: 1.32; }
+.saidas li::before { content: ""; position: absolute; left: 0; top: 30px; width: 18px; border-top: 5px solid var(--linha); }
+.saidas em { display: inline-block; padding: 7px 14px 4px; border-radius: 14px; background: var(--caixa2); color: var(--tinta); font-style: normal; font-weight: 900; }
+.saidas .ok em { background: var(--certo-leve); box-shadow: inset 0 -3px 0 var(--certo); }
+.saidas .nao em { background: var(--errado-leve); box-shadow: inset 0 -3px 0 var(--errado); }
+.saidas .quase em { background: var(--aviso-leve); box-shadow: inset 0 -3px 0 var(--aviso); }
+.saidas span { display: block; padding: 6px 0 2px; }
+.saidas b { font-size: 18px; }
+.ir-para { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.ir-para a { display: flex; align-items: center; min-height: 48px; padding: 3px 16px 0; border: 2px solid var(--linha); border-radius: 16px; color: var(--tinta); font-weight: 800; text-decoration: none; }
+[data-tema-quiz="portugues"] .placa-vel { border: 0; border-radius: 20px; background: var(--amarelo); }
+.materia-licoes { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-top: 28px; font-size: 22px; }
+.materia-licoes { scroll-margin-top: 16px; }
+.materia-licoes small { flex: none; white-space: nowrap; color: var(--tinta2); font-size: 15px; font-weight: 800; }
+
 /* ---------------------------------------------------------------- mapa */
 :root { --ramo: #7dd3fc; }
 html[data-tema="claro"] { --ramo: #075985; }

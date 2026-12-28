@@ -1,0 +1,968 @@
+{
+ "chave": "pt-classes",
+ "nome": "Classes de palavras: o teste de cada uma",
+ "promessa": "Dizer a classe de uma palavra pela troca que ela aceita na frase, sem decorar lista.",
+ "assunto": "Classes de palavras e flexao verbal e nominal",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 202,
+ "fonte": {
+  "nome": "Ciberdúvidas da Língua Portuguesa e Manual de Comunicação do Senado, com exemplos escritos para esta lição",
+  "url": "https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/oracoes-adjetivas-restritivas-vs-oracoes-substantivas-completivas-nominais/38276",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "que-relativo",
+   "titulo": "O \"que\" que olha para trás",
+   "tente": {
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O agente disse que a rua que alagou foi fechada. A palavra que aparece duas vezes.",
+     "blocos": [
+      {
+       "texto": "O agente disse"
+      },
+      {
+       "texto": "que",
+       "papel": "primeiro",
+       "tom": "foco"
+      },
+      {
+       "texto": "a rua"
+      },
+      {
+       "texto": "que",
+       "papel": "segundo",
+       "tom": "foco"
+      },
+      {
+       "texto": "alagou"
+      },
+      {
+       "texto": "foi fechada."
+      }
+     ]
+    },
+    "caso": "Na frase \"O agente disse que a rua que alagou foi fechada\", a palavra \"que\" aparece duas vezes.",
+    "enunciado": "Qual dos dois \"que\" está no lugar de \"a rua\"?",
+    "alternativas": [
+     "O primeiro, logo depois de \"disse\".",
+     "O segundo, logo antes de \"alagou\".",
+     "Os dois, porque a palavra é a mesma."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Esse abre o que o agente disse. Ele não repete nome nenhum.",
+     "Quem alagou? A rua. O \"que\" repete esse nome para não dizer \"a rua a rua alagou\".",
+     "A palavra é a mesma, mas o trabalho é diferente em cada lugar."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O \"que\" relativo olha para trás e repete um nome. O \"que\" integrante abre a frase que completa a outra.",
+     "Primeiro teste: troque por \"o qual\" ou \"a qual\". Se o sentido fechar, é pronome relativo. A frase pode soar dura, e isso não importa.",
+     "Segundo teste: troque tudo, do \"que\" em diante, por \"isso\". Se a frase continuar de pé, é conjunção integrante: o agente disse isso."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O agente disse que a rua que alagou foi fechada. O primeiro que é integrante, porque tudo dali em diante vira isso. O segundo é relativo e repete a rua.",
+     "blocos": [
+      {
+       "texto": "O agente disse"
+      },
+      {
+       "texto": "que",
+       "papel": "integrante: cabe \"isso\"",
+       "tom": "quase"
+      },
+      {
+       "texto": "a rua",
+       "papel": "o nome repetido",
+       "tom": "ok"
+      },
+      {
+       "texto": "que",
+       "papel": "relativo: cabe \"a qual\"",
+       "tom": "foco"
+      },
+      {
+       "texto": "alagou"
+      },
+      {
+       "texto": "foi fechada."
+      }
+     ],
+     "liga": {
+      "de": 4,
+      "para": 3,
+      "nome": "olha para trás e repete"
+     }
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Que relativo: vale pelo nome que veio antes. Que integrante: costuma vir depois de dizer, saber, querer e achar, e não vale por nome nenhum. Onde também é pronome relativo quando repete um lugar: a rua onde moro é a rua na qual moro.",
+      "marcar": [
+       "Que relativo",
+       "Que integrante",
+       "Onde também é pronome relativo"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Ter um nome antes não basta. Em \"tenho certeza de que ele vem\", não cabe \"a qual\": esse que é integrante.",
+      "marcar": [
+       "não basta"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Que relativo",
+     "para": "Conjunção integrante",
+     "aviso": "A banca inverte os dois nomes e deixa o resto certo. Faça a troca por \"o qual\" antes de olhar as alternativas."
+    },
+    "macete": {
+     "frase": "Cabe \"o qual\"? Relativo. Cabe \"isso\"? Integrante."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "No trecho \"O ciclista que usa colete é visto de longe\", a palavra \"que\" é",
+     "alternativas": [
+      "conjunção integrante, porque completa o verbo \"usa\".",
+      "conjunção causal, porque dá o motivo de ele ser visto.",
+      "pronome interrogativo, porque pergunta quem usa colete.",
+      "pronome relativo, porque retoma o nome \"ciclista\"."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O que completa \"usa\" é \"colete\". O \"que\" vale por \"ciclista\".",
+      "Não cabe \"porque\" no lugar dele. Cabe \"o qual\".",
+      "Não há pergunta na frase. O \"que\" repete um nome já dito.",
+      "O ciclista usa colete. O \"que\" está no lugar do ciclista, e cabe \"o qual\"."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que o \"que\" é conjunção integrante.",
+     "alternativas": [
+      "A placa que caiu ficou na calçada.",
+      "O ônibus que saiu às seis já voltou.",
+      "O fiscal percebeu que a placa caiu.",
+      "A multa que chegou tem a data errada."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A placa caiu. O \"que\" vale por \"placa\", então é relativo.",
+      "O ônibus saiu às seis. O \"que\" vale por \"ônibus\", então é relativo.",
+      "O fiscal percebeu isso. A parte que o \"que\" abre completa o verbo \"percebeu\".",
+      "A multa chegou. O \"que\" vale por \"multa\", então é relativo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que há pronome relativo.",
+     "alternativas": [
+      "Conheço a rua onde fica a escola.",
+      "Ninguém sabe se a ponte abriu.",
+      "Espero que a obra termine logo.",
+      "Eu acho que a aula começa cedo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "A escola fica na rua. \"Onde\" repete \"rua\" e troca por \"na qual\".",
+      "Ninguém sabe isso. O \"se\" é conjunção integrante.",
+      "Espero isso. O \"que\" é conjunção integrante.",
+      "Eu acho isso. O \"que\" é conjunção integrante."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Em \"O morador que ligou avisou que a árvore caiu\", as duas palavras \"que\" são, nesta ordem,",
+     "alternativas": [
+      "conjunção integrante e pronome relativo.",
+      "pronome relativo e conjunção integrante.",
+      "pronome relativo nos dois casos.",
+      "conjunção integrante nos dois casos."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Está invertido. O primeiro \"que\" repete \"morador\".",
+      "O morador ligou: relativo. Ele avisou isso: integrante.",
+      "O segundo não repete nome. Ele abre o que foi avisado.",
+      "O primeiro repete \"morador\" e aceita \"o qual\"."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "se",
+   "titulo": "O \"se\" muda de profissão",
+   "tente": {
+    "caso": "Leia: \"Não sei se o ônibus passou.\"",
+    "enunciado": "O \"se\" dessa frase põe uma condição?",
+    "alternativas": [
+     "Sim. O \"se\" indica condição em qualquer frase.",
+     "Sim. Cabe \"caso\" no lugar dele sem mudar o sentido.",
+     "Não. Ele abre uma dúvida, e cabe \"isso\" no lugar dela."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O \"se\" tem mais de um emprego. Aqui ninguém depende de nada para acontecer.",
+     "Teste: \"não sei caso o ônibus tenha passado\". A frase quebra.",
+     "Não sei isso. O que vem depois do \"se\" completa o verbo \"sei\"."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O \"se\" pode abrir uma condição, abrir uma dúvida ou ser pronome.",
+     "Condição: cabe \"caso\", com um ajuste no verbo. Dúvida: tudo do \"se\" em diante vira \"isso\", e ele é conjunção integrante, irmão do \"que\".",
+     "Pronome: ele acompanha a pessoa. Eu me queixo, você se queixa, nós nos queixamos. Conjunção não muda assim."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Que troca a frase aceita? Cabe caso, é condicional. Cabe isso, é integrante. Cabe a si mesmo, é pronome reflexivo. Se o verbo não existe sem ele, é parte do verbo.",
+     "pergunta": "Que troca a frase com \"se\" aceita?",
+     "saidas": [
+      {
+       "quando": "Cabe \"caso\"",
+       "entao": "Conjunção condicional",
+       "exemplo": "Se chover, ligue o farol. Caso chova, ligue o farol.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Cabe \"isso\"",
+       "entao": "Conjunção integrante",
+       "exemplo": "Não sei se ele vem. Não sei isso.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Cabe \"a si mesmo\"",
+       "entao": "Pronome reflexivo",
+       "exemplo": "O menino se cortou. Cortou a si mesmo."
+      },
+      {
+       "quando": "O verbo não vive sem ele",
+       "entao": "Parte do verbo",
+       "exemplo": "A moradora se queixou do barulho. Ninguém queixa outra pessoa."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Verbos que andam com o pronome: queixar-se, arrepender-se, atrever-se. O \"se\" de \"vendem-se casas\" é outro caso e fica para o estudo das vozes do verbo.",
+      "marcar": [
+       "queixar-se",
+       "arrepender-se",
+       "atrever-se"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Não sei se o ônibus passou",
+     "para": "\"Se\" de condição, como em \"se chover\"",
+     "aviso": "Todo mundo lembra da condição, e a banca conta com isso. Depois de saber, ver e perguntar, desconfie: costuma ser a dúvida."
+    },
+    "macete": {
+     "frase": "Caso, isso, a si mesmo: teste as três trocas, nessa ordem."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"Se a pista estiver molhada, aumente a distância\", a palavra \"se\" é",
+     "alternativas": [
+      "conjunção condicional, com sentido de \"caso\".",
+      "conjunção integrante, que completa \"aumente\".",
+      "conjunção causal, com sentido de \"já que\".",
+      "pronome reflexivo, que se refere a \"pista\"."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Caso a pista esteja molhada, aumente a distância. O sentido é o mesmo.",
+      "O que completa \"aumente\" é \"a distância\". O \"se\" abre a condição.",
+      "\"Estiver\" fala de algo que pode ou não acontecer. Causa seria fato certo.",
+      "A pista não faz nada a si mesma. O \"se\" liga duas orações."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"O agente perguntou se havia feridos\", a palavra \"se\" é",
+     "alternativas": [
+      "conjunção condicional, porque há uma hipótese.",
+      "pronome reflexivo, porque retoma \"agente\".",
+      "parte do verbo, como em \"queixar-se\".",
+      "conjunção integrante, porque abre a pergunta feita."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Com \"caso\", a frase quebra. O que há é uma pergunta contada por outra pessoa.",
+      "O agente não perguntou a si mesmo. O \"se\" abre a oração \"havia feridos\".",
+      "O verbo \"perguntar\" vive bem sem o \"se\": o agente perguntou a hora.",
+      "O agente perguntou isso. A oração inteira completa \"perguntou\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que o \"se\" é pronome.",
+     "alternativas": [
+      "Ela viu se a porta fechou.",
+      "O pedestre se machucou na calçada.",
+      "Se o sinal fechar, espere aqui.",
+      "Pergunte se há vaga na escola."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Ela viu isso. É conjunção integrante.",
+      "Machucou a si mesmo. Com outra pessoa, ele muda: eu me machuquei.",
+      "Caso o sinal feche, espere. É conjunção condicional.",
+      "Pergunte isso. É conjunção integrante."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: em \"A vizinha se arrependeu da compra\", o \"se\" indica condição.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Condição aceita \"caso\", e aqui não cabe. O \"se\" acompanha o verbo \"arrepender-se\".",
+      "O \"se\" faz parte do verbo: eu me arrependi, ela se arrependeu."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "adjetivo-adverbio",
+   "titulo": "Quem muda com o nome e quem fica parado",
+   "tente": {
+    "caso": "Compare: \"As caixas de som estão altas\" e \"As vizinhas falam alto\".",
+    "enunciado": "Por que a segunda frase não diz \"falam altas\"?",
+    "alternativas": [
+     "Porque \"alto\" fala do verbo \"falam\", e não das vizinhas.",
+     "Porque \"alto\" fala das vizinhas, que são baixas.",
+     "Porque \"alto\" é uma palavra que não tem feminino."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Alto é o jeito de falar. Palavra ligada ao verbo é advérbio e não varia.",
+     "A frase não conta a altura de ninguém. Conta o volume da fala.",
+     "Tem, sim: caixas altas. Aqui ele não muda porque trabalha para o verbo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Adjetivo fala do nome e muda com ele. Advérbio fala do verbo, do adjetivo ou de outro advérbio e fica parado.",
+     "O teste: ponha o nome no feminino plural. A palavra mudou junto? Está ligada ao nome. Ficou igual? Em geral, é advérbio.",
+     "Com \"mais\" e \"menos\" o teste não serve, porque eles não mudam. Olhe o vizinho: em \"mais carros\", acompanha um nome; em \"mais rápido\", é advérbio."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "De um lado, palavras que mudam com o nome: peças caras, bastantes motos, meia hora. Do outro, advérbios, que ficam parados: custam caro, bastante cheias, meio aberta.",
+     "lados": [
+      {
+       "titulo": "Fala do nome e muda",
+       "tom": "quase",
+       "itens": [
+        "As peças são caras.",
+        "Há bastantes motos e muitas vans.",
+        "Espere meia hora.",
+        "As caixas estão altas."
+       ]
+      },
+      {
+       "titulo": "Advérbio: fica parado",
+       "tom": "ok",
+       "itens": [
+        "As peças custam caro.",
+        "As ruas estão bastante cheias.",
+        "A porta está meio aberta.",
+        "As vizinhas falam alto."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Ao lado de um nome, muito, bastante e mais costumam ser chamados de pronomes indefinidos: muitas motos, mais motos. Ao lado de verbo, adjetivo ou advérbio, são advérbios: corre muito, bastante cansada, mais cedo.",
+      "marcar": [
+       "Ao lado de um nome",
+       "Ao lado de verbo, adjetivo ou advérbio"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Meia com sentido de metade concorda com o nome: meia hora. Há quem chame esse meia de numeral e quem chame de adjetivo. Meio com sentido de um pouco é advérbio: meio cansada.",
+      "marcar": [
+       "meia hora",
+       "meio cansada"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "As vizinhas falam alto",
+     "para": "\"Alto\" como adjetivo",
+     "aviso": "A banca pega uma palavra que você conhece como adjetivo e põe ao lado de um verbo. Quem decide a classe é a frase, não a fama da palavra."
+    },
+    "macete": {
+     "frase": "Mudou com o nome, é do nome. Ficou parado, é advérbio. Com \"mais\" e \"menos\", olhe o vizinho."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que \"caro\" é advérbio.",
+     "alternativas": [
+      "O conserto do carro foi caro.",
+      "Ele comprou um pneu caro.",
+      "O motorista pagou caro pela peça.",
+      "O seguro ficou caro neste ano."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Fala do conserto. No plural, muda: os consertos foram caros.",
+      "Fala do pneu. No plural, muda: pneus caros.",
+      "Fala do verbo \"pagou\". No plural, fica igual: as motoristas pagaram caro.",
+      "Fala do seguro. No plural, muda: os seguros ficaram caros."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A motorista estava meio nervosa\", é correto afirmar que a palavra \"meio\"",
+     "alternativas": [
+      "é adjetivo e fala de \"motorista\".",
+      "é numeral e indica a metade exata.",
+      "deveria ser \"meia\", por causa de \"nervosa\".",
+      "é advérbio e modifica \"nervosa\"."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Quem fala da motorista é \"nervosa\". O \"meio\" diz quanto ela estava nervosa.",
+      "Meio, aqui, é um pouco, e não a metade medida.",
+      "Advérbio não acompanha o feminino. A forma padrão é \"meio nervosa\".",
+      "Meio nervosa é um pouco nervosa. Ligado a um adjetivo, ele é advérbio e não varia."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que \"mais\" é advérbio.",
+     "alternativas": [
+      "A rua nova é mais larga que a antiga.",
+      "A cidade tem mais semáforos agora.",
+      "Hoje passaram mais ônibus na avenida.",
+      "A obra vai precisar de mais tempo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Está ao lado de \"larga\", que é adjetivo, e aumenta essa qualidade.",
+      "Está ao lado de um nome, \"semáforos\", e indica quantidade.",
+      "Está ao lado de um nome, \"ônibus\", e indica quantidade.",
+      "Está ao lado de um nome, \"tempo\", e indica quantidade."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Sobre a frase \"Havia bastantes motos na fila, e os fiscais estavam bastante cansados\", é correto afirmar que",
+     "alternativas": [
+      "\"bastantes\" e \"bastante\" são advérbios.",
+      "\"bastantes\" está errado, porque a palavra não varia.",
+      "\"bastantes\" acompanha \"motos\", e \"bastante\" é advérbio.",
+      "\"bastante\" deveria ir para o plural com \"cansados\"."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A primeira foi para o plural com \"motos\". Advérbio não faz isso.",
+      "Ligada a um nome, ela varia: muitas motos, bastantes motos.",
+      "Troque por \"muito\": muitas motos, muito cansados. A primeira muda, a segunda não.",
+      "Ligada a um adjetivo, ela é advérbio e fica parada: muito cansados."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "o-artigo-pronome",
+   "titulo": "O \"o\" que troca de classe",
+   "tente": {
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "O guarda achou o celular e o devolveu. A palavra o aparece três vezes.",
+     "blocos": [
+      {
+       "texto": "O",
+       "papel": "primeiro",
+       "tom": "foco"
+      },
+      {
+       "texto": "guarda achou"
+      },
+      {
+       "texto": "o",
+       "papel": "segundo",
+       "tom": "foco"
+      },
+      {
+       "texto": "celular e"
+      },
+      {
+       "texto": "o",
+       "papel": "terceiro",
+       "tom": "foco"
+      },
+      {
+       "texto": "devolveu."
+      }
+     ]
+    },
+    "caso": "Na frase \"O guarda achou o celular e o devolveu\", a palavra \"o\" aparece três vezes.",
+    "enunciado": "Qual delas está no lugar de \"celular\"?",
+    "alternativas": [
+     "A terceira, antes de \"devolveu\".",
+     "A segunda, antes de \"celular\".",
+     "A primeira, antes de \"guarda\"."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Devolveu o quê? O celular. O \"o\" ocupou o lugar do nome: é pronome.",
+     "Ela acompanha o nome \"celular\", que está escrito. É artigo.",
+     "Ela acompanha o nome \"guarda\". É artigo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Com um nome na frente, \"o\" é artigo. Sem nome, no lugar dele, é pronome.",
+     "Ligado ao verbo, é pronome oblíquo: devolveu o celular vira devolveu-o. Antes de \"que\", com sentido de \"aquilo\", é pronome demonstrativo.",
+     "Cuidado com palavra no meio do caminho. Em \"o velho portão\", o \"o\" ainda é artigo, porque o nome vem logo depois."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "A quem o o está ligado? A um nome, é artigo. A um verbo, no lugar do nome, é pronome oblíquo. Se cabe aquilo ou aquele, é pronome demonstrativo.",
+     "pergunta": "A quem o \"o\" está ligado?",
+     "saidas": [
+      {
+       "quando": "A um nome",
+       "entao": "Artigo definido",
+       "exemplo": "O portão. O velho portão.",
+       "tom": "ok"
+      },
+      {
+       "quando": "A um verbo",
+       "entao": "Pronome oblíquo, no lugar do nome",
+       "exemplo": "Viu o menino e o ajudou. Ajudou o menino.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Cabe \"aquilo\" ou \"aquele\"",
+       "entao": "Pronome demonstrativo",
+       "exemplo": "Fez o que prometeu. Fez aquilo que prometeu."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "O, a, os, as mudam de classe sem mudar de cara. Artigo: abriu o portão. Pronome oblíquo: abriu-o. Pronome demonstrativo: pagou o que devia. O a ainda pode ser preposição: voltou a pé.",
+      "marcar": [
+       "Artigo",
+       "Pronome oblíquo",
+       "Pronome demonstrativo",
+       "preposição"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Há estudos recentes que leem \"o que\" como um bloco só. Na prova, siga a leitura tradicional: o é demonstrativo e que é relativo.",
+      "marcar": [
+       "leitura tradicional"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "pagou o que devia",
+     "para": "artigo mais conjunção",
+     "aviso": "Em \"o que\" com sentido de \"aquilo que\", a banca chama o \"o\" de artigo e o \"que\" de conjunção. Os dois são pronomes."
+    },
+    "macete": {
+     "frase": "Nome na frente, artigo. No lugar do nome, pronome. Coube \"aquilo\", demonstrativo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em \"O mecânico cobrou o que combinou\", a palavra \"o\", antes de \"que\", é",
+     "alternativas": [
+      "artigo definido, porque acompanha \"que\".",
+      "preposição, porque liga duas orações.",
+      "pronome oblíquo, porque retoma \"mecânico\".",
+      "pronome demonstrativo, com sentido de \"aquilo\"."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Artigo pede um nome, e \"que\" não é nome aqui.",
+      "\"O\" não é preposição. Quem abre a segunda oração é o \"que\".",
+      "Ele não cobrou o mecânico. O mecânico é quem cobrou.",
+      "Cobrou aquilo que combinou. O \"o\" é demonstrativo, e o \"que\" é relativo."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa em que a palavra \"os\" é pronome oblíquo.",
+     "alternativas": [
+      "Hoje os ônibus pararam cedo.",
+      "Achei uns papéis e os guardei.",
+      "Leve os cones para a calçada.",
+      "Separe os velhos documentos."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Acompanha o nome \"ônibus\". É artigo.",
+      "Guardei os papéis. O \"os\" está ligado ao verbo, no lugar do nome.",
+      "Acompanha o nome \"cones\". É artigo.",
+      "Acompanha o nome \"documentos\", com \"velhos\" no meio. É artigo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"A fiscal parou o carro, mas o liberou depois\", o termo \"o\", antes de \"liberou\",",
+     "alternativas": [
+      "retoma \"fiscal\" e é pronome oblíquo.",
+      "acompanha \"liberou\" e é artigo definido.",
+      "retoma \"carro\" e é pronome oblíquo.",
+      "vale por \"aquilo\" e é demonstrativo."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "\"A fiscal\" é feminino, e ela é quem libera.",
+      "Artigo acompanha nome, e \"liberou\" é verbo.",
+      "Liberou o quê? O carro. O pronome ficou no lugar do nome.",
+      "Troque: \"mas aquilo liberou depois\". O sentido se perde. O \"o\" é o carro."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "locucoes",
+   "titulo": "Duas palavras, um trabalho só",
+   "tente": {
+    "caso": "Compare: \"Além da multa, ele levou pontos\" e \"Ainda que chova, a obra continua\".",
+    "enunciado": "Qual expressão trabalha como conjunção?",
+    "alternativas": [
+     "\"Além de\", porque liga dois nomes.",
+     "\"Ainda que\", porque abre uma oração.",
+     "As duas, porque começam a frase."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Ela se prende a um nome, \"a multa\". Quem faz isso é a preposição.",
+     "Depois dela vem uma oração com verbo: \"chova\". Vale por \"embora\", que é conjunção.",
+     "O lugar na frase não decide. O que decide é o que vem depois da expressão."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Locução é um grupo de palavras que trabalha como uma só.",
+     "Se ela liga, olhe a última palavra. Terminou em \"de\", \"a\" ou \"com\" e ainda falta alguém depois: prepositiva. Terminou em \"que\" e vem uma oração: conjuntiva.",
+     "Se ela já está completa, veja de quem fala. Do nome, é adjetiva: portão de ferro. Do verbo, é adverbial: saiu às pressas."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "O teste em quatro passos. Termina em que, conjuntiva. Termina em de, a ou com, prepositiva. Fala do nome, adjetiva. Fala do verbo, adverbial.",
+     "itens": [
+      {
+       "nome": "Termina em \"que\"? Conjuntiva",
+       "detalhe": "Ainda que, logo que, para que. Depois vem oração."
+      },
+      {
+       "nome": "Termina em \"de\", \"a\" ou \"com\"? Prepositiva",
+       "detalhe": "Além de, em frente a, de acordo com. Falta alguém depois."
+      },
+      {
+       "nome": "Fala do nome? Adjetiva",
+       "detalhe": "Portão de ferro. Dia de chuva, dia chuvoso."
+      },
+      {
+       "nome": "Fala do verbo? Adverbial",
+       "detalhe": "Chegou de repente. Saiu às pressas."
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Prepositivas: além de, apesar de, perto de, em frente a. Conjuntivas: ainda que, logo que, já que, para que. Adverbiais: de repente, às pressas, de manhã. Adjetivas: de ferro, de chuva. Exceção: no entanto é conjuntiva e não termina em que.",
+      "marcar": [
+       "Prepositivas",
+       "Conjuntivas",
+       "Adverbiais",
+       "Adjetivas",
+       "no entanto"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Além de",
+     "para": "Ainda que",
+     "aviso": "A questão pede a locução prepositiva e põe uma conjuntiva ao lado. As duas ligam, e por isso confundem. Olhe a última palavra."
+    },
+    "macete": {
+     "frase": "Terminou em \"de\", falta alguém. Terminou em \"que\", vem oração."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa que apresenta locução prepositiva.",
+     "alternativas": [
+      "De repente, o trânsito parou.",
+      "Logo que amanheceu, choveu.",
+      "O motorista saiu às pressas.",
+      "O ônibus parou perto da escola."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "\"De repente\" já está completa e fala do verbo. É adverbial.",
+      "\"Logo que\" abre uma oração. É conjuntiva.",
+      "\"Às pressas\" diz como ele saiu. É adverbial.",
+      "\"Perto de\" pede alguém depois: a escola. O \"de\" está dentro de \"da\"."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em \"A reunião continua, ainda que falte luz\", a expressão \"ainda que\" é locução",
+     "alternativas": [
+      "conjuntiva, porque abre a oração \"falte luz\".",
+      "prepositiva, porque se prende ao nome \"luz\".",
+      "adjetiva, porque dá qualidade a \"reunião\".",
+      "adverbial, porque \"ainda\" indica tempo."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Embora falte luz, a reunião continua. O grupo faz o papel de conjunção.",
+      "Depois dela vem uma oração com o verbo \"falte\", e não um nome.",
+      "Ela não dá qualidade à reunião. Liga uma oração à outra.",
+      "Sozinha, \"ainda\" pode indicar tempo. Junto de \"que\", vale \"embora\"."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Assinale a alternativa em que a expressão com \"de\" é locução adjetiva.",
+     "alternativas": [
+      "A turma inteira voltou de ônibus.",
+      "Ele viajou ontem de madrugada.",
+      "Ela comprou um portão de ferro.",
+      "O menino tremia de frio."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "\"De ônibus\" diz como a turma voltou. É adverbial.",
+      "\"De madrugada\" diz quando ele viajou. É adverbial.",
+      "\"De ferro\" fala do portão, que é nome. Faz papel de adjetivo.",
+      "\"De frio\" diz por que ele tremia. É adverbial."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "contar",
+   "titulo": "Contar sem esquecer ninguém",
+   "tente": {
+    "desenho": {
+     "tipo": "texto",
+     "trecho": "Os agentes do posto foram à praia no domingo."
+    },
+    "caso": "A questão manda contar as preposições desse trecho.",
+    "enunciado": "Quantas você encontra?",
+    "alternativas": [
+     "Três",
+     "Uma",
+     "Nenhuma"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Do é \"de\" mais \"o\". À é \"a\" mais \"a\". No é \"em\" mais \"o\". Três preposições.",
+     "Há mais de uma palavra para abrir. Veja \"do\", \"à\" e \"no\".",
+     "Elas estão escondidas. Abra \"do\", \"à\" e \"no\"."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Palavra escondida também conta. Abra as contrações antes de contar.",
+     "\"Do\" guarda a preposição \"de\". \"No\" guarda \"em\". \"Pelo\" guarda \"por\". \"Dele\" e \"neste\" guardam uma preposição e um pronome: de mais ele, em mais este.",
+     "Pronome se esconde colado no verbo, como em \"avisou-me\", e no \"que\" relativo. Numeral se esconde por extenso: primeiro, dobro, um terço."
+    ],
+    "desenho": {
+     "tipo": "soma",
+     "descricao": "A preposição de mais o artigo o formam a palavra do. Quem conta do está contando uma preposição e um artigo.",
+     "parcelas": [
+      {
+       "valor": "de",
+       "nome": "preposição"
+      },
+      {
+       "valor": "o",
+       "nome": "artigo"
+      }
+     ],
+     "total": {
+      "valor": "do",
+      "nome": "uma palavra escrita, duas classes dentro"
+     },
+     "tom": "ok"
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Preposição: abra do, da, no, na, ao, à, pelo, pela, dele, neste. Pronome: conte também \"me\", \"lhe\", \"se\" (quando não for conjunção), o \"o\" ligado ao verbo no lugar do nome e o \"que\" relativo. Numeral: conte cardinal (três), ordinal (terceiro), multiplicativo (triplo) e fracionário (um terço).",
+      "marcar": [
+       "Preposição",
+       "Pronome",
+       "Numeral"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Um é artigo quando apresenta alguém: um homem ligou. É numeral quando conta: um carro e duas motos. Há gramático que tira o ordinal e a fração dos numerais; na prova, siga a divisão tradicional, com os quatro tipos.",
+      "marcar": [
+       "um homem ligou",
+       "um carro e duas motos",
+       "divisão tradicional"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "do posto foram à praia no domingo",
+     "para": "nenhuma preposição",
+     "aviso": "O total de quem não abriu as contrações aparece entre as alternativas. Conte de novo antes de marcar."
+    },
+    "macete": {
+     "frase": "Do, no e pelo são malas fechadas: abra e conte o que tem dentro."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Quantas preposições há em \"O carro da vizinha ficou na rua pela manhã\"?",
+     "alternativas": [
+      "Duas",
+      "Cinco",
+      "Quatro",
+      "Três"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Falta uma. Confira \"pela\", que é \"por\" mais \"a\".",
+      "São três contrações, e cada uma guarda uma preposição e um artigo.",
+      "O \"o\" do começo é artigo, não preposição. Sobram três.",
+      "\"Da\" guarda \"de\", \"na\" guarda \"em\" e \"pela\" guarda \"por\"."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na divisão tradicional, que inclui os ordinais, quantos numerais há em \"O primeiro ônibus levou trinta alunos, e o segundo levou vinte\"?",
+     "alternativas": [
+      "Um",
+      "Quatro",
+      "Três",
+      "Dois"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Contou só um deles. Há dois cardinais e dois ordinais.",
+      "\"Primeiro\" e \"segundo\" são ordinais, \"trinta\" e \"vinte\" são cardinais.",
+      "Falta um. Confira \"segundo\", que também indica ordem.",
+      "Contou \"trinta\" e \"vinte\" e deixou de fora os ordinais."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Quantos pronomes há em \"A vizinha me avisou que perdeu a chave que comprei\"?",
+     "alternativas": [
+      "Um",
+      "Três",
+      "Dois",
+      "Quatro"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Falta um. Além de \"me\", o segundo \"que\" vale por \"chave\".",
+      "O primeiro \"que\" não conta. Ela avisou isso: é conjunção integrante.",
+      "\"Me\" é oblíquo, e o segundo \"que\" é relativo: a chave a qual comprei.",
+      "Os dois \"a\" são artigos, e o primeiro \"que\" é conjunção."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: na frase \"Ele mora neste bairro\", há uma preposição.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "\"Neste\" é \"em\" mais \"este\". A preposição está dentro dele.",
+      "Abra \"neste\": \"em\" mais \"este\". A preposição está ali, escondida."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Troque e veja a classe",
+  "ramos": [
+   {
+    "titulo": "Que",
+    "folhas": [
+     "**Relativo**: cabe \"o qual\"",
+     "**Integrante**: cabe \"isso\""
+    ]
+   },
+   {
+    "titulo": "Se",
+    "folhas": [
+     "**Condicional**: cabe \"caso\"",
+     "**Integrante**: cabe \"isso\"",
+     "**Pronome**: muda com a pessoa (me, se, nos)"
+    ]
+   },
+   {
+    "titulo": "Adjetivo ou advérbio",
+    "folhas": [
+     "Mudou com o nome: **adjetivo**, peças caras",
+     "Ficou parado: **advérbio**, custam caro",
+     "**Mais** não muda: olhe o vizinho"
+    ]
+   },
+   {
+    "titulo": "O, a, os, as",
+    "folhas": [
+     "Com um nome na frente: **artigo**",
+     "Ligado ao verbo: pronome **oblíquo**",
+     "Cabe \"aquilo\": **demonstrativo**"
+    ]
+   },
+   {
+    "titulo": "Locuções",
+    "folhas": [
+     "Além **de**: prepositiva",
+     "Ainda **que**: conjuntiva",
+     "De ferro fala do **nome**: adjetiva",
+     "Às pressas fala do **verbo**: adverbial"
+    ]
+   },
+   {
+    "titulo": "Contar",
+    "folhas": [
+     "Do, no, pelo: **abra** a contração",
+     "Primeiro e **um terço** são numerais"
+    ]
+   }
+  ]
+ }
+}

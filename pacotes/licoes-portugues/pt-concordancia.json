@@ -1,0 +1,886 @@
+{
+ "chave": "pt-concordancia",
+ "nome": "Concordância: ache quem manda",
+ "promessa": "Achar em cinco segundos a palavra que manda no verbo e no adjetivo, mesmo quando a banca a esconde.",
+ "assunto": "Concordancia nominal e verbal",
+ "materia": "portugues",
+ "rotulo": "Português",
+ "tema": "portugues",
+ "minutos": 14,
+ "ordem": 206,
+ "fonte": {
+  "nome": "Manual de Redação da Presidência, 3ª ed.; Manual de Revisão do TSE; Manual de Comunicação do Senado",
+  "url": "https://www12.senado.leg.br/manualdecomunicacao/estilos/concordancia-verbal",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "nucleo",
+   "titulo": "Quem manda no verbo?",
+   "tente": {
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "A lista dos candidatos aprovados, lacuna, ontem.",
+     "blocos": [
+      {
+       "texto": "A lista",
+       "papel": ""
+      },
+      {
+       "texto": "dos candidatos aprovados",
+       "papel": ""
+      },
+      {
+       "texto": "______",
+       "papel": "verbo sair",
+       "tom": "foco"
+      },
+      {
+       "texto": "ontem",
+       "papel": ""
+      }
+     ]
+    },
+    "caso": "Falta o verbo na manchete do jornal do bairro.",
+    "enunciado": "Qual forma completa a frase?",
+    "alternativas": [
+     "saíram",
+     "saiu",
+     "saírem"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Candidatos está perto do verbo, mas não foram eles que saíram. Foi a lista.",
+     "O que saiu? A lista, no singular. Dos candidatos aprovados só explica de que lista se fala.",
+     "A lacuna conta um fato de ontem com um sujeito no singular, a lista. Pede saiu."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O verbo concorda com o núcleo do sujeito, esteja ele perto, longe ou depois do verbo.",
+     "Núcleo é a palavra principal do sujeito. O que vem pendurado nele com preposição (da, dos, com, em) explica o núcleo, mas não manda no verbo. Maioria e porcentagem têm regra própria, mais adiante.",
+     "Pergunte ao verbo: quem fez? O que falta? A resposta é o sujeito, mesmo que ele apareça só no fim da frase."
+    ],
+    "desenho": {
+     "tipo": "frase",
+     "descricao": "A placa, núcleo no singular, manda no verbo caiu. Dos cruzamentos e do centro ficam no meio e não mandam.",
+     "blocos": [
+      {
+       "texto": "A placa",
+       "papel": "núcleo, singular",
+       "tom": "ok"
+      },
+      {
+       "texto": "dos cruzamentos",
+       "papel": "vizinho, não manda"
+      },
+      {
+       "texto": "do centro",
+       "papel": "vizinho, não manda"
+      },
+      {
+       "texto": "caiu",
+       "papel": "verbo, singular",
+       "tom": "foco"
+      }
+     ],
+     "liga": {
+      "de": 1,
+      "para": 4,
+      "nome": "manda em"
+     }
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Sujeito depois do verbo: Faltam duas cadeiras. Ficaram prontas as faixas. Sujeito longe: O conserto dos semáforos da avenida começou. Um acento separa singular de plural: ele tem, eles têm; ele vem, eles vêm.",
+      "marcar": [
+       "duas cadeiras",
+       "as faixas",
+       "O conserto",
+       "ele tem, eles têm"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Faltam duas cadeiras",
+     "para": "Falta duas cadeiras",
+     "aviso": "A banca põe o sujeito depois do verbo. Você lê o verbo antes de ver o plural e não estranha o singular."
+    },
+    "macete": {
+     "frase": "Risque o que está pendurado com preposição. A palavra que sobra manda no verbo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa em que o verbo concorda com o sujeito.",
+     "alternativas": [
+      "O barulho das motos incomodam os moradores.",
+      "As chaves do portão da escola sumiu.",
+      "Os buracos da rua principal foram tapados.",
+      "O aviso dos professores estavam no mural."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Quem incomoda é o barulho. O certo é incomoda.",
+      "O que sumiu? As chaves. O certo é sumiram.",
+      "Buracos é o núcleo, no plural. Da rua principal só diz onde eles ficam.",
+      "O núcleo é aviso, no singular. O certo é estava."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase: \"Os moradores da rua ____ razão, porque a obra dos canos ____ atrasando o trânsito.\"",
+     "alternativas": [
+      "tem / vem",
+      "tem / vêm",
+      "têm / vêm",
+      "têm / vem"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Moradores está no plural e pede o acento: têm.",
+      "Os dois estão trocados. Moradores pede têm, e obra pede vem.",
+      "O primeiro está certo, mas o núcleo do segundo é obra, no singular: vem.",
+      "Eles têm, com acento no plural. A obra vem, sem acento no singular. Canos não manda no verbo."
+     ]
+    },
+    {
+     "id": "q3",
+     "desenho": {
+      "tipo": "frase",
+      "descricao": "Faltavam, na sala de prova, dois ventiladores.",
+      "blocos": [
+       {
+        "texto": "Faltavam,",
+        "papel": "",
+        "tom": "foco"
+       },
+       {
+        "texto": "na sala de prova,",
+        "papel": ""
+       },
+       {
+        "texto": "dois ventiladores",
+        "papel": ""
+       }
+      ]
+     },
+     "enunciado": "O verbo da frase está no plural porque concorda com",
+     "alternativas": [
+      "dois ventiladores.",
+      "um sujeito que a frase não mostra.",
+      "os candidatos da sala.",
+      "a sala de prova."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O que faltava na sala? Dois ventiladores. É o sujeito, que veio depois do verbo.",
+      "O sujeito está escrito. O que faltava? Dois ventiladores.",
+      "Candidatos nem aparece na frase, e não eram eles que faltavam.",
+      "Na sala de prova diz onde. Vem com preposição e não é o sujeito."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Assinale a alternativa correta quanto à concordância.",
+     "alternativas": [
+      "Ficou pronto as faixas da avenida.",
+      "Ficaram prontas as faixas da avenida.",
+      "Ficaram pronto as faixas da avenida.",
+      "Ficaram prontos as faixas da avenida."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Faixas, mesmo depois do verbo, continua sendo o sujeito e pede plural e feminino.",
+      "O que ficou pronto? As faixas, feminino e plural. O verbo e o adjetivo acompanham.",
+      "O verbo acertou, mas o adjetivo também concorda com faixas: prontas.",
+      "O número está certo e o gênero não. Faixas é feminino e pede prontas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "haver-existir",
+   "titulo": "Haver e existir não são gêmeos",
+   "tente": {
+    "caso": "Sua colega escreveu no relatório: \"Haviam três carros na calçada.\"",
+    "enunciado": "O que você diz a ela?",
+    "alternativas": [
+     "Está certo, porque são três carros.",
+     "O certo é houveram, porque já passou.",
+     "O certo é havia, mesmo com três carros."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Três carros parece o sujeito, mas não é. Haver no lugar de existir não tem sujeito.",
+     "Houveram três carros tem o mesmo defeito: plural em um verbo sem sujeito.",
+     "Haver, no lugar de existir, não tem sujeito. Sem quem mande nele, fica no singular."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Haver no sentido de existir ou acontecer não tem sujeito e fica no singular em qualquer tempo: há, havia, houve, haverá.",
+     "Existir, acontecer e ocorrer são verbos comuns: têm sujeito e vão para o plural com ele. Trocou o verbo, refaça a concordância.",
+     "Em dupla, o primeiro verbo imita o segundo: deve haver vagas, devem existir vagas. Fazer, quando conta tempo, também fica parado: faz dois meses."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Haver, no sentido de existir, fica no singular: há vagas, havia vagas, deve haver vagas. Existir vai para o plural: existem vagas, devem existir vagas. Fazer, contando tempo, fica no singular: faz dois meses.",
+     "lados": [
+      {
+       "titulo": "Haver (existir)",
+       "tom": "ok",
+       "itens": [
+        "Há duas vagas.",
+        "Havia duas vagas.",
+        "Deve haver duas vagas."
+       ]
+      },
+      {
+       "titulo": "Existir",
+       "tom": "quase",
+       "itens": [
+        "Existem duas vagas.",
+        "Existiam duas vagas.",
+        "Devem existir duas vagas."
+       ]
+      },
+      {
+       "titulo": "Fazer (tempo)",
+       "tom": "ok",
+       "itens": [
+        "Faz dois meses.",
+        "Fazia dois meses.",
+        "Vai fazer dois meses."
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Houve duas batidas na ponte. Ocorreram duas batidas na ponte. Mas atenção: quando ajuda outro verbo e equivale a ter, haver varia. Eles haviam saído, ou seja, eles tinham saído.",
+      "marcar": [
+       "Houve",
+       "Ocorreram",
+       "haviam saído"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Houve duas batidas",
+     "para": "Houveram duas batidas",
+     "aviso": "O plural que vem depois puxa o ouvido. Com haver no sentido de existir, ele não manda em nada."
+    },
+    "macete": {
+     "frase": "Troque por há. Ninguém diz \"hão vagas\". Então é havia, houve e haverá vagas."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à concordância verbal.",
+     "alternativas": [
+      "Fazem três semanas que a ponte fechou.",
+      "Vão fazer três semanas que a ponte fechou.",
+      "Devem haver outras pontes na região.",
+      "Deve haver outras pontes na região."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Fazer, contando tempo, fica no singular: faz três semanas.",
+      "O verbo que acompanha fazer também fica no singular: vai fazer três semanas.",
+      "Haver aqui é existir. O verbo que vem junto fica no singular: deve haver.",
+      "Haver no sentido de existir não tem sujeito, e deve imita o singular dele."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Na frase \"Existiam muitas filas na porta da escola\", a troca de existir por haver, no mesmo tempo verbal, resulta em:",
+     "alternativas": [
+      "Havia muitas filas na porta da escola.",
+      "Haviam muitas filas na porta da escola.",
+      "Houveram muitas filas na porta da escola.",
+      "Haveria muitas filas na porta da escola."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Mesmo tempo de existiam e verbo no singular, porque haver aqui não tem sujeito.",
+      "O tempo está certo, mas haver no sentido de existir não vai para o plural.",
+      "Mudou o tempo e ainda pôs plural onde não cabe.",
+      "O singular está certo, mas haveria é outro tempo: indica algo que dependeria de uma condição."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: na frase \"Os agentes haviam chegado cedo\", o verbo haver está corretamente no plural.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Aqui haver ajuda o verbo chegar e equivale a tinham. O sujeito é os agentes.",
+      "Haver fica parado quando quer dizer existir ou acontecer, ou quando conta tempo. Aqui ele equivale a tinham."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pronome-se",
+   "titulo": "O verbo acompanhado de \"se\"",
+   "tente": {
+    "caso": "Dois cartazes na mesma rua: \"Aluga-se salas\" e \"Precisa-se de pedreiros\".",
+    "enunciado": "Pela norma-padrão, qual cartaz precisa de conserto?",
+    "alternativas": [
+     "O dos pedreiros. O certo é \"Precisam-se de pedreiros\".",
+     "O das salas. O certo é \"Alugam-se salas\".",
+     "Os dois, porque salas e pedreiros estão no plural."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Precisar pede a preposição de. Com ela no caminho, pedreiros não vira sujeito e o verbo fica no singular.",
+     "Salas são alugadas. Salas é o sujeito, e o verbo vai para o plural.",
+     "O plural só manda no primeiro. No segundo, a preposição de trava o verbo no singular."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Verbo com \"se\": sem preposição, concorda com o que vem depois. Com preposição, fica no singular.",
+     "Em \"alugam-se salas\", as salas são alugadas: salas é o sujeito. Em \"precisa-se de pedreiros\", não dá para dizer \"pedreiros são precisados\": ninguém ali é sujeito do verbo.",
+     "A prova também cobra os nomes. No primeiro caso, o se é partícula apassivadora. No segundo, é índice de indeterminação do sujeito."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Pergunte se o verbo pede preposição. Se não pede e há um nome depois, ele concorda com o nome: alugam-se salas. Se pede, fica no singular: precisa-se de pedreiros. Se não há complemento, também fica no singular: vive-se bem aqui.",
+     "pergunta": "Esse verbo pede preposição (precisar de, confiar em)?",
+     "saidas": [
+      {
+       "quando": "Não, e há um nome",
+       "entao": "O verbo concorda com o nome",
+       "exemplo": "Alugam-se salas. As salas são alugadas.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Sim",
+       "entao": "O verbo fica no singular",
+       "exemplo": "Precisa-se de pedreiros. Confia-se em bons amigos.",
+       "tom": "quase"
+      },
+      {
+       "quando": "Não há complemento",
+       "entao": "O verbo fica no singular",
+       "exemplo": "Vive-se bem aqui. Dorme-se cedo.",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "Alugam-se salas. Vendem-se bicicletas. Pintou-se o muro. Precisa-se de pedreiros. Trata-se de casos antigos.",
+      "marcar": [
+       "Alugam-se",
+       "Vendem-se",
+       "Precisa-se de",
+       "Trata-se de"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Trata-se de casos antigos",
+     "para": "Tratam-se de casos antigos",
+     "aviso": "É a troca que mais parece caprichada. A preposição de está ali, então o verbo fica no singular."
+    },
+    "macete": {
+     "frase": "Dá para dizer \"são alugadas\"? Concorde. Tem preposição no caminho? Singular."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à concordância verbal, segundo a norma-padrão.",
+     "alternativas": [
+      "Confiam-se em bons vizinhos naquela rua.",
+      "Procura-se dois cachorros perdidos no bairro.",
+      "Pintaram-se as faixas da avenida ontem.",
+      "Precisam-se de voluntários para a festa."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Confiar pede em. Com preposição, o verbo fica no singular: confia-se em bons vizinhos.",
+      "Dois cachorros são procurados. O verbo vai para o plural: procuram-se.",
+      "As faixas foram pintadas. Faixas é o sujeito, e o verbo concorda.",
+      "Precisar pede de. O verbo fica no singular: precisa-se de voluntários."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Passando para o plural o nome e o que concorda com ele em \"Vende-se bicicleta usada\", temos:",
+     "alternativas": [
+      "Vende-se bicicletas usadas.",
+      "Vendem-se bicicleta usadas.",
+      "Vendem-se bicicletas usada.",
+      "Vendem-se bicicletas usadas."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Bicicletas são vendidas. O nome é o sujeito, e o verbo também muda.",
+      "O nome bicicleta ficou no singular.",
+      "O adjetivo usada também concorda com bicicletas.",
+      "Verbo, nome e adjetivo no plural. As bicicletas usadas são vendidas."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"Trata-se de multas antigas\", o verbo está no singular porque",
+     "alternativas": [
+      "multas é o sujeito e vem depois do verbo.",
+      "pede a preposição de e o sujeito é indeterminado.",
+      "o verbo tratar não é usado no plural.",
+      "a palavra se é o sujeito e está no singular."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Se multas fosse o sujeito, o verbo iria para o plural. A preposição de impede isso.",
+      "Com verbo que pede preposição, o se deixa o sujeito indeterminado e trava o verbo no singular.",
+      "Tratar vai para o plural quando tem sujeito plural: os médicos tratam os doentes.",
+      "O se não é sujeito. Ele mostra que o sujeito está indeterminado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "numeros",
+   "titulo": "Hora, porcentagem e \"mais de um\"",
+   "tente": {
+    "caso": "O fiscal anotou no quadro: \"Já é dez horas e 20% faltou.\"",
+    "enunciado": "Como a frase fica na norma-padrão?",
+    "alternativas": [
+     "Já são dez horas e 20% faltaram.",
+     "Já são dez horas e 20% faltou.",
+     "Já é dez horas e 20% faltaram."
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Dez e vinte são números de plural, e os dois verbos acompanham.",
+     "A hora está certa, mas 20% sozinho pede plural: faltaram.",
+     "A porcentagem está certa, mas dez horas pede plural: são."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Com hora, com porcentagem sozinha e com \"cerca de\" ou \"mais de\", quem manda no verbo é o número.",
+     "O número um deixa o verbo no singular: é uma hora, 1% faltou, mais de um faltou. De dois em diante, plural: são duas horas, 20% faltaram, cerca de dez faltaram.",
+     "Com um nome depois, a porcentagem costuma aceitar duas formas: 20% da turma faltou ou faltaram. \"A maioria dos alunos\" também: chegou ou chegaram."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "É uma hora, 1% faltou e mais de um faltou ficam no singular. São dez horas, 20% faltaram e cerca de dez faltaram vão para o plural.",
+     "itens": [
+      {
+       "valor": "1 h",
+       "nome": "É uma hora",
+       "detalhe": "singular"
+      },
+      {
+       "valor": "1%",
+       "nome": "1% faltou",
+       "detalhe": "singular"
+      },
+      {
+       "valor": "1",
+       "nome": "Mais de um faltou",
+       "detalhe": "singular"
+      },
+      {
+       "valor": "10 h",
+       "nome": "São dez horas",
+       "detalhe": "plural"
+      },
+      {
+       "valor": "20%",
+       "nome": "20% faltaram",
+       "detalhe": "plural"
+      },
+      {
+       "valor": "10",
+       "nome": "Cerca de dez faltaram",
+       "detalhe": "plural"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Cerca de dez alunos faltaram. Mais de um aluno faltou (há autores que aceitam o plural; na prova, siga o singular). Mas, se a ação é de um com o outro, mais de um pede plural: mais de um candidato se cumprimentaram. Se a porcentagem vem com artigo no plural, o verbo vai junto: os 20% restantes chegaram.",
+      "marcar": [
+       "dez alunos faltaram",
+       "um aluno faltou",
+       "os 20% restantes"
+      ]
+     },
+     {
+      "nome": "Exemplos",
+      "texto": "Valem as duas formas: A maioria dos alunos chegou. A maioria dos alunos chegaram. Se a questão disser que uma delas está errada, desconfie.",
+      "marcar": [
+       "Valem as duas formas"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Cerca de dez alunos faltaram",
+     "para": "Cerca de dez alunos faltou",
+     "aviso": "Cerca parece um nome no singular mandando no verbo, mas aqui quem conta é o número dez."
+    },
+    "macete": {
+     "frase": "Leia o número que está escrito. Escreveu um, singular. Escreveu dois ou mais, plural."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à concordância verbal.",
+     "alternativas": [
+      "Cerca de trinta pessoas esperava na fila.",
+      "Já eram uma hora quando a prova acabou.",
+      "Mais de um candidato esqueceu o documento.",
+      "Já é três horas e o portão não abriu."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Quem manda é trinta pessoas: esperavam.",
+      "Uma hora é singular: já era uma hora.",
+      "O número escrito é um, e o verbo fica no singular.",
+      "Três horas é plural: já são três horas."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase: \"Na votação, 90% ____ sim e apenas 1% ____ não.\"",
+     "alternativas": [
+      "disse / disse",
+      "disse / disseram",
+      "disseram / disseram",
+      "disseram / disse"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Noventa por cento, sozinho, pede plural: disseram.",
+      "Está trocado. Noventa pede plural, e um pede singular.",
+      "O primeiro está certo. Com 1% sozinho, o verbo fica no singular.",
+      "Não há nome depois da porcentagem. Noventa leva ao plural, e um deixa no singular."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: as frases \"A maioria dos moradores aprovou a obra\" e \"A maioria dos moradores aprovaram a obra\" estão as duas de acordo com a norma-padrão.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "O verbo pode concordar com maioria, no singular, ou com moradores, no plural.",
+      "Expressão de parte com nome no plural aceita as duas formas: concorda com maioria ou com moradores."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "meio-bastante",
+   "titulo": "Meio, bastante, anexo: variam ou não?",
+   "tente": {
+    "caso": "Mensagem no grupo da escola: \"A diretora está meia ocupada, mas há bastante vagas.\"",
+    "enunciado": "Como a mensagem fica na norma-padrão?",
+    "alternativas": [
+     "A diretora está meio ocupada, mas há bastante vagas.",
+     "A diretora está meia ocupada, mas há bastantes vagas.",
+     "A diretora está meio ocupada, mas há bastantes vagas."
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Meio está certo. Bastante se liga ao nome vagas e varia: bastantes vagas, como muitas vagas.",
+     "Bastantes está certo. Meio aqui quer dizer um pouco e não varia: meio ocupada.",
+     "Um pouco ocupada, meio ocupada. Muitas vagas, bastantes vagas."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Palavra que acompanha um nome (substantivo) varia com ele. Palavra que reforça adjetivo ou verbo fica parada.",
+     "Por isso a mesma palavra muda de comportamento: bastantes vagas, mas bastante cansadas. Meia hora, mas meio cansada.",
+     "Anexo, mesmo e próprio acompanham nomes e variam. Já \"em anexo\" e \"menos\" não mudam."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Com nome, varia: meia hora, bastantes vagas, cópias anexas. Com adjetivo ou verbo, fica parado: meio cansada, bastante cansadas, estudaram bastante. Menos e em anexo não mudam.",
+     "lados": [
+      {
+       "titulo": "Com nome: varia",
+       "tom": "ok",
+       "itens": [
+        "meia hora (metade)",
+        "bastantes vagas (muitas)",
+        "seguem anexas as cópias",
+        "ela mesma assinou"
+       ]
+      },
+      {
+       "titulo": "Com adjetivo ou verbo: parado",
+       "tom": "quase",
+       "itens": [
+        "meio cansada (um pouco)",
+        "bastante cansadas (muito)",
+        "estudaram bastante (muito)"
+       ]
+      },
+      {
+       "titulo": "Não mudam",
+       "itens": [
+        "menos pressa",
+        "seguem em anexo as cópias"
+       ]
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "A regra",
+      "texto": "Meio, no sentido de um pouco, é advérbio e não varia: a porta está meio aberta. Meio, no sentido de metade, varia: meia laranja. Bastante segue muito: onde cabe \"muitos\" ou \"muitas\", use bastantes.",
+      "marcar": [
+       "meio aberta",
+       "meia laranja",
+       "bastantes"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "meio aberta",
+     "para": "meia aberta",
+     "aviso": "O feminino de aberta contamina o ouvido. Se dá para dizer um pouco aberta, a palavra é meio."
+    },
+    "macete": {
+     "frase": "Troque bastante por muito. Deu muitas? Bastantes. Deu muito? Bastante."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à concordância nominal.",
+     "alternativas": [
+      "As janelas do ônibus estavam meias abertas.",
+      "Ela comprou bastante cadernos para o curso.",
+      "As agentes ficaram bastantes cansadas ontem.",
+      "Ela esperou meia hora e ficou meio irritada."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Um pouco abertas: meio abertas, sem variar.",
+      "Muitos cadernos: bastantes cadernos.",
+      "Muito cansadas: bastante cansadas, sem variar.",
+      "Meia hora é metade e acompanha o nome. Meio irritada é um pouco irritada."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase: \"Seguem ____ as fotos da obra, e também vai ____ o recibo.\"",
+     "alternativas": [
+      "anexo / anexo",
+      "anexas / anexo",
+      "anexas / anexa",
+      "anexos / anexo"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O segundo está certo. O primeiro acompanha fotos, feminino e plural.",
+      "Fotos anexas, recibo anexo. Cada um concorda com o seu nome.",
+      "O primeiro está certo. Recibo é masculino e pede anexo.",
+      "Fotos é feminino. O plural masculino não serve."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Em \"As crianças comeram meia melancia e ficaram meio enjoadas\", a palavra meio não varia porque",
+     "alternativas": [
+      "reforça o adjetivo enjoadas e quer dizer um pouco.",
+      "indica a metade de uma coisa, como em meia melancia.",
+      "concorda com um nome masculino que está escondido.",
+      "se liga ao nome crianças e quer dizer metade delas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Um pouco enjoadas. Ligada ao adjetivo, a palavra é advérbio e fica parada.",
+      "Metade é o sentido de meia em meia melancia, e ali ela varia.",
+      "Não há nome escondido. Meio modifica enjoadas.",
+      "Não foi metade das crianças. Todas ficaram um pouco enjoadas."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e-proibido",
+   "titulo": "É proibido ou é proibida?",
+   "tente": {
+    "caso": "O síndico quer uma placa para o portão e recebeu três modelos.",
+    "enunciado": "Qual modelo segue a norma-padrão?",
+    "alternativas": [
+     "É proibido a entrada de animais.",
+     "É proibido entrada de animais.",
+     "É proibida entrada de animais."
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Com o artigo a, a expressão tem de concordar: é proibida a entrada.",
+     "Entrada vem sem artigo. A expressão fica parada no masculino.",
+     "Sem artigo antes de entrada, não há o que puxe o feminino: é proibido entrada."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Se o nome vem sozinho, a expressão fica no masculino singular. Se vem com artigo ou pronome, a expressão concorda com o nome.",
+     "Vale para é proibido, é permitido, é necessário e outras do mesmo tipo.",
+     "Então não decore a frase inteira. Olhe só a palavrinha que vem antes do nome."
+    ],
+    "desenho": {
+     "tipo": "decisao",
+     "descricao": "Olhe se há a, esta ou sua antes do nome feminino. Se há, a expressão vai para o feminino: é proibida a entrada. Se não há, fica no masculino: é proibido entrada.",
+     "pergunta": "Antes do nome feminino há a, esta, sua?",
+     "saidas": [
+      {
+       "quando": "Sim",
+       "entao": "Concorda: proibida, necessária",
+       "exemplo": "É proibida a entrada. É necessária sua assinatura.",
+       "tom": "ok"
+      },
+      {
+       "quando": "Não",
+       "entao": "Fica parada: proibido, necessário",
+       "exemplo": "É proibido entrada. É necessário paciência.",
+       "tom": "quase"
+      }
+     ]
+    },
+    "regra": [
+     {
+      "nome": "Exemplos",
+      "texto": "É proibida a entrada. É proibido entrada. É necessária a presença dos pais. É necessário presença dos pais.",
+      "marcar": [
+       "proibida a",
+       "necessária a"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "É necessária a presença",
+     "para": "É necessário a presença",
+     "aviso": "A banca deixa o artigo e tira a concordância. Achou artigo antes do nome, confira o fim da expressão."
+    },
+    "macete": {
+     "frase": "Tem \"a\" antes do nome? Então tem \"a\" no fim: proibida, permitida, necessária."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Assinale a alternativa correta quanto à concordância nominal.",
+     "alternativas": [
+      "É necessário a presença dos pais na reunião.",
+      "É permitida entrada de bicicletas no parque.",
+      "É proibido a venda de comida na calçada.",
+      "É necessária a assinatura do diretor no pedido."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Há o artigo a antes de presença: é necessária a presença.",
+      "Entrada está sem artigo: é permitido entrada.",
+      "Há o artigo a antes de venda: é proibida a venda.",
+      "A assinatura tem artigo, e a expressão concorda no feminino."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Assinale a alternativa que completa a frase: \"Para a obra andar, é ____ paciência e é ____ a ajuda dos vizinhos.\"",
+     "alternativas": [
+      "necessária / necessária",
+      "necessária / necessário",
+      "necessário / necessária",
+      "necessário / necessário"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O segundo está certo. Paciência vem sem artigo e pede necessário.",
+      "Está trocado. O artigo está antes de ajuda, não antes de paciência.",
+      "Paciência está sozinha: necessário. A ajuda tem artigo: necessária.",
+      "O primeiro está certo. A ajuda tem artigo e pede necessária."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a frase \"É proibido esta manobra\" está correta, porque não há artigo antes do nome manobra.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O pronome esta faz o mesmo papel do artigo. A frase certa é: é proibida esta manobra.",
+      "Não há artigo, mas há o pronome esta, que também puxa a concordância: é proibida esta manobra."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Quem manda na frase?",
+  "ramos": [
+   {
+    "titulo": "O sujeito",
+    "folhas": [
+     "Quem manda é o **núcleo**, não o vizinho",
+     "Pode vir **depois** do verbo: faltam cadeiras",
+     "Plural com acento: eles **têm**, eles **vêm**"
+    ]
+   },
+   {
+    "titulo": "Sem sujeito",
+    "folhas": [
+     "Haver (existir): **havia** vagas",
+     "Fazer (tempo): **faz** dois meses",
+     "Existir varia: **existem** vagas"
+    ]
+   },
+   {
+    "titulo": "Verbo com \"se\"",
+    "folhas": [
+     "Sem preposição, concorda: **alugam-se** salas",
+     "Com preposição, singular: **precisa-se** de pedreiros"
+    ]
+   },
+   {
+    "titulo": "Números",
+    "folhas": [
+     "**São** duas horas, **é** uma hora",
+     "1% **faltou**, 20% **faltaram**",
+     "A maioria dos alunos: valem **duas** formas"
+    ]
+   },
+   {
+    "titulo": "Varia ou fica",
+    "folhas": [
+     "Um pouco: **meio** cansada",
+     "Muitas: **bastantes** vagas",
+     "Concorda com o nome: cópias **anexas**"
+    ]
+   },
+   {
+    "titulo": "É proibido",
+    "folhas": [
+     "Com artigo: é **proibida** a entrada",
+     "Sem artigo: é **proibido** entrada"
+    ]
+   }
+  ]
+ }
+}

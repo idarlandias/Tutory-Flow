@@ -160,11 +160,12 @@ def da_questao(q) -> Item:
 
 def da_ideia(licao: Licao, ident: str, pergunta: Pergunta) -> Item:
     ideia = licao.ideia(ident)
-    lei = ideia.lei[0]
+    lei = ideia.lei[0] if ideia.lei else None  # interpretacao nao tem regra escrita: a base e o proprio texto
     return Item(
         chave=chave_da_ideia(licao, ident), enunciado=pergunta.enunciado, alternativas=pergunta.alternativas,
         correta=pergunta.correta, comentarios=pergunta.comentarios, explicacao=" ".join(ideia.claro),
-        base=lei.base, origem=licao.nome, tema=licao.tema, trecho=lei.texto if len(lei.texto) <= 420 else "",
+        base=(lei.base if lei else "") or licao.fonte_nome, origem=licao.nome, tema=licao.tema,
+        trecho=lei.texto if lei and len(lei.texto) <= 420 else "",
         desenho=pergunta.desenho, macete=ideia.macete["frase"] if ideia.macete else "",
     )
 
