@@ -1,22 +1,23 @@
-{# Pecas do modo Lei seca. O texto sai sempre inteiro, trecho por trecho. #}
-{% set RECUO = {0: '', 1: 'pl-3', 2: 'pl-6', 3: 'pl-9'} %}
+{# Pecas do modo Lei seca, na base visual nova. O texto sai sempre inteiro,
+   trecho por trecho. #}
+{% set RECUO = {0: '', 1: 'r1', 2: 'r2', 3: 'r3'} %}
 
 {# Avisos do artigo: alterado, trecho sem vigor; as leis que mexeram no artigo so com o historico aberto #}
 {% macro avisos(artigo) %}
-<p class="mt-1 flex flex-wrap gap-1.5 text-xs" data-ouvir-pular>
-  <span class="rounded bg-emerald-500/10 px-1.5 py-0.5 font-medium text-emerald-400">&#10003; Texto em vigor no edital</span>
+<p class="selos-lei" data-ouvir-pular>
+  <span class="selo-lei ok">&#10003; Texto em vigor no edital</span>
   {% if artigo.alteracoes %}
-  <span class="historico px-1.5 py-0.5 text-slate-400">Já alterado por: {{ artigo.alteracoes | join(', ') }}</span>
+  <span class="historico selo-lei">Já alterado por: {{ artigo.alteracoes | join(', ') }}</span>
   {% endif %}
   {% if artigo.sem_vigor %}
-  <span class="rounded bg-rose-500/15 px-1.5 py-0.5 font-medium text-rose-400">&#9888; Vetado ou revogado: {{ artigo.sem_vigor[:3] | join('; ') }}{% if artigo.sem_vigor | length > 3 %} e mais {{ artigo.sem_vigor | length - 3 }}{% endif %}</span>
+  <span class="selo-lei nao">&#9888; Vetado ou revogado: {{ artigo.sem_vigor[:3] | join('; ') }}{% if artigo.sem_vigor | length > 3 %} e mais {{ artigo.sem_vigor | length - 3 }}{% endif %}</span>
   {% endif %}
 </p>
 {% endmacro %}
 
 {% macro literal(dispositivos) %}
 {% for d in dispositivos %}
-<p class="mt-1.5 {{ RECUO[d.nivel] }} {{ 'text-slate-500' if d.sem_vigor }}">
+<p class="{{ RECUO[d.nivel] }}{{ ' sem-vigor' if d.sem_vigor }}">
   {%- for t in d.trechos -%}
   {%- if t.tipo == 'nota' %}<span class="nota" data-ouvir-pular>{{ t.texto }}</span>
   {%- elif t.tipo and not d.sem_vigor %}<mark class="m-{{ t.tipo }}">{{ t.texto }}</mark>
@@ -27,10 +28,10 @@
 {% endmacro %}
 
 {% macro fonte(fontes) %}
-<p class="mt-5 text-xs text-slate-500">
+<p class="fonte" style="margin-top: 26px">
   {% for f in fontes %}
   Texto literal conferido em {{ f.baixado_br }} na
-  <a class="text-sky-400 underline" href="{{ f.url }}" target="_blank" rel="noopener">página do Planalto</a>{{ '.' if loop.last else ';' }}
+  <a href="{{ f.url }}" target="_blank" rel="noopener">página do Planalto</a>{{ '.' if loop.last else ';' }}
   {% endfor %}
 </p>
 {% endmacro %}
