@@ -311,6 +311,7 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 .fonte { color: var(--tinta2); font-size: 15px; line-height: 1.42; }
 .conferir, .aviso-lei { padding: 14px 18px; border: 2px solid var(--aviso); border-radius: 20px; font-size: 16px; line-height: 1.42; }
 .conferir b, .aviso-lei b { font-weight: 900; }
+.aviso-lei > p:first-child { font-weight: 800; }
 .campo .aviso-lei { margin-top: 12px; border-color: currentColor; font-weight: 700; }
 .aviso-lei ul { margin-top: 6px; padding-left: 20px; list-style: disc; }
 .aviso-lei summary { min-height: 48px; display: flex; align-items: center; font-weight: 800; cursor: pointer; }
