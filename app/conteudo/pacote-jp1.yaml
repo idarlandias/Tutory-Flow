@@ -201,10 +201,10 @@ questoes:
 - id: q04
   enunciado: Assinale a alternativa em que o termo destacado é complemento nominal.
   alternativas:
-  - A decisão do diretor surpreendeu a equipe.
-  - A placa de metal caiu com o vento.
-  - O carro do vizinho bloqueou a garagem.
-  - A invasão da calçada irritou os pedestres.
+  - A decisão **do diretor** surpreendeu a equipe.
+  - A placa **de metal** caiu com o vento.
+  - O carro **do vizinho** bloqueou a garagem.
+  - A invasão **da calçada** irritou os pedestres.
   correta: D
   base: 'Complemento nominal: paciente. Adjunto adnominal: agente, posse, matéria'
   explicacao: 'A calçada foi invadida: sofre a ação do nome "invasão", por isso é complemento. O diretor decidiu,
@@ -224,10 +224,19 @@ questoes:
     o sujeito, como em "É preciso que revisem". O "que" não retoma nome nenhum, então não é adjetiva. Dica: Troque
     a oração por "isso" e veja a função da palavra "isso".'
 - id: q06
-  enunciado: 'Associe cada período à classificação da oração iniciada por "que" ou "de que". 1. É necessário que
-    todos usem o cinto. 2. O instrutor precisa de que o grupo colabore. 3. Tenho certeza de que a via abrirá hoje.
-    4. A verdade é que faltou aviso. ( ) completiva nominal ( ) predicativa ( ) subjetiva ( ) objetiva indireta
-    A sequência correta, de cima para baixo, é:'
+  enunciado: |-
+    Associe cada período à classificação da oração iniciada por "que" ou "de que".
+    1. É necessário que todos usem o cinto.
+    2. O instrutor precisa de que o grupo colabore.
+    3. Tenho certeza de que a via abrirá hoje.
+    4. A verdade é que faltou aviso.
+
+    ( ) completiva nominal
+    ( ) predicativa
+    ( ) subjetiva
+    ( ) objetiva indireta
+
+    A sequência correta, de cima para baixo, é:
   alternativas:
   - 2, 4, 1, 3.
   - 3, 4, 1, 2.
@@ -239,10 +248,13 @@ questoes:
     indireta. Trocar 2 e 3 é a armadilha, porque as duas têm a preposição de. Dica: Olhe a palavra antes do "de
     que". Verbo ou nome? Isso resolve a questão.'
 - id: q07
-  enunciado: 'Analise as afirmativas. I. Em "O semáforo apagou, e os carros pararam", as orações são coordenadas.
-    II. Em "O agente que chegou primeiro ligou para a central", a oração "que chegou primeiro" é substantiva. III.
-    Em "Como chovia muito, o treino foi cancelado", a primeira oração é adverbial causal. Está correto o que se
-    afirma em:'
+  enunciado: |-
+    Analise as afirmativas.
+    I. Em "O semáforo apagou, e os carros pararam", as orações são coordenadas.
+    II. Em "O agente que chegou primeiro ligou para a central", a oração "que chegou primeiro" é substantiva.
+    III. Em "Como chovia muito, o treino foi cancelado", a primeira oração é adverbial causal.
+
+    Está correto o que se afirma em:
   alternativas:
   - II e III, apenas.
   - I e II, apenas.

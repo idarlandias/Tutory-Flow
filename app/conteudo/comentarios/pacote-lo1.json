@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "71c06288",
+  "comentarios": [
+   "A frase é falsa, pois 15 = 3 × 5, mas dá para julgá-la. Ter valor V ou F é o que faz a proposição.",
+   "É uma exclamação. Ela expressa um sentimento e não pode ser V nem F.",
+   "É uma ordem ou pedido. Dá para cumprir ou não, mas não para dizer se é V ou F.",
+   "É uma sentença aberta: o valor depende do x, que não foi informado.",
+   "É uma pergunta, e pergunta não afirma nada que possa ser V ou F."
+  ]
+ },
+ "q02": {
+  "confere": "ba6870de",
+  "comentarios": [
+   "O e só é verdadeiro com as duas partes verdadeiras, e q é falsa.",
+   "A primeira parte, q, é falsa. Condicional que começa com F é sempre verdadeira.",
+   "~p é falsa e q é falsa. O ou com duas partes falsas dá F.",
+   "p é V e q é F, o único caso em que a condicional é falsa.",
+   "O se e somente se pede valores iguais, e aqui p é V e q é F."
+  ]
+ },
+ "q03": {
+  "confere": "12475213",
+  "comentarios": [
+   "O conectivo mudou e a primeira parte foi negada, mas faltou negar que o agente está no cruzamento.",
+   "As duas partes foram negadas, mas o e ficou. Na negação do e, ele vira ou.",
+   "Negar o e é negar as duas partes e trocar por ou. Basta uma delas falhar para a frase cair.",
+   "Só o conectivo foi trocado. Faltou negar as duas partes.",
+   "O e ficou e só a segunda parte foi negada. É preciso negar as duas e usar ou."
+  ]
+ },
+ "q04": {
+  "confere": "c3efaa9e",
+  "comentarios": [
+   "A negação do se, então não começa com se. O certo é manter a primeira parte, usar e e negar a segunda.",
+   "Negar só o fim e manter o se não nega a condicional. O se tem de virar e.",
+   "A negação ficou na parte errada. Mantém-se que ele avança e nega-se que é autuado.",
+   "A condicional só cai quando a primeira parte acontece e a segunda não. É isso que a frase diz.",
+   "Essa frase, não P ou Q, é equivalente à original. A questão pede a negação."
+  ]
+ },
+ "q05": {
+  "confere": "dbddb917",
+  "comentarios": [
+   "As partes foram negadas sem inverter a ordem. A pista pode molhar sem chuva, então o sentido muda.",
+   "Para usar ou, é preciso negar a primeira parte: não chove ou a pista fica molhada.",
+   "A ordem foi invertida sem negar. Pista molhada não garante chuva.",
+   "Essa é a negação da frase, não uma equivalente. Ela descreve o único caso em que a frase é falsa.",
+   "Inverte a ordem e nega as duas partes. É a volta negando, que tem a mesma tabela-verdade."
+  ]
+ },
+ "q06": {
+  "confere": "7b6199f8",
+  "comentarios": [
+   "Nega a primeira parte, troca o se por ou e mantém a segunda. A tabela-verdade fica igual.",
+   "A parte negada está trocada. Nega-se estar sobre a calçada e mantém-se estar irregular.",
+   "Só a primeira parte é negada. Aqui a segunda também foi, e o sentido mudou.",
+   "O e afirma que as duas coisas ocorrem. A condicional não garante que o veículo esteja na calçada.",
+   "O conectivo certo é ou, não e. Com e, a frase só vale para veículo fora da calçada e irregular."
+  ]
+ },
+ "q07": {
+  "confere": "a245cb36",
+  "comentarios": [
+   "Contradição seria com e entre uma parte e a negação dela. Aqui o conectivo é ou, e dá sempre V.",
+   "p ∧ ~q é a negação de p → q. Uma frase ou a sua negação dá V em todas as linhas.",
+   "Com p e q falsas, p → q é verdadeira, e isso já basta para o ou dar V.",
+   "Ela também é V nos outros casos. Com p falsa, por exemplo, p → q já é verdadeira.",
+   "Nesse caso p → q é falsa, mas p ∧ ~q é verdadeira, e o ou dá V."
+  ]
+ },
+ "q08": {
+  "confere": "663a9709",
+  "comentarios": [
+   "Se Ana estivesse de plantão, Bruno estaria de folga e Carla dirigiria. Como Carla não dirige, Ana não está.",
+   "Bruno de folga faria Carla dirigir a viatura, e ela não dirige. Então ele não está de folga.",
+   "Carla não dirige, então Bruno não está de folga. E, se ele não está, Ana não está de plantão.",
+   "Com Bruno de folga, Carla teria de dirigir, o que a última premissa nega. As duas partes são falsas.",
+   "O ou precisa de uma parte verdadeira, e aqui as duas são falsas."
+  ]
+ },
+ "q09": {
+  "confere": "a7f4be2f",
+  "comentarios": [
+   "Não é necessária: 15 é múltiplo de 5 sem ser múltiplo de 10. Ser múltiplo de 10 é suficiente.",
+   "Não é suficiente: 15 é múltiplo de 5 e não é de 10. Ser múltiplo de 5 é condição necessária.",
+   "É só suficiente. Não é necessária, porque 15 é múltiplo de 5 sem ser de 10.",
+   "A parte do se é a suficiente: quem é múltiplo de 10 já é, com certeza, múltiplo de 5.",
+   "É só necessária. Não é suficiente, porque 15 é múltiplo de 5 e não é de 10."
+  ]
+ },
+ "q10": {
+  "confere": "840696fd",
+  "comentarios": [
+   "4 linhas são de duas proposições. Aqui há quatro letras diferentes: p, q, r e s.",
+   "8 linhas são de três proposições. Com quatro letras diferentes, são 2⁴ = 16.",
+   "64 é 2⁶, contando também as letras repetidas. Conte só as diferentes: são quatro.",
+   "32 é 2⁵, de cinco proposições. Aqui são quatro, e a negação não acrescenta linha.",
+   "As letras diferentes são p, q, r e s. Com quatro, a tabela tem 2⁴ = 16 linhas."
+  ]
+ }
+}

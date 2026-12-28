@@ -122,7 +122,10 @@ def test_resumo_tem_um_botao_ouvir_por_secao(cliente):
     alvos = _alvos_existem(html)
     assert len(alvos) == len(acervo.por_chave(CTB).resumo)
     assert html.count("data-ouvir-velocidade") == 1, "um controle de velocidade por tela"
-    assert 'aria-pressed="false"' in html and "min-h-10" in html  # alvo de toque de 40px
+    assert 'aria-pressed="false"' in html
+    # alvo de toque de 48px
+    visual = (Path(BASE_DIR) / "app" / "static" / "visual.css").read_text(encoding="utf-8")
+    assert "min-height: 48px" in visual[visual.index(".ouvir {"):][:200]
 
 
 def test_flashcard_tem_ouvir_na_frente_e_no_verso(cliente):
@@ -149,3 +152,15 @@ def test_resultado_do_mini_tem_ouvir_em_cada_comentario(cliente):
     assert _alvos_existem(html) == [f"comentario-{i}" for i in range(1, 11)]
     assert html.count("Ouvir o comentário") == 10
     assert html.count("data-ouvir-velocidade") == 1
+
+
+def test_quiz_le_a_pergunta_e_depois_o_comentario(cliente):
+    """O texto lido na pergunta e enunciado e alternativas. Fica num bloco
+    escondido porque as alternativas da tela sao botoes."""
+    destino = cliente.post(f"/estudo/{CTB}/mini", follow_redirects=False).headers["location"]
+    html = cliente.get(destino).text
+    assert _alvos_existem(html) == ["questao"]
+    escondido = html[html.index('<div id="questao" hidden>'):]
+    assert all(f"<p>{letra}: " in escondido for letra in "ABCDE")
+    r = cliente.post(f"{destino}/responder", data={"ordem": 1, "posicao": 0})
+    assert _alvos_existem(r.text) == ["questao", "comentario"]

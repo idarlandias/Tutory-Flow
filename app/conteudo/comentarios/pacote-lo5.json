@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "57cf9810",
+  "comentarios": [
+   "As letras são diferentes: 26 × 25. Os algarismos podem repetir: 10 × 10 × 10. O produto é 650.000.",
+   "468.000 usa 10 × 9 × 8 nos algarismos, sem repetir. O enunciado deixa repetir: 10 × 10 × 10.",
+   "325.000 é a metade do certo, como se a ordem das letras não contasse. Ela importa, então não se divide por 2.",
+   "676.000 usa 26 × 26, com letra repetida. As letras são diferentes: 26 × 25.",
+   "486.720 inverte as regras: repete letra e não repete algarismo. O certo é 26 × 25 × 1.000."
+  ]
+ },
+ "q02": {
+  "confere": "d55ea52b",
+  "comentarios": [
+   "24 é 4 × 3 × 2, que serviria para usar os três em seguida. Ele usa um só, então some: 9.",
+   "Ele escolhe um transporte só, de um grupo ou de outro. Por isso as opções se somam: 4 + 3 + 2.",
+   "14 é 4 × 3 + 2, misturando produto e soma. É um transporte ou outro, então só se soma: 9.",
+   "10 é 4 + 3 × 2, misturando soma e produto. É um transporte ou outro, então só se soma: 9.",
+   "12 é 4 × 3, que combina ônibus e van e esquece os aplicativos. O certo é somar os três: 9."
+  ]
+ },
+ "q03": {
+  "confere": "8e7b0440",
+  "comentarios": [
+   "720 é 10 × 9 × 8, que conta a mesma equipe 6 vezes. Sem função, a ordem não importa: divida por 6.",
+   "1.000 é 10 × 10 × 10, que repete a mesma pessoa e ainda conta a ordem. O certo é 720 ÷ 6 = 120.",
+   "São 10 × 9 × 8 = 720 em ordem. Cada equipe de 3 aparece 6 vezes, então 720 ÷ 6 = 120.",
+   "240 é 720 ÷ 3. A divisão é por 3! = 6, o número de ordens de cada equipe.",
+   "30 é só 10 × 3. A conta é uma combinação: 720 ÷ 6 = 120."
+  ]
+ },
+ "q04": {
+  "confere": "7b964db9",
+  "comentarios": [
+   "24 é 8 × 3. Cada cargo é uma etapa, com uma pessoa a menos: 8 × 7 × 6 = 336.",
+   "56 é o número de trios sem cargo (336 ÷ 6). Aqui os cargos são diferentes, e a ordem importa.",
+   "512 é 8 × 8 × 8, que deixa a mesma pessoa em mais de um cargo. Elas são diferentes: 8 × 7 × 6.",
+   "São 8 opções para chefe, 7 para subchefe e 6 para secretário: 8 × 7 × 6 = 336.",
+   "168 é a metade de 336. Os três cargos são diferentes, então não se divide nada."
+  ]
+ },
+ "q05": {
+  "confere": "9158c972",
+  "comentarios": [
+   "720 é 6!, que trata os três A como letras diferentes. Trocar um A por outro não muda a palavra: divida por 6.",
+   "360 divide por 2, como se o A aparecesse duas vezes. Ele aparece três, então divida por 3! = 6.",
+   "60 é a metade do certo. A única letra repetida é o A, três vezes: 720 ÷ 6 = 120.",
+   "240 divide por 3. A divisão é pelo fatorial, 3! = 6: 720 ÷ 6 = 120.",
+   "São 6 letras, com o A três vezes: 6! ÷ 3! = 720 ÷ 6 = 120."
+  ]
+ },
+ "q06": {
+  "confere": "13526b51",
+  "comentarios": [
+   "São 84 comissões no total e 10 só com homens. Tirando essas, sobram 74 com pelo menos uma mulher.",
+   "84 é o total de comissões, incluindo as 10 só com homens. Tire essas: 74.",
+   "40 conta só as comissões com exatamente uma mulher (4 × 10). Faltam as de duas e de três: 74.",
+   "112 fixa uma mulher e escolhe 2 entre 8, contando comissões repetidas. Use total menos nenhuma: 74.",
+   "10 são as comissões só com homens, as que devem sair do total: 84 − 10 = 74."
+  ]
+ },
+ "q07": {
+  "confere": "ef23c891",
+  "comentarios": [
+   "8/15 é 16/30, sem descontar o 15 e o 30, que estão nos dois grupos. O certo é 14/30.",
+   "São 10 múltiplos de 3 e 6 de 5, menos os 2 repetidos: 14 em 30, ou 7/15.",
+   "1/15 é a chance de ser múltiplo de 3 e de 5 ao mesmo tempo (15 e 30). A questão diz ou.",
+   "1/3 conta só os múltiplos de 3 (10 em 30). Faltam os de 5 que não são de 3: 5, 10, 20 e 25.",
+   "1/5 conta só os múltiplos de 5 (6 em 30). Faltam os múltiplos de 3."
+  ]
+ },
+ "q08": {
+  "confere": "bde507f3",
+  "comentarios": [
+   "9/50 é 18 em 100, com todos os veículos no total. Sabendo que é irregular, o total cai para 30.",
+   "9/20 é a chance de uma moto estar irregular (18 em 40). A pergunta parte dos irregulares: 18 em 30.",
+   "Sabendo que é irregular, o total vira 12 + 18 = 30. Desses, 18 são motos: 18/30 = 3/5.",
+   "2/5 é a chance de o irregular ser carro (12 em 30). A pergunta quer moto: 18 em 30.",
+   "3/10 é a chance de um veículo qualquer estar irregular (30 em 100). O pedido é moto entre os irregulares: 3/5."
+  ]
+ },
+ "q09": {
+  "confere": "64a61403",
+  "comentarios": [
+   "0,3 é a chance de os dois estarem verdes (0,6 × 0,5). Pelo menos um é 1 − 0,2 = 0,8.",
+   "0,5 é a chance do segundo sozinho. Com dois semáforos, a chance de pelo menos um verde sobe para 0,8.",
+   "0,2 é a chance de não pegar nenhum verde (0,4 × 0,5). O pedido é o contrário: 1 − 0,2 = 0,8.",
+   "Nenhum verde tem chance 0,4 × 0,5 = 0,2. O resto, 0,8, é pelo menos um.",
+   "0,55 é a média entre 0,6 e 0,5, que não responde à pergunta. A conta é 1 − 0,4 × 0,5 = 0,8."
+  ]
+ },
+ "q10": {
+  "confere": "9e3b833f",
+  "comentarios": [
+   "25/64 repete 5/8 nas duas retiradas, como se a bola voltasse. Sem reposição, a segunda é 4/7.",
+   "5/8 é a chance só da primeira bola. Falta multiplicar pela segunda, 4/7: dá 5/14.",
+   "4/7 é a chance só da segunda bola, depois de sair uma azul. Falta multiplicar por 5/8: dá 5/14.",
+   "5/16 é 5/8 × 4/8. Tirou as azuis, mas esqueceu de diminuir o total, que cai para 7.",
+   "A primeira azul tem chance 5/8 e a segunda, 4/7. O produto é 20/56 = 5/14."
+  ]
+ }
+}

@@ -1,0 +1,78 @@
+{# Base visual nova: usada pelo quiz e pelos simulados, e pronta para as
+   proximas telas. Sem Tailwind; tudo vem de app/static/visual.css.
+
+   Blocos: titulo, tema (cenario e cor), corpo (classe do body), topo, palco.
+   Tela de foco (questao, prova): esvazie `topo` e `barra`. #}
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>{% block titulo %}Tutory-Flow{% endblock %}</title>
+  <link rel="icon" href="/static/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" href="/static/icone-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <link rel="manifest" href="/static/manifest.webmanifest" crossorigin="use-credentials">
+  <meta name="theme-color" content="#0a0f1e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Tutory-Flow">
+  <link rel="preload" href="/static/fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="{{ estatico('visual.css') }}">
+  <script>
+    // antes de pintar, para nao piscar o tema errado
+    try {
+      if (localStorage.getItem('tutory-tema') === 'claro') document.documentElement.setAttribute('data-tema', 'claro');
+    } catch (e) { /* navegacao privada: fica no escuro */ }
+  </script>
+  {% block cabeca %}{% endblock %}
+</head>
+{% from "partials/quiz.html" import ico %}
+{% set caminho = request.url.path if request is defined else '' %}
+<body data-tema-quiz="{% block tema %}padrao{% endblock %}">
+  {% block topo %}
+  <header class="topo-app {% block topo_classe %}{% endblock %}">
+    <div class="centro">
+      <a class="marca" href="/">Tutory-Flow</a>
+      <button type="button" class="redondo" onclick="alternarTema()" aria-label="Alternar tema claro ou escuro">{{ ico('tema') }}</button>
+      {# <details> nativo: o menu abre mesmo sem JavaScript #}
+      <details class="menu-mais">
+        <summary>Mais {{ ico('baixo') }}</summary>
+        <nav class="lista" aria-label="Todas as telas">
+          {% for destino, rotulo in [('/agenda', 'Agenda'), ('/cobertura', 'Cobertura'), ('/desempenho', 'Desempenho'),
+             ('/apostas', 'Apostas'), ('/cronograma', 'Cronograma'), ('/simulado', 'Fazer simulado'), ('/simulados', 'Simulados'),
+             ('/materiais', 'Materiais'), ('/lei-seca', 'Lei seca'), ('/mapa', 'Mapa das provas'), ('/plano/novo', 'Planos')] %}
+          <a href="{{ destino }}">{{ rotulo }}</a>
+          {% endfor %}
+        </nav>
+      </details>
+    </div>
+  </header>
+  {% endblock %}
+
+  {# quiz.js troca este elemento inteiro ao responder uma questao #}
+  <main id="palco" class="{% block palco_classe %}tem-barra{% endblock %}"{% block palco_extra %}{% endblock %}>
+    {% block palco %}{% endblock %}
+  </main>
+
+  {% block barra %}
+  <nav class="barra-baixo" aria-label="Navegação principal">
+    <div class="linha">
+      {% for destino, rotulo, desenho in [
+        ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
+        ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
+        ('/estudo', 'Estudo', 'M5 5.5a2 2 0 0 1 2-2h12v15H7a2 2 0 0 0-2 2zM5 20.5v-15'),
+        ('/erros', 'Erros', 'M6 3.5h12v17H6zM9.5 9.5l5 5M14.5 9.5l-5 5'),
+        ('/concursos', 'Concursos', 'M5 21V4M5 4.5h12l-2.5 4 2.5 4H5')] %}
+      <a href="{{ destino }}"{% if caminho == destino or (destino == '/estudo' and (caminho.startswith('/estudo/') or caminho.startswith('/simulado'))) %} aria-current="page"{% endif %}>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ desenho }}"/></svg>{{ rotulo }}
+      </a>
+      {% endfor %}
+    </div>
+  </nav>
+  {% endblock %}
+
+  <script src="{{ estatico('ouvir.js') }}"></script>
+  <script src="{{ estatico('cena.js') }}"></script>
+  <script src="{{ estatico('quiz.js') }}"></script>
+</body>
+</html>

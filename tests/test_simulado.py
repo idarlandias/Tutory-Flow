@@ -20,6 +20,7 @@ from app.services import simulado as provas
 T0 = datetime(2027, 1, 4, 8, 0, 0)
 ITAITINGA = ("sim-t", "sim-g")
 JAGUARIBE = "sim-j"
+TREINO_ITAITINGA = ("sim-it1", "sim-it2", "sim-it3")
 
 
 def _depois(segundos: int) -> datetime:
@@ -42,9 +43,13 @@ def _numeros(simulado, materia: str) -> list[int]:
 
 
 # ------------------------------------------------------------------- carga
-def test_as_tres_provas_carregam_com_o_tamanho_do_edital():
+def test_as_provas_carregam_com_o_tamanho_do_edital():
     achadas = {s.chave: s for s in provas.todos()}
-    assert set(achadas) == {"sim-t", "sim-g", "sim-j"}
+    assert set(achadas) == {"sim-t", "sim-g", "sim-j", *TREINO_ITAITINGA}
+    for chave in TREINO_ITAITINGA:  # so a materia Itaitinga, 15 questoes
+        s = achadas[chave]
+        assert (len(s.questoes), s.alternativas, s.duracao_minutos) == (15, 5, 30)
+        assert (s.total_de_pontos, s.minimo_total) == (15, 8)
     for chave in ITAITINGA:
         s = achadas[chave]
         assert (len(s.questoes), s.alternativas, s.duracao_minutos) == (50, 5, 240)
@@ -85,7 +90,7 @@ def test_toda_questao_aponta_para_um_conteudo_que_existe():
 def test_arquivos_de_simulado_nao_levam_link_para_o_repositorio():
     """O repositorio e publico: link do Drive do usuario nao pode entrar."""
     arquivos = sorted(provas.PASTA.glob("*.yaml"))
-    assert len(arquivos) == 3
+    assert len(arquivos) == 6
     for arquivo in arquivos:
         texto = arquivo.read_text(encoding="utf-8").lower()
         for proibido in ("http://", "https://", "drive.google", "docs.google"):
@@ -418,16 +423,24 @@ def _atrasar(feito_id: int, segundos: int) -> None:
         db.commit()
 
 
-def test_lista_mostra_as_tres_provas_e_a_regra(cliente):
+def test_lista_mostra_as_provas_e_a_largada_mostra_a_regra(cliente):
     r = cliente.get("/simulado")
     assert r.status_code == 200
     for s in provas.todos():
-        assert s.nome in r.text
-        assert f'action="/simulado/{s.chave}/iniciar"' in r.text
+        assert s.nome in r.text and f'href="/simulado/{s.chave}"' in r.text
+        largada = cliente.get(f"/simulado/{s.chave}").text
+        assert f'action="/simulado/{s.chave}/iniciar"' in largada
+        for regra in s.regra:
+            assert regra.materia in largada and f"mínimo de {regra.minimo_de_acertos} " in largada
     assert "35 de 70 pontos" in r.text and "50 de 100 pontos" in r.text
     assert "4h00 de prova" in r.text and "3h00 de prova" in r.text
-    assert "5 questões sem segunda conferência" in r.text and "17, 20, 27, 31, 33" in r.text
     assert "Você ainda não fez esta prova" in r.text
+    jaguaribe = cliente.get(f"/simulado/{JAGUARIBE}").text
+    assert "5 questões sem segunda conferência" in jaguaribe and "17, 20, 27, 31, 33" in jaguaribe
+    assert cliente.get("/simulado/nao-existe").status_code == 404
+    # olhar a largada nao liga o relogio
+    with SessionLocal() as db:
+        assert db.query(SimuladoFeito).count() == 0
 
 
 def test_simulado_tem_entrada_no_menu_e_na_tela_simulados(cliente):
@@ -460,6 +473,16 @@ def test_fluxo_da_prova_pela_tela(cliente):
     assert (r.status_code, r.headers["location"]) == (303, f"{base}?q=2")
     assert cliente.post(f"{base}/responder", data={"numero": 2, "letra": "E"}).status_code == 422
     assert cliente.post(f"{base}/responder", data={"numero": 99, "letra": "A"}).status_code == 422
+
+    # com `fica`, a tela nova continua na questao e mostra o que foi marcado
+    r = cliente.post(f"{base}/responder", data={"numero": 1, "letra": j.questao(1).gabarito, "fica": 1},
+                     follow_redirects=False)
+    assert r.headers["location"] == f"{base}?q=1"
+    assert cliente.get(f"{base}?q=1").text.count('aria-pressed="true"') == 1
+    # antes de entregar: o mapa inteiro e o que falta, sem a questao
+    conferindo = cliente.get(f"{base}?confirma=1&q=1").text
+    assert "Entregar a prova?" in conferindo and "Faltam 39 questões em branco" in conferindo
+    assert "Entregar assim mesmo" in conferindo and 'name="letra"' not in conferindo
 
     # marcar para revisar grava junto a alternativa escolhida e fica na questao
     r = cliente.post(f"{base}/revisar", data={"numero": 5, "letra": "A"}, follow_redirects=False)
@@ -501,12 +524,14 @@ def test_fluxo_da_prova_pela_tela(cliente):
     assert "Gabarito comentado" in resultado.text and "Por matéria" in resultado.text
     assert "Conhecimentos gerais" in resultado.text and "Conhecimentos específicos" in resultado.text
     assert "faltou em Conhecimentos específicos" in resultado.text
-    assert resultado.text.count("sem segunda conferência") == 5
+    assert resultado.text.count("Questão sem segunda conferência") == 5
+    # o porque de cada alternativa: 40 questoes, 4 alternativas
+    assert resultado.text.count('class="porque"') == 160
     assert resultado.text.count("<article") == 40
     # gancho do botao Ouvir e link para o conteudo do assunto
     assert 'data-ouvir="#comentario-1"' in resultado.text and 'id="comentario-1"' in resultado.text
     assert f'href="/estudo/{j.questao(1).conteudo_chave}"' in resultado.text
-    assert "(sua resposta, certa)" in resultado.text
+    assert f"{j.questao(1).gabarito}, você acertou" in resultado.text
     # filtros do gabarito
     assert cliente.get(f"{base}?ver=branco").text.count("<article") == 38
     erradas = cliente.get(f"{base}?ver=erradas").text
@@ -563,10 +588,10 @@ def test_destaque_do_enunciado_vira_negrito_e_o_resto_e_escapado(cliente):
     feito_id = _iniciar(cliente, "sim-g")
     tela = cliente.get(f"/simulado/prova/{feito_id}?q=4").text
     assert "**" not in tela
-    assert "whitespace-pre-line" in tela
+    assert 'class="enunciado' in tela
     t = _iniciar(cliente, "sim-t")
     tela = cliente.get(f"/simulado/prova/{t}?q=15").text
-    assert '<strong class="font-bold underline underline-offset-2">os cones</strong>' in tela
+    assert '<strong class="destaque">os cones</strong>' in tela
     for feito in (feito_id, t):
         cliente.post(f"/simulado/prova/{feito}/descartar")
 

@@ -1,0 +1,407 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-it1
+nome: Itaitinga, simulado 1
+banca: IDIB (estilo)
+alternativas: 5
+duracao_minutos: 30
+total_de_pontos: 15
+minimo_total: 8
+observacao: 'São 15 questões para treino. Na prova real são 5 de Itaitinga, com mínimo de 3. Meta de domínio: 12
+  acertos (80%).'
+conferido_em: '2026-12-28'
+aviso: Simulado importado da página de estudos em 28/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Itaitinga
+  questoes: 15
+  pontos_cada: 1
+  minimo_de_acertos: 8
+questoes:
+- numero: 1
+  materia: Itaitinga
+  assunto: it10
+  enunciado: 'Uma guarnição percorre o contorno de Itaitinga com o memorial da Lei Estadual 16.821/2019 na mão.
+    O texto da lei coloca um mesmo vizinho em dois pontos cardeais. Esse vizinho e os dois pontos são:'
+  alternativas:
+  - Guaiúba, ao sul e a oeste.
+  - Horizonte, a leste e ao sul.
+  - Eusébio, ao norte e a leste.
+  - Pacatuba, ao norte e a oeste.
+  - Aquiraz, a leste e ao sul.
+  gabarito: A
+  comentario: Na lei, só Guaiúba aparece em dois lados. Horizonte e Eusébio também aparecem em dois lados, mas no
+    perfil do IPECE. A fonte citada no enunciado decide a questão.
+  dica: Circule a fonte antes de olhar as opções. Se o enunciado citasse o IPECE, as opções de Horizonte e de Eusébio
+    também estariam certas.
+  fonte: Lei Estadual 16.821/2019, Anexo LXXXVI
+  conferido: true
+  comentarios:
+  - A lei descreve esse limite ao sul e a oeste.
+  - Essa repetição é do perfil do IPECE. Na lei, Horizonte fica só a leste.
+  - Essa repetição é do perfil do IPECE. Na lei, Eusébio fica só a leste.
+  - Pacatuba fica só a oeste. Ao norte está Fortaleza.
+  - Aquiraz fica só a leste.
+- numero: 2
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'O IPECE e a Prefeitura explicam de modo diferente o significado do nome Itaitinga. A tradução da Prefeitura
+    traz um elemento que não aparece na do IPECE. Esse elemento é:'
+  alternativas:
+  - a pedra.
+  - a cor branca.
+  - o riacho.
+  - a serra.
+  - a mata.
+  gabarito: C
+  comentario: Para o IPECE, o nome quer dizer pedra de cor branca. A Prefeitura separa mais uma parte, o y, que
+    é rio, e chega a Riacho das Pedras Brancas.
+  dica: Pedra e branco são comuns às duas fontes. O que sobra é a água.
+  fonte: Prefeitura, O Município; IPECE, Perfil Municipal 2017
+  conferido: true
+  comentarios:
+  - 'Pedra está nas duas traduções: é o itá.'
+  - 'Branco está nas duas traduções: é o tinga.'
+  - Só a Prefeitura conta o y, que quer dizer rio.
+  - Serra não aparece em nenhuma das duas.
+  - Mata não aparece em nenhuma das duas.
+- numero: 3
+  materia: Itaitinga
+  assunto: it10
+  enunciado: 'Dois perfis oficiais trazem áreas diferentes para Itaitinga. Na página do IBGE sobre o Município,
+    com referência a 2025, a área territorial é de:'
+  alternativas:
+  - 151,6 km².
+  - 153,686 km².
+  - 135,686 km².
+  - 156,386 km².
+  - 183,656 km².
+  gabarito: B
+  comentario: O IBGE informa 153,686 km². O valor 151,6 km² é do Perfil Municipal do IPECE, de 2017, e é a isca
+    principal, porque também saiu em documento oficial.
+  dica: 'Guarde só o começo: 153 no IBGE e 151 no IPECE.'
+  fonte: IBGE, Cidades e Estados, Itaitinga
+  conferido: true
+  comentarios:
+  - É o valor do IPECE em 2017, não o do IBGE em 2025.
+  - É o valor atual na página do IBGE.
+  - 'Trocou a ordem dos algarismos: começa por 153.'
+  - 'Trocou a ordem dos algarismos: começa por 153.'
+  - Está 30 km² acima do valor do IBGE.
+- numero: 4
+  materia: Itaitinga
+  assunto: it10
+  enunciado: 'O parágrafo único do art. 1º da Lei Estadual 11.927/1992 trata da sede do novo Município. Segundo
+    esse dispositivo, a sede é:'
+  alternativas:
+  - a vila de Gereraú, que fica elevada à categoria de cidade.
+  - a vila de Itaitinga, que mantém a categoria de vila.
+  - a cidade de Pacatuba, até a instalação do Município.
+  - a vila de Itaitinga, que fica elevada à categoria de cidade.
+  - a vila de Itaitinga, que fica elevada à categoria de distrito.
+  gabarito: D
+  comentario: A lei escolheu a vila de Itaitinga e, na mesma frase, deu a ela a categoria de cidade. As iscas trocam
+    a vila ou a categoria.
+  dica: Sede de Município é sempre cidade. Isso elimina as opções que param em vila ou distrito.
+  fonte: Lei Estadual 11.927/1992, art. 1º, parágrafo único
+  conferido: true
+  comentarios:
+  - Gereraú era o outro distrito. A sede é Itaitinga.
+  - 'A vila mudou de categoria: passou a cidade.'
+  - Pacatuba é o Município de origem e não foi sede do novo.
+  - É o que diz o parágrafo único.
+  - A categoria é a de cidade. Distrito ela já era.
+- numero: 5
+  materia: Itaitinga
+  assunto: it8
+  enunciado: |-
+    Considerando apenas o texto da Lei Orgânica de Itaitinga, analise as assertivas sobre a Mesa da Câmara.
+
+    I. É composta por Presidente, Vice-Presidente e dois Secretários.
+    II. Seu mandato é de quatro anos, igual ao dos vereadores.
+    III. É eleita por escrutínio secreto.
+    IV. É permitida a reeleição para o mesmo cargo na eleição seguinte.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - III e IV, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: D
+  comentario: 'Só a assertiva II erra: o mandato da Mesa é de dois anos. Quatro anos é o mandato do vereador. O
+    enunciado manda usar a Lei Orgânica, sem misturar com o Regimento.'
+  dica: Ache a assertiva com número e confira o número primeiro.
+  fonte: LOM, art. 25, caput e § 1º
+  conferido: true
+  comentarios:
+  - Inclui a II, que troca dois anos por quatro.
+  - Inclui a II, que erra a duração, e deixa de fora a I e a IV.
+  - As duas estão certas, mas falta a I, que traz os quatro cargos do § 1º.
+  - Certa. Só a duração do mandato foi trocada, na II.
+  - 'A II não está correta: são dois anos.'
+- numero: 6
+  materia: Itaitinga
+  assunto: it8
+  enunciado: |-
+    Sobre a isenção de tributos municipais na Lei Orgânica de Itaitinga, analise as assertivas.
+
+    I. Depende de lei de iniciativa do Prefeito.
+    II. Deve ser aprovada por dois terços da Câmara.
+    III. Depois de concedida, gera direito adquirido.
+    IV. É revogada de ofício quando o beneficiado deixa de cumprir as condições.
+
+    Estão corretas:
+  alternativas:
+  - I e III, apenas.
+  - I, II e IV, apenas.
+  - II e III, apenas.
+  - II, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: B
+  comentario: 'A assertiva III contraria a lei: benefício fiscal não gera direito adquirido. Por isso mesmo ele
+    pode ser revogado de ofício, isto é, sem pedido de ninguém, quando as condições deixam de existir.'
+  dica: Repare que a III e a IV brigam entre si. Uma das duas tem de cair.
+  fonte: LOM, art. 154, §§ 5º, 6º e 7º
+  conferido: true
+  comentarios:
+  - Inclui a III, que diz o contrário da lei.
+  - Certa. Só a III erra.
+  - Inclui a III e deixa de fora a I e a IV.
+  - Inclui a III, que diz o contrário da lei, e deixa de fora a I.
+  - A III não está correta, porque não há direito adquirido.
+- numero: 7
+  materia: Itaitinga
+  assunto: it8
+  enunciado: 'Quatro meses após o fim do mandato de uma vereadora, o irmão dela quer assinar com o Município de
+    Itaitinga um contrato de fornecimento, com condições negociadas só para ele. Pela Lei Orgânica, ele:'
+  alternativas:
+  - não pode, porque a proibição alcança parentes até o segundo grau, por até seis meses.
+  - pode, porque a proibição termina junto com o mandato.
+  - não pode, porque a proibição alcança parentes até o quarto grau, por até dois anos.
+  - pode, porque a proibição alcança só a vereadora e o cônjuge.
+  - pode, porque a proibição termina três meses após o mandato.
+  gabarito: A
+  comentario: Irmão é parente de segundo grau. A proibição de contratar continua por até seis meses depois do fim
+    da função, e só se passaram quatro. A exceção seria o contrato com cláusulas uniformes, iguais para todos.
+  dica: 'Resolva em três passos: grau de parentesco, tempo que passou e tipo de contrato.'
+  fonte: LOM, art. 142 e parágrafo único
+  conferido: true
+  comentarios:
+  - Certa. O parentesco e o prazo cabem na proibição.
+  - A proibição segue por até seis meses depois do mandato.
+  - 'A resposta é não, mas o motivo está errado: são segundo grau e seis meses.'
+  - Os parentes até o segundo grau também estão incluídos.
+  - O prazo é de até seis meses, não de três.
+- numero: 8
+  materia: Itaitinga
+  assunto: it8
+  enunciado: |-
+    Com base na Lei Orgânica de Itaitinga, associe cada dever ao seu prazo.
+
+    1. Até o último dia de cada mês
+    2. Até trinta dias após o fim de cada bimestre
+    3. Até junho de cada ano
+
+    ( ) Aprovar a lei de diretrizes orçamentárias.
+    ( ) Divulgar o montante de cada tributo arrecadado.
+    ( ) Publicar o relatório resumido da execução orçamentária.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 1, 2 e 3.
+  - 3, 2 e 1.
+  - 3, 1 e 2.
+  - 2, 1 e 3.
+  - 1, 3 e 2.
+  gabarito: C
+  comentario: A LDO é aprovada até junho. A arrecadação de cada tributo é divulgada todo mês. O relatório resumido
+    do orçamento sai a cada bimestre, até trinta dias depois que ele termina.
+  dica: Comece pela LDO, que é a data mais conhecida. Ela já elimina três sequências.
+  fonte: LOM, arts. 150 e 166, §§ 2º e 4º
+  conferido: true
+  comentarios:
+  - Erra os três prazos.
+  - A LDO está certa, mas os outros dois foram trocados entre si.
+  - Certa. LDO em junho, tributos por mês e relatório por bimestre.
+  - A divulgação dos tributos está certa, mas a LDO e o relatório foram trocados.
+  - O relatório está certo, mas a LDO e os tributos foram trocados.
+- numero: 9
+  materia: Itaitinga
+  assunto: it6
+  enunciado: 'Um servidor de Itaitinga, com remuneração de R$ 3.000,00, recebeu por engano um valor a mais e terá
+    de repor. Pelo limite do art. 61 do Estatuto para a reposição ao erário, a parcela mensal será de, no máximo:'
+  alternativas:
+  - R$ 150,00.
+  - R$ 300,00.
+  - R$ 600,00.
+  - R$ 750,00.
+  - R$ 900,00.
+  gabarito: B
+  comentario: Na reposição, a parcela vai até 10% da remuneração, e 10% de 3.000 são 300. Os R$ 750,00 saem dos
+    25%, que valem para a indenização por prejuízo.
+  dica: Repor pagamento a mais, 10. Indenizar dano, 25.
+  fonte: 'Lei 386/2010, art. 61; cálculo: 3.000 x 0,10 = 300'
+  conferido: false
+  comentarios:
+  - Isso é 5%.
+  - É 10% da remuneração.
+  - Isso é 20%.
+  - 25% é o limite da indenização.
+  - Isso é 30%.
+- numero: 10
+  materia: Itaitinga
+  assunto: it7
+  enunciado: |-
+    Conforme os arts. 133, 135 e 138 do Estatuto dos Servidores de Itaitinga, analise as assertivas sobre o direito de petição.
+
+    I. Quanto aos créditos das relações de trabalho, o direito de requerer prescreve em 5 anos.
+    II. A administração pode relevar a prescrição quando houver interesse público.
+    III. Os prazos são fatais e improrrogáveis, salvo motivo de força maior.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - II, apenas.
+  - I e II, apenas.
+  - II e III, apenas.
+  - I e III, apenas.
+  gabarito: E
+  comentario: A prescrição é de ordem pública e não pode ser relevada, ou seja, perdoada. A assertiva II inventa
+    uma exceção de interesse público. A única ressalva é a força maior, e ela trata dos prazos.
+  dica: Desconfie de exceção que aparece do nada.
+  fonte: Lei 386/2010, arts. 133, I, 135 e 138
+  conferido: true
+  comentarios:
+  - A III também está certa.
+  - A II contraria o art. 135.
+  - A II contraria o art. 135.
+  - A II contraria o art. 135.
+  - São as duas que repetem a lei.
+- numero: 11
+  materia: Itaitinga
+  assunto: it4
+  enunciado: 'A autorização para tratar de interesse particular de um servidor de Itaitinga foi cassada. Ele foi
+    notificado, teve o prazo prorrogado e, vencida a prorrogação, não se apresentou. De acordo com o art. 112 do
+    Estatuto, a situação caracteriza:'
+  alternativas:
+  - inassiduidade habitual.
+  - desistência da autorização.
+  - disponibilidade.
+  - insubordinação grave.
+  - abandono do cargo.
+  gabarito: E
+  comentario: O § 3º do art. 112 dá 30 dias, prorrogáveis por igual período. Passado o prazo sem apresentação, a
+    própria lei chama de abandono do cargo.
+  dica: 'Chamado, avisado e sumido: abandonou.'
+  fonte: Lei 386/2010, art. 112, § 3º
+  conferido: true
+  comentarios:
+  - Inassiduidade é falta salteada, em 12 meses.
+  - Desistir é voltar por vontade própria.
+  - Disponibilidade é para quem perdeu o cargo por extinção.
+  - O artigo não fala em insubordinação.
+  - É o nome dado pelo § 3º do art. 112.
+- numero: 12
+  materia: Itaitinga
+  assunto: it7
+  enunciado: 'Para apurar falta grave de um servidor, a autoridade de Itaitinga nomeou comissão de processo disciplinar
+    com três servidores efetivos, nenhum deles da Procuradoria Geral, presidida pelo mais antigo. Pelo art. 192
+    do Estatuto, com a redação da Lei nº 867/2023, a comissão está:'
+  alternativas:
+  - irregular, porque falta um membro da Procuradoria Geral, que deve presidi-la.
+  - irregular, porque deveria ter cinco membros.
+  - irregular, porque servidor não pode participar da comissão.
+  - regular, porque tem três membros.
+  - regular, porque o mais antigo deve presidi-la.
+  gabarito: A
+  comentario: O número de três está certo, e é isso que engana. Mas são dois servidores e um membro da Procuradoria
+    Geral do Município, e é este que preside.
+  dica: Número certo não garante composição certa.
+  fonte: Lei 386/2010, art. 192, com a redação da Lei 867/2023
+  conferido: true
+  comentarios:
+  - São dois servidores e um membro da Procuradoria, que preside.
+  - A comissão tem três membros.
+  - Dois dos três membros são servidores.
+  - O número confere, mas a composição não.
+  - Quem preside é o membro da Procuradoria.
+- numero: 13
+  materia: Itaitinga
+  assunto: it9
+  enunciado: 'Aprovado em concurso para agente municipal de trânsito de Itaitinga, um candidato de 19 anos tem ensino
+    médio completo e CNH definitiva apenas na categoria B. Considerando os requisitos do art. 33 da Lei Municipal
+    nº 1.003/2025 sobre idade, escolaridade e habilitação, ele:'
+  alternativas:
+  - atende aos três requisitos, porque a categoria B é a mínima exigida.
+  - não atende ao requisito de idade, porque a lei exige 21 anos.
+  - não atende ao requisito de escolaridade, porque a lei exige nível superior.
+  - não atende ao requisito de habilitação, porque falta a categoria A.
+  - não atende ao requisito de habilitação, porque a lei exige a categoria D.
+  gabarito: D
+  comentario: A lei pede 18 anos na convocação, ensino médio completo e CNH ou permissão no mínimo nas categorias
+    A e B. Ele só não tem a categoria A.
+  dica: Confira os requisitos um por um e risque os que ele cumpre.
+  fonte: Lei 1.003/2025, art. 33, II, VI e VII
+  conferido: true
+  comentarios:
+  - A lei pede no mínimo as categorias A e B, juntas.
+  - A idade mínima é de 18 anos na data da convocação.
+  - Basta o ensino médio completo.
+  - 'É o que falta: a lei exige A e B.'
+  - A categoria D não aparece entre os requisitos.
+- numero: 14
+  materia: Itaitinga
+  assunto: it9
+  enunciado: |-
+    Sobre o Demutran de Itaitinga, analise as assertivas conforme a Lei Municipal nº 1.003/2025.
+
+    I. Cabe ao Diretor Geral presidir a Comissão de Defesa Prévia.
+    II. O mandato dos membros da Jari é de, no máximo, dois anos.
+    III. A Jari julga recursos contra penalidade imposta pelo Demutran.
+    IV. O membro da Jari pode integrar, ao mesmo tempo, o Conselho Estadual de Trânsito.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e IV, apenas.
+  - I e III, apenas.
+  - I, III e IV, apenas.
+  - II, III e IV, apenas.
+  gabarito: C
+  comentario: 'A II troca mínimo por máximo: a lei diz no mínimo dois anos. A IV troca a proibição por permissão.
+    Sobram a I e a III.'
+  dica: Circule as palavras no mínimo, no máximo, pode e é vedado. São elas que mudam.
+  fonte: Lei 1.003/2025, arts. 5º, III, 13, 14, § 3º, e 15, § 1º
+  conferido: true
+  comentarios:
+  - A II erra, porque dois anos é o mínimo.
+  - 'As duas estão erradas: o prazo é mínimo e a participação no Cetran é vedada.'
+  - A I está no art. 5º, III, e a III está no art. 13.
+  - A IV erra, porque a lei veda compor o Cetran.
+  - A II e a IV são falsas, e faltou a I, que é verdadeira.
+- numero: 15
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'Em 14 de março de 2024, três leis declararam bens como patrimônio cultural de natureza imaterial de
+    Itaitinga. Segundo as ementas das Leis nº 923, 924 e 925/2024, esses bens são, nessa ordem:'
+  alternativas:
+  - Marcha para Jesus, Caminhada de Santo Antônio e Trezenas de São José.
+  - Marcha para Jesus, Caminhada de São José e Trezenas de Santo Antônio.
+  - Caminhada de São José, Marcha para Jesus e Trezenas de Santo Antônio.
+  - Marcha para Jesus, Caminhada de São José e Tapioca de Mandioca.
+  - Festa do Pau da Bandeira, Caminhada de São José e Trezenas de Santo Antônio.
+  gabarito: B
+  comentario: A ordem é marcha, caminhada e trezenas. A Caminhada é de São José e as Trezenas são de Santo Antônio,
+    cujos festejos duram treze noites em junho.
+  dica: Trezena lembra o dia 13, que é o de Santo Antônio.
+  fonte: Leis 923, 924 e 925/2024, ementas
+  conferido: true
+  comentarios:
+  - Os santos foram invertidos entre a Caminhada e as Trezenas.
+  - Bens, santos e ordem das leis estão certos.
+  - 'Os bens estão certos, mas a ordem não: a Lei 923 é a da Marcha.'
+  - A tapioca é de outra lei, a 678, de 2021.
+  - A Festa do Pau da Bandeira é evento de junho, mas não é o objeto da Lei 923.

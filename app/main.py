@@ -9,12 +9,13 @@ import logging
 from contextlib import asynccontextmanager
 
 from apscheduler.schedulers.background import BackgroundScheduler
-from fastapi import FastAPI
+from fastapi import Depends, FastAPI
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
+from sqlalchemy.orm import Session
 
 from app.config import BASE_DIR, settings
-from app.database import SessionLocal, init_db
+from app.database import SessionLocal, get_db, init_db
 from app.routers import (
     apoio,
     apostas,
@@ -35,7 +36,7 @@ from app.routers import (
     trilha,
 )
 from app.security import BasicAuthMiddleware
-from app.services import conteudo
+from app.services import conteudo, pacotes
 from app.services import simulado as provas
 from app.services.seed import importar_pasta
 
@@ -71,6 +72,11 @@ async def lifespan(app: FastAPI):
     # depois que a versao nova ja esta no ar.
     log.info("Conteudo de estudo: %d assuntos", len(conteudo.todos()))
     log.info("Simulados completos: %d provas", len(provas.todos()))
+    # Quiz que chegou pelo banco. Aqui a regra e a contraria: linha com defeito
+    # fica de fora e o app sobe do mesmo jeito.
+    with SessionLocal() as db:
+        pacotes.esquecer()
+        pacotes.sincronizar(db)
 
     hora, minuto = settings.cobranca_hora.split(":")
     scheduler.add_job(
@@ -104,12 +110,18 @@ class Estaticos(StaticFiles):
     """Arquivo estatico que o navegador confere a cada uso (304 se nao mudou).
 
     Sem Cache-Control o navegador inventa um prazo, de dias, e mistura folha de
-    estilo velha com tela nova.
+    estilo velha com tela nova. As imagens dos cenarios sao a excecao: sao as
+    pesadas, e a tela sempre as pede com a impressao do arquivo no endereco
+    (`?v=`), entao podem ficar guardadas no celular.
     """
 
-    def file_response(self, *args, **kwargs):
-        resposta = super().file_response(*args, **kwargs)
-        resposta.headers["Cache-Control"] = "no-cache"
+    async def get_response(self, path, scope):
+        resposta = await super().get_response(path, scope)
+        com_versao = b"v=" in scope.get("query_string", b"")
+        fixa = com_versao and path.replace("\\", "/").startswith("cenas/")
+        resposta.headers["Cache-Control"] = (
+            "private, max-age=31536000, immutable" if fixa else "no-cache"
+        )
         return resposta
 
 
@@ -137,9 +149,18 @@ def serviceworker() -> FileResponse:
     de onde ele vem, e precisamos do escopo "/" para o app instalar."""
     return FileResponse(ESTATICOS / "sw.js", media_type="application/javascript")
 
-app.include_router(paginas.router)
+
+def _pacotes_em_dia(db: Session = Depends(get_db)) -> None:
+    """Quiz gravado no banco aparece sem reiniciar (no maximo uma consulta
+    leve a cada 10 segundos; ver services/pacotes.py)."""
+    pacotes.sincronizar(db)
+
+
+EM_DIA = [Depends(_pacotes_em_dia)]
+
+app.include_router(paginas.router, dependencies=EM_DIA)
 app.include_router(planos.router)
-app.include_router(metas.router)
+app.include_router(metas.router, dependencies=EM_DIA)
 app.include_router(desempenho.router)
 app.include_router(materiais.router)
 app.include_router(registros.router)
@@ -147,10 +168,10 @@ app.include_router(apostas.router)
 app.include_router(cronograma.router)
 app.include_router(lei_seca.router)
 app.include_router(cobertura.router)
-app.include_router(erros.router)
+app.include_router(erros.router, dependencies=EM_DIA)
 app.include_router(tarefas.router)
-app.include_router(trilha.router)
-app.include_router(estudo.router)
-app.include_router(simulado.router)
+app.include_router(trilha.router, dependencies=EM_DIA)
+app.include_router(estudo.router, dependencies=EM_DIA)
+app.include_router(simulado.router, dependencies=EM_DIA)
 app.include_router(mapa.router)
-app.include_router(apoio.router)
+app.include_router(apoio.router, dependencies=EM_DIA)

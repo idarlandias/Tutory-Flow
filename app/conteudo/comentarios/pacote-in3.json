@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "fb8c0f15",
+  "comentarios": [
+   "O Word em português do Brasil usa letras próprias, e o B é o de salvar.",
+   "Documento em branco é Ctrl+O no Word em português do Brasil. O B salva.",
+   "Sublinhar é Ctrl+S no Word em português do Brasil. O B salva.",
+   "Negrito é Ctrl+N no Word em português do Brasil. O Ctrl+B é negrito no Writer.",
+   "Imprimir é Ctrl+P, no Word e no Writer. O B salva."
+  ]
+ },
+ "q02": {
+  "confere": "e26b6970",
+  "comentarios": [
+   "Salvar no Writer é Ctrl+S. Ctrl+B salva no Word em português do Brasil.",
+   "O Writer segue as letras do inglês, e B vem de bold, negrito.",
+   "Imprimir é Ctrl+P, tanto no Writer quanto no Word.",
+   "Quebra de página é Ctrl+Enter. Ela não depende de trecho selecionado.",
+   "Sublinhado no Writer é Ctrl+U, de underline."
+  ]
+ },
+ "q03": {
+  "confere": "fd122078",
+  "comentarios": [
+   "Tema é o conjunto de cores, fontes e efeitos visuais. Ele não é o movimento entre os slides.",
+   "Animação age em um elemento dentro do slide, como um texto ou uma imagem.",
+   "O efeito aparece na passagem de um slide para outro, e isso define a transição.",
+   "Layout é a posição dos espaços para título, texto e imagem no slide.",
+   "Folheto é um jeito de imprimir vários slides por página."
+  ]
+ },
+ "q04": {
+  "confere": "99951847",
+  "comentarios": [
+   "Ela mostra miniaturas e serve para mudar a ordem dos slides. Não insere imagem em todos.",
+   "Ela mostra só o texto dos slides. O brasão é uma imagem e deve ir no Slide Mestre.",
+   "Ele serve para ver a apresentação com controles simples, não para editar os slides.",
+   "O que entra nele aparece nos slides ligados a ele. Basta uma inserção para os 40.",
+   "Ela cuida do efeito na passagem entre slides. Não repete imagem em todos eles."
+  ]
+ },
+ "q05": {
+  "confere": "693bf99f",
+  "comentarios": [
+   "Negrito e maiúsculas mudam só a aparência. O Word não reconhece o trecho como título.",
+   "Bordas e sombreamento são só enfeite visual. O sumário procura estilos de título.",
+   "Nota de rodapé traz uma explicação no fim da página. Ela não marca capítulos.",
+   "O sumário mostra os números de página, mas eles não dizem ao Word o que é capítulo.",
+   "O sumário é montado a partir desses estilos, como Título 1. Sem eles, o Word não acha os capítulos."
+  ]
+ },
+ "q06": {
+  "confere": "70e72fb7",
+  "comentarios": [
+   "O Shift faz a apresentação começar do slide atual, que é o 7.",
+   "Esc encerra a apresentação. Ele não a inicia.",
+   "Ctrl+M insere um slide novo. Ele não inicia a apresentação.",
+   "F5 sozinho começa do primeiro slide. Para partir do 7, falta o Shift.",
+   "Ctrl+P abre a impressão. Ele não inicia a apresentação."
+  ]
+ },
+ "q07": {
+  "confere": "59962f01",
+  "comentarios": [
+   "Quebra de linha e margem não separam o cabeçalho. Só uma nova seção permite um diferente.",
+   "Cada seção pode ter o seu cabeçalho. Sem desligar o vínculo, ele repetiria o da seção de antes.",
+   "A quebra de página só leva o texto para outra folha. O cabeçalho continua o mesmo.",
+   "O sumário lista os títulos com as páginas. Ele não altera o cabeçalho.",
+   "A tabela organiza dados em linhas e colunas. Ela não muda o cabeçalho das páginas."
+  ]
+ },
+ "q08": {
+  "confere": "e84965db",
+  "comentarios": [
+   "Anotações imprime o slide com as notas do orador abaixo dele. O pedido é vários slides por folha.",
+   "Estrutura de tópicos imprime só o texto, sem as imagens dos slides.",
+   "É a opção que reúne vários slides em cada página, boa para entregar ao público.",
+   "Slide mestre serve para editar o visual de todos os slides. Não é a opção para reunir vários na folha.",
+   "Essa opção imprime um slide por página. O pedido é vários em cada folha."
+  ]
+ },
+ "q09": {
+  "confere": "4cd1364e",
+  "comentarios": [
+   "A .docx é documento de texto do Word. Ela não abre apresentação.",
+   "A .pptx abre na tela de edição, justamente o que a equipe quer evitar.",
+   "A .potx é modelo do PowerPoint, usado como ponto de partida para novas apresentações.",
+   "O s lembra show: o arquivo abre direto na exibição dos slides.",
+   "A .pptm é a apresentação que aceita macros. Ela também abre para edição."
+  ]
+ },
+ "q10": {
+  "confere": "ade4de5a",
+  "comentarios": [
+   "Parece funcionar, mas qualquer mudança no texto de antes desloca o parágrafo. O certo é a quebra de página.",
+   "Tab só avança o cursor na linha. O parágrafo sairia do lugar com qualquer mudança no texto.",
+   "Mudar o espaçamento altera a aparência da página 2 e não prende o parágrafo no topo da 3.",
+   "F7 abre a verificação ortográfica. Ele não muda de página.",
+   "O atalho insere uma quebra de página. O parágrafo começa em página nova, mesmo que o texto anterior mude."
+  ]
+ }
+}

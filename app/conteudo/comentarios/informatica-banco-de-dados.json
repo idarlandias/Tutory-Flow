@@ -1,0 +1,110 @@
+{
+ "q01": {
+  "confere": "7935536e",
+  "comentarios": [
+   "Planilha faz cálculos e tabelas simples, como o Excel. Quem gerencia um banco de dados é o SGBD.",
+   "A sigla já diz: sistema gerenciador de banco de dados. É o programa, como MySQL ou PostgreSQL.",
+   "Metadado é dado sobre o dado, como o nome e o tipo de um campo. Não é um programa.",
+   "Navegador serve para abrir sites, como o Chrome. Ele não cria nem protege o banco de dados."
+  ]
+ },
+ "q02": {
+  "confere": "4fbb5f27",
+  "comentarios": [
+   "A linha reúne todos os dados de um item, como um veículo. Também é chamada de tupla.",
+   "Campo é a coluna, que guarda um só tipo de dado, como a cor. A linha é o registro.",
+   "Atributo é outro nome da coluna. A linha se chama registro ou tupla.",
+   "O banco de dados é o conjunto todo, com suas tabelas. A linha é só um registro dentro de uma delas."
+  ]
+ },
+ "q03": {
+  "confere": "c9439651",
+  "comentarios": [
+   "Ela não pode se repetir em caso algum. Se repetisse, não daria para saber qual é o registro.",
+   "Ela não pode ficar vazia. Além de não se repetir, precisa sempre ter um valor.",
+   "Para ordenar existe o ORDER BY. O papel da chave primária é identificar cada registro.",
+   "As duas condições valem juntas: sem repetição e sem valor nulo. Só assim cada linha é única."
+  ]
+ },
+ "q04": {
+  "confere": "852d5183",
+  "comentarios": [
+   "Chave composta é a formada por mais de um campo que identifica a própria tabela. Aqui há um campo que aponta para outra.",
+   "Ele aponta para a chave primária de outra tabela, e é assim que MULTAS se liga a VEICULOS.",
+   "Metadado descreve os dados, como o tipo do campo. A placa é um dado guardado que liga duas tabelas.",
+   "Consulta é o pedido que busca dados no banco. A placa é um campo da tabela, não uma busca."
+  ]
+ },
+ "q05": {
+  "confere": "8f57a306",
+  "comentarios": [
+   "Seria 1:1 se cada veículo só pudesse ter uma multa. O enunciado diz que ele pode ter várias.",
+   "Seria N:N se uma multa também pudesse ser de vários veículos. Cada multa é de um só.",
+   "Um veículo tem várias multas, e cada multa volta para um só veículo. É o caso de um para muitos.",
+   "Relacionamento existe justamente entre tabelas diferentes. Aqui a ligação é pela placa."
+  ]
+ },
+ "q06": {
+  "confere": "0b1e7869",
+  "comentarios": [
+   "É o único que passa nos dois testes: é preto e é de 2020, depois de 2016.",
+   "CCC3C33 é preto, mas é de 2015, e o comando pede ano maior que 2016. O AND exige as duas condições.",
+   "BBB2B22 é de 2018, mas é branco. O comando pede cor preta e ano maior que 2016.",
+   "BBB2B22 passa no ano, mas é branco. Com AND, a linha precisa cumprir as duas condições."
+  ]
+ },
+ "q07": {
+  "confere": "9ab61d20",
+  "comentarios": [
+   "INSERT inclui registros novos. Para mudar os que já existem, o comando é UPDATE.",
+   "SELECT só consulta e mostra os dados. Ele não muda nada.",
+   "UPDATE atualiza os dados de linhas que já existem, em geral com WHERE para escolher quais.",
+   "ALTER muda a estrutura da tabela, como criar uma coluna. O conteúdo dos registros muda com UPDATE."
+  ]
+ },
+ "q08": {
+  "confere": "74ad2ee2",
+  "comentarios": [
+   "Sem WHERE não há filtro, então todas as linhas saem. A tabela vazia continua existindo.",
+   "O comando não para no primeiro registro. Sem filtro, ele atinge todas as linhas.",
+   "Quem elimina a tabela e a estrutura é o DROP TABLE. O DELETE só apaga linhas.",
+   "O WHERE é opcional no DELETE. Sem ele, o comando roda e apaga todas as linhas."
+  ]
+ },
+ "q09": {
+  "confere": "e11c1967",
+  "comentarios": [
+   "Durabilidade é não perder o que já foi confirmado. O caso fala de tudo ou nada.",
+   "Redundância é dado repetido sem necessidade. Não é propriedade de transação.",
+   "Atomicidade é tudo ou nada: ou a transação inteira acontece, ou nada dela vale.",
+   "Cardinalidade é a quantidade na relação entre tabelas, como 1:N. Não trata de transação."
+  ]
+ },
+ "q10": {
+  "confere": "70580fdc",
+  "comentarios": [
+   "Registros são as linhas com o conteúdo guardado. Nome, tipo e tamanho descrevem os campos.",
+   "São dados sobre os dados: descrevem a estrutura dos campos, não o que está guardado neles.",
+   "Transação é um conjunto de operações feito como uma coisa só. Não descreve campos.",
+   "Relatório organiza os dados para apresentar ou imprimir. Não é a descrição dos campos."
+  ]
+ },
+ "q11": {
+  "confere": "2238548d",
+  "comentarios": [
+   "O relatório organiza os dados para imprimir. Quem filtra por critério é a consulta.",
+   "A macro automatiza ações repetidas. Para selecionar registros por critério, usa-se a consulta.",
+   "O módulo guarda código de programação. Para filtrar registros, o objeto próprio é a consulta.",
+   "Ela filtra os registros que atendem aos critérios e pode juntar dados de várias tabelas."
+  ]
+ },
+ "q12": {
+  "confere": "26644dd7",
+  "comentarios": [
+   "A ordem está invertida: 82 sozinho é dado, e a frase com unidade e lugar é informação.",
+   "Metadado descreveria o campo, como seu nome ou tipo. O 82 é dado, e a frase já é informação.",
+   "O 82 sozinho não informa nada, é só dado. E a frase não descreve um campo; ela dá contexto ao valor.",
+   "Sozinho, 82 é valor bruto. Com km/h e o local da medida, ele ganha sentido e vira informação."
+  ]
+ }
+}

@@ -1,0 +1,60 @@
+{% extends "visual_base.html" %}
+{% block titulo %}{{ simulado.nome }} · Simulado · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, semaforo %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}cheia{% endblock %}
+
+{% block palco %}
+<div class="centro">
+  <div class="barra-q"><a class="redondo" href="/simulado" aria-label="Voltar aos simulados">{{ ico('x') }}</a></div>
+  {{ semaforo('a' if aberto else 'r') }}
+  <h1>{{ simulado.nome }}</h1>
+  <p class="fraco" style="margin-top: 8px; font-size: 17px">{{ simulado.banca }}. O relógio começa quando você tocar em começar, e dá para pausar.</p>
+  <div class="fatos">
+    <div><b>{{ simulado.questoes | length }}</b>questões</div>
+    <div><b>{{ simulado.duracao_minutos | hm }}</b>de prova</div>
+    <div><b>A a {{ simulado.letras[-1] }}</b>opções</div>
+    <div><b>{{ simulado.minimo_total | pontos }}</b>pontos para passar</div>
+  </div>
+
+  {% if aberto %}
+  <a class="b1" href="/simulado/prova/{{ aberto.id }}">Continuar a prova {{ ico('seta') }}</a>
+  <p style="margin: 12px 0; line-height: 1.4">Prova em andamento{{ ', pausada' if aberto.pausado }}: {{ respondidas }} de {{ simulado.questoes | length }} respondidas, restam {{ restante | relogio }}.</p>
+  <form method="post" action="/simulado/prova/{{ aberto.id }}/descartar" data-confirmar="Descartar esta tentativa? As respostas marcadas são apagadas e ela não conta como nota.">
+    <button class="b2">Descartar tentativa</button>
+  </form>
+  {% else %}
+  <form method="post" action="/simulado/{{ simulado.chave }}/iniciar">
+    <button class="b1">Começar a prova {{ ico('seta') }}</button>
+  </form>
+  {% endif %}
+
+  <section class="secao">
+    <h2>Para passar</h2>
+    <p style="margin: 8px 0 14px; line-height: 1.4">{{ simulado.minimo_total | pontos }} de {{ simulado.total_de_pontos | pontos }} pontos no total e o mínimo de acertos em cada matéria.</p>
+    <ul class="regra">
+      {% for r in simulado.regra %}
+      <li><b>{{ r.materia }}</b> {{ r.questoes }} {{ 'questão' if r.questoes == 1 else 'questões' }} de {{ r.pontos_cada | pontos }} {{ 'ponto' if r.pontos_cada == 1 else 'pontos' }}, mínimo de {{ r.minimo_de_acertos }} {{ 'acerto' if r.minimo_de_acertos == 1 else 'acertos' }}</li>
+      {% endfor %}
+    </ul>
+    {% if simulado.observacao %}<p class="fraco" style="margin-top: 12px">{{ simulado.observacao }}</p>{% endif %}
+    {% if simulado.sem_conferencia %}
+    <p class="conferir" style="margin-top: 16px">{{ simulado.sem_conferencia | length }} {{ 'questão' if simulado.sem_conferencia | length == 1 else 'questões' }} sem segunda conferência ({{ simulado.sem_conferencia | join(', ') }}). No gabarito elas vêm marcadas.</p>
+    {% endif %}
+  </section>
+
+  {% if feitos %}
+  <section class="secao">
+    <h2>{{ 'Suas últimas tentativas' if tentativas > 1 else 'Sua última tentativa' }}</h2>
+    <ul class="perdas">
+      {% for f in feitos %}
+      <li><a class="cresce" href="/simulado/prova/{{ f.id }}"><b>{{ f.pontos | pontos }} pontos, {{ f.acertos }} de {{ f.total }}</b>{{ f.entregue_em.strftime('%d/%m/%Y') }}</a>
+        <span class="{{ 'ok' if f.aprovado else 'nao' }}" style="font-weight: 800">{{ 'passou' if f.aprovado else 'não passou' }}</span></li>
+      {% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

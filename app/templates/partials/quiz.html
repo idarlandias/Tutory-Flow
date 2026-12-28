@@ -1,0 +1,74 @@
+{# Pecas da base visual nova. As imagens vem de app/static/cenas (modelos em
+   assets/cenas) e o endereco leva a impressao do arquivo: `cenas(nome)`. #}
+
+{% macro ico(nome, classe='') -%}
+{%- set DESENHOS = {
+  'certo': 'M5 12.8l4.6 4.7L19 7.5',
+  'x': 'M6 6l12 12M18 6 6 18',
+  'seta': 'M5 12h14M13 6l6 6-6 6',
+  'volta': 'M19 12H5M11 6l-6 6 6 6',
+  'baixo': 'M6 9l6 6 6-6',
+  'refazer': 'M4 5v5h5M4.6 15a8 8 0 1 0 1.2-8L4 10',
+  'bandeira': 'M6 21V4M6 5h11l-2 4 2 4H6',
+  'som': 'M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11',
+  'pausa': 'M8 5v14M16 5v14',
+  'tema': 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z',
+} -%}
+<svg class="ico {{ classe }}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ DESENHOS[nome] }}"/></svg>
+{%- endmacro %}
+
+{# cenario 3D de fundo. So a imagem do tema em uso (dia ou noite) e baixada. #}
+{% macro cena(tema, larga=true) -%}
+<div class="cena{{ ' larga' if larga }}" aria-hidden="true"
+     data-prof="{{ cenas(tema ~ '-prof') }}" data-prof-larga="{{ cenas(tema ~ '-prof-largo') }}"
+     style="--dia: url('{{ cenas(tema ~ '-dia') }}'); --noite: url('{{ cenas(tema ~ '-noite') }}'); --dia-larga: url('{{ cenas(tema ~ '-dia-largo') }}'); --noite-larga: url('{{ cenas(tema ~ '-noite-largo') }}')"></div>
+{%- endmacro %}
+
+{% macro figura(nome, classe='', lado=96) -%}
+<img src="{{ cenas(nome) }}" alt="" class="{{ classe }}" width="{{ lado }}" height="{{ lado }}" loading="lazy" decoding="async">
+{%- endmacro %}
+
+{% macro semaforo(luz) -%}
+<img src="{{ cenas('semaforo-' ~ luz) }}" alt="" class="sema" width="180" height="360" decoding="async">
+{%- endmacro %}
+
+{% macro ouvir(alvo, rotulo='Ouvir') -%}
+<button type="button" data-ouvir="{{ alvo }}" aria-pressed="false" class="ouvir">{{ ico('som') }} <span data-ouvir-rotulo>{{ rotulo }}</span></button>
+{%- endmacro %}
+
+{% macro velocidade() -%}
+<label data-ouvir-controle class="velocidade">Velocidade da voz
+  <select data-ouvir-velocidade>
+    <option value="0.8">0,8x</option><option value="0.9">0,9x</option><option value="1" selected>1x</option>
+    <option value="1.1">1,1x</option><option value="1.25">1,25x</option><option value="1.5">1,5x</option>
+  </select>
+</label>
+{%- endmacro %}
+
+{# enunciado grande: letra menor quando o texto e comprido #}
+{% macro enunciado(texto, marca='h1') -%}
+<{{ marca }} class="enunciado{{ ' longo' if texto | length > 260 }}" tabindex="-1" data-foco>{{ texto | textoprova }}</{{ marca }}>
+{%- endmacro %}
+
+{# alternativas ja corrigidas: o que voce marcou, a certa e o porque de cada
+   uma. `itens`: letra, texto, certa, marcada, comentario #}
+{% macro corrigidas(itens) -%}
+<ul class="alternativas">
+  {% for a in itens %}
+  <li class="alt fim {{ 'certa' if a.certa else ('errada' if a.marcada else 'fora') }}">
+    <span class="lente">{% if a.certa %}{{ ico('certo') }}{% elif a.marcada %}{{ ico('x') }}{% else %}{{ a.letra }}{% endif %}</span>
+    <div class="texto">
+      {% if a.certa and a.marcada %}<p class="selo">{{ a.letra }}, você acertou</p>
+      {% elif a.certa %}<p class="selo">{{ a.letra }}, a certa</p>
+      {% elif a.marcada %}<p class="selo">{{ a.letra }}, a que você marcou</p>{% endif %}
+      <p class="diz">{{ a.texto | textoprova }}</p>
+      {% if a.comentario %}<p class="porque">{{ a.comentario }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro a_conferir(motivo='') -%}
+<p class="conferir"><b>A conferir.</b> {{ motivo or 'Questão sem segunda conferência na fonte oficial.' }}</p>
+{%- endmacro %}

@@ -2,10 +2,12 @@
 from __future__ import annotations
 
 import hashlib
+import re
 from datetime import date, timedelta
 from functools import lru_cache
 
 from fastapi.templating import Jinja2Templates
+from markupsafe import Markup, escape
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
@@ -26,8 +28,6 @@ ROTULO_TIPO = {
 
 def _pt(texto):
     """Acento so na tela: o banco guarda os nomes sem acento (ver acentos.py)."""
-    from markupsafe import Markup
-
     from app.services.acentos import acentuar
 
     pronto = acentuar(texto)
@@ -102,7 +102,27 @@ def _estatico(nome: str) -> str:
     return f"/static/{nome}?v={hashlib.sha256(conteudo).hexdigest()[:10]}"
 
 
+@lru_cache(maxsize=None)
+def _cena(nome: str) -> str:
+    """Endereco de uma imagem do cenario 3D (app/static/cenas). A impressao vai
+    no endereco, entao o navegador pode guardar a imagem para sempre."""
+    return _estatico(f"cenas/{nome}.webp")
+
+
+_DESTAQUE = re.compile(r"\*\*(.+?)\*\*", re.S)
+
+
+def _texto_de_prova(texto: str | None) -> Markup:
+    """Texto de prova para a tela: escapa tudo e so entao transforma o
+    `**destaque**` do arquivo em negrito sublinhado. A quebra de linha fica por
+    conta do CSS (white-space: pre-line)."""
+    seguro = str(escape(texto or ""))
+    return Markup(_DESTAQUE.sub(r'<strong class="destaque">\1</strong>', seguro))
+
+
 templates.env.globals["estatico"] = _estatico
+templates.env.globals["cenas"] = _cena
+templates.env.filters["textoprova"] = _texto_de_prova
 templates.env.globals["lei_seca_da"] = _lei_seca_da
 templates.env.globals["vigencia"] = vigencia
 templates.env.globals["conteudo_do"] = _conteudo_do

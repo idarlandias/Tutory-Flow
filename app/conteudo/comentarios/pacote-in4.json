@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "d8847029",
+  "comentarios": [
+   "A fórmula desceu 3 linhas: C2 vira C5. Os dois cifrões mantêm $F$1 no lugar.",
+   "C2 não tem cifrão, então acompanha a cópia: 3 linhas abaixo, vira C5.",
+   "$F$1 tem cifrão na coluna e na linha. Ele não muda para $F$4 na cópia.",
+   "A cópia desceu na mesma coluna. Muda o número da linha, C5, e não a letra da coluna.",
+   "Copiar não apaga os cifrões nem muda a célula travada. $F$1 continua $F$1."
+  ]
+ },
+ "q02": {
+  "confere": "9160e983",
+  "comentarios": [
+   "100 é o resultado de =SOMA(A1:A4), com dois-pontos. O ponto e vírgula pega só A1 e A4.",
+   "O ponto e vírgula separa as células: a conta usa só A1 e A4, 10 + 40 = 50.",
+   "70 é A3 + A4, 30 + 40. A fórmula pede A1 e A4: 10 + 40 = 50.",
+   "90 deixa de fora o A1. A fórmula soma A1 e A4: 10 + 40 = 50.",
+   "400 é 10 vezes 40. A função SOMA soma: 10 + 40 = 50."
+  ]
+ },
+ "q03": {
+  "confere": "94c0f3e5",
+  "comentarios": [
+   "2 conta só o 7 e o 9, como se o critério fosse \">6\". O sinal de igual inclui os dois 6.",
+   "28 é a soma de 7, 6, 9 e 6. CONT.SE conta as células, e elas são 4.",
+   "Atendem ao critério 7, 6, 9 e 6. O sinal de igual faz o 6 entrar nas duas vezes.",
+   "O 6 aparece duas vezes, e cada célula conta. São 7, 6, 9 e 6, ou seja, 4.",
+   "6 é o total de células do intervalo. O 4 e o 3 são menores que 6 e ficam de fora."
+  ]
+ },
+ "q04": {
+  "confere": "653723b2",
+  "comentarios": [
+   "O 5 está certo, mas o zero também é número. CONT.NÚM conta 7, 5, 0 e 9, que são 4.",
+   "A ordem está invertida: há 4 números, e 5 células não vazias, porque o texto entra na segunda função.",
+   "O 4 está certo, mas a célula vazia não entra em CONT.VALORES. São 5 não vazias, não 6.",
+   "Os números são 7, 5, 0 e 9. Na segunda função entra também o texto \"falta\", e a vazia fica fora.",
+   "O zero ficou de fora nas duas contas, mas ele é um valor. O certo é 4 e 5."
+  ]
+ },
+ "q05": {
+  "confere": "b5e703a8",
+  "comentarios": [
+   "4,8 é 24 dividido por 5, como se a célula vazia contasse. O divisor é 4, e o resultado é 6.",
+   "8 é 24 dividido por 3, como se o zero não contasse. O zero entra, e a conta é 24 ÷ 4 = 6.",
+   "12 é o maior valor, resultado da função MÁXIMO. A média é 24 ÷ 4 = 6.",
+   "24 é a soma. Falta dividir pela quantidade de números, que é 4: dá 6.",
+   "A soma é 24, e há 4 células com número, contando o zero e sem a vazia: 24 ÷ 4 = 6."
+  ]
+ },
+ "q06": {
+  "confere": "7f18c7be",
+  "comentarios": [
+   "4 + 6 = 10, e 10 é maior ou igual a 10. O teste é verdadeiro, e a função mostra o primeiro texto.",
+   "Essa palavra só apareceria se a fórmula fosse apenas o teste. O SE mostra o texto escolhido: Apto.",
+   "Esse texto só sairia se a soma fosse menor que 10. Ela é igual a 10, e o >= aceita a igualdade.",
+   "10 é a soma usada no teste. A função SE mostra o texto escolhido, não a conta.",
+   "O teste 10 >= 10 é verdadeiro. E a função SE mostra o texto, não o resultado do teste."
+  ]
+ },
+ "q07": {
+  "confere": "811e6a72",
+  "comentarios": [
+   "80 soma 2 + 3 antes de tudo, mas não há parênteses. O certo é 2 + 3 x 16 = 50.",
+   "Primeiro a potência, 16. Depois 3 x 16 = 48. Por fim, 2 + 48 = 50.",
+   "400 calcula da esquerda para a direita e eleva tudo no fim. A potência vem antes: 2 + 3 x 16 = 50.",
+   "26 troca a potência por 4 x 2 = 8. Mas 4 ao quadrado é 4 x 4 = 16, e a conta dá 50.",
+   "146 eleva 3 x 4 ao quadrado. A potência vale só para o 4: 3 x 16 = 48, mais 2, dá 50."
+  ]
+ },
+ "q08": {
+  "confere": "b7c828b4",
+  "comentarios": [
+   "Ela destaca as células que seguem uma regra, com cor, por exemplo. As outras linhas continuam na tela.",
+   "Ela só muda a ordem das linhas. As multas dos outros bairros continuariam aparecendo.",
+   "Ele esconde as linhas que não atendem ao critério e mostra tudo de novo quando é limpo.",
+   "Ela define o trecho que vai para o papel. O pedido é ver só o Centro na tela.",
+   "Ela insere a função SOMA. Não esconde linha nenhuma."
+  ]
+ },
+ "q09": {
+  "confere": "0fdf9695",
+  "comentarios": [
+   "O de linhas mostra a evolução ao longo do tempo. Aqui há um único mês.",
+   "O de dispersão mostra a relação entre dois conjuntos de números, não a parte de um total.",
+   "O de radar compara vários itens em eixos que saem do centro. Ele não mostra a fatia do total.",
+   "Cada fatia mostra a parte de um tipo de infração no total. É o que \"participação percentual\" pede.",
+   "O de ações mostra a variação de preços, como abertura e fechamento. Não serve para partes de um total."
+  ]
+ },
+ "q10": {
+  "confere": "318e7d55",
+  "comentarios": [
+   "F2 coloca a célula em modo de edição. Quem coloca e tira os cifrões é F4.",
+   "F9 recalcula as planilhas no Excel. Quem coloca e tira os cifrões é F4.",
+   "F5 abre a caixa Ir para no Excel. Quem muda o tipo de referência é F4.",
+   "F7 abre a verificação ortográfica. Quem muda o tipo de referência é F4.",
+   "A cada toque, a referência passa por $A$1, A$1, $A1 e volta a A1."
+  ]
+ }
+}

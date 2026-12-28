@@ -13,11 +13,10 @@ fonte:
     Perfil Básico Municipal de Itaitinga 2016 e mais 6
   url: https://www.itaitinga.ce.gov.br/omunicipio.php
   conferido_em: '2026-12-24'
-aviso: 'Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam
-  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. As
-  fontes não batem em três pontos, e por isso não há questão sobre eles: o número da lei de criação (11.927 ou 3.338),
-  a distância até Fortaleza (27 km em linha reta no IPECE, outro valor em outras fontes) e o limite com Maracanaú.
-  Também não achei lei municipal que declare o padroeiro nem a lista completa de feriados municipais.'
+aviso: Conteúdo importado da página de estudos em 24/12/2026. As questões passaram por segunda leitura e citam a
+  fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. A distância
+  até Fortaleza e o limite com Maracanaú mudam conforme a fonte. Leia no enunciado qual fonte vale. O assunto dos dados que mudam conforme a fonte explica
+  as duas versões.
 resumo:
 - titulo: Como a banca cobra
   pontos:
@@ -36,20 +35,20 @@ resumo:
   pontos:
   - texto: 27 de março de 1992 é a data da emancipação e o aniversário do Município.
     base: Lei Estadual 11.927/1992
-  - texto: O território saiu de Pacatuba. O IBGE registra que o novo Município foi formado pelos distritos de Itapó
-      e Gereraú.
-    base: Lei Estadual 11.927/1992
+  - texto: O território saiu de Pacatuba. A lei formou o Município com os distritos de Itaitinga e Gereraú. O IBGE
+      chama o primeiro também de Itapó, o nome antigo.
+    base: Lei Estadual 11.927/1992, art. 1º
   - texto: A Câmara Municipal foi instalada em 1º de janeiro de 1993, no começo da primeira legislatura.
-  - texto: 'Divergência entre fontes: o IBGE e a Prefeitura citam a Lei 11.927. O perfil do IPECE e uma página da
-      Câmara trazem o número 3.338. A data, 27/03/1992, é a do IBGE e a da Prefeitura. Para 1917, o IBGE põe Cajazeiras
-      em Pacatuba e a Prefeitura, em União.'
+  - texto: 'Número da lei: vale 11.927. O número 3.338, que aparece no perfil do IPECE e em uma página da Câmara,
+      é de uma lei de 1956 que criou Itaiçaba. Para 1917, o próprio IBGE diverge: uma página põe Cajazeiras em Pacatuba
+      e outra, em União.'
 - titulo: Lugar e vizinhos
   pontos:
   - texto: Fica na Região Metropolitana de Fortaleza, às margens da BR-116, com altitude média de 67 m.
-  - texto: 'Vizinhos: Fortaleza e Eusébio ao norte, Aquiraz a leste, Horizonte e Guaiúba ao sul, Pacatuba a oeste.
-      O IPECE inclui também Maracanaú, ao norte.'
-  - texto: A área é de cerca de 151 km². O clima é tropical quente, com chuvas concentradas de janeiro a maio, segundo
-      o IPECE.
+  - texto: 'Vizinhos pela Lei Estadual 16.821/2019: Fortaleza ao norte; Eusébio, Aquiraz e Horizonte a leste; Guaiúba
+      ao sul; Pacatuba e Guaiúba a oeste. O IPECE traz outra divisão e inclui Maracanaú ao norte.'
+  - texto: A área é de 153,686 km², no dado atual do IBGE. O clima é tropical quente, com chuvas concentradas de
+      janeiro a maio, segundo o IPECE.
   - texto: 'População: o Censo de 2010 contou 35.817 moradores. O de 2022 contou cerca de 64,6 mil, um dos maiores
       crescimentos do Ceará.'
 - titulo: Nome e símbolos
@@ -117,7 +116,7 @@ flashcards:
   base: IBGE, formação administrativa
 - id: c03
   frente: Quais distritos formaram o novo Município?
-  verso: Itapó e Gereraú.
+  verso: Itaitinga (antes chamado Itapó) e Gereraú.
   base: IBGE, formação administrativa
 - id: c04
   frente: Quais foram os três nomes antigos do distrito, em ordem?
@@ -136,7 +135,7 @@ flashcards:
   verso: Riacho das pedras brancas, na tradução da Prefeitura.
   base: 'Do tupi: itá é pedra e tinga é branco'
 - id: c08
-  frente: Quais Municípios ficam ao sul de Itaitinga?
+  frente: Segundo o IPECE, quais Municípios ficam ao sul de Itaitinga?
   verso: Horizonte e Guaiúba.
   base: IPECE, perfil municipal
 - id: c09
@@ -271,7 +270,7 @@ questoes:
   correta: C
   base: Lei 961/2025, art. 4º
   explicacao: 'As colunas laterais são verde e azul, e a do meio é branca, onde fica o brasão. Amarelo e vermelho
-    não são cores das colunas. Dica: Ligue as cores à paisagem: verde da serra, azul da água e branco da pedra.'
+    não são cores das colunas. Dica: Decore a ordem: verde, branca e azul. A lei não explica o significado das cores.'
 - id: q09
   enunciado: 'No brasão de Itaitinga, instituído pela Lei Municipal 961/2025, o marrão sobre a pedra lapidada destaca:'
   alternativas:

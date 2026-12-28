@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "029b1bdc",
+  "comentarios": [
+   "Os agentes estão todos dentro do grupo dos servidores, que não tem nenhum estagiário.",
+   "A premissa diz que todo agente é servidor, não o contrário. Inverter o todo não é permitido.",
+   "Se um agente fosse estagiário, haveria um servidor estagiário, e a segunda frase proíbe isso.",
+   "Pode ser verdade na vida real, mas as premissas não garantem. Só vale o que elas obrigam.",
+   "Agente é servidor, e nenhum servidor é estagiário. Então nenhum estagiário pode ser agente."
+  ]
+ },
+ "q02": {
+  "confere": "f8c5fd67",
+  "comentarios": [
+   "Nenhum vai longe demais. Se metade estava licenciada, essa frase e a original são falsas ao mesmo tempo.",
+   "Um único veículo sem licença já derruba o todos. Por isso a negação é pelo menos um não estava.",
+   "A frase só repete a original com outras palavras: se nenhum sem licença foi fiscalizado, todos estavam licenciados.",
+   "Isso é o mesmo que dizer nenhum estava licenciado. Para negar o todos, basta um que não estivesse.",
+   "Algum estava licenciado não contraria o todos. A negação precisa de algum que não estivesse."
+  ]
+ },
+ "q03": {
+  "confere": "afe45fee",
+  "comentarios": [
+   "Dá 15 quando se esquece de tirar quem não usa nenhum: 135 − 120. O certo é 135 − 105 = 30.",
+   "45 são os que usam só moto (75 − 30). Os que usam os dois são 30.",
+   "Usam pelo menos um 120 − 15 = 105. Como 75 + 60 = 135, os 30 a mais foram contados duas vezes.",
+   "60 é o total de quem usa carro. Desses, 30 usam também moto.",
+   "105 são os que usam pelo menos um dos dois. Quem usa ambos são 135 − 105 = 30."
+  ]
+ },
+ "q04": {
+  "confere": "5f5fa0f1",
+  "comentarios": [
+   "8 é o número dos que acertaram as três. Os que erraram as três são 110 − 96 = 14.",
+   "Dá 22 quando se esquece de somar de volta os 8 que acertaram as três. A união é 96, e 110 − 96 = 14.",
+   "Erraram tudo os que estão fora da união de 96: 110 − 96 = 14, não 30.",
+   "Acertaram ao menos uma 135 − 47 + 8 = 96. De 110, sobram 14.",
+   "96 são os que acertaram pelo menos uma questão. A pergunta quer o resto: 110 − 96 = 14."
+  ]
+ },
+ "q05": {
+  "confere": "606e3c6e",
+  "comentarios": [
+   "94 é só o dobro de 47. A regra é dobrar e somar 1: 95.",
+   "71 repete a última diferença, 24. As diferenças dobram (3, 6, 12, 24), e a próxima é 48.",
+   "96 é o dobro mais 2. A regra é o dobro mais 1, como em 2 × 23 + 1 = 47.",
+   "93 é o dobro menos 1. A regra soma 1: 2 × 47 + 1 = 95.",
+   "Cada termo é o dobro do anterior mais 1. De 47 vai a 94 + 1 = 95."
+  ]
+ },
+ "q06": {
+  "confere": "3c275f3c",
+  "comentarios": [
+   "Os saltos são 2, 3, 4 e 5, então o próximo é 6. De 15 (O) vai a 21, a letra U.",
+   "T é a letra 20, um salto de 5 a partir do O. O salto 5 já foi usado, e agora é 6.",
+   "S é a letra 19, um salto de 4. Depois de 2, 3, 4 e 5, o salto é 6 e cai no U.",
+   "V é a letra 22, um salto de 7 a partir do O. O próximo salto é 6, que cai no U.",
+   "R é a letra 18, um salto de 3. Os saltos só crescem, e o próximo é 6: letra U."
+  ]
+ },
+ "q07": {
+  "confere": "7c2af37c",
+  "comentarios": [
+   "O triângulo é a segunda figura, com resto 2. Mas 138 ÷ 5 deixa resto 3.",
+   "138 = 5 × 27 + 3. O resto 3 indica a terceira figura do bloco, o quadrado.",
+   "O losango é a quarta figura, com resto 4. Mas 138 ÷ 5 deixa resto 3.",
+   "A estrela é a quinta figura, com resto zero, como na posição 140. A 138 deixa resto 3.",
+   "O círculo é a primeira figura, com resto 1, como na posição 136. A 138 deixa resto 3."
+  ]
+ },
+ "q08": {
+  "confere": "bdf5c4c6",
+  "comentarios": [
+   "Quinta seria com resto 5. São 153 dias, que deixam resto 6 na divisão por 7: sexta-feira.",
+   "Cairia no sábado se o número de dias fosse múltiplo de 7. São 153, que deixam resto 6.",
+   "São 153 dias, ou 21 semanas e 6 dias. Sábado mais 6 é sexta-feira.",
+   "Segunda seria com resto 2. São 153 dias, que deixam resto 6: sexta-feira.",
+   "Domingo é um dia depois do sábado. O resto é 6, que equivale a voltar um dia: sexta-feira."
+  ]
+ },
+ "q09": {
+  "confere": "c78ffa9a",
+  "comentarios": [
+   "1900 termina em 00 e não é múltiplo de 400, então não foi bissexto.",
+   "2026 não é múltiplo de 4: 4 × 506 = 2024, e sobram 2.",
+   "2100 é múltiplo de 4, mas termina em 00 e não é múltiplo de 400.",
+   "Ano terminado em 00 precisa ser múltiplo de 400, e 2400 = 400 × 6.",
+   "2300 termina em 00 e não é múltiplo de 400: a divisão dá 5,75."
+  ]
+ },
+ "q10": {
+  "confere": "652535c6",
+  "comentarios": [
+   "Depois de 4 dias há plantão, mas é uma sexta-feira. Precisa ser múltiplo de 4 e de 7.",
+   "11 é 4 + 7, e somar não indica encontro. Depois de 11 dias não é segunda nem dia de plantão.",
+   "Depois de 14 dias é segunda, mas 14 não é múltiplo de 4, então ele está de folga.",
+   "Depois de 21 dias é segunda, mas 21 não é múltiplo de 4, então ele está de folga.",
+   "O plantão volta a cada 4 dias e a segunda, a cada 7. O menor múltiplo comum é 28."
+  ]
+ }
+}

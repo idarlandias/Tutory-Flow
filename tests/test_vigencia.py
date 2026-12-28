@@ -59,12 +59,20 @@ def test_norma_posterior_a_jaguaribe_ja_valia_no_edital_de_itaitinga():
 
 def test_toda_norma_de_2026_citada_tem_data_conferida():
     d = vigencia.dados()
-    datadas = {*d["posteriores"], *d["anteriores"], *d["futuras"]}
+    datadas = {*d["posteriores"], *d["anteriores"], *d["futuras"], *d["municipais"]}
     citadas = set()
     for pasta in ("conteudo", "simulados"):
         for arq in (RAIZ / pasta).glob("*.yaml"):
             citadas |= _normas(" ".join(arq.read_text(encoding="utf-8").split()))
     assert citadas - datadas == set()
+
+
+def test_lei_municipal_de_itaitinga_so_aparece_no_conteudo_de_itaitinga():
+    municipais = set(vigencia.dados()["municipais"])
+    for c in servico.todos():
+        texto = " ".join(str(v) for x in (*c.cartoes, *c.questoes) for v in vars(x).values())
+        if _normas(texto) & municipais:
+            assert c.rotulo == "Itaitinga", c.chave
 
 
 def test_item_que_cita_norma_posterior_tem_aviso():

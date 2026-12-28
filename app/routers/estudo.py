@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from datetime import date
+from math import ceil
 
 from fastapi import APIRouter, Depends, Form, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
@@ -12,8 +13,9 @@ from app.models import Meta, ProvaEstudo, StatusMeta
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
 from app.services import estudo as motor
-from app.services import lei_seca
-from app.services.conteudo import LETRAS
+from app.services import lei_seca, pacotes, quiz, temas
+from app.services import simulado as provas
+from app.services.conteudo import LETRAS, Questao
 
 router = APIRouter(prefix="/estudo", tags=["estudo"])
 
@@ -49,44 +51,21 @@ def _cartao_da_vez(db: Session, escopo: str) -> dict:
 # ------------------------------------------------------------------ indice
 @router.get("", response_class=HTMLResponse)
 def indice(request: Request, db: Session = Depends(get_db)):
-    ultimas = motor.ultimas_provas(db)
-    itens = [
-        {
-            "conteudo": c,
-            "cartoes": motor.situacao_dos_cartoes(db, c),
-            "prova": ultimas.get(c.chave),
-            "passou": bool(ultimas.get(c.chave) and motor.passou(ultimas[c.chave])),
-        }
-        for c in acervo.todos()
-    ]
     plano = plano_ativo(db)
+    itens = quiz.assuntos(db, plano)
     # quantos assuntos do plano ja tem conteudo: mostra o tamanho real do acervo
-    nomes = (
-        {a.nome for d in plano.edital.disciplinas for a in d.assuntos} if plano else set()
-    )
-    # a lista segue a ordem em que o plano manda estudar, agrupada por materia
-    posicao = (
-        {
-            a.nome: (i, j)
-            for i, d in enumerate(plano.edital.disciplinas)
-            for j, a in enumerate(d.assuntos)
-        }
-        if plano
-        else {}
-    )
-    fora_do_plano = (len(posicao), 0)
-    # conteudo de pacote cobre varios assuntos: vale o que o plano manda estudar antes
-    def ordem(item):
-        c = item["conteudo"]
-        return (min(posicao.get(n, fora_do_plano) for n in c.assuntos), c.pacote, c.titulo)
-
-    itens.sort(key=ordem)
+    nomes = set(quiz.posicoes(plano))
     grupos: dict[str, dict] = {}
     for item in itens:
-        grupo = grupos.setdefault(item["conteudo"].rotulo, {"rotulo": item["conteudo"].rotulo, "itens": []})
+        rotulo = item["conteudo"].rotulo
+        grupo = grupos.setdefault(
+            rotulo, {"rotulo": rotulo, "tema": temas.do_conteudo(item["conteudo"]), "itens": []}
+        )
         grupo["itens"].append(item)
     for grupo in grupos.values():
         grupo["dominados"] = sum(1 for i in grupo["itens"] if i["passou"])
+    aberta = motor.ultima_aberta(db)
+    seguinte = acervo.por_chave(aberta.conteudo_chave) if aberta else quiz.seguinte(itens)
     return templates.TemplateResponse(
         request,
         "estudo.html",
@@ -94,9 +73,14 @@ def indice(request: Request, db: Session = Depends(get_db)):
             "plano": plano,
             "itens": itens,
             "grupos": list(grupos.values()),
+            "novos": quiz.novidades(itens),
+            "aberta": aberta,
+            "seguinte": seguinte,
+            "tema": temas.do_conteudo(seguinte) if seguinte else temas.PADRAO,
+            "defeitos": pacotes.defeitos(),
             "dominados": sum(1 for i in itens if i["passou"]),
-            "cartoes_aprendidos": sum(i["cartoes"]["aprendidos"] for i in itens),
-            "cartoes_total": sum(i["cartoes"]["total"] for i in itens),
+            "questoes": sum(len(i["conteudo"].questoes) for i in itens),
+            "simulados": len(provas.todos()),
             "para_hoje": motor.cartoes_para_hoje(db),
             "assuntos_do_plano": len(nomes),
             "com_conteudo": len(nomes & {n for c in acervo.todos() for n in c.assuntos}),
@@ -138,32 +122,60 @@ def responder_cartao(
     return RedirectResponse(destino, status_code=303)
 
 
-# ----------------------------------------------------------- mini-simulado
+# ------------------------------------------------- quiz (o mini-simulado)
+def _alternativas(resposta, questao: Questao) -> list[dict]:
+    """As alternativas na ordem sorteada para a tela. A letra e a da tela; o
+    comentario acompanha a alternativa, e nao a posicao."""
+    return [
+        {
+            "posicao": i,
+            "letra": LETRAS[i],
+            "texto": questao.alternativas[LETRAS.index(letra)],
+            "comentario": questao.comentario(letra),
+            "certa": letra == questao.correta,
+            "marcada": letra == resposta.marcada,
+        }
+        for i, letra in enumerate(resposta.embaralho)
+    ]
+
+
+def _acertou(resposta) -> bool | None:
+    """None enquanto a questao esta em branco."""
+    if not resposta.marcada:
+        return None
+    questao = acervo.questao(resposta.questao_chave)
+    return bool(questao and resposta.marcada == questao.correta)
+
+
+def _sequencia(acertos: list[bool | None]) -> tuple[int, int]:
+    """(acertos seguidos no fim da lista, maior sequencia da lista)."""
+    atual = maior = 0
+    for certo in acertos:
+        atual = atual + 1 if certo else 0
+        maior = max(maior, atual)
+    return atual, maior
+
+
 @router.get("/prova/{prova_id}", response_class=HTMLResponse)
 def ver_prova(prova_id: int, request: Request, q: int = 0, db: Session = Depends(get_db)):
     prova = _prova(db, prova_id)
     conteudo = acervo.por_chave(prova.conteudo_chave)
-    plano = plano_ativo(db)
+    comum = {
+        "plano": plano_ativo(db),
+        "prova": prova,
+        "conteudo": conteudo,
+        "tema": temas.do_conteudo(conteudo),
+    }
 
     if prova.concluida_em:
         linhas = []
         for r in prova.respostas:
             questao = acervo.questao(r.questao_chave)
-            if questao is None:  # questao retirada do acervo depois da prova
+            # questao retirada (ou refeita com outro numero de alternativas)
+            if questao is None or len(questao.alternativas) != len(r.embaralho):
                 continue
             linhas.append(
-                {
-                    "resposta": r,
-                    "questao": questao,
-                    "alternativas": [
-                        {
-                            "texto": questao.alternativas[LETRAS.index(letra)],
-                            "certa": letra == questao.correta,
-                            "marcada": letra == r.marcada,
-                        }
-                        for letra in r.embaralho
-                    ],
-                }
+                {"resposta": r, "questao": questao, "alternativas": _alternativas(r, questao)}
             )
         meta = db.get(Meta, prova.meta_id) if prova.meta_id else None
         # prova aberta num dia e entregue em outro marcaria horas que nao
@@ -175,11 +187,12 @@ def ver_prova(prova_id: int, request: Request, q: int = 0, db: Session = Depends
             request,
             "estudo_resultado.html",
             {
-                "plano": plano,
-                "prova": prova,
-                "conteudo": conteudo,
+                **comum,
                 "linhas": linhas,
                 "passou": motor.passou(prova),
+                "faltaram": max(0, ceil(motor.TAXA_PARA_PASSAR * prova.total) - prova.acertos),
+                "erradas": len(motor.erradas(prova)),
+                "melhor_sequencia": _sequencia([r.correta for r in prova.respostas])[1],
                 "taxa_para_passar": motor.TAXA_PARA_PASSAR,
                 "meta": meta if meta and meta.status == StatusMeta.PENDENTE else None,
                 "minutos_meta": minutos_meta,
@@ -193,24 +206,28 @@ def ver_prova(prova_id: int, request: Request, q: int = 0, db: Session = Depends
     ordem = q if 1 <= q <= len(respostas) else (em_branco[0] if em_branco else len(respostas))
     atual = respostas[ordem - 1]
     questao = acervo.questao(atual.questao_chave)
-    if questao is None:
-        raise HTTPException(404, "Questão retirada do acervo; inicie outro mini-simulado")
+    if questao is None or len(questao.alternativas) != len(atual.embaralho):
+        raise HTTPException(404, "Questão retirada do acervo; inicie outro quiz")
+    acertos = [_acertou(r) for r in respostas]
+    alternativas = _alternativas(atual, questao)
     return templates.TemplateResponse(
         request,
         "estudo_prova.html",
         {
-            "plano": plano,
-            "prova": prova,
-            "conteudo": conteudo,
+            **comum,
             "atual": atual,
             "questao": questao,
-            "alternativas": [
-                {"posicao": i, "texto": questao.alternativas[LETRAS.index(letra)],
-                 "marcada": letra == atual.marcada}
-                for i, letra in enumerate(atual.embaralho)
-            ],
+            "alternativas": alternativas,
+            "letra_certa": next(a["letra"] for a in alternativas if a["certa"]),
             "respostas": respostas,
-            "em_branco": em_branco,
+            "passos": [
+                {True: "certa", False: "errada", None: ""}[certo]
+                or ("agora" if r.ordem == ordem else "")
+                for r, certo in zip(respostas, acertos)
+            ],
+            "seguidas": _sequencia([a for a in acertos[:ordem] if a is not None])[0],
+            # a proxima em branco depois desta; se nao houver, a primeira
+            "proxima": next((o for o in em_branco if o > ordem), em_branco[0] if em_branco else 0),
         },
     )
 
@@ -222,19 +239,20 @@ def responder_prova(
     posicao: int = Form(...),
     db: Session = Depends(get_db),
 ):
+    """Grava a resposta e volta para a mesma questao, ja corrigida. A primeira
+    resposta e a que vale: depois dela o gabarito esta na tela, e trocar
+    faria do 80% um numero sem sentido."""
     prova = _prova(db, prova_id)
     if prova.concluida_em:
         return RedirectResponse(f"/estudo/prova/{prova.id}", status_code=303)
-    try:
-        motor.marcar(db, prova, ordem, posicao)
-    except ValueError as erro:
-        raise HTTPException(422, str(erro)) from erro
-    db.commit()
-    # segue para a proxima em branco depois desta; se nao houver, a primeira
-    # em branco; com tudo respondido, fica nesta, onde aparece o "Entregar"
-    em_branco = [r.ordem for r in prova.respostas if not r.marcada]
-    proxima = next((o for o in em_branco if o > ordem), em_branco[0] if em_branco else ordem)
-    return RedirectResponse(f"/estudo/prova/{prova.id}?q={proxima}", status_code=303)
+    resposta = next((r for r in prova.respostas if r.ordem == ordem), None)
+    if resposta is None or not resposta.marcada or not 0 <= posicao < len(resposta.embaralho):
+        try:
+            motor.marcar(db, prova, ordem, posicao)
+        except ValueError as erro:
+            raise HTTPException(422, str(erro)) from erro
+        db.commit()
+    return RedirectResponse(f"/estudo/prova/{prova.id}?q={ordem}", status_code=303)
 
 
 @router.post("/prova/{prova_id}/entregar")
@@ -244,6 +262,15 @@ def entregar_prova(prova_id: int, db: Session = Depends(get_db)):
     db.commit()
     sufixo = f"?caderno={no_caderno}" if no_caderno else ""
     return RedirectResponse(f"/estudo/prova/{prova.id}{sufixo}", status_code=303)
+
+
+@router.post("/prova/{prova_id}/refazer")
+def refazer_prova(prova_id: int, db: Session = Depends(get_db)):
+    """Rodada so com as que errou. Nao mexe no "dominado", que continua vindo
+    do ultimo quiz completo do assunto."""
+    nova = motor.refazer_erros(db, _prova(db, prova_id))
+    db.commit()
+    return RedirectResponse(f"/estudo/prova/{nova.id if nova else prova_id}", status_code=303)
 
 
 # ---------------------------------------------------------------- assunto
@@ -257,9 +284,11 @@ def assunto(chave: str, request: Request, db: Session = Depends(get_db)):
         {
             "plano": plano_ativo(db),
             "conteudo": conteudo,
+            "tema": temas.do_conteudo(conteudo),
             "cartoes": motor.situacao_dos_cartoes(db, conteudo),
             "prova": ultima,
             "passou": bool(ultima and motor.passou(ultima)),
+            "erradas": len(motor.erradas(ultima)) if ultima else 0,
             "em_aberto": motor.prova_em_aberto(db, conteudo),
             "hoje": date.today(),
         },
