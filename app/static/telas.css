@@ -81,7 +81,8 @@ html[data-tema="claro"] .vista { background-image: var(--dia); }
 .tira { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 10px 14px; background: var(--campo); color: var(--campo-tinta); }
 .tira img { width: 52px; height: 52px; object-fit: contain; flex: none; }
 .tira b { flex: 1; font-size: 20px; font-weight: 900; }
-.verso .dentro { flex: 1; display: flex; flex-direction: column; padding: 16px 22px 20px; }
+.verso .dentro { flex: 1 0 auto; display: flex; flex-direction: column; padding: 16px 22px 20px; }
+.verso .dentro > * { flex: none; }
 .verso .era { color: var(--tinta2); font-size: 15px; line-height: 1.38; }
 .resposta { margin: auto 0; padding: 16px 0; }
 .resposta p { font-size: 23px; font-weight: 800; line-height: 1.32; }
