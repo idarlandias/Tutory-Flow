@@ -237,6 +237,19 @@ O script so leva datas, bancas e o cabecalho das provas, e para se achar um
 link no que vai gravar. As frases de exemplo das seis trocas vem marcadas
 como nao conferidas com a lei, e a tela avisa.
 
+### Matematica na mao (`app/exatas`, `/exatas`)
+
+Contas geradas por codigo, sem API: a mesma semente da sempre a mesma conta, em
+fracao exata, com cinco alternativas em que cada errada nasce de um erro comum.
+
+- `nucleo.py`: numero exato, passo, alternativa, atalho e o sorteio.
+- `barra.py`, `circulos.py`, `casos.py`, `contagens.py`: um arquivo por desenho.
+- `catalogo.py`: as 20 habilidades, em que ordem e para qual prova.
+- `app/services/exatas.py`: a ajuda some em cinco degraus e volta quando a pessoa
+  tropeca. Dominar e acertar 4 das 5 ultimas "como na prova"; volta em 7 dias.
+- `tests/test_exatas_contas.py`: refaz cada conta so pelo enunciado, por outro
+  caminho. Habilidade nova so entra com o seu juiz la.
+
 ## Editais disponiveis
 
 | Arquivo | Edital | Data da prova |

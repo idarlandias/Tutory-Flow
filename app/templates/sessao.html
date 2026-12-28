@@ -27,7 +27,7 @@
   </div>
   {% set NOMES = {'voltas': 'Voltas do dia', 'misto': 'Mini-simulado misturado'} %}
   {% set FIGURAS = {'voltas': 'icone-fogo', 'misto': 'icone-medalha'} %}
-  {% set VERBO = {'licao': 'Lição', 'resumo': 'Tapar os buracos', 'quiz': 'Quiz'} %}
+  {% set VERBO = {'licao': 'Lição', 'exatas': 'Matemática na mão', 'resumo': 'Tapar os buracos', 'quiz': 'Quiz'} %}
   <ol class="roteiro">
     {% for p in passos %}
     <li class="{{ 'feito' if p.feito else ('agora' if loop.index0 == atual) }}">

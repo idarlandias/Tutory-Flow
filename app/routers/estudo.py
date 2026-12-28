@@ -9,6 +9,7 @@ from fastapi.responses import HTMLResponse, RedirectResponse
 from sqlalchemy.orm import Session
 
 from app.database import get_db
+from app.exatas import catalogo as exatas
 from app.models import Meta, ProvaEstudo, StatusMeta
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
@@ -303,6 +304,7 @@ def assunto(chave: str, request: Request, db: Session = Depends(get_db)):
             "erradas": len(motor.erradas(ultima)) if ultima else 0,
             "em_aberto": motor.prova_em_aberto(db, conteudo),
             "hoje": date.today(),
+            "exatas": [h for h in exatas.TODAS if h.assunto in conteudo.assuntos],
         },
     )
 

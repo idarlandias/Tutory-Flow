@@ -1,0 +1,68 @@
+{% extends "visual_base.html" %}
+{# A porta de "Matematica na mao": um botao que ja sabe o que vem agora e, embaixo, a lista inteira. #}
+{% block titulo %}Matemática na mão · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, cena %}
+{% import "partials/exatas_desenhos.html" as des %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('exatas.css') }}">{% endblock %}
+{% block tema %}logica{% endblock %}
+{% block topo_classe %}sobre{% endblock %}
+{% block palco_classe %}tem-barra exatas{% endblock %}
+
+{% macro linha(s) %}
+{% set h = s.habilidade %}
+<form method="post" action="/exatas/{{ h.chave }}/treinar" id="{{ h.chave }}">
+  <button class="linha-quiz">
+    {{ des.icone(h.maquina.chave) }}
+    <span class="cresce"><b>{{ h.nome }}</b>
+      <small>{% if s.dominada %}{{ 'Hora de rever' if s.rever else 'Dominada: ' ~ s.certas ~ ' de ' ~ s.na_prova ~ ' como na prova' }}{% elif s.na_prova %}Como na prova: {{ s.certas }} de {{ s.na_prova }}. Domina com 4 em 5{% elif s.feitos %}{{ NIVEIS[s.nivel] }}{% else %}Pesa em {{ h.cai_em }}{% endif %}</small>
+      <span class="degraus" role="img" aria-label="Degrau {{ s.nivel }} de 5">{% for i in range(1, 6) %}<i class="{{ 'cheio' if s.dominada or (s.feitos and i < s.nivel) else 'agora' if s.feitos and i == s.nivel }}"></i>{% endfor %}</span></span>
+    {{ ico('certo' if s.dominada and not s.rever else 'seta') }}
+  </button>
+</form>
+{% endmacro %}
+
+{% block palco %}
+<section class="heroi">
+  {{ cena('logica') }}
+  <div class="centro" style="padding-top: 64px">
+    <h1>Matemática na mão</h1>
+    <p class="sub">{{ dominadas }} de {{ situacoes | length }} tipos de conta dominados</p>
+  </div>
+</section>
+
+<div class="centro">
+  <div class="sobe">
+    {% if aberto and aberta_em %}
+    <a class="grande" href="/exatas/treino/{{ aberto.id }}"><span class="fala"><b>Continuar</b><small>{{ 'Misturado' if aberto.modo == 'misto' else aberta_em.nome }}</small></span><span class="redondo">{{ ico('seta') }}</span></a>
+    {% else %}
+    <form method="post" action="/exatas/{{ vez.habilidade.chave }}/treinar"><button class="grande"><span class="fala"><b>{{ 'Rever' if vez.rever else 'Seguir' if vez.feitos else 'Começar' }}</b><small>{{ vez.habilidade.nome }}</small></span><span class="redondo">{{ ico('seta') }}</span></button></form>
+    {% endif %}
+    <div class="dupla">
+      {% if mistura %}
+      <form method="post" action="/exatas/misturar"><button class="azulejo"><span class="topo">Misturar {{ ico('refazer') }}</span><span>Primeiro diga qual desenho resolve</span></button></form>
+      {% else %}
+      <p class="azulejo apagado"><span class="topo">Misturar</span><span>Abre com dois desenhos em “como na prova”</span></p>
+      {% endif %}
+      <p class="azulejo"><span class="topo">3 de 5</span><span>É o mínimo de lógica e matemática em Itaitinga</span></p>
+    </div>
+  </div>
+
+  <section class="secao">
+    <h2>Como funciona</h2>
+    <p class="fraco" style="margin-top: 6px">Você vê uma conta pronta, depois fecha o último passo, depois os dois últimos, depois todos. No fim, faz como na prova. Errou, o app mostra em que passo você se perdeu e devolve a ajuda. Os números mudam toda vez.</p>
+  </section>
+
+  {% for n, (nome, porque) in grupos.items() %}
+  <section class="secao">
+    <h2>{{ nome }}</h2>
+    <p class="fraco" style="margin-top: 6px">{{ porque }}</p>
+    <div class="novos">{% for s in situacoes if s.habilidade.grupo == n %}{{ linha(s) }}{% endfor %}</div>
+  </section>
+  {% endfor %}
+
+  <section class="secao">
+    <h2>Deixe para o fim</h2>
+    <p class="fraco" style="margin-top: 6px">Geometria, contagem e probabilidade apareceram pouco nas provas que contamos e tomam muito tempo. Não têm treino aqui: ficam nos <a href="/estudo">quizzes de lógica</a>.</p>
+  </section>
+</div>
+{% endblock %}
