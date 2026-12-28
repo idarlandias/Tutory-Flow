@@ -89,12 +89,14 @@ def _por_materia(itens: list[dict]) -> list[tuple[str, list[dict]]]:
 
 @router.get("/licoes", response_class=HTMLResponse)
 def indice(request: Request, db: Session = Depends(get_db)):
-    feitas = metodo.situacao(db).licoes_feitas
-    itens = [{"licao": x, "feita": x.chave in feitas} for x in licoes.todas()]
+    """A licao de agora com o motivo, o que vem depois e a lista inteira. Quem
+    decide e a fila do metodo, a mesma da sessao e da tela Hoje."""
+    plano, s = plano_ativo(db), metodo.situacao(db)
+    itens = [{"licao": x, "feita": x.chave in s.licoes_feitas} for x in metodo.licoes_em_ordem(plano)]
+    indicado = metodo.comece_por_aqui(db, plano, s)
     return templates.TemplateResponse(request, "licoes.html", {
         "itens": itens, "grupos": _por_materia(itens), "feitas": sum(i["feita"] for i in itens),
-        "tema": temas.TEMAS[next((i["licao"].tema for i in itens if not i["feita"]), "transito")],
-        "proxima": next((i["licao"] for i in itens if not i["feita"]), None),
+        "tema": temas.TEMAS[indicado["agora"]["tema"] if indicado["agora"] else "transito"], "plano": plano, **indicado,
     })
 
 

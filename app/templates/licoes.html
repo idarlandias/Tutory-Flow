@@ -1,18 +1,40 @@
 {% extends "visual_base.html" %}
+{# Primeiro o que fazer agora e por que; depois os proximos passos; a lista
+   inteira fica embaixo, para quem quer escolher. #}
 {% block titulo %}Lições · Tutory-Flow{% endblock %}
 {% from "partials/quiz.html" import ico, figura %}
-{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% from "partials/telas.html" import barra, provas, passo_curto %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-dia.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
 {% block tema %}{{ tema.chave }}{% endblock %}
 {% block palco %}
 <header class="campo sessao-topo"><div class="centro">
   <h1>Lições</h1>
-  <p class="sub">Um caso, sua tentativa, a regra em português claro e o desenho. A letra da lei, ou a regra de gramática, vem no fim, já com sentido.</p>
+  <p class="sub">{% if not agora %}Você fez todas. Agora o que segura é voltar.{% elif feitas %}A próxima já está escolhida.{% else %}Não precisa escolher. Toque no botão e comece.{% endif %}</p>
 </div></header>
 <div class="centro">
-  {% if proxima %}
-  <div class="sobe"><a class="grande" href="/licao/{{ proxima.chave }}"><span class="fala"><b>{{ proxima.nome }}</b><small>{{ proxima.minutos }} minutos, {{ proxima.ideias | length }} ideias</small></span><span class="redondo">{{ ico('seta') }}</span></a></div>
+  {% if agora %}
+  <div class="sobe"><a class="grande" href="{{ agora.href }}"><span class="fala"><span class="olho">{{ 'Agora é esta' if feitas else 'Comece por aqui' }}</span><b>{{ passo_curto(agora) }}</b><small>{{ agora.minutos }} minutos{% if agora.ideias %}, {{ agora.ideias }} ideias{% endif %}</small></span><span class="redondo">{{ ico('seta') }}</span></a></div>
+  <section class="porque" aria-label="Por que esta primeiro">
+    {% if agora.pontos %}<p class="numerao"><b>{{ agora.pontos }}</b><span>{{ 'ponto' if agora.pontos == 1 else 'pontos' }} em jogo, somando as suas provas (estimativa)</span></p>{% endif %}
+    <p class="motivo">{{ agora.motivo }}</p>
+    {% if agora.fichas %}<p class="cai-em"><b>Cai em</b> {{ provas(agora.fichas) }}</p>{% endif %}
+  </section>
+  {% else %}
+  <div class="sobe"><a class="grande" href="/sessao"><span class="fala"><span class="olho">As {{ itens | length }} lições estão feitas</span><b>Sessão de hoje</b><small>O que você errou volta, com quiz e mini-simulado</small></span><span class="redondo">{{ ico('seta') }}</span></a></div>
   {% endif %}
-  <p class="fraco" style="margin-top: 18px">{{ feitas }} de {{ itens | length }} feitas</p>
+  {% if depois %}
+  <h2 class="secao-passos">{{ 'Depois dela' if agora else 'O que vem agora' }}</h2>
+  <ol class="roteiro seguintes">
+    {% for p in depois %}
+    <li><a href="{{ p.href }}"><span class="bola">{{ figura('icone-' ~ p.tema, '', 84) }}</span>
+      <span class="cresce"><b>{{ passo_curto(p) }}</b><small>{{ p.motivo }}</small></span>
+      <span class="min">{{ p.minutos }} min</span></a></li>
+    {% endfor %}
+  </ol>
+  {% if plano %}<p class="fraco">A <a href="/sessao">Sessão de hoje</a> segue esta mesma fila{% if agora and sessao %} e abre com {{ passo_curto(sessao) }}{% endif %}. <a href="/metodo">Como o app escolhe</a></p>{% endif %}
+  {% endif %}
+  <h2 class="materia-licoes todas">A lista toda <small>{{ feitas }} de {{ itens | length }} feitas</small></h2>
+  {{ barra(feitas / (itens | length) * 100 if itens else 0, 'ok', feitas ~ ' de ' ~ (itens | length) ~ ' lições feitas') }}
   {% if grupos | length > 1 %}<nav class="ir-para" aria-label="Matérias">{% for nome, do_grupo in grupos %}<a href="#m-{{ loop.index }}">{{ nome }}</a>{% endfor %}</nav>{% endif %}
   {% for nome, do_grupo in grupos %}
   {% if grupos | length > 1 %}<h2 class="materia-licoes" id="m-{{ loop.index }}">{{ nome }} <small>{{ do_grupo | selectattr('feita') | list | length }} de {{ do_grupo | length }}</small></h2>{% endif %}

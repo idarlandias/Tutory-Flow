@@ -1,0 +1,176 @@
+# O que cai: quantas questoes de provas reais cada assunto teve. Daqui sai a
+# ordem das licoes e o motivo que a tela mostra (app/services/o_que_cai.py).
+#
+# Conta de cada assunto: pontos da materia na prova x questoes do assunto / de.
+# Soma das tres provas de 2027: J = Jaguaribe (100 pontos), T = Itaitinga
+# transito (70), G = Itaitinga guarda (70).
+#
+# LIMITE, para nao prometer o que a amostra nao da: sao poucas provas, lidas em
+# resumo de pagina, uma questao por assunto principal. Serve para ordenar, nao
+# para prever nota. Nenhum texto de prova entra aqui, so a contagem.
+# `mostra: false` = usada na conta, mas nao citada na tela.
+
+amostras:
+  # Consulpam 2022 a 2026, nivel medio, contada em 28/12/2026. Fora: 1 questao
+  # de vozes verbais, que nao esta no edital de Jaguaribe.
+  portugues-j: { provas: J, pontos: 25, de: 103, cadernos: 10, materia: portugues }
+  # IDIB 2019 a 2026, contada em 28/12/2026: 161 questoes, 127 delas de assunto
+  # que esta no edital de Itaitinga. 15 pontos em cada uma das duas provas.
+  portugues-i: { provas: TG, pontos: 30, de: 127, cadernos: 13, materia: portugues }
+  # Consulpam, agente de transito: Iraucuba 2022, Guaraciaba e Olinda 2024,
+  # Aquiraz 2026. Contagem a mao em analise/CONTAGEM_MANUAL.md.
+  transito-j: { provas: J, pontos: 30, de: 50, cadernos: 4, materia: transito }
+  # IDIB, agente de transito: Araguaina 2026 e AMMPLA (Petrolina) 2024. Das
+  # especificas, 62 sao de assunto do edital de Itaitinga: 43 de transito e 19
+  # de direito. Os 40 pontos foram divididos nessa proporcao.
+  transito-i: { provas: T, pontos: 27.7, de: 43, cadernos: 2, materia: transito }
+  direito-i: { provas: T, pontos: 12.3, de: 19, cadernos: 2, materia: direito, mostra: false }
+  # 21 provas de guarda (4 do IDIB, 17 de outras bancas, 2019 a 2026): so CF
+  # art. 5 e 144, penal, processo penal e leis especiais do edital. Nas 4 do IDIB
+  # isso foi 49 de 104 questoes especificas, ou 19 dos 40 pontos. O resto da
+  # guarda (administrativo, CTB, outros artigos da CF) ainda nao foi contado.
+  guarda: { provas: G, pontos: 19, de: 319, cadernos: 21, materia: guarda }
+  # Consulpam, 13 provas de nivel medio (penal, 4): fatia em % por palavra-chave,
+  # a mesma de seeds/consulpam-2026-jaguaribe-amt.yaml.
+  constitucional-j: { provas: J, pontos: 10, de: 100, cadernos: 13, materia: direito, mostra: false }
+  administrativo-j: { provas: J, pontos: 12.5, de: 100, cadernos: 13, materia: direito, mostra: false }
+  penal-j: { provas: J, pontos: 5, de: 100, cadernos: 4, materia: direito, mostra: false }
+  logica-j: { provas: J, pontos: 10, de: 100, cadernos: 13, materia: logica, mostra: false }
+  informatica-j: { provas: J, pontos: 7.5, de: 100, cadernos: 13, materia: informatica, mostra: false }
+  # IDIB 2026: as 40 questoes mais novas de raciocinio logico no QConcursos.
+  logica-i: { provas: TG, pontos: 10, de: 40, cadernos: 0, materia: logica, mostra: false }
+
+# como a tela chama cada materia contada
+materias:
+  portugues: { de: Português, em: em Português }
+  transito: { de: trânsito, em: em trânsito }
+  guarda: { de: direito em provas de guarda, em: em direito nas provas de guarda }
+
+# amostras em %, citadas so quando o assunto nao tem contagem propria
+em_cem:
+  constitucional-j: Direito Constitucional
+  administrativo-j: Direito Administrativo
+  penal-j: Direito Penal
+
+# o minimo que elimina em Itaitinga (edital 03/2026, itens 11.6 e 14.1.1)
+apoio: Em Itaitinga são 5 questões em cada prova. Com menos de 3 certas, você está fora.
+
+assuntos:
+  # Portugues
+  "Compreensao e interpretacao de textos": { portugues-j: 38, portugues-i: 23 }
+  "Classes de palavras e flexao verbal e nominal": { portugues-j: 12, portugues-i: 22 }
+  "Semantica: sentido dos vocabulos e campos semanticos": { portugues-j: 8, portugues-i: 17 }
+  "Ortografia, acentuacao e emprego da crase": { portugues-j: 6, portugues-i: 18 }
+  "Pontuacao": { portugues-j: 3, portugues-i: 14 }
+  "Concordancia nominal e verbal": { portugues-j: 2, portugues-i: 13 }
+  "Regencia de nomes e verbos e transitividade": { portugues-j: 4, portugues-i: 10 }
+  "Termos da oracao, coordenacao e subordinacao": { portugues-j: 12 }
+  "Estrutura textual: coesao, coerencia e progressao tematica": { portugues-j: 9 }
+  "Colocacao pronominal": { portugues-i: 6 }
+  "Vozes verbais: ativa e passiva": { portugues-i: 4 }
+  "Tipos e generos textuais": { portugues-j: 3 }
+  "Emprego de tempos e modos dos verbos": { portugues-j: 2 }
+  "Figuras de linguagem e reescrita de frases": { portugues-j: 2 }
+  "Formacao de palavras: prefixo e sufixo": { portugues-j: 1 }
+  "Fonologia: fonemas, silabas e encontros": { portugues-j: 1 }
+
+  # CTB
+  "Normas gerais de circulacao e conduta (art. 26-67)": { transito-j: 10, transito-i: 6 }
+  "Infracoes de transito: classificacao (art. 161-255)": { transito-j: 6, transito-i: 6 }
+  "Disposicoes preliminares e Sistema Nacional de Transito (art. 1-25)": { transito-j: 7, transito-i: 3 }
+  "Veiculos: classificacao, seguranca e equipamentos obrigatorios (art. 96-119)": { transito-j: 1, transito-i: 7 }
+  "Crimes de transito (art. 291-312)": { transito-j: 1, transito-i: 4 }
+  "Habilitacao: categorias, CNH e processo (art. 140-160)": { transito-j: 2, transito-i: 3 }
+  "Sinalizacao de transito e ordem de prevalencia (art. 80-90)": { transito-j: 3, transito-i: 2 }
+  "Pedestres e conducao de veiculos nao motorizados (art. 68-71)": { transito-j: 1, transito-i: 2 }
+  "Do cidadao e da educacao para o transito (art. 72-79)": { transito-j: 1, transito-i: 2 }
+  "Penalidades (art. 256-268)": { transito-j: 1, transito-i: 1 }
+  "Medidas administrativas e processo de autuacao (art. 269-290)": { transito-j: 1, transito-i: 1 }
+  "Registro, licenciamento e conducao de escolares (art. 120-139)": { transito-i: 1 }
+  "Engenharia de trafego, operacao, fiscalizacao e policiamento (art. 91-95)": { transito-i: 1 }
+  "MBST I - Sinalizacao vertical de regulamentacao": { transito-j: 1 }
+  "MBST IV - Sinalizacao horizontal": { transito-j: 0.5 }
+  "MBST V - Sinalizacao semaforica": { transito-j: 0.5 }
+
+  # Resolucoes do Contran: 14 de 50 na Consulpam (nenhuma em Aquiraz 2026) e 4
+  # de 43 no IDIB. A contagem da Consulpam e por grupo de resolucoes e nao diz
+  # qual pesou mais; por isso as 14 foram divididas por igual entre os 14 itens
+  # do edital de Jaguaribe. A de alcool do IDIB era a 432/2013, que a 1031/2026
+  # substituiu.
+  "Res. CONTRAN 798/2020 - Fiscalizacao de velocidade": { transito-j: 1 }
+  "Res. CONTRAN 1031/2026 - Alcoolemia e substancias psicoativas": { transito-j: 1, transito-i: 1 }
+  "Res. CONTRAN 969/2022 - Placas de identificacao de veiculos": { transito-j: 1, transito-i: 1 }
+  "Res. CONTRAN 940/2022 - Capacete de seguranca": { transito-j: 1 }
+  "Res. CONTRAN 819/2021 - Transporte de criancas menores de 10 anos": { transito-j: 1 }
+  "Res. CONTRAN 965/2022 - Areas de estacionamento": { transito-j: 1 }
+  "Res. CONTRAN 911/2022 - Veiculos novos antes do registro": { transito-j: 1 }
+  "Res. CONTRAN 1020/2025 - Formacao de condutores": { transito-j: 1 }
+  "Res. CONTRAN 24, 26 e 36/1998 e 110/2000": { transito-j: 1 }
+  "Res. CONTRAN 508/2014 e 738/2018": { transito-j: 1 }
+  "Res. CONTRAN 810/2020 (exceto art. 14)": { transito-j: 1 }
+  "Res. CONTRAN 882/2021 e 906, 912 e 918/2022": { transito-j: 1 }
+  "Res. CONTRAN 926, 948 e 951/2022": { transito-j: 1 }
+  "Res. CONTRAN 1025/2026": { transito-j: 1 }
+  "Res. CONTRAN 985/2022 - Manual de Fiscalizacao (parte geral, sem fichas)": { transito-i: 1 }
+  "Res. CONTRAN 996/2023 - Ciclomotores, bicicletas eletricas e autopropelidos": { transito-i: 1 }
+
+  # Direito e guarda
+  "Direitos e garantias fundamentais (art. 5)": { constitucional-j: 27, direito-i: 4, guarda: 37 }
+  "Administracao Publica na CF/88 (art. 37 ao 41)": { constitucional-j: 9, direito-i: 5 }
+  "Servidores publicos: regimes, cargo, emprego e funcao publica": { administrativo-j: 24, direito-i: 1 }
+  "Licitacoes e contratos administrativos": { administrativo-j: 30 }
+  "Crimes contra a Administracao Publica (art. 312 ao 337-A)": { penal-j: 60, direito-i: 1, guarda: 19 }
+  "Organizacao politico-administrativa e Municipios (art. 18-31)": { constitucional-j: 15, direito-i: 2 }
+  "Poderes administrativos (com foco no poder de policia)": { administrativo-j: 11, direito-i: 2 }
+  "Principios fundamentais (art. 1 ao 4)": { constitucional-j: 21 }
+  "Ato administrativo: conceito, requisitos, atributos e especies": { administrativo-j: 15 }
+  "Nacionalidade e direitos politicos (art. 12 ao 16)": { constitucional-j: 12, direito-i: 1 }
+  "Estado, Governo e Administracao Publica: conceitos e principios": { administrativo-j: 3, direito-i: 1 }
+  "Improbidade administrativa": { administrativo-j: 5 }
+  "Direitos sociais (art. 6 ao 11)": { constitucional-j: 5 }
+  "Invalidacao, anulacao, revogacao e prescricao": { administrativo-j: 4 }
+  "Servicos publicos e orgaos publicos": { administrativo-j: 4 }
+  "Direito Administrativo: conceito, fontes e principios": { administrativo-j: 3 }
+  "Processo administrativo": { administrativo-j: 1 }
+  "Seguranca Publica: art. 144 e EC 104/2019": { constitucional-j: 11, guarda: 20 }
+  "Crimes contra a pessoa (art. 121 ao 154)": { penal-j: 18, guarda: 20 }
+  "Crimes contra o patrimonio (art. 155 ao 183)": { penal-j: 22, guarda: 11 }
+  "Tipicidade, ilicitude, culpabilidade e punibilidade": { direito-i: 1, guarda: 16 }
+  "Erro de tipo, erro de proibicao e imputabilidade penal": { guarda: 8 }
+  "Concurso de pessoas": { direito-i: 1 }
+  "Lei 13.022/2014 - Estatuto Geral das Guardas Municipais": { guarda: 38 }
+  "Lei 10.826/2003 - Estatuto do Desarmamento": { guarda: 18 }
+  "Lei 11.340/2006 - Lei Maria da Penha": { guarda: 17 }
+  "Prisao, medidas cautelares e flagrante (CPP art. 282 ao 310)": { guarda: 16 }
+  "Lei 8.069/1990 - Estatuto da Crianca e do Adolescente": { guarda: 15 }
+  "Inquerito policial (CPP art. 4 ao 23)": { guarda: 15 }
+  "Lei 13.869/2019 - Lei de Abuso de Autoridade": { guarda: 14 }
+  "Lei 9.605/1998 - Crimes contra o meio ambiente": { guarda: 14 }
+  "Lei 11.343/2006 - Lei de Drogas": { guarda: 10 }
+  "Direitos Humanos: conceito, caracteristicas, categorias e geracoes": { guarda: 8 }
+  "Lei 7.716/1989 - Crimes de preconceito de raca ou de cor": { guarda: 5 }
+  "Crimes contra a dignidade sexual (art. 213 ao 218-C)": { guarda: 2 }
+  "Crimes contra a fe publica (art. 289 ao 311)": { guarda: 3 }
+  "Prova: corpo de delito, cadeia de custodia e pericias (CPP art. 158-184)": { guarda: 3 }
+  "Busca e apreensao (CPP art. 240 ao 250)": { guarda: 2 }
+  "Prova: disposicoes gerais (CPP art. 155 ao 157)": { guarda: 1 }
+
+  # Logica e matematica
+  "Raciocinio logico e nocoes de logica": { logica-j: 12, logica-i: 24 }
+  "Regra de tres simples e porcentagem": { logica-j: 34 }
+  "Resolucao de problemas": { logica-j: 25 }
+  "Sequencias, padroes e progressoes (PA e PG)": { logica-i: 8 }
+  "Conjuntos numericos e operacoes fundamentais": { logica-j: 10 }
+  "Fundamentos de estatistica": { logica-j: 10 }
+  "Sistema monetario brasileiro e sistema de medidas": { logica-j: 6 }
+  "Geometria basica": { logica-j: 3 }
+
+  # Informatica
+  "Seguranca da informacao: malware, antivirus e firewall": { informatica-j: 20 }
+  "Sistemas operacionais: Windows 11 e Ubuntu Linux": { informatica-j: 18 }
+  "Aplicativos de escritorio: Microsoft Office e Google Workspace": { informatica-j: 16 }
+  "Arquivos, pastas, backup e recuperacao contra desastres": { informatica-j: 15 }
+  "Arquitetura de computadores e fundamentos de hardware": { informatica-j: 8 }
+  "Redes de computadores, Internet e Intranet": { informatica-j: 8 }
+  "Navegadores, correio eletronico e mensageria": { informatica-j: 8 }
+  "Computacao em nuvem: IaaS, PaaS e SaaS": { informatica-j: 7 }

@@ -33,7 +33,7 @@
     <li class="{{ 'feito' if p.feito else ('agora' if loop.index0 == atual) }}">
       <span class="bola">{% if p.feito %}{{ ico('certo') }}{% else %}{{ figura(FIGURAS.get(p.tipo) or 'icone-' ~ p.tema, '', 84) }}{% endif %}</span>
       <span class="cresce"><b>{{ NOMES.get(p.tipo) or VERBO[p.tipo] ~ ': ' ~ ((p.nome|pt).split(' (')[0]) }}</b>
-        <small>{% if p.tipo == 'voltas' %}{{ p.quantas }} {{ 'pergunta' if p.quantas == 1 else 'perguntas' }}. {% endif %}{{ porques[p.tipo] }}</small></span>
+        <small>{% if p.tipo == 'voltas' %}{{ p.quantas }} {{ 'pergunta' if p.quantas == 1 else 'perguntas' }}. {% endif %}{{ p.motivo or porques[p.tipo] }}</small></span>
       <span class="min">{{ p.minutos }} min</span>
     </li>
     {% endfor %}

@@ -32,7 +32,7 @@
   {% if dose %}
   <section class="secao">
     <h2>A dose até a prova</h2>
-    <p class="fraco" style="margin-top: 6px">Quanto mais pontos a matéria vale e pior você está nela, mais blocos ela recebe. Nenhuma fica em zero.</p>
+    <p class="fraco" style="margin-top: 6px">Quanto mais pontos a matéria vale e pior você está nela, mais blocos ela recebe. Nenhuma fica em zero. Dentro da matéria, vem primeiro o assunto que mais apareceu nas provas reais que contamos.</p>
     <table class="dose">
       <thead><tr><th>Matéria</th><th>Blocos</th><th>Assuntos no plano atual</th><th>Pelo método</th></tr></thead>
       <tbody>{% for d in dose.linhas %}<tr><td>{{ d.nome|semordem|pt }}</td><td class="num">{{ d.blocos }}</td><td class="num {{ 'nao' if d.no_plano < d.assuntos }}">{{ d.no_plano }} de {{ d.assuntos }}</td><td class="num {{ 'ok' if d.no_metodo == d.assuntos }}">{{ d.no_metodo }} de {{ d.assuntos }}</td></tr>{% endfor %}</tbody>

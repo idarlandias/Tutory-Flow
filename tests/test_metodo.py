@@ -68,7 +68,7 @@ def test_quem_esta_abaixo_do_corte_ganha_bloco_e_o_dominado_sai(banco):
     assert feito.id not in {a.id for a in metodo.fila(plano.edital, s, 200)}
 
 
-def test_sessao_poe_o_nucleo_na_frente_e_no_maximo_um_de_apoio(banco):
+def test_sessao_abre_pela_fila_e_tem_no_maximo_um_de_apoio(banco):
     plano = _plano(banco)
     s = metodo.situacao(banco)
     for minutos in metodo.MINUTOS:
@@ -76,7 +76,8 @@ def test_sessao_poe_o_nucleo_na_frente_e_no_maximo_um_de_apoio(banco):
         assert metodo.total(passos) <= minutos + metodo.FOLGA
         nomes = [p["disciplina"] for p in passos if p["tipo"] == "quiz"]
         apoio = [i for i, n in enumerate(nomes) if n.startswith("Minimo")]
-        assert not apoio or apoio == [len(nomes) - 1]
+        assert len(apoio) <= 1
+        assert passos[0]["assunto"] == metodo.fila(plano.edital, s, 1)[0].nome
         assert minutos == 25 or passos[-1]["tipo"] == metodo.MISTO
     for p in passos:  # sem licao, o quiz ensina primeiro e a leitura tapa o que faltou
         if p["tipo"] == "resumo":

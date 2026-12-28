@@ -18,7 +18,7 @@ Arquivo desta pasta com defeito impede o app de subir. O mesmo formato em JSON e
 
 | Campo | O que é |
 |---|---|
-| `chave`, `nome`, `promessa`, `minutos`, `ordem` | identificação; `minutos` de 4 a 20 |
+| `chave`, `nome`, `promessa`, `minutos`, `ordem` | identificação; `minutos` de 4 a 20; `ordem` só decide entre lições do mesmo assunto, porque a ordem geral vem do que mais cai (`app/dados/o_que_cai.yaml`) |
 | `assunto` | nome exato do assunto no edital: é por ele que a sessão acha a lição |
 | `rotulo`, `tema` | cor e ícone (`app/services/temas.py`) |
 | `fonte` | `nome`, `url` oficial e `conferido_em` (AAAA-MM-DD) |
