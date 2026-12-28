@@ -43,7 +43,9 @@
 
 .corte p { margin: 0 4px 12px; line-height: 1.42; }
 .cortes { display: flex; flex-wrap: wrap; gap: 8px; }
-.cortes li { display: flex; align-items: center; gap: 7px; min-height: 40px; padding: 4px 13px 1px; border-radius: 20px; border: 2px solid var(--linha); font-size: 16px; white-space: nowrap; }
+.cortes li { display: flex; align-items: center; gap: 7px; min-height: 40px; padding: 7px 13px 4px; border-radius: 20px; border: 2px solid var(--linha); font-size: 16px; line-height: 1.3; max-width: 100%; }
+.cortes li > b { flex: none; }
+.cortes .curta { white-space: nowrap; }
 .cortes .fora { color: var(--tinta2); text-decoration: line-through; text-decoration-thickness: 2px; }
 .cortes .fica { border-color: var(--tinta); font-weight: 800; }
 .nota-misto { margin-top: 18px; font-weight: 700; }

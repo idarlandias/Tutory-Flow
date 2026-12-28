@@ -137,7 +137,7 @@
     <h2>Dá para cortar sem conta</h2>
     <p>{{ p.atalho }}</p>
     <ul class="cortes">
-      {% for a in alternativas %}<li class="{{ 'fora' if a.cortada else 'fica' }}"><b>{{ a.letra }}</b> <span>{{ a.texto }}</span><span class="so-voz">{{ 'cai' if a.cortada else 'fica' }}</span></li>{% endfor %}
+      {% for a in alternativas %}<li class="{{ 'fora' if a.cortada else 'fica' }}{{ ' curta' if a.texto | length <= 20 }}"><b>{{ a.letra }}</b> <span>{{ a.texto }}</span><span class="so-voz">{{ 'cai' if a.cortada else 'fica' }}</span></li>{% endfor %}
     </ul>
   </section>
   {% endif %}

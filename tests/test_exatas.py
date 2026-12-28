@@ -325,6 +325,21 @@ def test_rotulos_da_barra_nao_se_atropelam():
                     caixas[float(y)].append((x0, x0 + larg, texto))
 
 
+def test_frase_comprida_quebra_linha_na_lista_de_cortes(cliente):
+    """Numero fica inteiro na pilula; frase de logica nao pode alargar a tela."""
+    css = (ESTATICO / "exatas.css").read_text(encoding="utf-8")
+    inteiras = re.findall(r"(?m)^([^{]+) \{[^}]*white-space: nowrap", css)
+    assert ".cortes .curta" in inteiras and ".cortes li" not in inteiras
+    for chave in HABS:
+        _limpa()
+        tid = _abre(chave, 1, 4)
+        for _ in gerar(_hab(chave).gerador, 4).passos:
+            html = cliente.post(f"/exatas/treino/{tid}/avancar").text
+        for classe, texto in re.findall(r'<li class="(f(?:ora|ica)[^"]*)"><b>\w</b> <span>([^<]+)<', html):
+            # 20 letras a 16 px cabem com folga nos 290 px da caixa em tela de 360
+            assert ("curta" in classe) == (len(texto) <= 20), (chave, texto)
+
+
 def test_tropecos_guardam_json_legivel(db):
     t = _fazer(db, "nega-e-ou", 4, erros=1)
     assert json.loads(t.tropecos)[0]["motivo"]

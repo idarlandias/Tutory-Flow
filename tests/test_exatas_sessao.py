@@ -84,3 +84,24 @@ def test_assunto_dominado_volta_ao_caminho_comum(db):
     assert exatas.do_assunto(db, catalogo.SEQUENCIAS) is None
     assert exatas.do_assunto(db, "Crase") is None
     assert exatas.do_assunto(db, catalogo.LOGICA).chave == "conjuntos"
+
+
+def test_no_plano_real_a_matematica_entra_sozinha_na_sessao(cliente, banco):  # noqa: F811
+    """Sem empurrar nada: seguindo a fila da Trilha, chega a vez da matematica."""
+    from datetime import timedelta
+
+    plano, hoje = _plano(banco), date.today()
+    com_treino = {h.assunto for h in catalogo.TODAS}
+    assert com_treino <= {a.nome for d in plano.edital.disciplinas for a in d.assuntos}
+    for dia in range(30):
+        passos = metodo.montar(banco, plano, 90, hoje + timedelta(days=dia))
+        if any(p["tipo"] == "exatas" for p in passos):
+            break
+        feita = SessaoMetodo(dia=hoje + timedelta(days=dia), minutos=90)
+        feita.passos = [p | {"feito": True} for p in passos]
+        banco.add(feita)
+        banco.flush()
+    else:
+        raise AssertionError("trinta sessoes sem matematica")
+    i = next(i for i, p in enumerate(passos) if p["tipo"] == "exatas")
+    assert passos[i + 1]["tipo"] == "quiz" and passos[i]["assunto"] == passos[i + 1]["assunto"]
