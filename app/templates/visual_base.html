@@ -43,6 +43,8 @@
              ('/materiais', 'Materiais'), ('/exatas', 'Matemática na mão'), ('/lei-seca', 'Lei seca'), ('/mapa', 'Mapa das provas'), ('/plano/novo', 'Planos')] %}
           <a href="{{ destino }}">{{ rotulo }}</a>
           {% endfor %}
+          {# so existe porta de saida quando o app pede login; na copia local sem senha, /sair nem existe #}
+          {% if tem_saida %}<a class="sair" href="/sair">Sair</a>{% endif %}
         </nav>
       </details>
     </div>

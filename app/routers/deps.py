@@ -12,7 +12,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.leis import vigencia
-from app.config import BASE_DIR
+from app.config import BASE_DIR, settings
 from app.models import Meta, Plano, StatusMeta
 from app.services import licoes, temas
 
@@ -141,6 +141,8 @@ def _o_que_derruba(plano):
 
 templates.env.globals["o_que_derruba"] = _o_que_derruba
 templates.env.globals["estatico"] = _estatico
+# "Sair" no menu Mais: so quando o app pede login (ver app/security.py)
+templates.env.globals["tem_saida"] = settings.protegido
 templates.env.globals["cenas"] = _cena
 
 
