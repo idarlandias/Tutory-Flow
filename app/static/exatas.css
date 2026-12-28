@@ -1,0 +1,69 @@
+/* "Matematica na mao". So o que visual.css nao tem; as cores sao as de la. */
+.exatas .quadro { margin-top: 20px; padding: 16px 14px 12px; border-radius: 22px; background: var(--caixa2); }
+.exatas .quadro h2 { font-size: 21px; line-height: 1.25; margin: 2px 4px 10px; }
+.exatas .quadro > .fraco { margin: 8px 4px 2px; }
+.solo { position: relative; max-width: 560px; margin: 0 auto; }
+.solo svg { width: 100%; height: auto; overflow: visible; }
+.leitura { display: block; text-align: center; font-size: 34px; font-weight: 900; line-height: 1.1; min-height: 38px; }
+.dedo { display: block; width: 100%; min-height: 48px; margin: 0; accent-color: var(--amarelo); }
+.viva .dedo { position: absolute; left: 0; top: 0; height: 100%; opacity: 0; cursor: grab; touch-action: pan-y; }
+.viva .solo:focus-within { outline: 3px solid var(--tinta); outline-offset: 6px; border-radius: 12px; }
+.tracinho { display: inline-block; border: 7px solid transparent; border-bottom: 11px solid var(--tinta); border-top: 0; vertical-align: 1px; }
+.exatas .folha .vai { flex: 1; }
+.exatas .folha .vai .b1 { width: 100%; }
+.passos-nada { flex: 1; }
+.exatas .folha .b3 { white-space: nowrap; }
+
+.resolucao { margin-top: 18px; display: grid; gap: 10px; }
+.feito { display: flex; gap: 14px; padding: 14px 16px 14px 12px; border-radius: 20px; border: 2px solid var(--linha); }
+.feito.tropeco { border-color: var(--aviso); }
+.bola { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 34px; height: 34px; padding-top: 2px; border-radius: 50%; background: var(--certo-campo); color: #fff; font-size: 18px; font-weight: 900; line-height: 1; }
+.pede { font-weight: 700; line-height: 1.3; }
+.conta-feita { margin: 4px 0; font-size: 23px; font-weight: 900; line-height: 1.2; }
+.conta-feita.frase { font-size: 18px; line-height: 1.35; }
+
+.seu-passo { margin-top: 22px; }
+.seu-passo h2 { display: flex; gap: 12px; align-items: flex-start; font-size: 22px; line-height: 1.28; }
+.seu-passo h2 .cresce { flex: 1; padding-top: 4px; }
+.seu-passo .bola { background: var(--amarelo); color: #12303a; }
+.digita { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 4px 18px; border: 3px solid var(--tinta); border-radius: 20px; background: var(--caixa); font-size: 20px; font-weight: 800; color: var(--tinta2); }
+.digita input { flex: 1; width: 100%; min-height: 62px; padding: 6px 0 0; border: 0; outline: 0; background: transparent; color: var(--tinta); font: inherit; font-size: 32px; font-weight: 900; }
+.digita:focus-within { outline: 3px solid var(--amarelo); outline-offset: 2px; }
+.perdeu { margin-top: 14px; padding: 14px 16px; border-radius: 18px; background: var(--errado-leve); line-height: 1.42; }
+.perdeu b { display: block; color: var(--errado); font-weight: 900; }
+.empurrao { margin-top: 12px; }
+.empurrao summary { display: inline-flex; align-items: center; min-height: 48px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.empurrao p { padding: 12px 16px; border-radius: 16px; background: var(--caixa2); }
+.de-onde li { padding: 10px 0; border-top: 1px solid var(--linha); line-height: 1.4; }
+
+.escolhas { display: grid; gap: 10px; margin-top: 16px; }
+.escolha .cara { display: block; min-height: 56px; padding: 15px 18px 12px; border: 2px solid var(--linha); border-radius: 18px; background: var(--caixa); font-weight: 600; line-height: 1.35; cursor: pointer; }
+.escolha input:checked + .cara { background: var(--amarelo); border-color: var(--amarelo); color: #12303a; }
+.escolha input:focus-visible + .cara { outline: 3px solid var(--tinta); outline-offset: 3px; }
+
+.corte p { margin: 0 4px 12px; line-height: 1.42; }
+.cortes { display: flex; flex-wrap: wrap; gap: 8px; }
+.cortes li { display: flex; align-items: center; gap: 7px; min-height: 40px; padding: 4px 13px 1px; border-radius: 20px; border: 2px solid var(--linha); font-size: 16px; white-space: nowrap; }
+.cortes .fora { color: var(--tinta2); text-decoration: line-through; text-decoration-thickness: 2px; }
+.cortes .fica { border-color: var(--tinta); font-weight: 800; }
+.nota-misto { margin-top: 18px; font-weight: 700; }
+.maquinas { display: grid; gap: 10px; margin-top: 14px; }
+.maquinas .linha-quiz { width: 100%; padding-left: 18px; }
+.ajudas { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0 22px; margin-top: 12px; }
+.ajudas .empurrao { margin-top: 0; }
+.linkado { min-height: 48px; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+
+.ferramenta { flex: none; }
+.novos .linha-quiz { width: 100%; text-align: left; }
+.degraus { display: flex; gap: 4px; margin-top: 9px; max-width: 180px; }
+.degraus i { flex: 1; height: 6px; border-radius: 3px; background: var(--linha); }
+.degraus .cheio { background: var(--certo); }
+.degraus .agora { background: var(--amarelo); }
+.azulejo.apagado { background: transparent; border: 2px dashed var(--linha); color: var(--tinta2); }
+.dupla .azulejo { text-align: left; }
+.dupla .azulejo .topo { font-size: 25px; white-space: nowrap; }
+.escolhas.carros { grid-template-columns: 1fr 1fr; }
+.carros .cara { padding: 14px 14px 10px; }
+.marca-carro { display: flex; align-items: center; gap: 8px; min-height: 30px; }
+.marca-carro .ico { flex: none; }
+.marca-carro.tem { font-weight: 900; }

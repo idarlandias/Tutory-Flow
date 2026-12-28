@@ -24,6 +24,7 @@ from app.routers import (
     desempenho,
     erros,
     estudo,
+    exatas,
     lei_seca,
     mapa,
     materiais,
@@ -173,5 +174,6 @@ app.include_router(tarefas.router)
 app.include_router(trilha.router, dependencies=EM_DIA)
 app.include_router(estudo.router, dependencies=EM_DIA)
 app.include_router(simulado.router, dependencies=EM_DIA)
+app.include_router(exatas.router)
 app.include_router(mapa.router)
 app.include_router(apoio.router, dependencies=EM_DIA)

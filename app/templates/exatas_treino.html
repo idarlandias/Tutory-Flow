@@ -1,0 +1,182 @@
+{% extends "visual_base.html" %}
+{# Um problema de "Matematica na mao". Cada toque e um formulario comum: sem
+   JavaScript a tela recarrega e tudo funciona. exatas.js so faz o desenho
+   acompanhar o dedo. #}
+{% block titulo %}{{ 'Misturado' if treino.modo == 'misto' and not fim else hab.nome }} · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, corrigidas %}
+{% import "partials/exatas_desenhos.html" as des %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('exatas.css') }}">{% endblock %}
+{% block tema %}logica{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}exatas tem-folha{% endblock %}
+
+{% block scripts %}<script src="{{ estatico('exatas.js') }}"></script>{% endblock %}
+
+{% set mostra_nome = treino.modo != 'misto' or fim %}
+{% macro acao(nome, classe='') %}<form method="post" action="/exatas/treino/{{ treino.id }}/{{ nome }}" data-troca class="{{ classe }}">{{ caller() }}</form>{% endmacro %}
+
+{% macro feito(i, s, foco=false) %}
+<li class="feito{{ ' tropeco' if i in tropecados }}"{% if foco %} tabindex="-1" data-foco{% endif %}>
+  <span class="bola">{{ i + 1 }}</span>
+  <div>
+    <p class="pede">{{ s.pede }}</p>
+    {% if s.tipo == 'numero' %}<p class="conta-feita num">{{ s.conta }}</p>{% else %}<p class="conta-feita frase">{{ s.conta }}</p>{% endif %}
+    <p class="fraco">{% if i in abertos %}<b>Este passo o app abriu.</b> {% endif %}{{ s.porque }}</p>
+  </div>
+</li>
+{% endmacro %}
+
+{# outra conta do mesmo tipo, resolvida passo a passo #}
+{% macro do_comeco() %}<form method="post" action="/exatas/{{ hab.chave }}/treinar" data-troca><button class="linkado" name="do_zero" value="1">Ver uma igual já resolvida</button></form>{% endmacro %}
+
+{% block palco %}
+<header class="campo">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="/exatas" aria-label="Sair. O que você fez fica guardado.">{{ ico('x') }}</a>
+      {% if prova %}<span class="passos-nada"></span>{% else %}
+      <div class="passos" role="img" aria-label="{{ treino.passo }} de {{ p.passos | length }} passos">
+        {% for s in p.passos %}<i class="{{ ('errada' if loop.index0 in tropecados else 'certa') if loop.index0 < treino.passo else ('agora' if loop.index0 == treino.passo) }}"></i>{% endfor %}
+      </div>
+      <span class="conta" aria-hidden="true">{{ [treino.passo + (0 if fim else 1), p.passos | length] | min }} de {{ p.passos | length }}</span>{% endif %}
+    </div>
+    <div class="materia-q">
+      {{ figura('icone-logica', '', 104) }}
+      <p>{{ titulo_nivel }}{% if mostra_nome %}<br>{{ hab.nome }}{% endif %}</p>
+      {{ ouvir('#questao') }}
+    </div>
+    {# ao chegar, o foco e do enunciado; depois, do passo da vez #}
+    {% set chegou = prova or not (treino.passo > prontos or agora or aviso) %}
+    <div id="pergunta"><h1 class="enunciado{{ ' longo' if p.enunciado | length > 260 }}" tabindex="-1"{{ ' data-foco' if chegou }}>{{ p.enunciado | textoprova }}</h1></div>
+  </div>
+</header>
+
+<div class="centro">
+{% if escolher %}
+  {# ---------------------------------------- misturado: que desenho resolve? #}
+  <h2 class="secao" tabindex="-1" data-foco>Qual desenho resolve esta?</h2>
+  <p class="fraco">Reconhecer o tipo é metade da questão. Não faça conta ainda.</p>
+  <div class="maquinas">
+    {% for m in maquinas %}
+    {% call acao('maquina') %}<button class="linha-quiz" name="resposta" value="{{ m.chave }}">{{ des.icone(m.chave) }}<span class="cresce"><b>{{ m.nome }}</b><small>{{ m.serve }}</small></span>{{ ico('seta') }}</button>{% endcall %}
+    {% endfor %}
+  </div>
+{% else %}
+  {% if treino.modo == 'misto' and dita and not fim %}
+  <p class="nota-misto {{ 'ok' if dita == maquina else 'quase' }}">{% if dita == maquina %}Isso: aqui a ferramenta é {{ maquina.nome | lower }}.{% else %}Esta se resolve com {{ maquina.nome | lower }}. {{ maquina.serve }}.{% endif %}</p>
+  {% endif %}
+
+  {% if palpitar %}
+  {# ------------------------------------------------ o chute com o dedo #}
+  <section class="quadro">
+    <h2 tabindex="-1" data-foco>{{ p.palpite.pede }}</h2>
+    {% set u = p.palpite.unidade %}
+    <div class="maquina" data-maquina data-minimo="{{ p.palpite.minimo | float }}" data-maximo="{{ p.palpite.maximo | float }}" data-antes="{{ u.antes }}" data-depois="{{ u.depois }}" data-casas="{{ 2 if u.tipo == 'reais' else 0 }}">
+      <output class="leitura num" data-leitura for="chute">{{ u((p.palpite.maximo + p.palpite.minimo) / 2) if ((p.palpite.maximo + p.palpite.minimo) / 2 * 100).denominator == 1 }}</output>
+      <div class="solo">
+        {{ des.desenhar(p.figura, true) }}
+        <input class="dedo" id="chute" type="range" name="resposta" form="palpite" min="{{ p.palpite.minimo | float }}" max="{{ p.palpite.maximo | float }}" step="{{ p.palpite.pulo | float }}" value="{{ ((p.palpite.maximo + p.palpite.minimo) / 2) | float }}" aria-label="{{ p.palpite.pede }}">
+      </div>
+    </div>
+    <p class="fraco">Sem conta. O chute serve para você saber, no fim, se a conta faz sentido.</p>
+  </section>
+  {% else %}
+
+  {% if (not prova and not (passo and passo.tipo == 'toque' and treino.nivel > 1)) or fim %}
+  <section class="quadro">
+    <div class="solo">{{ des.desenhar(desenho, false, chute | float / (p.palpite.maximo | float) * p.figura.maximo if chute is not none and p.figura.tipo == 'barra' else none) }}</div>
+    {% if chute is not none %}<p class="fraco"><i class="tracinho" style="border-bottom-color: {{ des.COR.d }}"></i> Seu chute: {{ p.palpite.unidade(chute) if (chute * 100).denominator == 1 else '' }}{% if fim %}. A conta deu {{ p.palpite.unidade(p.palpite.certo) }}: {{ 'na mosca.' if chute_foi == 'na mosca' else 'passou perto.' if chute_foi == 'perto' else 'foi longe. Olhe a barra e veja por quê.' }}{% endif %}</p>{% endif %}
+  </section>
+  {% endif %}
+
+  {% if prova and fim %}
+  {{ corrigidas(alternativas) }}
+  {% elif prova %}
+  <form id="marcar" method="post" action="/exatas/treino/{{ treino.id }}/marcar" data-troca data-ficar></form>
+  <ul class="alternativas" aria-label="Alternativas">
+    {% for a in alternativas %}
+    <li><button class="alt" form="marcar" name="resposta" value="{{ a.letra }}"><span class="lente">{{ a.letra }}</span> <span class="texto"><span class="diz">{{ a.texto }}</span></span></button></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+
+  {% if (not prova and treino.passo) or (prova and fim) %}
+  {% if prova %}<h2 class="secao">Passo a passo</h2>{% endif %}
+  <ol class="resolucao">
+    {% for s in p.passos[:treino.passo] %}{{ feito(loop.index0, s, loop.last and (fim or treino.nivel == 1) and not prova) }}{% endfor %}
+  </ol>
+  {% endif %}
+
+  {% if passo and not prova and treino.nivel > 1 %}
+  {# ------------------------------------------------------- o seu passo #}
+  <section class="seu-passo">
+    <h2 tabindex="-1" data-foco><span class="bola">{{ treino.passo + 1 }}</span><span class="cresce">{{ passo.pede }}</span></h2>
+    {% if agora %}<p class="perdeu" role="alert"><b>{{ agora[-1].disse }}: ainda não.</b> {{ agora[-1].motivo }}</p>{% endif %}
+    {% if aviso %}<p class="perdeu" role="alert">{{ aviso }}</p>{% endif %}
+    {% if passo.tipo == 'numero' %}
+    <label class="digita"><span>{{ passo.unidade.antes }}</span><input class="num" form="passo" name="resposta" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="Sua resposta" placeholder="?"><span>{{ passo.unidade.depois }}</span></label>
+    {% else %}
+    <div class="escolhas{{ ' carros' if passo.opcoes[0].marcas }}">
+      {% for o in passo.opcoes %}
+      <label class="escolha"><input class="so-voz" type="{{ 'radio' if passo.tipo == 'escolha' else 'checkbox' }}" form="passo" name="resposta" value="{{ o.chave }}"><span class="cara">{% for m, tem in o.marcas %}<span class="marca-carro {{ 'tem' if tem }}">{{ ico('certo' if tem else 'x') }} {{ m }}</span>{% else %}{{ o.texto }}{% endfor %}</span></label>
+      {% endfor %}
+    </div>
+    {% endif %}
+    <div class="ajudas">
+    {% if passo.empurrao and not agora %}<details class="empurrao"><summary>Quero uma dica</summary><p>{{ passo.empurrao }}</p></details>{% endif %}
+    {{ do_comeco() }}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if fim %}
+  <p class="dica" style="margin-top: 26px"><b>Leve para a prova</b>{{ p.regra }}</p>
+  {% if p.atalho %}
+  <section class="quadro corte">
+    <h2>Dá para cortar sem conta</h2>
+    <p>{{ p.atalho }}</p>
+    <ul class="cortes">
+      {% for a in alternativas %}<li class="{{ 'fora' if a.cortada else 'fica' }}"><b>{{ a.letra }}</b> <span>{{ a.texto }}</span><span class="so-voz">{{ 'cai' if a.cortada else 'fica' }}</span></li>{% endfor %}
+    </ul>
+  </section>
+  {% endif %}
+  {% if not prova %}
+  <details class="empurrao de-onde"><summary>De onde sai cada alternativa errada</summary>
+    <ul>{% for a in alternativas if not a.certa %}<li><b>{{ a.texto }}</b> {{ a.comentario }}</li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+  {% if treino.nivel > 1 and not treino.certa %}{{ do_comeco() }}{% endif %}
+  {{ velocidade() }}
+  {% endif %}
+  {% endif %}
+{% endif %}
+</div>
+
+<div id="questao" hidden>
+  <p>{{ p.enunciado }}</p>
+  {% if prova %}{% for a in alternativas %}<p>{{ a.letra }}: {{ a.texto }}</p>{% endfor %}{% endif %}
+</div>
+
+{# -------------------------------------------------- a folha de baixo #}
+{% if palpitar and not escolher %}
+<div class="folha"><div class="centro">
+  <form id="palpite" class="vai" method="post" action="/exatas/treino/{{ treino.id }}/palpite" data-troca><button class="b1" data-segue>Cravar o chute {{ ico('seta') }}</button></form>
+  {% call acao('palpite') %}<button class="b3" name="resposta" value="">Pular</button>{% endcall %}
+</div></div>
+{% elif fim %}
+<div class="folha {{ 'certa' if treino.certa else 'errada' if prova }}"><div class="centro">
+  <p class="fala" role="status"><b>{% if prova %}{{ 'Certa!' if treino.certa else 'Errada' }}{% elif treino.nivel == 1 %}Entendeu?{% elif treino.certa %}Sem tropeço!{% else %}Fechou{% endif %}</b>
+    {% if treino.nivel == 1 %}Agora com você{% elif prova and not treino.certa %}Veja onde a conta virou{% elif treino.certa %}Próxima com menos ajuda{% else %}Mais uma igual{% endif %}</p>
+  <form method="post" action="{{ '/exatas/misturar' if treino.modo == 'misto' else '/exatas/' ~ hab.chave ~ '/treinar' }}" data-troca><button class="b1" data-segue>Próxima {{ ico('seta') }}</button></form>
+</div></div>
+{% elif not prova and not escolher %}
+<div class="folha"><div class="centro">
+  {% if treino.nivel == 1 %}
+  <form class="vai" method="post" action="/exatas/treino/{{ treino.id }}/avancar" data-troca data-ficar><button class="b1" data-segue>{{ 'Ver o primeiro passo' if treino.passo == 0 else 'Ver o próximo passo' }} {{ ico('seta') }}</button></form>
+  {% else %}
+  <form id="passo" class="vai" method="post" action="/exatas/treino/{{ treino.id }}/passo" data-troca data-ficar><button class="b1">Conferir</button></form>
+  {% endif %}
+</div></div>
+{% endif %}
+{% endblock %}

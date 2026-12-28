@@ -40,7 +40,7 @@
         <nav class="lista" aria-label="Todas as telas">
           {% for destino, rotulo in [('/agenda', 'Agenda'), ('/cobertura', 'Cobertura'), ('/desempenho', 'Desempenho'),
              ('/apostas', 'Apostas'), ('/cronograma', 'Cronograma'), ('/simulado', 'Fazer simulado'), ('/simulados', 'Simulados'),
-             ('/materiais', 'Materiais'), ('/lei-seca', 'Lei seca'), ('/mapa', 'Mapa das provas'), ('/plano/novo', 'Planos')] %}
+             ('/materiais', 'Materiais'), ('/exatas', 'Matemática na mão'), ('/lei-seca', 'Lei seca'), ('/mapa', 'Mapa das provas'), ('/plano/novo', 'Planos')] %}
           <a href="{{ destino }}">{{ rotulo }}</a>
           {% endfor %}
         </nav>
@@ -61,6 +61,7 @@
      else '/estudo' if caminho.startswith(('/estudo/', '/simulado', '/lei-seca', '/mapa', '/materiais')) else '' %}
   <nav class="barra-baixo" aria-label="Navegação principal">
     <div class="linha">
+      {% if caminho.startswith('/exatas') %}{% set aba = '/estudo' %}{% endif %}
       {% for destino, rotulo, desenho in [
         ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
         ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
@@ -78,5 +79,6 @@
   <script src="{{ estatico('ouvir.js') }}"></script>
   <script src="{{ estatico('cena.js') }}"></script>
   <script src="{{ estatico('quiz.js') }}"></script>
+  {% block scripts %}{% endblock %}
 </body>
 </html>

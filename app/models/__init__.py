@@ -28,11 +28,13 @@ from app.models.apoio import Anotacao, AulaConteudo
 from app.models.lei_seca import TentativaLeiSeca
 from app.models.quiz import PacoteQuiz
 from app.models.simulado import RespostaSimulado, SimuladoFeito
+from app.models.exatas import TreinoExatas
 
 __all__ = [
     "Anotacao",
     "AulaConteudo",
     "CONSERTO_DO_MOTIVO",
+    "TreinoExatas",
     "Assunto",
     "CartaoEstudo",
     "CobrancaEnviada",
