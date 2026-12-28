@@ -1,0 +1,737 @@
+{
+ "chave": "res-798-velocidade",
+ "nome": "Radar: fixo, portátil e a velocidade que vale",
+ "promessa": "Os dois tipos de radar, onde o portátil pode ficar e por que a multa não usa o número que apareceu no visor.",
+ "assunto": "Res. CONTRAN 798/2020 - Fiscalizacao de velocidade",
+ "rotulo": "Resoluções do Contran",
+ "tema": "sinalizacao",
+ "minutos": 10,
+ "ordem": 61,
+ "fonte": {
+  "nome": "Resolução Contran 798/2020, com a alteração da 804/2020",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao798-2020.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "O PDF da fonte é o texto original. A Resolução 804/2020 mudou os arts. 4º, 9º e 13. Material que ainda fala em verificação do radar a cada doze meses usa o texto antigo.",
+ "ideias": [
+  {
+   "id": "tipos",
+   "titulo": "Redutor tem display, controlador não precisa",
+   "tente": {
+    "caso": "Em um trecho crítico, perto de uma escola, o limite cai de repente. Ali há um radar fixo, com visor que mostra a velocidade de cada carro.",
+    "enunciado": "Que tipo de medidor é esse, pela resolução?",
+    "alternativas": [
+     "Fixo do tipo controlador",
+     "Fixo do tipo redutor",
+     "Portátil em suporte fixo"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O controlador fiscaliza o limite máximo da via, e não a redução pontual em trecho crítico.",
+     "Art. 3º, I, b. O redutor é obrigatoriamente dotado de display.",
+     "O portátil não fica instalado em caráter duradouro."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O fixo fica no lugar em caráter duradouro. Ele se divide em dois, conforme a missão.",
+     "O controlador vigia o limite da via. O redutor manda baixar a velocidade em um ponto crítico, e por isso mostra o número ao motorista.",
+     "O portátil vai com o agente, na viatura parada, no tripé ou na mão, e funciona como controlador."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Controlador, fixo: fiscaliza o limite máximo da via ou de um ponto. Redutor, fixo: fiscaliza a redução em trecho crítico e tem display obrigatório. Portátil: viatura estacionada, tripé, suporte fixo ou manual, usado de forma ostensiva.",
+     "lados": [
+      {
+       "titulo": "Controlador",
+       "itens": [
+        "Fixo",
+        "Fiscaliza o limite máximo",
+        "Placa R-19"
+       ]
+      },
+      {
+       "titulo": "Redutor",
+       "tom": "ok",
+       "itens": [
+        "Fixo",
+        "Trecho crítico ou vulnerável",
+        "Display obrigatório"
+       ]
+      },
+      {
+       "titulo": "Portátil",
+       "tom": "quase",
+       "itens": [
+        "Viatura parada, tripé, suporte fixo ou manual",
+        "Usado ostensivamente"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 3º, I, a e b",
+      "texto": "a) controlador: medidor de velocidade destinado a fiscalizar o limite máximo de velocidade da via ou de seu ponto específico, sinalizado por meio de placa R-19; ou b) redutor: medidor de velocidade, obrigatoriamente dotado de display, destinado a fiscalizar a redução pontual de velocidade estabelecida em relação à velocidade diretriz da via [...] em trechos críticos e de vulnerabilidade dos usuários da via.",
+      "marcar": [
+       "limite máximo de velocidade da via",
+       "obrigatoriamente dotado de display",
+       "redução pontual de velocidade"
+      ]
+     },
+     {
+      "base": "Res. Contran 798/2020, art. 3º, II",
+      "texto": "portátil: medidor de velocidade com registro de imagem, podendo ser instalado em viatura caracterizada estacionada, em tripé, suporte fixo ou manual, usado ostensivamente como controlador",
+      "marcar": [
+       "viatura caracterizada estacionada",
+       "ostensivamente",
+       "controlador"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "redutor: medidor de velocidade, obrigatoriamente dotado de display",
+     "para": "controlador: medidor de velocidade, obrigatoriamente dotado de display",
+     "aviso": "Ela troca os nomes. Display obrigatório é do redutor."
+    },
+    "macete": {
+     "frase": "Redutor reduz e revela: o número aparece no display."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O medidor de velocidade obrigatoriamente dotado de display é o",
+     "alternativas": [
+      "controlador.",
+      "portátil.",
+      "estático.",
+      "redutor."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O controlador fiscaliza o limite máximo da via.",
+      "A definição do portátil não fala em display.",
+      "A 798 divide em fixo e portátil. Esse nome não está nas definições dela.",
+      "Art. 3º, I, b."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O medidor do tipo portátil pode ser instalado em",
+     "alternativas": [
+      "viatura caracterizada estacionada.",
+      "viatura descaracterizada estacionada.",
+      "viatura caracterizada em movimento.",
+      "árvore ou marquise, de modo velado."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 3º, II. Também em tripé, suporte fixo ou manual.",
+      "A viatura tem de ser caracterizada.",
+      "O art. 3º, II, fala em viatura estacionada.",
+      "O uso é ostensivo, nunca escondido."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "onde-portatil",
+   "titulo": "Portátil: 60 na cidade, 80 na rodovia",
+   "tente": {
+    "caso": "Um agente quer usar o radar portátil em uma avenida da cidade em que a velocidade máxima é 40 km/h.",
+    "enunciado": "Ele pode?",
+    "alternativas": [
+     "Sim, em qualquer via urbana",
+     "Sim, se houver uma placa R-19",
+     "Não, o limite ali é baixo demais"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A resolução impõe um limite mínimo de velocidade da via.",
+     "A placa não dispensa essa condição.",
+     "Art. 7º, I. Em via urbana, só com máxima igual ou superior a 60 km/h."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O portátil só entra em via de limite mais alto. Em rua de 30, 40 ou 50 km/h ele não entra.",
+     "Na zona rural, a exigência muda com o tipo de via. Rodovia é a via rural pavimentada, estrada é a não pavimentada."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Limite que a via precisa ter, no mínimo, para usar o portátil: via urbana, 60. Rodovia, 80. Estrada, 60.",
+     "itens": [
+      {
+       "valor": "60",
+       "nome": "Via urbana",
+       "detalhe": "e rural com cara de cidade"
+      },
+      {
+       "valor": "80",
+       "nome": "Rodovia",
+       "detalhe": "via rural"
+      },
+      {
+       "valor": "60",
+       "nome": "Estrada",
+       "detalhe": "via rural"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 7º, I e II",
+      "texto": "I - nas vias urbanas e rurais com características urbanas, quando a velocidade máxima permitida for igual ou superior a 60 km/h (sessenta quilômetros por hora); e II - nas vias rurais, quando a velocidade máxima permitida for igual ou superior a: a) 80 km/h (oitenta quilômetros por hora), em rodovia; e b) 60 km/h (sessenta quilômetros por hora), em estrada.",
+      "marcar": [
+       "igual ou superior a 60 km/h",
+       "80 km/h (oitenta quilômetros por hora), em rodovia",
+       "em estrada"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "80 km/h (oitenta quilômetros por hora), em rodovia",
+     "para": "60 km/h (sessenta quilômetros por hora), em rodovia",
+     "aviso": "Só a rodovia pede 80. Cidade e estrada ficam em 60."
+    },
+    "macete": {
+     "frase": "Só a rodovia pede oitenta. O resto é sessenta."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Em rodovia, o medidor portátil só pode ser usado quando a velocidade máxima permitida for igual ou superior a",
+     "alternativas": [
+      "50 km/h",
+      "80 km/h",
+      "60 km/h",
+      "100 km/h"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Abaixo do mínimo até para via urbana.",
+      "Art. 7º, II, a.",
+      "É o número da estrada e da via urbana.",
+      "Número trocado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: em estrada, o medidor portátil exige velocidade máxima permitida igual ou superior a 60 km/h.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 7º, II, b.",
+      "Oitenta é da rodovia. Na estrada são 60."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Nas vias urbanas, o uso do portátil depende de velocidade máxima permitida",
+     "alternativas": [
+      "igual ou superior a 40 km/h.",
+      "superior a 80 km/h.",
+      "igual ou superior a 60 km/h.",
+      "igual a 60 km/h, apenas."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Número trocado.",
+      "Oitenta é da rodovia, e lá também vale o igual.",
+      "Art. 7º, I.",
+      "Vale 60 e também acima de 60."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distancia",
+   "titulo": "Longe do fixo: 500 metros ou 2 quilômetros",
+   "tente": {
+    "caso": "Já existe um radar fixo em uma avenida urbana. O agente quer pôr o portátil 300 metros à frente.",
+    "enunciado": "A distância está correta?",
+    "alternativas": [
+     "Não, o mínimo ali é 500 metros",
+     "Sim, o mínimo ali é 100 metros",
+     "Não, o mínimo ali é 2.000 metros"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 7º, § 3º, I. Em via urbana são 500 metros.",
+     "A resolução não prevê essa distância no § 3º.",
+     "Dois mil metros é dos demais trechos rurais."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Onde já há radar fixo, o portátil não pode ficar colado nele. A distância cresce na zona rural."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Distância mínima do portátil para o fixo. Via urbana e trecho rural com características urbanas: 500 metros. Demais trechos rurais: 2.000 metros.",
+     "inicio": "Radar fixo",
+     "marcos": [
+      {
+       "ate": "500 m",
+       "nome": "via urbana",
+       "detalhe": "e trecho rural com características urbanas",
+       "tom": "quase"
+      },
+      {
+       "ate": "2.000 m",
+       "nome": "via rural",
+       "detalhe": "demais trechos",
+       "tom": "ok"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 7º, § 3º",
+      "texto": "Nos locais em que houver instalado medidor de velocidade do tipo fixo, os medidores de velocidade portáteis somente podem ser utilizados a uma distância mínima de: I - 500 m (quinhentos metros), em vias urbanas e em trechos de vias rurais com características de via urbana; e II - 2.000 m (dois mil metros), para os demais trechos de vias rurais.",
+      "marcar": [
+       "500 m (quinhentos metros), em vias urbanas",
+       "2.000 m (dois mil metros)",
+       "demais trechos de vias rurais"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "2.000 m (dois mil metros)",
+     "para": "1.000 m (mil metros)",
+     "aviso": "Confira também se ela não inverteu urbana e rural."
+    },
+    "macete": {
+     "frase": "Cidade, meio quilômetro. Rural, dois inteiros."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Havendo medidor fixo no local, o portátil, em trecho de via rural sem características urbanas, exige distância mínima de",
+     "alternativas": [
+      "500 m",
+      "1.000 m",
+      "1.500 m",
+      "2.000 m"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É a distância da via urbana.",
+      "Número trocado.",
+      "Número trocado.",
+      "Art. 7º, § 3º, II."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A distância mínima de 500 m entre o portátil e o fixo vale para",
+     "alternativas": [
+      "vias rurais em geral, exceto as estradas.",
+      "vias urbanas e trechos rurais com características urbanas.",
+      "rodovias com velocidade máxima de 80 km/h ou mais.",
+      "vias urbanas apenas, nunca em trecho de via rural."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Nos demais trechos rurais são 2.000 metros.",
+      "Art. 7º, § 3º, I.",
+      "A distância não depende da velocidade máxima.",
+      "O trecho rural com características urbanas também entra."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "escondido",
+   "titulo": "Radar não se esconde",
+   "tente": {
+    "caso": "O radar portátil está montado no tripé, atrás de uma árvore. O operador é agente de trânsito, mas está sem uniforme.",
+    "enunciado": "O que está errado?",
+    "alternativas": [
+     "Só a falta de uniforme",
+     "Só a árvore na frente",
+     "As duas coisas"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A árvore também está errada, porque tira a visibilidade.",
+     "O uniforme também é exigido.",
+     "Art. 7º, § 4º. Uniforme e ostensividade são exigidos juntos."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O portátil precisa de gente. Só autoridade ou agente, uniformizado, com aparelho e operador à vista.",
+     "O fixo trabalha sozinho. A presença do agente é dispensada. Mesmo assim, ele não pode ficar escondido."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Portátil: autoridade ou agente uniformizado no local, equipamento e operador visíveis. Fixo: presença do agente dispensada, placa R-19 junto ao medidor e nada de instalação velada.",
+     "lados": [
+      {
+       "titulo": "Portátil",
+       "tom": "quase",
+       "itens": [
+        "Autoridade ou agente, uniformizado",
+        "Aparelho e operador à vista"
+       ]
+      },
+      {
+       "titulo": "Fixo",
+       "tom": "ok",
+       "itens": [
+        "Agente dispensado no local",
+        "Placa R-19 junto ao medidor",
+        "Nunca de modo velado"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 7º, § 4º",
+      "texto": "Os medidores de velocidade do tipo portátil somente devem ser utilizados por autoridade de trânsito ou seu agente, no exercício regular de suas funções, devidamente uniformizados, em ações de fiscalização, não podendo haver obstrução da visibilidade, do equipamento e de seu operador",
+      "marcar": [
+       "autoridade de trânsito ou seu agente",
+       "devidamente uniformizados",
+       "do equipamento e de seu operador"
+      ]
+     },
+     {
+      "base": "Res. Contran 798/2020, art. 6º, § 5º",
+      "texto": "É dispensada a presença da autoridade de trânsito e de seus agentes no local de operação de medidores de velocidade do tipo fixo.",
+      "marcar": [
+       "dispensada a presença",
+       "tipo fixo"
+      ]
+     },
+     {
+      "base": "Res. Contran 798/2020, art. 10, § 2º",
+      "texto": "Deve ser instalada a placa R-19 junto a cada medidor de velocidade do tipo fixo.",
+      "marcar": [
+       "placa R-19",
+       "tipo fixo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "no local de operação de medidores de velocidade do tipo fixo",
+     "para": "no local de operação de medidores de velocidade do tipo portátil",
+     "aviso": "Quem dispensa o agente é o fixo. O portátil só funciona com ele."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "É dispensada a presença da autoridade de trânsito e de seus agentes no local de operação de medidor do tipo",
+     "alternativas": [
+      "portátil em tripé, apenas.",
+      "portátil.",
+      "fixo e portátil.",
+      "fixo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Tripé é forma de instalar o portátil, que exige o agente.",
+      "O portátil é usado por autoridade ou agente uniformizado.",
+      "Só o fixo dispensa.",
+      "Art. 6º, § 5º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: para fiscalizar velocidade, pode ser usada placa R-19 que não seja fixa.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A resolução proíbe placa que não seja fixa.",
+      "Art. 11, § 3º. É vedada a utilização de placa R-19 que não seja fixa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "considerada",
+   "titulo": "Vale a velocidade considerada",
+   "tente": {
+    "caso": "O aparelho mediu 87 km/h. O agente tem dois números na mão, o medido e outro um pouco menor, já com desconto.",
+    "enunciado": "Qual delas decide a infração?",
+    "alternativas": [
+     "A medida, que é a do aparelho",
+     "A média entre as duas",
+     "A menor, chamada de considerada"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A medida ainda carrega o erro que o aparelho pode ter.",
+     "Não há média. É uma subtração.",
+     "Art. 8º. É a medida menos o erro máximo admitido."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Todo aparelho erra um pouco. Para não punir pelo erro, desconta-se da medida o erro máximo admitido.",
+     "O resultado é a velocidade considerada. É ela que se compara com o limite da via, e daí sai a natureza da infração."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Primeiro a velocidade medida pelo aparelho. Depois se subtrai o erro máximo admitido. O resultado é a velocidade considerada, que se compara com o limite da via.",
+     "itens": [
+      {
+       "nome": "Medida",
+       "detalhe": "o número do aparelho"
+      },
+      {
+       "nome": "Menos o erro",
+       "detalhe": "erro máximo admitido, na tabela do Anexo III"
+      },
+      {
+       "nome": "Considerada",
+       "detalhe": "é a que vale para a penalidade"
+      },
+      {
+       "nome": "Compara com o limite",
+       "detalhe": "até 20%, até 50% ou mais de 50% acima"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 8º",
+      "texto": "Para caracterização de infrações de trânsito de excesso de velocidade, a velocidade considerada para aplicação da penalidade é o resultado da subtração da velocidade medida pelo instrumento ou equipamento pelo erro máximo admitido previsto na legislação metrológica em vigor",
+      "marcar": [
+       "velocidade considerada",
+       "subtração da velocidade medida",
+       "erro máximo admitido"
+      ]
+     },
+     {
+      "artigo": "ctb-218",
+      "onde": [
+       "I",
+       "I, infração",
+       "II",
+       "II, infração",
+       "III",
+       "III, infração"
+      ],
+      "marcar": [
+       "em até 20%",
+       "até 50%",
+       "mais de 50%",
+       "média",
+       "grave",
+       "gravíssima"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "subtração da velocidade medida",
+     "para": "soma da velocidade medida",
+     "aviso": "O desconto favorece o motorista. A considerada nunca é maior que a medida."
+    },
+    "macete": {
+     "frase": "Medida menos margem: é a considerada que condena."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A velocidade considerada para aplicação da penalidade é o resultado da",
+     "alternativas": [
+      "soma da velocidade medida com o erro máximo admitido.",
+      "média entre a velocidade medida e a máxima da via.",
+      "leitura do aparelho, sem qualquer tipo de desconto.",
+      "subtração do erro máximo admitido da velocidade medida."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É desconto, não acréscimo.",
+      "O limite da via só entra na comparação final.",
+      "Há desconto obrigatório do erro.",
+      "Art. 8º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A via tem limite de 60 km/h e a velocidade considerada foi de 75 km/h. A infração é",
+     "alternativas": [
+      "grave.",
+      "média.",
+      "gravíssima.",
+      "leve."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "CTB, art. 218, II. Quinze é 25% de 60, mais de 20% e até 50%.",
+      "Média é até 20% acima, ou seja, até 72 km/h.",
+      "Gravíssima é mais de 50% acima, ou seja, acima de 90 km/h.",
+      "O excesso de velocidade não tem faixa leve no art. 218."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "estudo",
+   "titulo": "Controlador, dois anos. Redutor, um ano",
+   "tente": {
+    "caso": "O órgão de trânsito tem controladores e redutores na cidade. Os dois precisam de trabalho técnico de tempos em tempos.",
+    "enunciado": "Qual deles exige o trabalho todo ano?",
+    "alternativas": [
+     "O controlador",
+     "O redutor",
+     "Nenhum dos dois"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "O Levantamento Técnico do controlador é bienal.",
+     "Art. 6º, II. O Estudo Técnico do redutor é anual.",
+     "Os dois têm periodicidade na resolução."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O redutor obriga o motorista a frear em um ponto. Por isso o órgão precisa provar mais vezes que aquilo ainda é necessário.",
+     "Quem decide onde fica, sinaliza, instala e opera é o órgão com circunscrição sobre a via."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Controlador: Levantamento Técnico, bienal, a cada dois anos. Redutor: Estudo Técnico, anual, para provar a necessidade da redução.",
+     "lados": [
+      {
+       "titulo": "Controlador",
+       "itens": [
+        "Levantamento Técnico",
+        "Bienal, a cada 2 anos",
+        "Verifica a sinalização"
+       ]
+      },
+      {
+       "titulo": "Redutor",
+       "tom": "quase",
+       "itens": [
+        "Estudo Técnico",
+        "Anual, a cada ano",
+        "Prova a necessidade de reduzir"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 798/2020, art. 6º, I e II",
+      "texto": "I - para os controladores de velocidade, realizar Levantamento Técnico, com periodicidade bienal [...]; II - para os redutores de velocidade, realizar Estudo Técnico, com periodicidade anual, em trechos críticos, com índices de acidentes, ou locais onde haja vulnerabilidade dos usuários da via",
+      "marcar": [
+       "Levantamento Técnico, com periodicidade bienal",
+       "Estudo Técnico, com periodicidade anual"
+      ]
+     },
+     {
+      "base": "Res. Contran 798/2020, art. 5º",
+      "texto": "Cabe ao órgão ou entidade com circunscrição sobre a via determinar a localização, a sinalização, a instalação e a operação dos medidores de velocidade.",
+      "marcar": [
+       "órgão ou entidade com circunscrição sobre a via"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Levantamento Técnico, com periodicidade bienal",
+     "para": "Levantamento Técnico, com periodicidade anual",
+     "aviso": "Cruze nome, aparelho e prazo. Os três trocam de lugar na prova."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Para os redutores de velocidade, a autoridade deve realizar",
+     "alternativas": [
+      "Levantamento Técnico, com periodicidade bienal.",
+      "Estudo Técnico, com periodicidade bienal.",
+      "Estudo Técnico, com periodicidade anual.",
+      "Levantamento Técnico, com periodicidade anual."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Esse é o do controlador.",
+      "O nome está certo, mas o prazo é o do outro.",
+      "Art. 6º, II.",
+      "O prazo está certo, mas o nome é o do outro."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Determinar a localização, a sinalização, a instalação e a operação dos medidores cabe",
+     "alternativas": [
+      "ao Contran, por resolução específica.",
+      "ao Inmetro, após a verificação inicial.",
+      "à polícia militar do respectivo Estado.",
+      "ao órgão com circunscrição sobre a via."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O Contran dita a regra geral, não o ponto de cada radar.",
+      "O Inmetro cuida da parte metrológica.",
+      "A polícia não recebeu essa competência no art. 5º.",
+      "Art. 5º."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Radar, Res. 798",
+  "ramos": [
+   {
+    "titulo": "Tipos",
+    "folhas": [
+     "Redutor tem **display** obrigatório",
+     "Portátil: viatura caracterizada **estacionada**, tripé ou manual"
+    ]
+   },
+   {
+    "titulo": "Portátil, onde",
+    "folhas": [
+     "Via urbana: máxima de **60** ou mais",
+     "Rodovia: máxima de **80** ou mais",
+     "Estrada: máxima de **60** ou mais"
+    ]
+   },
+   {
+    "titulo": "Longe do fixo",
+    "folhas": [
+     "Urbana: **500** metros",
+     "Rural: **2.000** metros"
+    ]
+   },
+   {
+    "titulo": "Quem opera",
+    "folhas": [
+     "Portátil: agente **uniformizado** e à vista",
+     "Fixo: agente **dispensado** no local"
+    ]
+   },
+   {
+    "titulo": "Velocidade que vale",
+    "folhas": [
+     "Medida menos o erro é a **considerada**"
+    ]
+   },
+   {
+    "titulo": "Trabalho técnico",
+    "folhas": [
+     "Controlador: **bienal**",
+     "Redutor: **anual**"
+    ]
+   }
+  ]
+ }
+}

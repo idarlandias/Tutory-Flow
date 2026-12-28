@@ -1,0 +1,845 @@
+{
+ "chave": "prisao-em-flagrante",
+ "nome": "Prisão em flagrante",
+ "promessa": "Quem pode e quem deve prender, o que conta como flagrante, a regra da casa, o limite da força e o relógio das 24 horas.",
+ "assunto": "Prisao, medidas cautelares e flagrante (CPP art. 282 ao 310)",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 12,
+ "ordem": 130,
+ "fonte": {
+  "nome": "Código de Processo Penal, arts. 282 a 310, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "pode-ou-deve",
+   "titulo": "O povo pode, a polícia deve",
+   "tente": {
+    "caso": "Num mercado, um cliente vê uma pessoa furtar uma carteira e a segura até a polícia chegar.",
+    "enunciado": "O cliente podia prender em flagrante?",
+    "alternativas": [
+     "Sim, qualquer do povo pode",
+     "Não, só a polícia pode",
+     "Sim, e ele era obrigado a prender"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Para qualquer do povo, a lei usa a palavra poderá.",
+     "A lei abre a prisão em flagrante a qualquer do povo.",
+     "A obrigação é da autoridade policial e de seus agentes."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No flagrante, o cidadão tem uma escolha. A autoridade policial e seus agentes têm um dever.",
+     "Fora do flagrante, ninguém prende por conta própria. É preciso ordem escrita e fundamentada de um juiz."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Qualquer do povo: poderá prender em flagrante, é uma escolha. Autoridades policiais e seus agentes: deverão prender, é uma obrigação.",
+     "lados": [
+      {
+       "titulo": "Qualquer do povo",
+       "itens": [
+        "Poderá prender",
+        "É uma escolha"
+       ]
+      },
+      {
+       "titulo": "Autoridade policial e agentes",
+       "itens": [
+        "Deverão prender",
+        "É uma obrigação"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 301",
+      "texto": "Art. 301. Qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender quem quer que seja encontrado em flagrante delito.",
+      "marcar": [
+       "poderá",
+       "deverão"
+      ]
+     },
+     {
+      "base": "CPP, art. 283, caput",
+      "texto": "Art. 283. Ninguém poderá ser preso senão em flagrante delito ou por ordem escrita e fundamentada da autoridade judiciária competente, em decorrência de prisão cautelar ou em virtude de condenação criminal transitada em julgado.",
+      "marcar": [
+       "em flagrante delito",
+       "ordem escrita e fundamentada da autoridade judiciária competente"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Qualquer do povo poderá",
+     "para": "Qualquer do povo deverá",
+     "aviso": "Ela troca só o verbo. Povo combina com poderá, e polícia combina com deverão."
+    },
+    "macete": {
+     "frase": "Povo pode, polícia deve."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Quanto a quem seja encontrado em flagrante delito, o CPP diz que",
+     "alternativas": [
+      "qualquer do povo deverá e as autoridades policiais e seus agentes poderão prender.",
+      "qualquer do povo, as autoridades policiais e seus agentes deverão prender.",
+      "qualquer do povo poderá e as autoridades policiais e seus agentes deverão prender.",
+      "somente as autoridades policiais e seus agentes poderão prender."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Os dois verbos foram trocados de lugar.",
+      "Para o povo não há obrigação.",
+      "É a letra do art. 301.",
+      "Qualquer do povo também pode."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Fora do flagrante, a prisão depende de ordem escrita e fundamentada",
+     "alternativas": [
+      "da autoridade policial competente.",
+      "da autoridade judiciária competente.",
+      "do Ministério Público.",
+      "do comandante da guarnição."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Uma palavra trocada. Policial no lugar de judiciária.",
+      "Art. 283, caput. Autoridade judiciária é o juiz.",
+      "O Ministério Público pede. Quem ordena é o juiz.",
+      "Comandante não expede ordem de prisão pelo art. 283."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quatro-situacoes",
+   "titulo": "As quatro situações de flagrante",
+   "tente": {
+    "caso": "Ninguém viu quem furtou o celular. Logo depois, a guarnição encontra um homem com o aparelho, e tudo faz presumir que foi ele.",
+    "enunciado": "Isso é flagrante?",
+    "alternativas": [
+     "Não, porque ele não foi perseguido",
+     "Não, porque o furto já tinha acabado",
+     "Sim, porque foi encontrado logo depois"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Perseguição é outra das quatro situações. Basta uma delas.",
+     "O flagrante vai além do momento do crime.",
+     "Encontrado logo depois, com objeto que faz presumir a autoria."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A lei vai do mais quente ao mais frio. Está cometendo, acabou de cometer, foi perseguido, foi encontrado com a coisa.",
+     "Os livros dão apelido. As duas primeiras são o flagrante próprio. A perseguição é o impróprio. O encontro com objetos é o presumido.",
+     "Na infração permanente, a que continua no tempo, o flagrante dura enquanto ela não termina."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Primeiro, está cometendo: próprio. Segundo, acaba de cometer: próprio. Terceiro, é perseguido logo após: impróprio. Quarto, é encontrado logo depois com objetos que fazem presumir a autoria: presumido.",
+     "itens": [
+      {
+       "nome": "Está cometendo",
+       "detalhe": "Flagrante próprio"
+      },
+      {
+       "nome": "Acaba de cometer",
+       "detalhe": "Flagrante próprio"
+      },
+      {
+       "nome": "É perseguido, logo após",
+       "detalhe": "Flagrante impróprio"
+      },
+      {
+       "nome": "É encontrado, logo depois",
+       "detalhe": "Com armas, objetos ou papéis. Flagrante presumido"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 302",
+      "texto": "Art. 302. Considera-se em flagrante delito quem: I - está cometendo a infração penal; II - acaba de cometê-la; III - é perseguido, logo após, pela autoridade, pelo ofendido ou por qualquer pessoa, em situação que faça presumir ser autor da infração; IV - é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração.",
+      "marcar": [
+       "está cometendo",
+       "acaba de cometê-la",
+       "perseguido, logo após",
+       "encontrado, logo depois"
+      ]
+     },
+     {
+      "base": "CPP, art. 303",
+      "texto": "Art. 303. Nas infrações permanentes, entende-se o agente em flagrante delito enquanto não cessar a permanência.",
+      "marcar": [
+       "enquanto não cessar a permanência"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "é perseguido, logo após",
+     "para": "é perseguido, logo depois",
+     "aviso": "Logo após anda com perseguido. Logo depois anda com encontrado. Ela cruza os pares."
+    },
+    "macete": {
+     "frase": "Após, persegue. Depois, descobre com o objeto."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O flagrante que os livros chamam de impróprio é o de quem",
+     "alternativas": [
+      "acaba de cometer a infração penal, ainda no local do fato.",
+      "é encontrado, logo depois, com objetos que façam presumir ser autor da infração.",
+      "está cometendo a infração penal no momento da abordagem.",
+      "é perseguido, logo após, em situação que faça presumir ser autor da infração."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É o próprio, do inciso II.",
+      "É o presumido, do inciso IV.",
+      "É o próprio, do inciso I.",
+      "Art. 302, III. A marca é a perseguição."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Considera-se em flagrante delito quem é encontrado, logo depois, com",
+     "alternativas": [
+      "instrumentos, armas, objetos ou papéis que façam presumir a autoria.",
+      "mandado de prisão que ainda não tenha sido cumprido pela autoridade.",
+      "testemunhas que confirmem ter ele participado de infração anterior.",
+      "antecedentes criminais que façam presumir ser ele autor da infração."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 302, IV.",
+      "Mandado é outra forma de prisão, por ordem do juiz.",
+      "O inciso fala em coisas achadas com a pessoa.",
+      "Antecedente não está no art. 302."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Nas infrações permanentes, entende-se o agente em flagrante delito",
+     "alternativas": [
+      "até 24 horas depois do início da infração.",
+      "enquanto não cessar a permanência.",
+      "somente no primeiro ato da infração.",
+      "até que a autoridade abra o inquérito."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Esse prazo é o da nota de culpa.",
+      "É a letra do art. 303.",
+      "É o contrário. O flagrante acompanha a infração.",
+      "O art. 303 não liga o flagrante ao inquérito."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "casa",
+   "titulo": "Na casa: mandado de dia, flagrante sempre",
+   "tente": {
+    "caso": "São 22 horas. O executor tem um mandado, e o procurado está dentro de uma casa. O morador se recusa a entregá-lo.",
+    "enunciado": "O que o executor faz?",
+    "alternativas": [
+     "Chama testemunhas e arromba a porta",
+     "Vai embora e pede outro mandado",
+     "Guarda as saídas e espera amanhecer"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Com mandado, a entrada à força é de dia.",
+     "O mandado continua valendo. Ele só espera o dia.",
+     "De noite ele guarda as saídas. Quando amanhece, entra."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Prisão pode ser em qualquer dia e a qualquer hora. O que muda é a casa, porque ela é protegida pela Constituição.",
+     "Sem o morador permitir, com mandado só se entra de dia. De noite, a casa é cercada até amanhecer.",
+     "Para o flagrante, a Constituição não limita a entrada ao dia."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Entrada na casa sem permissão do morador. Com mandado: de dia, entra com duas testemunhas; de noite, guarda as saídas e espera amanhecer. Em flagrante: pode entrar de dia ou de noite.",
+     "lados": [
+      {
+       "titulo": "Com mandado",
+       "itens": [
+        "De dia: entra, com duas testemunhas",
+        "De noite: guarda as saídas e espera amanhecer"
+       ]
+      },
+      {
+       "titulo": "Em flagrante",
+       "itens": [
+        "De dia: pode entrar",
+        "De noite: pode entrar"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CF, art. 5º, XI",
+      "texto": "XI - a casa é asilo inviolável do indivíduo, ninguém nela podendo penetrar sem consentimento do morador, salvo em caso de flagrante delito ou desastre, ou para prestar socorro, ou, durante o dia, por determinação judicial;",
+      "marcar": [
+       "flagrante delito",
+       "durante o dia, por determinação judicial"
+      ]
+     },
+     {
+      "base": "CPP, art. 283, § 2º",
+      "texto": "§ 2º A prisão poderá ser efetuada em qualquer dia e a qualquer hora, respeitadas as restrições relativas à inviolabilidade do domicílio.",
+      "marcar": [
+       "em qualquer dia e a qualquer hora",
+       "inviolabilidade do domicílio"
+      ]
+     },
+     {
+      "base": "CPP, art. 293, caput",
+      "texto": "[...] Se não for obedecido imediatamente, o executor convocará duas testemunhas e, sendo dia, entrará à força na casa, arrombando as portas, se preciso; sendo noite, o executor, depois da intimação ao morador, se não for atendido, fará guardar todas as saídas, tornando a casa incomunicável, e, logo que amanheça, arrombará as portas e efetuará a prisão.",
+      "marcar": [
+       "duas testemunhas",
+       "sendo dia",
+       "sendo noite",
+       "fará guardar todas as saídas",
+       "logo que amanheça"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "durante o dia, por determinação judicial",
+     "para": "a qualquer hora, por determinação judicial",
+     "aviso": "O limite do dia é do mandado. Flagrante, desastre e socorro não têm esse limite no texto."
+    },
+    "macete": {
+     "frase": "O mandado dorme à noite. O flagrante não dorme."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Sem consentimento do morador, a Constituição permite entrar na casa por determinação judicial",
+     "alternativas": [
+      "a qualquer hora",
+      "durante a noite",
+      "somente em dia útil",
+      "durante o dia"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Esse limite de dia existe justamente para a ordem do juiz.",
+      "É o contrário.",
+      "O texto não separa dia útil de feriado.",
+      "Art. 5º, XI, da Constituição."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Sendo noite, e o morador não entregando o réu, o executor do mandado",
+     "alternativas": [
+      "fará guardar todas as saídas e, logo que amanheça, arrombará as portas.",
+      "convocará duas testemunhas e arrombará as portas na mesma hora.",
+      "suspenderá a diligência e devolverá o mandado ao juiz que o expediu.",
+      "pedirá ao delegado autorização para a entrada noturna na casa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "CPP, art. 293, caput.",
+      "Isso é para quando é dia.",
+      "O art. 293 manda cercar a casa, e não desistir.",
+      "O delegado não autoriza essa entrada no art. 293."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: respeitada a inviolabilidade do domicílio, a prisão poderá ser efetuada em qualquer dia e a qualquer hora.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "CPP, art. 283, § 2º.",
+      "O CPP permite. A ressalva é só a casa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forca",
+   "titulo": "Força só em dois casos",
+   "tente": {
+    "caso": "Ao ouvir a ordem de prisão, o homem não reage, não tenta fugir e acompanha a guarnição.",
+    "enunciado": "Pelo CPP, cabe usar força nessa prisão?",
+    "alternativas": [
+     "Sim, porque toda prisão admite força",
+     "Não, porque ele não resiste nem foge",
+     "Sim, desde que o crime seja grave"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A regra é o contrário. A força não é permitida.",
+     "Sem resistência e sem tentativa de fuga, a regra é não usar força.",
+     "A gravidade do crime não está no art. 284."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A regra é não usar força. As exceções são duas, resistência e tentativa de fuga. E mesmo nelas só cabe a força indispensável.",
+     "Houve resistência? O que se fez para vencê-la vai para um auto, assinado também por duas testemunhas.",
+     "Há proibição expressa de algemas em três momentos. Na preparação do parto, no trabalho de parto e logo depois dele, no puerpério imediato."
+    ],
+    "desenho": {
+     "tipo": "numero",
+     "descricao": "Só dois casos admitem força na prisão: resistência ou tentativa de fuga do preso. E só a força indispensável.",
+     "valor": "2",
+     "nome": "casos, e só eles: resistência ou tentativa de fuga"
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 284",
+      "texto": "Art. 284. Não será permitido o emprego de força, salvo a indispensável no caso de resistência ou de tentativa de fuga do preso.",
+      "marcar": [
+       "Não será permitido",
+       "indispensável",
+       "resistência ou de tentativa de fuga"
+      ]
+     },
+     {
+      "base": "CPP, art. 292",
+      "texto": "[...] o executor e as pessoas que o auxiliarem poderão usar dos meios necessários para defender-se ou para vencer a resistência, do que tudo se lavrará auto subscrito também por duas testemunhas. Parágrafo único. É vedado o uso de algemas em mulheres grávidas durante os atos médico-hospitalares preparatórios para a realização do parto e durante o trabalho de parto, bem como em mulheres durante o período de puerpério imediato.",
+      "marcar": [
+       "meios necessários",
+       "duas testemunhas",
+       "É vedado o uso de algemas",
+       "durante o trabalho de parto",
+       "puerpério imediato"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "salvo a indispensável",
+     "para": "salvo a conveniente",
+     "aviso": "Indispensável é a força sem a qual não dá. Conveniente é a que facilita, e essa a lei não libera."
+    },
+    "macete": {
+     "frase": "Resistiu ou tentou fugir: só então a força pode vir."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Não será permitido o emprego de força, salvo a indispensável no caso de",
+     "alternativas": [
+      "crime inafiançável ou de prisão noturna.",
+      "reincidência ou de falta de documento.",
+      "desacato ou de recusa em assinar o auto.",
+      "resistência ou de tentativa de fuga do preso."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O tipo de crime e a hora não entram no art. 284.",
+      "Nenhuma das duas está no art. 284.",
+      "Recusar assinatura não autoriza força. O auto é assinado por testemunhas.",
+      "É a letra do art. 284."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Pelo parágrafo único do art. 292 do CPP, é vedado o uso de algemas em mulheres grávidas",
+     "alternativas": [
+      "em qualquer mês da gestação.",
+      "durante o trabalho de parto.",
+      "enquanto não houver ordem do juiz.",
+      "a partir do sexto mês da gestação."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O parágrafo aponta momentos ligados ao parto, e não a gravidez toda.",
+      "Art. 292, parágrafo único, ao lado dos atos preparatórios do parto.",
+      "O parágrafo não abre exceção por ordem do juiz.",
+      "O parágrafo não conta meses."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Havendo resistência à prisão, dos meios usados para vencê-la se lavrará auto subscrito também por",
+     "alternativas": [
+      "um membro do Ministério Público",
+      "três testemunhas",
+      "duas testemunhas",
+      "um advogado do preso"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O art. 292 não pede a assinatura dele.",
+      "Número trocado.",
+      "Art. 292, caput.",
+      "O art. 292 não pede a assinatura dele."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vinte-e-quatro-horas",
+   "titulo": "Avisar já, papel em 24 horas",
+   "tente": {
+    "caso": "A prisão em flagrante foi às 10 horas de uma terça. O preso ainda não recebeu o papel com o motivo da prisão.",
+    "enunciado": "Até quando a nota de culpa deve chegar às mãos dele?",
+    "alternativas": [
+     "Até as 10 horas de quarta",
+     "Até as 10 horas de quinta",
+     "Até o fim do inquérito"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "São 24 horas contadas da prisão.",
+     "Seriam 48 horas. O prazo é a metade.",
+     "O prazo é contado da prisão, e não do inquérito."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São dois relógios. O primeiro não espera: a prisão é comunicada na hora ao juiz, ao Ministério Público e à família, ou a quem o preso indicar.",
+     "O segundo dá até 24 horas para os papéis. O auto vai ao juiz, e a nota de culpa vai para o preso, com recibo.",
+     "Se o preso não disser quem é o advogado, a Defensoria Pública recebe cópia integral do auto."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Na hora: avisar o juiz, o Ministério Público e a família ou pessoa indicada. Até 24 horas depois da prisão: auto de flagrante ao juiz e nota de culpa ao preso. Sem advogado informado, cópia à Defensoria Pública.",
+     "inicio": "Prisão",
+     "marcos": [
+      {
+       "ate": "Imediatamente",
+       "nome": "avisar juiz, MP e família",
+       "detalhe": "Ou a pessoa que o preso indicar"
+      },
+      {
+       "ate": "Até 24 horas",
+       "nome": "auto ao juiz, nota ao preso",
+       "detalhe": "Sem advogado informado, cópia à Defensoria"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 306, caput",
+      "texto": "Art. 306. A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada.",
+      "marcar": [
+       "imediatamente",
+       "ao juiz competente, ao Ministério Público e à família do preso"
+      ]
+     },
+     {
+      "base": "CPP, art. 306, §§ 1º e 2º",
+      "texto": "§ 1º Em até 24 (vinte e quatro) horas após a realização da prisão, será encaminhado ao juiz competente o auto de prisão em flagrante e, caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública. § 2º No mesmo prazo, será entregue ao preso, mediante recibo, a nota de culpa, assinada pela autoridade, com o motivo da prisão, o nome do condutor e os das testemunhas.",
+      "marcar": [
+       "Em até 24 (vinte e quatro) horas",
+       "Defensoria Pública",
+       "nota de culpa",
+       "o motivo da prisão, o nome do condutor e os das testemunhas"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "serão comunicados imediatamente",
+     "para": "serão comunicados em até 24 horas",
+     "aviso": "O prazo de 24 horas é do auto e da nota de culpa. O aviso da prisão é imediato."
+    },
+    "macete": {
+     "frase": "Nota de culpa conta três coisas: por quê, quem trouxe e quem viu.",
+     "letras": [
+      {
+       "letra": "1",
+       "vale": "Por quê: o motivo da prisão"
+      },
+      {
+       "letra": "2",
+       "vale": "Quem trouxe: o condutor"
+      },
+      {
+       "letra": "3",
+       "vale": "Quem viu: as testemunhas"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A prisão de qualquer pessoa e o local onde se encontre serão comunicados imediatamente",
+     "alternativas": [
+      "ao juiz competente, à Defensoria Pública e ao advogado do preso.",
+      "ao delegado de plantão, ao Ministério Público e à família do ofendido.",
+      "ao Ministério Público, à Defensoria Pública e às testemunhas do fato.",
+      "ao juiz competente, ao Ministério Público e à família do preso."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Faltam o Ministério Público e a família. A Defensoria recebe cópia do auto em até 24 horas.",
+      "O juiz ficou de fora, e a família é a do preso.",
+      "Faltam o juiz e a família do preso.",
+      "Art. 306, caput. No lugar da família, pode ser a pessoa que o preso indicar."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A nota de culpa, entregue ao preso mediante recibo, traz o motivo da prisão, o nome do condutor e",
+     "alternativas": [
+      "o valor da fiança",
+      "os nomes das testemunhas",
+      "o nome do juiz competente",
+      "a pena prevista para o crime"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Fiança não está no § 2º do art. 306.",
+      "Art. 306, § 2º. Por quê, quem trouxe e quem viu.",
+      "O juiz recebe o auto, mas não é item da nota.",
+      "A lei pede o motivo da prisão, e não a pena."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Se o autuado não informar o nome de seu advogado, será encaminhada cópia integral do auto de prisão em flagrante, em até 24 horas,",
+     "alternativas": [
+      "à Ordem dos Advogados do Brasil",
+      "à corregedoria de polícia",
+      "à Defensoria Pública",
+      "ao Conselho Nacional de Justiça"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Órgão trocado. O § 1º não cita a OAB.",
+      "Órgão trocado. O § 1º não cita a corregedoria.",
+      "Art. 306, § 1º.",
+      "O CNJ guarda o registro dos mandados de prisão, e não esse auto."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "custodia",
+   "titulo": "Audiência de custódia: três saídas",
+   "tente": {
+    "caso": "Na audiência de custódia, o juiz conclui que a pessoa não estava em nenhuma das situações de flagrante. A prisão foi ilegal.",
+    "enunciado": "O que ele deve fazer com essa prisão?",
+    "alternativas": [
+     "Converter em preventiva",
+     "Relaxar",
+     "Manter até o fim do inquérito"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Converter é para o flagrante que cumpre os requisitos da preventiva.",
+     "Prisão ilegal se relaxa.",
+     "O art. 310 não dá essa saída."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O juiz tem três saídas. A prisão é ilegal: relaxa. A preventiva é mesmo necessária: converte. Nos outros casos: liberdade provisória, com ou sem fiança. Mas o § 2º manda negar a liberdade em situações como a do reincidente.",
+     "A audiência é em até 24 horas depois da prisão. Desde 2026, o CPP manda fazer por videoconferência em tempo real, com presencial só em situação excepcional.",
+     "A preventiva é o último recurso. Se outra medida cautelar resolve, ela não cabe. E quem decreta medida cautelar é o juiz."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Três saídas do juiz. Relaxar, se a prisão é ilegal. Converter em preventiva, se há os requisitos e as outras medidas cautelares não bastam. Conceder liberdade provisória, com ou sem fiança.",
+     "lados": [
+      {
+       "titulo": "Relaxar",
+       "itens": [
+        "A prisão é ilegal"
+       ]
+      },
+      {
+       "titulo": "Converter em preventiva",
+       "itens": [
+        "Há os requisitos do art. 312",
+        "As outras cautelares não bastam"
+       ]
+      },
+      {
+       "titulo": "Liberdade provisória",
+       "itens": [
+        "Com fiança",
+        "Ou sem fiança"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "CPP, art. 310, caput e I a III",
+      "texto": "Art. 310. Após receber o auto de prisão em flagrante, no prazo máximo de até 24 (vinte e quatro) horas após a realização da prisão, o juiz deverá promover, por meio de videoconferência em tempo real, audiência de custódia [...] o juiz deverá, fundamentadamente: [...] I - relaxar a prisão ilegal; ou II - converter a prisão em flagrante em preventiva, quando presentes os requisitos constantes do art. 312 deste Código, e se revelarem inadequadas ou insuficientes as medidas cautelares diversas da prisão; ou III - conceder liberdade provisória, com ou sem fiança.",
+      "marcar": [
+       "24 (vinte e quatro) horas após a realização da prisão",
+       "videoconferência em tempo real",
+       "relaxar a prisão ilegal",
+       "converter a prisão em flagrante em preventiva",
+       "com ou sem fiança"
+      ]
+     },
+     {
+      "base": "CPP, art. 282, § 2º",
+      "texto": "§ 2º As medidas cautelares serão decretadas pelo juiz a requerimento das partes ou, quando no curso da investigação criminal, por representação da autoridade policial ou mediante requerimento do Ministério Público.",
+      "marcar": [
+       "decretadas pelo juiz",
+       "representação da autoridade policial",
+       "requerimento do Ministério Público"
+      ]
+     },
+     {
+      "base": "CPP, art. 282, § 6º",
+      "texto": "§ 6º A prisão preventiva somente será determinada quando não for cabível a sua substituição por outra medida cautelar, [...]",
+      "marcar": [
+       "somente",
+       "não for cabível a sua substituição"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "relaxar a prisão ilegal",
+     "para": "revogar a prisão ilegal",
+     "aviso": "Prisão ilegal se relaxa. Revogar é para a cautelar que perdeu o motivo, como diz o art. 282, § 5º."
+    },
+    "macete": {
+     "frase": "Ilegal, relaxa. Necessária, converte. Fora isso, em regra, solta."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Diante de prisão em flagrante ilegal, o juiz deverá, fundamentadamente,",
+     "alternativas": [
+      "convertê-la em preventiva.",
+      "revogá-la, com fiança.",
+      "substituí-la por prisão domiciliar.",
+      "relaxá-la."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Converter exige os requisitos do art. 312.",
+      "O verbo da lei para a prisão ilegal é outro, e sem fiança.",
+      "Não está entre as três saídas do art. 310.",
+      "Art. 310, I."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O prazo máximo para o juiz promover a audiência de custódia é de até",
+     "alternativas": [
+      "12 horas após a prisão",
+      "24 horas após a prisão",
+      "48 horas após a prisão",
+      "72 horas após a prisão"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Número trocado.",
+      "Art. 310, caput.",
+      "Número trocado. É o dobro do prazo.",
+      "Número trocado. É o triplo do prazo."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "No curso da investigação criminal, as medidas cautelares serão decretadas",
+     "alternativas": [
+      "pela autoridade policial, com comunicação ao juiz em até 24 horas.",
+      "pelo Ministério Público, por representação da autoridade policial.",
+      "pela autoridade policial, mediante requerimento do Ministério Público.",
+      "pelo juiz, por representação da autoridade policial ou requerimento do MP."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A autoridade policial representa, ou seja, pede. Não decreta.",
+      "O Ministério Público requer. Não decreta.",
+      "Quem decreta é o juiz.",
+      "Art. 282, § 2º."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: a prisão preventiva só será determinada quando não couber a sua substituição por outra medida cautelar.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 282, § 6º. A preventiva é o último recurso.",
+      "A lei usa a palavra somente. Primeiro se tenta outra medida."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Prisão em flagrante",
+  "ramos": [
+   {
+    "titulo": "Quem prende",
+    "folhas": [
+     "Qualquer do povo: **poderá**",
+     "Autoridade policial e agentes: **deverão**",
+     "Fora do flagrante: ordem do **juiz**"
+    ]
+   },
+   {
+    "titulo": "As quatro situações",
+    "folhas": [
+     "**Está** cometendo",
+     "**Acaba** de cometer",
+     "**Perseguido**, logo após",
+     "**Encontrado**, logo depois, com objetos"
+    ]
+   },
+   {
+    "titulo": "Na casa",
+    "folhas": [
+     "Mandado: só de **dia**",
+     "Flagrante: de dia ou de **noite**"
+    ]
+   },
+   {
+    "titulo": "Força",
+    "folhas": [
+     "Só em **resistência** ou tentativa de fuga",
+     "E só a **indispensável**"
+    ]
+   },
+   {
+    "titulo": "O relógio",
+    "folhas": [
+     "Aviso ao juiz, ao MP e à família: **imediato**",
+     "Auto ao juiz e nota de culpa: até **24** horas",
+     "Audiência de custódia: até **24** horas"
+    ]
+   },
+   {
+    "titulo": "As três saídas do juiz",
+    "folhas": [
+     "Prisão ilegal: **relaxa**",
+     "Preventiva necessária: **converte**",
+     "Nos outros casos: **liberdade** provisória"
+    ]
+   }
+  ]
+ }
+}

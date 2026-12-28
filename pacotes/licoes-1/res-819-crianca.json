@@ -1,0 +1,740 @@
+{
+ "chave": "res-819-crianca",
+ "nome": "Criança no carro: quatro degraus até o cinto",
+ "promessa": "Bebê conforto, cadeirinha, assento e cinto, na idade certa. E quando a criança pode ir na frente.",
+ "assunto": "Res. CONTRAN 819/2021 - Transporte de criancas menores de 10 anos",
+ "rotulo": "Resoluções do Contran",
+ "tema": "sinalizacao",
+ "minutos": 9,
+ "ordem": 63,
+ "fonte": {
+  "nome": "Resolução Contran 819/2021 e Anexo",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao8192021.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "degraus",
+   "titulo": "1, 4, 7 e meio, 10",
+   "tente": {
+    "caso": "Uma menina de 5 anos, com 1,10 m de altura e 19 kg, viaja no banco de trás de um carro particular.",
+    "enunciado": "Qual equipamento ela usa?",
+    "alternativas": [
+     "Cadeirinha",
+     "Assento de elevação",
+     "Só o cinto do carro"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A cadeirinha vai até 4 anos, e o peso dela vai até 18 kg.",
+     "Anexo, III. Acima de 4 e até 7 anos e meio.",
+     "O cinto sozinho começa depois dos 7 anos e meio."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Pense em uma escada. A cada degrau a criança cresce e o equipamento diminui, até sobrar só o cinto.",
+     "O número do topo ainda é do degrau. Com 4 anos exatos, cadeirinha. Passou de 4, assento de elevação."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Até 1 ano, bebê conforto. Acima de 1 e até 4 anos, cadeirinha. Acima de 4 e até 7 anos e meio, assento de elevação. Acima de 7 anos e meio e até 10 anos, cinto de segurança do veículo.",
+     "inicio": "0",
+     "marcos": [
+      {
+       "ate": "Até 1 ano",
+       "nome": "bebê conforto",
+       "detalhe": "ou conversível"
+      },
+      {
+       "ate": "Até 4 anos",
+       "nome": "cadeirinha"
+      },
+      {
+       "ate": "Até 7 anos e meio",
+       "nome": "assento de elevação"
+      },
+      {
+       "ate": "Até 10 anos",
+       "nome": "cinto do veículo",
+       "tom": "ok"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 819/2021, Anexo, I e II",
+      "texto": "I - \"bebê conforto ou conversível\" [...] a) crianças com até um ano de idade; [...] II - \"cadeirinha\" [...] a) crianças com idade superior a um ano e inferior ou igual a quatro anos",
+      "marcar": [
+       "bebê conforto ou conversível",
+       "até um ano",
+       "cadeirinha",
+       "inferior ou igual a quatro anos"
+      ]
+     },
+     {
+      "base": "Res. Contran 819/2021, Anexo, III e IV",
+      "texto": "III - \"assento de elevação\" [...] a) crianças com idade superior a quatro anos e inferior ou igual a sete anos e meio; [...] IV - cinto de segurança do veículo [...] a) crianças com idade superior a sete anos e meio e inferior ou igual a dez anos",
+      "marcar": [
+       "assento de elevação",
+       "inferior ou igual a sete anos e meio",
+       "cinto de segurança do veículo",
+       "inferior ou igual a dez anos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "inferior ou igual a sete anos e meio",
+     "para": "inferior ou igual a seis anos",
+     "aviso": "O meio ano some muito nas provas. São sete e meio."
+    },
+    "macete": {
+     "frase": "Bebê, Cadeira, Assento, Cinto: 1, 4, 7 e meio, 10.",
+     "letras": [
+      {
+       "letra": "1",
+       "vale": "Bebê conforto"
+      },
+      {
+       "letra": "4",
+       "vale": "Cadeirinha"
+      },
+      {
+       "letra": "7,5",
+       "vale": "Assento de elevação"
+      },
+      {
+       "letra": "10",
+       "vale": "Cinto do veículo"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O assento de elevação é o dispositivo para crianças com idade",
+     "alternativas": [
+      "superior a um ano e inferior ou igual a quatro anos.",
+      "superior a sete anos e meio e inferior ou igual a dez anos.",
+      "superior a quatro anos e inferior ou igual a seis anos.",
+      "superior a quatro anos e inferior ou igual a sete anos e meio."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Essa é a faixa da cadeirinha.",
+      "Essa é a faixa do cinto do veículo.",
+      "O limite de cima foi trocado.",
+      "Anexo, III, a."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Uma criança de 3 anos deve ser transportada, em regra, em",
+     "alternativas": [
+      "cadeirinha.",
+      "bebê conforto.",
+      "assento de elevação.",
+      "cinto de dois pontos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Anexo, II, a. Acima de 1 e até 4 anos.",
+      "Pela idade, o bebê conforto vai até 1 ano.",
+      "Pela idade, o assento começa depois dos 4 anos.",
+      "Cinto de dois pontos sem assento é exceção, e só acima de 4 anos."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "altura",
+   "titulo": "Não é só idade: 1,45 m muda tudo",
+   "tente": {
+    "caso": "Um menino de 9 anos já tem 1,50 m de altura. A mãe quer que ele vá no banco da frente, com o cinto.",
+    "enunciado": "Ele precisa ir atrás?",
+    "alternativas": [
+     "Sim, até completar 10 anos",
+     "Sim, e com assento de elevação",
+     "Não, porque já passou de 1,45 m"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A regra pede as duas coisas, menos de 10 anos e altura que ainda não chegou a 1,45 m.",
+     "Acima de 1,45 m, o Anexo já manda usar o cinto do veículo.",
+     "Arts. 2º e 3º, IV. Com 1,45 m atingido, pode ir na frente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O banco de trás é para quem tem menos de 10 anos e ainda não chegou a 1,45 m. Faltando uma das duas condições, a regra muda.",
+     "O Anexo também traz faixas de peso. A palavra que liga idade e peso é \"ou\"."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Banco de trás: menos de 10 anos e ainda não atingiu 1,45 metro. Pode ir na frente: já atingiu 1,45 metro ou completou 10 anos.",
+     "lados": [
+      {
+       "titulo": "Vai atrás",
+       "tom": "quase",
+       "itens": [
+        "Menos de 10 anos",
+        "E ainda sem 1,45 m"
+       ]
+      },
+      {
+       "titulo": "Pode ir na frente",
+       "tom": "ok",
+       "itens": [
+        "Já atingiu 1,45 m",
+        "Ou completou 10 anos"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 819/2021, art. 2º",
+      "texto": "Para transitar em veículos automotores, as crianças com idade inferior a dez anos que não tenham atingido 1,45 m (um metro e quarenta e cinco centímetros) de altura devem ser transportados nos bancos traseiros usando individualmente cinto de segurança ou dispositivo de retenção equivalente",
+      "marcar": [
+       "inferior a dez anos",
+       "não tenham atingido 1,45 m",
+       "bancos traseiros",
+       "individualmente"
+      ]
+     },
+     {
+      "base": "Res. Contran 819/2021, Anexo, I a III, letra b",
+      "texto": "b) crianças com peso de até 13 kg [...] b) crianças com peso entre 9 a 18 kg [...] b) crianças com até 1,45 m de altura e peso entre 15 a 36 kg",
+      "marcar": [
+       "até 13 kg",
+       "9 a 18 kg",
+       "15 a 36 kg"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "1,45 m (um metro e quarenta e cinco centímetros)",
+     "para": "1,35 m (um metro e trinta e cinco centímetros)",
+     "aviso": "Confira a altura e a palavra atingido. Com 1,45 m em ponto, já atingiu."
+    },
+    "macete": {
+     "frase": "Dez anos ou um e quarenta e cinco: chegou em um, mudou de banco."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Devem ser transportadas nos bancos traseiros as crianças com idade inferior a dez anos que não tenham atingido",
+     "alternativas": [
+      "1,30 m de altura",
+      "1,35 m de altura",
+      "1,45 m de altura",
+      "1,50 m de altura"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Altura trocada.",
+      "Altura trocada.",
+      "Art. 2º. É também o que diz o art. 64 do CTB.",
+      "Altura trocada."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Pelo critério do peso, a cadeirinha é indicada para crianças",
+     "alternativas": [
+      "com até 13 kg",
+      "entre 9 e 18 kg",
+      "entre 15 e 36 kg",
+      "acima de 36 kg"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "É a faixa do bebê conforto.",
+      "Anexo, II, b, conforme o limite do fabricante.",
+      "É a faixa do assento de elevação.",
+      "O Anexo não traz essa faixa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frente",
+   "titulo": "Quatro casos em que vai na frente",
+   "tente": {
+    "caso": "Uma caminhonete de cabine simples só tem o banco da frente. O pai leva o filho de 6 anos no assento de elevação.",
+    "enunciado": "Pode?",
+    "alternativas": [
+     "Sim, porque só existe esse banco",
+     "Não, criança só vai atrás",
+     "Sim, e nem precisa do assento"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 3º, I. E ele usa o dispositivo adequado.",
+     "A regra tem quatro exceções.",
+     "Mesmo na frente, usa o dispositivo adequado ao peso e à altura."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ir na frente é exceção, e continua com o dispositivo certo. São quatro situações.",
+     "Não tem banco de trás, há mais crianças do que lugares atrás, atrás só há cinto de dois pontos de fábrica, ou a criança já tem 1,45 m."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Pode ir na frente quando: o veículo só tem o banco dianteiro, as crianças excedem a lotação do banco traseiro, os cintos traseiros são de dois pontos originais de fábrica, ou a criança já atingiu 1,45 metro.",
+     "itens": [
+      {
+       "nome": "Só há banco dianteiro"
+      },
+      {
+       "nome": "Atrás não cabe",
+       "detalhe": "crianças excedem a lotação do banco traseiro"
+      },
+      {
+       "nome": "Cinto de dois pontos atrás",
+       "detalhe": "original de fábrica"
+      },
+      {
+       "nome": "Já tem 1,45 m"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 819/2021, art. 3º",
+      "texto": "O transporte de criança com idade inferior a dez anos pode ser realizado no banco dianteiro do veículo, com o uso do dispositivo de retenção adequado ao seu peso e altura, nas seguintes situações: I - quando o veículo for dotado exclusivamente deste banco; II - quando a quantidade de crianças com esta idade exceder a lotação do banco traseiro; ou III - quando o veículo for dotado originalmente (fabricado) de cintos de segurança subabdominais (dois pontos) nos bancos traseiros; ou IV - quando a criança já tiver atingido 1,45m de altura.",
+      "marcar": [
+       "dotado exclusivamente deste banco",
+       "exceder a lotação do banco traseiro",
+       "subabdominais (dois pontos)",
+       "já tiver atingido 1,45m"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "cintos de segurança subabdominais (dois pontos)",
+     "para": "cintos de segurança de três pontos",
+     "aviso": "Com três pontos atrás não há motivo para ir na frente."
+    },
+    "macete": {
+     "frase": "Só um banco, lotou atrás, dois pontos ou já cresceu: pode ir na frente."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O transporte de criança com menos de dez anos no banco dianteiro é permitido quando",
+     "alternativas": [
+      "a criança pedir e o condutor da família concordar.",
+      "o trajeto for curto, em via urbana e de dia.",
+      "o veículo tiver airbag para o passageiro.",
+      "o veículo for dotado exclusivamente desse banco."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A vontade não está entre as situações.",
+      "Distância não está entre as situações.",
+      "Airbag não autoriza. Ele traz cuidados a mais.",
+      "Art. 3º, I."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: no banco dianteiro, a criança de 5 anos fica dispensada do dispositivo de retenção.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A exceção muda o banco, não o equipamento.",
+      "Art. 3º, caput. Usa o dispositivo adequado ao seu peso e altura."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "airbag",
+   "titulo": "Com airbag, nunca de costas",
+   "tente": {
+    "caso": "O carro só tem o banco da frente, e ele tem airbag. O bebê está no bebê conforto, virado para trás.",
+    "enunciado": "Está permitido?",
+    "alternativas": [
+     "Sim, bebê sempre vai virado para trás",
+     "Sim, se o banco estiver recuado",
+     "Não, com airbag é vedado nessa posição"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A posição de costas é justamente a vedada diante do airbag.",
+     "O recuo do banco é outra exigência. Ele não libera a posição de costas.",
+     "Art. 4º, I."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O airbag abre com muita força. Se a criança está de costas, ele empurra o equipamento contra ela.",
+     "Por isso são três cuidados. Virada para a frente, sem bandeja e com o banco todo recuado."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Com airbag no banco dianteiro. Vedado: dispositivo em sentido contrário ao da marcha, até 7 anos e meio. Permitido: no sentido da marcha, sem bandeja, com o banco na última posição de recuo.",
+     "lados": [
+      {
+       "titulo": "Vedado",
+       "tom": "nao",
+       "itens": [
+        "Contra o sentido da marcha",
+        "Com bandeja ou acessório parecido"
+       ]
+      },
+      {
+       "titulo": "Permitido",
+       "tom": "ok",
+       "itens": [
+        "No sentido da marcha",
+        "Sem bandeja",
+        "Banco todo recuado"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 819/2021, art. 4º, I e II",
+      "texto": "I - é vedado o transporte de crianças com até sete anos e meio de idade, em dispositivo de retenção posicionado em sentido contrário ao da marcha do veículo; II - é permitido o transporte de crianças com até sete anos e meio de idade, em dispositivo de retenção posicionado no sentido de marcha do veículo, desde que não possua bandeja, ou acessório equivalente",
+      "marcar": [
+       "é vedado",
+       "sentido contrário ao da marcha",
+       "é permitido",
+       "desde que não possua bandeja"
+      ]
+     },
+     {
+      "base": "Res. Contran 819/2021, art. 4º, III",
+      "texto": "salvo instruções específicas do fabricante do veículo, o banco do passageiro dotado de airbag deve ser ajustado em sua última posição de recuo",
+      "marcar": [
+       "última posição de recuo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "em sentido contrário ao da marcha do veículo",
+     "para": "no sentido de marcha do veículo",
+     "aviso": "Ela inverte o vedado e o permitido. Imagine o airbag abrindo e a resposta aparece."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "No banco dianteiro com airbag, criança de até sete anos e meio pode ir em dispositivo posicionado",
+     "alternativas": [
+      "no sentido de marcha, desde que não possua bandeja.",
+      "em sentido contrário ao da marcha, sem a bandeja.",
+      "em qualquer sentido, desde que o banco esteja recuado.",
+      "no sentido de marcha, desde que possua a bandeja."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 4º, II.",
+      "Contra o sentido da marcha é vedado.",
+      "O recuo é exigido, mas não libera qualquer posição.",
+      "A bandeja é que não pode existir."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Salvo instrução do fabricante, ao levar criança no banco com airbag, o banco deve ficar",
+     "alternativas": [
+      "na posição mais próxima do painel.",
+      "reclinado até tocar o banco traseiro.",
+      "na posição intermediária do trilho.",
+      "em sua última posição de recuo."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É o contrário. Perto do painel é o maior risco.",
+      "A regra fala em recuo, não em reclinar.",
+      "Tem de ir até o fim do recuo.",
+      "Art. 4º, III."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dispensa",
+   "titulo": "Quem não precisa da cadeirinha",
+   "tente": {
+    "caso": "Um motorista de aplicativo está em corrida, levando uma mãe com o filho de 2 anos no banco de trás. Não há cadeirinha.",
+    "enunciado": "A falta da cadeirinha, nessa corrida, é infração?",
+    "alternativas": [
+     "Sim, a cadeirinha vale para todo carro",
+     "Não, em corrida ele está fora",
+     "Sim, só o ônibus é dispensado"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Há veículos dispensados na própria resolução.",
+     "Art. 2º, §§ 2º e 3º. A dispensa vale durante a efetiva prestação do serviço.",
+     "O ônibus é um dos dispensados, mas não o único."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A exigência do dispositivo, até 7 anos e meio, não vale para ônibus, táxi, transporte remunerado individual, escolar e veículo pesado, acima de 3,5 toneladas.",
+     "No transporte remunerado individual, a dispensa só vale em serviço. No passeio com a própria família, o motorista precisa da cadeirinha."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Dispensados da exigência do dispositivo de retenção: transporte coletivo de passageiros, veículo de aluguel, transporte remunerado individual em serviço, veículo escolar e demais veículos acima de 3,5 toneladas.",
+     "itens": [
+      {
+       "nome": "Transporte coletivo",
+       "veiculo": "onibus"
+      },
+      {
+       "nome": "Aluguel",
+       "detalhe": "como o táxi",
+       "veiculo": "carro"
+      },
+      {
+       "nome": "Remunerado individual",
+       "detalhe": "só durante o serviço",
+       "veiculo": "carro"
+      },
+      {
+       "nome": "Veículo escolar"
+      },
+      {
+       "nome": "Demais acima de 3,5 t",
+       "detalhe": "peso bruto total"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 819/2021, art. 2º, §§ 2º e 3º",
+      "texto": "§ 2º As exigências relativas ao sistema de retenção, no transporte de crianças com até sete anos e meio de idade, não se aplicam aos veículos de transporte coletivo de passageiros, aos de aluguel [...], aos de transporte remunerado individual de passageiros, aos veículos escolares e aos demais veículos com peso bruto total superior a 3,5 t. § 3º A isenção prevista no § 2º se aplica aos veículos de transporte remunerado individual de passageiros durante a efetiva prestação do serviço.",
+      "marcar": [
+       "não se aplicam",
+       "transporte coletivo",
+       "aluguel",
+       "remunerado individual de passageiros, aos",
+       "veículos escolares",
+       "superior a 3,5 t",
+       "durante a efetiva prestação do serviço"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "durante a efetiva prestação do serviço",
+     "para": "a qualquer tempo, em serviço ou não",
+     "aviso": "Fora da corrida, o carro volta a ser particular."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "As exigências do sistema de retenção para crianças de até sete anos e meio NÃO se aplicam",
+     "alternativas": [
+      "ao automóvel particular da família.",
+      "à caminhonete particular de até 3,5 t.",
+      "aos veículos escolares.",
+      "ao carro alugado em locadora para passeio."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É para ele que a regra existe.",
+      "A dispensa por peso é acima de 3,5 toneladas.",
+      "Art. 2º, § 2º.",
+      "A dispensa do aluguel é a do veículo da categoria aluguel, como o táxi."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No transporte remunerado individual de passageiros, a isenção vale",
+     "alternativas": [
+      "em qualquer uso do veículo cadastrado.",
+      "somente se a criança tiver mais de 4 anos.",
+      "somente nas viagens dentro do Município.",
+      "durante a efetiva prestação do serviço."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "No uso particular não há isenção.",
+      "O § 3º não fala em idade mínima.",
+      "O § 3º não limita por Município.",
+      "Art. 2º, § 3º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "infracao",
+   "titulo": "Criança mal transportada é gravíssima",
+   "tente": {
+    "caso": "O agente para um carro particular com uma criança de 3 anos no banco de trás, só com o cinto. O pai busca a cadeirinha em casa, a dois quarteirões.",
+    "enunciado": "O que acontece com o carro?",
+    "alternativas": [
+     "Fica retido até regularizar",
+     "É removido para o depósito",
+     "Segue, porque só há multa"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "CTB, art. 168. A medida é a retenção até que a irregularidade seja sanada.",
+     "A medida do art. 168 é reter, não remover.",
+     "Além da multa há a retenção."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A resolução manda para o art. 168 do CTB. Infração gravíssima, com multa e retenção.",
+     "É um problema que se resolve ali mesmo. Chegou a cadeirinha, o carro segue."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Artigo 168 do CTB: infração gravíssima, multa e retenção do veículo até sanar a irregularidade.",
+     "lados": [
+      {
+       "titulo": "Natureza",
+       "tom": "nao",
+       "itens": [
+        "Gravíssima"
+       ]
+      },
+      {
+       "titulo": "Penalidade",
+       "itens": [
+        "Multa"
+       ]
+      },
+      {
+       "titulo": "Medida",
+       "tom": "quase",
+       "itens": [
+        "Retenção até sanar"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "artigo": "ctb-168",
+      "onde": [
+       "caput",
+       "infração",
+       "penalidade",
+       "medida administrativa"
+      ],
+      "marcar": [
+       "normas de segurança especiais",
+       "gravíssima",
+       "retenção do veículo"
+      ]
+     },
+     {
+      "base": "Res. Contran 819/2021, art. 7º",
+      "texto": "O transporte de crianças em desacordo com o disposto nesta Resolução sujeita os infratores às sanções previstas no art. 168 do CTB.",
+      "marcar": [
+       "art. 168 do CTB"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "retenção do veículo até que a irregularidade seja sanada",
+     "para": "remoção do veículo",
+     "aviso": "Reter e remover vivem trocados. O que se resolve no local, retém."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Transportar criança sem observar as normas de segurança especiais do CTB é infração",
+     "alternativas": [
+      "média",
+      "grave",
+      "leve",
+      "gravíssima"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Natureza trocada.",
+      "Natureza trocada.",
+      "Natureza trocada.",
+      "CTB, art. 168."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A medida administrativa do art. 168 do CTB é",
+     "alternativas": [
+      "a retenção do veículo até que a irregularidade seja sanada.",
+      "a remoção do veículo ao depósito do órgão de trânsito.",
+      "o recolhimento do documento de habilitação do condutor.",
+      "a retenção do veículo pelo prazo máximo de 24 horas."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "É o texto do art. 168.",
+      "A remoção não está no art. 168.",
+      "O art. 168 não prevê recolhimento da habilitação.",
+      "Não há prazo em horas. Vale até sanar."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Criança no carro, Res. 819",
+  "ramos": [
+   {
+    "titulo": "Escada da idade",
+    "folhas": [
+     "Até 1 ano: **bebê conforto**",
+     "Até 4 anos: **cadeirinha**",
+     "Até 7 anos e meio: **assento** de elevação",
+     "Até 10 anos: **cinto** do veículo"
+    ]
+   },
+   {
+    "titulo": "Banco de trás",
+    "folhas": [
+     "Menos de **10** anos e ainda sem 1,45 m"
+    ]
+   },
+   {
+    "titulo": "Pode ir na frente",
+    "folhas": [
+     "O carro só tem **banco dianteiro**",
+     "Atrás **lotou** de crianças",
+     "Atrás só há cinto de **dois pontos**, de fábrica",
+     "Já atingiu **1,45 m**"
+    ]
+   },
+   {
+    "titulo": "Com airbag",
+    "folhas": [
+     "De costas para a marcha: **vedado**",
+     "Banco na última posição de **recuo**"
+    ]
+   },
+   {
+    "titulo": "Fica dispensado",
+    "folhas": [
+     "Coletivo, táxi, **escolar** e acima de 3,5 t",
+     "Remunerado individual, só **em serviço**"
+    ]
+   },
+   {
+    "titulo": "Infração",
+    "folhas": [
+     "Art. 168: **gravíssima**, multa e retenção"
+    ]
+   }
+  ]
+ }
+}

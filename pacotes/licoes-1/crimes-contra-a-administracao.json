@@ -1,0 +1,901 @@
+{
+ "chave": "crimes-contra-a-administracao",
+ "nome": "Crimes contra a administração",
+ "promessa": "O verbo que separa peculato, concussão, corrupção, prevaricação, resistência, desobediência e desacato.",
+ "assunto": "Crimes contra a Administracao Publica (art. 312 ao 337-A)",
+ "rotulo": "Direito",
+ "tema": "direito",
+ "minutos": 12,
+ "ordem": 120,
+ "fonte": {
+  "nome": "Código Penal, arts. 312 a 337-A, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "peculato",
+   "titulo": "Peculato: o bem que veio pelo cargo",
+   "tente": {
+    "caso": "Um agente guarda na repartição o celular apreendido de um motorista. Semanas depois, leva o aparelho para casa e passa a usá-lo como seu.",
+    "enunciado": "Que crime ele praticou?",
+    "alternativas": [
+     "Nenhum desses, o celular é particular",
+     "Concussão",
+     "Peculato"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O peculato alcança bem público ou particular.",
+     "Concussão é exigir vantagem indevida. Ele não exigiu nada.",
+     "Ele tinha a posse em razão do cargo e se apropriou do bem."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Peculato é ficar com o bem que o cargo pôs ao alcance. O dono pode ser o poder público ou um particular.",
+     "Quem tem a posse apropria-se ou desvia. Quem não tem a posse subtrai, usando a facilidade de ser funcionário. A pena é a mesma.",
+     "Se o dinheiro chegou por erro de outra pessoa e o funcionário ficou com ele, o crime é o do art. 313."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Quatro formas de peculato. Tinha a posse pelo cargo: apropria-se ou desvia. Não tinha a posse: subtrai com a facilidade do cargo. Recebeu por erro de outra pessoa: fica com o bem. Descuidou: facilitou, sem querer, o crime de outro.",
+     "itens": [
+      {
+       "nome": "Tinha a posse pelo cargo",
+       "detalhe": "Apropria-se ou desvia"
+      },
+      {
+       "nome": "Não tinha a posse",
+       "detalhe": "Subtrai com a facilidade do cargo"
+      },
+      {
+       "nome": "Recebeu por erro de outro",
+       "detalhe": "Fica com o bem, art. 313"
+      },
+      {
+       "nome": "Descuidou",
+       "detalhe": "Peculato culposo, o da próxima ideia"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 312",
+      "texto": "Apropriar-se o funcionário público de dinheiro, valor ou qualquer outro bem móvel, público ou particular, de que tem a posse em razão do cargo, ou desviá-lo, em proveito próprio ou alheio: Pena - reclusão, de dois a doze anos, e multa.",
+      "marcar": [
+       "Apropriar-se",
+       "público ou particular",
+       "posse em razão do cargo",
+       "desviá-lo"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 312, § 1º",
+      "texto": "Aplica-se a mesma pena, se o funcionário público, embora não tendo a posse do dinheiro, valor ou bem, o subtrai, ou concorre para que seja subtraído, em proveito próprio ou alheio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário.",
+      "marcar": [
+       "mesma pena",
+       "não tendo a posse",
+       "o subtrai",
+       "facilidade"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 313",
+      "texto": "Apropriar-se de dinheiro ou qualquer utilidade que, no exercício do cargo, recebeu por erro de outrem: Pena - reclusão, de um a quatro anos, e multa.",
+      "marcar": [
+       "por erro de outrem"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "bem móvel, público ou particular",
+     "para": "bem móvel, exclusivamente público",
+     "aviso": "O objeto apreendido de um particular também entra no peculato."
+    },
+    "macete": {
+     "frase": "Na minha mão, aproprio. Na gaveta do outro, subtraio. Nos dois, peculato."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O funcionário público que, embora não tendo a posse do bem, o subtrai em proveito próprio, valendo-se de facilidade que lhe proporciona a qualidade de funcionário, responde por",
+     "alternativas": [
+      "concussão",
+      "peculato",
+      "prevaricação",
+      "corrupção passiva"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Não houve exigência de vantagem.",
+      "Art. 312, § 1º, com a mesma pena do caput.",
+      "Prevaricação trata de ato de ofício, e não de subtrair bem.",
+      "Não houve pedido nem recebimento de vantagem."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "No peculato do caput do art. 312, o objeto é dinheiro, valor ou qualquer outro bem",
+     "alternativas": [
+      "móvel, público ou particular.",
+      "móvel, exclusivamente público.",
+      "imóvel, público ou particular.",
+      "móvel ou imóvel, sempre público."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "É a letra do art. 312.",
+      "O bem particular também entra.",
+      "A lei diz bem móvel.",
+      "São duas trocas. É só móvel, e pode ser particular."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Por engano, um cidadão paga duas vezes no balcão da repartição. O servidor, que recebeu o valor no exercício do cargo, percebe o engano e fica com a sobra. Ele pratica",
+     "alternativas": [
+      "peculato culposo.",
+      "inserção de dados falsos em sistema.",
+      "excesso de exação.",
+      "peculato mediante erro de outrem."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "No culposo, ele concorre por descuido para o crime de outro.",
+      "Nenhum dado foi inserido ou alterado. Ele ficou com o dinheiro.",
+      "Excesso de exação é exigir tributo indevido ou cobrar de forma vexatória.",
+      "Art. 313 do Código Penal."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "culposo",
+   "titulo": "Peculato culposo e quem paga antes",
+   "tente": {
+    "caso": "Por descuido, um servidor deixa aberto o depósito de objetos apreendidos, e outra pessoa leva tudo. Antes da sentença irrecorrível, o servidor repara todo o dano.",
+    "enunciado": "O que acontece com a punição dele?",
+    "alternativas": [
+     "É extinta",
+     "Cai pela metade",
+     "Continua igual"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Reparou antes da sentença irrecorrível, a punibilidade é extinta.",
+     "Metade é para quem repara depois.",
+     "A lei dá efeito à reparação no peculato culposo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "No culposo, o funcionário não quis o crime. O descuido dele abriu a porta para o crime de outra pessoa.",
+     "Como foi descuido, a lei dá valor a quem repara o dano. O marco é a sentença irrecorrível, aquela que não admite mais recurso.",
+     "Esse benefício do § 3º fala só do peculato culposo."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "O marco é a sentença irrecorrível. Reparou o dano antes dela: extingue a punibilidade. Reparou depois dela: reduz de metade a pena.",
+     "inicio": "Crime",
+     "marcos": [
+      {
+       "ate": "Antes da irrecorrível",
+       "nome": "Extingue a punibilidade",
+       "detalhe": "Reparou o dano antes da sentença irrecorrível",
+       "tom": "ok"
+      },
+      {
+       "ate": "Depois da irrecorrível",
+       "nome": "Reduz de metade a pena",
+       "detalhe": "Reparou o dano depois dela",
+       "tom": "quase"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 312, § 2º",
+      "texto": "Se o funcionário concorre culposamente para o crime de outrem: Pena - detenção, de três meses a um ano.",
+      "marcar": [
+       "culposamente",
+       "crime de outrem"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 312, § 3º",
+      "texto": "No caso do parágrafo anterior, a reparação do dano, se precede à sentença irrecorrível, extingue a punibilidade; se lhe é posterior, reduz de metade a pena imposta.",
+      "marcar": [
+       "precede à sentença irrecorrível",
+       "extingue a punibilidade",
+       "posterior",
+       "reduz de metade"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "extingue a punibilidade",
+     "para": "reduz de metade a pena imposta",
+     "aviso": "Ela cruza os dois efeitos. Antes extingue, depois reduz."
+    },
+    "macete": {
+     "frase": "Pagou antes, apaga. Pagou depois, metade."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "No peculato culposo, a reparação do dano posterior à sentença irrecorrível",
+     "alternativas": [
+      "extingue a punibilidade.",
+      "reduz de um terço a pena imposta.",
+      "reduz de metade a pena imposta.",
+      "não altera a pena imposta."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Extinguir é o efeito da reparação que vem antes.",
+      "A fração foi trocada.",
+      "Art. 312, § 3º. Pagou depois, metade.",
+      "Mesmo depois, a reparação tem efeito."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: a regra do art. 312, § 3º, que extingue a punibilidade pela reparação do dano, vale também para o funcionário que se apropria do bem de propósito.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O § 3º diz \"no caso do parágrafo anterior\", e o parágrafo anterior é o do peculato culposo.",
+      "O § 3º vale para o caso do § 2º, o de quem concorre por descuido para o crime de outro."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A pena do peculato culposo é de",
+     "alternativas": [
+      "reclusão, de dois a doze anos, e multa.",
+      "reclusão, de um a quatro anos, e multa.",
+      "detenção, de um a três meses, ou multa.",
+      "detenção, de três meses a um ano."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É a pena do peculato do caput.",
+      "É a pena do peculato mediante erro de outrem.",
+      "Não é a pena do § 2º.",
+      "Art. 312, § 2º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "verbos",
+   "titulo": "Exigir, solicitar, oferecer",
+   "tente": {
+    "caso": "Numa fiscalização, o agente diz ao comerciante que ele vai ter de lhe dar 500 reais por fora, e que não há escolha.",
+    "enunciado": "Olhe o verbo. Que crime é esse?",
+    "alternativas": [
+     "Corrupção passiva",
+     "Concussão",
+     "Corrupção ativa"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Na passiva o funcionário solicita, recebe ou aceita promessa. Aqui ele impôs.",
+     "Ele exigiu vantagem indevida em razão da função.",
+     "A ativa é de quem oferece ou promete ao funcionário."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O verbo decide. Exigir é impor, e isso é concussão. Solicitar, receber ou aceitar promessa é corrupção passiva.",
+     "Do outro lado do balcão está quem oferece ou promete a vantagem ao funcionário. Isso é corrupção ativa.",
+     "Hoje os três têm a mesma pena, reclusão de 2 a 12 anos e multa. A redação da pena da concussão é de 2019, então material antigo pode estar errado."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Concussão: o funcionário exige. Corrupção passiva: o funcionário solicita, recebe ou aceita promessa. Corrupção ativa: alguém oferece ou promete ao funcionário. Nos três, a vantagem é indevida.",
+     "lados": [
+      {
+       "titulo": "Concussão",
+       "itens": [
+        "Exigir",
+        "O funcionário impõe"
+       ]
+      },
+      {
+       "titulo": "Corrupção passiva",
+       "itens": [
+        "Solicitar, receber ou aceitar promessa",
+        "O funcionário pede ou aceita"
+       ]
+      },
+      {
+       "titulo": "Corrupção ativa",
+       "itens": [
+        "Oferecer ou prometer",
+        "Alguém oferece ao funcionário"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 316 (concussão)",
+      "texto": "Exigir, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida: Pena - reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+      "marcar": [
+       "Exigir",
+       "ainda que fora da função ou antes de assumi-la",
+       "2 (dois) a 12 (doze) anos"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 317 (corrupção passiva)",
+      "texto": "Solicitar ou receber, para si ou para outrem, direta ou indiretamente, ainda que fora da função ou antes de assumi-la, mas em razão dela, vantagem indevida, ou aceitar promessa de tal vantagem: Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+      "marcar": [
+       "Solicitar ou receber",
+       "aceitar promessa"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 333 (corrupção ativa)",
+      "texto": "Oferecer ou prometer vantagem indevida a funcionário público, para determiná-lo a praticar, omitir ou retardar ato de ofício: Pena – reclusão, de 2 (dois) a 12 (doze) anos, e multa.",
+      "marcar": [
+       "Oferecer ou prometer",
+       "a funcionário público"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Exigir, para si ou para outrem",
+     "para": "Solicitar, para si ou para outrem",
+     "aviso": "O resto do texto é quase igual nos dois artigos. Se o verbo for solicitar, já é corrupção passiva."
+    },
+    "macete": {
+     "frase": "A concussão bate na mesa e exige. A passiva estende a mão e pede. A ativa abre a carteira e oferece."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Solicitar ou receber, para si ou para outrem, em razão da função pública, vantagem indevida, ou aceitar promessa de tal vantagem, configura",
+     "alternativas": [
+      "concussão",
+      "corrupção ativa",
+      "prevaricação",
+      "corrupção passiva"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O verbo da concussão é exigir.",
+      "Na ativa os verbos são oferecer e prometer.",
+      "Prevaricação é retardar ou deixar de praticar ato por interesse ou sentimento pessoal.",
+      "Art. 317 do Código Penal."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Um motorista promete um presente ao agente para que ele deixe de praticar ato de ofício. O agente recusa. O motorista praticou",
+     "alternativas": [
+      "corrupção ativa",
+      "corrupção passiva",
+      "concussão",
+      "tráfico de influência"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 333. Os verbos são oferecer e prometer, e ele prometeu.",
+      "A passiva é crime do funcionário, e o agente recusou.",
+      "Concussão é o funcionário exigir.",
+      "No tráfico de influência, a pessoa diz que vai influir em ato de funcionário."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: a concussão pode ocorrer antes de a pessoa assumir a função, desde que a exigência seja feita em razão dela.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 316: ainda que fora da função ou antes de assumi-la, mas em razão dela.",
+      "O próprio art. 316 inclui quem ainda não assumiu a função."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "A pena da concussão, no caput do art. 316 do Código Penal, é de",
+     "alternativas": [
+      "reclusão, de 2 a 8 anos, e multa.",
+      "reclusão, de 3 a 8 anos, e multa.",
+      "reclusão, de 2 a 12 anos, e multa.",
+      "reclusão, de 1 a 4 anos, e multa."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "O máximo é maior, 12 anos.",
+      "Essa é a do excesso de exação, no § 1º do mesmo artigo.",
+      "Art. 316, na redação de 2019. É igual à das duas corrupções.",
+      "Essa é a do peculato mediante erro de outrem."
+     ],
+     "desenho": {
+      "tipo": "numero",
+      "descricao": "A concussão, a corrupção passiva e a corrupção ativa têm a mesma pena, reclusão de 2 a 12 anos, e multa.",
+      "valor": "2 a 12",
+      "nome": "Anos de reclusão, e multa, na concussão e nas duas corrupções"
+     }
+    }
+   ]
+  },
+  {
+   "id": "motivo",
+   "titulo": "Por que ele não agiu?",
+   "tente": {
+    "caso": "Um fiscal deixa de autuar uma loja irregular porque o dono é seu amigo de infância. Ninguém pediu nada, e ele não recebeu nada.",
+    "enunciado": "Que crime ele praticou?",
+    "alternativas": [
+     "Condescendência criminosa",
+     "Prevaricação",
+     "Corrupção passiva"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Na condescendência, quem é poupado é o subordinado que cometeu infração.",
+     "Ele deixou de praticar ato de ofício por sentimento pessoal.",
+     "Não houve vantagem, nem pedido ou influência de outra pessoa."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Nos três crimes o funcionário falha com o dever. O que separa um do outro é o motivo.",
+     "Motivo dele mesmo, interesse ou sentimento pessoal, é prevaricação. Cedeu a pedido ou influência de outra pessoa, é a corrupção passiva do § 2º.",
+     "Teve dó do subordinado que cometeu infração e não o responsabilizou, é condescendência criminosa. Indulgência é isso, perdoar demais."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Prevaricação: o motivo é interesse ou sentimento pessoal. Corrupção passiva do parágrafo segundo: cedeu a pedido ou influência de outra pessoa. Condescendência criminosa: por indulgência, não responsabilizou o subordinado.",
+     "lados": [
+      {
+       "titulo": "Prevaricação",
+       "itens": [
+        "Por mim mesmo",
+        "Interesse ou sentimento pessoal"
+       ]
+      },
+      {
+       "titulo": "Corrupção passiva, § 2º",
+       "itens": [
+        "Porque me pediram",
+        "Pedido ou influência de outrem"
+       ]
+      },
+      {
+       "titulo": "Condescendência",
+       "itens": [
+        "Por dó do subordinado",
+        "Indulgência do chefe"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 319 (prevaricação)",
+      "texto": "Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal: [...] Pena - detenção, de três meses a um ano, e multa.",
+      "marcar": [
+       "Retardar ou deixar de praticar",
+       "interesse ou sentimento pessoal"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 317, § 2º (corrupção passiva)",
+      "texto": "Se o funcionário pratica, deixa de praticar ou retarda ato de ofício, com infração de dever funcional, cedendo a pedido ou influência de outrem: Pena - detenção, de três meses a um ano, ou multa.",
+      "marcar": [
+       "cedendo a pedido ou influência de outrem"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 320 (condescendência criminosa)",
+      "texto": "Deixar o funcionário, por indulgência, de responsabilizar subordinado que cometeu infração no exercício do cargo ou, quando lhe falte competência, não levar o fato ao conhecimento da autoridade competente: Pena - detenção, de quinze dias a um mês, ou multa.",
+      "marcar": [
+       "por indulgência",
+       "subordinado"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "para satisfazer interesse ou sentimento pessoal",
+     "para": "cedendo a pedido ou influência de outrem",
+     "aviso": "Se foi outra pessoa que pediu, o crime passa a ser a corrupção passiva do art. 317, § 2º."
+    },
+    "macete": {
+     "frase": "Prevaricação é Pessoal. Condescendência é Coitado do subordinado.",
+     "letras": [
+      {
+       "letra": "P",
+       "vale": "Prevaricação, interesse ou sentimento Pessoal"
+      },
+      {
+       "letra": "C",
+       "vale": "Condescendência, Coitado do subordinado"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Retardar ou deixar de praticar, indevidamente, ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal, configura",
+     "alternativas": [
+      "condescendência criminosa",
+      "advocacia administrativa",
+      "prevaricação",
+      "concussão"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Nela o motivo é a indulgência com o subordinado.",
+      "Essa é patrocinar interesse privado perante a administração pública.",
+      "Art. 319 do Código Penal.",
+      "Concussão é exigir vantagem indevida."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Um chefe sabe que seu subordinado cometeu infração no exercício do cargo e, por indulgência, não o responsabiliza. O chefe pratica",
+     "alternativas": [
+      "prevaricação",
+      "advocacia administrativa",
+      "corrupção passiva",
+      "condescendência criminosa"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A palavra que decide é indulgência com o subordinado, e não interesse pessoal.",
+      "Essa é patrocinar interesse privado perante a administração pública.",
+      "Ninguém pediu nem ofereceu nada.",
+      "Art. 320 do Código Penal."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "O funcionário que deixa de praticar ato de ofício, com infração de dever funcional, cedendo a pedido de um vereador e sem receber nada por isso, responde por",
+     "alternativas": [
+      "corrupção passiva",
+      "condescendência criminosa",
+      "concussão",
+      "prevaricação"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 317, § 2º. Basta ceder a pedido ou influência de outrem.",
+      "O caso não fala em infração de subordinado.",
+      "Ele não exigiu vantagem.",
+      "O motivo não foi pessoal. Ele cedeu a pedido de outra pessoa."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reacao",
+   "titulo": "Resistência, desobediência ou desacato",
+   "tente": {
+    "caso": "Numa ocorrência na praça, o guarda dá ordem legal para um homem se afastar da área isolada. Ele cruza os braços e fica. Não xinga, não ameaça e não agride.",
+    "enunciado": "Pelo Código Penal, que crime é esse?",
+    "alternativas": [
+     "Resistência",
+     "Desacato",
+     "Desobediência"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Resistência exige violência ou ameaça.",
+     "Não houve ofensa ao funcionário.",
+     "Ele só deixou de cumprir a ordem legal."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São três reações diferentes. Quem só não cumpre a ordem desobedece. Quem ofende o funcionário desacata. Quem usa violência ou ameaça para barrar o ato resiste.",
+     "Na resistência o ato precisa ser legal, e na desobediência a ordem também.",
+     "A violência ou ameaça da resistência pode ser contra o funcionário ou contra quem está ajudando."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Só não cumpriu a ordem legal: desobediência. Ofendeu o funcionário na função ou por causa dela: desacato. Usou violência ou ameaça contra ato legal: resistência. E se, por isso, o ato não se executou, a pena da resistência é maior.",
+     "itens": [
+      {
+       "nome": "Só não cumpriu",
+       "detalhe": "Ordem legal: desobediência"
+      },
+      {
+       "nome": "Ofendeu",
+       "detalhe": "Na função ou em razão dela: desacato"
+      },
+      {
+       "nome": "Violência ou ameaça",
+       "detalhe": "Contra ato legal: resistência"
+      },
+      {
+       "nome": "E o ato não se executou",
+       "detalhe": "Resistência com pena maior"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 329 e § 1º (resistência)",
+      "texto": "Opor-se à execução de ato legal, mediante violência ou ameaça a funcionário competente para executá-lo ou a quem lhe esteja prestando auxílio: Pena - detenção, de dois meses a dois anos. § 1º - Se o ato, em razão da resistência, não se executa: Pena - reclusão, de um a três anos.",
+      "marcar": [
+       "ato legal",
+       "mediante violência ou ameaça",
+       "a quem lhe esteja prestando auxílio",
+       "não se executa",
+       "reclusão, de um a três anos"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 330 (desobediência)",
+      "texto": "Desobedecer a ordem legal de funcionário público: Pena - detenção, de quinze dias a seis meses, e multa.",
+      "marcar": [
+       "ordem legal"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 331 (desacato)",
+      "texto": "Desacatar funcionário público no exercício da função ou em razão dela: Pena - detenção, de seis meses a dois anos, ou multa.",
+      "marcar": [
+       "no exercício da função ou em razão dela"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "mediante violência ou ameaça",
+     "para": "ainda que sem violência ou ameaça",
+     "aviso": "Sem violência nem ameaça não há resistência. Se a pessoa só não cumpriu a ordem, é desobediência."
+    },
+    "macete": {
+     "frase": "Cruzou os braços, desobedece. Soltou desaforo, desacata. Partiu para cima, resiste."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Opor-se à execução de ato legal, mediante ameaça a quem esteja prestando auxílio ao funcionário competente para executá-lo, configura",
+     "alternativas": [
+      "desobediência",
+      "resistência",
+      "desacato",
+      "concussão"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Desobediência é só descumprir a ordem legal.",
+      "Art. 329. A ameaça pode ser contra quem auxilia o funcionário.",
+      "Desacato é a ofensa ao funcionário.",
+      "Concussão é crime do funcionário que exige vantagem."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: só há desacato quando o funcionário está no exercício da função.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A palavra só derruba a frase. Também vale em razão da função.",
+      "Art. 331: no exercício da função ou em razão dela."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Se o ato, em razão da resistência, não se executa, a pena é de",
+     "alternativas": [
+      "detenção, de dois meses a dois anos.",
+      "detenção, de seis meses a dois anos.",
+      "reclusão, de dois a cinco anos.",
+      "reclusão, de um a três anos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Essa é a pena do caput, quando o ato se executa.",
+      "Essa é a detenção do desacato.",
+      "Número trocado.",
+      "Art. 329, § 1º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Quem é funcionário para o Código Penal",
+   "tente": {
+    "caso": "Uma pessoa exerce função pública por poucos dias, sem receber salário. Nesse período, pede dinheiro para adiantar um documento.",
+    "enunciado": "Para o Código Penal, ela é funcionária pública?",
+    "alternativas": [
+     "Não, porque trabalha sem receber",
+     "Não, porque a função é passageira",
+     "Sim, porque exerce função pública"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A lei inclui quem trabalha sem remuneração.",
+     "A lei inclui quem exerce a função transitoriamente.",
+     "É o que basta. Por isso ela responde por corrupção passiva."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Para efeitos penais, conta exercer cargo, emprego ou função pública. Não importa se é por pouco tempo ou de graça.",
+     "Também é equiparado quem trabalha em entidade paraestatal, ou em empresa contratada ou conveniada para atividade típica da administração.",
+     "O Código separa em capítulos. Peculato, concussão e corrupção passiva são de funcionário. Desacato e corrupção ativa ficam entre os praticados por particular."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Crimes praticados por funcionário público: peculato, concussão, corrupção passiva, prevaricação e condescendência criminosa. Crimes praticados por particular: resistência, desobediência, desacato e corrupção ativa.",
+     "lados": [
+      {
+       "titulo": "De funcionário público",
+       "itens": [
+        "Peculato",
+        "Concussão",
+        "Corrupção passiva",
+        "Prevaricação",
+        "Condescendência criminosa"
+       ]
+      },
+      {
+       "titulo": "De particular",
+       "itens": [
+        "Resistência",
+        "Desobediência",
+        "Desacato",
+        "Corrupção ativa"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Código Penal, art. 327",
+      "texto": "Considera-se funcionário público, para os efeitos penais, quem, embora transitoriamente ou sem remuneração, exerce cargo, emprego ou função pública.",
+      "marcar": [
+       "embora transitoriamente ou sem remuneração",
+       "cargo, emprego ou função pública"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 327, § 1º",
+      "texto": "Equipara-se a funcionário público quem exerce cargo, emprego ou função em entidade paraestatal, e quem trabalha para empresa prestadora de serviço contratada ou conveniada para a execução de atividade típica da Administração Pública.",
+      "marcar": [
+       "Equipara-se",
+       "entidade paraestatal",
+       "atividade típica"
+      ]
+     },
+     {
+      "base": "Código Penal, art. 327, § 2º",
+      "texto": "A pena será aumentada da terça parte quando os autores dos crimes previstos neste Capítulo forem ocupantes de cargos em comissão ou de função de direção ou assessoramento de órgão da administração direta, sociedade de economia mista, empresa pública ou fundação instituída pelo poder público.",
+      "marcar": [
+       "aumentada da terça parte",
+       "cargos em comissão",
+       "direção ou assessoramento"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "embora transitoriamente ou sem remuneração",
+     "para": "desde que de forma permanente e remunerada",
+     "aviso": "O conceito penal é largo. Nem o tempo nem o salário tiram a pessoa dele."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Considera-se funcionário público, para os efeitos penais, quem exerce cargo, emprego ou função pública,",
+     "alternativas": [
+      "desde que com remuneração.",
+      "desde que em caráter permanente.",
+      "desde que aprovado em concurso público.",
+      "embora transitoriamente ou sem remuneração."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A lei inclui quem trabalha sem remuneração.",
+      "A lei inclui quem exerce transitoriamente.",
+      "O art. 327 não exige concurso.",
+      "Art. 327 do Código Penal."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O Código Penal inclui entre os crimes praticados por particular contra a administração em geral",
+     "alternativas": [
+      "a corrupção ativa",
+      "a corrupção passiva",
+      "a concussão",
+      "a prevaricação"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 333, no capítulo dos crimes praticados por particular.",
+      "Está no capítulo dos crimes de funcionário público.",
+      "Está no capítulo dos crimes de funcionário público.",
+      "Está no capítulo dos crimes de funcionário público."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Quando o autor de peculato ocupa cargo em comissão em órgão da administração direta, a pena será aumentada",
+     "alternativas": [
+      "da metade",
+      "da sexta parte",
+      "até o dobro",
+      "da terça parte"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A fração foi trocada.",
+      "A fração foi trocada.",
+      "A fração foi trocada.",
+      "Art. 327, § 2º."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Crimes contra a administração: ache o verbo",
+  "ramos": [
+   {
+    "titulo": "Peculato",
+    "folhas": [
+     "Com a posse: **apropria-se** ou desvia",
+     "Sem a posse: **subtrai**",
+     "Bem público ou **particular**",
+     "Culposo, reparou antes: **extingue**",
+     "Culposo, reparou depois: **metade**"
+    ]
+   },
+   {
+    "titulo": "Vantagem indevida",
+    "folhas": [
+     "Concussão: **exigir**",
+     "Corrupção passiva: **solicitar**, receber, aceitar promessa",
+     "Corrupção ativa: **oferecer** ou prometer"
+    ]
+   },
+   {
+    "titulo": "Por que não agiu",
+    "folhas": [
+     "Prevaricação: motivo **pessoal**",
+     "Corrupção passiva, § 2º: **pedido** de outrem",
+     "Condescendência: dó do **subordinado**"
+    ]
+   },
+   {
+    "titulo": "Reação ao funcionário",
+    "folhas": [
+     "Desobediência: não cumpre **ordem** legal",
+     "Desacato: **ofende** na função ou por ela",
+     "Resistência: **violência** ou ameaça"
+    ]
+   },
+   {
+    "titulo": "Quem é funcionário",
+    "folhas": [
+     "Mesmo por pouco tempo ou sem **remuneração**",
+     "Cargo em comissão: aumento da **terça** parte"
+    ]
+   }
+  ]
+ }
+}

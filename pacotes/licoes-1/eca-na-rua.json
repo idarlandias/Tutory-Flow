@@ -1,0 +1,939 @@
+{
+ "chave": "eca-na-rua",
+ "nome": "O ECA na rua",
+ "promessa": "Quem é criança e quem é adolescente, para onde vai o apreendido, as seis medidas, os prazos da internação e o Conselho Tutelar.",
+ "assunto": "Lei 8.069/1990 - Estatuto da Crianca e do Adolescente",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 12,
+ "ordem": 110,
+ "fonte": {
+  "nome": "Lei 8.069/1990 (ECA), Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "idade",
+   "titulo": "Fez 12, virou adolescente",
+   "tente": {
+    "caso": "Uma guarnição encontra um menino sozinho na praça, tarde da noite. Ele conta que faz 12 anos amanhã.",
+    "enunciado": "Hoje, para o ECA, ele é",
+    "alternativas": [
+     "Adolescente",
+     "Criança",
+     "Pessoa fora do ECA"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Só a partir de amanhã, quando os 12 anos se completam.",
+     "Criança é a pessoa até 12 anos incompletos, e ele ainda tem 11.",
+     "O ECA protege a criança e o adolescente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O corte é o aniversário de 12 anos. Antes dele, criança. Dele até os 18, adolescente.",
+     "Entre 18 e 21 anos o ECA vale por exceção, só nos casos que a lei disser.",
+     "No ato infracional, conta a idade do dia do fato, e não a do dia em que o processo anda."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Até 12 anos incompletos, criança. De 12 a 18 anos, adolescente. De 18 a 21 anos, o ECA só se aplica nos casos expressos em lei.",
+     "inicio": "0",
+     "marcos": [
+      {
+       "ate": "Até 12 incompletos",
+       "nome": "Criança"
+      },
+      {
+       "ate": "De 12 a 18 anos",
+       "nome": "Adolescente"
+      },
+      {
+       "ate": "De 18 a 21 anos",
+       "nome": "Só nos casos expressos em lei"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, art. 2º e parágrafo único",
+      "texto": "Considera-se criança, para os efeitos desta Lei, a pessoa até doze anos de idade incompletos, e adolescente aquela entre doze e dezoito anos de idade. Parágrafo único. Nos casos expressos em lei, aplica-se excepcionalmente este Estatuto às pessoas entre dezoito e vinte e um anos de idade.",
+      "marcar": [
+       "até doze anos de idade incompletos",
+       "entre doze e dezoito anos",
+       "excepcionalmente"
+      ]
+     },
+     {
+      "base": "ECA, art. 104 e parágrafo único",
+      "texto": "São penalmente inimputáveis os menores de dezoito anos, sujeitos às medidas previstas nesta Lei. Parágrafo único. Para os efeitos desta Lei, deve ser considerada a idade do adolescente à data do fato.",
+      "marcar": [
+       "menores de dezoito anos",
+       "à data do fato"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "até doze anos de idade incompletos",
+     "para": "até doze anos de idade completos",
+     "aviso": "Uma palavra muda tudo. Com 12 completos, a pessoa já é adolescente."
+    },
+    "macete": {
+     "frase": "Apagou 12 velinhas, virou adolescente."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Considera-se criança, para os efeitos do ECA, a pessoa",
+     "alternativas": [
+      "até doze anos de idade completos.",
+      "até quatorze anos de idade incompletos.",
+      "até dez anos de idade completos.",
+      "até doze anos de idade incompletos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Com 12 completos, a pessoa já é adolescente.",
+      "Aos 12 e 13 anos a pessoa já é adolescente.",
+      "Falta incluir quem tem 11 anos.",
+      "Art. 2º do ECA."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Um rapaz praticou ato infracional aos 17 anos e completou 18 antes da decisão. Para o ECA, deve ser considerada a idade à data",
+     "alternativas": [
+      "do fato",
+      "da sentença",
+      "da apreensão",
+      "da representação"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 104, parágrafo único. Vale a idade que ele tinha no dia.",
+      "O aniversário no meio do caminho não muda a conta.",
+      "A lei olha para o dia do ato, e não para o da apreensão.",
+      "O andamento do processo não define a idade que conta."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: o ECA nunca se aplica a quem já completou 18 anos.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A palavra nunca derruba a frase. Existe exceção entre 18 e 21 anos.",
+      "Art. 2º, parágrafo único. Aplica-se por exceção entre 18 e 21, nos casos expressos em lei."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "resposta",
+   "titulo": "Criança, só proteção",
+   "tente": {
+    "caso": "Uma menina de 11 anos e a prima de 15 quebram juntas a vidraça de um posto de saúde.",
+    "enunciado": "Qual das duas pode receber liberdade assistida, que é medida socioeducativa?",
+    "alternativas": [
+     "As duas",
+     "Só a de 11 anos",
+     "Só a de 15 anos"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A menor de 12 anos recebe medida de proteção.",
+     "Ela é criança, e criança não recebe medida socioeducativa.",
+     "Medida socioeducativa é para adolescente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Ato infracional é o nome que a lei dá à conduta descrita como crime ou contravenção, quando quem pratica é menor de 18 anos.",
+     "A criança também pode praticar ato infracional. A diferença está na resposta, que para ela é medida de proteção.",
+     "O adolescente recebe medida socioeducativa. E pode receber também algumas das medidas de proteção."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Criança que pratica ato infracional recebe medidas de proteção, do artigo 101. Adolescente recebe medidas socioeducativas, do artigo 112, e também pode receber as de proteção dos incisos 1 a 6 do artigo 101.",
+     "lados": [
+      {
+       "titulo": "Criança",
+       "itens": [
+        "Medidas de proteção, art. 101",
+        "Nenhuma socioeducativa"
+       ]
+      },
+      {
+       "titulo": "Adolescente",
+       "itens": [
+        "Medidas socioeducativas, art. 112",
+        "Também proteção, art. 101, I a VI"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, art. 103",
+      "texto": "Considera-se ato infracional a conduta descrita como crime ou contravenção penal.",
+      "marcar": [
+       "crime ou contravenção penal"
+      ]
+     },
+     {
+      "base": "ECA, art. 105",
+      "texto": "Ao ato infracional praticado por criança corresponderão as medidas previstas no art. 101.",
+      "marcar": [
+       "praticado por criança",
+       "art. 101"
+      ]
+     },
+     {
+      "base": "ECA, art. 112, caput e VII",
+      "texto": "Verificada a prática de ato infracional, a autoridade competente poderá aplicar ao adolescente as seguintes medidas: [...] VII - qualquer uma das previstas no art. 101, I a VI.",
+      "marcar": [
+       "ao adolescente",
+       "art. 101, I a VI"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "crime ou contravenção penal",
+     "para": "crime, excluída a contravenção penal",
+     "aviso": "A contravenção também conta como ato infracional."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Considera-se ato infracional a conduta descrita como",
+     "alternativas": [
+      "crime, apenas.",
+      "crime ou infração de trânsito.",
+      "crime hediondo ou equiparado.",
+      "crime ou contravenção penal."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Falta a contravenção penal.",
+      "O segundo nome foi trocado. A lei fala em contravenção penal.",
+      "A lei não exige que o crime seja hediondo.",
+      "Art. 103 do ECA."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Ao ato infracional praticado por criança corresponderão",
+     "alternativas": [
+      "as medidas de proteção do art. 101.",
+      "as penas do Código Penal, reduzidas.",
+      "a advertência e a liberdade assistida.",
+      "as medidas socioeducativas do art. 112."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 105 do ECA.",
+      "Menor de 18 anos é inimputável e fica sujeito às medidas do ECA.",
+      "As duas estão na lista do art. 112, a do adolescente.",
+      "Essas são para o adolescente."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: o adolescente que pratica ato infracional pode receber medida prevista no art. 101, como a matrícula e a frequência obrigatórias no ensino fundamental.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 112, VII. Ele alcança os incisos I a VI do art. 101, e a matrícula é o III.",
+      "O art. 112, VII, permite aplicar também medidas do art. 101, nos incisos I a VI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apreensao",
+   "titulo": "Flagrante vai para a polícia",
+   "tente": {
+    "caso": "Um adolescente de 16 anos é apreendido em flagrante depois de furtar uma bicicleta na praça.",
+    "enunciado": "Para quem ele é encaminhado, desde logo?",
+    "alternativas": [
+     "Para o juiz",
+     "Para o Conselho Tutelar",
+     "Para a autoridade policial"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Ao juiz vai quem é apreendido por ordem judicial.",
+     "Não é o que o ECA diz para o adolescente apreendido em flagrante.",
+     "No flagrante, o caminho é a autoridade policial competente."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Só há dois motivos para apreender um adolescente, flagrante de ato infracional ou ordem escrita do juiz. Fora deles, apreender é crime do art. 230. Criança não segue esse caminho. Ela é atendida pelo Conselho Tutelar, art. 136, I.",
+     "Cada motivo tem seu destino. Flagrante vai à autoridade policial. Ordem judicial vai à autoridade judiciária.",
+     "No transporte, nada de compartimento fechado de veículo policial. E o juiz e a família são avisados na hora."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Primeiro, confira o motivo: flagrante ou ordem escrita do juiz. No transporte, compartimento fechado é proibido. Depois, flagrante vai à autoridade policial e ordem judicial vai à autoridade judiciária. O juiz e a família são avisados na hora.",
+     "itens": [
+      {
+       "nome": "Confira o motivo",
+       "detalhe": "Flagrante ou ordem escrita do juiz"
+      },
+      {
+       "nome": "Transporte com dignidade",
+       "detalhe": "Compartimento fechado é proibido"
+      },
+      {
+       "nome": "Leve ao lugar certo",
+       "detalhe": "Flagrante: autoridade policial. Ordem judicial: autoridade judiciária"
+      },
+      {
+       "nome": "Avise na hora",
+       "detalhe": "O juiz e a família ou a pessoa indicada"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, arts. 171 e 172",
+      "texto": "O adolescente apreendido por força de ordem judicial será, desde logo, encaminhado à autoridade judiciária. Art. 172. O adolescente apreendido em flagrante de ato infracional será, desde logo, encaminhado à autoridade policial competente.",
+      "marcar": [
+       "ordem judicial",
+       "autoridade judiciária",
+       "em flagrante",
+       "autoridade policial"
+      ]
+     },
+     {
+      "base": "ECA, art. 178",
+      "texto": "O adolescente a quem se atribua autoria de ato infracional não poderá ser conduzido ou transportado em compartimento fechado de veículo policial, em condições atentatórias à sua dignidade, ou que impliquem risco à sua integridade física ou mental, sob pena de responsabilidade.",
+      "marcar": [
+       "não poderá",
+       "compartimento fechado de veículo policial"
+      ]
+     },
+     {
+      "base": "ECA, arts. 106 e 107",
+      "texto": "Nenhum adolescente será privado de sua liberdade senão em flagrante de ato infracional ou por ordem escrita e fundamentada da autoridade judiciária competente. [...] Art. 107. A apreensão de qualquer adolescente e o local onde se encontra recolhido serão incontinenti comunicados à autoridade judiciária competente e à família do apreendido ou à pessoa por ele indicada.",
+      "marcar": [
+       "flagrante de ato infracional",
+       "ordem escrita e fundamentada",
+       "incontinenti",
+       "à família do apreendido ou à pessoa por ele indicada"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "encaminhado à autoridade policial competente",
+     "para": "encaminhado ao Conselho Tutelar",
+     "aviso": "O Conselho Tutelar soa natural, mas o art. 172 diz autoridade policial."
+    },
+    "macete": {
+     "frase": "Flagrante vai para a polícia. Ordem volta para quem mandou."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O adolescente apreendido por força de ordem judicial será, desde logo, encaminhado",
+     "alternativas": [
+      "à autoridade policial.",
+      "ao Conselho Tutelar.",
+      "ao Ministério Público.",
+      "à autoridade judiciária."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Esse é o destino do flagrante.",
+      "O art. 171 não manda levar ao Conselho Tutelar.",
+      "O Ministério Público aparece depois, no caminho do flagrante, arts. 174 e 175.",
+      "Art. 171. A ordem volta para quem mandou."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O adolescente a quem se atribua autoria de ato infracional não poderá ser conduzido ou transportado",
+     "alternativas": [
+      "em qualquer veículo policial, ainda que no banco.",
+      "sem a presença de um conselheiro tutelar.",
+      "em compartimento fechado de veículo policial.",
+      "sem autorização escrita da autoridade judiciária."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A lei não proíbe o veículo. Proíbe o compartimento fechado.",
+      "O art. 178 não traz essa exigência.",
+      "Art. 178, sob pena de responsabilidade.",
+      "No flagrante, ele é levado desde logo à autoridade policial, sem esperar ordem."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A apreensão do adolescente e o local onde se encontra recolhido serão incontinenti comunicados",
+     "alternativas": [
+      "ao Conselho Tutelar e à escola em que ele estuda.",
+      "à autoridade judiciária e à família ou pessoa indicada.",
+      "ao Ministério Público e ao Conselho Tutelar da localidade.",
+      "à autoridade policial e à Secretaria de Assistência Social."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Nenhum dos dois está no art. 107.",
+      "Art. 107 do ECA.",
+      "Órgãos trocados. O artigo fala no juiz e na família.",
+      "Órgãos trocados. O artigo fala no juiz e na família."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: apreender adolescente sem flagrante de ato infracional e sem ordem escrita da autoridade judiciária é crime previsto no ECA.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 230, com detenção de seis meses a dois anos.",
+      "O art. 230 descreve exatamente essa conduta como crime."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medidas",
+   "titulo": "As seis medidas socioeducativas",
+   "tente": {
+    "caso": "Um adolescente de 15 anos pichou o muro da escola. O que pode ser aplicado a ele está no art. 112 do ECA.",
+    "enunciado": "Qual destas NÃO está entre as medidas para ele?",
+    "alternativas": [
+     "Obrigação de reparar o dano",
+     "Acolhimento institucional",
+     "Prestação de serviços à comunidade"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Está. É a segunda da lista.",
+     "É medida de proteção, art. 101, VII. O art. 112 só aproveita os incisos I a VI.",
+     "Está. É a terceira da lista."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São seis. A lista começa num aviso, a advertência, e termina na internação, que tira a liberdade.",
+     "Cuidado com dois prazos de seis meses. Na prestação de serviços é o máximo. Na liberdade assistida é o mínimo."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Um, advertência. Dois, obrigação de reparar o dano. Três, prestação de serviços à comunidade, por no máximo seis meses. Quatro, liberdade assistida, por no mínimo seis meses. Cinco, semiliberdade. Seis, internação.",
+     "itens": [
+      {
+       "nome": "Advertência",
+       "detalhe": "Aviso verbal, reduzido a termo e assinado"
+      },
+      {
+       "nome": "Reparar o dano",
+       "detalhe": "Devolver, ressarcir ou compensar"
+      },
+      {
+       "nome": "Prestação de serviços",
+       "detalhe": "No máximo 6 meses"
+      },
+      {
+       "nome": "Liberdade assistida",
+       "detalhe": "No mínimo 6 meses"
+      },
+      {
+       "nome": "Semiliberdade",
+       "detalhe": "Com atividades externas"
+      },
+      {
+       "nome": "Internação",
+       "detalhe": "Privativa da liberdade"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, art. 112, I a VI",
+      "texto": "Verificada a prática de ato infracional, a autoridade competente poderá aplicar ao adolescente as seguintes medidas: I - advertência; II - obrigação de reparar o dano; III - prestação de serviços à comunidade; IV - liberdade assistida; V - inserção em regime de semi-liberdade; VI - internação em estabelecimento educacional; [...]",
+      "marcar": [
+       "advertência",
+       "reparar o dano",
+       "prestação de serviços",
+       "liberdade assistida",
+       "semi-liberdade",
+       "internação"
+      ]
+     },
+     {
+      "base": "ECA, art. 117",
+      "texto": "A prestação de serviços comunitários consiste na realização de tarefas gratuitas de interesse geral, por período não excedente a seis meses, [...]",
+      "marcar": [
+       "tarefas gratuitas",
+       "não excedente a seis meses"
+      ]
+     },
+     {
+      "base": "ECA, art. 118, § 2º",
+      "texto": "A liberdade assistida será fixada pelo prazo mínimo de seis meses, podendo a qualquer tempo ser prorrogada, revogada ou substituída por outra medida, [...]",
+      "marcar": [
+       "prazo mínimo de seis meses"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "por período não excedente a seis meses",
+     "para": "por período não inferior a seis meses",
+     "aviso": "Mínimo de seis meses é a liberdade assistida. No serviço à comunidade, seis meses é o teto."
+    },
+    "macete": {
+     "frase": "A Rua Pede Luz, Sinal e Inspetor.",
+     "letras": [
+      {
+       "letra": "A",
+       "vale": "Advertência"
+      },
+      {
+       "letra": "R",
+       "vale": "Reparar o dano"
+      },
+      {
+       "letra": "P",
+       "vale": "Prestação de serviços à comunidade"
+      },
+      {
+       "letra": "L",
+       "vale": "Liberdade assistida"
+      },
+      {
+       "letra": "S",
+       "vale": "Semiliberdade"
+      },
+      {
+       "letra": "I",
+       "vale": "Internação"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "É medida socioeducativa prevista no art. 112 do ECA",
+     "alternativas": [
+      "a prisão domiciliar.",
+      "o acolhimento familiar.",
+      "a liberdade assistida.",
+      "a colocação em família substituta."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Não está na lista do art. 112.",
+      "É medida de proteção, art. 101, VIII.",
+      "Art. 112, IV. É o L da frase da rua.",
+      "É medida de proteção, art. 101, IX."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A prestação de serviços comunitários consiste em tarefas gratuitas de interesse geral, por período",
+     "alternativas": [
+      "não inferior a seis meses.",
+      "não excedente a um ano.",
+      "não inferior a três meses.",
+      "não excedente a seis meses."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Mínimo de seis meses é a liberdade assistida.",
+      "Número trocado.",
+      "A lei fixa um teto, e não um piso.",
+      "Art. 117 do ECA."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A liberdade assistida será fixada pelo prazo",
+     "alternativas": [
+      "máximo de seis meses.",
+      "mínimo de seis meses.",
+      "máximo de três anos.",
+      "mínimo de um ano."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Teto de seis meses é o da prestação de serviços.",
+      "Art. 118, § 2º. Pode ser prorrogada, revogada ou substituída.",
+      "Três anos é o teto da internação.",
+      "Número trocado."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "internacao",
+   "titulo": "Internação: três casos e quatro números",
+   "tente": {
+    "caso": "Um adolescente furtou um celular, sem violência nem ameaça. Foi o primeiro ato infracional dele.",
+    "enunciado": "O juiz pode aplicar a medida de internação na sentença?",
+    "alternativas": [
+     "Sim, porque furto é descrito como crime",
+     "Sim, se os pais dele concordarem",
+     "Não, nenhum dos três casos apareceu"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Ser descrito como crime faz o ato infracional, mas não basta para internar.",
+     "A lei não põe a vontade dos pais entre os casos de internação.",
+     "Não houve violência ou grave ameaça, nem repetição, nem medida descumprida."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Internar é exceção. Só cabe com violência ou grave ameaça a pessoa, repetição de outras infrações graves, ou descumprimento repetido e sem justificativa de medida anterior.",
+     "Grave quatro números. Até 45 dias antes da sentença. Reavaliação a cada 6 meses, no máximo. Teto de 3 anos. Liberação aos 21 anos de idade.",
+     "A medida não tem prazo determinado, e por isso precisa ser reavaliada. No terceiro caso, o do descumprimento, ela não passa de 3 meses."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "45 dias, no máximo, para a internação antes da sentença. 6 meses, no máximo, entre uma reavaliação e outra. 3 anos é o período máximo de internação. Aos 21 anos de idade, liberação compulsória.",
+     "itens": [
+      {
+       "valor": "45",
+       "nome": "dias, no máximo",
+       "detalhe": "Internação antes da sentença"
+      },
+      {
+       "valor": "6",
+       "nome": "meses, no máximo",
+       "detalhe": "Para cada reavaliação"
+      },
+      {
+       "valor": "3",
+       "nome": "anos, no máximo",
+       "detalhe": "Período de internação"
+      },
+      {
+       "valor": "21",
+       "nome": "anos de idade",
+       "detalhe": "Liberação compulsória"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, art. 122, I a III",
+      "texto": "A medida de internação só poderá ser aplicada quando: I - tratar-se de ato infracional cometido mediante grave ameaça ou violência a pessoa; II - por reiteração no cometimento de outras infrações graves; III - por descumprimento reiterado e injustificável da medida anteriormente imposta.",
+      "marcar": [
+       "só poderá",
+       "grave ameaça ou violência a pessoa",
+       "reiteração",
+       "descumprimento reiterado e injustificável"
+      ]
+     },
+     {
+      "base": "ECA, art. 108",
+      "texto": "A internação, antes da sentença, pode ser determinada pelo prazo máximo de quarenta e cinco dias.",
+      "marcar": [
+       "antes da sentença",
+       "quarenta e cinco dias"
+      ]
+     },
+     {
+      "base": "ECA, art. 121, §§ 2º, 3º e 5º",
+      "texto": "§ 2º A medida não comporta prazo determinado, devendo sua manutenção ser reavaliada, mediante decisão fundamentada, no máximo a cada seis meses. § 3º Em nenhuma hipótese o período máximo de internação excederá a três anos. [...] § 5º A liberação será compulsória aos vinte e um anos de idade.",
+      "marcar": [
+       "não comporta prazo determinado",
+       "no máximo a cada seis meses",
+       "três anos",
+       "vinte e um anos de idade"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "compulsória aos vinte e um anos de idade",
+     "para": "compulsória aos dezoito anos de idade",
+     "aviso": "Dezoito parece óbvio, por ser a maioridade. O número da liberação é 21."
+    },
+    "macete": {
+     "frase": "45 espera, 6 revisa, 3 acaba, 21 libera."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A internação, antes da sentença, pode ser determinada pelo prazo máximo de",
+     "alternativas": [
+      "30 dias",
+      "45 dias",
+      "60 dias",
+      "90 dias"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Número trocado.",
+      "Art. 108 do ECA.",
+      "Número trocado.",
+      "Número trocado."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Em nenhuma hipótese o período máximo de internação excederá a",
+     "alternativas": [
+      "seis meses",
+      "um ano",
+      "cinco anos",
+      "três anos"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Seis meses é o intervalo máximo entre as reavaliações.",
+      "Número trocado.",
+      "Número trocado.",
+      "Art. 121, § 3º."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A liberação do adolescente internado será compulsória aos",
+     "alternativas": [
+      "vinte e um anos de idade.",
+      "dezoito anos de idade.",
+      "vinte e quatro anos de idade.",
+      "dezenove anos de idade."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 121, § 5º.",
+      "É a maioridade, mas não é o número da liberação.",
+      "Número trocado.",
+      "Número trocado."
+     ]
+    },
+    {
+     "id": "q4",
+     "enunciado": "Certo ou errado: ao aplicar a medida de internação, o juiz fixa um prazo determinado, de até três anos.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Três anos é o teto, mas a medida não comporta prazo determinado.",
+      "Art. 121, § 2º. Não há prazo determinado, e a manutenção é reavaliada no máximo a cada seis meses."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conselho",
+   "titulo": "Conselho Tutelar e a suspeita que já obriga",
+   "tente": {
+    "caso": "Na ronda escolar, uma professora conta ao guarda que suspeita de maus-tratos contra um aluno em casa. Ninguém tem certeza.",
+    "enunciado": "O que o ECA manda fazer?",
+    "alternativas": [
+     "Esperar a confirmação do caso",
+     "Chamar os pais e registrar o caso na escola",
+     "Comunicar ao Conselho Tutelar já na suspeita"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A lei fala em suspeita ou confirmação. Não é preciso esperar.",
+     "O destino que o art. 13 obriga é o Conselho Tutelar.",
+     "A comunicação é obrigatória, sem prejuízo de outras providências legais."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Suspeita já basta. A lei não espera a certeza, e a comunicação é obrigatória.",
+     "O Conselho Tutelar zela pelos direitos da criança e do adolescente, mas não julga. Por isso a lei diz não jurisdicional.",
+     "Cada Município tem pelo menos um, com 5 membros escolhidos pela população para 4 anos. Podem ser reconduzidos, desde que passem por novo processo de escolha."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "O Conselho Tutelar é: permanente, autônomo, integrante da administração local, com 5 membros escolhidos pela população para 4 anos. Não é: órgão jurisdicional, nem indicado pelo juiz ou pelo prefeito, nem limitado a uma recondução.",
+     "lados": [
+      {
+       "titulo": "É",
+       "tom": "ok",
+       "itens": [
+        "Permanente e autônomo",
+        "Da administração local",
+        "5 membros, mandato de 4 anos",
+        "Escolhido pela população"
+       ]
+      },
+      {
+       "titulo": "Não é",
+       "tom": "nao",
+       "itens": [
+        "Órgão jurisdicional",
+        "Indicado por juiz ou prefeito",
+        "Limitado a uma só recondução"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "ECA, art. 13",
+      "texto": "Os casos de suspeita ou confirmação de castigo físico, de tratamento cruel ou degradante e de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados ao Conselho Tutelar da respectiva localidade, sem prejuízo de outras providências legais.",
+      "marcar": [
+       "suspeita ou confirmação",
+       "obrigatoriamente",
+       "Conselho Tutelar da respectiva localidade"
+      ]
+     },
+     {
+      "base": "ECA, art. 131",
+      "texto": "O Conselho Tutelar é órgão permanente e autônomo, não jurisdicional, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente, definidos nesta Lei.",
+      "marcar": [
+       "permanente e autônomo",
+       "não jurisdicional"
+      ]
+     },
+     {
+      "base": "ECA, art. 132",
+      "texto": "Em cada Município e em cada Região Administrativa do Distrito Federal haverá, no mínimo, 1 (um) Conselho Tutelar como órgão integrante da administração pública local, composto de 5 (cinco) membros, escolhidos pela população local para mandato de 4 (quatro) anos, permitida recondução por novos processos de escolha.",
+      "marcar": [
+       "5 (cinco) membros",
+       "pela população local",
+       "4 (quatro) anos",
+       "novos processos de escolha"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "permitida recondução por novos processos de escolha",
+     "para": "permitida uma única recondução",
+     "aviso": "A lei não limita a uma. Ela exige novo processo de escolha a cada vez."
+    },
+    "macete": {
+     "frase": "Mão aberta, 5 conselheiros. Dobre o polegar, 4 anos de mandato."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O Conselho Tutelar é órgão",
+     "alternativas": [
+      "permanente e autônomo, não jurisdicional.",
+      "temporário e autônomo, não jurisdicional.",
+      "permanente e autônomo, de natureza jurisdicional.",
+      "permanente e subordinado ao Poder Judiciário."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 131 do ECA.",
+      "A palavra trocada é a primeira. Ele é permanente.",
+      "Falta o não. O Conselho não julga.",
+      "Ele é autônomo e integra a administração pública local."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O Conselho Tutelar é composto de",
+     "alternativas": [
+      "4 membros, para mandato de 5 anos.",
+      "5 membros, para mandato de 3 anos.",
+      "7 membros, para mandato de 4 anos.",
+      "5 membros, para mandato de 4 anos."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Os números estão invertidos.",
+      "O mandato é de 4 anos.",
+      "São 5 membros.",
+      "Art. 132. Mão aberta e polegar dobrado."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Os casos de suspeita ou confirmação de maus-tratos contra criança ou adolescente serão obrigatoriamente comunicados",
+     "alternativas": [
+      "ao Conselho Municipal de Educação.",
+      "ao Tribunal de Justiça do Estado.",
+      "ao Conselho Tutelar da localidade.",
+      "à Câmara Municipal da localidade."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Conselho trocado.",
+      "Não é o destino do art. 13.",
+      "Art. 13, sem prejuízo de outras providências legais.",
+      "Órgão trocado."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "O ECA na rua",
+  "ramos": [
+   {
+    "titulo": "Idades",
+    "folhas": [
+     "Criança: até 12 anos **incompletos**",
+     "Adolescente: de **12** a 18 anos",
+     "Vale a idade na data do **fato**"
+    ]
+   },
+   {
+    "titulo": "Ato infracional",
+    "folhas": [
+     "Crime ou **contravenção**",
+     "Criança: medida de **proteção**",
+     "Adolescente: medida **socioeducativa**"
+    ]
+   },
+   {
+    "titulo": "Apreensão",
+    "folhas": [
+     "Flagrante: autoridade **policial**",
+     "Ordem judicial: autoridade **judiciária**",
+     "Proibido compartimento **fechado**",
+     "Avisar o juiz e a **família**"
+    ]
+   },
+   {
+    "titulo": "A Rua Pede Luz, Sinal e Inspetor",
+    "folhas": [
+     "**Advertência** e reparar o dano",
+     "Prestação de serviços: **máximo** de 6 meses",
+     "Liberdade assistida: **mínimo** de 6 meses",
+     "Semiliberdade e **internação**"
+    ]
+   },
+   {
+    "titulo": "Internação",
+    "folhas": [
+     "Antes da sentença: até **45** dias",
+     "Reavaliar no máximo a cada **6** meses",
+     "Teto de **3** anos",
+     "Liberação aos **21** anos de idade"
+    ]
+   },
+   {
+    "titulo": "Conselho Tutelar",
+    "folhas": [
+     "**5** membros, mandato de 4 anos",
+     "Não **jurisdicional**: não julga",
+     "Basta a **suspeita** para comunicar"
+    ]
+   }
+  ]
+ }
+}

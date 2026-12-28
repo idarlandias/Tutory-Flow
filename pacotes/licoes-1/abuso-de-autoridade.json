@@ -1,0 +1,798 @@
+{
+ "chave": "abuso-de-autoridade",
+ "nome": "Quando vira abuso",
+ "promessa": "O que separa o erro do crime, quem responde, o que muda na reincidência e os horários que a prova troca.",
+ "assunto": "Lei 13.869/2019 - Lei de Abuso de Autoridade",
+ "rotulo": "Guarda municipal",
+ "tema": "guarda",
+ "minutos": 11,
+ "ordem": 90,
+ "fonte": {
+  "nome": "Lei 13.869/2019, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "finalidade",
+   "titulo": "Sem a finalidade, não é abuso",
+   "tente": {
+    "caso": "Um guarda aplica a lei de um jeito. Depois, o juiz entende a mesma lei de outro jeito e desfaz o ato. O guarda não queria prejudicar nem favorecer ninguém.",
+    "enunciado": "Só por essa divergência, houve crime de abuso de autoridade?",
+    "alternativas": [
+     "Sim, porque o ato foi desfeito pelo juiz",
+     "Sim, porque todo erro na lei é abuso",
+     "Não, interpretar diferente não é abuso"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Ato desfeito não prova a intenção que a lei exige.",
+     "A lei exige finalidade específica. Erro, sozinho, não basta.",
+     "Art. 1º, § 2º. Divergência na interpretação de lei não configura abuso."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O crime mora na intenção. O agente quer prejudicar alguém, beneficiar a si ou a outro, ou age por capricho ou satisfação pessoal.",
+     "Quem só entendeu a lei de outro modo, ou avaliou os fatos e as provas de outro modo, não comete esse crime."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "É abuso quando a finalidade é prejudicar outrem, beneficiar a si ou a terceiro, mero capricho ou satisfação pessoal. Não é abuso a divergência na interpretação de lei ou na avaliação de fatos e provas.",
+     "lados": [
+      {
+       "titulo": "Finalidade que torna crime",
+       "tom": "nao",
+       "itens": [
+        "Prejudicar outrem",
+        "Beneficiar a si ou a terceiro",
+        "Mero capricho",
+        "Satisfação pessoal"
+       ]
+      },
+      {
+       "titulo": "Não configura abuso",
+       "tom": "ok",
+       "itens": [
+        "Divergência na interpretação de lei",
+        "Divergência na avaliação de fatos e provas"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 1º, § 1º",
+      "texto": "As condutas descritas nesta Lei [...] quando praticadas pelo agente com a finalidade específica de prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou, ainda, por mero capricho ou satisfação pessoal",
+      "marcar": [
+       "finalidade específica",
+       "prejudicar outrem",
+       "beneficiar a si mesmo ou a terceiro",
+       "mero capricho ou satisfação pessoal"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 1º, § 2º",
+      "texto": "A divergência na interpretação de lei ou na avaliação de fatos e provas não configura abuso de autoridade.",
+      "marcar": [
+       "não configura"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não configura abuso de autoridade",
+     "para": "configura abuso de autoridade",
+     "aviso": "Ela apaga o \"não\" e a frase continua soando bem. Leia o verbo com calma."
+    },
+    "macete": {
+     "frase": "Peguei Briga Com Satisfação.",
+     "letras": [
+      {
+       "letra": "P",
+       "vale": "Prejudicar outrem"
+      },
+      {
+       "letra": "B",
+       "vale": "Beneficiar a si ou a terceiro"
+      },
+      {
+       "letra": "C",
+       "vale": "Capricho"
+      },
+      {
+       "letra": "S",
+       "vale": "Satisfação pessoal"
+      }
+     ]
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A divergência na interpretação de lei ou na avaliação de fatos e provas",
+     "alternativas": [
+      "configura abuso de autoridade, se houver prejuízo.",
+      "não configura abuso de autoridade.",
+      "configura abuso apenas na avaliação de provas.",
+      "não configura abuso apenas na interpretação de lei."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O § 2º não abre essa exceção.",
+      "Art. 1º, § 2º.",
+      "Fatos e provas também estão protegidos pelo parágrafo.",
+      "O parágrafo cobre a lei e também os fatos e as provas."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "As condutas da Lei 13.869 são abuso de autoridade quando praticadas com a finalidade específica de",
+     "alternativas": [
+      "prejudicar outrem ou beneficiar a si mesmo, excluído o benefício a terceiro.",
+      "beneficiar a si mesmo ou a terceiro, excluído o mero capricho.",
+      "prejudicar outrem, exigida sempre a vantagem em dinheiro.",
+      "prejudicar outrem ou beneficiar a si mesmo ou a terceiro, ou por mero capricho."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "O benefício a terceiro está incluído.",
+      "O capricho está incluído.",
+      "O parágrafo não fala em dinheiro.",
+      "Art. 1º, § 1º. A satisfação pessoal também entra."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: agir por satisfação pessoal pode preencher a finalidade exigida pela lei.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 1º, § 1º, no final.",
+      "A satisfação pessoal fecha a lista do § 1º, ao lado do capricho."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "quem",
+   "titulo": "Agente público, servidor ou não",
+   "tente": {
+    "caso": "Uma pessoa trabalha por poucos meses em um órgão do Município, sem salário, exercendo função pública.",
+    "enunciado": "Ela pode ser sujeito ativo do crime de abuso de autoridade?",
+    "alternativas": [
+     "Não, porque não recebe salário",
+     "Sim, mesmo temporária e sem salário",
+     "Não, porque não é servidora efetiva"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A lei inclui quem atua sem remuneração.",
+     "Art. 2º, parágrafo único. Vale ainda que transitoriamente ou sem remuneração.",
+     "A lei diz servidor ou não."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O que conta é exercer a função pública. Concurso, salário e tempo de casa não decidem.",
+     "Entram a administração direta, a indireta e a fundacional, de qualquer dos Poderes. Militar também está na lista."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Podem responder: servidor, quem não é servidor, militar, temporário e quem não recebe remuneração, desde que exerçam função pública.",
+     "itens": [
+      {
+       "nome": "Servidor",
+       "detalhe": "está na lista do art. 2º"
+      },
+      {
+       "nome": "Quem não é servidor",
+       "detalhe": "a lei diz servidor ou não"
+      },
+      {
+       "nome": "Militar",
+       "detalhe": "também está no inciso I"
+      },
+      {
+       "nome": "Temporário",
+       "detalhe": "ainda que transitoriamente"
+      },
+      {
+       "nome": "Sem salário",
+       "detalhe": "ou sem remuneração"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 2º, caput e I",
+      "texto": "É sujeito ativo do crime de abuso de autoridade qualquer agente público, servidor ou não, da administração direta, indireta ou fundacional [...] I - servidores públicos e militares ou pessoas a eles equiparadas;",
+      "marcar": [
+       "servidor ou não",
+       "direta, indireta ou fundacional",
+       "militares"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 2º, parágrafo único",
+      "texto": "Reputa-se agente público, para os efeitos desta Lei, todo aquele [...] ainda que transitoriamente ou sem remuneração [...] cargo, emprego ou função em órgão ou entidade abrangidos pelo caput deste artigo.",
+      "marcar": [
+       "ainda que transitoriamente ou sem remuneração"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "ainda que transitoriamente ou sem remuneração",
+     "para": "desde que em caráter permanente e remunerado",
+     "aviso": "A lei alarga o conceito. A banca tenta estreitar com \"desde que\", \"apenas\" ou \"somente\"."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "É sujeito ativo do crime de abuso de autoridade",
+     "alternativas": [
+      "apenas o servidor público efetivo e estável.",
+      "apenas o agente que recebe remuneração.",
+      "qualquer agente público, servidor ou não.",
+      "apenas o agente da administração direta."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A lei não exige cargo efetivo nem estabilidade.",
+      "Quem não recebe também entra.",
+      "Art. 2º, caput.",
+      "A indireta e a fundacional também entram."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: os militares estão fora do alcance da Lei 13.869.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O inciso I do art. 2º cita os militares.",
+      "Art. 2º, I. Servidores públicos e militares estão na mesma linha."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "acao",
+   "titulo": "A ação é pública e incondicionada",
+   "tente": {
+    "caso": "Uma pessoa sofreu abuso de autoridade, mas diz que não quer representar contra o agente.",
+    "enunciado": "O Ministério Público pode propor a ação mesmo assim?",
+    "alternativas": [
+     "Não, sem representação não há ação",
+     "Sim, a ação é pública incondicionada"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Isso seria ação condicionada, e a lei diz o contrário.",
+     "Art. 3º. Incondicionada quer dizer que não depende da vontade da vítima."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O Ministério Público não precisa de autorização da vítima para agir.",
+     "Se ele perder o prazo, a lei admite a ação privada. Ela tem 6 meses, contados do dia em que acabou o prazo da denúncia."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "Primeiro, ação pública incondicionada. Se o prazo da denúncia acabar sem ação, abre-se a ação privada, que tem 6 meses.",
+     "itens": [
+      {
+       "nome": "Ação pública",
+       "detalhe": "incondicionada, não depende da vítima"
+      },
+      {
+       "nome": "Acabou o prazo da denúncia",
+       "detalhe": "e a ação pública não foi proposta"
+      },
+      {
+       "nome": "Ação privada",
+       "detalhe": "6 meses, contados do fim daquele prazo"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 3º, caput e § 1º",
+      "texto": "Os crimes previstos nesta Lei são de ação penal pública incondicionada. § 1º Será admitida ação privada se a ação penal pública não for intentada no prazo legal [...]",
+      "marcar": [
+       "pública incondicionada",
+       "não for intentada no prazo legal"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 3º, § 2º",
+      "texto": "[...] será exercida no prazo de 6 (seis) meses, contado da data em que se esgotar o prazo para oferecimento da denúncia",
+      "marcar": [
+       "6 (seis) meses",
+       "se esgotar o prazo para oferecimento da denúncia"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "ação penal pública incondicionada",
+     "para": "ação penal pública condicionada à representação",
+     "aviso": "Duas letras mudam tudo. Procure o \"in\" antes de \"condicionada\"."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Os crimes previstos na Lei 13.869 são de ação penal",
+     "alternativas": [
+      "pública condicionada à requisição.",
+      "pública condicionada à representação.",
+      "privada exclusiva do ofendido.",
+      "pública incondicionada."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A lei diz incondicionada, sem requisição de ninguém.",
+      "A lei dispensa a representação.",
+      "A ação privada só entra se a pública não for proposta no prazo.",
+      "Art. 3º, caput."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Se a ação pública não for proposta no prazo legal, a ação privada será exercida em",
+     "alternativas": [
+      "3 meses, contados da data do fato.",
+      "6 meses, contados da data do fato.",
+      "6 meses, contados do fim do prazo da denúncia.",
+      "12 meses, contados do fim do prazo da denúncia."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Prazo e começo da contagem trocados.",
+      "O número está certo, mas a contagem não começa no fato.",
+      "Art. 3º, § 2º.",
+      "A contagem está certa, mas o número é seis."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "efeitos",
+   "titulo": "Perder o cargo depende de reincidência",
+   "tente": {
+    "caso": "Um agente é condenado pela primeira vez por abuso de autoridade.",
+    "enunciado": "A condenação já traz a perda do cargo?",
+    "alternativas": [
+     "Não, a perda depende de reincidência",
+     "Sim, a perda do cargo é automática",
+     "Sim, desde que a vítima faça o pedido"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 4º, parágrafo único. E o juiz ainda precisa declarar o motivo na sentença.",
+     "A lei diz que esse efeito não é automático.",
+     "O pedido do ofendido aparece no inciso I, sobre a indenização."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "São três efeitos. Indenizar o dano não depende de reincidência. A inabilitação e a perda do cargo dependem.",
+     "A reincidência tem de ser em crime de abuso de autoridade. E não é automático, o juiz explica na sentença.",
+     "Não confunda com a suspensão do cargo, do art. 5º. Ela é pena que substitui a prisão e dura de 1 a 6 meses."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Sem depender de reincidência: obrigação de indenizar. Só para o reincidente em abuso de autoridade: inabilitação de 1 a 5 anos e perda do cargo. Pena substitutiva: suspensão do cargo de 1 a 6 meses, sem vencimentos.",
+     "lados": [
+      {
+       "titulo": "Não depende de reincidência",
+       "itens": [
+        "Indenizar o dano"
+       ]
+      },
+      {
+       "titulo": "Só reincidente",
+       "tom": "nao",
+       "itens": [
+        "Inabilitação, de 1 a 5 anos",
+        "Perda do cargo, mandato ou função"
+       ]
+      },
+      {
+       "titulo": "Pena que substitui a prisão",
+       "tom": "quase",
+       "itens": [
+        "Suspensão, de 1 a 6 meses",
+        "Sem vencimentos nem vantagens"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 4º, II e III",
+      "texto": "II - a inabilitação para o exercício de cargo, mandato ou função pública, pelo período de 1 (um) a 5 (cinco) anos; III - a perda do cargo, do mandato ou da função pública.",
+      "marcar": [
+       "inabilitação",
+       "1 (um) a 5 (cinco) anos",
+       "perda do cargo"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 4º, parágrafo único",
+      "texto": "Os efeitos previstos nos incisos II e III do caput deste artigo são condicionados à ocorrência de reincidência em crime de abuso de autoridade e não são automáticos, devendo ser declarados motivadamente na sentença",
+      "marcar": [
+       "reincidência em crime de abuso de autoridade",
+       "não são automáticos",
+       "motivadamente"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 5º, II",
+      "texto": "suspensão do exercício do cargo, da função ou do mandato, pelo prazo de 1 (um) a 6 (seis) meses, com a perda dos vencimentos e das vantagens",
+      "marcar": [
+       "1 (um) a 6 (seis) meses",
+       "com a perda dos vencimentos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "não são automáticos",
+     "para": "são automáticos",
+     "aviso": "Ela também troca \"reincidência em abuso\" por \"qualquer condenação\". Confira os dois pontos."
+    },
+    "macete": {
+     "frase": "Primeira vez, indeniza. Reincidente, pode perder o cargo."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A perda do cargo, como efeito da condenação por abuso de autoridade,",
+     "alternativas": [
+      "é automática e vale desde a primeira condenação.",
+      "é automática, mas exige reincidência em qualquer crime.",
+      "exige motivação na sentença, mas dispensa reincidência.",
+      "exige reincidência em abuso de autoridade e motivação."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Os dois pontos estão errados.",
+      "Não é automática, e a reincidência é em crime de abuso de autoridade.",
+      "A reincidência é exigida.",
+      "Art. 4º, parágrafo único."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A inabilitação para o exercício de cargo, mandato ou função pública é pelo período de",
+     "alternativas": [
+      "1 a 6 meses",
+      "1 a 5 anos",
+      "2 a 5 anos",
+      "2 a 8 anos"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Esse é o prazo da suspensão do cargo, no art. 5º.",
+      "Art. 4º, II.",
+      "O começo é um ano.",
+      "Os dois números foram trocados."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "A suspensão do exercício do cargo, como pena restritiva de direitos, é aplicada pelo prazo de",
+     "alternativas": [
+      "1 a 6 meses, com a perda dos vencimentos.",
+      "1 a 6 meses, sem perda dos vencimentos.",
+      "1 a 5 anos, com a perda dos vencimentos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 5º, II. Perde os vencimentos e as vantagens.",
+      "O tempo está certo, mas a lei manda perder os vencimentos.",
+      "Esse é o período da inabilitação, no art. 4º."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "captura",
+   "titulo": "Diga quem você é, e não exponha o preso",
+   "tente": {
+    "caso": "Na captura, o preso pergunta o nome do agente. Só para prejudicá-lo, o agente dá um nome falso.",
+    "enunciado": "A lei trata essa conduta como crime?",
+    "alternativas": [
+     "Só se ele também usar violência no ato",
+     "Não, é apenas falta disciplinar leve",
+     "Sim, identificar-se falsamente é crime"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "A violência não faz parte do art. 16.",
+     "É crime, com pena de detenção e multa.",
+     "Art. 16. Vale para o nome falso e também para o silêncio."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O preso tem de saber quem o prendeu. Calar o nome e mentir o nome estão no mesmo artigo. Como em toda esta lei, só é crime com a finalidade do art. 1º, § 1º.",
+     "Já expor o preso à curiosidade pública é outro crime, mais grave. Nele a lei exige violência, grave ameaça ou redução da capacidade de resistência."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Artigo 16: não se identificar, ou se identificar falsamente, ao preso. Detenção de 6 meses a 2 anos. Artigo 13: constranger o preso a se exibir à curiosidade pública. Detenção de 1 a 4 anos.",
+     "lados": [
+      {
+       "titulo": "Identificação, art. 16",
+       "itens": [
+        "Não dizer quem é",
+        "Dizer nome falso",
+        "Detenção de 6 meses a 2 anos, e multa"
+       ]
+      },
+      {
+       "titulo": "Exposição, art. 13",
+       "itens": [
+        "Violência, ameaça ou resistência reduzida",
+        "Exibir o preso à curiosidade pública",
+        "Detenção de 1 a 4 anos, e multa"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 16",
+      "texto": "Deixar de identificar-se ou identificar-se falsamente ao preso por ocasião de sua captura ou quando deva fazê-lo durante sua detenção ou prisão",
+      "marcar": [
+       "Deixar de identificar-se",
+       "identificar-se falsamente",
+       "captura"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 13, caput e I",
+      "texto": "Constranger o preso ou o detento, mediante violência, grave ameaça ou redução de sua capacidade de resistência, a: I - exibir-se ou ter seu corpo ou parte dele exibido à curiosidade pública",
+      "marcar": [
+       "mediante violência, grave ameaça",
+       "curiosidade pública"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "Deixar de identificar-se ou identificar-se falsamente",
+     "para": "Identificar-se falsamente, apenas",
+     "aviso": "A omissão também é crime. A banca pode apagar a primeira metade."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Comete o crime do art. 16 o agente que, por ocasião da captura,",
+     "alternativas": [
+      "deixa de revistar o preso.",
+      "deixa de algemar o preso.",
+      "deixa de fotografar o preso capturado.",
+      "deixa de se identificar ao preso."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Revista não aparece no art. 16.",
+      "O art. 16 trata só de identificação.",
+      "Fotografia não aparece no art. 16.",
+      "Art. 16. Identificar-se falsamente também entra."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Constranger o preso, mediante grave ameaça, a exibir-se à curiosidade pública tem pena de",
+     "alternativas": [
+      "detenção, de 1 a 4 anos, e multa.",
+      "detenção, de 6 meses a 2 anos, e multa.",
+      "reclusão, de 1 a 4 anos, e multa.",
+      "reclusão, de 2 a 8 anos, e multa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 13. E sem prejuízo da pena cominada à violência.",
+      "É a pena do art. 16, da identificação.",
+      "O tempo está certo, mas a lei diz detenção.",
+      "O tipo e o tempo da pena foram trocados."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relogio",
+   "titulo": "O mandado dorme das 21h às 5h",
+   "tente": {
+    "caso": "São 22 horas. Com um mandado de busca domiciliar na mão, o agente quer cumprir a ordem agora, por puro capricho.",
+    "enunciado": "Pela Lei 13.869, o horário permite?",
+    "alternativas": [
+     "Sim, com mandado vale qualquer hora",
+     "Sim, o limite é meia-noite",
+     "Não, passou das 21 horas"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O crime do inciso III é justamente o de quem tem mandado e erra a hora.",
+     "A lei marca 21 horas.",
+     "Art. 22, § 1º, III. Depois das 21h e antes das 5h, não."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O mandado de busca em casa tem hora. Depois das 21h ou antes das 5h, cumprir vira crime, se houver a finalidade do art. 1º, § 1º.",
+     "Socorro, flagrante delito e desastre são outra história. Aí o ingresso não é crime.",
+     "Interrogatório policial de preso também não é para o repouso noturno. Há duas exceções, o flagrante e o consentimento de quem está assistido."
+    ],
+    "desenho": {
+     "tipo": "regua",
+     "descricao": "Régua de um dia. Da meia-noite às 5 horas, não cumpre mandado de busca domiciliar. Das 5 às 21 horas, o horário não é o do crime. Depois das 21 horas, não cumpre.",
+     "inicio": "0h",
+     "marcos": [
+      {
+       "ate": "Antes das 5h",
+       "nome": "mandado não",
+       "tom": "nao"
+      },
+      {
+       "ate": "Das 5h às 21h",
+       "nome": "mandado sim",
+       "tom": "ok"
+      },
+      {
+       "ate": "Após as 21h",
+       "nome": "mandado não",
+       "tom": "nao"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Lei 13.869/2019, art. 22, § 1º, III",
+      "texto": "cumpre mandado de busca e apreensão domiciliar após as 21h (vinte e uma horas) ou antes das 5h (cinco horas)",
+      "marcar": [
+       "após as 21h",
+       "antes das 5h"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 22, § 2º",
+      "texto": "Não haverá crime se o ingresso for para prestar socorro, ou quando houver fundados indícios que indiquem a necessidade do ingresso em razão de situação de flagrante delito ou de desastre",
+      "marcar": [
+       "prestar socorro",
+       "flagrante delito",
+       "desastre"
+      ]
+     },
+     {
+      "base": "Lei 13.869/2019, art. 18",
+      "texto": "Submeter o preso a interrogatório policial durante o período de repouso noturno, salvo se capturado em flagrante delito ou se ele, devidamente assistido, consentir em prestar declarações",
+      "marcar": [
+       "repouso noturno",
+       "salvo se capturado em flagrante delito",
+       "devidamente assistido, consentir"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "após as 21h (vinte e uma horas) ou antes das 5h (cinco horas)",
+     "para": "após as 20h ou antes das 6h",
+     "aviso": "Nesta lei os números são 21 e 5. Qualquer outro par está trocado."
+    },
+    "macete": {
+     "frase": "Das 9 da noite às 5 da manhã, o mandado dorme."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Incorre em crime quem cumpre mandado de busca e apreensão domiciliar",
+     "alternativas": [
+      "após as 18h ou antes das 6h.",
+      "após as 20h ou antes das 6h.",
+      "após as 22h ou antes das 5h.",
+      "após as 21h ou antes das 5h."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Os dois números foram trocados.",
+      "Os dois números foram trocados.",
+      "Só o primeiro número foi trocado, e já basta para errar.",
+      "Art. 22, § 1º, III."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O interrogatório policial do preso durante o repouso noturno",
+     "alternativas": [
+      "é permitido, se o preso foi capturado em flagrante delito.",
+      "é permitido, se a autoridade tiver pressa.",
+      "é vedado, sem nenhuma exceção.",
+      "é permitido, se o preso consentir, mesmo sem assistência."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 18. É a primeira das duas exceções.",
+      "Pressa não está no art. 18.",
+      "O art. 18 traz duas exceções.",
+      "O consentimento só vale se ele estiver devidamente assistido."
+     ]
+    },
+    {
+     "id": "q3",
+     "enunciado": "Certo ou errado: entrar em imóvel para prestar socorro não é crime da Lei 13.869.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 22, § 2º.",
+      "O § 2º afasta o crime no socorro, e também no flagrante delito e no desastre."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Abuso de autoridade",
+  "ramos": [
+   {
+    "titulo": "Finalidade: Peguei Briga Com Satisfação",
+    "folhas": [
+     "**Prejudicar** outrem",
+     "**Beneficiar** a si ou a terceiro",
+     "**Capricho** ou satisfação pessoal",
+     "**Divergência** de interpretação não é abuso"
+    ]
+   },
+   {
+    "titulo": "Quem responde",
+    "folhas": [
+     "Agente público, servidor **ou não**",
+     "Mesmo temporário ou **sem remuneração**"
+    ]
+   },
+   {
+    "titulo": "Ação penal",
+    "folhas": [
+     "Pública **incondicionada**",
+     "Privada, se passar o prazo: **6** meses"
+    ]
+   },
+   {
+    "titulo": "Condenação",
+    "folhas": [
+     "Perda do cargo: só com **reincidência**",
+     "Inabilitação: **1 a 5** anos",
+     "Suspensão: **1 a 6** meses, sem vencimentos"
+    ]
+   },
+   {
+    "titulo": "Com o preso",
+    "folhas": [
+     "Tem de se **identificar** na captura",
+     "Não expor à **curiosidade** pública",
+     "Interrogar à noite, só com **flagrante** ou consentimento assistido"
+    ]
+   },
+   {
+    "titulo": "Mandado de busca em casa",
+    "folhas": [
+     "Não após as **21h** nem antes das **5h**",
+     "Socorro, flagrante e **desastre** não são crime"
+    ]
+   }
+  ]
+ }
+}

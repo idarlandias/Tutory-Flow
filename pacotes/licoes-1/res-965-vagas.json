@@ -1,0 +1,718 @@
+{
+ "chave": "res-965-vagas",
+ "nome": "Vaga reservada: credencial e áreas especiais",
+ "promessa": "A credencial digital mudou as regras. Veja quem emite, quando vai no painel e o que é área de segurança.",
+ "assunto": "Res. CONTRAN 965/2022 - Areas de estacionamento",
+ "rotulo": "Resoluções do Contran",
+ "tema": "sinalizacao",
+ "minutos": 10,
+ "ordem": 64,
+ "fonte": {
+  "nome": "Resolução Contran 965/2022, com a alteração da 1.012/2024",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao9652022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "O PDF da fonte é o texto original de 2022. A Resolução 1.012/2024 reescreveu os arts. 11 a 14. Saiu a validade de cinco anos da credencial e entrou a digital.",
+ "ideias": [
+  {
+   "id": "emite",
+   "titulo": "Papel é do Município, digital é da União",
+   "tente": {
+    "caso": "Uma senhora de 67 anos quer a credencial de idoso no celular, em formato digital.",
+    "enunciado": "Quem expede essa credencial?",
+    "alternativas": [
+     "O órgão de trânsito do Município dela",
+     "O Detran do Estado dela",
+     "O órgão máximo de trânsito da União"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O Município emite a de formato físico.",
+     "O Estado só entra na física, quando o Município não está integrado ao SNT.",
+     "Art. 12-A. É o órgão máximo executivo de trânsito da União."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Hoje existem duas credenciais. A física sai no Município onde a pessoa mora. A digital sai da União.",
+     "As duas valem no país todo. Se o Município ainda não está no Sistema Nacional de Trânsito, a física sai pelo Estado ou pelo Distrito Federal."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Credencial física: Município de domicílio, ou Estado se o Município não estiver integrado ao Sistema Nacional de Trânsito. Credencial digital: órgão máximo executivo de trânsito da União. As duas valem em todo o território nacional.",
+     "lados": [
+      {
+       "titulo": "Física",
+       "itens": [
+        "Município de domicílio",
+        "Estado ou DF, se o Município não integra o SNT",
+        "Vale no país todo"
+       ]
+      },
+      {
+       "titulo": "Digital",
+       "tom": "ok",
+       "itens": [
+        "Órgão máximo da União",
+        "Vale no país todo"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 12 (redação da 1.012/2024)",
+      "texto": "A credencial em formato físico deve ser emitida pelo órgão ou entidade executivo de trânsito do Município de domicílio da pessoa com deficiência com comprometimento de mobilidade ou da pessoa idosa.",
+      "marcar": [
+       "formato físico",
+       "Município de domicílio"
+      ]
+     },
+     {
+      "base": "Res. Contran 965/2022, art. 12-A (incluído pela 1.012/2024)",
+      "texto": "A credencial em formato digital será expedida pelo órgão máximo executivo de trânsito da União.",
+      "marcar": [
+       "formato digital",
+       "órgão máximo executivo de trânsito da União"
+      ]
+     },
+     {
+      "base": "Res. Contran 965/2022, art. 11 (redação da 1.012/2024)",
+      "texto": "É obrigatório o uso da credencial do beneficiário para o estacionamento nas vagas reservadas das quais trata este Capítulo, que pode ser expedida em formato físico ou digital, e terá validade em todo o território nacional.",
+      "marcar": [
+       "formato físico ou digital",
+       "todo o território nacional"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "A credencial em formato digital será expedida pelo órgão máximo",
+     "para": "A credencial em formato digital será expedida pelo Município",
+     "aviso": "Ligue o formato ao órgão antes de marcar."
+    },
+    "macete": {
+     "frase": "Papel no Município, celular na União."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A credencial em formato físico deve ser emitida pelo órgão executivo de trânsito",
+     "alternativas": [
+      "da União, com consulta ao Município.",
+      "do Estado de registro do veículo usado.",
+      "do Município em que a vaga está situada.",
+      "do Município de domicílio do beneficiário."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A União expede a digital.",
+      "O que conta é o domicílio da pessoa, não o registro do veículo.",
+      "A credencial vale no país todo, então o lugar da vaga não importa.",
+      "Art. 12."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Caso o Município não esteja integrado ao SNT, a credencial física será expedida",
+     "alternativas": [
+      "pelo órgão do Estado ou do Distrito Federal.",
+      "pelo órgão máximo de trânsito da União.",
+      "pelo Município vizinho que for integrado.",
+      "pelo conselho municipal da pessoa idosa."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 12, parágrafo único.",
+      "A União cuida da digital.",
+      "A resolução não prevê isso.",
+      "Conselho não expede credencial de trânsito."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "painel",
+   "titulo": "Vinculou o carro, dispensou o painel",
+   "tente": {
+    "caso": "Um condutor com deficiência usa a credencial digital e já vinculou o carro a ela pelo aplicativo. Nada está no painel.",
+    "enunciado": "O agente pode multar por falta da credencial no painel?",
+    "alternativas": [
+     "Sim, o painel é sempre obrigatório",
+     "Não, o vínculo dispensa o painel",
+     "Sim, se não houver cópia impressa"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "Era assim no texto de 2022. Mudou em 2024.",
+     "Art. 12-A, § 4º. O agente consulta o vínculo on-line.",
+     "A impressão também é dispensada nesse caso."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A digital funciona de dois jeitos. Vinculada a um veículo no aplicativo, ela dispensa papel e painel, porque o agente consulta pela internet.",
+     "Sem o vínculo, a pessoa imprime em papel comum e põe no painel com a frente para cima.",
+     "A física vai sempre no original e no painel."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Digital com veículo vinculado: dispensa impressão e painel. Digital sem vínculo: impressa em papel A4 comum, no painel, com a frente para cima. Física: original, no painel, com a frente para cima.",
+     "lados": [
+      {
+       "titulo": "Digital vinculada",
+       "tom": "ok",
+       "itens": [
+        "Um único veículo, que pode ser trocado",
+        "Dispensa papel e painel"
+       ]
+      },
+      {
+       "titulo": "Digital sem vínculo",
+       "tom": "quase",
+       "itens": [
+        "Impressa em A4 comum",
+        "No painel, frente para cima"
+       ]
+      },
+      {
+       "titulo": "Física",
+       "tom": "quase",
+       "itens": [
+        "No original",
+        "No painel, frente para cima"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 12-A, §§ 2º e 4º (1.012/2024)",
+      "texto": "§ 2º Para uso da versão digital, o beneficiário deverá vincular a credencial a um único veículo, que poderá ser substituído a qualquer tempo, conforme o uso. [...] § 4º No caso do § 2º, fica dispensada a impressão e a utilização da credencial no painel do veículo.",
+      "marcar": [
+       "a um único veículo",
+       "substituído a qualquer tempo",
+       "fica dispensada a impressão"
+      ]
+     },
+     {
+      "base": "Res. Contran 965/2022, art. 14, I e III (redação da 1.012/2024)",
+      "texto": "I - no original, no caso da credencial em formato físico; [...] III - no painel do veículo com a frente voltada para cima, no caso da credencial em formato físico, ou da versão impressa da credencial em formato digital.",
+      "marcar": [
+       "no original",
+       "frente voltada para cima",
+       "versão impressa"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "vincular a credencial a um único veículo",
+     "para": "vincular a credencial a até dois veículos",
+     "aviso": "É um só, mas pode trocar quando quiser."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Na versão digital, a credencial é vinculada a",
+     "alternativas": [
+      "até dois veículos, definidos por ano.",
+      "um único veículo, que não pode ser trocado.",
+      "qualquer veículo, sem cadastro prévio.",
+      "um único veículo, que pode ser trocado."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É um só.",
+      "Pode ser substituído a qualquer tempo.",
+      "O vínculo é exigido na versão digital.",
+      "Art. 12-A, § 2º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: a versão impressa da credencial digital deve ficar no painel com a frente voltada para cima.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Arts. 12-A, § 5º, e 14, III.",
+      "Sem o veículo vinculado, a versão impressa vai no painel."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uso",
+   "titulo": "A credencial é da pessoa, não do carro",
+   "tente": {
+    "caso": "O neto usa o carro do avô e para na vaga de idoso com a credencial original no painel. O avô ficou em casa.",
+    "enunciado": "A credencial vale nesse uso?",
+    "alternativas": [
+     "Vale, porque é a original",
+     "Vale, porque o carro é do idoso",
+     "Não vale, o avô não está no veículo"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Ser original é só uma das condições.",
+     "A credencial acompanha a pessoa, e não o dono do carro.",
+     "Art. 14, II. Só vale para transporte do beneficiário."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A vaga existe para a pessoa. Ela pode dirigir ou ser levada, mas precisa estar no transporte.",
+     "Usar a vaga sem credencial é infração gravíssima, com remoção.",
+     "A credencial garante a vaga, não a gratuidade. No rotativo pago, paga."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "A credencial só vale quando: está no original, se for física; transporta o beneficiário; e fica no painel com a frente para cima, se for física ou impressa.",
+     "itens": [
+      {
+       "nome": "Original",
+       "detalhe": "se for a física"
+      },
+      {
+       "nome": "Transporta o beneficiário",
+       "detalhe": "dirigindo ou como passageiro"
+      },
+      {
+       "nome": "No painel, frente para cima",
+       "detalhe": "física ou versão impressa"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 14, II (redação da 1.012/2024)",
+      "texto": "A credencial terá validade somente quando utilizada: [...] II - para transporte do beneficiário",
+      "marcar": [
+       "somente quando utilizada",
+       "para transporte do beneficiário"
+      ]
+     },
+     {
+      "base": "Res. Contran 965/2022, art. 18",
+      "texto": "A credencial não exime o beneficiário do pagamento de cobranças em estacionamento rotativo pago, em estabelecimentos privados de uso coletivo, entre outros.",
+      "marcar": [
+       "não exime",
+       "rotativo pago"
+      ]
+     },
+     {
+      "artigo": "ctb-181",
+      "onde": [
+       "XX",
+       "XX, infração",
+       "XX, medida administrativa"
+      ],
+      "marcar": [
+       "sem credencial",
+       "gravíssima",
+       "remoção do veículo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "A credencial não exime o beneficiário do pagamento",
+     "para": "A credencial exime o beneficiário do pagamento",
+     "aviso": "Some o \"não\" e a frase inteira vira."
+    },
+    "macete": {
+     "frase": "A credencial dá a vaga, não dá a gratuidade."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Estacionar em vaga reservada a pessoa idosa, sem a credencial, é infração",
+     "alternativas": [
+      "grave, com remoção do veículo.",
+      "gravíssima, com remoção do veículo.",
+      "gravíssima, com retenção do veículo.",
+      "média, com remoção do veículo."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "A medida está certa, mas a natureza foi trocada.",
+      "CTB, art. 181, XX.",
+      "A natureza está certa, mas a medida é remoção.",
+      "A natureza foi trocada."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Quem tem credencial e estaciona em rotativo pago",
+     "alternativas": [
+      "fica isento em todo o território nacional.",
+      "fica isento somente no Município emissor.",
+      "paga metade do valor cobrado no local.",
+      "paga, pois a credencial não exime da cobrança."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "A validade nacional é da credencial, não de uma isenção.",
+      "A resolução não dá essa isenção.",
+      "A resolução não prevê desconto.",
+      "Art. 18."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "validade",
+   "titulo": "Os cinco anos saíram do texto",
+   "tente": {
+    "caso": "Uma apostila de 2023 diz que a credencial do idoso vale cinco anos. A questão pede a regra atual da resolução.",
+    "enunciado": "A frase da apostila continua no texto?",
+    "alternativas": [
+     "Não, ela foi retirada em 2024",
+     "Sim, continua em vigor",
+     "Sim, mas agora são dez anos"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "O art. 13 foi reescrito pela Resolução 1.012/2024, sem esse prazo.",
+     "Era o texto original de 2022.",
+     "Não há prazo de dez anos no texto novo."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Em 2022 havia dois prazos, cinco anos e até um ano. Em 2024 o artigo foi reescrito e eles sumiram.",
+     "Sobrou uma possibilidade. O Município pode fixar prazo na credencial física de quem tem deficiência temporária."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Texto de 2022: cinco anos para idoso e deficiência permanente, e até um ano para a temporária. Texto atual: sem prazo fixo, e o Município pode definir prazo na credencial física em caso de deficiência temporária.",
+     "lados": [
+      {
+       "titulo": "Antes, 2022",
+       "tom": "nao",
+       "itens": [
+        "Idoso e deficiência permanente: 5 anos",
+        "Temporária: até 1 ano"
+       ]
+      },
+      {
+       "titulo": "Agora, desde 2024",
+       "tom": "ok",
+       "itens": [
+        "Sem prazo fixo na resolução",
+        "Temporária, física: Município pode definir"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 13, § 2º (redação da 1.012/2024)",
+      "texto": "O órgão ou entidade executivo de trânsito do Município poderá definir prazo de validade para a credencial expedida em formato físico, no caso de pessoa com deficiência com comprometimento de mobilidade temporário.",
+      "marcar": [
+       "poderá definir prazo",
+       "formato físico",
+       "temporário"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "poderá definir prazo de validade",
+     "para": "deverá definir prazo de validade de cinco anos",
+     "aviso": "Desconfie de cinco anos na validade da credencial nova. É o texto velho."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Pelo texto atual, o Município poderá definir prazo de validade para a credencial",
+     "alternativas": [
+      "digital, da pessoa idosa.",
+      "física, da pessoa idosa.",
+      "física, em deficiência temporária.",
+      "digital, em caso de deficiência permanente."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A digital é expedida pela União.",
+      "O § 2º fala de deficiência temporária, e não de idade.",
+      "Art. 13, § 2º.",
+      "O § 2º fala da física e de caso temporário."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: a resolução em vigor fixa em cinco anos a validade da credencial da pessoa idosa.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Era o texto original, de 2022.",
+      "O art. 13 foi reescrito em 2024 e já não traz esse prazo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "curta",
+   "titulo": "Curta duração: pisca ligado, 30 minutos, sem pagar",
+   "tente": {
+    "caso": "Um motorista para em frente à farmácia, na vaga de curta duração. Fica 10 minutos, com o pisca-alerta desligado.",
+    "enunciado": "O que faltou?",
+    "alternativas": [
+     "Nada, ele ficou pouco tempo",
+     "Pagar o tíquete da vaga",
+     "Ligar o pisca-alerta"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "O tempo está certo, mas há outra exigência.",
+     "Essa vaga é não paga.",
+     "Art. 3º, VII. O uso do pisca-alerta ativado é obrigatório."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A curta duração serve para um pulo rápido, como a farmácia. São três marcas juntas. Não paga, pisca ligado, até 30 minutos.",
+     "O rotativo é outra coisa. Pode ser gratuito ou pago, e o tempo é o que o órgão definir."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Curta duração: não paga, pisca-alerta ligado, até 30 minutos. Rotativo: gratuito ou pago, pelo período que o órgão definir.",
+     "lados": [
+      {
+       "titulo": "Curta duração",
+       "tom": "quase",
+       "itens": [
+        "Não paga",
+        "Pisca-alerta ligado, obrigatório",
+        "Até 30 minutos"
+       ]
+      },
+      {
+       "titulo": "Rotativo",
+       "itens": [
+        "Gratuito ou pago",
+        "Período definido pelo órgão"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 3º, VI e VII",
+      "texto": "VI - área de estacionamento rotativo é a parte da via sinalizada para o estacionamento de veículos, gratuito ou pago, regulamentado para um período determinado pelo órgão ou entidade com circunscrição sobre a via; VII - área de estacionamento de curta duração é a parte da via sinalizada para estacionamento não pago, com uso obrigatório do pisca-alerta ativado, em período de tempo determinado e regulamentado de até 30 minutos",
+      "marcar": [
+       "gratuito ou pago",
+       "não pago",
+       "pisca-alerta ativado",
+       "até 30 minutos"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "até 30 minutos",
+     "para": "até 15 minutos",
+     "aviso": "Ela troca o tempo ou põe a palavra \"pago\". Confira as três marcas."
+    },
+    "macete": {
+     "frase": "Pulo na farmácia: pisca, trinta e de graça."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A área de estacionamento de curta duração é de uso",
+     "alternativas": [
+      "não pago, com pisca-alerta ativado, por até 30 minutos.",
+      "não pago, com pisca-alerta ativado, por até 60 minutos.",
+      "pago, com pisca-alerta ativado, por até 30 minutos.",
+      "não pago, com pisca-alerta facultativo, por até 30 minutos."
+     ],
+     "correta": "A",
+     "comentarios": [
+      "Art. 3º, VII.",
+      "O tempo foi trocado.",
+      "Não é pago.",
+      "O pisca-alerta é obrigatório."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O estacionamento rotativo, pela resolução, é",
+     "alternativas": [
+      "sempre pago, com prazo de 2 horas.",
+      "sempre gratuito, com prazo de 30 minutos.",
+      "gratuito ou pago, sem limite de tempo.",
+      "gratuito ou pago, por período determinado."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Pode ser gratuito, e o prazo é do órgão.",
+      "Trinta minutos é da curta duração.",
+      "Há sempre um período determinado.",
+      "Art. 3º, VI."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "seguranca",
+   "titulo": "Na área de segurança, ninguém para",
+   "tente": {
+    "caso": "Em frente a um quartel há placa de proibido parar e estacionar com o aviso Área de Segurança. Uma viatura policial estaciona ali.",
+    "enunciado": "A viatura pode usar essa área para estacionar?",
+    "alternativas": [
+     "Sim, porque é viatura policial",
+     "Não, nenhum veículo pode",
+     "Sim, se estiver caracterizada"
+    ],
+    "correta": "B",
+    "comentarios": [
+     "A área de viaturas policiais é outra, com sinalização própria.",
+     "Art. 6º. É vedado o seu uso para estacionamento por qualquer veículo.",
+     "Caracterização é exigência da área de viaturas, que é outra."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A área de segurança não é vaga reservada. Ela existe para ficar vazia, na frente do prédio inteiro.",
+     "Já a área de viaturas policiais é vaga. Fica na frente das instituições de segurança pública e serve só para viatura caracterizada."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Área de segurança: proibido parar e estacionar, qualquer veículo, placa R-6c, extensão igual à testada do imóvel. Área de viaturas policiais: vaga exclusiva para viaturas caracterizadas, na testada de instituição de segurança pública.",
+     "lados": [
+      {
+       "titulo": "Área de segurança",
+       "tom": "nao",
+       "itens": [
+        "Nenhum veículo para ou estaciona",
+        "Placa R-6c, com o aviso",
+        "Testada do imóvel"
+       ]
+      },
+      {
+       "titulo": "Área de viaturas",
+       "tom": "ok",
+       "itens": [
+        "Viatura policial caracterizada",
+        "Testada da instituição de segurança"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 965/2022, art. 6º",
+      "texto": "Área de segurança é a parte da via necessária à segurança das edificações públicas ou consideradas especiais, com extensão igual à testada do imóvel, nas quais a parada e o estacionamento são proibidos, sendo vedado o seu uso para estacionamento por qualquer veículo.",
+      "marcar": [
+       "extensão igual à testada do imóvel",
+       "a parada e o estacionamento são proibidos",
+       "qualquer veículo"
+      ]
+     },
+     {
+      "base": "Res. Contran 965/2022, art. 6º, § 3º",
+      "texto": "A área de segurança deve ser sinalizada com o sinal R-6c \"Proibido Parar e Estacionar\", com a informação complementar \"Área de Segurança\".",
+      "marcar": [
+       "R-6c",
+       "Proibido Parar e Estacionar"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "vedado o seu uso para estacionamento por qualquer veículo",
+     "para": "permitido o seu uso para estacionamento de viaturas",
+     "aviso": "Qualquer veículo é qualquer veículo mesmo."
+    },
+    "macete": {
+     "frase": "Área de segurança é vazia por segurança."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Na área de segurança",
+     "alternativas": [
+      "é permitida a parada, mas não o estacionamento.",
+      "estacionam apenas os veículos oficiais.",
+      "a parada e o estacionamento são proibidos.",
+      "estacionam apenas viaturas caracterizadas."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "A parada também é proibida.",
+      "É vedado o uso por qualquer veículo.",
+      "Art. 6º, caput.",
+      "Isso vale na área de viaturas policiais, que é outra."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "A área de segurança deve ser sinalizada com o sinal",
+     "alternativas": [
+      "R-6a, Proibido Estacionar",
+      "R-6b, Estacionamento Regulamentado",
+      "R-19, Velocidade Máxima Permitida",
+      "R-6c, Proibido Parar e Estacionar"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Não basta proibir o estacionamento. A parada também é proibida.",
+      "É o sinal que pode marcar vaga reservada.",
+      "Não tem relação com estacionamento.",
+      "Art. 6º, § 3º, com a informação Área de Segurança."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Vagas e áreas, Res. 965",
+  "ramos": [
+   {
+    "titulo": "Quem emite a credencial",
+    "folhas": [
+     "Física: **Município** de domicílio",
+     "Digital: órgão máximo da **União**"
+    ]
+   },
+   {
+    "titulo": "No veículo",
+    "folhas": [
+     "Digital vinculada: painel **dispensado**",
+     "Física: **original**, no painel, frente para cima",
+     "Só vale para transporte do **beneficiário**"
+    ]
+   },
+   {
+    "titulo": "Não esqueça",
+    "folhas": [
+     "Rotativo pago: a credencial **não** isenta",
+     "Sem credencial: **gravíssima** e remoção",
+     "Prazo de **cinco** anos saiu do texto em 2024"
+    ]
+   },
+   {
+    "titulo": "Curta duração",
+    "folhas": [
+     "Até **30** minutos",
+     "**Pisca-alerta** ligado e sem pagar"
+    ]
+   },
+   {
+    "titulo": "Área de segurança",
+    "folhas": [
+     "Proibido parar e estacionar, **qualquer** veículo",
+     "Sinal **R-6c**"
+    ]
+   }
+  ]
+ }
+}

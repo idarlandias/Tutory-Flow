@@ -1,0 +1,735 @@
+{
+ "chave": "res-969-placas",
+ "nome": "Placa do carro: cores, QR Code e a segunda placa",
+ "promessa": "O que cada cor diz, como a placa antiga vira nova e quando o agente autua.",
+ "assunto": "Res. CONTRAN 969/2022 - Placas de identificacao de veiculos",
+ "rotulo": "Resoluções do Contran",
+ "tema": "sinalizacao",
+ "minutos": 11,
+ "ordem": 65,
+ "fonte": {
+  "nome": "Resolução Contran 969/2022 e Anexos I e II",
+  "url": "https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/resolucao9692022.pdf/@@display-file/file",
+  "conferido_em": "2026-12-28"
+ },
+ "ideias": [
+  {
+   "id": "traseira",
+   "titulo": "Moto e reboque só têm a placa de trás",
+   "tente": {
+    "caso": "O agente vê um carro puxando um reboque. O carro tem duas placas e o reboque tem só a de trás.",
+    "enunciado": "Falta alguma placa?",
+    "alternativas": [
+     "Não, reboque só leva a traseira",
+     "Sim, falta a dianteira do reboque",
+     "Sim, o carro devia ter três"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 2º, § 1º.",
+     "Reboque está na lista dos que têm apenas a traseira.",
+     "O carro leva a dianteira e a traseira."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Na resolução, PIV é a placa nova, a do Mercosul. PNU é a antiga, do tipo AAA-1111.",
+     "A regra é ter placa na frente e atrás. A exceção é quem vai puxado, quem é pequeno de duas, três ou quatro rodas, e o guindaste."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Dianteira e traseira: regra geral, como carro, caminhão e ônibus. Só traseira: reboque, semirreboque, motocicleta, motoneta, ciclomotor, cicloelétrico, triciclo, quadriciclo e guindaste.",
+     "lados": [
+      {
+       "titulo": "Frente e trás",
+       "itens": [
+        "Regra geral",
+        "Carro, caminhão, ônibus"
+       ]
+      },
+      {
+       "titulo": "Só atrás",
+       "tom": "quase",
+       "itens": [
+        "Reboque e semirreboque",
+        "Motocicleta, motoneta, ciclomotor e cicloelétrico",
+        "Triciclo e quadriciclo",
+        "Guindaste"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, art. 2º e § 1º",
+      "texto": "[...] cada veículo será identificado por PIV dianteira e traseira, de acordo com os requisitos estabelecidos nesta Resolução. § 1º Os reboques, semirreboques, motocicletas, motonetas, ciclomotores, cicloelétricos, triciclos, quadriciclos e guindastes serão identificados apenas pela PIV traseira.",
+      "marcar": [
+       "PIV dianteira e traseira",
+       "reboques, semirreboques",
+       "guindastes",
+       "apenas pela PIV traseira"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "serão identificados apenas pela PIV traseira",
+     "para": "serão identificados apenas pela PIV dianteira",
+     "aviso": "Ela também troca um item da lista, como pôr caminhão no lugar de guindaste."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "É identificado apenas pela placa traseira o",
+     "alternativas": [
+      "caminhão-trator.",
+      "guindaste.",
+      "ônibus.",
+      "automóvel de aluguel."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Segue a regra geral, frente e trás.",
+      "Art. 2º, § 1º. É o item que mais escapa da lista.",
+      "Segue a regra geral, frente e trás.",
+      "Segue a regra geral, frente e trás."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Certo ou errado: o semirreboque deve ter placa dianteira e traseira.",
+     "alternativas": [
+      "Certo",
+      "Errado"
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Ele está entre os que têm só a de trás.",
+      "Art. 2º, § 1º. Reboques e semirreboques têm apenas a traseira."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cores",
+   "titulo": "A cor da letra diz o uso",
+   "tente": {
+    "caso": "Passa um carro com letras vermelhas na placa. Logo depois, outro com letras azuis.",
+    "enunciado": "O que as cores dizem?",
+    "alternativas": [
+     "Vermelho é oficial, azul é aluguel",
+     "Vermelho é coleção, azul é particular",
+     "Vermelho é aluguel, azul é oficial"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "As duas estão invertidas.",
+     "Particular é preta, e coleção tem cor própria.",
+     "Anexo I, Tabela III."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O fundo é branco e a faixa de cima é azul. O que muda é a cor das letras e números. Só o carro de coleção original, de uso apenas no Brasil, tem fundo preto e letra branca.",
+     "Vermelha é a de quem ganha dinheiro com o carro, como o táxi e a autoescola. Verde é a de teste e de oficina."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Cor dos caracteres pelo uso. No dia a dia: preta, particular; vermelha, comercial, de aluguel e aprendizagem. Governo e diplomacia: azul, oficial e representação; dourada, diplomático ou consular. Casos especiais: verde, experiência e fabricante; cinza prata, coleção em uso no Mercosul.",
+     "lados": [
+      {
+       "titulo": "No dia a dia",
+       "itens": [
+        "Preta: particular",
+        "Vermelha: aluguel e aprendizagem"
+       ]
+      },
+      {
+       "titulo": "Governo e diplomacia",
+       "itens": [
+        "Azul: oficial e representação",
+        "Dourada: diplomático ou consular"
+       ]
+      },
+      {
+       "titulo": "Casos especiais",
+       "itens": [
+        "Verde: experiência e fabricante",
+        "Cinza prata: coleção, uso no Mercosul"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, Anexo I, item 1.4",
+      "texto": "A cor dos caracteres alfanuméricos da PIV será determinada de acordo com o uso dos veículos, conforme Tabela III.",
+      "marcar": [
+       "cor dos caracteres",
+       "de acordo com o uso dos veículos"
+      ]
+     },
+     {
+      "base": "Res. Contran 969/2022, Anexo I, item 1.1",
+      "texto": "A PIV deve ser revestida, em seu anverso, de película retrorrefletiva, na cor branca com uma faixa na cor azul na margem superior",
+      "marcar": [
+       "cor branca",
+       "faixa na cor azul"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "de acordo com o uso dos veículos",
+     "para": "de acordo com o Estado de registro",
+     "aviso": "Nas cores, a troca preferida é inverter vermelha e azul, ou verde e dourada."
+    },
+    "macete": {
+     "frase": "Preta é minha, vermelha trabalha, azul é do governo, dourada é da embaixada, verde está em teste."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Os caracteres da placa de veículo de aprendizagem são da cor",
+     "alternativas": [
+      "azul.",
+      "verde.",
+      "preta.",
+      "vermelha."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Azul é oficial e representação.",
+      "Verde é experiência e fabricante.",
+      "Preta é particular.",
+      "Anexo I, Tabela III. Comercial reúne aluguel e aprendizagem."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Pela Tabela III do Anexo I, caracteres na cor dourada identificam veículo",
+     "alternativas": [
+      "de coleção.",
+      "oficial.",
+      "diplomático ou consular.",
+      "de fabricante em teste."
+     ],
+     "correta": "C",
+     "comentarios": [
+      "Coleção é cinza prata ou branca.",
+      "Oficial é azul.",
+      "Anexo I, Tabela III.",
+      "Fabricante é verde."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "converte",
+   "titulo": "O segundo número vira letra",
+   "tente": {
+    "caso": "O dono de um carro com placa ABC1234 vai mudar para o modelo novo.",
+    "enunciado": "Como fica a placa dele?",
+    "alternativas": [
+     "ABC1C34",
+     "ABCB234",
+     "ABC12D4"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Anexo II. O segundo número é 2, e 2 vira C.",
+     "Trocou o primeiro número. É o segundo que muda.",
+     "Trocou o terceiro número. É o segundo que muda."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "A placa nova tem letra, letra, letra, número, letra, número, número. Ao converter, só um caractere muda, o segundo número.",
+     "A conta começa no zero. Zero vira A, um vira B, dois vira C, e assim até nove, que vira J."
+    ],
+    "desenho": {
+     "tipo": "placas",
+     "descricao": "Tabela de conversão do segundo número: 0 vira A, 1 vira B, 2 vira C, 3 vira D, 4 vira E, e segue até 9, que vira J.",
+     "itens": [
+      {
+       "valor": "0=A",
+       "nome": "Zero vira A"
+      },
+      {
+       "valor": "1=B",
+       "nome": "Um vira B"
+      },
+      {
+       "valor": "2=C",
+       "nome": "Dois vira C"
+      },
+      {
+       "valor": "3=D",
+       "nome": "Três vira D"
+      },
+      {
+       "valor": "4=E",
+       "nome": "Quatro vira E"
+      },
+      {
+       "valor": "9=J",
+       "nome": "E assim até nove, J"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, art. 2º, § 4º",
+      "texto": "Caso os proprietários de veículos que estejam em circulação identificados pela PNU desejem adotar voluntariamente o modelo de PIV previsto nesta Resolução, haverá a substituição automática do segundo caractere numérico da PNU, conforme padrão previsto no Anexo II.",
+      "marcar": [
+       "voluntariamente",
+       "segundo caractere numérico"
+      ]
+     },
+     {
+      "base": "Res. Contran 969/2022, Anexo II",
+      "texto": "Ex.: A placa anterior ABC1234 será substituída pela nova placa com o padrão alfanumérico ABC1C34.",
+      "marcar": [
+       "ABC1234",
+       "ABC1C34"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "do segundo caractere numérico",
+     "para": "do primeiro caractere numérico",
+     "aviso": "O Anexo II chama esse mesmo caractere de antepenúltimo. É o mesmo lugar."
+    },
+    "macete": {
+     "frase": "O segundo número vira letra, e a conta começa no zero: 0 é A."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A placa antiga KLM5078, convertida ao novo modelo, passa a ser",
+     "alternativas": [
+      "KLM5B78",
+      "KLM50H8",
+      "KLMF078",
+      "KLM5A78"
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Zero vira A. Quem vira B é o um.",
+      "Mudou o terceiro número.",
+      "Mudou o primeiro número.",
+      "Anexo II. O segundo número é 0, que vira A."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O padrão de estampagem da placa nova, com sete caracteres, segue a sequência",
+     "alternativas": [
+      "LLLNNNN",
+      "LLNLNNN",
+      "LLLNLNN",
+      "LLLLNNN"
+     ],
+     "correta": "C",
+     "comentarios": [
+      "É o padrão da placa antiga.",
+      "São três letras no começo.",
+      "Anexo I, item 1.2. L é letra e N é número.",
+      "Depois das três letras vem um número."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "troca-obrigatoria",
+   "titulo": "A placa antiga pode rodar até o sucateamento",
+   "tente": {
+    "caso": "Um carro de 2012 roda com a placa antiga, em bom estado. O dono mora na mesma cidade desde a compra e nunca trocou a categoria.",
+    "enunciado": "Ele é obrigado a pôr a placa nova?",
+    "alternativas": [
+     "Não, a troca é voluntária",
+     "Sim, no próximo licenciamento",
+     "Sim, o prazo já acabou"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 57. Pode circular até o sucateamento.",
+     "O licenciamento anual não está entre os casos de troca.",
+     "A resolução não fixou prazo final para a placa antiga."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Sem um dos motivos da lista, o Detran nem pode exigir a troca.",
+     "Os motivos são quatro. Mudou a categoria, mudou de Município ou Estado, a placa sumiu ou estragou, ou é preciso instalar a segunda placa traseira."
+    ],
+    "desenho": {
+     "tipo": "ordem",
+     "descricao": "A placa nova é exigida: no primeiro emplacamento, na mudança de categoria, no furto, extravio, roubo ou dano da placa, na mudança de Município ou Estado, e na instalação da segunda placa traseira.",
+     "itens": [
+      {
+       "nome": "Primeiro emplacamento"
+      },
+      {
+       "nome": "Mudança de categoria"
+      },
+      {
+       "nome": "Furto, extravio, roubo ou dano",
+       "detalhe": "da placa ou de um elemento dela"
+      },
+      {
+       "nome": "Mudança de Município ou Estado"
+      },
+      {
+       "nome": "Segunda placa traseira",
+       "detalhe": "quando for preciso instalar"
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, art. 57",
+      "texto": "Os veículos em circulação que utilizem a PNU poderão circular até o seu sucateamento sem necessidade de substituição das placas e, a qualquer tempo, optar voluntariamente pelo novo modelo de PIV de que trata esta Resolução, ressalvado o disposto no § 1º do art. 56.",
+      "marcar": [
+       "até o seu sucateamento",
+       "optar voluntariamente",
+       "ressalvado"
+      ]
+     },
+     {
+      "base": "Res. Contran 969/2022, art. 56, § 1º",
+      "texto": "I - substituição de qualquer das placas em decorrência de: a) mudança de categoria do veículo; ou b) furto, extravio, roubo ou dano da placa ou de qualquer dos seus elementos; II - mudança de Município ou de Unidade da Federação; ou III - necessidade de instalação da segunda placa traseira",
+      "marcar": [
+       "mudança de categoria",
+       "furto, extravio, roubo ou dano",
+       "mudança de Município",
+       "segunda placa traseira"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "poderão circular até o seu sucateamento",
+     "para": "poderão circular pelo prazo de cinco anos",
+     "aviso": "Não existe data final para a placa antiga no art. 57."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "A substituição da placa antiga pelo novo modelo será exigida em caso de",
+     "alternativas": [
+      "renovação do licenciamento anual.",
+      "mudança do endereço no mesmo Município.",
+      "aplicação de multa por excesso de velocidade.",
+      "mudança de Município ou de Unidade da Federação."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Licenciamento não está na lista.",
+      "No mesmo Município não há exigência.",
+      "Multa não tem relação com a troca.",
+      "Art. 56, § 1º, II."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Furtada a placa, o proprietário poderá requerer a substituição",
+     "alternativas": [
+      "somente no Município em que o veículo está registrado.",
+      "em qualquer Unidade da Federação em que o veículo circule.",
+      "somente no Estado em que o furto foi registrado.",
+      "somente no Estado em que o proprietário reside."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "O art. 25 diz que independe do Município de registro.",
+      "Art. 25. Não importa onde o veículo é registrado.",
+      "O art. 25 não põe essa limitação.",
+      "O art. 25 não põe essa limitação."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "segunda",
+   "titulo": "Bicicleta tapou a placa? Precisa de outra",
+   "tente": {
+    "caso": "Um carro leva duas bicicletas no suporte de trás. Elas cobrem metade da placa, e não há outra placa.",
+    "enunciado": "Há infração?",
+    "alternativas": [
+     "Não, porque a placa existe",
+     "Não, porque só cobriu a metade",
+     "Sim, falta a segunda placa traseira"
+    ],
+    "correta": "C",
+    "comentarios": [
+     "Existir não basta. Ela precisa aparecer.",
+     "Cobrir em parte já é suficiente.",
+     "Art. 60, IV, b. Cai no art. 230, IV, do CTB, como carro sem placa."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "Quem cobre a placa de trás, no todo ou em parte, precisa pôr uma segunda placa em local visível.",
+     "Se não puser, a resolução trata como veículo sem uma das placas, e não como placa suja ou ilegível."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "Bicicleta, carga ou engate cobrindo a placa traseira, no todo ou em parte. Com segunda placa em local visível, regular. Sem segunda placa, artigo 230, inciso IV, como veículo sem placa.",
+     "lados": [
+      {
+       "titulo": "Com segunda placa",
+       "tom": "ok",
+       "itens": [
+        "Em local visível",
+        "Tudo regular"
+       ]
+      },
+      {
+       "titulo": "Sem segunda placa",
+       "tom": "nao",
+       "itens": [
+        "Art. 230, IV, do CTB",
+        "Como veículo sem uma das placas"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, art. 4º",
+      "texto": "É obrigatório o uso de segunda PIV traseira nos veículos equipados com engates para reboques ou carroceria intercambiável, transportando eventualmente carga que cobrir, total ou parcialmente, a PIV traseira.",
+      "marcar": [
+       "obrigatório",
+       "segunda PIV traseira",
+       "total ou parcialmente"
+      ]
+     },
+     {
+      "base": "Res. Contran 969/2022, art. 60, IV, b",
+      "texto": "veículo efetuando transporte de carga, bicicleta ou com carroceria intercambiável (camper) encobrindo, total ou parcialmente a PIV traseira, sem possuir a segunda PIV",
+      "marcar": [
+       "bicicleta",
+       "encobrindo, total ou parcialmente",
+       "sem possuir a segunda PIV"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "total ou parcialmente, a PIV traseira",
+     "para": "totalmente, a PIV traseira",
+     "aviso": "Cobrir um pedaço já obriga a ter a segunda placa."
+    },
+    "macete": {
+     "frase": "Tapou, ainda que um pedaço? Põe outra."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "O uso de segunda placa traseira é obrigatório quando a carga",
+     "alternativas": [
+      "cobrir totalmente a placa traseira, apenas.",
+      "cobrir a placa dianteira do veículo.",
+      "ultrapassar a largura do veículo.",
+      "cobrir, total ou parcialmente, a placa traseira."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "Em parte também obriga.",
+      "A regra é da placa traseira.",
+      "Largura é outro assunto.",
+      "Art. 4º."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "Carro com bicicleta encobrindo a placa traseira, sem a segunda placa, é enquadrado como veículo",
+     "alternativas": [
+      "com a placa adulterada ou falsificada.",
+      "sem qualquer uma das placas de identificação.",
+      "com dispositivo antirradar em funcionamento.",
+      "com placa em desacordo com as especificações."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "Não houve fraude na placa.",
+      "Art. 60, IV, b, que remete ao art. 230, IV, do CTB.",
+      "Esse é o art. 230, III.",
+      "Esse é o art. 221, para placa fora do padrão."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "qrcode",
+   "titulo": "QR Code gasto não é QR Code raspado",
+   "tente": {
+    "caso": "Em um carro, o QR Code da placa está desgastado pelo sol e o aplicativo não lê. Em outro, alguém raspou o código de propósito.",
+    "enunciado": "Os dois respondem pelo mesmo artigo?",
+    "alternativas": [
+     "Não, o raspado é mais grave",
+     "Sim, art. 230, I, para os dois",
+     "Sim, art. 221 para os dois"
+    ],
+    "correta": "A",
+    "comentarios": [
+     "Art. 60, I, b, e II, a. Desgaste é art. 221. Raspado é art. 230, I.",
+     "O desgaste natural não é violação.",
+     "O raspado de propósito tem outro enquadramento."
+    ]
+   },
+   "entenda": {
+    "claro": [
+     "O QR Code é o lacre eletrônico da placa. Ele substituiu o lacre de arame.",
+     "Se estragou com o tempo, é placa fora da especificação, art. 221, média. Se alguém mexeu, é violação, art. 230, I, gravíssima."
+    ],
+    "desenho": {
+     "tipo": "compara",
+     "descricao": "QR Code arranhado, desgastado ou com defeito que impede a leitura: artigo 221, média. QR Code violado, adulterado de propósito, raspado, suprimido ou falsificado: artigo 230, inciso I, gravíssima.",
+     "lados": [
+      {
+       "titulo": "Gasto: art. 221",
+       "tom": "quase",
+       "itens": [
+        "Arranhado ou desgastado",
+        "Defeito que impede a leitura",
+        "Média"
+       ]
+      },
+      {
+       "titulo": "Violado: art. 230, I",
+       "tom": "nao",
+       "itens": [
+        "Raspado, suprimido ou falsificado",
+        "Adulterado de propósito",
+        "Gravíssima"
+       ]
+      }
+     ]
+    },
+    "lei": [
+     {
+      "base": "Res. Contran 969/2022, art. 60, I, b, e II, a",
+      "texto": "b) veículo utilizando PIV com QR Code arranhado, desgastado ou com outro defeito que impossibilite a sua leitura correta [...] a) veículo utilizando PIV com QR Code violado, intencionalmente adulterado, raspado, suprimido ou falsificado",
+      "marcar": [
+       "arranhado, desgastado",
+       "impossibilite a sua leitura",
+       "violado, intencionalmente adulterado, raspado"
+      ]
+     },
+     {
+      "base": "Res. Contran 969/2022, art. 3º",
+      "texto": "[...] é o lacre eletrônico da placa e substituirá o lacre previsto no art. 115 do CTB.",
+      "marcar": [
+       "lacre eletrônico"
+      ]
+     },
+     {
+      "artigo": "ctb-221",
+      "onde": [
+       "caput",
+       "infração",
+       "medida administrativa"
+      ],
+      "marcar": [
+       "em desacordo com as especificações",
+       "média",
+       "retenção do veículo"
+      ]
+     }
+    ],
+    "troca": {
+     "de": "arranhado, desgastado",
+     "para": "raspado, suprimido",
+     "aviso": "A palavra que decide é a intenção. Mexeu de propósito, sobe para o art. 230, I."
+    },
+    "macete": {
+     "frase": "Gastou, é média. Raspou, é gravíssima."
+    }
+   },
+   "perguntas": [
+    {
+     "id": "q1",
+     "enunciado": "Veículo com o QR Code da placa intencionalmente raspado enquadra-se no",
+     "alternativas": [
+      "art. 221 do CTB.",
+      "art. 230, I, do CTB.",
+      "art. 230, IV, do CTB.",
+      "art. 230, VI, do CTB."
+     ],
+     "correta": "B",
+     "comentarios": [
+      "É o do código gasto ou com defeito.",
+      "Art. 60, II, a. Elemento de identificação violado ou falsificado.",
+      "É o do veículo sem uma das placas.",
+      "É o da placa sem legibilidade ou visibilidade."
+     ]
+    },
+    {
+     "id": "q2",
+     "enunciado": "O lacre eletrônico da placa, que substitui o lacre do art. 115 do CTB, é",
+     "alternativas": [
+      "a marca d'água.",
+      "o emblema do Mercosul.",
+      "a faixa azul superior.",
+      "o QR Code."
+     ],
+     "correta": "D",
+     "comentarios": [
+      "É item de segurança da película, e não o lacre.",
+      "É item de segurança da placa, e não o lacre.",
+      "A faixa é parte do padrão visual, e não o lacre.",
+      "Art. 3º."
+     ]
+    }
+   ]
+  }
+ ],
+ "mapa": {
+  "centro": "Placas, Res. 969",
+  "ramos": [
+   {
+    "titulo": "Só atrás",
+    "folhas": [
+     "Reboque, semirreboque e **guindaste**",
+     "Moto, motoneta, ciclomotor, **triciclo** e quadriciclo"
+    ]
+   },
+   {
+    "titulo": "Cor das letras",
+    "folhas": [
+     "Particular: **preta**",
+     "Aluguel e aprendizagem: **vermelha**",
+     "Oficial: **azul**",
+     "Diplomático: **dourada**",
+     "Experiência e fabricante: **verde**"
+    ]
+   },
+   {
+    "titulo": "Da antiga para a nova",
+    "folhas": [
+     "O **segundo** número vira letra",
+     "Zero vira **A**, nove vira J"
+    ]
+   },
+   {
+    "titulo": "Troca obrigatória",
+    "folhas": [
+     "Mudou de **categoria** ou de Município",
+     "Placa furtada, perdida ou **danificada**",
+     "Fora isso, a antiga roda até o **sucateamento**"
+    ]
+   },
+   {
+    "titulo": "Autuação",
+    "folhas": [
+     "QR Code gasto: art. **221**, média",
+     "QR Code raspado: art. **230, I**, gravíssima",
+     "Placa tapada sem a segunda: art. **230, IV**"
+    ]
+   }
+  ]
+ }
+}
