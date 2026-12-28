@@ -1,0 +1,22 @@
+{# "O que mais te derruba": os erros somados por tipo de pegadinha. Espera
+   `derrubou` (lista de pegadinhas.Queda); vazia, nao mostra nada.
+     Desempenho: with derrubou = o_que_derruba(plano)
+     resultado do quiz: o router manda so os erros da tentativa
+   O CSS vai junto porque a peca serve as duas bases do app. #}
+{% if derrubou %}
+<link rel="stylesheet" href="{{ estatico('pegadinhas.css') }}">
+<section class="derruba" id="o-que-derruba" aria-labelledby="titulo-derruba">
+  <h2 id="titulo-derruba">O que mais te derruba</h2>
+  <p class="nota-derruba">{% if prova is defined %}Os erros deste quiz, por tipo de pegadinha.{% else %}Seus erros, por tipo de pegadinha. Vale a primeira resposta a cada questão.{% endif %}</p>
+  <ul>
+    {% for q in derrubou %}
+    <li>
+      <p class="quanto"><b>{{ q.nome }}</b> <span>{{ q.erros }} {{ 'erro' if q.erros == 1 else 'erros' }}</span></p>
+      <p class="defesa">{{ q.defesa }}</p>
+      <p class="exemplo">Exemplo: {{ q.exemplo.enunciado | truncate(150) }}<br>Você marcou: {{ q.exemplo.marcada | truncate(110) }}</p>
+      <a href="{{ q.exemplo.destino }}">Estudar {{ q.exemplo.titulo | pt }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

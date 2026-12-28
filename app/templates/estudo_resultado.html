@@ -1,6 +1,6 @@
 {% extends "visual_base.html" %}
 {% block titulo %}Resultado · Quiz · Tutory-Flow{% endblock %}
-{% from "partials/quiz.html" import ico, figura, semaforo, ouvir, velocidade, corrigidas, a_conferir %}
+{% from "partials/quiz.html" import ico, figura, semaforo, ouvir, velocidade, corrigidas, decorar, a_conferir %}
 {% block tema %}{{ tema.chave }}{% endblock %}
 {% block topo %}{% endblock %}
 {% block barra %}{% endblock %}
@@ -95,7 +95,7 @@
           {{ vig.etiqueta(q.chave) }}
           {{ corrigidas(l.alternativas) }}
           <div class="explica" id="comentario-{{ loop.index }}">
-            <div class="corpo"><p>{{ q.explicacao }}</p></div>
+            <div class="corpo"><p>{{ q.explicacao }}</p>{{ decorar(q.macete) }}</div>
             {% if q.trecho %}<blockquote class="trecho">"{{ q.trecho }}"</blockquote>{% endif %}
             {{ vig.resposta(q.chave) }}
             {% if not q.conferido %}{{ a_conferir(q.motivo) }}{% endif %}
@@ -107,6 +107,7 @@
     </article>
     {% endfor %}
   </section>
+  {% include "partials/pegadinhas.html" %}
 </div>
 {% endblock %}
 {% block cabeca %}<script defer src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js"></script>{% endblock %}

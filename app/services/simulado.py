@@ -89,6 +89,8 @@ class QuestaoSimulado:
     dica: str = ""
     conferido: bool = True
     comentarios: tuple[str, ...] = ()  # um por alternativa, na ordem da prova
+    pegadinhas: tuple[str, ...] = ()  # tipo de cada alternativa ("" = nenhum)
+    macete: str = ""  # frase para decorar; como a dica, so aparece na correcao
 
     @property
     def letras(self) -> str:
@@ -96,6 +98,9 @@ class QuestaoSimulado:
 
     def comentario_de(self, letra: str) -> str:
         return self.comentarios[LETRAS.index(letra)] if self.comentarios else ""
+
+    def pegadinha(self, letra: str) -> str:
+        return acervo.pegadinha_de(self.pegadinhas, letra)
 
     @property
     def certa(self) -> str:
@@ -262,6 +267,9 @@ def montar(dados: dict, nome: str, extras: dict | None = None, do_banco: bool = 
             comentarios = acervo.comentarios_da_questao(
                 q.get("comentarios"), extras.get(str(numero)), alternativas, onde
             )
+            pegadinhas = acervo.pegadinhas_da_questao(
+                q.get("pegadinhas"), alternativas, gabarito, onde
+            )
         except acervo.ConteudoInvalido as erro:
             raise SimuladoInvalido(str(erro)) from None
         questoes.append(
@@ -279,6 +287,8 @@ def montar(dados: dict, nome: str, extras: dict | None = None, do_banco: bool = 
                 fonte=_linhas(q.get("fonte"), f"{onde}.fonte"),
                 conferido=q.get("conferido", True),
                 comentarios=comentarios,
+                pegadinhas=pegadinhas,
+                macete=_linhas(q["macete"], f"{onde}.macete") if q.get("macete") else "",
             )
         )
     if not questoes:

@@ -1,8 +1,9 @@
 {% extends "visual_base.html" %}
-{# Uma questao do quiz. Antes de responder: so o enunciado e as alternativas.
-   Depois: a correcao com o porque de cada alternativa, e um botao para seguir. #}
+{# Uma questao do quiz. Antes de responder: o enunciado, as alternativas e a
+   dica fechada. Depois: a correcao com o porque de cada alternativa, a frase
+   para decorar e um botao para seguir. #}
 {% block titulo %}Questão {{ atual.ordem }} · Quiz · Tutory-Flow{% endblock %}
-{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, a_conferir %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, ver_dica, decorar, a_conferir %}
 {% block tema %}{{ tema.chave }}{% endblock %}
 {% block topo %}{% endblock %}
 {% block barra %}{% endblock %}
@@ -37,6 +38,7 @@
       {{ enunciado(questao.enunciado) }}
       {% import "partials/vigencia.html" as vig with context %}
       {{ vig.etiqueta(questao.chave) }}
+      {% if not feita %}{{ ver_dica(questao.dica) }}{% endif %}
     </div>
   </div>
 </header>
@@ -60,6 +62,7 @@
     <div class="cabeca"><h2>Por quê</h2>{{ ouvir('#comentario') }}</div>
     <div class="corpo" id="comentario">
       <p>{{ questao.explicacao }}</p>
+      {{ decorar(questao.macete) }}
     </div>
     {% if questao.trecho %}<blockquote class="trecho">"{{ questao.trecho }}"</blockquote>{% endif %}
     {{ vig.resposta(questao.chave) }}

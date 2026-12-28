@@ -1,0 +1,27 @@
+/* "O que mais te derruba" (partials/pegadinhas.html). Usa as variaveis de
+   visual.css; o segundo valor de cada uma vale nas telas que ainda estao na
+   base antiga (base.html), que nao carrega aquele arquivo. */
+.derruba {
+  --d-caixa: var(--caixa2, #1b3d46); --d-tinta: var(--tinta, #eef6f4); --d-tinta2: var(--tinta2, #a9c3c6);
+  --d-linha: var(--linha, #2b4a52); --d-erro: var(--errado, #ff9b90);
+  margin: 34px 0 24px; padding: 20px 18px 8px; border-radius: 22px;
+  background: var(--d-caixa); color: var(--d-tinta); line-height: 1.45;
+}
+html[data-tema="claro"] .derruba {
+  --d-caixa: var(--caixa2, #eff4f4); --d-tinta: var(--tinta, #12303a); --d-tinta2: var(--tinta2, #4a626b);
+  --d-linha: var(--linha, #d5dfe1); --d-erro: var(--errado, #c2261f);
+}
+.derruba h2, .derruba p, .derruba ul { margin: 0; padding: 0; list-style: none; }
+.derruba h2 { font-size: 25px; font-weight: 900; line-height: 1.1; }
+.derruba .nota-derruba { margin-top: 6px; color: var(--d-tinta2); font-size: 15px; }
+.derruba ul { margin-top: 12px; }
+.derruba li { padding: 16px 0 8px; border-top: 1px solid var(--d-linha); }
+.derruba .quanto { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.derruba .quanto b { font-size: 18px; font-weight: 800; line-height: 1.25; }
+.derruba .quanto span { color: var(--d-erro); font-weight: 800; white-space: nowrap; }
+.derruba .defesa { margin-top: 4px; font-weight: 600; }
+.derruba .exemplo { margin-top: 8px; color: var(--d-tinta2); font-size: 15px; overflow-wrap: anywhere; }
+.derruba a {
+  display: inline-flex; align-items: center; min-height: 48px; font-weight: 700; line-height: 1.25;
+  text-decoration: underline; text-underline-offset: 4px;
+}

@@ -13,7 +13,7 @@ from app.models import Meta, ProvaEstudo, StatusMeta
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
 from app.services import estudo as motor
-from app.services import lei_seca, pacotes, quiz, temas
+from app.services import lei_seca, pacotes, pegadinhas, quiz, temas
 from app.services import simulado as provas
 from app.services.conteudo import LETRAS, Questao
 
@@ -135,13 +135,14 @@ def responder_cartao(
 # ------------------------------------------------- quiz (o mini-simulado)
 def _alternativas(resposta, questao: Questao) -> list[dict]:
     """As alternativas na ordem sorteada para a tela. A letra e a da tela; o
-    comentario acompanha a alternativa, e nao a posicao."""
+    comentario e o tipo da pegadinha acompanham a alternativa, e nao a posicao."""
     return [
         {
             "posicao": i,
             "letra": LETRAS[i],
             "texto": questao.alternativas[LETRAS.index(letra)],
             "comentario": questao.comentario(letra),
+            "pegadinha": acervo.PEGADINHAS.get(questao.pegadinha(letra), ""),
             "certa": letra == questao.correta,
             "marcada": letra == resposta.marcada,
         }
@@ -199,6 +200,7 @@ def ver_prova(prova_id: int, request: Request, q: int = 0, db: Session = Depends
             {
                 **comum,
                 "linhas": linhas,
+                "derrubou": pegadinhas.da_prova(prova),
                 "passou": motor.passou(prova),
                 "faltaram": max(0, ceil(motor.TAXA_PARA_PASSAR * prova.total) - prova.acertos),
                 "erradas": len(motor.erradas(prova)),

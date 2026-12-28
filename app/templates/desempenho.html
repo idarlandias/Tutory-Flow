@@ -69,6 +69,8 @@
     </div>
   </section>
 
+  {% with derrubou = o_que_derruba(plano) %}{% include "partials/pegadinhas.html" %}{% endwith %}
+
   <div class="pares secao">
     <section class="bloco">
       <h2>Assuntos mais fracos</h2>
