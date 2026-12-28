@@ -45,7 +45,17 @@ def _cartao_da_vez(db: Session, escopo: str) -> dict:
         )
     else:
         fila = motor.fila_de_cartoes(db, [_conteudo(escopo)])
-    return {"cartao": fila[0] if fila else None, "faltam": len(fila), "escopo": escopo}
+    cartao = fila[0] if fila else None
+    # o cenario e o nome acompanham o cartao: na revisao geral cada um vem de
+    # um assunto. O de lei seca nao tem conteudo: a chave e "lei-seca/ctb-29/..."
+    dono = acervo.por_chave((cartao.chave if cartao else escopo).split("/")[0])
+    return {
+        "cartao": cartao,
+        "faltam": len(fila),
+        "escopo": escopo,
+        "assunto": dono.titulo if dono else "Lei seca" if cartao else "Revisão do dia",
+        "tema": temas.do_conteudo(dono) if dono else temas.TEMAS["transito" if cartao else "padrao"],
+    }
 
 
 # ------------------------------------------------------------------ indice

@@ -1,26 +1,55 @@
-{% extends "base.html" %}
+{% extends "visual_base.html" %}
+{# Flashcards: uma carta por vez, com o cenario da materia. Tela de foco: sem
+   menu nem barra de baixo; o unico botao e virar e, depois, dizer se sabia. #}
 {% block titulo %}Flashcards · Tutory-Flow{% endblock %}
-{% block largura %}max-w-xl{% endblock %}
+{% from "partials/quiz.html" import ico, figura, velocidade %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}{{ 'tem-folha' if cartao }}{% endblock %}
+{% block palco_extra %}{% if cartao %} data-nova="1"{% endif %}{% endblock %}
+{% set volta = '/estudo/' ~ conteudo.chave if conteudo else '/estudo' %}
 
-{% from "partials/ouvir.html" import velocidade_ouvir %}
-
-{% block conteudo %}
-<p class="mb-2 text-xs text-slate-500">
-  {% if conteudo %}<a href="/estudo/{{ conteudo.chave }}" class="hover:text-sky-400">&larr; {{ conteudo.rotulo|pt }} &middot; resumo</a>
-  {% else %}<a href="/estudo" class="hover:text-sky-400">&larr; Estudo</a>{% endif %}
-</p>
-<div class="mb-4">
-  <h1 class="text-xl font-semibold leading-snug">Flashcards</h1>
-  <p class="text-sm text-slate-400">{{ (conteudo.titulo|pt) if conteudo else 'Revisão do dia: cartões vencidos de todos os assuntos' }}</p>
-</div>
-
-{# fora do cartao: ele e trocado por HTMX a cada resposta, o controle fica #}
-<div class="mb-2 flex justify-end">{{ velocidade_ouvir() }}</div>
-
+{% block palco %}
+{% if cartao %}
+<header class="campo rodada-topo">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="{{ volta }}" aria-label="Sair dos flashcards. O que você respondeu fica guardado.">{{ ico('x') }}</a>
+      <p class="titulo-q">{{ (assunto|pt).split(' (')[0] }}</p>
+      <span class="conta">{{ faltam }} {{ 'cartão' if faltam == 1 else 'cartões' }}</span>
+    </div>
+  </div>
+</header>
 {% include "partials/cartao.html" %}
-
-<p class="mt-4 text-xs leading-relaxed text-slate-500">
-  Tente responder de cabeça antes de abrir. Errei: o cartão volta ainda hoje.
-  Difícil: fica no mesmo intervalo. Acertei: o intervalo cresce.
-</p>
+<div class="centro depois-da-mesa">
+  <p class="fraco">Responda de cabeça antes de virar. Errei: volta ainda hoje. Difícil: fica no mesmo intervalo. Acertei: o intervalo cresce.</p>
+  <div class="controles" style="margin-top: 10px">{{ velocidade() }}</div>
+</div>
+{% else %}
+<header class="placar verde">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="{{ volta }}" aria-label="Voltar">{{ ico('x') }}</a>
+      <p class="titulo-q">{{ (conteudo.titulo|pt).split(' (')[0] if conteudo else 'Revisão do dia' }}</p>
+    </div>
+    <img src="{{ cenas('icone-medalha') }}" alt="" class="trofeu" width="256" height="256">
+    <h1 style="margin-top: 10px">Nenhum cartão para agora</h1>
+    <p class="frase">Cada cartão volta sozinho no dia certo: 1, 3, 7, 14 e 30 dias depois de cada acerto.</p>
+  </div>
+</header>
+<div class="centro">
+  <div class="acoes">
+    {% if conteudo %}
+    {% if conteudo.tem_mini %}
+    <form method="post" action="/estudo/{{ conteudo.chave }}/mini"><button class="b1">Fazer o quiz do assunto {{ ico('seta') }}</button></form>
+    {% endif %}
+    <a class="b2" href="/estudo/{{ conteudo.chave }}">Voltar ao resumo</a>
+    {% else %}
+    <a class="b1" href="/estudo">Voltar para Estudo {{ ico('seta') }}</a>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
 {% endblock %}
