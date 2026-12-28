@@ -1,0 +1,90 @@
+{% extends "visual_base.html" %}
+{# Pergunta do metodo: escolher e dizer a certeza ANTES do gabarito. Serve a
+   volta, ao fim da licao e aos quizzes da sessao. Sem JavaScript funciona:
+   e um formulario com radios e tres botoes. #}
+{% block titulo %}{{ titulo }} · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, ver_dica, decorar, a_conferir %}
+{% from "partials/desenhos.html" import desenho %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}{{ ('tem-folha acertou' if certa else 'tem-folha errou') if respondida else 'tem-certeza' }}{% endblock %}
+{% block palco_extra %}{% if respondida %} data-nova="1"{% endif %}{% endblock %}
+
+{% block palco %}
+<header class="campo">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="{{ sair }}" aria-label="Sair. O que você respondeu fica guardado.">{{ ico('x') }}</a>
+      {% if passos %}
+      <div class="passos" aria-hidden="true">{% for p in passos %}<i class="{{ p }}"></i>{% endfor %}</div>
+      <span class="conta">{{ (passos | list).index('agora') + 1 if 'agora' in passos else passos | select | list | length }} de {{ passos | length }}</span>
+      {% else %}<p class="titulo-q"></p>{% endif %}
+    </div>
+    <div class="materia-q">
+      {{ figura('icone-' ~ tema.chave, '', 104) }}
+      <p>{{ (titulo|pt).split(' (')[0] }}</p>
+      {{ ouvir('#questao') }}
+    </div>
+    {% if item.texto %}
+    <details class="apoio-q" open><summary>Texto de apoio {{ ico('baixo') }}</summary><blockquote>{{ item.texto | textoprova }}</blockquote></details>
+    {% endif %}
+    {{ desenho(item.desenho) }}
+    {{ enunciado(item.enunciado) }}
+    {% import "partials/vigencia.html" as vig with context %}
+    {% if item.chave.startswith('q:') %}{{ vig.etiqueta(item.chave[2:]) }}{% endif %}
+    {% if not respondida %}{{ ver_dica(item.dica) }}{% endif %}
+  </div>
+</header>
+
+<div class="centro">
+  {% if not respondida %}
+  <form method="post" action="{{ acao }}" data-troca data-ficar>
+    {% for nome, valor in ocultos.items() %}<input type="hidden" name="{{ nome }}" value="{{ valor }}">{% endfor %}
+    <fieldset class="alternativas" style="border: 0">
+      <legend class="so-voz">Alternativas</legend>
+      {% for a in alternativas %}
+      <label class="alt"><input type="radio" name="posicao" value="{{ a.posicao }}" required><span class="lente">{{ a.letra }}</span> <span class="texto"><span class="diz">{{ a.texto | textoprova }}</span></span></label>
+      {% endfor %}
+    </fieldset>
+    <div class="folha"><div class="centro certeza">
+      <p id="qc">Marque e diga sua certeza</p>
+      <div class="tres-b" role="group" aria-labelledby="qc">
+        {% for nivel, nome in certezas.items() %}<button name="certeza" value="{{ nivel }}"{% if loop.last %} class="cheio"{% endif %}>{{ nome }}</button>{% endfor %}
+      </div>
+    </div></div>
+  </form>
+  {% else %}
+  {{ corrigidas(alternativas) }}
+  <section class="explica">
+    {% if not certa and certeza == 2 %}
+    <p class="vem alerta">{{ ico('bandeira') }} Você tinha certeza e errou. É o erro que mais reaparece, então ele passa na frente da fila.</p>
+    {% elif certa and certeza is not none and certeza < 2 %}
+    <p class="vem">{{ ico('refazer') }} Acertou {{ 'no chute' if certeza == 0 else 'em dúvida' }}. Ainda não conta como sabido, por isso volta.</p>
+    {% endif %}
+    <div class="cabeca"><h2>Por quê</h2>{{ ouvir('#comentario') }}</div>
+    <div class="corpo" id="comentario"><p>{{ item.explicacao }}</p>{{ decorar(item.macete) }}</div>
+    {% if item.trecho %}<blockquote class="trecho">"{{ item.trecho }}"</blockquote>{% endif %}
+    {% if item.chave.startswith('q:') %}{{ vig.resposta(item.chave[2:]) }}{% endif %}
+    {% if not item.conferido %}{{ a_conferir(item.motivo) }}{% endif %}
+    <p class="fonte">Base: {{ item.base }}</p>
+    {{ velocidade() }}
+  </section>
+  {% endif %}
+</div>
+<div id="questao" hidden>
+  {% if item.texto %}<p>{{ item.texto }}</p>{% endif %}{% if item.desenho %}<p>{{ item.desenho.descricao }}</p>{% endif %}
+  <p>{{ item.enunciado }}</p>
+  {% for a in alternativas %}<p>{{ a.letra }}: {{ a.texto }}</p>{% endfor %}
+</div>
+{% if respondida %}
+<div class="folha {{ 'certa' if certa else 'errada' }}">
+  <div class="centro">
+    <span class="farol">{{ ico('certo' if certa else 'x') }}</span>
+    <p class="fala" role="status"><b>{{ 'Certa!' if certa else 'Errada' }}</b> {{ quando }}</p>
+    <a class="b1" data-troca data-segue href="{{ seguir }}">{{ rotulo_seguir }} {{ ico('seta') }}</a>
+  </div>
+</div>
+{% endif %}
+{% endblock %}

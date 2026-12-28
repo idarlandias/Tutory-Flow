@@ -1,0 +1,30 @@
+{% extends "visual_base.html" %}
+{% block titulo %}Nota · Sessão · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, semaforo %}
+{% block cabeca %}<link rel="stylesheet" href="{{ estatico('telas.css') }}"><link rel="stylesheet" href="{{ estatico('telas-metodo.css') }}">{% endblock %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% block palco_classe %}tem-folha{% endblock %}
+{% block palco %}
+{% set pct = (prova.taxa * 100) | round | int %}
+{% set meta_pct = (meta * 100) | int %}
+{% set cor = 'verde' if pct >= meta_pct else ('amar' if pct >= 50 else 'verm') %}
+<header class="placar {{ cor }}">
+  <div class="centro">
+    <div class="barra-q"><a class="redondo" href="/sessao" aria-label="Voltar para a sessão">{{ ico('x') }}</a><p class="titulo-q">{{ 'Mini-simulado misturado' if passo.tipo == 'misto' else (passo.nome|pt).split(' (')[0] }}</p></div>
+    <div class="linha-nota"><p class="nota">{{ prova.acertos }}<small> de {{ prova.total }}</small></p>{{ semaforo({'verde': 'g', 'amar': 'a', 'verm': 'r'}[cor]) }}</div>
+    <h1>{% if cor == 'verde' %}Passou dos {{ meta_pct }}%{% elif cor == 'amar' %}Ainda abaixo de {{ meta_pct }}%{% else %}Abaixo do corte de 50%{% endif %}</h1>
+    <p class="frase">{% if passo.tipo == 'misto' %}É o número mais parecido com a prova: matérias misturadas, sem aviso.{% elif cor == 'verde' %}O assunto sai da fila de matéria nova. As voltas seguram o que ficou em dúvida.{% else %}O assunto volta para a fila antes dos que já estão bons.{% endif %}</p>
+  </div>
+</header>
+<div class="centro">
+  {% if erradas %}
+  <section class="secao">
+    <h2>{{ 'Esta volta amanhã' if erradas | length == 1 else 'Estas ' ~ (erradas | length) ~ ' voltam amanhã' }}</h2>
+    <ul class="perdas">{% for e in erradas %}<li><span class="nao">{{ ico('refazer') }}</span><span class="cresce"><b>{{ e.alternativas[e.correta] | textoprova }}</b><span class="fraco">{{ e.enunciado | textoprova | truncate(120) }}</span></span></li>{% endfor %}</ul>
+  </section>
+  {% else %}<p class="vem" style="margin-top: 26px">{{ ico('certo') }} Nenhum erro para voltar.</p>{% endif %}
+</div>
+<div class="folha"><div class="centro"><a class="b1 vai" data-segue href="{{ '/sessao/fim' if acabou else '/sessao/agora' }}">{{ 'Fechar a sessão' if acabou else 'Próximo passo' }} {{ ico('seta') }}</a></div></div>
+{% endblock %}

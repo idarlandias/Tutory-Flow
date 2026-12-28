@@ -1,0 +1,303 @@
+chave: reter-ou-remover
+nome: Reter ou remover
+promessa: O trabalho do agente na rua. Quando segura no local, quando vai ao depósito e os prazos.
+assunto: "Medidas administrativas e processo de autuacao (art. 269-290)"
+rotulo: CTB
+tema: transito
+minutos: 9
+ordem: 50
+fonte:
+  nome: Lei 9.503/1997 (CTB), Planalto
+  url: https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: complementar
+    titulo: Medida não substitui a multa
+    tente:
+      caso: O motorista está sem cinto. O agente retém o carro, ele põe o cinto e segue viagem.
+      enunciado: E a multa?
+      alternativas: ["Cai, porque o problema foi resolvido", "Continua, porque uma coisa não apaga a outra"]
+      correta: B
+      comentarios:
+        - Regularizar libera o carro. Não apaga a infração.
+        - A medida resolve o perigo na hora. A penalidade segue seu caminho.
+    entenda:
+      claro:
+        - A medida administrativa resolve o problema na hora. A penalidade pune depois. Uma não apaga a outra.
+        - Quem adota a medida é a autoridade ou o agente, na rua.
+      desenho:
+        tipo: compara
+        descricao: "Medida administrativa, na hora: retenção, remoção, recolhimento de documento, transbordo, teste de alcoolemia. Penalidade, depois: por exemplo multa e suspensão."
+        lados:
+          - { titulo: Medida, tom: ok, itens: [Retenção, Remoção, Recolher documento, Transbordo, Teste de álcool] }
+          - { titulo: Penalidade, tom: quase, itens: [Multa, Suspensão do direito de dirigir] }
+      lei:
+        - artigo: ctb-269
+          onde: "§ 2º"
+          marcar: ["não elidem", "caráter complementar"]
+      troca:
+        de: caráter complementar
+        para: caráter substitutivo
+        aviso: Elidir é eliminar. A medida não elimina a penalidade, ela complementa.
+    perguntas:
+      - id: q1
+        enunciado: As medidas administrativas previstas no CTB, em relação às penalidades,
+        alternativas:
+          - substituem a multa quando a irregularidade é sanada.
+          - não elidem a aplicação delas, possuindo caráter complementar.
+          - só podem ser aplicadas depois do julgamento da autuação.
+          - têm caráter punitivo.
+        correta: B
+        comentarios:
+          - Sanar libera o veículo, e a multa continua.
+          - É a letra do art. 269, § 2º.
+          - São adotadas na hora, pela autoridade ou pelo agente.
+          - O objetivo prioritário é proteger a vida e a integridade das pessoas.
+      - id: q2
+        enunciado: Qual destas é medida administrativa?
+        alternativas: [Multa, Suspensão do direito de dirigir, Remoção do veículo]
+        correta: C
+        comentarios:
+          - Multa é penalidade.
+          - Suspensão é penalidade.
+          - Art. 269, II.
+
+  - id: diferenca
+    titulo: Retido fica, removido vai
+    tente:
+      caso: Um carro foi retido por película irregular no vidro. O dono retira a película ali mesmo, na frente do agente.
+      enunciado: O que acontece com o carro?
+      alternativas: [É liberado na hora, Vai para o depósito, Fica retido até o dia seguinte]
+      correta: A
+      comentarios:
+        - Sanou no local, libera no local.
+        - Depósito é remoção. E ela nem cabe quando a falha é sanada ali.
+        - A lei libera "tão logo seja regularizada a situação".
+    entenda:
+      claro:
+        - Retenção segura o veículo ali até consertar. Remoção leva para o depósito.
+        - Se o problema foi resolvido no local, o retido é liberado e o que seria removido não vai.
+      desenho:
+        tipo: compara
+        descricao: "Retenção: fica no local até regularizar. Remoção: vai para o depósito fixado pelo órgão."
+        lados:
+          - { titulo: Retenção, tom: ok, itens: [Fica no local, Libera quando regulariza] }
+          - { titulo: Remoção, tom: nao, itens: [Vai ao depósito, "Não cabe se sanar no local"] }
+      lei:
+        - artigo: ctb-270
+          onde: "§ 1º"
+          marcar: ["sanada no local da infração", "liberado tão logo"]
+        - artigo: ctb-271
+          onde: [caput, "§ 9º"]
+          marcar: ["para o depósito", "Não caberá remoção"]
+      troca:
+        de: Não caberá remoção
+        para: Caberá remoção
+        aviso: O não some no meio da frase. Sanou no local, não remove.
+    perguntas:
+      - id: q1
+        enunciado: Quando a irregularidade puder ser sanada no local da infração, o veículo retido
+        alternativas:
+          - será removido ao depósito, por segurança.
+          - será liberado tão logo seja regularizada a situação.
+          - será liberado após o pagamento da multa.
+          - ficará retido pelo prazo de 24 horas.
+        correta: B
+        comentarios:
+          - Não caberá remoção quando se sana no local.
+          - Art. 270, § 1º.
+          - A lei não condiciona a liberação no local à multa.
+          - Não há esse prazo.
+      - id: q2
+        enunciado: O veículo removido vai para
+        alternativas: [o depósito fixado pelo órgão com circunscrição sobre a via, a delegacia mais próxima, a residência do proprietário]
+        correta: A
+        comentarios:
+          - Art. 271.
+          - Delegacia não é citada.
+          - Não é o que a lei diz.
+
+  - id: prazos
+    titulo: 30 dias se retido, 15 se era remoção
+    tente:
+      caso: O veículo está retido. A falha não tem conserto na rua, mas ele roda com segurança.
+      enunciado: O que o agente faz?
+      alternativas:
+        - Manda para o depósito
+        - Libera a um condutor habilitado, recolhe o licenciamento e dá prazo
+        - Mantém o carro ali até consertar
+      correta: B
+      comentarios:
+        - Só vai ao depósito se não aparecer condutor habilitado.
+        - Libera com prazo. Até 30 dias, no caso de retenção.
+        - A lei não deixa o carro preso na rua sem fim.
+    entenda:
+      claro:
+        - Sem conserto na hora, mas seguro para rodar, o veículo sai com condutor habilitado e com prazo.
+        - Na retenção, o prazo é de até 30 dias. Quando era caso de remoção, até 15, menos para veículo sem registro ou licenciamento e para transporte remunerado irregular.
+      desenho:
+        tipo: compara
+        descricao: "Prazo para regularizar. Caso de retenção: até 30 dias. Caso de remoção: até 15 dias. Nos dois, recolhe-se o licenciamento."
+        lados:
+          - { titulo: Retenção, tom: ok, itens: [Até 30 dias, Recolhe o licenciamento] }
+          - { titulo: Remoção, tom: quase, itens: [Até 15 dias, Recolhe o licenciamento] }
+      lei:
+        - artigo: ctb-270
+          onde: "§ 2º"
+          marcar: ["condições de segurança", "condutor regularmente habilitado", "não superior a 30 (trinta) dias"]
+        - artigo: ctb-271
+          onde: "§ 9º-A"
+          marcar: ["não superior a 15 (quinze) dias"]
+      troca:
+        de: não superior a 30 (trinta) dias
+        para: não superior a 60 (sessenta) dias
+        aviso: E ela também põe os 15 dias da remoção no lugar dos 30 da retenção.
+      macete:
+        frase: "Remover é mais sério, então o prazo é a metade: 15 em vez de 30."
+    perguntas:
+      - id: q1
+        enunciado: Na retenção, não sendo possível sanar a falha no local e havendo segurança para circular, o prazo para regularizar não será superior a
+        alternativas: [10 dias, 15 dias, 30 dias, 60 dias]
+        correta: C
+        comentarios:
+          - Dez dias é o prazo da notificação ao dono ausente na remoção.
+          - Quinze é o do art. 271, § 9º-A, quando era caso de remoção.
+          - Art. 270, § 2º.
+          - A lei diz trinta.
+      - id: q2
+        enunciado: Era caso de remoção, mas o veículo oferece segurança e foi liberado a condutor habilitado. O prazo é de até
+        alternativas: [15 dias, 30 dias]
+        correta: A
+        comentarios:
+          - Art. 271, § 9º-A. A metade da retenção.
+          - Trinta é o da retenção.
+
+  - id: habilitado
+    titulo: Sem condutor habilitado, depósito
+    tente:
+      caso: Veículo retido. O motorista não tem habilitação e ninguém habilitado aparece.
+      enunciado: Para onde vai o veículo?
+      alternativas: [Fica na rua até aparecer alguém, Vai para o depósito, É entregue ao proprietário]
+      correta: B
+      comentarios:
+        - A retenção vira remoção.
+        - Sem condutor habilitado no local, remove.
+        - Só se entrega a condutor habilitado.
+    entenda:
+      claro:
+        - Ninguém habilitado para levar? A retenção vira remoção ao depósito.
+        - Ônibus com passageiros ou carga perigosa ou perecível tem trato próprio. O agente pode não reter na hora, se houver segurança.
+      desenho:
+        tipo: ordem
+        descricao: "Dá para sanar aqui? Libera. Não dá, mas é seguro e há condutor habilitado? Libera com prazo. Não há condutor habilitado? Depósito."
+        itens:
+          - { nome: "Dá para sanar aqui?", detalhe: Sanou, libera }
+          - { nome: "É seguro e há habilitado?", detalhe: Libera com prazo }
+          - { nome: "Não há habilitado?", detalhe: Depósito }
+      lei:
+        - artigo: ctb-270
+          onde: ["§ 4º", "§ 5º"]
+          marcar: ["Não se apresentando condutor habilitado", "removido a depósito", "A critério do agente", "transporte coletivo transportando passageiros"]
+      troca:
+        de: a critério do agente
+        para: a critério do condutor
+        aviso: Quem decide é o agente. O condutor não escolhe.
+    perguntas:
+      - id: q1
+        enunciado: Não se apresentando condutor habilitado no local da infração, o veículo retido
+        alternativas:
+          - permanecerá retido no local.
+          - será removido a depósito.
+          - será entregue ao proprietário, ainda que não habilitado.
+          - será liberado com prazo de 15 dias.
+        correta: B
+        comentarios:
+          - A lei manda ao depósito.
+          - Art. 270, § 4º.
+          - Entrega só a condutor habilitado.
+          - O prazo pressupõe condutor habilitado.
+      - id: q2
+        enunciado: Pode não haver retenção imediata, a critério do agente, no caso de
+        alternativas:
+          - veículo de transporte coletivo transportando passageiros, se oferecer segurança.
+          - qualquer veículo particular com criança.
+          - veículo com licenciamento vencido.
+        correta: A
+        comentarios:
+          - Art. 270, § 5º. Vale também para carga perigosa ou perecível.
+          - Não está no § 5º.
+          - Não está no § 5º.
+
+  - id: devolver
+    titulo: Só sai do depósito pagando antes
+    tente:
+      caso: O carro está no depósito. O dono diz que paga a multa e a estada no mês que vem.
+      enunciado: Pode levar o carro agora?
+      alternativas: ["Sim, com termo de compromisso", "Não, o pagamento é prévio"]
+      correta: B
+      comentarios:
+        - A lei não prevê esse termo.
+        - Prévio quer dizer antes. E o carro ainda precisa estar em ordem.
+    entenda:
+      claro:
+        - Para sair do depósito, paga antes. Multas, taxas, remoção e estada.
+        - A estada é cobrada por todos os dias em que o veículo ficou lá, com teto de 6 meses.
+      desenho:
+        tipo: numero
+        descricao: A cobrança da estada é limitada a 6 meses.
+        valor: 6 meses
+        nome: Teto da cobrança de remoção e estada
+      lei:
+        - artigo: ctb-271
+          onde: ["§ 1º", "§ 10"]
+          marcar: ["mediante prévio pagamento", "remoção e estada", "limitado ao prazo de 6 (seis) meses"]
+      troca:
+        de: prévio pagamento
+        para: compromisso de pagamento
+        aviso: Prévio some fácil da frase. Sem ele, a afirmação está errada.
+    perguntas:
+      - id: q1
+        enunciado: A restituição do veículo removido só ocorrerá mediante
+        alternativas:
+          - prévio pagamento de multas, taxas e despesas com remoção e estada.
+          - assinatura de termo de responsabilidade.
+          - decisão judicial.
+          - pagamento posterior, em até 30 dias.
+        correta: A
+        comentarios:
+          - Art. 271, § 1º.
+          - Não é o que a lei exige.
+          - Não depende de juiz.
+          - O pagamento é prévio.
+      - id: q2
+        enunciado: O pagamento das despesas de remoção e estada é limitado ao prazo de
+        alternativas: [30 dias, 3 meses, 6 meses, 12 meses]
+        correta: C
+        comentarios:
+          - Trinta dias é o prazo de regularização na retenção.
+          - A lei diz seis.
+          - Art. 271, § 10.
+          - A lei diz seis.
+
+mapa:
+  centro: Reter ou remover
+  ramos:
+    - titulo: Medida e penalidade
+      folhas:
+        - "A medida é **complementar**"
+        - "Sanar não apaga a **multa**"
+    - titulo: Retenção
+      folhas:
+        - "O veículo fica no **local**"
+        - "Sanou, **libera**"
+        - "Sem conserto, até **30** dias"
+    - titulo: Remoção
+      folhas:
+        - "O veículo vai ao **depósito**"
+        - "Se liberado, até **15** dias"
+        - "Sem condutor **habilitado**, remove"
+    - titulo: Para retirar
+      folhas:
+        - "Pagamento **prévio**"
+        - "Estada limitada a **6** meses"

@@ -1,0 +1,12 @@
+{# Quanto voce acerta em cada grau de certeza (services/voltas.certezas). #}
+{% macro certezas(linhas) -%}
+<div class="certezas">
+  {% for l in linhas if l.total %}
+  {% set pct = (l.taxa * 100) | round | int %}
+  <div class="{{ 'quase' if pct < 80 and pct >= 50 else ('nao' if pct < 50) }}">
+    <p class="de" style="display: flex; justify-content: space-between; gap: 12px"><b>{{ {2: 'Quando tinha certeza', 1: 'Quando ficou em dúvida', 0: 'Quando chutou'}[l.nivel] }}</b> <span class="num fraco">{{ l.acertos }} de {{ l.total }}, {{ pct }}%</span></p>
+    <span class="risco" aria-hidden="true"><i style="width: {{ pct }}%"></i></span>
+  </div>
+  {% else %}<p class="fraco">Ainda sem respostas com grau de certeza.</p>{% endfor %}
+</div>
+{%- endmacro %}

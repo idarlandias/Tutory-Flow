@@ -1,0 +1,50 @@
+# De onde vem cada peca do metodo. So entra aqui o que foi lido na pagina da
+# fonte; numero de resumo de terceiro nao vale. `limite` diz o que o estudo nao
+# prova. g e d sao tamanho de efeito: 0,2 pequeno, 0,5 medio, 0,8 grande.
+- afirma: Responder perguntas ensina mais do que reler
+  achado: Em 222 estudos de sala de aula, com 48 mil alunos, quem se testou foi melhor do que quem releu ou não fez nada (g 0,50; contra reler, 0,33). Testar três vezes ou mais rendeu mais do que uma, e com correção rendeu mais do que sem.
+  limite: Contra outros jeitos ativos de estudar, a vantagem é pequena.
+  fontes:
+    - { nome: Yang e outros (2021), url: "https://gwern.net/docs/spacedrepetition/2021-yang.pdf" }
+    - { nome: Adesope e outros (2017), url: "https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/" }
+- afirma: Voltar em outro dia vale mais do que repetir no mesmo
+  achado: Espaçar as tentativas rendeu g 0,74 sobre fazer tudo junto. Aumentar o intervalo aos poucos ou manter igual deu no mesmo. Para uma prova daqui a 35 ou 70 dias, o melhor intervalo para reconhecer a resposta foi perto de 7 dias.
+  limite: O intervalo ideal muda com a data da prova. Por isso ele encurta quando ela chega perto.
+  fontes:
+    - { nome: Latimier e outros (2021), url: "https://link.springer.com/10.1007/s10648-020-09572-8" }
+    - { nome: Cepeda e outros (2008), url: "https://escholarship.org/uc/item/0kp5q19x" }
+- afirma: Acertar em três dias diferentes, e só então parar
+  achado: Alunos que reaprenderam a matéria em dias diferentes foram muito melhor nas mesmas perguntas (d 0,71).
+  limite: Em perguntas novas sobre o mesmo ponto o ganho foi pequeno (cerca de 0,15). É por isso que a ideia da lição volta com outra pergunta.
+  fontes:
+    - { nome: Higham e outros (2022), url: "https://eprints.soton.ac.uk/449677/" }
+- afirma: Dizer a certeza antes de ver o gabarito
+  achado: Resposta certa dada no chute se perde quando não há correção, e fica quando há. Erro dito com certeza corrige fácil na hora, mas é o que mais reaparece uma semana depois.
+  limite: São experimentos pequenos, de laboratório.
+  fontes:
+    - { nome: Butler, Karpicke e Roediger (2008), url: "https://learninglab.psych.purdue.edu/downloads/2008/2008_Butler_Karpicke_Roediger_JEPLMC.pdf" }
+- afirma: Tentar antes de ler
+  achado: Errar um palpite antes da aula melhora a memória daquilo que foi perguntado (g 0,54).
+  limite: No resto do texto o ganho é quase zero (0,04). Por isso cada pergunta inicial mira a palavra que a prova cobra.
+  fontes:
+    - { nome: St. Hilaire e outros (2023), url: "https://doi.org/10.3758/s13423-023-02353-8" }
+- afirma: Texto de lei cansa por causa da frase, e não por sua causa
+  achado: Até advogados entendem e lembram menos de um texto jurídico do que do mesmo conteúdo em linguagem simples. O pior é a frase enfiada no meio de outra.
+  limite: O estudo é de contratos em inglês. A prova cobra a letra da lei, então ela continua na lição, depois da explicação.
+  fontes:
+    - { nome: "Martínez, Mollica e Gibson (2023)", url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10266064" }
+- afirma: Desenho ajuda quando explica, e atrapalha quando enfeita
+  achado: Figura ligada ao assunto melhora a compreensão da leitura (g 0,39 em 39 estudos). Detalhe interessante, mas fora do assunto, piora o aprendizado (58 estudos).
+  fontes:
+    - { nome: Universidade Estadual de Washington (2020), url: "https://news.wsu.edu/2020/03/19/seductive-details-inhibit-learning" }
+- afirma: Mapa serve para puxar da memória, não só para olhar
+  achado: Mapa conceitual pronto rendeu g 0,43, e montar o próprio, 0,72. Mas lembrar sem olhar ganhou de fazer mapa.
+  limite: Mapa com buracos tem pouca pesquisa. Aqui ele é só a revisão de uma lição que você já respondeu.
+  fontes:
+    - { nome: Schroeder e outros, url: "https://link.springer.com/doi/10.1007/s10648-014-9273-3" }
+    - { nome: O'Day e Karpicke (2021), url: "https://learninglab.psych.purdue.edu/downloads/2021/2021_ODay_Karpicke_JEDP.pdf" }
+- afirma: O que ficou de fora
+  achado: Grifar, reler e resumir têm utilidade baixa. Estudar pelo seu "estilo de aprendizagem" quase nunca faz a diferença prometida.
+  limite: Mnemônico também saiu com utilidade baixa como método geral. Aqui ele entra só quando é curto e bate com a lei.
+  fontes:
+    - { nome: Revisão sobre estilos de aprendizagem, url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11270031" }

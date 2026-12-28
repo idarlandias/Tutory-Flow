@@ -31,6 +31,10 @@
     {% else %}
     <p class="grande"><span class="fala"><b>Quiz em preparo</b><small>Este assunto ainda não tem 10 questões</small></span></p>
     {% endif %}
+    {% for x in licoes_do(conteudo) %}
+    <a class="linha-quiz" style="margin-top: 12px" href="/licao/{{ x.chave }}">{{ figura('icone-' ~ x.tema, '', 112) }}
+      <span class="cresce"><small>Lição, {{ x.minutos }} min</small><b>{{ x.nome }}</b></span>{{ ico('seta') }}</a>
+    {% endfor %}
     <div class="dupla">
       <a class="azulejo" href="/estudo/{{ conteudo.chave }}/cartoes">
         <span class="topo">{{ cartoes.para_hoje or cartoes.novos or cartoes.total }} {{ figura('icone-medalha', '', 88) }}</span>

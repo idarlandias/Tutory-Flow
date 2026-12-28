@@ -38,7 +38,7 @@
       <details class="menu-mais">
         <summary>Mais {{ ico('baixo') }}</summary>
         <nav class="lista" aria-label="Todas as telas">
-          {% for destino, rotulo in [('/agenda', 'Agenda'), ('/cobertura', 'Cobertura'), ('/desempenho', 'Desempenho'),
+          {% for destino, rotulo in [('/sessao', 'Sessão de hoje'), ('/licoes', 'Lições de lei'), ('/metodo', 'Como funciona'), ('/agenda', 'Agenda'), ('/cobertura', 'Cobertura'), ('/desempenho', 'Desempenho'),
              ('/apostas', 'Apostas'), ('/cronograma', 'Cronograma'), ('/simulado', 'Fazer simulado'), ('/simulados', 'Simulados'),
              ('/materiais', 'Materiais'), ('/exatas', 'Matemática na mão'), ('/lei-seca', 'Lei seca'), ('/mapa', 'Mapa das provas'), ('/plano/novo', 'Planos')] %}
           <a href="{{ destino }}">{{ rotulo }}</a>
@@ -56,9 +56,9 @@
 
   {% block barra %}
   {# tela sem aba propria acende a do grupo dela #}
-  {% set aba = '/' if caminho in ('/agenda', '/desempenho', '/cobertura', '/apostas', '/plano/novo')
+  {% set aba = '/' if caminho in ('/sessao', '/metodo', '/voltas', '/agenda', '/desempenho', '/cobertura', '/apostas', '/plano/novo')
      else '/concursos' if caminho == '/cronograma'
-     else '/estudo' if caminho.startswith(('/estudo/', '/simulado', '/lei-seca', '/mapa', '/materiais')) else '' %}
+     else '/estudo' if caminho.startswith(('/estudo/', '/licoes', '/simulado', '/lei-seca', '/mapa', '/materiais')) else '' %}
   <nav class="barra-baixo" aria-label="Navegação principal">
     <div class="linha">
       {% if caminho.startswith('/exatas') %}{% set aba = '/estudo' %}{% endif %}

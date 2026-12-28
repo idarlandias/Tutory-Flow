@@ -1,0 +1,396 @@
+chave: guarda-lei-13022
+nome: A lei da guarda
+promessa: O que a Lei 13.022 diz sobre quem é a guarda, o que protege, quantos são e quem a fiscaliza.
+assunto: "Lei 13.022/2014 - Estatuto Geral das Guardas Municipais"
+rotulo: Guarda municipal
+tema: guarda
+minutos: 10
+ordem: 70
+fonte:
+  nome: Lei 13.022/2014, Planalto
+  url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm
+  conferido_em: "2026-12-28"
+
+ideias:
+  - id: civil
+    titulo: Civil, uniformizada e armada
+    tente:
+      caso: Um candidato lê que a guarda usa farda, arma e hierarquia, e conclui que ela é uma força militar.
+      enunciado: Pela Lei 13.022, a guarda municipal é uma instituição de caráter
+      alternativas: [Militar, Civil, Misto]
+      correta: B
+      comentarios:
+        - Farda e arma não mudam a natureza. A lei diz civil.
+        - Civil, uniformizada e armada conforme previsto em lei.
+        - A lei só usa a palavra civil.
+    entenda:
+      claro:
+        - A guarda é civil. Uniformizada, armada conforme a lei, mas civil.
+        - Por isso não pode seguir regulamento disciplinar militar. A função dela é a proteção municipal preventiva.
+      desenho:
+        tipo: compara
+        descricao: "É: civil, uniformizada, armada conforme a lei, preventiva. Não é: militar, nem sujeita a regulamento militar."
+        lados:
+          - { titulo: É, tom: ok, itens: [Civil, Uniformizada, Armada conforme a lei, Preventiva] }
+          - { titulo: Não é, tom: nao, itens: [Militar, Sujeita a regulamento militar] }
+      lei:
+        - base: Lei 13.022/2014, art. 2º
+          texto: "Incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto em lei, a função de proteção municipal preventiva, ressalvadas as competências da União, dos Estados e do Distrito Federal."
+          marcar: ["caráter civil", "armadas conforme previsto em lei", "proteção municipal preventiva"]
+        - base: Lei 13.022/2014, art. 14, parágrafo único
+          texto: "As guardas municipais não podem ficar sujeitas a regulamentos disciplinares de natureza militar."
+          marcar: ["não podem"]
+      troca:
+        de: proteção municipal preventiva
+        para: proteção municipal repressiva
+        aviso: Preventiva é antes do crime. Repressiva é depois.
+    perguntas:
+      - id: q1
+        enunciado: Incumbe às guardas municipais, instituições de caráter civil, uniformizadas e armadas conforme previsto em lei, a função de
+        alternativas:
+          - polícia judiciária municipal.
+          - proteção municipal preventiva.
+          - preservação da ordem pública em todo o Estado.
+          - proteção municipal repressiva.
+        correta: B
+        comentarios:
+          - Polícia judiciária é outra função, fora do art. 2º.
+          - É a letra do art. 2º.
+          - A atuação é municipal, ressalvadas as competências dos outros entes.
+          - "Palavra trocada: é preventiva."
+      - id: q2
+        enunciado: "Certo ou errado: a guarda municipal não pode ficar sujeita a regulamento disciplinar de natureza militar."
+        alternativas: [Certo, Errado]
+        correta: A
+        comentarios:
+          - "Art. 14, parágrafo único."
+          - "A proibição está na lei, e combina com o caráter civil."
+
+  - id: principios
+    titulo: Os cinco princípios
+    tente:
+      caso: O art. 3º traz uma lista de princípios mínimos da atuação das guardas.
+      enunciado: Qual destes NÃO está na lista?
+      alternativas: [Uso progressivo da força, Patrulhamento preventivo, Hierarquia militar]
+      correta: C
+      comentarios:
+        - Está. É o quinto.
+        - Está. É o terceiro.
+        - A guarda é civil. Hierarquia militar não entra.
+    entenda:
+      claro:
+        - São cinco. Direitos humanos, vida, patrulhamento preventivo, compromisso com a comunidade e força progressiva.
+        - Olhe a palavra de dentro. Patrulhamento é preventivo, força é progressiva.
+      desenho:
+        tipo: ordem
+        descricao: "Direitos humanos, cidadania e liberdades. Preservação da vida. Patrulhamento preventivo. Compromisso com a evolução social. Uso progressivo da força."
+        itens:
+          - { nome: Direitos humanos, detalhe: "com cidadania e liberdades públicas" }
+          - { nome: Vida, detalhe: menos sofrimento e menos perdas }
+          - { nome: Patrulhamento, detalhe: preventivo }
+          - { nome: Compromisso, detalhe: com a evolução social da comunidade }
+          - { nome: Força, detalhe: uso progressivo }
+      lei:
+        - base: Lei 13.022/2014, art. 3º
+          texto: "I - proteção dos direitos humanos fundamentais, do exercício da cidadania e das liberdades públicas; II - preservação da vida, redução do sofrimento e diminuição das perdas; III - patrulhamento preventivo; IV - compromisso com a evolução social da comunidade; e V - uso progressivo da força."
+          marcar: ["direitos humanos fundamentais", "preservação da vida", "patrulhamento preventivo", "evolução social da comunidade", "uso progressivo da força"]
+      troca:
+        de: uso progressivo da força
+        para: uso proporcional da força
+        aviso: Proporcional soa bem, mas a palavra da lei é progressivo.
+      macete:
+        frase: "Dona Vida Patrulha Com Força."
+        letras:
+          - { letra: D, vale: Direitos humanos }
+          - { letra: V, vale: Vida }
+          - { letra: P, vale: Patrulhamento preventivo }
+          - { letra: C, vale: Compromisso com a comunidade }
+          - { letra: F, vale: Força progressiva }
+    perguntas:
+      - id: q1
+        enunciado: É princípio mínimo de atuação das guardas municipais o patrulhamento
+        alternativas: [ostensivo, repressivo, preventivo, investigativo]
+        correta: C
+        comentarios:
+          - A palavra da lei é outra.
+          - Repressivo não está na lista.
+          - Art. 3º, III.
+          - Investigação não está na lista.
+      - id: q2
+        enunciado: O quinto princípio do art. 3º é o uso
+        alternativas: [moderado da força, progressivo da força, excepcional da força]
+        correta: B
+        comentarios:
+          - A palavra é outra.
+          - Art. 3º, V.
+          - A palavra é outra.
+      - id: q3
+        enunciado: Quantos são os princípios do art. 3º?
+        alternativas: [Três, Quatro, Cinco, Seis]
+        correta: C
+        comentarios:
+          - Faltam dois.
+          - Falta um.
+          - "Dona Vida Patrulha Com Força: D, V, P, C, F."
+          - Sobra um.
+
+  - id: protege
+    titulo: Bens, serviços e gente que usa
+    tente:
+      caso: Alguém está pichando uma escola municipal. A guarda prende em flagrante.
+      enunciado: Para quem ela encaminha o autor?
+      alternativas: [Para o juiz, Para o delegado de polícia, Para o corregedor da guarda]
+      correta: B
+      comentarios:
+        - O primeiro passo é o delegado.
+        - Ao delegado, preservando o local do crime quando possível.
+        - Corregedor cuida da conduta de guarda.
+    entenda:
+      claro:
+        - A guarda protege bens, serviços, logradouros e instalações do Município. Bens de uso comum, especial e dominiais.
+        - No flagrante, leva o autor ao delegado e preserva o local quando possível.
+      desenho:
+        tipo: ordem
+        descricao: "Protege bens, serviços, logradouros públicos e instalações do Município. No flagrante, encaminha o autor ao delegado e preserva o local."
+        itens:
+          - { nome: Protege, detalhe: "Bens, serviços, logradouros e instalações" }
+          - { nome: Flagrou, detalhe: Encaminha o autor ao delegado }
+          - { nome: Local do crime, detalhe: Preserva quando possível }
+      lei:
+        - base: Lei 13.022/2014, art. 4º e parágrafo único
+          texto: "É competência geral das guardas municipais a proteção de bens, serviços, logradouros públicos municipais e instalações do Município. Parágrafo único. Os bens mencionados no caput abrangem os de uso comum, os de uso especial e os dominiais."
+          marcar: ["competência geral", "bens, serviços, logradouros públicos municipais", "os dominiais"]
+        - base: Lei 13.022/2014, art. 5º, XIV
+          texto: "XIV - encaminhar ao delegado de polícia, diante de flagrante delito, o autor da infração, preservando o local do crime, quando possível e sempre que necessário;"
+          marcar: ["ao delegado de polícia"]
+      troca:
+        de: e os dominiais
+        para: excluídos os dominiais
+        aviso: Dominial é o bem sem uso público definido. A lei inclui, e a banca exclui.
+    perguntas:
+      - id: q1
+        enunciado: Os bens protegidos pela guarda municipal, no art. 4º, abrangem os de
+        alternativas:
+          - uso comum e uso especial, apenas.
+          - uso comum, uso especial e os dominiais.
+          - uso especial, apenas.
+          - uso comum do povo e particulares.
+        correta: B
+        comentarios:
+          - A palavra "apenas" exclui os dominiais, que a lei inclui.
+          - Art. 4º, parágrafo único.
+          - Faltam os outros dois.
+          - Particulares não estão no parágrafo.
+      - id: q2
+        enunciado: Diante de flagrante delito, a guarda municipal deve encaminhar o autor da infração ao
+        alternativas: [Ministério Público, delegado de polícia, juiz de plantão]
+        correta: B
+        comentarios:
+          - Órgão trocado.
+          - Art. 5º, XIV.
+          - Órgão trocado.
+
+  - id: efetivo
+    titulo: "Efetivo máximo: 0,4, 0,3, 0,2"
+    tente:
+      caso: Um Município tem 40 mil habitantes.
+      enunciado: Qual é o teto do efetivo da guarda?
+      alternativas: ["0,2% da população", "0,3% da população", "0,4% da população"]
+      correta: C
+      comentarios:
+        - É o das cidades com mais de 500 mil.
+        - É o das cidades entre 50 mil e 500 mil.
+        - Até 50 mil habitantes, 0,4%.
+    entenda:
+      claro:
+        - Quanto maior a cidade, menor o percentual. Até 50 mil, 0,4. No meio, 0,3. Acima de 500 mil, 0,2.
+        - É teto, e não mínimo. Os cortes são 50 mil e 500 mil.
+      desenho:
+        tipo: regua
+        descricao: "Até 50 mil habitantes, 0,4 por cento. Mais de 50 mil e menos de 500 mil, 0,3 por cento. Mais de 500 mil, 0,2 por cento."
+        inicio: "0"
+        marcos:
+          - { ate: "Até 50 mil", nome: "0,4% da população" }
+          - { ate: "Entre 50 e 500 mil", nome: "0,3% da população" }
+          - { ate: "Mais de 500 mil", nome: "0,2% da população" }
+      lei:
+        - base: Lei 13.022/2014, art. 7º, I a III
+          texto: "I - 0,4% (quatro décimos por cento) da população, em Municípios com até 50.000 (cinquenta mil) habitantes; II - 0,3% (três décimos por cento) da população, em Municípios com mais de 50.000 (cinquenta mil) e menos de 500.000 (quinhentos mil) habitantes, desde que o efetivo não seja inferior ao disposto no inciso I; III - 0,2% (dois décimos por cento) da população, em Municípios com mais de 500.000 (quinhentos mil) habitantes, desde que o efetivo não seja inferior ao disposto no inciso II."
+          marcar: ["0,4%", "até 50.000", "0,3%", "menos de 500.000", "0,2%", "mais de 500.000"]
+      troca:
+        de: 0,3% (três décimos por cento)
+        para: 0,3 por mil habitantes
+        aviso: Além de trocar o número, ela troca a unidade. É por cento da população.
+      macete:
+        frase: "Cidade cresce, percentual desce: 4, 3, 2."
+    perguntas:
+      - id: q1
+        enunciado: Em Município com 80 mil habitantes, o efetivo da guarda não poderá ser superior a
+        alternativas: ["0,1% da população", "0,2% da população", "0,3% da população", "0,4% da população"]
+        correta: C
+        comentarios:
+          - Esse número não existe no art. 7º.
+          - É acima de 500 mil.
+          - Entre 50 mil e 500 mil, 0,3%.
+          - É até 50 mil.
+      - id: q2
+        enunciado: "Certo ou errado: quanto maior o Município, maior o percentual máximo da guarda sobre a população."
+        alternativas: [Certo, Errado]
+        correta: B
+        comentarios:
+          - É o contrário.
+          - "O percentual desce: 0,4, 0,3 e 0,2."
+
+  - id: controle
+    titulo: Corregedoria dentro, ouvidoria fora
+    tente:
+      caso: Um morador quer reclamar da conduta de um guarda.
+      enunciado: Quem recebe a reclamação dele?
+      alternativas: [A corregedoria, A ouvidoria, A Câmara Municipal]
+      correta: B
+      comentarios:
+        - A corregedoria apura infração disciplinar, por dentro.
+        - Ouvidoria ouve o povo. É o controle externo.
+        - A Câmara entra só para decidir a perda do mandato deles.
+    entenda:
+      claro:
+        - Corregedoria é controle interno e corrige o guarda. Ouvidoria é controle externo e ouve o povo.
+        - Ouvidoria toda guarda precisa ter. Corregedoria, só com mais de 50 servidores ou se usar arma de fogo.
+      desenho:
+        tipo: compara
+        descricao: "Corregedoria: controle interno, apura infração disciplinar, em guarda com mais de 50 servidores ou que usa arma de fogo. Ouvidoria: controle externo, independente, recebe reclamações, em qualquer guarda."
+        lados:
+          - titulo: Corregedoria
+            itens: [Controle interno, Apura infração, "Mais de 50 servidores, ou com arma de fogo"]
+          - titulo: Ouvidoria
+            itens: [Controle externo, Ouve reclamações, Qualquer número de servidores]
+      lei:
+        - base: Lei 13.022/2014, art. 13, I
+          texto: "I - controle interno, exercido por corregedoria, naquelas com efetivo superior a 50 (cinquenta) servidores da guarda e em todas as que utilizam arma de fogo, para apurar as infrações disciplinares atribuídas aos integrantes de seu quadro; [...]"
+          marcar: ["controle interno", "superior a 50", "em todas as que utilizam arma de fogo"]
+        - base: Lei 13.022/2014, art. 13, II
+          texto: "II - controle externo, exercido por ouvidoria, independente em relação à direção da respectiva guarda, qualquer que seja o número de servidores da guarda municipal, para receber, examinar e encaminhar reclamações, [...]"
+          marcar: ["controle externo", "qualquer que seja o número de servidores"]
+      troca:
+        de: controle interno, exercido por corregedoria
+        para: controle interno, exercido por ouvidoria
+        aviso: Ela cruza os dois nomes. Corregedoria corrige por dentro.
+      macete:
+        frase: "Corregedor corrige os de casa. Ouvidor ouve os de fora."
+    perguntas:
+      - id: q1
+        enunciado: O controle interno das guardas municipais com efetivo superior a 50 servidores e das que utilizam arma de fogo é exercido por
+        alternativas: [ouvidoria, corregedoria, conselho comunitário, Câmara Municipal]
+        correta: B
+        comentarios:
+          - Ouvidoria é o controle externo.
+          - Art. 13, I.
+          - Não é o que diz o inciso I.
+          - A Câmara decide só a perda do mandato.
+      - id: q2
+        enunciado: A perda do mandato de corregedores e ouvidores é decidida
+        alternativas:
+          - pelo prefeito, por decreto.
+          - pela maioria absoluta da Câmara Municipal.
+          - pela maioria simples da Câmara Municipal.
+          - pelo comandante da guarda.
+        correta: B
+        comentarios:
+          - Não cabe ao prefeito.
+          - Art. 13, § 2º, por razão relevante e específica prevista em lei municipal.
+          - A maioria é absoluta.
+          - Seria o controlado decidindo sobre o controlador.
+      - id: q3
+        enunciado: Uma guarda desarmada, com 30 servidores, precisa ter
+        alternativas: [ouvidoria e corregedoria, só ouvidoria, só corregedoria]
+        correta: B
+        comentarios:
+          - Corregedoria exige mais de 50 servidores ou arma de fogo.
+          - Ouvidoria vale para qualquer número de servidores.
+          - É o contrário.
+
+  - id: comando
+    titulo: Quem entra e quem comanda
+    tente:
+      caso: A guarda do Município começou a funcionar há 6 anos. O prefeito quer nomear um coronel de fora para dirigi-la.
+      enunciado: Pode?
+      alternativas: ["Sim, o cargo é de confiança", "Não, passou o prazo de 4 anos"]
+      correta: B
+      comentarios:
+        - Confiança não basta. O cargo é de membro efetivo da carreira.
+        - Gente de fora, só nos primeiros 4 anos de funcionamento.
+    entenda:
+      claro:
+        - Cargo em comissão da guarda é de quem é da carreira. Só nos primeiros 4 anos cabe um diretor de fora.
+        - Para entrar, a lei pede nível médio completo e 18 anos, entre outros requisitos.
+      desenho:
+        tipo: compara
+        descricao: "Para entrar: 18 anos e nível médio completo. Para dirigir: membro efetivo da carreira, com exceção nos primeiros 4 anos."
+        lados:
+          - { titulo: Para entrar, itens: ["18 anos, no mínimo", Nível médio completo] }
+          - { titulo: Para dirigir, itens: [Membro efetivo da carreira, "De fora, só nos 4 primeiros anos"] }
+      lei:
+        - base: Lei 13.022/2014, art. 15 e § 1º
+          texto: "Os cargos em comissão das guardas municipais deverão ser providos por membros efetivos do quadro de carreira do órgão ou entidade. § 1º Nos primeiros 4 (quatro) anos de funcionamento, a guarda municipal poderá ser dirigida por profissional estranho a seus quadros, preferencialmente com experiência ou formação na área de segurança ou defesa social, atendido o disposto no caput."
+          marcar: ["membros efetivos", "Nos primeiros 4 (quatro) anos", "estranho a seus quadros"]
+        - base: Lei 13.022/2014, art. 10, IV e V
+          texto: "IV - nível médio completo de escolaridade; V - idade mínima de 18 (dezoito) anos;"
+          marcar: ["nível médio completo", "18 (dezoito) anos"]
+      troca:
+        de: Nos primeiros 4 (quatro) anos
+        para: Nos primeiros 2 (dois) anos
+        aviso: E às vezes a banca põe 5. O número é quatro.
+    perguntas:
+      - id: q1
+        enunciado: A guarda municipal poderá ser dirigida por profissional estranho a seus quadros
+        alternativas:
+          - a qualquer tempo, por decisão do prefeito.
+          - nos primeiros 2 anos de funcionamento.
+          - nos primeiros 4 anos de funcionamento.
+          - nunca.
+        correta: C
+        comentarios:
+          - Só no começo.
+          - Número trocado.
+          - Art. 15, § 1º.
+          - Há essa exceção.
+      - id: q2
+        enunciado: É requisito básico para investidura em cargo público na guarda municipal
+        alternativas:
+          - nível superior completo.
+          - nível médio completo de escolaridade.
+          - idade mínima de 21 anos.
+          - ter servido às Forças Armadas.
+        correta: B
+        comentarios:
+          - A lei pede nível médio.
+          - Art. 10, IV.
+          - A idade mínima é 18.
+          - Pede só quitação com as obrigações militares.
+
+mapa:
+  centro: Lei 13.022, a lei da guarda
+  ramos:
+    - titulo: O que é
+      folhas:
+        - "Instituição de caráter **civil**"
+        - "Proteção municipal **preventiva**"
+    - titulo: "Princípios: Dona Vida Patrulha Com Força"
+      folhas:
+        - "**Direitos** humanos"
+        - "**Vida**"
+        - "**Patrulhamento** preventivo"
+        - "**Compromisso** com a comunidade"
+        - "**Força** progressiva"
+    - titulo: Efetivo máximo
+      folhas:
+        - "Até 50 mil: **0,4%**"
+        - "Entre 50 e 500 mil: **0,3%**"
+        - "Mais de 500 mil: **0,2%**"
+    - titulo: Controle
+      folhas:
+        - "Interno: **corregedoria**"
+        - "Externo: **ouvidoria**"
+    - titulo: Comando
+      folhas:
+        - "De fora, só nos primeiros **4** anos"
