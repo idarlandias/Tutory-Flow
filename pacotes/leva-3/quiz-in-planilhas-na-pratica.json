@@ -1,0 +1,502 @@
+{
+ "chave": "quiz-in-planilhas-na-pratica",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Planilhas na prática: Excel e Calc",
+ "assunto": "Aplicativos de escritorio: Microsoft Office e Google Workspace",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "Microsoft, operadores e precedência no Excel",
+  "url": "https://support.microsoft.com/pt-br/excel/calculation-operators-and-precedence-in-excel",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Contas e condições",
+   "pontos": [
+    {
+     "texto": "Multiplicação e divisão empatam, soma e subtração também. No empate, a conta anda da esquerda para a direita.",
+     "base": "Microsoft, precedência"
+    },
+    {
+     "texto": "E só dá verdadeiro quando todas as condições são cumpridas. OU se contenta com uma.",
+     "base": "Microsoft, funções lógicas"
+    },
+    {
+     "texto": "SOMASE sem o terceiro argumento soma o mesmo intervalo que testou.",
+     "base": "Microsoft, SOMASE"
+    },
+    {
+     "texto": "No critério do CONT.SE, o asterisco vale por qualquer sequência de caracteres, e o ponto de interrogação, por um só.",
+     "base": "Microsoft, CONT.SE"
+    }
+   ]
+  },
+  {
+   "titulo": "Busca e cópia de fórmula",
+   "pontos": [
+    {
+     "texto": "PROCV com FALSO exige valor igual. Com VERDADEIRO, usa o maior valor que não passa do procurado, e a primeira coluna tem de estar em ordem crescente.",
+     "base": "Microsoft, PROCV"
+    },
+    {
+     "texto": "Para cruzar títulos da coluna A com títulos da linha 1, use =$A2*B$1. O cifrão trava o que vem depois dele.",
+     "base": "Microsoft, tipos de referência"
+    }
+   ]
+  },
+  {
+   "titulo": "Erros que a banca mostra",
+   "pontos": [
+    {
+     "texto": "#DIV/0! é divisão por zero ou por célula vazia. Aparece muito quando a célula do total ficou sem cifrão.",
+     "base": "Microsoft, erro #DIV/0!"
+    },
+    {
+     "texto": "#VALOR! aparece em conta com texto, como 5 + falta. A função SOMA ignora o texto do intervalo.",
+     "base": "Microsoft, erro #VALOR!"
+    },
+    {
+     "texto": "No PROCV, #N/D é valor não encontrado, e #REF! é número de coluna maior que o intervalo.",
+     "base": "Microsoft, PROCV"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quando a função OU dá verdadeiro?",
+   "verso": "Quando pelo menos uma das condições é verdadeira.",
+   "base": "Função OU"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual erro o PROCV mostra se a coluna pedida não existe no intervalo?",
+   "verso": "#REF!.",
+   "base": "PROCV"
+  },
+  {
+   "id": "c03",
+   "frente": "No PROCV com VERDADEIRO, sem valor exato, qual linha é usada?",
+   "verso": "A do maior valor que seja menor que o procurado.",
+   "base": "PROCV"
+  },
+  {
+   "id": "c04",
+   "frente": "O que significa o erro #DIV/0!?",
+   "verso": "Divisão por zero ou por célula vazia.",
+   "base": "Erros do Excel"
+  },
+  {
+   "id": "c05",
+   "frente": "O texto no intervalo atrapalha a função SOMA?",
+   "verso": "Não. Ela ignora o texto. Já o sinal de mais com texto gera #VALOR!.",
+   "base": "SOMA e operador +"
+  },
+  {
+   "id": "c06",
+   "frente": "Como contar as células que começam por Moto?",
+   "verso": "=CONT.SE(intervalo;\"Moto*\").",
+   "base": "CONT.SE com curinga"
+  },
+  {
+   "id": "c07",
+   "frente": "O que o SOMASE soma quando só tem dois argumentos?",
+   "verso": "As próprias células do intervalo testado que atendem ao critério.",
+   "base": "SOMASE"
+  },
+  {
+   "id": "c08",
+   "frente": "Por quanto se divide a média ponderada?",
+   "verso": "Pela soma dos pesos.",
+   "base": "Média ponderada"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "No LibreOffice Calc, A1 = 20, B1 = 8, C1 = 12 e D1 = 3. O resultado da fórmula =A1-B1+C1/D1*2 é:",
+   "alternativas": [
+    "14.",
+    "4.",
+    "20.",
+    "16.",
+    "10."
+   ],
+   "correta": "C",
+   "base": "Ordem de cálculo em fórmulas",
+   "trecho": "o Excel avaliará os operadores da esquerda para a direita",
+   "explicacao": "Multiplicação e divisão têm a mesma prioridade, e soma e subtração também empatam entre si. No empate, a conta anda da esquerda para a direita: 12 / 3 = 4, 4 * 2 = 8, 20 - 8 = 12 e 12 + 8 = 20. O Calc e o Excel seguem essa mesma ordem.",
+   "comentarios": [
+    "Esse valor sai de 12 dividido por 6, como se D1*2 estivesse entre parênteses. Sem eles, a divisão vem antes, pela ordem de leitura.",
+    "Aqui a soma foi feita antes da subtração: 20 menos 16. Soma e subtração empatam, e vale a ordem da esquerda para a direita.",
+    "Primeiro 12 / 3 = 4 e 4 * 2 = 8. Depois 20 - 8 = 12 e 12 + 8 = 20, sempre da esquerda para a direita.",
+    "Esse valor aparece quando 20 - 8 + 12 é somado antes de dividir por 3. Isso exigiria parênteses em volta dessa parte.",
+    "Dois erros juntos levam a esse valor: multiplicar D1 por 2 antes de dividir e somar antes de subtrair."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Separe a conta em blocos: primeiro resolva o que é vezes ou dividido, sem mudar a ordem em que os sinais aparecem.",
+   "macete": "Vezes e dividido empatam, mais e menos empatam. No empate, siga da esquerda para a direita."
+  },
+  {
+   "id": "q02",
+   "enunciado": "No Excel, a coluna B traz a nota e a coluna C diz se o candidato tem título:\nB2 = 8, C2 = Não\nB3 = 5, C3 = Sim\nB4 = 6, C4 = Não\nB5 = 9, C5 = Sim\nB6 = 7, C6 = Não\nB7 = 4, C7 = Não\nA célula D2 contém =SE(OU(B2>=7;C2=\"Sim\");\"Convocado\";\"Fora\") e foi copiada até D7. A quantidade de células de D2 a D7 que mostram Convocado é:",
+   "alternativas": [
+    "1.",
+    "2.",
+    "3.",
+    "4.",
+    "5."
+   ],
+   "correta": "D",
+   "base": "Excel, funções SE e OU",
+   "trecho": "retorna VERDADEIRO se qualquer argumento for VERDADEIRO",
+   "explicacao": "A função OU fica verdadeira quando pelo menos uma condição é atendida. São convocadas as linhas 2, 3, 5 e 6. A troca comum é ler OU como se fosse E, que exige todas as condições juntas.",
+   "comentarios": [
+    "Só a linha 5 cumpre as duas condições ao mesmo tempo. Esse seria o resultado com a função E no lugar da função OU.",
+    "Duas é a quantidade de linhas com Sim. Faltou contar quem entrou pela nota, pois basta uma das condições.",
+    "Três linhas têm nota maior ou igual a 7. Faltou a linha 3, que tem nota 5, mas entra por ter título.",
+    "As linhas 2 e 6 entram pela nota, a linha 3 entra pelo título e a linha 5 cumpre as duas condições.",
+    "Só duas linhas ficam fora, a 4 e a 7, porque têm nota abaixo de 7 e não têm título. Seis menos duas não dá cinco."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Teste linha por linha e pergunte: quantas condições a função usada na fórmula exige para o resultado ser verdadeiro?",
+   "macete": "OU: basta uma condição verdadeira. E: todas precisam ser verdadeiras."
+  },
+  {
+   "id": "q03",
+   "enunciado": "No Excel, as colunas B e C trazem as notas de duas provas:\nLívia: B2 = 10 e C2 = 4\nBreno: B3 = 6 e C3 = 7\nDalva: B4 = 5 e C4 = 9\nElton: B5 = 4,5 e C5 = 10\nNair: B6 = 6 e C6 = 6\nA célula D2 contém =SE(E(B2>=5;C2>=5;MÉDIA(B2:C2)>=7);\"Aprovado\";\"Reprovado\") e foi copiada até D6. Aparece Aprovado somente na linha de:",
+   "alternativas": [
+    "Breno.",
+    "Dalva.",
+    "Elton.",
+    "Lívia.",
+    "Nair."
+   ],
+   "correta": "B",
+   "base": "Excel, funções SE, E e MÉDIA",
+   "trecho": "retorna VERDADEIRO se todos os seus argumentos forem VERDADEIROS",
+   "explicacao": "A função E só dá verdadeiro quando as três condições são cumpridas na mesma linha: mínimo de 5 em cada prova e média de pelo menos 7. O sinal >= inclui o próprio limite, por isso a nota 5 e a média 7 servem.",
+   "comentarios": [
+    "As duas notas passam de 5, mas a média é 6,5. A terceira condição, média maior ou igual a 7, não foi cumprida.",
+    "A nota 5 atende ao sinal maior ou igual, a nota 9 também passa, e a média (5 + 9) / 2 é 7. As três condições são verdadeiras.",
+    "A média é 7,25, mas a primeira nota é 4,5, menor que 5. Uma condição falsa já torna falsa a função E.",
+    "A média é 7, mas a segunda nota é 4. A média alta não compensa o mínimo exigido em cada prova.",
+    "As notas cumprem o mínimo de 5, mas a média é 6. Falta a condição da média."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Elimine primeiro quem tem alguma nota abaixo do mínimo. Só depois calcule a média de quem sobrou.",
+   "macete": "Na função E, uma condição falsa derruba tudo. O sinal >= aceita o valor do limite."
+  },
+  {
+   "id": "q04",
+   "enunciado": "No Excel, o intervalo A2:A7 traz o tipo de cada veículo abordado:\nA2 = Moto\nA3 = Carro\nA4 = Motoneta\nA5 = Motocicleta\nA6 = Caminhão\nA7 = Moto\nO resultado de =CONT.SE(A2:A7;\"Moto*\") é:",
+   "alternativas": [
+    "4.",
+    "2.",
+    "3.",
+    "0.",
+    "6."
+   ],
+   "correta": "A",
+   "base": "Excel, CONT.SE com curinga",
+   "trecho": "Utilize os carateres universais de ponto de interrogação (?) e asterisco (*) nos critérios.",
+   "explicacao": "No critério do CONT.SE, o asterisco representa qualquer sequência de caracteres. Por isso, contam todas as células cujo texto começa por Moto, repetidas ou não: A2, A4, A5 e A7.",
+   "comentarios": [
+    "O asterisco vale por qualquer sequência de caracteres, até nenhuma. Entram Moto, Motoneta, Motocicleta e Moto.",
+    "Duas células têm só a palavra Moto. Esse seria o resultado do critério sem o asterisco.",
+    "Três é a quantidade de palavras diferentes que começam por Moto. A função conta células, e Moto aparece duas vezes.",
+    "Esse resultado viria se o Excel procurasse um asterisco escrito na célula. No critério, ele funciona como curinga.",
+    "Seis é o total de células preenchidas. Carro e Caminhão não começam por Moto e ficam fora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pense no que o asterisco representa dentro do critério e confira célula por célula.",
+   "macete": "Asterisco vale por qualquer sequência de caracteres. Ponto de interrogação vale por um só caractere."
+  },
+  {
+   "id": "q05",
+   "enunciado": "No Excel, a coluna B traz o valor, em reais, de cinco despesas:\nB2 = 80\nB3 = 100\nB4 = 150\nB5 = 200\nB6 = 120\nO resultado de =SOMASE(B2:B6;\">100\") é:",
+   "alternativas": [
+    "3.",
+    "570.",
+    "650.",
+    "180.",
+    "470."
+   ],
+   "correta": "E",
+   "base": "Excel, SOMASE sem o terceiro argumento",
+   "trecho": "Se o argumento sum_range for omitido, o Excel adicionará as células especificadas no argumento do intervalo.",
+   "explicacao": "Quando o terceiro argumento é omitido, o SOMASE soma as mesmas células em que aplicou o critério. O sinal maior exclui o valor igual a 100. Fica 150 + 200 + 120 = 470.",
+   "comentarios": [
+    "Três despesas passam de 100, mas contar células é função do CONT.SE. O SOMASE soma os valores.",
+    "Esse valor inclui a despesa de 100, o que exigiria o critério \">=100\". Com o sinal maior, o próprio 100 fica fora.",
+    "Essa é a soma de todas as despesas, resultado de =SOMA(B2:B6), sem aplicar critério algum.",
+    "Essa é a soma de 80 e 100, justamente as despesas que não atendem ao critério.",
+    "Passam de 100 só as despesas de 150, 200 e 120, que somam 470. Sem terceiro argumento, a função soma o próprio intervalo testado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    null
+   ],
+   "dica": "Observe se o critério inclui ou não o valor do limite e o que a função faz quando só recebe dois argumentos.",
+   "macete": "SOMASE com dois argumentos testa e soma o mesmo intervalo."
+  },
+  {
+   "id": "q06",
+   "enunciado": "No Excel, uma tabela liga o tempo de serviço, em anos, ao nível do servidor:\nD2 = 0, E2 = Iniciante\nD3 = 5, E3 = Básico\nD4 = 10, E4 = Pleno\nD5 = 15, E5 = Sênior\nUma servidora tem 13 anos de serviço. O resultado de =PROCV(13;D2:E5;2;VERDADEIRO) é:",
+   "alternativas": [
+    "Iniciante.",
+    "Básico.",
+    "Pleno.",
+    "Sênior.",
+    "#N/D."
+   ],
+   "correta": "C",
+   "base": "Excel, PROCV com correspondência aproximada",
+   "trecho": "the next largest value that is less than lookup_value is returned",
+   "explicacao": "Com VERDADEIRO no último argumento, o PROCV aceita correspondência aproximada. Se não acha o valor exato, usa o maior valor da primeira coluna que seja menor que o procurado, e não o mais próximo por diferença. A coluna precisa estar em ordem crescente.",
+   "comentarios": [
+    "Esse é o nível de quem tem de 0 a menos de 5 anos. A busca segue pela coluna até a última faixa que não passa de 13.",
+    "A linha do 5 também é menor que 13, mas não é a maior delas. A função usa o maior valor que não ultrapassa o procurado.",
+    "Sem o 13 na tabela, a busca aproximada fica com o maior valor menor que 13, que é 10. A segunda coluna dessa linha traz Pleno.",
+    "O 15 está mais perto de 13 na conta, mas já ultrapassa o valor procurado. A busca aproximada não sobe para a faixa seguinte.",
+    "Esse erro viria com FALSO, que exige valor exato. Com VERDADEIRO, a função aceita a correspondência aproximada."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    null,
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "O último argumento muda o jeito da busca. Lembre o que a função faz quando não encontra o valor exato.",
+   "macete": "PROCV com VERDADEIRO trabalha por faixa e pede a primeira coluna em ordem crescente. Com FALSO, só aceita valor igual."
+  },
+  {
+   "id": "q07",
+   "enunciado": "No Excel, o intervalo A2:A6 traz matrículas, e B2:B6, os nomes dos agentes. A matrícula 203 está em A4. A fórmula =PROCV(203;A2:B6;3;FALSO) exibirá o erro:",
+   "alternativas": [
+    "#REF!",
+    "#N/D",
+    "#DIV/0!",
+    "#NOME?",
+    "#VALOR!"
+   ],
+   "correta": "A",
+   "base": "Excel, PROCV e erro #REF!",
+   "trecho": "se col_index_num for maior que o número de colunas na table-array",
+   "explicacao": "O terceiro argumento do PROCV conta as colunas dentro do intervalo pesquisado, e não da planilha. O intervalo A2:B6 tem duas colunas, então pedir a coluna 3 gera #REF!. Para trazer o nome, o número certo seria 2.",
+   "comentarios": [
+    "O intervalo A2:B6 tem só duas colunas, e a fórmula pede a terceira. Coluna que não existe no intervalo gera esse erro.",
+    "Esse erro indica valor não encontrado na busca exata. Aqui a matrícula 203 existe em A4, e o problema está no número da coluna.",
+    "Esse erro aparece em divisão por zero ou por célula vazia. A fórmula não faz divisão alguma.",
+    "Esse erro aparece quando o Excel não reconhece um nome, como o de uma função escrita errado. PROCV está correto.",
+    "Com o PROCV, esse erro surge quando o número da coluna é menor que 1. Aqui ele é 3, maior que o total de colunas do intervalo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Confira cada argumento da fórmula: o valor procurado, o intervalo, a coluna pedida e o tipo de busca.",
+   "macete": "PROCV: não achou o valor, #N/D. Pediu coluna que não existe no intervalo, #REF!."
+  },
+  {
+   "id": "q08",
+   "enunciado": "No Excel, um servidor monta uma tabuada: os números de 1 a 9 estão em A2:A10 e também em B1:J1. Ele quer digitar uma única fórmula em B2 e copiá-la para todo o intervalo B2:J10, multiplicando sempre o número da coluna A pelo número da linha 1. A fórmula é:",
+   "alternativas": [
+    "=A$2*$B1",
+    "=$A$2*$B$1",
+    "=A2*B1",
+    "=$A2*$B1",
+    "=$A2*B$1"
+   ],
+   "correta": "E",
+   "base": "Excel, referência mista",
+   "trecho": "$A1 (coluna absoluta e linha relativa)",
+   "explicacao": "Os números de um lado estão sempre na coluna A, então é a coluna A que precisa de cifrão: $A2. Os do topo estão sempre na linha 1, então é a linha 1 que precisa de cifrão: B$1. Copiada para D4, a fórmula vira =$A4*D$1.",
+   "comentarios": [
+    "Aqui os cifrões foram invertidos: a linha 2 e a coluna B ficam travadas. Já em C2 a fórmula viraria =B$2*$B1, com as células erradas.",
+    "Com tudo travado, a fórmula é igual em todas as células, e a tabela inteira repetiria o resultado de B2.",
+    "Sem cifrão, as duas referências andam. Em C3, a fórmula viraria =B3*C2 e usaria células do meio da tabela.",
+    "A coluna B ficou travada e a linha 1 ficou solta. Em C2, a fórmula repetiria =$A2*$B1, sem usar o número de C1.",
+    "$A2 prende a coluna A e deixa a linha andar. B$1 prende a linha 1 e deixa a coluna andar. Assim, cada célula cruza os dois títulos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Pergunte, para cada número da conta, o que nunca muda: a coluna em que ele está ou a linha em que ele está?",
+   "macete": "O cifrão trava o que vem logo depois dele: antes da letra, a coluna; antes do número, a linha."
+  },
+  {
+   "id": "q09",
+   "enunciado": "No Excel, B2 = 30, B3 = 50, B4 = 20, e B5 contém o total, =SOMA(B2:B4). A célula B6 está vazia. Para calcular a participação de cada item, o usuário digitou =B2/B5 em C2 e copiou a fórmula para C3. A célula C3 exibirá:",
+   "alternativas": [
+    "0,5",
+    "0",
+    "#REF!",
+    "#DIV/0!",
+    "#VALOR!"
+   ],
+   "correta": "D",
+   "base": "Excel, referência relativa e erro #DIV/0!",
+   "trecho": "quando uma fórmula se refere a uma célula que contém 0 ou está vazia",
+   "explicacao": "As duas referências são relativas e descem uma linha na cópia: =B2/B5 vira =B3/B6. A célula B6 está vazia e vale zero na divisão. O certo seria travar a linha do total: =B2/B$5.",
+   "comentarios": [
+    "Esse seria o resultado com =B2/B$5, que prende a linha do total. Sem o cifrão, a cópia passou a dividir por B6.",
+    "Zero dividido por um número dá zero, mas aqui o vazio está embaixo, como divisor. Dividir por célula vazia é erro.",
+    "Esse erro indica referência inválida, como a de célula que foi excluída. B6 existe na planilha, só está vazia.",
+    "Na cópia, a fórmula virou =B3/B6. Como B6 está vazia, a divisão é por zero, e o Excel mostra esse erro.",
+    "Esse erro é típico de conta com texto. As células usadas têm número ou estão vazias, sem texto algum."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Escreva a fórmula como ela fica depois da cópia e veja qual célula passou a ser o divisor.",
+   "macete": "Total que não pode andar pede cifrão. Dividir por zero ou por célula vazia dá #DIV/0!."
+  },
+  {
+   "id": "q10",
+   "enunciado": "No Excel, B2 = 5, B3 contém o texto falta e B4 = 7. Um usuário digitou =B2+B3+B4 em C2 e =SOMA(B2:B4) em C3. As células C2 e C3 exibirão, respectivamente:",
+   "alternativas": [
+    "12 e 12.",
+    "#VALOR! e 12.",
+    "12 e #VALOR!.",
+    "#VALOR! e #VALOR!.",
+    "#NOME? e 12."
+   ],
+   "correta": "B",
+   "base": "Excel, texto em contas e erro #VALOR!",
+   "trecho": "Fórmulas com operadores matemáticos, como + e * podem não ser capazes de calcular células que contêm texto ou espaços.",
+   "explicacao": "O operador + precisa de números dos dois lados. Com a palavra falta no meio, a conta para em #VALOR!. A função SOMA trata o intervalo de outro modo: ela pula o texto e soma os números, 5 + 7 = 12.",
+   "comentarios": [
+    "A função SOMA ignora o texto do intervalo, mas o sinal de mais não ignora. A primeira fórmula não chega a um número.",
+    "O sinal de mais tenta usar o texto na conta e gera erro. A função SOMA ignora o texto do intervalo e soma 5 e 7.",
+    "Os resultados estão invertidos. Quem ignora o texto do intervalo é a função SOMA, e não o operador de adição.",
+    "O erro só aparece na conta com o sinal de mais. O texto dentro do intervalo não atrapalha a função SOMA.",
+    "A primeira célula mostra erro, mas não esse. #NOME? aparece quando o Excel não reconhece um nome usado na fórmula."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Compare como o sinal de adição e a função de soma reagem a uma célula que não tem número.",
+   "macete": "Sinal de mais com texto dá #VALOR!. SOMA pula o texto do intervalo."
+  },
+  {
+   "id": "q11",
+   "enunciado": "No Excel, A2:A6 traz o bairro, e B2:B6, o número de atendimentos:\nA2 = Centro, B2 = 10\nA3 = Praia, B3 = 40\nA4 = Centro, B4 = 20\nA5 = Sul, B5 = 30\nA6 = Centro, B6 = 30\nO resultado de =SOMASE(A2:A6;\"Centro\";B2:B6)/CONT.SE(A2:A6;\"Centro\") é:",
+   "alternativas": [
+    "26.",
+    "20.",
+    "60.",
+    "12.",
+    "3."
+   ],
+   "correta": "B",
+   "base": "Excel, SOMASE dividido por CONT.SE",
+   "explicacao": "A primeira função soma os atendimentos do Centro, e a segunda conta quantas linhas são do Centro. Uma dividida pela outra dá a média só daquele bairro: 60 / 3 = 20.",
+   "comentarios": [
+    "Essa é a média de todas as linhas, 130 / 5. A fórmula considera só as linhas do bairro Centro.",
+    "O SOMASE dá 10 + 20 + 30 = 60, e o CONT.SE dá 3. A divisão 60 / 3 é a média de atendimentos do Centro.",
+    "Esse é só o resultado do SOMASE. Falta dividir pela quantidade de linhas do Centro.",
+    "Aqui o total do Centro foi dividido por 5, o total de linhas. O CONT.SE conta apenas as 3 linhas do Centro.",
+    "Esse é só o resultado do CONT.SE, a quantidade de linhas do Centro. Ele é o divisor da conta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    null,
+    null,
+    null
+   ],
+   "dica": "Resolva uma função de cada vez, anote os dois valores e só então faça a divisão.",
+   "macete": "Soma com critério dividida pela contagem com o mesmo critério dá a média daquele grupo."
+  },
+  {
+   "id": "q12",
+   "enunciado": "No LibreOffice Calc, B2 traz a nota da prova objetiva, com peso 2, e C2, a da redação, com peso 3. A fórmula que calcula a média ponderada das duas notas é:",
+   "alternativas": [
+    "=(B2*2+C2*3)/5",
+    "=B2*2+C2*3/5",
+    "=(B2*2+C2*3)/2",
+    "=(B2+C2)/(2+3)",
+    "=MÉDIA(B2:C2)*5"
+   ],
+   "correta": "A",
+   "base": "Média ponderada e parênteses em fórmulas",
+   "trecho": "coloque entre parênteses a parte da fórmula a ser calculada primeiro",
+   "explicacao": "Na média ponderada, some as notas já multiplicadas pelos pesos e divida pela soma dos pesos. Com notas 6 e 8: (12 + 24) / 5 = 7,2. Sem os parênteses, a divisão seria feita antes da soma e atingiria só a segunda parte.",
+   "comentarios": [
+    "Cada nota é multiplicada pelo seu peso, e a soma é dividida pelo total dos pesos, 2 + 3 = 5. Os parênteses garantem essa ordem.",
+    "Sem parênteses, só a parte da redação é dividida por 5. Com notas 6 e 8, daria 16,8, maior que a nota máxima.",
+    "O divisor deve ser a soma dos pesos, 5, e não a quantidade de provas, 2.",
+    "O divisor está certo, mas faltou multiplicar cada nota pelo seu peso antes de somar.",
+    "A função MÉDIA dá o mesmo peso às duas notas, e multiplicar por 5 no fim só aumenta o resultado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre os passos da média ponderada: o que se faz com cada nota e por que número se divide no fim.",
+   "macete": "Média ponderada: nota vezes peso, soma tudo entre parênteses e divide pela soma dos pesos."
+  }
+ ]
+}

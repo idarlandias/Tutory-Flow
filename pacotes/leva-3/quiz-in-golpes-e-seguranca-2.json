@@ -1,0 +1,443 @@
+{
+ "chave": "quiz-in-golpes-e-seguranca-2",
+ "origem": "pacote",
+ "tema": "informatica",
+ "nome": "Golpes, malware e backup: casos",
+ "assunto": "Seguranca da informacao: malware, antivirus e firewall",
+ "rotulo": "Informática",
+ "fonte": {
+  "nome": "CERT.br, Cartilha de Segurança para Internet",
+  "url": "https://cartilha.cert.br/livro/cartilha-seguranca-internet.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "Golpes: procure o que foi pedido",
+   "pontos": [
+    {
+     "texto": "Pagar antes para receber depois é fraude de antecipação de recursos.",
+     "base": "CERT.br, Cartilha, item 2.2"
+    },
+    {
+     "texto": "Mensagem falsa e alarmante, atribuída a um órgão conhecido, com pedido de repasse, é boato.",
+     "base": "CERT.br, Cartilha, item 2.5"
+    },
+    {
+     "texto": "Remetente alterado, sem invasão da conta, é falsificação de e-mail, ou spoofing.",
+     "base": "CERT.br, Cartilha, item 3.3"
+    }
+   ]
+  },
+  {
+   "titulo": "Malware: nomes que se confundem",
+   "pontos": [
+    {
+     "texto": "Keylogger grava as teclas digitadas. Screenlogger grava a tela e a posição do cursor.",
+     "base": "CERT.br, Códigos Maliciosos"
+    },
+    {
+     "texto": "Bot é o programa, zumbi é o aparelho infectado e botnet é a rede de zumbis.",
+     "base": "CERT.br, Códigos Maliciosos"
+    },
+    {
+     "texto": "Vírus de macro usa os comandos automáticos de planilhas e textos. Ele depende da abertura do arquivo.",
+     "base": "CERT.br, Cartilha, item 4.1"
+    }
+   ]
+  },
+  {
+   "titulo": "Medidas certas",
+   "pontos": [
+    {
+     "texto": "Pedido de dinheiro por mensagem: confirme com a pessoa por outro meio de comunicação.",
+     "base": "CERT.br, Phishing e outros golpes"
+    },
+    {
+     "texto": "Código de verificação não se repassa por mensagem, e-mail nem ligação.",
+     "base": "CERT.br, Autenticação"
+    },
+    {
+     "texto": "Senha vazada: troque logo em todos os serviços em que era usada, sem repetir a nova.",
+     "base": "CERT.br, Autenticação"
+    },
+    {
+     "texto": "Backup precisa de teste: acesse as cópias de tempos em tempos.",
+     "base": "CERT.br, Backup"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Qual golpe pede pagamento adiantado em troca de um benefício futuro?",
+   "verso": "Fraude de antecipação de recursos.",
+   "base": "CERT.br, Cartilha"
+  },
+  {
+   "id": "c02",
+   "frente": "Qual a diferença entre bot, zumbi e botnet?",
+   "verso": "Bot é o programa, zumbi é o aparelho infectado e botnet é a rede.",
+   "base": "CERT.br, Códigos Maliciosos"
+  },
+  {
+   "id": "c03",
+   "frente": "O que é scareware?",
+   "verso": "Código que assusta com alertas falsos de segurança e oferece uma solução que compromete o aparelho.",
+   "base": "CERT.br, Códigos Maliciosos"
+  },
+  {
+   "id": "c04",
+   "frente": "O que o e-mail spoofing altera?",
+   "verso": "Campos do cabeçalho, como o remetente, para a mensagem parecer de outra origem.",
+   "base": "CERT.br, Cartilha"
+  },
+  {
+   "id": "c05",
+   "frente": "Uma senha usada em três contas vazou. Onde trocar?",
+   "verso": "Nas três, logo, com senhas diferentes.",
+   "base": "CERT.br, Autenticação"
+  },
+  {
+   "id": "c06",
+   "frente": "Qual é o segundo fator mais seguro, segundo o CERT.br?",
+   "verso": "A chave de segurança física. O SMS fica para quando não há outra opção.",
+   "base": "CERT.br, Autenticação"
+  },
+  {
+   "id": "c07",
+   "frente": "Chegou um pedido de aprovação de login que você não iniciou. O que fazer?",
+   "verso": "Negar a solicitação.",
+   "base": "CERT.br, Autenticação"
+  },
+  {
+   "id": "c08",
+   "frente": "Por que testar o backup?",
+   "verso": "Para descobrir a tempo que a cópia está corrompida.",
+   "base": "CERT.br, Backup"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Evandro recebeu um e-mail que dizia haver uma herança em seu nome no exterior. Para liberar o dinheiro, ele precisava pagar antes as despesas de um advogado. Pagou, e o suposto advogado pediu mais dinheiro. Esse golpe é:",
+   "alternativas": [
+    "a fraude de antecipação de recursos.",
+    "o furto de identidade.",
+    "o boato, ou hoax.",
+    "o pharming.",
+    "o site de comércio eletrônico fraudulento."
+   ],
+   "correta": "A",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 2.2",
+   "trecho": "procura induzir uma pessoa a fornecer informações confidenciais ou a realizar um pagamento adiantado",
+   "explicacao": "A marca desse golpe é a ordem dos fatos: a vítima paga primeiro para receber um benefício que nunca vem. Herança, prêmio e empréstimo fácil são iscas comuns. Desconfie de quem cobra para liberar dinheiro.",
+   "comentarios": [
+    "O golpista promete um benefício futuro e convence a vítima a pagar antes. A herança que nunca chega é a isca.",
+    "Nesse golpe, alguém se passa por outra pessoa, com os dados dela. Aqui ninguém usou o nome de Evandro para obter vantagem.",
+    "O boato traz conteúdo falso ou alarmante e pede que a mensagem seja repassada. Aqui o pedido era de pagamento adiantado.",
+    "No pharming, a pessoa digita o endereço certo e é levada a uma página falsa. Não houve navegação redirecionada neste caso.",
+    "Nesse golpe, o golpista cria uma loja falsa na internet. Evandro não comprou nada, ele pagou para receber uma promessa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Observe o que o golpista pediu à vítima e em que momento, em relação ao benefício prometido.",
+   "macete": "Pagou antes para receber depois, e o depois nunca chega: antecipação de recursos."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Ivone recebeu, pela conta de uma prima em um aplicativo de mensagens, um pedido urgente de transferência em dinheiro. O texto tinha um jeito de escrever diferente do habitual. Antes de qualquer decisão, a medida mais segura é:",
+   "alternativas": [
+    "responder na mesma conversa e pedir que a prima confirme quem é.",
+    "transferir um valor pequeno, para testar se a conta é da prima.",
+    "fazer a transferência se a mensagem trouxer a foto e o nome da prima.",
+    "falar com a prima por outro meio, como uma ligação telefônica.",
+    "repassar o pedido aos parentes, para que alguém possa ajudar."
+   ],
+   "correta": "D",
+   "base": "CERT.br, fascículo Phishing e outros golpes",
+   "trecho": "contate a pessoa por outro meio de comunicação",
+   "explicacao": "O pedido pode ter vindo de uma conta invadida. Conferir dentro da mesma conversa não resolve, porque o golpista responde. O CERT.br orienta desconfiar e procurar a pessoa por outro meio de comunicação.",
+   "comentarios": [
+    "Se a conta foi invadida, quem vai responder é o próprio golpista. A confirmação tem de vir por outro caminho.",
+    "O valor pequeno já é prejuízo e não prova quem está do outro lado. Primeiro se confirma a identidade.",
+    "Foto e nome aparecem do mesmo jeito em conta invadida ou copiada. Eles não provam quem escreveu.",
+    "Outro meio de comunicação permite saber se o pedido é dela. Se não for, ela descobre que a conta foi invadida.",
+    "Isso espalha o golpe na família. O aviso útil aos parentes é o de que a conta pode estar invadida."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Pense em quem pode estar do outro lado da conversa e no que provaria a identidade dessa pessoa.",
+   "macete": "Pedido de dinheiro por mensagem: confirme por outro canal antes de pagar."
+  },
+  {
+   "id": "q03",
+   "enunciado": "Por telefone, uma pessoa que se diz do suporte de um aplicativo pede que Régis leia o código de seis dígitos que acabou de chegar por SMS. Segundo a orientação do CERT.br, Régis deve:",
+   "alternativas": [
+    "ler o código, porque ele não serve para nada sem a senha.",
+    "não informar o código, mesmo que a pessoa diga ser do suporte.",
+    "ler só os três primeiros números, para confirmar o atendimento.",
+    "mandar o código por e-mail, por ser um canal mais seguro que a ligação.",
+    "ler o código e, no dia seguinte, trocar a senha da conta."
+   ],
+   "correta": "B",
+   "base": "CERT.br, fascículo Autenticação",
+   "trecho": "Nunca repasse senhas ou códigos de verificação por mensagens, e-mails ou ligações",
+   "explicacao": "O código de verificação prova que quem está entrando é o dono da conta. Quem o repassa entrega essa prova. A conversa por voz para enganar a vítima é uma forma de vishing, e a defesa é não informar o código.",
+   "comentarios": [
+    "O código é justamente a prova que falta ao golpista. Com ele, a conta pode ser tomada.",
+    "A orientação é nunca repassar código de verificação por mensagem, e-mail ou ligação, seja quem for que peça.",
+    "Entregar parte do código já ajuda o golpista, que pode pedir o resto ou tentar as combinações. O código não se repassa.",
+    "O problema não é o canal. Código de verificação não deve ser repassado por mensagem, e-mail nem ligação.",
+    "No dia seguinte pode ser tarde, porque o golpista já terá entrado e mudado os dados da conta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense para que serve o código que o serviço envia ao celular do dono da conta.",
+   "macete": "Código de verificação é como chave: não se empresta, não se lê e não se encaminha."
+  },
+  {
+   "id": "q04",
+   "enunciado": "Uma perícia mostrou que um código malicioso gravava tudo o que Lauro digitava no teclado físico do computador e enviava o registro a um criminoso. O código não capturava imagens nem a posição do cursor. Trata-se de um:",
+   "alternativas": [
+    "screenlogger.",
+    "adware.",
+    "ransomware.",
+    "vírus de macro.",
+    "keylogger."
+   ],
+   "correta": "E",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "trecho": "Captura e armazena as teclas digitadas.",
+   "explicacao": "Keylogger e screenlogger são dois tipos de spyware. O primeiro registra as teclas digitadas. O segundo registra o cursor e a tela, e por isso alcança o teclado virtual.",
+   "comentarios": [
+    "Esse guarda a posição do cursor e a imagem da tela, para driblar teclados virtuais. O caso afasta essas capturas.",
+    "O adware é feito para apresentar propagandas. Aqui o objetivo era registrar o que era digitado.",
+    "O ransomware torna os dados inacessíveis e cobra resgate. Lauro não perdeu acesso a nada nem recebeu cobrança.",
+    "Esse vírus se aproveita da linguagem de macro de editores e planilhas. O caso descreve a gravação do teclado.",
+    "É o tipo de spyware que captura e armazena as teclas digitadas. Key, em inglês, significa tecla."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Veja o que exatamente era gravado e lembre o que cada nome em inglês quer dizer.",
+   "macete": "Key é tecla: keylogger grava o teclado. Screen é tela: screenlogger grava a tela."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Milhares de câmeras e roteadores foram infectados por programas que permitem ao invasor controlar os aparelhos à distância, sem que os donos percebam. A rede formada por esses aparelhos é chamada de:",
+   "alternativas": [
+    "zumbi.",
+    "rootkit.",
+    "botnet.",
+    "backdoor.",
+    "worm."
+   ],
+   "correta": "C",
+   "base": "CERT.br, fascículo Códigos Maliciosos",
+   "trecho": "Rede formada por inúmeros dispositivos zumbis.",
+   "explicacao": "São três nomes para três coisas: bot é o programa, zumbi é o aparelho infectado e botnet é a rede de zumbis. A banca costuma pedir um e oferecer os outros dois.",
+   "comentarios": [
+    "Zumbi é cada aparelho infectado e controlado à distância. O enunciado pede o nome da rede formada por muitos deles.",
+    "Rootkit é o conjunto de programas e técnicas que esconde a presença do invasor em um equipamento, e não uma rede.",
+    "Bot é o programa que permite o controle remoto, e net é rede. A rede de aparelhos zumbis recebe esse nome.",
+    "Backdoor é o programa que permite ao invasor voltar a um dispositivo já comprometido. Não é nome de rede.",
+    "O worm é um código que se propaga sozinho pelas redes. Ele até pode espalhar a infecção, mas não é o nome da rede de aparelhos."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Separe três coisas: o programa malicioso, o aparelho infectado e o conjunto de aparelhos.",
+   "macete": "Bot é o programa, zumbi é o aparelho, botnet é a rede."
+  },
+  {
+   "id": "q06",
+   "enunciado": "Uma servidora abriu uma planilha recebida como anexo e permitiu a execução dos comandos automáticos gravados nela. A partir daí, o código malicioso passou a infectar outras planilhas do computador. Trata-se de um:",
+   "alternativas": [
+    "vírus de macro.",
+    "worm.",
+    "screenlogger.",
+    "adware.",
+    "scareware."
+   ],
+   "correta": "A",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 4.1",
+   "trecho": "tenta infectar arquivos manipulados por aplicativos que utilizam esta linguagem",
+   "explicacao": "O vírus precisa de um arquivo hospedeiro e de que esse arquivo seja executado ou aberto. O de macro usa os comandos automáticos de programas como editores de texto e planilhas. Por isso, não habilite macros de arquivo que você não esperava.",
+   "comentarios": [
+    "Macro é a sequência de comandos gravada em arquivos como planilhas e textos. O vírus usa essa linguagem para infectar outros arquivos.",
+    "O worm se propaga sozinho pela rede e não precisa de um arquivo aberto pela vítima. Aqui a infecção dependeu de abrir a planilha.",
+    "Esse código captura a tela e a posição do cursor. Ele não infecta planilhas.",
+    "O adware apresenta propagandas. O caso fala em um código que se copia para outros arquivos.",
+    "O scareware assusta a vítima com alertas falsos, para que ela instale algo. Não houve alerta falso no caso."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Repare no tipo de arquivo que carregava o código e no nome dado aos comandos automáticos desses programas.",
+   "macete": "Planilha ou texto com comando automático malicioso: vírus de macro."
+  },
+  {
+   "id": "q07",
+   "enunciado": "Osvaldo começou a receber respostas de e-mails que nunca enviou. A verificação mostrou que ninguém entrou na conta dele: o golpista havia alterado o campo do remetente para que as mensagens parecessem vir de Osvaldo. Essa técnica é a:",
+   "alternativas": [
+    "desfiguração de página.",
+    "interceptação de tráfego.",
+    "varredura em redes.",
+    "falsificação de e-mail.",
+    "força bruta."
+   ],
+   "correta": "D",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 3.3",
+   "trecho": "alterar campos do cabeçalho de um e-mail, de forma a aparentar que ele foi enviado de uma determinada origem",
+   "explicacao": "No spoofing de e-mail, o golpista escreve outro endereço no campo do remetente. Ele não precisa invadir a conta da vítima. Receber respostas de mensagens que você não enviou é um dos sinais desse ataque.",
+   "comentarios": [
+    "Essa técnica, também chamada de defacement, altera o conteúdo da página de um site. O caso trata de remetente de e-mail.",
+    "Nela, o atacante inspeciona os dados que passam pela rede, com programas chamados sniffers. Aqui nada foi interceptado.",
+    "A varredura busca computadores ativos e informações sobre eles. Ela não muda o cabeçalho de mensagens.",
+    "Também chamada de e-mail spoofing, ela altera campos do cabeçalho para que a mensagem pareça vir de outra origem.",
+    "Na força bruta, o atacante testa senhas até entrar na conta. A verificação mostrou que ninguém entrou na conta."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "A conta não foi invadida. Descubra o que o atacante mudou e em que parte da mensagem isso fica.",
+   "macete": "Spoofing de e-mail muda o remetente que aparece, e não a senha da conta."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Marlene usa a mesma senha no e-mail, em uma loja virtual e em uma rede social. A loja avisou que as senhas dos clientes vazaram. A medida correta é trocar a senha:",
+   "alternativas": [
+    "só na loja virtual, onde houve o vazamento.",
+    "só no e-mail, por ser a conta mais importante.",
+    "nos três serviços, com uma senha diferente em cada um.",
+    "nos três serviços, com a mesma senha nova em todos.",
+    "na loja virtual, se aparecer alguma compra estranha."
+   ],
+   "correta": "C",
+   "base": "CERT.br, fascículo Autenticação",
+   "trecho": "troque-a imediatamente em todos os lugares em que é usada",
+   "explicacao": "Quem obtém uma senha vazada testa a mesma combinação em outros serviços. Por isso, a troca é imediata e em todos os lugares em que a senha é usada. Também se evita repetir a senha, para que um vazamento não abra as outras contas.",
+   "comentarios": [
+    "O atacante vai testar a mesma senha nos outros serviços. Enquanto ela valer no e-mail e na rede social, o risco continua.",
+    "O e-mail é prioritário, mas a loja e a rede social continuariam abertas com a senha vazada.",
+    "A senha vazada deixa de valer em todos os lugares em que era usada. Com senhas diferentes, um novo vazamento não alcança os outros.",
+    "Trocar em todos está certo, mas repetir a senha nova recria o problema: um vazamento volta a abrir tudo.",
+    "Esperar o prejuízo dá tempo ao golpista. A troca é imediata, assim que se sabe do vazamento."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "palavra",
+    "palavra",
+    null,
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Pense onde mais a senha vazada funciona hoje e o que aconteceria em um segundo vazamento.",
+   "macete": "Senha vazou: troque já, em todo lugar, e uma diferente para cada conta."
+  },
+  {
+   "id": "q09",
+   "enunciado": "Um setor fazia cópia de segurança todos os dias. Quando o computador quebrou, descobriu que os arquivos copiados estavam corrompidos havia meses. A medida que teria revelado o problema a tempo é:",
+   "alternativas": [
+    "fazer as cópias sempre no mesmo horário.",
+    "proteger as cópias com criptografia.",
+    "usar um disco com maior capacidade.",
+    "identificar cada cópia com a data.",
+    "acessar e testar as cópias de tempos em tempos."
+   ],
+   "correta": "E",
+   "base": "CERT.br, fascículo Backup",
+   "trecho": "de tempos em tempos, acessar seus backups evita surpresas",
+   "explicacao": "Fazer a cópia é metade do trabalho. A outra metade é conferir se ela funciona. Horário, criptografia, espaço e data são cuidados úteis, mas nenhum deles mostra que um arquivo está corrompido.",
+   "comentarios": [
+    "Horário fixo ajuda na rotina, mas não mostra se o arquivo copiado abre. As cópias ruins continuariam ruins.",
+    "A criptografia impede que estranhos leiam o conteúdo. Ela não avisa que o arquivo está corrompido.",
+    "Mais espaço permite guardar mais cópias, mas não garante que elas possam ser restauradas.",
+    "A data ajuda a achar a versão certa. O setor só saberia do defeito se tentasse abrir a cópia.",
+    "Só abrindo ou restaurando a cópia se descobre que ela está corrompida, enquanto ainda dá para refazer o backup."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Não faltou cópia. Pense em qual medida faria o defeito aparecer antes de o computador quebrar.",
+   "macete": "Backup que nunca foi testado é só uma esperança de backup."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Circulou em grupos uma mensagem, atribuída a um órgão do governo, dizendo que todos os celulares seriam bloqueados no dia seguinte. O texto pedia que fosse repassado ao maior número de pessoas. Não havia link, anexo nem pedido de dados, e a notícia era falsa. Trata-se de:",
+   "alternativas": [
+    "phishing.",
+    "boato, ou hoax.",
+    "pharming.",
+    "furto de identidade.",
+    "fraude de antecipação de recursos."
+   ],
+   "correta": "B",
+   "base": "CERT.br, Cartilha de Segurança para Internet, item 2.5",
+   "trecho": "possui conteúdo alarmante ou falso",
+   "explicacao": "O boato se espalha pelas próprias vítimas: assusta, cita uma instituição conhecida e pede repasse. A diferença para o phishing está no objetivo, porque o boato não busca capturar dados com link ou formulário. Antes de repassar, confira a notícia no canal oficial.",
+   "comentarios": [
+    "O phishing tenta obter dados ou dinheiro da vítima, em geral com link ou anexo. A mensagem não pedia nada disso.",
+    "O conteúdo falso e alarmante, atribuído a um órgão conhecido, com pedido de repasse, é a marca do boato.",
+    "O pharming redireciona a navegação para uma página falsa. Aqui não houve acesso a site.",
+    "No furto de identidade, alguém se passa por uma pessoa para obter vantagem. Aqui só circulou uma notícia falsa.",
+    "Essa fraude pede pagamento adiantado em troca de um benefício. A mensagem não pedia dinheiro."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    null,
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Veja o que a mensagem pedia ao leitor e o que ela não pedia.",
+   "macete": "Assusta, cita órgão famoso e pede repasse: boato."
+  }
+ ]
+}

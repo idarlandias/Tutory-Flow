@@ -1,0 +1,497 @@
+{
+ "chave": "quiz-it-lei-organica-3",
+ "origem": "pacote",
+ "tema": "itaitinga",
+ "nome": "Lei Orgânica de Itaitinga, rodada 3: Prefeito, servidores, serviços e políticas",
+ "assunto": "Lei Organica do Municipio de Itaitinga",
+ "rotulo": "Itaitinga",
+ "fonte": {
+  "nome": "Lei Orgânica do Município de Itaitinga (texto de 2005), Câmara Municipal",
+  "url": "https://camaraitaitinga.ce.gov.br/doc/LeiOrganica.pdf",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial. O PDF da Câmara traz o texto de 2005.",
+ "resumo": [
+  {
+   "titulo": "Prefeito e auxiliares",
+   "pontos": [
+    {
+     "texto": "A licença do Prefeito é decidida pelo Plenário, que pode conceder, negar ou reduzir, e cassar a qualquer momento.",
+     "base": "LOM, art. 73, § 1º"
+    },
+    {
+     "texto": "Durante o mandato, o Prefeito não responde por atos estranhos ao exercício das funções.",
+     "base": "LOM, art. 77, § 2º"
+    },
+    {
+     "texto": "Secretário expede instruções para executar as leis da sua área. Decretar e sancionar é com o Prefeito.",
+     "base": "LOM, arts. 80 e 85"
+    }
+   ]
+  },
+  {
+   "titulo": "Bens e serviços",
+   "pontos": [
+    {
+     "texto": "Bens da Câmara: o Presidente dela usa e conserva. Comprar e vender cabe ao Executivo.",
+     "base": "LOM, art. 103, § 1º"
+    },
+    {
+     "texto": "Imóveis: dominiais, de uso comum do povo e de uso especial. Mercado e matadouro são de uso especial.",
+     "base": "LOM, arts. 104 e 147"
+    },
+    {
+     "texto": "Serviço concedido e executado fora do contrato é retomado sem indenização.",
+     "base": "LOM, art. 140, parágrafo único"
+    }
+   ]
+  },
+  {
+   "titulo": "Dinheiro e servidores",
+   "pontos": [
+    {
+     "texto": "Preço público é fixado pelo Prefeito, por decreto. A dívida ativa tributária é cobrada pela Procuradoria.",
+     "base": "LOM, arts. 92 e 139"
+    },
+    {
+     "texto": "A taxa de lixo cobre o lixo doméstico. Entulho e poda ficam de fora.",
+     "base": "LOM, art. 155, § 1º"
+    },
+    {
+     "texto": "Horário especial: o servidor com deficiência não compensa. Quem tem familiar com deficiência compensa.",
+     "base": "LOM, art. 118, XVIII e XIX"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "Quem tem isenção de IPTU por ser servidor municipal em Itaitinga?",
+   "verso": "O aposentado ou inválido com um único imóvel, usado como moradia.",
+   "base": "LOM, art. 131"
+  },
+  {
+   "id": "c02",
+   "frente": "Do que depende a concessão de uso de bem dominial ou de uso especial?",
+   "verso": "De lei e de concorrência, com contrato, sob pena de nulidade.",
+   "base": "LOM, art. 144"
+  },
+  {
+   "id": "c03",
+   "frente": "Taxa pode ter base de cálculo própria de imposto?",
+   "verso": "Não. A Lei Orgânica proíbe.",
+   "base": "LOM, art. 148, § 2º"
+  },
+  {
+   "id": "c04",
+   "frente": "Por quantos dias as contas municipais ficam à disposição do contribuinte, a cada ano?",
+   "verso": "Durante 60 dias.",
+   "base": "LOM, art. 167, § 1º, I"
+  },
+  {
+   "id": "c05",
+   "frente": "Pode começar programa que não está na lei orçamentária anual?",
+   "verso": "Não. O início de programa ou projeto fora dela é proibido.",
+   "base": "LOM, art. 168, I"
+  },
+  {
+   "id": "c06",
+   "frente": "Loja pequena pode funcionar sem alvará em Itaitinga?",
+   "verso": "Não. O alvará de localização e funcionamento é exigido de qualquer estabelecimento.",
+   "base": "LOM, art. 160"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem responde pelos atos que o Secretário assina?",
+   "verso": "O Secretário, junto com o Prefeito.",
+   "base": "LOM, art. 83"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "O Prefeito de Itaitinga pediu licença de 60 dias para uma missão de representação do Município. Segundo a Lei Orgânica, o pedido será decidido:",
+   "alternativas": [
+    "pela Mesa da Câmara, que pode conceder ou negar a licença.",
+    "pelo Presidente da Câmara, que pode conceder ou negar a licença.",
+    "pelo Plenário, que só pode conceder ou negar o tempo pedido.",
+    "pelo Plenário, que pode conceder, negar ou reduzir a licença.",
+    "pelo Tribunal de Justiça, que pode conceder ou negar a licença."
+   ],
+   "correta": "D",
+   "base": "LOM, art. 73, § 1º",
+   "trecho": "Ficará a critério do Plenário conceder, negar ou reduzir a licença solicitada",
+   "explicacao": "A licença do Prefeito é decidida pelo Plenário, que tem três caminhos: conceder, negar ou reduzir. Mesmo depois de concedida, pode ser cassada a qualquer momento. A banca troca o Plenário pela Mesa ou corta o verbo reduzir.",
+   "comentarios": [
+    "A Mesa dirige os trabalhos, mas não decide a licença. A decisão é do Plenário, que também pode reduzir o tempo.",
+    "O Presidente não decide sozinho. A licença do Prefeito fica a critério do Plenário.",
+    "O Plenário decide mesmo, mas tem mais uma opção: pode reduzir a licença. Pode ainda cassá-la depois.",
+    "A decisão fica a critério do Plenário, que pode dar um tempo menor que o pedido e cassar a licença a qualquer momento.",
+    "O Tribunal de Justiça julga o Prefeito nos crimes de responsabilidade. Licença é assunto da Câmara."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "palavra",
+    null,
+    "orgao"
+   ],
+   "dica": "São dois pontos: quem decide e o que pode decidir. Leia os verbos de cada opção até o fim.",
+   "macete": "Licença do Prefeito: o Plenário concede, nega ou reduz."
+  },
+  {
+   "id": "q02",
+   "enunciado": "Durante o mandato, segundo a Lei Orgânica de Itaitinga, o Prefeito NÃO poderá ser responsabilizado por:",
+   "alternativas": [
+    "atos estranhos ao exercício de suas funções.",
+    "infrações político-administrativas do cargo.",
+    "crimes de responsabilidade no cargo.",
+    "descumprimento do orçamento aprovado.",
+    "ato de sua competência contrário à lei."
+   ],
+   "correta": "A",
+   "base": "LOM, art. 77, § 2º",
+   "trecho": "por atos estranhos ao exercício de suas funções",
+   "explicacao": "A proteção vale para o que não tem relação com o cargo, e só enquanto dura o mandato. Tudo o que o Prefeito faz como Prefeito pode gerar responsabilidade, na Câmara ou no Tribunal de Justiça.",
+   "comentarios": [
+    "É a proteção do art. 77, § 2º: durante o mandato, ele não responde por atos sem ligação com a função.",
+    "Por essas infrações ele responde durante o mandato, e o julgamento é feito pela Câmara.",
+    "Por esses crimes ele responde perante o Tribunal de Justiça do Estado.",
+    "Descumprir o orçamento é infração político-administrativa, sujeita a julgamento pela Câmara.",
+    "Praticar ato do cargo contra expressa disposição de lei é infração político-administrativa."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Lembre o limite que a Lei Orgânica põe à responsabilização enquanto dura o mandato.",
+   "macete": "Fez como Prefeito, responde. Fato estranho ao cargo fica para depois do mandato."
+  },
+  {
+   "id": "q03",
+   "enunciado": "As atribuições abaixo aparecem na Lei Orgânica de Itaitinga. Compete ao Secretário Municipal, na área de sua secretaria:",
+   "alternativas": [
+    "decretar a desapropriação por utilidade pública.",
+    "sancionar e fazer publicar as leis aprovadas.",
+    "decretar o estado de calamidade pública.",
+    "decretar intervenção em concessionária.",
+    "expedir instruções para a execução das leis."
+   ],
+   "correta": "E",
+   "base": "LOM, arts. 80, IV, VIII, XIII e XLIV, e 85, II",
+   "trecho": "expedir instruções para a execução das leis, decreto e regulamento relativos aos assuntos de suas secretarias",
+   "explicacao": "O Secretário trabalha para dentro da sua secretaria: orienta, coordena, supervisiona e expede instruções. Sancionar lei e baixar decreto são atos do Prefeito. Quatro itens usam atos de chefe do Executivo.",
+   "comentarios": [
+    "Decretar desapropriação está na lista de competências do Prefeito, no art. 80.",
+    "A sanção é ato do Prefeito. O Secretário ajuda a executar a lei depois de pronta.",
+    "Essa decisão é do Prefeito, prevista no art. 80. O Secretário não edita decreto.",
+    "A intervenção em empresa concessionária de serviço público é decretada pelo Prefeito.",
+    "O Secretário orienta a sua área: expede instruções para executar leis, decretos e regulamentos da secretaria."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    "orgao",
+    "orgao",
+    "orgao",
+    null
+   ],
+   "dica": "Separe as funções de quem chefia o Poder Executivo das funções de quem o auxilia.",
+   "macete": "Prefeito decreta e sanciona. Secretário instrui e executa."
+  },
+  {
+   "id": "q04",
+   "enunciado": "O Município de Itaitinga editou um ato que produz efeitos externos, ou seja, que atinge os moradores. De acordo com a Lei Orgânica, esse ato só produzirá efeitos depois:",
+   "alternativas": [
+    "da assinatura do Prefeito.",
+    "do registro em livro próprio.",
+    "da sua publicação.",
+    "da leitura em sessão da Câmara.",
+    "do parecer da Procuradoria."
+   ],
+   "correta": "C",
+   "base": "LOM, art. 88",
+   "trecho": "só produzirão efeitos após a sua publicação",
+   "explicacao": "Ninguém pode ser cobrado por uma regra que não foi divulgada. Por isso o ato de efeitos externos só produz efeitos depois de publicado. Sem imprensa oficial, a Lei Orgânica aceita jornal local ou regional ou a afixação na sede da Prefeitura ou da Câmara.",
+   "comentarios": [
+    "A assinatura forma o ato, mas não basta para atingir as pessoas de fora da administração.",
+    "O registro serve para guardar e consultar os atos. O efeito externo depende de o ato ter sido publicado.",
+    "A regra do art. 88 é direta: ato de efeitos externos só vale para fora depois de publicado.",
+    "A leitura em plenário conta o prazo de apreciação do veto. Ela não dá efeito aos atos do Município.",
+    "A Procuradoria dá consultoria ao Executivo, mas o parecer dela não substitui a publicação."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "conceito",
+    "orgao"
+   ],
+   "dica": "A pergunta não é quando o ato nasce, e sim quando ele passa a valer para quem está fora da Prefeitura.",
+   "macete": "Atinge quem está fora? Só depois de publicado."
+  },
+  {
+   "id": "q05",
+   "enunciado": "Uma empresa deve tributos inscritos na dívida ativa de Itaitinga. Segundo a Lei Orgânica, a execução dessa dívida cabe, de forma privativa:",
+   "alternativas": [
+    "à Secretaria de Finanças.",
+    "à Procuradoria Geral do Município.",
+    "ao Conselho de Contas dos Municípios.",
+    "à Mesa da Câmara Municipal.",
+    "ao Conselho Comunitário do Município."
+   ],
+   "correta": "B",
+   "base": "LOM, art. 92",
+   "trecho": "privativamente, a execução da dívida ativa na natureza tributária",
+   "explicacao": "A Procuradoria Geral é órgão permanente. Ela representa o Município em juízo e fora dele, dá consultoria ao Executivo e cobra, de forma privativa, a dívida ativa tributária. A isca é a Secretaria de Finanças, que cuida do dinheiro, mas não da cobrança em juízo.",
+   "comentarios": [
+    "A Secretaria registra e publica as receitas. A cobrança da dívida ativa tributária é privativa da Procuradoria.",
+    "A Procuradoria representa o Município em juízo e fora dele e tem, de forma privativa, essa cobrança.",
+    "O Conselho de Contas dá parecer sobre contas. Ele não cobra dívida do contribuinte.",
+    "A Câmara vota as leis de tributos, mas não cobra o devedor. Isso é tarefa da Procuradoria.",
+    "Esse conselho serve à participação dos moradores e não tem função de cobrança."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "Executar a dívida é cobrar em juízo. Lembre a função principal de cada órgão da lista.",
+   "macete": "Dívida ativa vai a juízo, e em juízo quem fala é a Procuradoria."
+  },
+  {
+   "id": "q06",
+   "enunciado": "A Câmara de Itaitinga não precisa mais de um carro que está a serviço do Legislativo, e o bem será vendido. Conforme a Lei Orgânica, a venda deve ser realizada:",
+   "alternativas": [
+    "pelo Executivo, pois o Presidente da Câmara só pratica atos de uso e conservação.",
+    "pelo Presidente da Câmara, pois ele administra os bens a serviço do Legislativo.",
+    "pela Mesa da Câmara, pois ela autoriza as despesas e as vendas do Legislativo.",
+    "pelo Conselho de Contas, pois ele fiscaliza os bens dos dois Poderes.",
+    "pelo Executivo, pois cabem só a ele também o uso e a conservação do carro."
+   ],
+   "correta": "A",
+   "base": "LOM, art. 103, § 1º",
+   "trecho": "os de aquisição e alienação devem ser realizados pelo Executivo",
+   "explicacao": "Os bens usados pela Câmara continuam sendo do Município. O Presidente da Câmara pratica atos de uso e conservação. Comprar e vender é com o Executivo, que representa o Município.",
+   "comentarios": [
+    "Aquisição e alienação são do Executivo, que representa o Município. O Presidente da Câmara cuida do uso e da conservação.",
+    "Ele administra esses bens, mas só no uso e na conservação. Vender e comprar cabe ao Executivo.",
+    "A Lei Orgânica não dá à Mesa o poder de vender. A alienação é realizada pelo Executivo.",
+    "Fiscalizar não é vender. A alienação de bem municipal é ato do Executivo.",
+    "Quem vende está certo, mas o motivo não. O uso e a conservação desses bens cabem ao Presidente da Câmara."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "orgao",
+    "orgao",
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Separe os atos de uso e conservação dos atos de compra e venda. A Lei Orgânica trata cada grupo de um jeito.",
+   "macete": "Presidente da Câmara usa e conserva. Executivo compra e vende."
+  },
+  {
+   "id": "q07",
+   "enunciado": "A Lei Orgânica de Itaitinga divide os imóveis municipais em três classes, conforme a destinação. Mercados, matadouros e campos de esporte são citados como bens:",
+   "alternativas": [
+    "dominiais.",
+    "de uso comum do povo.",
+    "de uso particular.",
+    "de uso especial.",
+    "de uso concedido."
+   ],
+   "correta": "D",
+   "base": "LOM, arts. 104 e 147",
+   "trecho": "mercados matadouros, estações, recintos de espetáculos e campos de esporte",
+   "explicacao": "Cada imóvel é classificado pela finalidade. Os que servem a uma atividade ou serviço, como mercado e matadouro, são de uso especial. Praça e rua são de uso comum do povo. Os sem destinação pública são dominiais.",
+   "comentarios": [
+    "Os dominiais não têm destinação pública específica. Mercado e campo de esporte servem a uma atividade determinada.",
+    "Uso comum é o de ruas e praças, abertas a todos. O mercado segue regras próprias de utilização.",
+    "Essa classe não existe na Lei Orgânica. As três são: dominiais, de uso comum do povo e de uso especial.",
+    "O art. 147 cita mercados, matadouros, estações, recintos de espetáculos e campos de esporte como bens de uso especial.",
+    "Concessão é uma forma de entregar o uso a terceiros, e não uma classe de imóvel."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "lista",
+    null,
+    "lista"
+   ],
+   "dica": "Pergunte se o lugar é aberto a todos como uma rua ou se existe para uma atividade com regras próprias.",
+   "macete": "Rua e praça: comum. Mercado e matadouro: especial. Sem destinação: dominial."
+  },
+  {
+   "id": "q08",
+   "enunciado": "Uma empresa recebeu a concessão de um serviço público de Itaitinga e passou a executá-lo em desacordo com o contrato. Pela Lei Orgânica, o Município:",
+   "alternativas": [
+    "manterá o serviço até o fim do prazo do contrato.",
+    "retomará o serviço, com indenização dos investimentos.",
+    "retomará o serviço, sem indenização.",
+    "retomará o serviço, com metade da indenização.",
+    "poderá apenas multar a empresa que presta o serviço."
+   ],
+   "correta": "C",
+   "base": "LOM, art. 140, parágrafo único",
+   "trecho": "retomará, sem indenização, os serviços públicos municipais",
+   "explicacao": "O serviço concedido continua sendo público. Quem o executa em desacordo com o ato ou o contrato perde o serviço, e o Município não indeniza. A mesma regra vale para a permissão.",
+   "comentarios": [
+    "O descumprimento muda tudo. A Lei Orgânica manda retomar o serviço, sem esperar o fim do prazo.",
+    "A retomada está certa, mas não há indenização para quem executa o serviço em desacordo com o contrato.",
+    "É a consequência do art. 140, parágrafo único, para o serviço executado em desacordo com o ato ou o contrato.",
+    "A Lei Orgânica não prevê indenização parcial. A retomada ocorre sem nenhum pagamento a esse título.",
+    "A palavra apenas fecha demais. A regra manda retomar o serviço, sem indenização."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "numero",
+    "palavra"
+   ],
+   "dica": "São dois pontos: o destino do serviço e o que acontece com o dinheiro que a empresa investiu.",
+   "macete": "Descumpriu o contrato: o Município retoma e não indeniza."
+  },
+  {
+   "id": "q09",
+   "enunciado": "O Município de Itaitinga vai fixar o preço público de um serviço que presta. Em regra, segundo a Lei Orgânica, a fixação é feita:",
+   "alternativas": [
+    "pela Câmara, por meio de resolução.",
+    "pelo Prefeito, por meio de decreto.",
+    "pelo Prefeito, por meio de portaria.",
+    "pela Câmara, por meio de decreto legislativo.",
+    "pelo Secretário de Finanças, por instrução."
+   ],
+   "correta": "B",
+   "base": "LOM, art. 139",
+   "trecho": "mediante edição de decreto",
+   "explicacao": "Preço público é fixado pelo Prefeito, por decreto, com as exceções da própria Lei Orgânica. As trocas da banca são duas: a autoridade, com a Câmara no lugar do Prefeito, e o ato, com portaria no lugar de decreto.",
+   "comentarios": [
+    "A resolução trata de assunto interno da Câmara. O preço público é fixado pelo Prefeito.",
+    "É a regra do art. 139: o Prefeito fixa os preços públicos por decreto, salvo as exceções da própria Lei Orgânica.",
+    "A autoridade está certa, mas o ato não. Portaria cuida de pessoal, como lotação e sindicância.",
+    "O decreto legislativo serve a casos de competência privativa da Câmara. O preço público não está entre eles.",
+    "A instrução orienta a execução de leis e decretos. Ela não fixa preço público."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "orgao",
+    null,
+    "conceito",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "São duas perguntas: quem fixa e com que tipo de ato. Lembre que a norma vai atingir os moradores.",
+   "macete": "Preço público: Prefeito e decreto. Portaria é para pessoal."
+  },
+  {
+   "id": "q10",
+   "enunciado": "Marinalva reformou a casa, em Itaitinga, e deixou na via pública o entulho da obra. De acordo com a Lei Orgânica, a remoção desse entulho:",
+   "alternativas": [
+    "está incluída na taxa de lixo, por vir de imóvel residencial.",
+    "está incluída na taxa de lixo, se a reforma for pequena.",
+    "está incluída na taxa de lixo, se o IPTU estiver em dia.",
+    "não está incluída na taxa de lixo, ao contrário da poda de árvores.",
+    "não está incluída na taxa de lixo, que cobre só o lixo doméstico."
+   ],
+   "correta": "E",
+   "base": "LOM, art. 155, § 1º",
+   "trecho": "Detritos resultantes de demolições, construções ou escavações de qualquer natureza",
+   "explicacao": "A taxa de lixo cobre o lixo doméstico. Entulho de obra e restos de poda deixados na via não entram nela. Lixo de hospital, de indústria e de pedreira também fica de fora e tem regulamentação própria.",
+   "comentarios": [
+    "Não é a origem que decide, e sim o tipo de resíduo. Entulho de obra não é lixo doméstico.",
+    "A Lei Orgânica não separa obra pequena de obra grande. O resto de construção fica de fora em qualquer caso.",
+    "A taxa vem junto com o IPTU, mas o pagamento em dia não amplia o serviço coberto.",
+    "A primeira parte está certa, mas os restos de poda também ficam de fora da taxa.",
+    "A taxa cobre a coleta do lixo doméstico. Restos de demolição, construção, escavação e poda ficam de fora."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "conceito",
+    "lista",
+    null
+   ],
+   "dica": "Lembre que tipo de resíduo a taxa cobre e quais a Lei Orgânica deixa de fora.",
+   "macete": "Taxa de lixo é para lixo de casa. Entulho e poda ficam de fora."
+  },
+  {
+   "id": "q11",
+   "enunciado": "O Prefeito de Itaitinga quer mudar um trecho do projeto de orçamento que já enviou à Câmara. Segundo a Lei Orgânica, ele poderá enviar mensagem de modificação enquanto não:",
+   "alternativas": [
+    "tiver sido iniciada, em Plenário, a votação da parte a alterar.",
+    "tiver sido iniciada, na comissão, a discussão do projeto.",
+    "tiver sido lido, em Plenário, o texto do projeto.",
+    "tiver sido encerrada, em Plenário, a votação do projeto todo.",
+    "tiver chegado o dia 1º de novembro do mesmo ano."
+   ],
+   "correta": "A",
+   "base": "LOM, art. 167, § 5º",
+   "trecho": "enquanto não tiver sido iniciada a votação, em Plenário, da parte cuja alteração é proposta",
+   "explicacao": "A regra olha a parte, e não o projeto inteiro. Se a votação daquele trecho ainda não começou no Plenário, o Prefeito pode propor a mudança por mensagem. A banca troca início por fim e Plenário por comissão.",
+   "comentarios": [
+    "O limite é o começo da votação, em Plenário, daquela parte do projeto. Depois disso, a mensagem não cabe mais.",
+    "O trabalho da comissão não fecha a porta. O marco é a votação em Plenário da parte que se quer mudar.",
+    "A leitura é só o começo da tramitação. O Prefeito ainda pode propor mudança depois dela.",
+    "Seria tarde demais. A mensagem só cabe antes de começar a votação da parte que será alterada.",
+    "Essa é a data para enviar a proposta à Câmara. A mensagem de modificação não tem dia marcado."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "conceito",
+    "numero"
+   ],
+   "dica": "Três detalhes decidem: o lugar, o momento e o tamanho do trecho do projeto.",
+   "macete": "A votação daquela parte começou no Plenário? Acabou a chance da mensagem."
+  },
+  {
+   "id": "q12",
+   "enunciado": "Um servidor de Itaitinga tem deficiência física, e a junta médica oficial comprovou a necessidade de horário especial. Conforme a Lei Orgânica, esse horário será concedido:",
+   "alternativas": [
+    "com a exigência de compensação de horário.",
+    "com a redução proporcional do vencimento.",
+    "somente depois de adquirida a estabilidade.",
+    "sem a exigência de compensação de horário.",
+    "somente se a deficiência for de um dependente."
+   ],
+   "correta": "D",
+   "base": "LOM, art. 118, XVIII e XIX",
+   "trecho": "horário especial ao servidor portador de deficiência física quando comprovada a necessidade por junta médica oficial",
+   "explicacao": "São dois casos vizinhos. Servidor com deficiência: horário especial sem compensação, com comprovação da junta médica oficial. Servidor com cônjuge, filho ou dependente com deficiência: horário especial com compensação.",
+   "comentarios": [
+    "A compensação é exigida quando a deficiência é do cônjuge, filho ou dependente. Para o próprio servidor, não.",
+    "A Lei Orgânica não prevê desconto no vencimento por causa do horário especial.",
+    "A condição é a comprovação por junta médica oficial. A Lei Orgânica não exige estabilidade.",
+    "Quando a deficiência é do próprio servidor e a junta médica comprova a necessidade, não há compensação.",
+    "O caso do dependente também dá direito, mas com compensação. O direito do próprio servidor existe e é mais amplo."
+   ],
+   "conferido": true,
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    "palavra",
+    null,
+    "palavra"
+   ],
+   "dica": "A Lei Orgânica tem duas regras parecidas. Veja de quem é a deficiência em cada uma.",
+   "macete": "Deficiência do servidor: não compensa. Deficiência do familiar: compensa."
+  }
+ ]
+}

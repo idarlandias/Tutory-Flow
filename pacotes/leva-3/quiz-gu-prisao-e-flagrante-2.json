@@ -1,0 +1,497 @@
+{
+ "chave": "quiz-gu-prisao-e-flagrante-2",
+ "origem": "pacote",
+ "tema": "guarda",
+ "nome": "Prisão e flagrante, rodada 2: casos de rua",
+ "assunto": "Prisao, medidas cautelares e flagrante (CPP art. 282 ao 310)",
+ "rotulo": "Guarda municipal",
+ "fonte": {
+  "nome": "Código de Processo Penal, arts. 282 a 310, Planalto",
+  "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+  "conferido_em": "2026-12-28"
+ },
+ "aviso": "Questões escritas em 28/12/2026 a partir da fonte citada. As que ainda faltam conferir trazem o aviso na própria questão. Na dúvida, vale o texto oficial.",
+ "resumo": [
+  {
+   "titulo": "É flagrante?",
+   "pontos": [
+    {
+     "texto": "Está em flagrante quem comete a infração, quem acaba de cometê-la, quem é perseguido logo após e quem é encontrado logo depois com objetos que o liguem ao fato.",
+     "base": "CPP, art. 302"
+    },
+    {
+     "texto": "Reconhecer o autor dias depois, sem perseguição e sem objetos do crime, não é flagrante. A prisão passa a depender de ordem do juiz.",
+     "base": "CPP, arts. 283 e 302"
+    },
+    {
+     "texto": "Perder o suspeito de vista não encerra a perseguição, se ela continua sem interrupção.",
+     "base": "CPP, art. 290, § 1º, a"
+    }
+   ]
+  },
+  {
+   "titulo": "Na delegacia",
+   "pontos": [
+    {
+     "texto": "O condutor é ouvido primeiro. Ele assina, recebe cópia do termo e o recibo de entrega do preso.",
+     "base": "CPP, art. 304"
+    },
+    {
+     "texto": "Preso que não quer assinar não trava o auto: assinam duas testemunhas que ouviram a leitura na presença dele.",
+     "base": "CPP, art. 304, § 3º"
+    },
+    {
+     "texto": "O CPP manda comunicar a prisão imediatamente ao juiz, ao Ministério Público e à família ou pessoa indicada.",
+     "base": "CPP, art. 306"
+    }
+   ]
+  },
+  {
+   "titulo": "Diante do juiz",
+   "pontos": [
+    {
+     "texto": "Prisão legal que não precisa continuar termina em liberdade provisória, com ou sem fiança.",
+     "base": "CPP, art. 310, III"
+    },
+    {
+     "texto": "Fato praticado em legítima defesa ou outra excludente: o juiz pode soltar com termo de comparecimento aos atos do processo.",
+     "base": "CPP, art. 310, § 1º"
+    },
+    {
+     "texto": "Já ter sido solto em audiência de custódia por outra infração é circunstância que recomenda a preventiva.",
+     "base": "CPP, art. 310, § 5º, III"
+    }
+   ]
+  }
+ ],
+ "flashcards": [
+  {
+   "id": "c01",
+   "frente": "O mandado de prisão informa o valor da fiança?",
+   "verso": "Sim. Ele declara o valor da fiança arbitrada, quando a infração é afiançável.",
+   "base": "CPP, art. 285, parágrafo único, d"
+  },
+  {
+   "id": "c02",
+   "frente": "O preso recebe cópia do mandado?",
+   "verso": "Sim. O executor entrega a ele um dos exemplares, logo depois da prisão, com dia, hora e lugar da diligência.",
+   "base": "CPP, art. 286"
+  },
+  {
+   "id": "c03",
+   "frente": "Na falta do escrivão, quem lavra o auto de prisão em flagrante?",
+   "verso": "Qualquer pessoa designada pela autoridade, depois de prestado o compromisso legal.",
+   "base": "CPP, art. 305"
+  },
+  {
+   "id": "c04",
+   "frente": "O que acontece com o morador que se recusa a entregar o réu escondido em sua casa?",
+   "verso": "É levado à presença da autoridade, para que se proceda contra ele como for de direito.",
+   "base": "CPP, art. 293, parágrafo único"
+  },
+  {
+   "id": "c05",
+   "frente": "Que informação sobre filhos deve constar do auto de prisão em flagrante?",
+   "verso": "Se existem, as idades, se têm deficiência, e o nome e contato de quem cuida deles, indicado pela pessoa presa.",
+   "base": "CPP, art. 304, § 4º"
+  },
+  {
+   "id": "c06",
+   "frente": "O militar preso em flagrante fica onde?",
+   "verso": "Depois dos procedimentos legais, é recolhido a quartel da instituição a que pertencer.",
+   "base": "CPP, art. 300, parágrafo único"
+  },
+  {
+   "id": "c07",
+   "frente": "Quem responde pela audiência de custódia não realizada no prazo, sem motivo idôneo?",
+   "verso": "A autoridade que deu causa responde administrativa, civil e penalmente pela omissão.",
+   "base": "CPP, art. 310, § 3º"
+  }
+ ],
+ "questoes": [
+  {
+   "id": "q01",
+   "enunciado": "Ao dobrar a esquina, uma guarnição vê um homem terminar de arrancar o rádio de um carro alheio e fechar a mochila. Ele ainda está ao lado do veículo. Nem houve tempo para perseguição. Pelo art. 302 do CPP, ele:",
+   "alternativas": [
+    "está em flagrante, pois foi perseguido logo após o fato.",
+    "está em flagrante, pois a infração dele é permanente.",
+    "está em flagrante, pois acaba de cometer a infração.",
+    "não está em flagrante, pois a subtração já terminou.",
+    "não está em flagrante, pois falta queixa do dono."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 302, II",
+   "trecho": "II - acaba de cometê-la",
+   "explicacao": "A cena vem segundos depois da subtração, com o autor ainda no local. É a segunda hipótese do art. 302. A banca tenta levar o caso para a perseguição ou exigir que o ato esteja em andamento.",
+   "comentarios": [
+    "Não houve perseguição. Essa hipótese é a do flagrante impróprio, que pede perseguição logo após o crime.",
+    "Infração permanente se prolonga no tempo, como o cárcere privado. O furto do rádio já havia terminado.",
+    "O CPP considera em flagrante quem está cometendo a infração e quem acaba de cometê-la. A doutrina chama isso de flagrante próprio.",
+    "A lei inclui quem acaba de cometer a infração. Não é preciso pegar o autor no meio do ato.",
+    "O art. 302 define o flagrante pela situação do autor em relação ao crime. Ele não pede queixa do dono."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "lista",
+    "conceito"
+   ],
+   "dica": "Repare no momento da cena: durante, logo ao terminar ou bem depois?",
+   "macete": "Está cometendo ou acaba de cometer: flagrante próprio.",
+   "conferido": true
+  },
+  {
+   "id": "q02",
+   "enunciado": "Três dias depois de um furto, a vítima reconheceu o autor em uma feira e chamou a guarda. Ele não foi perseguido e não estava com nenhum objeto do crime. Não há mandado contra ele, nem outro crime em andamento. Quanto à prisão em flagrante, ela:",
+   "alternativas": [
+    "cabe, pois a vítima reconheceu o autor com segurança.",
+    "cabe, pois o prazo do flagrante é de até 72 horas.",
+    "cabe, pois qualquer do povo pode prender o autor.",
+    "não cabe, pois o furto não admite prisão em flagrante.",
+    "não cabe, pois não há nenhuma das situações da lei."
+   ],
+   "correta": "E",
+   "base": "CPP, arts. 283 e 302",
+   "trecho": "é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele autor da infração",
+   "explicacao": "Sem nenhuma das quatro situações do art. 302, a prisão depende de ordem escrita e fundamentada do juiz. O reconhecimento deve ser levado à polícia judiciária, para a investigação. Não existe prazo de 24 ou 72 horas para o flagrante.",
+   "comentarios": [
+    "O reconhecimento ajuda na investigação, mas não está entre as situações de flagrante do art. 302.",
+    "O CPP não fixa prazo em horas para o flagrante. Usa as expressões logo após e logo depois, ligadas a outras condições.",
+    "Qualquer do povo pode prender quem está em flagrante. Aqui a situação de flagrante não existe.",
+    "O furto admite flagrante. O que impede a prisão no caso é o tempo passado, sem perseguição nem objetos.",
+    "Ele não estava cometendo nem acabara de cometer o crime, não era perseguido e não tinha objetos que o ligassem ao fato."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "numero",
+    "conceito",
+    "conceito",
+    null
+   ],
+   "dica": "Passe o caso pelas quatro situações do artigo, uma a uma.",
+   "macete": "Flagrante não tem prazo em horas. Tem quatro situações.",
+   "conferido": true
+  },
+  {
+   "id": "q03",
+   "enunciado": "Guardas perseguiam sem interrupção o autor de um roubo. Na divisa do Município, perderam-no de vista por alguns minutos, mas seguiram no encalço e o alcançaram já na cidade vizinha. Pelo art. 290, § 1º, do CPP, a perseguição:",
+   "alternativas": [
+    "continuou, mesmo com a perda de vista por alguns minutos.",
+    "terminou quando eles o perderam de vista.",
+    "terminou quando ele cruzou a divisa do Município.",
+    "continuou, mas a prisão cabia só à polícia da outra cidade.",
+    "continuou, desde que um juiz tenha autorizado a entrada na outra cidade."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 290, § 1º, a",
+   "trecho": "tendo-o avistado, for perseguindo-o sem interrupção, embora depois o tenha perdido de vista",
+   "explicacao": "O que conta é a perseguição não parar, e não manter o contato visual o tempo todo. Mudar de município também não encerra o encalço. Alcançado o réu, ele é apresentado imediatamente à autoridade local.",
+   "comentarios": [
+    "Basta ter avistado o réu e seguir sem interrupção. Perdê-lo de vista depois não descaracteriza a perseguição.",
+    "A lei considera em perseguição quem avistou o réu e o segue sem interrupção, embora depois o tenha perdido de vista.",
+    "O próprio artigo trata do réu que passa a outro município ou comarca e permite prendê-lo onde for alcançado.",
+    "O executor que persegue pode efetuar a prisão no lugar onde alcançar o réu. Depois o apresenta à autoridade local.",
+    "O CPP não pede autorização do juiz para seguir o réu até outro município. A perseguição já permite a prisão ali."
+   ],
+   "pegadinhas": [
+    null,
+    "conceito",
+    "conceito",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "O artigo diz o que acontece quando o perseguido some por instantes.",
+   "macete": "Perseguição não se perde com a vista. Perde-se quando para.",
+   "conferido": true
+  },
+  {
+   "id": "q04",
+   "enunciado": "Com mandado de prisão, um agente de outra cidade perseguiu e alcançou o réu em Itaitinga. A autoridade local teve fundadas razões para duvidar da legalidade do mandado apresentado. Segundo o art. 290, § 2º, do CPP, ela:",
+   "alternativas": [
+    "deverá soltar o réu, até que chegue o mandado original.",
+    "deverá prender o executor, por exercício irregular da função.",
+    "poderá anular o mandado e avisar o juiz em até 24 horas.",
+    "poderá pôr o réu em custódia, até que se esclareça a dúvida.",
+    "deverá entregar o réu ao executor, sem outra providência."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 290, § 2º",
+   "trecho": "poderão pôr em custódia o réu, até que fique esclarecida a dúvida",
+   "explicacao": "A lei evita dois erros: soltar quem pode ter mandado válido e entregar o preso a quem talvez não possa prendê-lo. Por isso as autoridades locais poderão manter o réu em custódia até esclarecer a dúvida.",
+   "comentarios": [
+    "A lei não manda soltar diante da dúvida. Ela permite manter o réu em custódia enquanto se esclarece a situação.",
+    "O artigo trata de pôr o réu em custódia, e não o executor. A dúvida ainda precisa ser esclarecida.",
+    "Autoridade local não anula mandado judicial. O caminho previsto é a custódia até que a dúvida seja resolvida.",
+    "Essa é a solução do CPP quando há fundadas razões para duvidar do executor ou da legalidade do mandado.",
+    "Com fundada dúvida, a autoridade não está obrigada a entregar o réu sem verificar."
+   ],
+   "pegadinhas": [
+    "verbo",
+    "conceito",
+    "orgao",
+    null,
+    "verbo"
+   ],
+   "dica": "Veja se o verbo da lei obriga ou permite e o que ela quer evitar nessa situação.",
+   "macete": "Dúvida sobre o mandado ou o executor: réu em custódia até esclarecer.",
+   "conferido": true
+  },
+  {
+   "id": "q05",
+   "enunciado": "Um agente policial localizou um homem com prisão decretada por juiz, mas o mandado ainda não estava registrado no banco de dados do Conselho Nacional de Justiça. Conforme o art. 289-A, § 2º, do CPP, a prisão:",
+   "alternativas": [
+    "não poderá ser feita, pois o registro é condição de validade.",
+    "poderá ser feita, verificada a autenticidade e avisado o juiz.",
+    "poderá ser feita, sem necessidade de avisar o juiz que a decretou.",
+    "só poderá ser feita se o próprio agente registrar o mandado antes.",
+    "só poderá ser feita dentro da comarca do juiz que a decretou."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 289-A, § 2º",
+   "trecho": "ainda que sem registro no Conselho Nacional de Justiça, adotando as precauções necessárias para averiguar a autenticidade do mandado e comunicando ao juiz que a decretou",
+   "explicacao": "A falta do registro não impede a prisão. Ela só aumenta o cuidado: verificar se o mandado é autêntico e comunicar ao juiz que decretou a prisão, para que ele faça o registro em seguida.",
+   "comentarios": [
+    "A lei permite a prisão decretada ainda que sem registro no Conselho Nacional de Justiça.",
+    "O agente adota as precauções para averiguar a autenticidade do mandado e comunica ao juiz que decretou a prisão.",
+    "A comunicação ao juiz que decretou a prisão é obrigatória nesse caso. Ele providencia, em seguida, o registro.",
+    "O registro cabe ao juiz, que o providencia depois da comunicação. O agente não faz o registro.",
+    "O § 2º não traz esse limite. Ele permite a prisão com verificação da autenticidade e comunicação ao juiz."
+   ],
+   "pegadinhas": [
+    "conceito",
+    null,
+    "lista",
+    "orgao",
+    "palavra"
+   ],
+   "dica": "Pense no que o registro do mandado muda e no que ele não muda.",
+   "macete": "Mandado sem registro: confere a autenticidade, prende e avisa o juiz.",
+   "conferido": true
+  },
+  {
+   "id": "q06",
+   "enunciado": "Preso em flagrante, Moisés pediu que avisassem um amigo, em vez da família. De acordo com o art. 306, caput, do CPP, a prisão e o local onde ele se encontra serão comunicados imediatamente:",
+   "alternativas": [
+    "ao juiz e ao amigo, e ao Ministério Público só após o inquérito.",
+    "ao Ministério Público e ao amigo, que avisará o juiz.",
+    "ao juiz, ao Ministério Público e à Câmara Municipal.",
+    "ao juiz, ao Ministério Público e ao amigo indicado.",
+    "ao juiz e ao Ministério Público, sem aviso a quem não é parente."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 306, caput",
+   "trecho": "ao juiz competente, ao Ministério Público e à família do preso ou à pessoa por ele indicada",
+   "explicacao": "O CPP soma o Ministério Público à lista que a Constituição já traz, com o juiz e a família ou pessoa indicada. A escolha do preso vale: pode ser um amigo. Tudo é feito imediatamente.",
+   "comentarios": [
+    "O Ministério Público também é avisado imediatamente. O artigo não o deixa para depois do inquérito.",
+    "O juiz competente é avisado de forma direta e imediata. A lei não passa essa tarefa ao amigo do preso.",
+    "A Câmara Municipal não tem papel nessa comunicação. Falta também a pessoa indicada pelo preso.",
+    "O caput lista o juiz competente, o Ministério Público e a família do preso ou a pessoa por ele indicada.",
+    "A lei admite a pessoa indicada pelo preso no lugar da família. Não exige que ela seja parente."
+   ],
+   "pegadinhas": [
+    "lista",
+    "orgao",
+    "orgao",
+    null,
+    "lista"
+   ],
+   "dica": "Compare a lista do Código com a da Constituição e veja até onde vai a escolha do preso.",
+   "macete": "CPP avisa três: juiz, Ministério Público e família ou pessoa indicada.",
+   "conferido": true
+  },
+  {
+   "id": "q07",
+   "enunciado": "Preso em flagrante às 10 horas de terça-feira, Caetano não informou o nome de advogado. Conforme o art. 306, § 1º, do CPP, a cópia integral do auto de prisão em flagrante será encaminhada:",
+   "alternativas": [
+    "à Defensoria Pública, em até 24 horas após a prisão.",
+    "à Defensoria Pública, em até 48 horas após a prisão.",
+    "à Ordem dos Advogados, em até 24 horas após a prisão.",
+    "ao Ministério Público, para que ele indique um advogado.",
+    "à família do preso, em até 24 horas após a prisão."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 306, § 1º",
+   "trecho": "caso o autuado não informe o nome de seu advogado, cópia integral para a Defensoria Pública",
+   "explicacao": "O mesmo prazo de até 24 horas vale para três atos: o auto vai ao juiz, a cópia vai à Defensoria quando não há advogado, e o preso recebe a nota de culpa. O prazo conta da prisão, e não do auto pronto.",
+   "comentarios": [
+    "Se o autuado não informa advogado, a cópia integral vai para a Defensoria no mesmo prazo do envio do auto ao juiz.",
+    "O destinatário confere, mas o prazo é menor. São até 24 horas após a realização da prisão.",
+    "O CPP indica a Defensoria Pública. A Ordem dos Advogados não recebe a cópia nesse caso.",
+    "O Ministério Público não indica advogado para o preso. A cópia vai para a Defensoria Pública.",
+    "A família é comunicada da prisão. A cópia integral do auto, na falta de advogado, vai para a Defensoria."
+   ],
+   "pegadinhas": [
+    null,
+    "numero",
+    "orgao",
+    "orgao",
+    "orgao"
+   ],
+   "dica": "São duas respostas em uma: quem recebe e até quando.",
+   "macete": "Sem advogado: cópia para a Defensoria em até 24 horas da prisão.",
+   "conferido": true
+  },
+  {
+   "id": "q08",
+   "enunciado": "Um guarda municipal conduziu um preso em flagrante e o apresentou ao delegado. Pelo art. 304 do CPP, depois de ouvir o guarda como condutor e colher sua assinatura, a autoridade entregará a ele:",
+   "alternativas": [
+    "a nota de culpa, assinada pela autoridade e pelo escrivão.",
+    "cópia do mandado de prisão, com declaração de dia e hora.",
+    "cópia do termo e recibo de entrega do preso.",
+    "cópia integral do auto, para levar à Defensoria.",
+    "termo de compromisso de comparecer à audiência de custódia."
+   ],
+   "correta": "C",
+   "base": "CPP, art. 304, caput",
+   "trecho": "ouvirá esta o condutor e colherá, desde logo, sua assinatura, entregando a este cópia do termo e recibo de entrega do preso",
+   "explicacao": "O condutor é o primeiro a ser ouvido. Ele sai com dois papéis: a cópia do que declarou e o recibo que prova a entrega do preso. Só depois são ouvidas as testemunhas e o acusado.",
+   "comentarios": [
+    "A nota de culpa é entregue ao preso, com o motivo da prisão, o nome do condutor e os das testemunhas.",
+    "Na prisão em flagrante não há mandado a copiar. O guarda recebe papéis ligados ao depoimento e à entrega do preso.",
+    "É o que o CPP manda entregar ao condutor, logo depois de ouvi-lo e colher sua assinatura.",
+    "O encaminhamento da cópia à Defensoria não é tarefa do condutor. Ele recebe cópia do seu termo e o recibo.",
+    "O artigo não prevê esse termo para o condutor. O juiz faz a audiência com o preso, a defesa e o Ministério Público."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "conceito",
+    null,
+    "orgao",
+    "conceito"
+   ],
+   "dica": "Pense no que prova que o guarda cumpriu a parte dele.",
+   "macete": "Condutor sai com cópia do termo e recibo do preso. Preso recebe nota de culpa.",
+   "conferido": true
+  },
+  {
+   "id": "q09",
+   "enunciado": "Na lavratura do auto de prisão em flagrante, o preso, que sabia ler e escrever, recusou-se a assinar. Segundo o art. 304, § 3º, do CPP, o auto:",
+   "alternativas": [
+    "será nulo, e o preso deverá ser solto pelo delegado.",
+    "será assinado pelo condutor, no lugar do preso.",
+    "será assinado por uma testemunha indicada pelo preso.",
+    "ficará suspenso até que um defensor assine por ele.",
+    "será assinado por duas testemunhas que ouviram a leitura."
+   ],
+   "correta": "E",
+   "base": "CPP, art. 304, § 3º",
+   "trecho": "será assinado por duas testemunhas, que tenham ouvido sua leitura na presença deste",
+   "explicacao": "A regra é a mesma para quem se recusa, não sabe ou não pode assinar. O auto segue com a assinatura de duas testemunhas que ouviram a leitura na presença do acusado. Assim a recusa não trava a prisão.",
+   "comentarios": [
+    "A recusa não anula o auto nem leva à soltura. O CPP prevê como suprir a assinatura.",
+    "O condutor assina o próprio termo. A falta da assinatura do preso é suprida por duas testemunhas.",
+    "São duas testemunhas, e a lei não dá ao preso a escolha. Elas precisam ter ouvido a leitura do auto na presença dele.",
+    "O CPP não suspende o auto nem pede assinatura do defensor no lugar do preso.",
+    "Duas testemunhas que tenham ouvido a leitura do auto, na presença do acusado, assinam no lugar dele."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "orgao",
+    "numero",
+    "orgao",
+    null
+   ],
+   "dica": "Pense em quem pode confirmar que o preso conhecia o conteúdo do auto.",
+   "macete": "Não assinou? Duas testemunhas que ouviram a leitura assinam.",
+   "conferido": true
+  },
+  {
+   "id": "q10",
+   "enunciado": "Pelo auto de prisão em flagrante, o juiz verificou que Olavo praticou o fato em legítima defesa, uma das situações do art. 23 do Código Penal. De acordo com o art. 310, § 1º, do CPP, o juiz:",
+   "alternativas": [
+    "poderá dar liberdade provisória, com termo de comparecimento.",
+    "deverá dar liberdade provisória, mediante pagamento de fiança.",
+    "deverá relaxar a prisão, por ser ilegal desde o começo.",
+    "deverá converter o flagrante em preventiva, até o julgamento.",
+    "poderá absolver o preso, já na audiência de custódia."
+   ],
+   "correta": "A",
+   "base": "CPP, art. 310, § 1º",
+   "trecho": "mediante termo de comparecimento obrigatório a todos os atos processuais, sob pena de revogação",
+   "explicacao": "As situações do art. 23 do Código Penal são estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. Se o auto já mostra uma delas, o juiz pode soltar com o termo de comparecimento.",
+   "comentarios": [
+    "A decisão é fundamentada e exige termo de comparecimento obrigatório a todos os atos do processo, sob pena de revogação.",
+    "O parágrafo usa poderá e não fala em fiança. A condição é o termo de comparecimento aos atos do processo.",
+    "Relaxamento é para prisão ilegal. O § 1º prevê outra saída para quem agiu amparado por excludente.",
+    "A preventiva é incabível quando as provas dos autos mostram que o fato foi praticado em legítima defesa.",
+    "A audiência de custódia decide sobre a prisão. A absolvição é julgamento do caso, em outro momento."
+   ],
+   "pegadinhas": [
+    null,
+    "verbo",
+    "conceito",
+    "conceito",
+    "conceito"
+   ],
+   "dica": "Olhe o verbo do parágrafo e a condição que ele impõe a quem é solto.",
+   "macete": "Excludente no auto: o juiz pode soltar, com termo de comparecer a tudo.",
+   "conferido": true
+  },
+  {
+   "id": "q11",
+   "enunciado": "Preso em flagrante por furto, Ícaro já havia sido solto em audiência de custódia por outra infração, da qual não foi absolvido. Pelo art. 310, § 5º, do CPP, essa circunstância:",
+   "alternativas": [
+    "obriga o juiz a manter a prisão até a sentença.",
+    "recomenda a conversão do flagrante em prisão preventiva.",
+    "não pode ser considerada, pois a infração é outra.",
+    "torna ilegal a prisão, por ser repetição de medida.",
+    "permite que o delegado decrete a prisão preventiva."
+   ],
+   "correta": "B",
+   "base": "CPP, art. 310, § 5º, III",
+   "trecho": "ter o agente já sido liberado em prévia audiência de custódia por outra infração penal, salvo se por ela tiver sido absolvido posteriormente",
+   "explicacao": "O § 5º, de 2025, lista circunstâncias que recomendam a conversão, como violência, fuga e soltura anterior em custódia. Recomendar não é obrigar: a decisão do juiz continua precisando de fundamento.",
+   "comentarios": [
+    "A lei diz que a circunstância recomenda a conversão. O juiz ainda examina o caso e fundamenta a decisão.",
+    "Já ter sido liberado em prévia audiência de custódia por outra infração, sem absolvição depois, está na lista do § 5º.",
+    "O dispositivo trata exatamente de outra infração penal. Só a absolvição posterior afasta essa circunstância.",
+    "Ter sido solto antes não torna ilegal a nova prisão em flagrante. A lei trata o fato como sinal de risco.",
+    "Quem converte o flagrante em preventiva é o juiz. O delegado pode representar pela medida, mas não a decreta."
+   ],
+   "pegadinhas": [
+    "verbo",
+    null,
+    "conceito",
+    "conceito",
+    "orgao"
+   ],
+   "dica": "Veja o efeito exato que o parágrafo dá a essas circunstâncias, pelo verbo usado.",
+   "macete": "Solto antes em custódia e preso de novo: a lei recomenda a preventiva.",
+   "conferido": true
+  },
+  {
+   "id": "q12",
+   "enunciado": "Na audiência de custódia, o juiz concluiu que a prisão em flagrante foi legal, mas que não estavam presentes os requisitos da preventiva. O preso não tem as condições em que a lei manda negar a soltura. Pelo art. 310 do CPP, o juiz deverá:",
+   "alternativas": [
+    "relaxar a prisão, pois não há razão para mantê-la.",
+    "conceder liberdade provisória, somente com fiança.",
+    "manter o flagrante até o fim do inquérito policial.",
+    "conceder liberdade provisória, com ou sem fiança.",
+    "converter a prisão em domiciliar, até o julgamento."
+   ],
+   "correta": "D",
+   "base": "CPP, art. 310, III",
+   "trecho": "III - conceder liberdade provisória, com ou sem fiança",
+   "explicacao": "O artigo oferece três caminhos: relaxar a prisão ilegal, converter em preventiva quando há requisitos ou conceder liberdade provisória. O caso elimina os dois primeiros. A banca corta a expressão com ou sem fiança.",
+   "comentarios": [
+    "O relaxamento é reservado à prisão ilegal. O juiz concluiu que esta foi legal.",
+    "O inciso fala em liberdade provisória com ou sem fiança. O pagamento não é obrigatório em todo caso.",
+    "O art. 310 não prevê manter só o flagrante. O juiz relaxa, converte em preventiva ou concede liberdade provisória.",
+    "Prisão legal, sem os requisitos da preventiva, leva à terceira saída do artigo: a liberdade provisória.",
+    "A prisão domiciliar substitui a preventiva em casos listados na lei. Sem requisitos da preventiva, não há o que substituir."
+   ],
+   "pegadinhas": [
+    "conceito",
+    "palavra",
+    "conceito",
+    null,
+    "conceito"
+   ],
+   "dica": "Repasse as saídas que o art. 310 dá ao juiz e a condição de cada uma.",
+   "macete": "Ilegal: relaxa. Precisa ficar: preventiva. Legal e sem necessidade: liberdade provisória.",
+   "conferido": true
+  }
+ ]
+}
