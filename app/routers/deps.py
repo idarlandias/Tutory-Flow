@@ -125,6 +125,17 @@ def _texto_de_prova(texto: str | None) -> Markup:
 
 templates.env.globals["estatico"] = _estatico
 templates.env.globals["cenas"] = _cena
+
+
+def _tema_de(*textos: str):
+    """Tema visual (cenario, icone, cor) de uma tela que nao tem assunto do
+    acervo, como a Lei seca: sai das palavras do titulo."""
+    from app.services import temas
+
+    return temas.achar("", "", *[t or "" for t in textos])
+
+
+templates.env.globals["tema_de"] = _tema_de
 templates.env.filters["textoprova"] = _texto_de_prova
 templates.env.globals["lei_seca_da"] = _lei_seca_da
 templates.env.globals["vigencia"] = vigencia
