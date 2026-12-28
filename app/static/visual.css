@@ -331,7 +331,7 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 .folha.errada .farol { color: var(--errado-campo); }
 .folha .farol .ico { width: 32px; height: 32px; stroke-width: 3.6; }
 .folha .fala { flex: 1; font-weight: 600; line-height: 1.2; }
-.folha .fala b { display: block; font-size: 22px; font-weight: 900; line-height: 1.1; }
+.folha .fala b { display: block; font-size: 22px; font-weight: 900; line-height: 1.1; white-space: nowrap; }
 .folha .b1 { width: auto; flex: none; padding: 8px 20px; }
 .folha.certa .b1, .folha.errada .b1 { background: #fff; color: #12303a; }
 .folha .quadra { width: 58px; height: 58px; border: 2px solid var(--linha); border-radius: 16px; display: flex; align-items: center; justify-content: center; flex: none; }
@@ -370,7 +370,7 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 .cheia .sema { height: 200px; width: auto; margin: 4px auto 18px; }
 .fatos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 20px 0; }
 .fatos div { padding: 14px 4px 10px; border-radius: 16px; background: var(--caixa2); font-size: 14px; font-weight: 600; line-height: 1.2; text-align: center; }
-.fatos b { display: block; margin-bottom: 4px; font-size: 26px; font-weight: 900; line-height: 1; }
+.fatos b { display: block; margin-bottom: 4px; font-size: clamp(19px, 5.6vw, 26px); font-weight: 900; line-height: 1; white-space: nowrap; }
 .acoes { display: grid; gap: 12px; margin-top: 24px; }
 .regra li { padding: 12px 0; border-top: 1px solid var(--linha); line-height: 1.3; }
 .regra li b { display: block; font-weight: 800; }
@@ -435,6 +435,14 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
   .heroi h1.longo { font-size: 32px; max-width: 20em; }
   .enunciado { font-size: 23px; }
   .dupla.quatro { grid-template-columns: repeat(4, 1fr); }
+}
+/* celular comum: "Ver o resultado" e mais largo que "Proxima" e espremia o veredito */
+@media (max-width: 430px) {
+  .folha .centro { gap: 10px; }
+  .folha .farol { width: 44px; height: 44px; }
+  .folha .farol .ico { width: 28px; height: 28px; }
+  .folha .fala b { font-size: 20px; }
+  .folha .b1 { padding: 8px 14px; }
 }
 @media (max-width: 374px) {
   .heroi h1 { font-size: 32px; }
