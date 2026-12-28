@@ -6,11 +6,8 @@ e feita dentro dele.
 """
 from __future__ import annotations
 
-import re
-
 from fastapi import APIRouter, Depends, Form, HTTPException, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
-from markupsafe import Markup, escape
 from sqlalchemy.orm import Session
 
 from app.database import get_db
@@ -18,6 +15,7 @@ from app.models import SimuladoFeito
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
 from app.services import simulado as provas
+from app.services import temas
 
 router = APIRouter(prefix="/simulado", tags=["simulado"])
 
@@ -25,17 +23,6 @@ router = APIRouter(prefix="/simulado", tags=["simulado"])
 # dentro desta folga o aviso vale como fim do tempo
 FOLGA_DO_RELOGIO = 5  # segundos
 VER = ("todas", "erradas", "branco")
-_DESTAQUE = re.compile(r"\*\*(.+?)\*\*", re.S)
-
-
-def _texto_de_prova(texto: str | None) -> Markup:
-    """Texto de prova para a tela: escapa tudo e so entao transforma o
-    `**destaque**` do arquivo em negrito sublinhado. A quebra de linha fica por
-    conta do CSS (whitespace-pre-line)."""
-    seguro = str(escape(texto or ""))
-    return Markup(
-        _DESTAQUE.sub(r'<strong class="font-bold underline underline-offset-2">\1</strong>', seguro)
-    )
 
 
 def _pontos(valor: float | None) -> str:
@@ -49,7 +36,6 @@ def _relogio(segundos: int | None) -> str:
     return f"{segundos // 3600}:{segundos % 3600 // 60:02d}:{segundos % 60:02d}"
 
 
-templates.env.filters["textoprova"] = _texto_de_prova
 templates.env.filters["pontos"] = _pontos
 templates.env.filters["relogio"] = _relogio
 
@@ -92,6 +78,7 @@ def lista(request: Request, db: Session = Depends(get_db)):
         itens.append(
             {
                 "simulado": simulado,
+                "tema": temas.do_simulado(simulado).chave,
                 "aberto": aberto,
                 "restante": provas.segundos_restantes(aberto) if aberto else 0,
                 "respondidas": len(provas.marcadas(aberto)) if aberto else 0,
@@ -100,8 +87,36 @@ def lista(request: Request, db: Session = Depends(get_db)):
                 "tentativas": len(feitos),
             }
         )
+    # a prova aberta vai na frente: o relogio dela esta correndo
+    itens.sort(key=lambda i: i["aberto"] is None)
     return templates.TemplateResponse(
         request, "simulado_lista.html", {"plano": plano, "itens": itens}
+    )
+
+
+@router.get("/{chave}", response_class=HTMLResponse)
+def largada(chave: str, request: Request, db: Session = Depends(get_db)):
+    """A tela antes do relogio: o que vem pela frente e um botao so."""
+    simulado = _simulado(chave)
+    plano = plano_ativo(db)
+    aberto = provas.em_aberto(db, simulado)
+    if aberto and provas.conferir_relogio(db, aberto, plano):
+        db.commit()
+        aberto = None
+    feitos = provas.entregues(db, simulado)
+    return templates.TemplateResponse(
+        request,
+        "simulado_largada.html",
+        {
+            "plano": plano,
+            "simulado": simulado,
+            "tema": temas.do_simulado(simulado),
+            "aberto": aberto,
+            "restante": provas.segundos_restantes(aberto) if aberto else 0,
+            "respondidas": len(provas.marcadas(aberto)) if aberto else 0,
+            "feitos": feitos[:5],
+            "tentativas": len(feitos),
+        },
     )
 
 
@@ -126,6 +141,7 @@ def ver_prova(
     request: Request,
     q: int = 0,
     ver: str = "todas",
+    confirma: int = 0,
     db: Session = Depends(get_db),
 ):
     feito = _feito(db, feito_id)
@@ -152,6 +168,7 @@ def ver_prova(
                         {
                             "letra": letra,
                             "texto": texto,
+                            "comentario": questao.comentario_de(letra),
                             "certa": letra == questao.gabarito,
                             "marcada": letra == r.marcada,
                         }
@@ -169,6 +186,7 @@ def ver_prova(
                 "plano": plano,
                 "feito": feito,
                 "simulado": simulado,
+                "tema": temas.do_simulado(simulado),
                 "nota": provas.corrigir(simulado, provas.marcadas(feito)),
                 "linhas": mostradas,
                 "ver": ver,
@@ -189,6 +207,8 @@ def ver_prova(
         "plano": plano,
         "feito": feito,
         "simulado": simulado,
+        "tema": temas.do_simulado(simulado),
+        "respostas": respostas,
         "total": total,
         "em_branco": em_branco,
         "para_revisar": para_revisar,
@@ -197,6 +217,11 @@ def ver_prova(
     if feito.pausado:
         # em pausa a questao nem vai para o navegador
         return templates.TemplateResponse(request, "simulado_prova.html", contexto)
+
+    if confirma:  # ultima conferida antes de entregar: o mapa inteiro
+        return templates.TemplateResponse(
+            request, "simulado_prova.html", {**contexto, "conferindo": True, "voltar_para": q}
+        )
 
     # sem ?q, abre na primeira em branco; com tudo respondido, fica na ultima
     numero = q if 1 <= q <= total else (em_branco[0] if em_branco else total)
@@ -215,7 +240,6 @@ def ver_prova(
                 {"letra": letra, "texto": texto, "marcada": letra == atual.marcada}
                 for letra, texto in zip(questao.letras, questao.alternativas)
             ],
-            "respostas": respostas,
         },
     )
 
@@ -225,8 +249,11 @@ def responder(
     feito_id: int,
     numero: int = Form(...),
     letra: str = Form(""),
+    fica: int = Form(0),
     db: Session = Depends(get_db),
 ):
+    """`fica=1` volta para a mesma questao: da para ver o que marcou e trocar
+    antes de seguir. Sem ele, vai para a seguinte."""
     feito = _feito(db, feito_id)
     if provas.conferir_relogio(db, feito, plano_ativo(db)):
         db.commit()
@@ -239,7 +266,7 @@ def responder(
         raise HTTPException(422, str(erro)) from erro
     db.commit()
     # prova tem ordem: segue para a questao seguinte; na ultima, fica nela
-    return _destino(feito, q=min(numero + 1, len(feito.respostas)))
+    return _destino(feito, q=numero if fica else min(numero + 1, len(feito.respostas)))
 
 
 @router.post("/prova/{feito_id}/revisar")

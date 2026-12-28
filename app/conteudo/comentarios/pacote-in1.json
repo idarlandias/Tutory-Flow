@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "eccda69b",
+  "comentarios": [
+   "O que está em uso e ainda não foi salvo fica na RAM, que é volátil. Sem energia, ela perde tudo.",
+   "A ROM não se apaga ao ligar nem ao desligar. Ela guarda as instruções de inicialização, não o seu texto.",
+   "O SSD mantém os dados mesmo sem energia. Se o texto estivesse salvo nele, não teria sumido.",
+   "A placa-mãe interliga os componentes. Ela não é o lugar onde se guardam os documentos.",
+   "A unidade de controle é parte do processador e coordena as operações. Ela não arquiva documentos."
+  ]
+ },
+ "q02": {
+  "confere": "cf12010f",
+  "comentarios": [
+   "128 vídeos de 8 MB ocupam só 1.024 MB, que é 1 GB. O espaço é de 4 GB.",
+   "4 GB são 4 x 1.024 = 4.096 MB. Dividindo por 8 MB de cada vídeo, dá 512.",
+   "500 sai de 4.000 dividido por 8. O enunciado manda usar 1.024 MB por GB, e a conta dá 512.",
+   "256 vídeos de 8 MB ocupam 2.048 MB, que são 2 GB. É só metade do espaço livre.",
+   "4.096 é o espaço em MB, não o número de vídeos. Ainda falta dividir por 8."
+  ]
+ },
+ "q03": {
+  "confere": "7d3cc451",
+  "comentarios": [
+   "Período de teste seguido de compra descreve o shareware. Software livre não tem prazo para vencer.",
+   "Sem o código-fonte, não dá para estudar nem modificar. Só ser gratuito descreve o freeware.",
+   "São as liberdades do usuário que definem o software livre, e não o preço.",
+   "Isso trata só de preço e de propaganda. Software livre se define pelos direitos sobre o programa.",
+   "Depender da licença e da cobrança da empresa descreve o programa proprietário."
+  ]
+ },
+ "q04": {
+  "confere": "3726a019",
+  "comentarios": [
+   "O teclado só leva dados ao computador. É dispositivo de entrada.",
+   "O mouse só envia movimentos e cliques ao computador. É dispositivo de entrada.",
+   "O scanner só leva a imagem do papel ao computador. É dispositivo de entrada.",
+   "Ela digitaliza, que é entrada, e imprime, que é saída. O dado anda para os dois lados.",
+   "Só imprimir é mostrar o resultado ao usuário. É dispositivo de saída."
+  ]
+ },
+ "q05": {
+  "confere": "9282e483",
+  "comentarios": [
+   "A extensão .docx é de documento de texto do Word, não de planilha.",
+   "A extensão .pptx é de apresentação do PowerPoint, não de planilha.",
+   "A extensão .txt é de texto simples, sem formatação e sem os recursos de planilha.",
+   "A extensão .odp é de apresentação do LibreOffice. A planilha desse pacote seria .ods.",
+   "A extensão .xlsx é a da pasta de trabalho do Excel. As letras xls ajudam a lembrar."
+  ]
+ },
+ "q06": {
+  "confere": "4c2dcec3",
+  "comentarios": [
+   "Ele controla o hardware e permite que os outros programas funcionem. Windows e Linux são exemplos.",
+   "Editor de texto é aplicativo para escrever documentos. Ele precisa do sistema operacional para rodar.",
+   "Navegador é aplicativo para abrir páginas da web. Ele não gerencia o hardware.",
+   "Compactador é utilitário que agrupa e comprime arquivos. Ele roda sobre o sistema operacional.",
+   "Programa de planilhas é aplicativo para tabelas e cálculos. Ele não é base para os demais."
+  ]
+ },
+ "q07": {
+  "confere": "70a29a0a",
+  "comentarios": [
+   "Renomear não converte. Para gerar um PDF, é preciso exportar ou salvar nesse formato.",
+   "A extensão é só um rótulo que indica qual programa usar. O conteúdo do arquivo não foi tocado.",
+   "Programa executável no Windows tem, por exemplo, a extensão .exe. E mudar o nome não cria um programa.",
+   "Compactar exige um programa que comprima os dados. Trocar o nome não muda o tamanho do conteúdo.",
+   "O Windows não apagou nem criou nada. O mesmo arquivo continua ali, com outro nome."
+  ]
+ },
+ "q08": {
+  "confere": "0d780bb1",
+  "comentarios": [
+   "Em 5 segundos passam 5 x 40 = 200 megabits. O arquivo tem 80 x 8 = 640 megabits.",
+   "2 vem de 80 dividido por 40, sem trocar byte por bit. Primeiro, 80 x 8 = 640 megabits.",
+   "O arquivo tem 80 x 8 = 640 megabits. A 40 megabits por segundo, 640 ÷ 40 = 16 segundos.",
+   "Em 10 segundos passam 400 megabits. O arquivo tem 640, então são necessários 16 segundos.",
+   "32 é o dobro do tempo certo. A conta é 640 megabits ÷ 40 por segundo = 16 segundos."
+  ]
+ },
+ "q09": {
+  "confere": "02ec6140",
+  "comentarios": [
+   "A ROM guarda as instruções de inicialização. Ela não faz cálculos.",
+   "O disco rígido armazena arquivos. Ele não tem unidade lógica e aritmética.",
+   "A RAM guarda por pouco tempo o que está em uso. Quem calcula é o processador.",
+   "A ULA faz os cálculos, e a unidade de controle coordena as operações. As duas ficam dentro da CPU.",
+   "A placa de rede liga o computador à rede. Ela não controla as operações do computador."
+  ]
+ },
+ "q10": {
+  "confere": "6e521653",
+  "comentarios": [
+   "Os valores estão trocados: kilo é decimal e vale 1.000, e kibi é binário e vale 1.024.",
+   "8 é a quantidade de bits em 1 byte. O kilobyte do Sistema Internacional tem 1.000 bytes.",
+   "1.024 bytes é o valor do kibibyte, não do kilobyte. E 8.192 é 1.024 x 8, a conta em bits.",
+   "Os números estão certos, mas a unidade não. O B maiúsculo indica byte, e não bit.",
+   "Kilo é prefixo decimal, 1.000. Kibi é prefixo binário, 1.024."
+  ]
+ }
+}

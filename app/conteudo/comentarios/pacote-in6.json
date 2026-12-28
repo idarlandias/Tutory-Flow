@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "57dcfd70",
+  "comentarios": [
+   "Os servidores autorizados precisavam do sistema e não conseguiram usá-lo. É a falta de acesso que define o caso.",
+   "Ela é atingida quando alguém sem autorização vê os dados. O enunciado diz que isso não ocorreu.",
+   "Ela é atingida quando os dados são alterados ou destruídos. O enunciado diz que nada mudou.",
+   "Ela trata de confirmar a origem ou a identidade. Ninguém se passou por outra pessoa no caso.",
+   "Ela trata de dados de pessoas expostos ou mal usados. Aqui, nenhum estranho viu os dados."
+  ]
+ },
+ "q02": {
+  "confere": "a1e64af5",
+  "comentarios": [
+   "CPF é dado pessoal, porque identifica a pessoa, mas não está na lista de sensíveis do art. 5º, II.",
+   "A filiação a sindicato está escrita na lista do art. 5º, II. O que vale é a lista, não a impressão.",
+   "O salário parece íntimo, mas não está na lista do art. 5º, II. É dado pessoal comum.",
+   "O telefone é dado pessoal, mas não está na lista de sensíveis do art. 5º, II.",
+   "O endereço é dado pessoal, mas não está na lista de sensíveis do art. 5º, II."
+  ]
+ },
+ "q03": {
+  "confere": "15695653",
+  "comentarios": [
+   "Vishing é o golpe por voz, em ligação telefônica. Aqui, chegou uma mensagem de texto.",
+   "Spear phishing é feito sob medida para um alvo escolhido. O caso só descreve o canal, o SMS.",
+   "O nome junta SMS e phishing. O golpe chegou por mensagem de texto, e isso decide.",
+   "Spyware é programa que espiona o aparelho. O caso é uma mensagem enganosa.",
+   "Ransomware bloqueia os arquivos e cobra resgate. Aqui, nada foi bloqueado."
+  ]
+ },
+ "q04": {
+  "confere": "dc403895",
+  "comentarios": [
+   "O spyware monitora a pessoa e envia os dados a terceiros. Espalhar-se sozinho não é a marca dele.",
+   "O vírus também se copia, mas precisa de um programa ou arquivo hospedeiro que seja executado.",
+   "O cavalo de Troia finge ser útil e faz outra coisa escondido. Ele não se espalha sozinho pela rede.",
+   "Ele anda sozinho pela rede, explorando falhas, e não precisa de arquivo hospedeiro.",
+   "O keylogger grava o que é digitado no teclado. A marca dele não é a propagação pela rede."
+  ]
+ },
+ "q05": {
+  "confere": "668f5384",
+  "comentarios": [
+   "O spyware age em silêncio, coletando informações. Ele não cobra para liberar arquivos.",
+   "A marca do worm é se espalhar sozinho pela rede, não cobrar pagamento.",
+   "O bot permite controlar o aparelho a distância. A marca do caso é o pedido de resgate.",
+   "Phishing é a mensagem falsa que engana a vítima. Pode até ser a porta de entrada, mas não cifra arquivos.",
+   "Arquivos cifrados e cobrança para liberar são a marca dele. Ransom quer dizer resgate em inglês."
+  ]
+ },
+ "q06": {
+  "confere": "fa773964",
+  "comentarios": [
+   "O sistema já sabia quem ele era, mas o perfil não tinha permissão para excluir. Autorizar é definir o que se pode fazer.",
+   "Ela confirma quem é a pessoa, e deu certo: usuário e senha foram aceitos.",
+   "Ela embaralha os dados para que estranhos não leiam. Não decide o que cada perfil pode fazer.",
+   "Ela serve para recuperar dados perdidos. Não impede uma exclusão pelo usuário.",
+   "Ela registra o que foi feito para conferir depois. Não bloqueia a ação."
+  ]
+ },
+ "q07": {
+  "confere": "b92cf297",
+  "comentarios": [
+   "É a mesma prova repetida. Quem roubar a senha entra do mesmo jeito.",
+   "A senha é algo que a pessoa sabe, e o código vem do aparelho que ela tem. São provas de tipos diferentes.",
+   "É um bom cuidado, mas a entrada continua dependendo só da senha.",
+   "O nome de usuário só diz quem é a pessoa. A prova continua sendo uma só, a senha.",
+   "Senha forte é mais difícil de descobrir, mas ainda é um fator só."
+  ]
+ },
+ "q08": {
+  "confere": "3468b5ab",
+  "comentarios": [
+   "Disco sempre ligado pode ser cifrado junto com o computador. Ele deve ficar conectado só durante a cópia.",
+   "A cópia no mesmo computador se perde junto no ataque. Ela precisa ficar em outro lugar.",
+   "Desligado do computador, o disco fica fora do alcance do ataque e serve para restaurar os dados.",
+   "Atalho só aponta para o arquivo. Se o original for cifrado, não sobra cópia nenhuma.",
+   "O nome não protege o conteúdo. O ransomware cifra o arquivo com qualquer nome."
+  ]
+ },
+ "q09": {
+  "confere": "fdbf3e83",
+  "comentarios": [
+   "O encarregado é o canal entre os titulares, a organização e a ANPD. A empresa apenas processa a folha.",
+   "Controlador é quem decide sobre o tratamento. Aqui, quem decide é o Município.",
+   "Titular é a pessoa a quem os dados se referem, como o servidor que está na folha.",
+   "Ela trata os dados em nome do Município, que toma as decisões. É o papel de operador na lei.",
+   "A autoridade nacional, ANPD, é o órgão que fiscaliza a lei. A empresa foi só contratada."
+  ]
+ },
+ "q10": {
+  "confere": "26904033",
+  "comentarios": [
+   "Doar entrega os dados dos cidadãos a outras pessoas. O conteúdo continua legível.",
+   "Riscar a etiqueta não apaga os dados. Quem achar o CD no lixo ainda consegue ler.",
+   "Guardar sem identificação não é descartar. Os dados continuam no CD.",
+   "Mudar nomes em outro computador não altera o que está gravado no CD.",
+   "Se não dá para apagar os dados, só quebrar ou triturar a mídia impede a leitura."
+  ]
+ }
+}

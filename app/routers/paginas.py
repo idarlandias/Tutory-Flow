@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 
 from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
-from app.services import concursos, estudo, stats
+from app.services import concursos, estudo, quiz, stats
 from app.services import hoje as painel_hoje
 from app.services.planner import cota_semanal, eh_minimo
 from app.routers.deps import (
@@ -97,6 +97,7 @@ def hoje(
             else None,
             "semana": painel_hoje.semana(db, plano, semana_de(alvo), date.today()),
             "disciplinas": _andamento(db, plano),
+            "quiz": quiz.do_inicio(db, plano, metas),
             **_agora(db, plano, alvo, metas, atrasadas),
         },
     )

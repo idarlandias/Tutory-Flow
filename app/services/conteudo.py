@@ -6,6 +6,16 @@ tentativas de mini-simulado), apontando para o conteudo por chave de texto.
 Assim, corrigir uma questao e editar o arquivo e publicar; nao ha o que
 sincronizar.
 
+Ha uma segunda porta: o quiz feito a partir de um PDF chega como pacote no
+banco (`app/services/pacotes.py`), no MESMO formato e pela mesma validacao
+(`montar`), para nao depender de publicar o app de novo.
+
+Cada alternativa pode ter o seu comentario. O do conteudo importado de
+Itaitinga e o dos pacotes vem na propria questao (`comentarios`); o dos demais
+fica em `comentarios/<chave>.json`, com uma impressao digital das alternativas:
+se elas mudarem de ordem ou de texto, o app se recusa a subir em vez de mostrar
+o comentario na alternativa errada.
+
 O elo com o plano e o NOME do assunto, igual ao do seed. E o mesmo elo que
 leva o progresso de um plano para outro: o conteudo vale para qualquer edital
 que tenha um assunto com aquele nome.
@@ -25,6 +35,8 @@ Regras que `ler_arquivo` cobra, porque gabarito errado ensina errado:
 """
 from __future__ import annotations
 
+import hashlib
+import json
 import re
 from dataclasses import dataclass, field
 from datetime import date
@@ -42,6 +54,7 @@ LETRAS = "ABCDE"
 QUANTAS_ALTERNATIVAS = (4, 5)
 ORIGEM_PACOTE = "pacote"
 QUESTOES_DO_MINI = 10
+_DESTAQUE = re.compile(r"\*\*(.+?)\*\*", re.S)
 CHAVE_VALIDA = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 
 
@@ -79,6 +92,10 @@ class Questao:
     explicacao: str
     trecho: str = ""  # citacao literal da fonte, quando a base e lei
     texto: str = ""  # texto de apoio (interpretacao), ja resolvido
+    # um por alternativa, na ordem do arquivo; vazio = ainda nao escrito
+    comentarios: tuple[str, ...] = ()
+    conferido: bool = True
+    motivo: str = ""  # por que falta conferir
 
     @property
     def letras(self) -> str:
@@ -88,6 +105,10 @@ class Questao:
     @property
     def certa(self) -> str:
         return self.alternativas[LETRAS.index(self.correta)]
+
+    def comentario(self, letra: str) -> str:
+        """O comentario da alternativa `letra` (letra do arquivo), ou vazio."""
+        return self.comentarios[LETRAS.index(letra)] if self.comentarios else ""
 
 
 @dataclass(frozen=True)
@@ -105,6 +126,8 @@ class Conteudo:
     nome: str = ""  # titulo na tela; vazio = o proprio nome do assunto
     tambem: tuple[str, ...] = ()  # outros assuntos do seed que este conteudo cobre
     origem: str = ""  # "pacote" = importado, sem citacao literal conferida
+    tema: str = ""  # cenario do quiz (app/services/temas.py); vazio = pelo assunto
+    do_banco: bool = False  # chegou como pacote no banco, sem publicar o app
     _questao: dict[str, Questao] = field(default_factory=dict, compare=False, repr=False)
     _cartao: dict[str, Cartao] = field(default_factory=dict, compare=False, repr=False)
 
@@ -136,9 +159,58 @@ def _texto(valor, onde: str) -> str:
     return " ".join(valor.split())
 
 
+def _linhas(valor, onde: str) -> str:
+    """Enunciado e alternativa: guarda a quebra de linha (itens I, II e III)."""
+    _texto(valor, onde)
+    linhas = [" ".join(linha.split()) for linha in valor.strip().splitlines()]
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas))
+
+
+def sem_marcas(texto: str) -> str:
+    """Numa linha so e sem o `**` do destaque (caderno de erros, cartao)."""
+    return " ".join(_DESTAQUE.sub(r"\1", texto).split())
+
+
+def impressao(alternativas) -> str:
+    """Impressao digital das alternativas, na ordem. Prende o comentario a elas."""
+    return hashlib.sha256("\n".join(alternativas).encode("utf-8")).hexdigest()[:8]
+
+
+def ler_comentarios(caminho: Path) -> dict[str, dict]:
+    """`comentarios/<chave>.json` ao lado do arquivo de conteudo, se existir."""
+    arquivo = caminho.parent / "comentarios" / f"{caminho.stem}.json"
+    return json.loads(arquivo.read_text(encoding="utf-8")) if arquivo.exists() else {}
+
+
+def comentarios_da_questao(
+    proprios, extras: dict | None, alternativas: tuple[str, ...], onde: str
+) -> tuple[str, ...]:
+    """Um comentario por alternativa, ou nenhum. Vem da propria questao
+    (`comentarios`, lista na ordem das alternativas) ou do arquivo a parte."""
+    if proprios is None and extras is None:
+        return ()
+    if proprios is None:
+        if extras.get("confere") != impressao(alternativas):
+            raise ConteudoInvalido(
+                f"{onde}: as alternativas mudaram depois que os comentarios foram escritos"
+            )
+        proprios = extras.get("comentarios")
+    if not isinstance(proprios, list) or len(proprios) != len(alternativas):
+        raise ConteudoInvalido(f"{onde}: precisa de um comentario por alternativa")
+    return tuple(_texto(c, f"{onde}.comentarios[{i}]") for i, c in enumerate(proprios))
+
+
 def ler_arquivo(caminho: Path) -> Conteudo:
     dados = yaml.safe_load(caminho.read_text(encoding="utf-8")) or {}
-    nome = caminho.name
+    return montar(dados, caminho.name, ler_comentarios(caminho))
+
+
+def montar(dados: dict, nome: str, extras: dict | None = None, do_banco: bool = False) -> Conteudo:
+    """Valida os dados de um assunto e monta o `Conteudo`. `nome` so aparece
+    nas mensagens de erro; `extras` sao os comentarios guardados a parte."""
+    if not isinstance(dados, dict):
+        raise ConteudoInvalido(f"{nome}: esperava um objeto com os campos do assunto")
+    extras = extras or {}
     chave = str(dados.get("chave", ""))
     if not CHAVE_VALIDA.match(chave):
         raise ConteudoInvalido(f"{nome}: chave invalida ({chave!r}); use letras minusculas e hifen")
@@ -188,7 +260,7 @@ def ler_arquivo(caminho: Path) -> Conteudo:
     questoes = []
     for i, q in enumerate(dados.get("questoes") or []):
         onde = f"{nome}: questoes[{i}]"
-        alternativas = tuple(_texto(a, f"{onde}.alternativas") for a in (q.get("alternativas") or []))
+        alternativas = tuple(_linhas(a, f"{onde}.alternativas") for a in (q.get("alternativas") or []))
         if len(alternativas) not in QUANTAS_ALTERNATIVAS:
             raise ConteudoInvalido(
                 f"{onde}: precisa de 4 ou 5 alternativas, tem {len(alternativas)}"
@@ -204,18 +276,29 @@ def ler_arquivo(caminho: Path) -> Conteudo:
             if q["texto"] not in textos:
                 raise ConteudoInvalido(f"{onde}: texto de apoio {q['texto']!r} nao existe em `textos`")
             apoio = textos[q["texto"]]
+        conferido_q = q.get("conferido", True)
+        if not isinstance(conferido_q, bool):
+            raise ConteudoInvalido(f"{onde}: conferido deve ser true ou false")
         questoes.append(
             Questao(
                 chave=novo_id(q.get("id"), onde),
-                enunciado=_texto(q.get("enunciado"), f"{onde}.enunciado"),
+                enunciado=_linhas(q.get("enunciado"), f"{onde}.enunciado"),
                 alternativas=alternativas,
                 correta=correta,
                 base=_texto(q.get("base"), f"{onde}.base"),
                 explicacao=_texto(q.get("explicacao"), f"{onde}.explicacao"),
                 trecho=" ".join(str(q.get("trecho", "")).split()),
                 texto=apoio,
+                comentarios=comentarios_da_questao(
+                    q.get("comentarios"), extras.get(str(q.get("id"))), alternativas, onde
+                ),
+                conferido=conferido_q,
+                motivo=" ".join(str(q.get("motivo") or "").split()),
             )
         )
+    sobrando = set(extras) - {str(q.get("id")) for q in dados.get("questoes") or []}
+    if sobrando:
+        raise ConteudoInvalido(f"{nome}: comentarios de questao que nao existe: {sorted(sobrando)}")
 
     conferido = str(fonte.get("conferido_em", "")).strip()
     try:
@@ -239,6 +322,12 @@ def ler_arquivo(caminho: Path) -> Conteudo:
     if origem == ORIGEM_PACOTE and not aviso:
         raise ConteudoInvalido(f"{nome}: conteudo de pacote precisa de `aviso`")
 
+    from app.services import temas  # aqui: temas usa so o nome do assunto
+
+    tema = str(dados.get("tema") or "").strip()
+    if tema and tema not in temas.TEMAS:
+        raise ConteudoInvalido(f"{nome}: tema desconhecido ({tema!r}); use um de {sorted(temas.TEMAS)}")
+
     return Conteudo(
         chave=chave,
         assunto=assunto,
@@ -253,6 +342,8 @@ def ler_arquivo(caminho: Path) -> Conteudo:
         cartoes=tuple(cartoes),
         questoes=tuple(questoes),
         aviso=aviso,
+        tema=tema,
+        do_banco=do_banco,
         _questao={q.chave: q for q in questoes},
         _cartao={c.chave: c for c in cartoes},
     )
@@ -281,26 +372,40 @@ def _tudo() -> dict[str, Conteudo]:
     return achados
 
 
+# Conteudo que chegou pelo banco. Trocado inteiro a cada leitura
+# (`app/services/pacotes.py`); o dos arquivos nunca muda com o app no ar.
+_banco: dict[str, Conteudo] = {}
+
+
+def usar_do_banco(conteudos: dict[str, Conteudo]) -> None:
+    global _banco
+    _banco = dict(conteudos)
+
+
+def do_repositorio(chave: str) -> bool:
+    return chave in _tudo()
+
+
 def recarregar() -> None:
     _tudo.cache_clear()
 
 
 def todos() -> list[Conteudo]:
-    return list(_tudo().values())
+    return [*_tudo().values(), *_banco.values()]
 
 
 def por_chave(chave: str) -> Conteudo | None:
-    return _tudo().get(chave)
+    return _tudo().get(chave) or _banco.get(chave)
 
 
 def do_assunto(nome: str | None) -> list[Conteudo]:
     """Todo conteudo que cobre o assunto. Vem primeiro o escrito aqui (com
-    citacao conferida), depois o de pacote; em cada grupo, primeiro aquele em
-    que o assunto e o principal."""
+    citacao conferida), depois o de pacote e por fim o que chegou pelo banco;
+    em cada grupo, primeiro aquele em que o assunto e o principal."""
     if not nome:
         return []
-    achados = [c for c in _tudo().values() if nome in c.assuntos]
-    return sorted(achados, key=lambda c: (c.pacote, c.assunto != nome, c.chave))
+    achados = [c for c in todos() if nome in c.assuntos]
+    return sorted(achados, key=lambda c: (c.do_banco, c.pacote, c.assunto != nome, c.chave))
 
 
 def por_assunto(nome: str | None) -> Conteudo | None:

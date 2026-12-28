@@ -1,0 +1,92 @@
+{
+ "q01": {
+  "confere": "3b9b9c3f",
+  "comentarios": [
+   "Localizar por condição e juntar dados de duas tabelas é o trabalho da consulta.",
+   "A tabela guarda os dados. Para buscar só os que atendem à condição, usa-se a consulta.",
+   "O formulário serve para digitar e ver dados em uma tela. O servidor quer localizar por condição.",
+   "O relatório organiza os dados para imprimir. Antes dele, quem faz a busca é a consulta."
+  ]
+ },
+ "q02": {
+  "confere": "bfe33fff",
+  "comentarios": [
+   "A frase é verdadeira: identificar cada registro, sem confusão, é a função da chave primária.",
+   "A frase é falsa e por isso é a resposta: a chave primária sempre precisa ter um valor.",
+   "A frase é verdadeira: se o valor se repetisse, dois registros teriam a mesma identificação.",
+   "A frase é verdadeira: usada em outra tabela, ela vira chave estrangeira e liga as duas."
+  ]
+ },
+ "q03": {
+  "confere": "763c9852",
+  "comentarios": [
+   "Relatório só apresenta os dados para leitura ou impressão. Ele não cria ligação entre tabelas.",
+   "Repetir os dados do curso a cada aluno gera redundância, que gasta espaço e facilita erro.",
+   "Ela recebe as chaves das duas tabelas e transforma o muitos para muitos em duas relações de um para muitos.",
+   "Formulário é tela para digitar e ver dados. Relação se faz entre tabelas."
+  ]
+ },
+ "q04": {
+  "confere": "f1ba726c",
+  "comentarios": [
+   "No SaaS, o programa vem pronto e o provedor cuida de tudo. Aqui a prefeitura instala até o sistema operacional.",
+   "Na PaaS, o provedor cuida do sistema operacional. No caso, quem o instala e atualiza é a prefeitura.",
+   "Nuvem comunitária diz quem usa a nuvem, um grupo com interesse comum. A pergunta é sobre modelo de serviço.",
+   "A prefeitura recebeu só máquina, armazenamento e rede, e cuida ela mesma do sistema. É infraestrutura como serviço."
+  ]
+ },
+ "q05": {
+  "confere": "47a7ef59",
+  "comentarios": [
+   "Uma só organização é privada, combinação é híbrida, aberta a todos é pública e interesse comum é comunitária.",
+   "Pública e privada foram trocadas: uso exclusivo de uma organização é privada, e aberto a todos é pública.",
+   "Privada e comunitária foram trocadas: uma só organização é privada, e grupo com interesse comum é comunitária.",
+   "Híbrida e comunitária foram trocadas: combinar nuvens é híbrida, e grupo com interesse comum é comunitária."
+  ]
+ },
+ "q06": {
+  "confere": "2cfbb62a",
+  "comentarios": [
+   "O histórico mostra e restaura o que já foi alterado. O servidor quer propor antes de mudar.",
+   "A mudança aparece marcada, e o texto original só muda se a sugestão for aceita.",
+   "A edição off-line serve para trabalhar sem internet. Ela não cria aprovação das mudanças.",
+   "Converter só cria uma cópia em outro formato. Para propor mudanças, basta o modo de sugestões."
+  ]
+ },
+ "q07": {
+  "confere": "f33eecb5",
+  "comentarios": [
+   "A frase é verdadeira: o arquivo é salvo sozinho no Drive enquanto se trabalha.",
+   "A frase é verdadeira: os dois servem para criar e exibir slides.",
+   "A frase é falsa: o Formulários pode, sim, mandar as respostas para uma planilha, nova ou já existente.",
+   "A frase é verdadeira: o arquivo do Excel pode ser editado no formato original. Converter é opcional."
+  ]
+ },
+ "q08": {
+  "confere": "7994441d",
+  "comentarios": [
+   "A frase é verdadeira: no WhatsApp, a ponta a ponta vem ligada nas conversas pessoais, individuais e em grupo.",
+   "A frase é verdadeira: nas mensagens do Telegram, só o chat secreto tem ponta a ponta. A conversa comum fica na nuvem.",
+   "A frase é verdadeira: os servidores do Discord são divididos em canais de texto e de voz.",
+   "A frase é falsa: o Skype para o público acabou em 5 de maio de 2025. A Microsoft indica o Teams gratuito."
+  ]
+ },
+ "q09": {
+  "confere": "73b7c800",
+  "comentarios": [
+   "O IMAP mantém mensagens e pastas no servidor, então o que muda em um aparelho aparece no outro.",
+   "SMTP serve para enviar e-mail. A servidora precisa de um protocolo para receber e sincronizar.",
+   "POP3 recebe, mas só baixa a mensagem para um computador. Ele não sincroniza com o celular.",
+   "HTTPS protege o acesso a sites. No Thunderbird, a conta recebe mensagens por IMAP ou POP3."
+  ]
+ },
+ "q10": {
+  "confere": "0153c088",
+  "comentarios": [
+   "A ROM guarda as instruções que iniciam o computador. Ela não fica copiando os dados mais usados.",
+   "Pequena e muito rápida, ela guarda cópias do que é mais usado para o processador não esperar pela RAM.",
+   "SSD é armazenamento: grande, permanente e mais lento. Não fica entre o processador e a RAM.",
+   "RAM é a própria memória principal citada no enunciado. O que se pede é a que fica antes dela."
+  ]
+ }
+}

@@ -34,6 +34,8 @@
   <p class="mt-0.5 truncate text-sm text-slate-400">{{ plano.edital.nome|pt }}</p>
 </div>
 
+{% if quiz %}{% include "partials/quiz_inicio.html" %}{% endif %}
+
 {# A contagem das provas mora dentro do cartao do anel (partials/agora.html). #}
 <div id="agora" class="mb-4"
      hx-get="/fragmentos/agora?dia={{ dia }}"

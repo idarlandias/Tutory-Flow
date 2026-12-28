@@ -9,8 +9,9 @@ Flashcards — caixas de Leitner, em portugues simples:
   acertei -> sobe uma caixa e volta no intervalo da caixa nova.
 Intervalos das caixas 1 a 5: 1, 3, 7, 14 e 30 dias.
 
-Mini-simulado — 10 questoes sorteadas de um assunto, com as alternativas
-embaralhadas a cada tentativa. Passa quem acerta 80%. Questao errada vai para
+Mini-simulado (na tela, "quiz") — 10 questoes sorteadas de um assunto, com as
+alternativas embaralhadas a cada tentativa. A tela corrige cada resposta na
+hora, e por isso a primeira marcada e a que vale. Passa quem acerta 80%. Questao errada vai para
 o caderno de erros com a resposta certa e a base legal.
 """
 from __future__ import annotations
@@ -32,7 +33,7 @@ from app.models import (
     RespostaEstudo,
 )
 from app.services import conteudo as acervo
-from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, Cartao, Conteudo
+from app.services.conteudo import LETRAS, QUESTOES_DO_MINI, Cartao, Conteudo, Questao
 
 INTERVALOS = (1, 3, 7, 14, 30)  # dias de espera das caixas 1 a 5
 ERREI, DIFICIL, ACERTEI = "errei", "dificil", "acertei"
@@ -40,6 +41,7 @@ RESULTADOS = (ERREI, DIFICIL, ACERTEI)
 CAIXA_APRENDIDO = 3  # da caixa 3 em diante o cartao ja espera uma semana ou mais
 TAXA_PARA_PASSAR = 0.80
 MINI = "mini"
+ERROS = "erros"  # refazer so as que errou: treina, mas nao conta para o dominado
 
 
 # ------------------------------------------------------------- flashcards
@@ -100,11 +102,19 @@ def responder_cartao(
 
 
 def situacao_dos_cartoes(db: Session, conteudo: Conteudo, hoje: date | None = None) -> dict:
+    return contar_cartoes(conteudo, _estados(db, [c.chave for c in conteudo.cartoes]), hoje)
+
+
+def contar_cartoes(
+    conteudo: Conteudo, todos: dict[str, CartaoEstudo], hoje: date | None = None
+) -> dict:
+    """A mesma conta, com os estados ja lidos do banco (`todos`: chave ->
+    cartao, de qualquer assunto)."""
     hoje = hoje or date.today()
-    estados = _estados(db, [c.chave for c in conteudo.cartoes])
+    estados = {c.chave: todos[c.chave] for c in conteudo.cartoes if c.chave in todos}
     return {
         "total": len(conteudo.cartoes),
-        "novos": sum(1 for c in conteudo.cartoes if c.chave not in estados),
+        "novos": len(conteudo.cartoes) - len(estados),
         "para_hoje": sum(1 for e in estados.values() if e.proxima <= hoje),
         "aprendidos": sum(1 for e in estados.values() if e.caixa >= CAIXA_APRENDIDO),
     }
@@ -126,9 +136,14 @@ def iniciar_mini(
         raise ValueError(f"{conteudo.chave} tem menos de {QUESTOES_DO_MINI} questoes")
     sorteio = sorteio or random.Random()
     escolhidas = sorteio.sample(list(conteudo.questoes), QUESTOES_DO_MINI)
-    prova = ProvaEstudo(
-        tipo=MINI, conteudo_chave=conteudo.chave, meta_id=meta_id, total=len(escolhidas)
-    )
+    return _abrir(db, MINI, conteudo.chave, escolhidas, sorteio, meta_id)
+
+
+def _abrir(
+    db: Session, tipo: str, chave: str, escolhidas: list[Questao], sorteio: random.Random,
+    meta_id: int | None = None,
+) -> ProvaEstudo:
+    prova = ProvaEstudo(tipo=tipo, conteudo_chave=chave, meta_id=meta_id, total=len(escolhidas))
     for ordem, q in enumerate(escolhidas, start=1):
         letras = list(q.letras)
         sorteio.shuffle(letras)
@@ -138,6 +153,26 @@ def iniciar_mini(
     db.add(prova)
     db.flush()
     return prova
+
+
+def erradas(prova: ProvaEstudo) -> list[Questao]:
+    """Questoes que a prova entregue errou (ou deixou em branco) e que ainda
+    estao no acervo."""
+    achadas = (acervo.questao(r.questao_chave) for r in prova.respostas if not r.correta)
+    return [q for q in achadas if q is not None]
+
+
+def refazer_erros(
+    db: Session, prova: ProvaEstudo, sorteio: random.Random | None = None
+) -> ProvaEstudo | None:
+    """Abre uma rodada so com as questoes erradas de `prova`, com as
+    alternativas embaralhadas de novo. None quando nao ha o que refazer."""
+    escolhidas = erradas(prova)
+    if not prova.concluida_em or not escolhidas:
+        return None
+    sorteio = sorteio or random.Random()
+    sorteio.shuffle(escolhidas)
+    return _abrir(db, ERROS, prova.conteudo_chave, escolhidas, sorteio)
 
 
 def marcar(db: Session, prova: ProvaEstudo, ordem: int, posicao: int) -> RespostaEstudo:
@@ -228,15 +263,15 @@ def entregar(db: Session, prova: ProvaEstudo, plano: Plano | None = None) -> int
         if questao is None or assunto is None:
             continue
         marcada = (
-            questao.alternativas[LETRAS.index(resposta.marcada)]
+            acervo.sem_marcas(questao.alternativas[LETRAS.index(resposta.marcada)])
             if resposta.marcada
             else "em branco"
         )
         anotacao = (
-            f"Certa: {questao.certa} Marquei: {marcada} "
+            f"Certa: {acervo.sem_marcas(questao.certa)} Marquei: {marcada} "
             f"Base: {questao.base}. {questao.explicacao}"
         )
-        if anotar_erro(db, plano, assunto, questao.enunciado, anotacao, meta):
+        if anotar_erro(db, plano, assunto, acervo.sem_marcas(questao.enunciado), anotacao, meta):
             no_caderno += 1
     prova.acertos = acertos
     prova.total = len(prova.respostas)
@@ -259,8 +294,34 @@ def ultimas_provas(db: Session) -> dict[str, ProvaEstudo]:
     return {p.conteudo_chave: p for p in provas}  # a mais recente sobrescreve
 
 
+def ultima_aberta(db: Session) -> ProvaEstudo | None:
+    """O quiz que ficou pela metade, o mais recente, de qualquer assunto. So
+    vale o que tem ao menos uma resposta: aberto sem querer nao e pendencia."""
+    abertas = db.scalars(
+        select(ProvaEstudo)
+        .where(ProvaEstudo.concluida_em.is_(None))
+        .order_by(ProvaEstudo.id.desc())
+        .limit(20)
+    )
+    for prova in abertas:
+        if (
+            acervo.por_chave(prova.conteudo_chave) is not None
+            and any(r.marcada for r in prova.respostas)
+            and _inteira(prova)
+        ):
+            return prova
+    return None
+
+
+def _inteira(prova: ProvaEstudo) -> bool:
+    """Todas as questoes ainda existem, com o mesmo numero de alternativas. Se
+    o conteudo mudou no meio, a prova aberta nao tem como continuar."""
+    achadas = [(acervo.questao(r.questao_chave), r) for r in prova.respostas]
+    return all(q is not None and len(q.alternativas) == len(r.embaralho) for q, r in achadas)
+
+
 def prova_em_aberto(db: Session, conteudo: Conteudo) -> ProvaEstudo | None:
-    return db.scalar(
+    prova = db.scalar(
         select(ProvaEstudo)
         .where(
             ProvaEstudo.tipo == MINI,
@@ -269,3 +330,4 @@ def prova_em_aberto(db: Session, conteudo: Conteudo) -> ProvaEstudo | None:
         )
         .order_by(ProvaEstudo.id.desc())
     )
+    return prova if prova is not None and _inteira(prova) else None

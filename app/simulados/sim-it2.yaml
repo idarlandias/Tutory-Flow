@@ -1,0 +1,412 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-it2
+nome: Itaitinga, simulado 2
+banca: IDIB (estilo)
+alternativas: 5
+duracao_minutos: 30
+total_de_pontos: 15
+minimo_total: 8
+observacao: 'São 15 questões para treino. Na prova real são 5 de Itaitinga, com mínimo de 3. Meta de domínio: 12
+  acertos (80%).'
+conferido_em: '2026-12-28'
+aviso: Simulado importado da página de estudos em 28/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Itaitinga
+  questoes: 15
+  pontos_cada: 1
+  minimo_de_acertos: 8
+questoes:
+- numero: 1
+  materia: Itaitinga
+  assunto: it10
+  enunciado: 'Um estudante resume as águas de Itaitinga com base no diagnóstico do Serviço Geológico do Brasil,
+    de 1998. A região hidrográfica e os rios principais indicados nesse estudo são:'
+  alternativas:
+  - Metropolitana; rios Pacoti e Coaçu.
+  - Metropolitana; rios Jaguaribe e Banabuiú.
+  - Médio Jaguaribe; rios Pacoti e Coaçu.
+  - Metropolitana; rios Choró e Pirangi.
+  - Litoral; rios Cocó e Pacoti.
+  gabarito: A
+  comentario: O estudo aponta a região Metropolitana e os rios Pacoti e Coaçu. O rio Cocó existe na divisa com Pacatuba,
+    mas não está entre os principais do diagnóstico.
+  dica: Coaçu e Cocó têm grafia parecida. O Coaçu é também o rio dos povos indígenas no histórico do IBGE.
+  fonte: Serviço Geológico do Brasil, Diagnóstico do Município de Itaitinga, 1998
+  conferido: true
+  comentarios:
+  - O estudo de 1998 aponta a região Metropolitana e, como rios principais, o Pacoti e o Coaçu.
+  - A região está certa, mas os rios do estudo são outros.
+  - Os rios estão certos, mas a região é a Metropolitana.
+  - A região está certa, mas os rios são Pacoti e Coaçu.
+  - A região é a Metropolitana, e o segundo rio é o Coaçu, não o Cocó.
+- numero: 2
+  materia: Itaitinga
+  assunto: it10
+  enunciado: |-
+    Considere os fatos a seguir, ligados à história de Itaitinga.
+
+    1. Inundação da antiga estrada pelos açudes Gavião e Pacoti/Riachão
+    2. Mudança do nome do distrito para Itapó
+    3. Instalação da pedreira do DNER para a obra da BR-116
+    4. Extinção do distrito de Gereraú
+    5. Instalação do Município
+
+    Do mais antigo para o mais recente, a ordem correta é:
+  alternativas:
+  - 3, 1, 2, 5 e 4.
+  - 3, 2, 1, 5 e 4.
+  - 2, 3, 1, 5 e 4.
+  - 3, 2, 1, 4 e 5.
+  - 1, 3, 2, 4 e 5.
+  gabarito: B
+  comentario: A pedreira é dos anos 1930, o nome Itapó é de 1943, a inundação é dos anos 1960 e 1970, a instalação
+    é de 1993 e a extinção do distrito é de 2009.
+  dica: Fixe o primeiro e o último fato. Isso já deixa só duas opções.
+  fonte: IBGE, histórico e formação administrativa de Itaitinga; Lei Municipal 345/2009
+  conferido: true
+  comentarios:
+  - A inundação veio depois de 1943, ano do nome Itapó.
+  - 'A ordem é: anos 1930, 1943, anos 1960 e 1970, 1993 e 2009.'
+  - A pedreira é dos anos 1930, antes do nome Itapó.
+  - O distrito acabou em 2009, bem depois da instalação de 1993.
+  - 'A inundação não abre a lista: é dos anos 1960 e 1970.'
+- numero: 3
+  materia: Itaitinga
+  assunto: it1
+  enunciado: |-
+    Leia as duas afirmações sobre a economia de Itaitinga.
+
+    I. A página da Prefeitura descreve a economia local como baseada na mineração.
+    II. No Perfil Municipal 2017 do IPECE, a indústria tem a maior participação no PIB do Município.
+
+    Sobre elas, é correto afirmar que:
+  alternativas:
+  - I e II são verdadeiras, e a II explica a I.
+  - I e II são verdadeiras, sem relação entre si.
+  - I é falsa, e II é verdadeira.
+  - I é verdadeira, e II é falsa.
+  - I e II são falsas.
+  gabarito: D
+  comentario: A Prefeitura fala em economia baseada na mineração. Já no PIB do perfil do IPECE, a maior fatia é
+    a dos serviços. Fama da atividade e peso no PIB são medidas diferentes.
+  dica: A mineração entra na conta da indústria. Mesmo assim, a indústria fica atrás dos serviços.
+  fonte: Prefeitura, O Município, economia; IPECE, Perfil Municipal 2017
+  conferido: true
+  comentarios:
+  - 'A II é falsa: a maior participação é a dos serviços.'
+  - 'A II é falsa: a indústria vem depois dos serviços.'
+  - 'Os valores estão invertidos: a I repete a página da Prefeitura.'
+  - A I repete a Prefeitura, e a II troca serviços por indústria.
+  - A I é verdadeira, porque está na página da Prefeitura.
+- numero: 4
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'A página da Prefeitura de Itaitinga descreve a agricultura local como de subsistência, ou seja, voltada
+    ao consumo da própria família. As culturas citadas nessa página são:'
+  alternativas:
+  - feijão, milho, mandioca e cana-de-açúcar.
+  - feijão, soja, mandioca e algodão.
+  - arroz, milho, caju e algodão.
+  - feijão, milho, coco e algodão.
+  - feijão, milho, mandioca e algodão.
+  gabarito: E
+  comentario: A lista oficial tem feijão, milho, mandioca e algodão. As erradas trocam uma ou duas culturas por
+    outras comuns no Ceará.
+  dica: Três são de comer (feijão, milho e mandioca), e uma é de vestir (algodão).
+  fonte: Prefeitura de Itaitinga, O Município, economia
+  conferido: true
+  comentarios:
+  - Feijão, milho e mandioca estão certos, mas a cana entrou no lugar do algodão, que é a quarta cultura da página.
+  - Feijão, mandioca e algodão estão certos, mas a soja entrou no lugar do milho.
+  - Arroz e caju não estão na lista. Faltam feijão e mandioca.
+  - Feijão, milho e algodão estão certos, mas o coco entrou no lugar da mandioca.
+  - 'São as quatro culturas da página da Prefeitura: três de comer, feijão, milho e mandioca, e uma de vestir, o
+    algodão.'
+- numero: 5
+  materia: Itaitinga
+  assunto: it3
+  enunciado: 'Convocado de forma regular pela Câmara, um Secretário Municipal de Itaitinga não compareceu nem se
+    justificou. Segundo a Lei Orgânica, o Secretário deverá ser:'
+  alternativas:
+  - suspenso por 30 dias; se isso não ocorrer, a Câmara o demite.
+  - advertido por escrito; se isso não ocorrer, o Prefeito paga multa.
+  - demitido sumariamente; se isso não ocorrer, a Câmara nomeia o substituto.
+  - demitido sumariamente; se isso não ocorrer, o Prefeito comete infração político-administrativa.
+  - processado no Tribunal de Justiça; se isso não ocorrer, o Prefeito comete crime comum.
+  gabarito: D
+  comentario: 'A lei manda demitir o Secretário que ignora a convocação. Se o Prefeito não demite, a falta passa
+    a ser dele: infração político-administrativa, julgada pela Câmara.'
+  dica: Quem nomeia é quem demite. Veja a quem a lei cobra quando nada acontece.
+  fonte: LOM, arts. 30, § 2º, e 76, XI
+  conferido: true
+  comentarios:
+  - A lei fala em demissão, não em suspensão, e a Câmara não demite Secretário.
+  - 'Trocou as duas consequências: a lei manda demitir o Secretário, e o Prefeito que não demite comete infração,
+    não paga multa.'
+  - A demissão está certa, mas a Câmara não nomeia Secretário.
+  - Certa. O art. 30, § 2º, manda demitir o Secretário. Se o Prefeito não demite, a falta passa a ser dele.
+  - O caso é político-administrativo e não vai ao Tribunal de Justiça.
+- numero: 6
+  materia: Itaitinga
+  assunto: it2
+  enunciado: 'Nos termos da Lei Orgânica de Itaitinga, a delegação para que o Prefeito elabore lei delegada terá
+    a forma de:'
+  alternativas:
+  - decreto legislativo e, se houver apreciação em Plenário, serão duas votações.
+  - resolução da Câmara e, se houver apreciação em Plenário, serão admitidas emendas.
+  - lei complementar e, se houver apreciação em Plenário, será vedada qualquer emenda.
+  - decreto do Prefeito e, se houver apreciação em Plenário, haverá votação única.
+  - resolução da Câmara e, se houver apreciação em Plenário, será vedada qualquer emenda.
+  gabarito: E
+  comentario: 'A Câmara delega por resolução. Se ela mandar o projeto passar pelo Plenário, a votação é única e
+    não cabe emenda: aprova ou rejeita como está.'
+  dica: 'Divida a frase em duas: a forma da delegação e o que acontece no Plenário.'
+  fonte: LOM, art. 57, §§ 2º e 3º
+  conferido: true
+  comentarios:
+  - 'Errou as duas partes: a Câmara delega por resolução, não por decreto legislativo, e a votação é única, não
+    dupla.'
+  - 'A resolução está certa, mas a segunda parte foi invertida: se o projeto for ao Plenário, não cabe emenda.'
+  - A vedação de emendas está certa, mas a forma é a resolução.
+  - A votação única está certa, mas quem delega é a Câmara, por resolução.
+  - Certa. Junta a forma do § 2º e a vedação do § 3º.
+- numero: 7
+  materia: Itaitinga
+  assunto: it3
+  enunciado: 'Com licença da Câmara, o Prefeito de Itaitinga ficou 150 dias seguidos afastado para tratamento de
+    saúde. Segundo a Lei Orgânica, esse afastamento será remunerado por, no máximo:'
+  alternativas:
+  - 60 dias.
+  - 90 dias.
+  - 120 dias.
+  - 150 dias.
+  - 180 dias.
+  gabarito: C
+  comentario: O afastamento para tratar da saúde é pago por até 120 dias. Nos 30 dias restantes do caso, não há
+    remuneração. Os 180 dias valem para o afastamento no processo por infração.
+  dica: 'Separe duas perguntas: quanto tempo ele ficou fora e por quanto tempo recebe.'
+  fonte: LOM, art. 73, § 4º
+  conferido: true
+  comentarios:
+  - Sessenta dias é o prazo de envio das contas, não o limite da licença paga.
+  - 'O número foi trocado: no afastamento para tratar da saúde, a remuneração vai até 120 dias, não 90.'
+  - Certa. O § 4º limita a remuneração a 120 dias.
+  - A licença pode durar mais, mas a remuneração não acompanha os 150 dias.
+  - São 180 dias no processo contra o Prefeito, do art. 77.
+- numero: 8
+  materia: Itaitinga
+  assunto: it8
+  enunciado: 'Uma associação pediu ao Município de Itaitinga a doação de parte de uma praça, para construir a sua
+    sede. Conforme a Lei Orgânica, o pedido:'
+  alternativas:
+  - pode ser atendido, com autorização da Câmara e concorrência.
+  - pode ser atendido, porque a associação não tem fins lucrativos.
+  - não pode ser atendido, porque praça não pode ser doada nem em parte.
+  - não pode ser atendido, porque a praça só pode ser vendida em leilão.
+  - pode ser atendido, desde que o Prefeito edite um decreto.
+  gabarito: C
+  comentario: A lei proíbe doar, trocar, vender, alugar ou conceder o uso de qualquer pedaço de parque, praça, jardim
+    ou lago público. Só admite permissão de pequenos espaços para vender jornal, revista, artesanato ou lanche.
+  dica: Antes de procurar o quórum, veja se o bem pode sair do Município.
+  fonte: LOM, art. 107, § 1º
+  conferido: true
+  comentarios:
+  - Essa é a regra para outros imóveis. Praça tem proibição própria.
+  - A natureza da associação não afasta a proibição.
+  - Certa. A proibição alcança qualquer fração da praça.
+  - 'A resposta é não, mas o motivo está errado: a praça também não pode ser vendida, com ou sem leilão.'
+  - O ato do Prefeito serve para a permissão de pequenos espaços, não para doar.
+- numero: 9
+  materia: Itaitinga
+  assunto: it7
+  enunciado: 'Uma servidora de Itaitinga protocolou requerimento em defesa de um direito. Segundo as regras do Estatuto
+    sobre o direito de petição, o pedido deverá ser:'
+  alternativas:
+  - despachado em 5 dias e decidido dentro de 30 dias.
+  - despachado em 30 dias e decidido dentro de 5 dias.
+  - despachado em 10 dias e decidido dentro de 60 dias.
+  - despachado em 5 dias e decidido dentro de 120 dias.
+  - despachado em 15 dias e decidido dentro de 30 dias.
+  gabarito: A
+  comentario: Cinco dias para dar andamento e trinta para decidir. O 120 aparece no mesmo capítulo, mas é prazo
+    de prescrição.
+  dica: 'Primeiro anda, depois decide: 5 e 30.'
+  fonte: Lei 386/2010, art. 129
+  conferido: false
+  comentarios:
+  - O art. 129 dá cinco dias para despachar o requerimento e trinta para decidir. Primeiro anda, depois decide.
+  - 'Os números estão certos, mas foram invertidos: 5 dias é para despachar, e 30 dias é para decidir.'
+  - 'Os dois prazos foram trocados: o despacho sai em 5 dias, não em 10, e a decisão em 30 dias, não em 60.'
+  - O despacho em 5 dias está certo, mas 120 dias é prazo de prescrição. A decisão sai dentro de 30 dias.
+  - 'A decisão em 30 dias está certa, mas o prazo do despacho foi trocado: são 5 dias, não 15.'
+- numero: 10
+  materia: Itaitinga
+  assunto: it6
+  enunciado: 'Um servidor de Itaitinga já usou os 30 dias de licença por doença do filho e a prorrogação de mais
+    30. O tratamento continua, e ele precisa de mais 40 dias. Pelas regras do Estatuto, esses dias:'
+  alternativas:
+  - podem ser concedidos, sem remuneração.
+  - podem ser concedidos, com remuneração integral.
+  - podem ser concedidos, com metade da remuneração.
+  - não podem ser concedidos, porque a licença acabou.
+  - só podem ser concedidos se ele tirar férias.
+  gabarito: A
+  comentario: Os 60 primeiros dias são pagos. Depois disso a licença ainda pode seguir por até 90 dias, mas sem
+    pagamento, e 40 cabem nesse limite.
+  dica: Trinta, mais trinta, e depois a conta é do servidor.
+  fonte: Lei 386/2010, art. 108
+  conferido: false
+  comentarios:
+  - Cabem no limite de até 90 dias sem pagamento.
+  - 'Os dias podem ser concedidos, mas sem pagamento: só os primeiros 60 são remunerados, e ele já os usou.'
+  - A lei não prevê metade da remuneração. Os primeiros 60 dias são pagos, e os seguintes ficam sem pagamento.
+  - 'A licença ainda não acabou: depois dos 60 dias pagos, ela pode seguir por até 90 dias, sem remuneração.'
+  - Férias e licença são direitos diferentes. A licença pode seguir por até 90 dias, sem pagamento, e 40 cabem nesse
+    limite.
+- numero: 11
+  materia: Itaitinga
+  assunto: it5
+  enunciado: |-
+    Sobre a remoção no Estatuto dos Servidores de Itaitinga (Lei nº 386/2010), analise as assertivas.
+
+    I. Pode ocorrer de ofício ou a pedido do servidor.
+    II. Deve atender ao interesse público e à conveniência administrativa.
+    III. Leva o servidor a um cargo de classe superior.
+    IV. É direito do servidor cujo cônjuge, também servidor público, exerce mandato eletivo.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, III e IV, apenas.
+  - I, II e IV, apenas.
+  - I, II, III e IV.
+  gabarito: D
+  comentario: 'A remoção muda a unidade, não o cargo, então a III descreve a promoção. A IV costuma ser esquecida:
+    ela está no § 2º do art. 44.'
+  dica: Ache a assertiva errada e corte as opções que a trazem.
+  fonte: Lei 386/2010, art. 44, caput e § 2º
+  conferido: true
+  comentarios:
+  - Deixou de fora a assertiva IV, que está no § 2º.
+  - 'A II está certa, mas a III não: subir de classe é promoção. A remoção muda a unidade, e o cargo continua o
+    mesmo.'
+  - A I e a IV estão certas, mas a III descreve a promoção. Também faltou a II, que está no art. 44.
+  - 'As três estão no art. 44. Só a III fica de fora: a remoção muda a unidade, e não o cargo.'
+  - 'A III não pode entrar: passar a cargo de classe superior é promoção. A remoção muda só a unidade.'
+- numero: 12
+  materia: Itaitinga
+  assunto: it7
+  enunciado: |-
+    Considerando os arts. 158, 169 e 171 do Estatuto dos Servidores de Itaitinga, associe a conduta à penalidade.
+
+    1. Advertência
+    2. Demissão
+
+    ( ) Conduta escandalosa na repartição.
+    ( ) Saída no expediente sem autorização do chefe imediato.
+    ( ) Insubordinação grave em serviço.
+    ( ) Abandono de cargo.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 1, 1, 2 e 2.
+  - 2, 2, 1 e 2.
+  - 2, 1, 2 e 2.
+  - 2, 1, 1 e 2.
+  - 1, 2, 2 e 2.
+  gabarito: C
+  comentario: Só a saída sem autorização fica na advertência. As outras três estão na lista de demissão do art.
+    171. Quem acha a conduta escandalosa uma falta menor erra a primeira linha.
+  dica: Marque primeiro a falta leve. O resto se resolve sozinho.
+  fonte: Lei 386/2010, arts. 158, I, 169 e 171, II, V e VI
+  conferido: true
+  comentarios:
+  - 'A primeira linha foi trocada: a conduta escandalosa na repartição está no art. 171 e leva à demissão.'
+  - Trocou a saída sem autorização com a insubordinação grave.
+  - Só a segunda conduta é punida com advertência.
+  - 'A terceira linha foi trocada: a insubordinação grave em serviço está no art. 171 e leva à demissão.'
+  - 'Inverteu as duas primeiras linhas: a conduta escandalosa leva à demissão, e a saída sem autorização, à advertência.'
+- numero: 13
+  materia: Itaitinga
+  assunto: it9
+  enunciado: 'A Lei Municipal nº 971/2025 extinguiu a Secretaria de Planejamento e Desenvolvimento Econômico de
+    Itaitinga. Conforme o art. 49, as atribuições dessa pasta foram absorvidas:'
+  alternativas:
+  - pela Secretaria de Administração e pelo Gabinete do Prefeito.
+  - pela Secretaria de Finanças e Planejamento e pelo Gabinete do Prefeito.
+  - pela Secretaria de Finanças e Planejamento e pelo Gabinete do Vice-Prefeito.
+  - pela Secretaria de Cultura e Turismo e pela Procuradoria Geral do Município.
+  - pela Controladoria e Ouvidoria Geral e pelo Gabinete do Prefeito.
+  gabarito: B
+  comentario: 'O art. 49 divide a herança entre dois órgãos: Finanças e Planejamento, e Gabinete do Prefeito. O
+    nome Planejamento ajuda a achar o primeiro, e a isca mais forte troca o segundo.'
+  dica: Em resposta dupla, ache o termo que se repete nas opções e decida pelo outro.
+  fonte: Lei 971/2025, art. 49
+  conferido: true
+  comentarios:
+  - 'O Gabinete do Prefeito está certo. A Administração, não: a pasta que recebeu foi Finanças e Planejamento.'
+  - 'O art. 49 divide as atribuições entre dois órgãos: Finanças e Planejamento, e o Gabinete do Prefeito.'
+  - A primeira parte está certa. O segundo órgão é o Gabinete do Prefeito, e não o do Vice.
+  - Cultura e Turismo só entrou na estrutura em dezembro de 2025, e a Procuradoria não recebeu essas atribuições.
+  - A Controladoria cuida de controle interno e ouvidoria. Não herdou o planejamento.
+- numero: 14
+  materia: Itaitinga
+  assunto: it9
+  enunciado: |-
+    De acordo com os arts. 23 e 24 da Lei Municipal nº 971/2025, associe o órgão ao grupo em que ele está na estrutura da Prefeitura de Itaitinga.
+
+    1. Assessoramento direto
+    2. Execução instrumental (meio)
+    3. Execução programática (fim)
+
+    ( ) Secretaria de Segurança e Trânsito
+    ( ) Secretaria da Controladoria e Ouvidoria Geral
+    ( ) Secretaria de Finanças e Planejamento
+    ( ) Procuradoria Geral do Município
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 2, 2 e 1.
+  - 2, 1, 3 e 1.
+  - 3, 1, 2 e 2.
+  - 1, 1, 2 e 3.
+  - 3, 1, 2 e 1.
+  gabarito: E
+  comentario: A Controladoria tem nome de secretaria, mas a lei a coloca no assessoramento direto, junto da Procuradoria.
+    Segurança e Trânsito atende a população, então é área fim.
+  dica: 'Área meio tem só duas pastas: Finanças e Planejamento, e Administração. O número 2 só cabe nelas.'
+  fonte: Lei 971/2025, arts. 23 e 24
+  conferido: true
+  comentarios:
+  - A Controladoria não é área meio. Está no assessoramento direto.
+  - Segurança e Trânsito é fim, e Finanças é meio. Os dois números foram invertidos.
+  - A Procuradoria é assessoramento direto, e não área meio.
+  - Segurança e Trânsito é área fim, e a Procuradoria é assessoramento.
+  - Os quatro órgãos estão nos grupos do art. 24.
+- numero: 15
+  materia: Itaitinga
+  assunto: it9
+  enunciado: 'Segundo a Lei Municipal nº 1.006/2025, a Comissão Permanente de Sindicância e Processo Administrativo
+    Disciplinar da Corregedoria da Guarda Municipal emitirá relatório no prazo de até:'
+  alternativas:
+  - 30 dias, contados do protocolo do processo na Comissão, prorrogável por igual período.
+  - 30 dias, contados do protocolo do processo na Comissão, sem prorrogação.
+  - 10 dias, contados do protocolo do processo na Comissão, prorrogável por igual período.
+  - 60 dias, contados da nomeação do Corregedor-Geral, prorrogável por igual período.
+  - 90 dias, contados da data da infração, prorrogável uma única vez.
+  gabarito: A
+  comentario: São 30 dias do protocolo na Comissão, com prorrogação por igual período se houver justificativa. Os
+    10 dias da mesma lei são para atender pedido urgente da Corregedoria.
+  dica: 'Prazo tem três peças: número, início da contagem e prorrogação. Confira as três.'
+  fonte: Lei 1.006/2025, art. 4º, XIII
+  conferido: true
+  comentarios:
+  - Traz o prazo, o início da contagem e a prorrogação do art. 4º, XIII.
+  - O prazo está certo, mas a lei admite prorrogar por igual período, com justificativa.
+  - Dez dias é o prazo de atendimento preferencial e urgente, do art. 2º, V.
+  - A nomeação do Corregedor não serve de início para essa contagem, e o prazo é de 30 dias.
+  - A contagem não parte da infração, e o prazo do relatório não é de 90 dias.

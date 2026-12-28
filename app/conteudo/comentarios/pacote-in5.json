@@ -1,0 +1,102 @@
+{
+ "q01": {
+  "confere": "7e08b044",
+  "comentarios": [
+   "O último \"o\" vem de oculta: cada cidadão recebe o aviso sem ver os outros endereços.",
+   "Cc é cópia visível. Todos veriam os endereços dos demais.",
+   "Quem está em Para aparece para todos. Os 40 endereços ficariam expostos.",
+   "Assunto é o título da mensagem. Não é lugar de endereço.",
+   "Isso é um comando para responder a uma mensagem recebida, não um campo de endereços."
+  ]
+ },
+ "q02": {
+  "confere": "93ef1e9d",
+  "comentarios": [
+   "Responder volta para quem enviou e não leva o anexo. O colega não receberia nada.",
+   "Permite escolher um novo destinatário e leva o anexo original junto.",
+   "Arquivar só tira a mensagem da caixa de entrada. Ninguém a recebe.",
+   "Isso marca a mensagem como spam. Não envia nada ao colega.",
+   "Vai para quem já estava na conversa, e o colega não estava. E o anexo não vai junto."
+  ]
+ },
+ "q03": {
+  "confere": "899c14d6",
+  "comentarios": [
+   "Os sites recebem o acesso normalmente e podem registrá-lo. A janela anônima só limita o que fica no computador.",
+   "Os arquivos baixados continuam no computador depois que a janela é fechada.",
+   "A janela anônima só evita guardar dados no computador. O tráfego ainda passa pela rede da empresa.",
+   "Ela não é antivírus. Um arquivo perigoso continua perigoso na janela anônima.",
+   "Ao fechar a janela, nem o histórico nem os cookies ficam guardados."
+  ]
+ },
+ "q04": {
+  "confere": "790536d7",
+  "comentarios": [
+   "Site falso também pode usar https. Por isso o cadeado não basta: é preciso conferir o endereço.",
+   "O https protege o caminho dos dados e não prova que o dono é o banco. A letra trocada indica golpe.",
+   "O https não controla o que a página pede. Um site falso pode pedir senha do mesmo jeito.",
+   "O https cuida do caminho dos dados, não da honestidade do destino. O nome trocado revela a imitação.",
+   "O https não faz verificação de vírus. Ele protege os dados entre o navegador e o site."
+  ]
+ },
+ "q05": {
+  "confere": "aa9c66d3",
+  "comentarios": [
+   "Sem aspas, não busca a frase exata. E pdf e gov.br soltos são só palavras, não limites.",
+   "O hífen exclui o termo. Assim, a busca tiraria justamente pdf e gov.br.",
+   "Os operadores estão trocados: o tipo vai em filetype:pdf, e o domínio, em site:gov.br. E o hífen exclui \"municipal\".",
+   "O filetype: pede um tipo de arquivo, e o site: pede um domínio. Guarda e municipal deviam estar entre aspas.",
+   "As aspas pedem a frase exata, filetype: limita ao PDF e site: limita ao domínio do governo."
+  ]
+ },
+ "q06": {
+  "confere": "0f705421",
+  "comentarios": [
+   "A internet é a rede que liga os computadores. A web é o serviço de sites que roda sobre ela.",
+   "A internet é a rede, e a web é só um dos serviços dela. O e-mail, por exemplo, é outro.",
+   "É o contrário: a intranet é a rede privada de uma organização.",
+   "O e-mail é outro serviço da internet e funciona sem depender da web.",
+   "A intranet usa os mesmos protocolos da internet. A diferença é que o acesso é restrito."
+  ]
+ },
+ "q07": {
+  "confere": "ff65b767",
+  "comentarios": [
+   "O Editor pode alterar o texto, e o coordenador não quer isso.",
+   "Esse papel lê e registra observações, mas não mexe no texto. É a medida exata do pedido.",
+   "O proprietário tem controle total do arquivo, inclusive para alterar o texto.",
+   "Isso define quem consegue abrir o arquivo, não o que a pessoa pode fazer nele.",
+   "O Leitor só vê. Ele não consegue registrar observações."
+  ]
+ },
+ "q08": {
+  "confere": "1a62307f",
+  "comentarios": [
+   "Os cookies guardam o login. Apagá-los obrigaria o usuário a entrar de novo nos sites.",
+   "Favoritos são só endereços salvos. Apagá-los não atualiza a imagem.",
+   "Ele guarda cópias das imagens para abrir mais rápido. Limpo, o navegador busca a versão nova.",
+   "A lista só mostra os arquivos já baixados. Ela não interfere nas imagens da página.",
+   "As senhas salvas não têm relação com a imagem antiga, e o usuário quer manter os acessos."
+  ]
+ },
+ "q09": {
+  "confere": "a21908fa",
+  "comentarios": [
+   "Nuvem privada diz quem usa a estrutura, uma só organização. É tipo de implantação, não de serviço.",
+   "No IaaS, o cliente recebe processamento e armazenamento e ainda cuida do sistema. Aqui o programa vem pronto.",
+   "No PaaS, o cliente publica programas próprios em uma plataforma. Aqui o e-mail já vem pronto.",
+   "O órgão só usa o programa pronto pelo navegador, e o provedor cuida de todo o resto.",
+   "Intranet é a rede privada de uma organização. Não é modelo de serviço em nuvem."
+  ]
+ },
+ "q10": {
+  "confere": "bffb7ea0",
+  "comentarios": [
+   "O que aparece ali não é um simples atalho: é o próprio arquivo sincronizado. Excluir vale para a nuvem também.",
+   "Delete não baixa nem move para Documentos. Ele exclui o arquivo.",
+   "A exclusão também sincroniza. Para só liberar espaço no computador, o comando é Liberar espaço.",
+   "Bloquear pessoas é assunto de compartilhamento. Delete exclui o arquivo.",
+   "A pasta sincronizada é a mesma em todo lugar. O que se apaga em um ponto some nos outros."
+  ]
+ }
+}

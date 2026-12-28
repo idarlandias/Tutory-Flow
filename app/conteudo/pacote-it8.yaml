@@ -1,0 +1,446 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-it8
+origem: pacote
+nome: 'Lei Orgânica: o que faltava (Lei Orgânica de Itaitinga, arts. 8º a 168)'
+assunto: Lei Organica do Municipio de Itaitinga
+rotulo: Itaitinga
+fonte:
+  nome: Lei Orgânica do Município de Itaitinga (cópia da Câmara, lida até o art. 168); Câmara Municipal, lista de
+    emendas à Lei Orgânica; Câmara Municipal, Projeto de Emenda à Lei Orgânica 1/2025 e votação e mais 2
+  url: https://camaraitaitinga.ce.gov.br/doc/LeiOrganica.pdf
+  conferido_em: '2026-12-28'
+aviso: 'Conteúdo importado da página de estudos em 28/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. O
+  texto que a Câmara deixa ler acaba no art. 168. Por isso, a ordem social (arts. 172 a 261) e os feriados das Disposições
+  Transitórias vêm só do material do curso e estão marcados como a conferir. Também não consegui abrir o Regimento
+  Interno de 2024: o curso diz que nele a Mesa tem mandato de um ano, sem reeleição para o mesmo cargo e com voto
+  aberto, o que é diferente da Lei Orgânica. Sobre as contas do Prefeito aprovadas ou rejeitadas sem votação, o
+  curso avisa que o STF não aceita essa regra, e não consegui abrir a decisão. Responda pela Lei Orgânica quando
+  o enunciado citar a Lei Orgânica.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: 'A banca copia o artigo e troca um detalhe: o tipo de competência, a fração de votos, o prazo ou quem
+      faz. Aqui estão os pontos que os outros dois assuntos da Lei Orgânica não detalham.'
+- titulo: 'Trânsito, pedreiras e Guarda: três tipos de competência'
+  pontos:
+  - texto: 'Privativa: fixar paradas de ônibus e estacionamento, conceder táxi, disciplinar carga e descarga e fixar
+      a tonelagem máxima dos veículos nas vias municipais.'
+    base: LOM, art. 8º, XV
+  - texto: 'Concorrente: criar a política de educação para a segurança do trânsito e dispor sobre tráfego e trânsito
+      nas vias municipais, na forma de lei complementar.'
+    base: LOM, art. 9º, XII e inciso seguinte
+  - texto: 'As pedreiras também estão na lista concorrente: o Município inspeciona, fiscaliza e marca os horários
+      das explosões, por lei complementar.'
+    base: LOM, art. 9º, XIV
+  - texto: 'Suplementar: criar a Guarda Municipal. Já a lei que a organiza por dentro é lei complementar.'
+    base: LOM, arts. 10, II, e 53, VI
+- titulo: Sessões e Mesa da Câmara
+  pontos:
+  - texto: 'Solene: a sessão que abre a legislatura, em 1º de janeiro, acontece com qualquer número de presentes.
+      Preside o vereador mais votado e, sem ele, o mais idoso dos presentes.'
+    base: LOM, art. 19
+  - texto: 'Extraordinária: chamam o Presidente da Câmara, o Prefeito ou a maioria absoluta dos vereadores, com
+      24 horas de antecedência e aviso pessoal e escrito. Só se vota o assunto da convocação.'
+    base: LOM, art. 24
+  - texto: 'Secreta: é exceção. Só a maioria absoluta decide, por segurança ou acordo parlamentar, e o voto é nominal.'
+    base: LOM, art. 22, parágrafo único
+  - texto: 'Mesa na Lei Orgânica: Presidente, Vice e dois Secretários, eleitos em votação secreta, para dois anos,
+      com reeleição permitida para o mesmo cargo na eleição seguinte.'
+    base: LOM, art. 25
+  - texto: 'A Mesa de hoje tem cinco nomes: Presidente, dois Vices e dois Secretários. Isso não está na Lei Orgânica,
+      então leia de qual texto a questão fala.'
+    base: Câmara, página da Mesa Diretora
+- titulo: Contas, títulos e vereadores
+  pontos:
+  - texto: 'Contas do Prefeito: a Câmara julga em 60 dias, contados do recebimento do parecer. Só dois terços dos
+      membros derrubam o parecer.'
+    base: LOM, art. 32, VII, a
+  - texto: Pelo texto da Lei Orgânica, se os 60 dias passam sem votação, vale a conclusão do parecer. Conta rejeitada
+      vai logo ao Ministério Público.
+    base: LOM, art. 32, VII, b e c
+  - texto: 'Cidadão Honorário: além dos dois terços, há um teto de dez títulos por sessão legislativa.'
+    base: LOM, art. 32, XIV
+  - texto: 'Vereador que vira Secretário Municipal: mantém o mandato, fica licenciado de forma automática e pode
+      escolher a remuneração do mandato.'
+    base: LOM, art. 41, I
+  - texto: 'Impedimentos: contrato e emprego em entidade pública do Município são vedados desde o diploma. Empresa
+      favorecida e causa de interesse dessas entidades, desde a posse.'
+    base: LOM, art. 39
+- titulo: Normas e bens
+  pontos:
+  - texto: 'Seis espécies de norma: emenda, lei complementar, lei ordinária, lei delegada, decreto legislativo e
+      resolução. Medida provisória não aparece.'
+    base: LOM, art. 47
+  - texto: 'Venda de bem público: sempre com interesse público justificado e avaliação. Imóvel pede lei autorizando
+      e concorrência. Móvel pede só hasta pública, que é o leilão.'
+    base: LOM, art. 107
+  - texto: 'Certidão: a Prefeitura e a Câmara têm até 15 dias. Contrato: cópia inteira vai à Câmara e ao Conselho
+      de Contas em cinco dias da assinatura.'
+    base: LOM, arts. 91 e 100, parágrafo único
+- titulo: Servidores
+  pontos:
+  - texto: 'Estudo: licença remunerada de três meses a cada cinco anos, para capacitação. Quem cursa faculdade pode
+      ter até duas horas a menos na carga horária, mas compensa o horário.'
+    base: LOM, arts. 117, IV, e 118, IV
+  - texto: 'Folgas: o dia do aniversário e dois dias úteis para quem trabalhou como presidente, mesário ou suplente
+      em eleição estadual ou municipal.'
+    base: LOM, art. 118, VIII e IX
+  - texto: 'Previdência: a Emenda 1/2020 regulou o fundo dos servidores. A Emenda 1/2025, de 22/12/2025, passou
+      esse assunto para lei complementar.'
+    base: Câmara, ementas das emendas à LOM
+- titulo: Tributos e orçamento
+  pontos:
+  - texto: 'Contribuição de melhoria: vem de obra pública que valoriza o imóvel. É lançada no ano seguinte ao fim
+      da obra e pode ser paga em até dez parcelas mensais.'
+    base: LOM, arts. 148, III, e 156
+  - texto: 'Prefeito não enviou a proposta: continua valendo o orçamento do ano. A Câmara ouve a sua Comissão de
+      Finanças, prorroga o texto e corrige os valores.'
+    base: LOM, art. 164
+  - texto: 'Câmara não devolveu a proposta: o Executivo a promulga como ela foi enviada, na forma original.'
+    base: LOM, art. 165
+- titulo: Mesmo tema, competências diferentes
+  pontos:
+  - texto: 'Sinalizar vias urbanas e estradas municipais — Tipo na LOM: Privativa; Artigo: Art. 8º, XVI'
+  - texto: 'Carga, descarga e tonelagem de veículos — Tipo na LOM: Privativa; Artigo: Art. 8º, XV, e'
+  - texto: 'Fixar horário do comércio — Tipo na LOM: Privativa; Artigo: Art. 8º, XVIII'
+  - texto: 'Dar licença para abrir o comércio — Tipo na LOM: Concorrente; Artigo: Art. 9º, IX'
+  - texto: 'Educar para a segurança do trânsito — Tipo na LOM: Concorrente; Artigo: Art. 9º, XII'
+  - texto: 'Fiscalizar pedreiras e explosões — Tipo na LOM: Concorrente; Artigo: Art. 9º, XIV'
+  - texto: 'Criar e organizar a Guarda Municipal — Tipo na LOM: Suplementar; Artigo: Art. 10, II'
+  - texto: 'O trânsito está em dois artigos. Leia o verbo: sinalizar é privativo, educar é concorrente.'
+- titulo: Prazos que se confundem
+  pontos:
+  - texto: 'Aviso de sessão extraordinária — Prazo: 24 horas antes; LOM: Art. 24, § 1º'
+  - texto: 'Enviar cópia do contrato à Câmara — Prazo: 5 dias da assinatura; LOM: Art. 100, parágrafo único'
+  - texto: 'Fornecer certidão — Prazo: 15 dias; LOM: Art. 91'
+  - texto: 'Julgar as contas do Prefeito — Prazo: 60 dias do recebimento do parecer; LOM: Art. 32, VII'
+  - texto: 'Proibição de contratar com o Município depois de sair da função — Prazo: Até 6 meses; LOM: Art. 142'
+  - texto: 'Mandato da Mesa na Lei Orgânica — Prazo: 2 anos; LOM: Art. 25'
+- titulo: Quem falhou com o orçamento?
+  pontos:
+  - texto: 'Do Prefeito: não enviou a proposta — Quem age: A Câmara; O que vale: O orçamento em vigor, prorrogado
+      e corrigido'
+  - texto: 'Da Câmara: não devolveu a proposta — Quem age: O Executivo; O que vale: A proposta nova, na forma original'
+  - texto: Arts. 164 e 165. Quem age é sempre o outro Poder.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Sinalizar e educar. Sinalizar a via é privativo. Educar para o trânsito é concorrente.
+    base: LOM, arts. 8º, XVI, e 9º, XII
+  - texto: Horário e licença. O horário do comércio é privativo. A licença para abrir é concorrente.
+    base: LOM, arts. 8º, XVIII, e 9º, IX
+  - texto: Diploma e posse. A proibição de contrato começa no diploma. A de dirigir empresa favorecida começa na
+      posse.
+    base: LOM, art. 39
+  - texto: Imóvel e móvel. Concorrência para o imóvel, hasta pública para o móvel.
+    base: LOM, art. 107, I e II
+  - texto: Mesa na lei e Mesa de hoje. A Lei Orgânica fala em quatro cargos. A Câmara mostra cinco na composição
+      atual.
+    base: LOM, art. 25, § 1º; site da Câmara
+  - texto: Omissão do Prefeito e da Câmara. No primeiro caso fica o orçamento velho. No segundo, vale a proposta
+      nova.
+    base: LOM, arts. 164 e 165
+flashcards:
+- id: c01
+  frente: Fiscalizar pedreiras é competência de que tipo?
+  verso: Concorrente.
+  base: LOM, art. 9º, XIV
+- id: c02
+  frente: Fixar a tonelagem máxima dos veículos nas vias municipais é competência de que tipo?
+  verso: Privativa.
+  base: LOM, art. 8º, XV, e
+- id: c03
+  frente: Quem pode convocar sessão extraordinária?
+  verso: O Presidente da Câmara, o Prefeito ou a maioria absoluta dos vereadores.
+  base: LOM, art. 24, I e II
+- id: c04
+  frente: Quem preside a sessão solene de posse dos vereadores?
+  verso: O vereador mais votado e, na ausência dele, o mais idoso dos presentes.
+  base: LOM, art. 19
+- id: c05
+  frente: Quando a sessão da Câmara pode ser secreta?
+  verso: Por decisão da maioria absoluta, por segurança ou acordo parlamentar.
+  base: LOM, art. 22, parágrafo único
+- id: c06
+  frente: Quanto dura o mandato da Mesa na Lei Orgânica?
+  verso: Dois anos, com reeleição permitida para o mesmo cargo.
+  base: LOM, art. 25
+- id: c07
+  frente: Que votação derruba o parecer sobre as contas do Prefeito?
+  verso: Dois terços dos membros da Câmara.
+  base: LOM, art. 32, VII, a
+- id: c08
+  frente: Quantos títulos de Cidadão Honorário cabem em uma sessão legislativa?
+  verso: No máximo dez.
+  base: LOM, art. 32, XIV
+- id: c09
+  frente: Vereador nomeado Secretário Municipal perde o mandato?
+  verso: Não. Fica licenciado automaticamente e pode optar pela remuneração do mandato.
+  base: LOM, art. 41, I
+- id: c10
+  frente: Quais as seis espécies de norma da Lei Orgânica?
+  verso: Emenda, lei complementar, lei ordinária, lei delegada, decreto legislativo e resolução.
+  base: LOM, art. 47
+- id: c11
+  frente: O que é preciso para vender um imóvel do Município?
+  verso: Interesse público justificado, avaliação, autorização da Câmara e concorrência.
+  base: LOM, art. 107, I
+- id: c12
+  frente: Como se vende um bem móvel do Município?
+  verso: Com interesse público, avaliação e hasta pública feita por leiloeiro público.
+  base: LOM, art. 107, II
+- id: c13
+  frente: Quais os três tipos de bens imóveis do Município?
+  verso: Dominiais, de uso comum do povo e de uso especial.
+  base: LOM, art. 104
+- id: c14
+  frente: Em quantos dias a cópia do contrato vai à Câmara?
+  verso: Em cinco dias depois da assinatura.
+  base: LOM, art. 100, parágrafo único
+- id: c15
+  frente: Em até quantas parcelas se paga a contribuição de melhoria?
+  verso: Dez, mensais e sucessivas.
+  base: LOM, art. 156, parágrafo único
+- id: c16
+  frente: O Prefeito não enviou a proposta de orçamento. O que a Câmara faz?
+  verso: Prorroga o orçamento em vigor e corrige os valores.
+  base: LOM, art. 164
+- id: c17
+  frente: Quais os dois feriados municipais citados nas Disposições Transitórias?
+  verso: 27 de março, Dia do Município, e 13 de junho, Dia do Padroeiro.
+  base: LOM, Disposições Transitórias, art. 9º (só no material do curso)
+- id: c18
+  frente: A partir de que idade há passe livre no ônibus pela Lei Orgânica?
+  verso: Para maiores de 65 anos.
+  base: LOM, art. 200 (só no material do curso)
+questoes:
+- id: q01
+  enunciado: 'Com base na Lei Orgânica de Itaitinga, associe cada tarefa ao tipo de competência do Município.
+
+
+    1. Privativa
+
+    2. Concorrente
+
+    3. Suplementar
+
+
+    ( ) Fixar a tonelagem máxima permitida a veículos nas vias municipais.
+
+    ( ) Inspecionar e fiscalizar as pedreiras.
+
+    ( ) Estabelecer política de educação para a segurança do trânsito.
+
+    ( ) Criar e organizar a Guarda Municipal.
+
+
+    A sequência correta, de cima para baixo, é:'
+  alternativas:
+  - 1, 2, 2 e 3.
+  - 2, 2, 1 e 3.
+  - 1, 1, 2 e 3.
+  - 1, 2, 3 e 3.
+  - 1, 2, 2 e 1.
+  correta: A
+  base: LOM, arts. 8º, XV, e; 9º, XII e XIV; e 10, II
+  explicacao: 'A tonelagem está no art. 8º, privativo. Pedreiras e educação para o trânsito estão no art. 9º, concorrente.
+    A Guarda está no art. 10, suplementar. A isca é achar que tudo de trânsito é privativo. Dica: Comece pela Guarda,
+    que é a única suplementar da lista. Isso já corta uma opção.'
+  comentarios:
+  - Certa. Segue a ordem dos arts. 8º, 9º, 9º e 10.
+  - Inverte a tonelagem e a educação para o trânsito. A primeira é privativa e a segunda, concorrente.
+  - Põe as pedreiras como privativas. Elas estão no art. 9º, XIV, entre as concorrentes.
+  - Põe a educação para o trânsito como suplementar. Ela é concorrente, do art. 9º, XII.
+  - Põe a Guarda como privativa. Ela é suplementar, do art. 10, II.
+- id: q02
+  enunciado: 'Segundo a Lei Orgânica de Itaitinga, a sessão extraordinária da Câmara exige convocação com antecedência
+    mínima de:'
+  alternativas:
+  - 24 horas, e nela se delibera sobre qualquer matéria da pauta.
+  - 24 horas, e nela só se delibera sobre a matéria da convocação.
+  - 48 horas, e nela só se delibera sobre a matéria da convocação.
+  - 48 horas, e nela se delibera sobre qualquer matéria da pauta.
+  - 72 horas, e nela só se delibera sobre a matéria da convocação.
+  correta: B
+  base: LOM, art. 24, §§ 1º e 2º
+  explicacao: 'São duas regras juntas: aviso pessoal e escrito com 24 horas e votação limitada ao motivo da convocação.
+    As 48 horas aparecem na lei em outros pontos, como o parecer sobre o veto. Dica: Confira as duas metades da
+    frase. A banca acerta uma e erra a outra.'
+  comentarios:
+  - O prazo está certo, mas a votação fica presa à matéria da convocação.
+  - Certa. Reúne o prazo do § 1º e o limite do § 2º.
+  - O limite da votação está certo, mas o prazo é de 24 horas.
+  - 'Erra os dois pontos: são 24 horas e só a matéria da convocação.'
+  - O limite da votação está certo, mas o prazo é de 24 horas, não de 72.
+- id: q03
+  enunciado: 'Suponha que a Câmara de Itaitinga receba parecer pela aprovação das contas do Prefeito e deixe passar
+    60 dias sem votar. De acordo com o texto da Lei Orgânica, essas contas:'
+  alternativas:
+  - ficam sem julgamento até que a Câmara decida votá-las.
+  - são consideradas rejeitadas, por falta de votação.
+  - são consideradas aprovadas, conforme a conclusão do parecer.
+  - voltam ao Conselho de Contas, para novo parecer.
+  - seguem ao Tribunal de Justiça, que fará o julgamento.
+  correta: C
+  base: LOM, art. 32, VII, b
+  explicacao: 'Passados os 60 dias sem decisão, a Lei Orgânica manda seguir a conclusão do parecer. Como ele era
+    pela aprovação, as contas são tidas como aprovadas. Se fosse pela rejeição, seriam rejeitadas. Dica: Volte ao
+    caso e veja se o parecer era pela aprovação ou pela rejeição. A resposta acompanha o parecer.'
+  comentarios:
+  - A lei não deixa o prazo em aberto. Ela fixa 60 dias e diz o que acontece depois.
+  - O silêncio não rejeita por si só. Ele faz valer o parecer, que aqui era favorável.
+  - Certa. A falta de votação faz valer a conclusão do parecer.
+  - Não há segundo parecer nesse caso. Passados os 60 dias sem votação, vale a conclusão do parecer que já existe.
+  - O Tribunal de Justiça julga crime de responsabilidade do Prefeito, não as contas.
+- id: q04
+  enunciado: 'Em 2027, a Câmara de Itaitinga já concedeu dez títulos de Cidadão Honorário. Em novembro, surge proposta
+    para mais um, com apoio de dois terços dos membros. Pela Lei Orgânica, o novo título, na mesma sessão legislativa:'
+  alternativas:
+  - pode ser concedido, porque dois terços dos membros apoiam a proposta.
+  - não pode ser concedido, porque se exige o voto de todos os membros.
+  - pode ser concedido, porque o limite é de quinze títulos.
+  - não pode ser concedido, porque o limite de dez já foi atingido.
+  - pode ser concedido, desde que o Prefeito sancione a proposta.
+  correta: D
+  base: LOM, arts. 17 e 32, XIV
+  explicacao: 'A regra tem duas partes: aprovação por dois terços e teto de dez títulos por sessão legislativa,
+    que dura um ano. Ter os votos não basta quando o teto acabou. Dica: Quando o caso já traz um número usado, procure
+    o teto na lei antes de olhar o quórum.'
+  comentarios:
+  - O quórum está certo, mas ele não afasta o teto de dez títulos.
+  - Não se exige unanimidade. O quórum é de dois terços, e o problema aqui é o teto.
+  - 'O número foi trocado: o teto é de dez títulos por sessão legislativa, não de quinze, e os dez já foram concedidos.'
+  - Certa. O teto de dez por sessão legislativa já foi usado.
+  - A concessão é atribuição privativa da Câmara, sem sanção do Prefeito.
+- id: q05
+  enunciado: 'Conforme a Lei Orgânica de Itaitinga, desde a expedição do diploma, e não só a partir da posse, o
+    vereador não poderá:'
+  alternativas:
+  - ser diretor de empresa que goze de favor decorrente de contrato público.
+  - exercer função remunerada em empresa favorecida por contrato público.
+  - patrocinar causa em que entidade pública municipal seja interessada.
+  - ser titular de mais de um cargo ou mandato público.
+  - manter contrato com autarquia municipal sem cláusulas uniformes.
+  correta: E
+  base: LOM, art. 39, I, a, e II
+  explicacao: 'O contrato com entidade pública é vedado desde o diploma, salvo cláusulas uniformes, que são iguais
+    para todos. As outras quatro proibições existem, mas só começam com a posse. Dica: Contrato e emprego vêm primeiro,
+    no diploma. Empresa, causa e acúmulo vêm depois, na posse.'
+  comentarios:
+  - 'A proibição existe, mas começa na posse: art. 39, II, a.'
+  - 'Também começa na posse: art. 39, II, a, parte final.'
+  - 'A proibição de patrocinar causa começa na posse: art. 39, II, c.'
+  - 'A proibição de acumular mandatos ou cargos começa na posse: art. 39, II, d.'
+  - Certa. Contratar está no inciso I, que vale desde a diplomação.
+- id: q06
+  enunciado: 'O Prefeito de Itaitinga enviou a proposta de orçamento dentro do prazo. A Câmara, porém, não a devolveu
+    no tempo previsto. Nesse caso, a Lei Orgânica determina que:'
+  alternativas:
+  - o Executivo promulgue a proposta na forma original.
+  - a Câmara prorrogue o orçamento em vigor, com correção dos valores.
+  - o Executivo promulgue a proposta com os cortes que julgar necessários.
+  - a Mesa da Câmara promulgue a proposta na forma original.
+  - o Executivo prorrogue por decreto o orçamento em vigor.
+  correta: A
+  base: LOM, arts. 164 e 165
+  explicacao: 'Quando a falha é da Câmara, vale a proposta que o Prefeito enviou, sem mudança. A prorrogação do
+    orçamento antigo é a saída para a falha oposta, a do Prefeito. Dica: Descubra primeiro quem falhou. A solução
+    vem do outro Poder.'
+  comentarios:
+  - Certa. A omissão foi da Câmara, e o art. 165 manda promulgar o texto como foi enviado.
+  - 'Isso vale quando o Prefeito não envia a proposta: art. 164.'
+  - O texto sai na forma original, sem cortes novos.
+  - 'A forma original está certa, mas trocou quem promulga: é o Executivo, e não a Mesa da Câmara, que foi quem
+    falhou.'
+  - A lei não prevê esse decreto. O orçamento velho só é prorrogado no caso do art. 164, pela Câmara.
+- id: q07
+  enunciado: 'A Prefeitura de Itaitinga assinou um contrato de obra. Segundo a Lei Orgânica, a cópia do inteiro
+    teor deve ser remetida à Câmara Municipal e ao Conselho de Contas no prazo de:'
+  alternativas:
+  - cinco dias antes da assinatura.
+  - cinco dias após a assinatura.
+  - dez dias após a assinatura.
+  - quinze dias após a assinatura.
+  - trinta dias após a assinatura.
+  correta: B
+  base: LOM, art. 100, parágrafo único
+  explicacao: 'O prazo é de cinco dias, contados depois da assinatura. Quinze dias é o prazo máximo para fornecer
+    certidão, e a banca gosta de trocar os dois. Dica: Contrato tem prazo curto, 5. Certidão tem prazo maior, 15.'
+  comentarios:
+  - O número está certo, mas o prazo corre depois da assinatura.
+  - Certa. É o prazo do parágrafo único do art. 100.
+  - 'O número foi trocado: a cópia do contrato deve ser enviada em cinco dias após a assinatura, não em dez.'
+  - Quinze dias é o prazo da certidão, no art. 91.
+  - Trinta dias não é o prazo de remessa de contrato.
+- id: q08
+  enunciado: 'Sobre os direitos dos servidores na Lei Orgânica de Itaitinga, analise as assertivas.
+
+
+    I. A cada cinco anos de efetivo exercício, há licença remunerada de três meses para curso de capacitação profissional.
+
+    II. Quem frequenta curso superior pode ter a carga horária reduzida em até duas horas, dispensada a compensação.
+
+    III. O servidor que atua como mesário em eleição municipal tem dispensa de dois dias úteis de serviço.
+
+    IV. O servidor é dispensado do expediente no dia do seu aniversário.
+
+
+    Estão corretas:'
+  alternativas:
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, III e IV, apenas.
+  - III e IV, apenas.
+  - I, II e IV, apenas.
+  correta: C
+  base: LOM, arts. 117, IV, e 118, IV, VIII e IX
+  explicacao: 'Só a assertiva II erra. A redução de até duas horas existe, a critério da administração, mas o horário
+    precisa ser compensado. Dica: Desconfie de "dispensada" e "vedada". Uma palavra dessas inverte a regra.'
+  comentarios:
+  - Inclui a II, que dispensa a compensação. A lei exige compensar.
+  - Inclui a II, que erra na compensação, e deixa de fora a I e a IV.
+  - Certa. A I, a III e a IV repetem os arts. 117 e 118.
+  - As duas estão certas, mas falta a I, que também está.
+  - Inclui a II, que erra na compensação, e deixa de fora a III.
+- id: q09
+  enunciado: 'Assinale o ato que NÃO faz parte do processo legislativo municipal descrito no art. 47 da Lei Orgânica
+    de Itaitinga:'
+  alternativas:
+  - Resolução.
+  - Lei delegada.
+  - Decreto legislativo.
+  - Medida provisória.
+  - Lei complementar.
+  correta: D
+  base: LOM, art. 47, I a VI
+  explicacao: 'O artigo lista seis espécies: emenda, lei complementar, lei ordinária, lei delegada, decreto legislativo
+    e resolução. A medida provisória existe na Constituição Federal, mas não nessa lista. Dica: Se o ato lembra
+    o Presidente da República, confira se o Município também o tem.'
+  comentarios:
+  - 'A resolução faz parte do processo legislativo: está no inciso VI do art. 47. A questão pede o ato que ficou
+    de fora.'
+  - Está na lista, no inciso IV. O Prefeito a elabora com delegação da Câmara.
+  - 'O decreto legislativo faz parte da lista: está no inciso V do art. 47. O ato que ficou de fora é a medida provisória.'
+  - Certa. A medida provisória não está nos seis incisos do art. 47.
+  - 'A lei complementar faz parte da lista: está no inciso II do art. 47. O ato que ficou de fora é a medida provisória.'
+- id: q10
+  enunciado: 'Segundo a Lei Orgânica de Itaitinga, as escolas municipais devem oferecer aos alunos noções de:'
+  alternativas:
+  - trânsito, Direito Civil e história local.
+  - navegação, Defesa Civil e história local.
+  - trânsito, Defesa Civil e história estrangeira.
+  - mineração, Defesa Civil e história local.
+  - trânsito, Defesa Civil e história local.
+  correta: E
+  base: LOM, parte da educação, arts. 208 a 222 (segundo o material do curso)
+  explicacao: 'São três temas ligados à vida na cidade: trânsito, Defesa Civil e história local. As erradas trocam
+    só um deles. Dica: Leia os três itens de cada opção. A troca pode estar em uma única palavra.'
+  comentarios:
+  - Troca Defesa Civil por Direito Civil, que é ramo do Direito.
+  - Defesa Civil e história local estão certas, mas a navegação entrou no lugar do trânsito.
+  - Trânsito e Defesa Civil estão certos, mas a história que a escola deve ensinar é a local, e não a estrangeira.
+  - Troca trânsito por mineração. A pedra marca a cidade, mas não está nesse trecho.
+  - Certa. Traz os três temas da parte de educação da Lei Orgânica.
+  conferido: false
+  motivo: O texto da Lei Orgânica que a Câmara deixa ler termina no art. 168. Só o material do curso traz esta regra.

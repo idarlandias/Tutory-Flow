@@ -88,10 +88,14 @@ class QuestaoSimulado:
     texto: str = ""  # texto de apoio, ja resolvido
     dica: str = ""
     conferido: bool = True
+    comentarios: tuple[str, ...] = ()  # um por alternativa, na ordem da prova
 
     @property
     def letras(self) -> str:
         return LETRAS[: len(self.alternativas)]
+
+    def comentario_de(self, letra: str) -> str:
+        return self.comentarios[LETRAS.index(letra)] if self.comentarios else ""
 
     @property
     def certa(self) -> str:
@@ -116,6 +120,8 @@ class Simulado:
     observacao: str = ""
     aviso: str = ""
     conferido_em: str = ""
+    tema: str = ""  # cenario; vazio = pelo nome da prova
+    do_banco: bool = False
     _por_numero: dict[int, QuestaoSimulado] = field(default_factory=dict, compare=False, repr=False)
 
     @property
@@ -157,12 +163,20 @@ def _inteiro(valor, onde: str) -> int:
 
 def ler_arquivo(caminho: Path) -> Simulado:
     dados = yaml.safe_load(caminho.read_text(encoding="utf-8")) or {}
-    nome = caminho.name
+    simulado = montar(dados, caminho.name, acervo.ler_comentarios(caminho))
+    if caminho.stem != simulado.chave:
+        raise SimuladoInvalido(f"{caminho.name}: o arquivo deve se chamar {simulado.chave}.yaml")
+    return simulado
+
+
+def montar(dados: dict, nome: str, extras: dict | None = None, do_banco: bool = False) -> Simulado:
+    """Valida os dados de uma prova e monta o `Simulado` (arquivo ou banco)."""
+    if not isinstance(dados, dict):
+        raise SimuladoInvalido(f"{nome}: esperava um objeto com os campos da prova")
+    extras = extras or {}
     chave = str(dados.get("chave", ""))
     if not CHAVE_VALIDA.match(chave):
         raise SimuladoInvalido(f"{nome}: chave invalida ({chave!r}); use letras minusculas e hifen")
-    if caminho.stem != chave:
-        raise SimuladoInvalido(f"{nome}: o arquivo deve se chamar {chave}.yaml")
 
     quantas = _inteiro(dados.get("alternativas"), f"{nome}: alternativas")
     if quantas not in QUANTAS_ALTERNATIVAS:
@@ -244,6 +258,12 @@ def ler_arquivo(caminho: Path) -> Simulado:
             apoio = textos[q["texto"]]
         if not isinstance(q.get("conferido", True), bool):
             raise SimuladoInvalido(f"{onde}: conferido deve ser true ou false")
+        try:
+            comentarios = acervo.comentarios_da_questao(
+                q.get("comentarios"), extras.get(str(numero)), alternativas, onde
+            )
+        except acervo.ConteudoInvalido as erro:
+            raise SimuladoInvalido(str(erro)) from None
         questoes.append(
             QuestaoSimulado(
                 numero=numero,
@@ -258,6 +278,7 @@ def ler_arquivo(caminho: Path) -> Simulado:
                 dica=_linhas(q["dica"], f"{onde}.dica") if q.get("dica") else "",
                 fonte=_linhas(q.get("fonte"), f"{onde}.fonte"),
                 conferido=q.get("conferido", True),
+                comentarios=comentarios,
             )
         )
     if not questoes:
@@ -277,6 +298,12 @@ def ler_arquivo(caminho: Path) -> Simulado:
             f"{nome}: conferido_em precisa ser uma data AAAA-MM-DD (veio {conferido!r})"
         ) from None
 
+    from app.services import temas
+
+    tema = str(dados.get("tema") or "").strip()
+    if tema and tema not in temas.TEMAS:
+        raise SimuladoInvalido(f"{nome}: tema desconhecido ({tema!r}); use um de {sorted(temas.TEMAS)}")
+
     return Simulado(
         chave=chave,
         nome=_linhas(dados.get("nome"), f"{nome}: nome"),
@@ -290,6 +317,8 @@ def ler_arquivo(caminho: Path) -> Simulado:
         observacao=" ".join(str(dados.get("observacao") or "").split()),
         aviso=" ".join(str(dados.get("aviso") or "").split()),
         conferido_em=conferido,
+        tema=tema,
+        do_banco=do_banco,
         _por_numero={q.numero: q for q in questoes},
     )
 
@@ -304,16 +333,29 @@ def _tudo() -> dict[str, Simulado]:
     return {s.chave: s for s in sorted(achados, key=lambda s: (s.nome, s.chave))}
 
 
+# Provas que chegaram pelo banco (app/services/pacotes.py)
+_banco: dict[str, Simulado] = {}
+
+
+def usar_do_banco(simulados: dict[str, Simulado]) -> None:
+    global _banco
+    _banco = dict(simulados)
+
+
+def do_repositorio(chave: str) -> bool:
+    return chave in _tudo()
+
+
 def recarregar() -> None:
     _tudo.cache_clear()
 
 
 def todos() -> list[Simulado]:
-    return list(_tudo().values())
+    return [*_tudo().values(), *_banco.values()]
 
 
 def por_chave(chave: str) -> Simulado | None:
-    return _tudo().get(chave)
+    return _tudo().get(chave) or _banco.get(chave)
 
 
 def sem_marcas(texto: str) -> str:

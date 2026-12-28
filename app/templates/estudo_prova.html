@@ -1,86 +1,96 @@
-{% extends "base.html" %}
-{% block titulo %}Mini-simulado · Tutory-Flow{% endblock %}
-{% block largura %}max-w-2xl{% endblock %}
+{% extends "visual_base.html" %}
+{# Uma questao do quiz. Antes de responder: so o enunciado e as alternativas.
+   Depois: a correcao com o porque de cada alternativa, e um botao para seguir. #}
+{% block titulo %}Questão {{ atual.ordem }} · Quiz · Tutory-Flow{% endblock %}
+{% from "partials/quiz.html" import ico, figura, ouvir, velocidade, enunciado, corrigidas, a_conferir %}
+{% block tema %}{{ tema.chave }}{% endblock %}
+{% block topo %}{% endblock %}
+{% block barra %}{% endblock %}
+{% set feita = atual.marcada != '' %}
+{% set certa = atual.marcada == questao.correta %}
+{% block palco_classe %}{{ ('tem-folha acertou' if certa else 'tem-folha errou') if feita }}{% endblock %}
+{% block palco_extra %}{% if feita %} data-nova="1"{% endif %}{% endblock %}
 
-{% block conteudo %}
-{% set total = respostas | length %}
-{% set feitas = total - (em_branco | length) %}
-<p class="mb-2 text-xs text-slate-500"><a href="/estudo/{{ conteudo.chave }}" class="hover:text-sky-400">&larr; {{ conteudo.rotulo|pt }} &middot; resumo</a></p>
-<div class="mb-3 flex items-end justify-between gap-3">
-  <div class="min-w-0">
-    <h1 class="text-xl font-semibold leading-snug">Mini-simulado</h1>
-    <p class="truncate text-sm text-slate-400">{{ conteudo.titulo|pt }}</p>
+{% block palco %}
+<header class="campo">
+  <div class="centro">
+    <div class="barra-q">
+      <a class="redondo" href="/estudo/{{ conteudo.chave }}" aria-label="Sair do quiz. O que você respondeu fica guardado.">{{ ico('x') }}</a>
+      <div class="passos" role="img" aria-label="{{ respostas | selectattr('marcada') | list | length }} de {{ respostas | length }} respondidas">
+        {% for p in passos %}<i class="{{ p }}"></i>{% endfor %}
+      </div>
+      {% if seguidas >= 2 %}<span class="seguidas" title="{{ seguidas }} acertos seguidos">{{ figura('icone-fogo', '', 48) }}{{ seguidas }}<span class="so-voz"> acertos seguidos</span></span>{% endif %}
+      <span class="conta" aria-hidden="true">{{ atual.ordem }} de {{ respostas | length }}</span>
+    </div>
+    <div class="materia-q">
+      {{ figura('icone-' ~ tema.chave, '', 104) }}
+      <p><span class="so-voz">Questão {{ atual.ordem }} de {{ respostas | length }}.</span> {{ (conteudo.titulo|pt).split(' (')[0] }}{% if prova.tipo == 'erros' %}<br>Refazendo as que você errou{% endif %}</p>
+      {{ ouvir('#questao') }}
+    </div>
+    <div id="pergunta">
+      {% if questao.texto %}
+      <details class="apoio-q" open>
+        <summary>Texto de apoio {{ ico('baixo') }}</summary>
+        <blockquote>{{ questao.texto | textoprova }}</blockquote>
+      </details>
+      {% endif %}
+      {{ enunciado(questao.enunciado) }}
+      {% import "partials/vigencia.html" as vig with context %}
+      {{ vig.etiqueta(questao.chave) }}
+    </div>
   </div>
-  <p class="shrink-0 text-sm text-slate-400"><span class="text-lg font-bold text-slate-100">{{ feitas }}</span>/{{ total }} respondidas</p>
+</header>
+
+<div class="centro">
+  {% if not feita %}
+  {# o formulario fica vazio aqui e os botoes apontam para ele: assim o Ouvir
+     le as alternativas (ele pula o que esta dentro de form) #}
+  <form id="marcar" method="post" action="/estudo/prova/{{ prova.id }}/responder" data-troca data-ficar>
+    <input type="hidden" name="ordem" value="{{ atual.ordem }}">
+  </form>
+  <ul class="alternativas" aria-label="Alternativas">
+    {% for a in alternativas %}
+    <li><button class="alt" form="marcar" name="posicao" value="{{ a.posicao }}"><span class="lente">{{ a.letra }}</span> <span class="texto"><span class="diz">{{ a.texto | textoprova }}</span></span></button></li>
+    {% endfor %}
+  </ul>
+  <p class="fraco" style="margin: 18px 0 40px">Tocou, valeu: a correção aparece na hora.</p>
+  {% else %}
+  {{ corrigidas(alternativas) }}
+  <section class="explica">
+    <div class="cabeca"><h2>Por quê</h2>{{ ouvir('#comentario') }}</div>
+    <div class="corpo" id="comentario">
+      <p>{{ questao.explicacao }}</p>
+    </div>
+    {% if questao.trecho %}<blockquote class="trecho">"{{ questao.trecho }}"</blockquote>{% endif %}
+    {{ vig.resposta(questao.chave) }}
+    {% if not questao.conferido %}{{ a_conferir(questao.motivo) }}{% endif %}
+    <p class="fonte">Base: {{ questao.base }}</p>
+    {{ velocidade() }}
+  </section>
+  {% endif %}
 </div>
 
-{# navegacao: um botao por questao. Respondida = cheia; em branco = contorno;
-   a atual tem anel. O numero esta sempre escrito: a cor nao e o unico sinal. #}
-<nav class="mb-4 grid grid-cols-10 gap-1.5" aria-label="Questões">
-  {% for r in respostas %}
-  <a href="/estudo/prova/{{ prova.id }}?q={{ r.ordem }}"
-     class="flex h-9 items-center justify-center rounded-lg text-sm font-semibold
-            {{ 'bg-sky-600 text-white' if r.marcada else 'border border-slate-700 text-slate-400' }}
-            {{ 'ring-2 ring-sky-400 ring-offset-2 ring-offset-transparent' if r.ordem == atual.ordem }}"
-     {% if r.ordem == atual.ordem %}aria-current="step"{% endif %}
-     title="Questão {{ r.ordem }}: {{ 'respondida' if r.marcada else 'em branco' }}">{{ r.ordem }}</a>
-  {% endfor %}
-</nav>
+{# o que o botao Ouvir da pergunta le: enunciado e alternativas #}
+<div id="questao" hidden>
+  {% if questao.texto %}<p>{{ questao.texto }}</p>{% endif %}
+  <p>{{ questao.enunciado }}</p>
+  {% for a in alternativas %}<p>{{ a.letra }}: {{ a.texto }}</p>{% endfor %}
+</div>
 
-<article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-4 sm:p-5">
-  <p class="text-[11px] font-bold uppercase tracking-widest text-slate-500">Questão {{ atual.ordem }} de {{ total }}</p>
-
-  {% if questao.texto %}
-  <blockquote class="mt-3 rounded-xl border-l-4 border-sky-500 bg-slate-800/50 p-3 text-[15px] leading-relaxed text-slate-200">
-    {{ questao.texto }}
-  </blockquote>
-  {% endif %}
-
-  <p class="mt-3 text-[17px] font-medium leading-snug">{{ questao.enunciado }}</p>
-  {% import "partials/vigencia.html" as vig with context %}
-  {{ vig.etiqueta(questao.chave) }}
-
-  <form method="post" action="/estudo/prova/{{ prova.id }}/responder" class="mt-4">
-    <input type="hidden" name="ordem" value="{{ atual.ordem }}">
-    <fieldset class="space-y-2">
-      <legend class="sr-only">Alternativas</legend>
-      {% for a in alternativas %}
-      <label class="block cursor-pointer">
-        <input type="radio" name="posicao" value="{{ a.posicao }}" class="peer sr-only" required
-               {% if a.marcada %}checked{% endif %}>
-        <span class="flex items-start gap-3 rounded-xl border border-slate-700 p-3 text-[15px] leading-snug
-                     peer-checked:border-sky-500 peer-checked:bg-sky-500/10 peer-focus-visible:ring-2 peer-focus-visible:ring-sky-400">
-          <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-slate-600 text-xs font-bold text-slate-300">{{ 'ABCDE'[a.posicao] }}</span>
-          <span class="min-w-0 pt-0.5">{{ a.texto }}</span>
-        </span>
-      </label>
-      {% endfor %}
-    </fieldset>
-    <button class="mt-4 w-full rounded-xl bg-sky-600 px-4 py-3 text-sm font-bold text-white hover:bg-sky-500">
-      {{ 'Trocar a resposta' if atual.marcada else 'Responder' }}{% if em_branco and not (em_branco == [atual.ordem]) %} e ir para a próxima{% endif %}
-    </button>
-  </form>
-</article>
-
-{# ---------- entregar ---------- #}
-<section class="mt-4 rounded-2xl border border-slate-800 bg-slate-900/60 p-4">
-  {% if em_branco %}
-  <p class="text-sm text-slate-300">
-    {{ 'Falta' if em_branco | length == 1 else 'Faltam' }} {{ em_branco | length }} {{ 'questão' if em_branco | length == 1 else 'questões' }}.
-    <span class="text-slate-400">Em branco conta como erro.</span>
-  </p>
-  <form method="post" action="/estudo/prova/{{ prova.id }}/entregar" class="mt-2"
-        onsubmit="return confirm('Entregar com {{ em_branco | length }} em branco? Elas contam como erro.')">
-    <button class="rounded-lg border border-slate-700 px-3 py-2 text-sm text-slate-300 hover:text-sky-400">Entregar assim mesmo</button>
-  </form>
-  {% else %}
-  <p class="text-sm text-slate-300">Tudo respondido. Você ainda pode voltar e trocar alguma resposta.</p>
-  <form method="post" action="/estudo/prova/{{ prova.id }}/entregar" class="mt-3">
-    <button class="w-full rounded-xl bg-emerald-600 px-4 py-3 text-sm font-bold text-white hover:bg-emerald-500">
-      Entregar e ver o resultado
-    </button>
-  </form>
-  {% endif %}
-  <p class="mt-3 text-xs text-slate-500">Para passar: 8 acertos em 10 (80%). O gabarito comentado aparece depois da entrega.</p>
-</section>
+{% if feita %}
+<div class="folha {{ 'certa' if certa else 'errada' }}">
+  <div class="centro">
+    <span class="farol">{{ ico('certo' if certa else 'x') }}</span>
+    <p class="fala" role="status"><b>{{ 'Certa!' if certa else 'Errada' }}</b>
+      {% if not certa %}A certa é {{ letra_certa }}{% elif seguidas >= 2 %}{{ seguidas }} seguidas{% else %}Leia o porquê{% endif %}</p>
+    {% if proxima %}
+    <a class="b1" data-troca data-segue href="/estudo/prova/{{ prova.id }}?q={{ proxima }}">Próxima {{ ico('seta') }}</a>
+    {% else %}
+    <form method="post" action="/estudo/prova/{{ prova.id }}/entregar">
+      <button class="b1" data-segue>Ver o resultado {{ ico('seta') }}</button>
+    </form>
+    {% endif %}
+  </div>
+</div>
+{% endif %}
 {% endblock %}

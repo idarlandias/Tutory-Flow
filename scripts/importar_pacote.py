@@ -15,7 +15,12 @@ O que a conversao faz, e por que:
     `trecho` e inventado: o arquivo sai com `aviso` dizendo isso.
   - as alternativas sao reordenadas para o gabarito se espalhar pelas letras
     (no pacote ele vem como foi escrito). O app embaralha de novo a cada prova.
-  - HTML simples do pacote (<b>, <br>, <mark>, <sup>...) vira texto.
+  - HTML simples do pacote (<b>, <br>, <mark>, <sup>...) vira texto. No enunciado e nas
+    alternativas a quebra de linha e o destaque ficam ("\n" e `**...**`): "o termo
+    destacado" e os itens I, II e III dependem deles.
+  - `comentario_alternativas`, `conferido` e `motivo_a_conferir` (pacote de Itaitinga de
+    28/12/2026) acompanham a questao; os comentarios seguem a troca de lugar das
+    alternativas.
   - `aulas_estrategia` (links do Drive) fica de fora.
 
 Os simulados completos do pacote (campo `simulados`) viram app/simulados/<id>.yaml,
@@ -181,6 +186,15 @@ ASSUNTOS: dict[str, list[str]] = {
     "it2": ["Lei Organica do Municipio de Itaitinga"],
     "it3": ["Lei Organica do Municipio de Itaitinga"],
     "it4": ["Estatuto dos Servidores de Itaitinga (Lei 386/2010)"],
+    "it5": ["Estatuto dos Servidores de Itaitinga (Lei 386/2010)"],
+    "it6": ["Estatuto dos Servidores de Itaitinga (Lei 386/2010)"],
+    "it7": ["Estatuto dos Servidores de Itaitinga (Lei 386/2010)"],
+    "it8": ["Lei Organica do Municipio de Itaitinga"],
+    "it9": ["Administracao municipal e datas comemorativas de Itaitinga"],
+    "it10": [
+        "Geografia, municipios vizinhos e economia de Itaitinga",
+        "Historia, emancipacao e fundacao de Itaitinga",
+    ],
     "lo1": ["Raciocinio logico e nocoes de logica"],
     "lo2": ["Raciocinio logico e nocoes de logica", "Sequencias, padroes e progressoes (PA e PG)"],
     "lo3": ["Regra de tres simples e porcentagem", "Conjuntos numericos e operacoes fundamentais"],
@@ -337,17 +351,28 @@ def _numero(ident: str) -> str:
     return f"{n.group(1)}{int(n.group(2)):02d}"
 
 
+def _comentarios(q: dict, letras: str) -> list[str]:
+    """Um comentario por alternativa, na ordem das letras; vazio se nao houver."""
+    brutos = q.get("comentario_alternativas") or []
+    if brutos and [c["letra"] for c in brutos] != list(letras):
+        raise ValueError(f"{q.get('id')}: comentarios fora de ordem")
+    return [limpar(c["texto"]) for c in brutos]
+
+
 def _questoes(assunto: dict) -> tuple[list[dict], dict[str, str]]:
     textos: dict[str, str] = {}
     saida = []
     for i, q in enumerate(assunto["questoes"]):
-        alternativas = [limpar(a["texto"]) for a in q["alternativas"]]
+        alternativas = [em_linhas(a["texto"]) for a in q["alternativas"]]
         letras = LETRAS[: len(alternativas)]
         if [a["letra"] for a in q["alternativas"]] != list(letras):
             raise ValueError(f"{q['id']}: letras fora de ordem")
         # espalha o gabarito: a certa troca de lugar com a da letra da vez
         de, para = letras.index(q["gabarito"]), i % len(letras)
         alternativas[de], alternativas[para] = alternativas[para], alternativas[de]
+        comentarios = _comentarios(q, letras)
+        if comentarios:
+            comentarios[de], comentarios[para] = comentarios[para], comentarios[de]
         nova = {"id": _numero(q["id"])}
         if q.get("texto_base"):
             apoio = limpar(q["texto_base"])
@@ -358,12 +383,18 @@ def _questoes(assunto: dict) -> tuple[list[dict], dict[str, str]]:
         if q.get("dica"):
             explicacao += f" Dica: {limpar(q['dica'])}"
         nova.update(
-            enunciado=limpar(q["enunciado"]),
+            enunciado=em_linhas(q["enunciado"]),
             alternativas=alternativas,
             correta=letras[para],
             base=limpar(q["fonte"]),
             explicacao=explicacao,
         )
+        if comentarios:
+            nova["comentarios"] = comentarios
+        if q.get("conferido") is False:
+            nova["conferido"] = False
+            if q.get("motivo_a_conferir"):
+                nova["motivo"] = limpar(q["motivo_a_conferir"])
         saida.append(nova)
     return saida, textos
 
@@ -463,6 +494,9 @@ def converter_simulado(simulado: dict, gerado_em: str) -> dict:
             nova["dica"] = em_linhas(q["dica"])
         nova["fonte"] = em_linhas(q["fonte"])
         nova["conferido"] = bool(q.get("conferido"))
+        comentarios = _comentarios(q, letras)
+        if comentarios:
+            nova["comentarios"] = comentarios
         questoes.append(nova)
     saida = {
         "chave": ident,

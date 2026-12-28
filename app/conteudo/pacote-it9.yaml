@@ -1,0 +1,454 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-it9
+origem: pacote
+nome: Administração, Guarda, Demutran e datas (Leis municipais 971, 1.003, 1.005, 1.006, 1.025 e 1.047/2025)
+assunto: Administracao municipal e datas comemorativas de Itaitinga
+rotulo: Itaitinga
+fonte:
+  nome: Diário Oficial 1274/2025, Lei 971/2025 (estrutura administrativa); Diário Oficial 1462/2025, Lei 1.047/2025;
+    Diário Oficial 1374/2025, Leis 1.005 e 1.006/2025 (Guarda) e mais 16
+  url: https://itaitinga.ce.gov.br/diariooficial.php?id=1312
+  conferido_em: '2026-12-28'
+aviso: 'Conteúdo importado da página de estudos em 28/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Das
+  Leis 639/2019, 652/2020, 673/2021, 678/2021, 790/2022 e 923 a 925/2024 só consegui ler a ementa oficial, que é
+  o resumo no topo da lei. Os feriados de 27 de março e 13 de junho estão nas Disposições Transitórias da Lei Orgânica,
+  segundo o curso, mas o texto que consegui abrir não chega até lá. Nomes de quem ocupa cargo valem para dezembro
+  de 2026: a Mesa da Câmara muda, então confira perto da prova.'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: A banca tende a trocar o número da lei, o órgão que decide e a data. Perde ponto quem confunde Regimento
+      Disciplinar com Corregedoria, defesa prévia com recurso e Santo Antônio com São José.
+- titulo: Quem governa, em dezembro de 2026
+  pontos:
+  - texto: 'Prefeito: Antônio Marcos Tavares. Vice: Celso Henrique Martins Rodrigues. O mandato vai de 01/01/2025
+      a 31/12/2028.'
+    base: Galeria de Gestores
+  - texto: Marcos Tavares era Vice de Paulo César Feitosa Arrais. Consta como Prefeito desde 08/08/2022 e foi eleito
+      para o cargo em 2024.
+    base: Galeria de Gestores
+  - texto: 'Câmara: a página oficial lista 15 parlamentares na 9ª Legislatura, de 2025 a 2028. O texto publicado
+      da Lei Orgânica ainda fala em 13.'
+    base: Site da Câmara; LOM, art. 14
+  - texto: 'Presidente da Câmara em dezembro de 2026: Mauro Jegue, nome parlamentar. A Mesa Diretora muda. Confira
+      de novo na semana da prova.'
+    base: Site da Câmara, Mesa Diretora
+- titulo: Como a Prefeitura se divide
+  pontos:
+  - texto: A Lei 971, de 13/03/2025, organiza a administração direta e revogou a Lei 284/2006.
+    base: Lei 971/2025, art. 73
+  - texto: 'Área meio dá apoio: Finanças e Planejamento, e Administração. Área fim atende a população, como Saúde
+      e Educação.'
+    base: Lei 971/2025, arts. 23, II, e 24
+  - texto: 'Assessoramento direto: Gabinete do Prefeito, Gabinete do Vice, Controladoria e Ouvidoria Geral, e Procuradoria
+      Geral.'
+    base: Lei 971/2025, art. 24
+  - texto: A Lei 1.047, de 15/12/2025, pôs Cultura e Turismo na área fim, que passou de 8 para 9 secretarias.
+    base: Lei 1.047/2025, art. 1º
+  - texto: O Gabinete do Vice não tem autonomia orçamentária nem financeira e fica vinculado ao Gabinete do Prefeito.
+    base: Lei 1.047/2025, art. 3º
+- titulo: Segurança e Guarda Municipal
+  pontos:
+  - texto: A Secretaria de Segurança e Trânsito coordena a Guarda Municipal, a Guarda Patrimonial, a Defesa Civil
+      e o Demutran.
+    base: Lei 971/2025, art. 53, XIII
+  - texto: A Guarda foi criada pela Lei 639, de 09/12/2019. Em 2021 ganhou o nome de Polícia Municipal. Em 2022
+      a mudança foi revogada.
+    base: Leis 639/2019, 730/2021 e 790/2022
+  - texto: 'Defesa Civil: a Lei 673, de 15/01/2021, criou a Coordenadoria, de sigla COMPDECI, e o Conselho Municipal
+      de Proteção e Defesa Civil.'
+    base: Lei 673/2021, ementa
+- titulo: Disciplina da Guarda
+  pontos:
+  - texto: 'Regimento Disciplinar: as infrações são leves, médias e graves. Não existe gravíssima, como há no CTB.'
+    base: Lei 1.005/2025, art. 10
+  - texto: 'Suspensão: até 90 dias. Na primeira infração média é de 1 dia. Na primeira grave, 5 dias.'
+    base: Lei 1.005/2025, art. 17
+  - texto: Quem entra na Guarda já começa classificado no comportamento bom. Excelente exige 4 anos sem nenhuma
+      punição.
+    base: Lei 1.005/2025, arts. 99 e 100
+  - texto: 'Corregedoria: setor autônomo e independente, que apura as infrações dos guardas.'
+    base: Lei 1.006/2025, art. 1º
+  - texto: 'Corregedor-Geral: nomeado pelo Prefeito, que antes consulta o Secretário. É bacharel em Direito, de
+      fora da Guarda, com mandato de 2 anos e uma prorrogação.'
+    base: Lei 1.006/2025, art. 3º
+- titulo: Demutran, defesa prévia e Jari
+  pontos:
+  - texto: O Demutran é o órgão executivo de trânsito da cidade. A Lei 652/2020 o instituiu e a Lei 1.003, de 09/07/2025,
+      reescreveu as regras.
+    base: Lei 1.003/2025, arts. 1º e 2º
+  - texto: 'Defesa prévia: uma comissão, presidida pelo Diretor Geral, decide se a autuação é mantida ou cancelada.'
+    base: Lei 1.003/2025, arts. 5º, III, e 17, I
+  - texto: 'Jari: julga recurso contra a penalidade. Tem 3 titulares: um da Procuradoria, um servidor efetivo do
+      órgão que multou e um de entidade ligada ao trânsito.'
+    base: Lei 1.003/2025, arts. 13 e 14
+  - texto: O mandato na Jari é de no mínimo 2 anos. Quem a integra não pode compor o Cetran, que é o conselho estadual
+      de trânsito.
+    base: Lei 1.003/2025, arts. 14, § 3º, e 15, § 1º
+- titulo: Datas, símbolos e cultura
+  pontos:
+  - texto: Santo Antônio é o padroeiro da cidade, com festejos de 1º a 13 de junho. São José, em 19 de março, é
+      o do Estado.
+    base: Site da Prefeitura
+  - texto: 'Corpus Christi é feriado municipal de data móvel: a quinta-feira seguinte ao domingo da Santíssima Trindade.'
+    base: Lei 1.025/2025, art. 1º
+  - texto: 'Hino: autor Alex Bessa Daniel e arranjo do maestro Jardilino Maciel. Brasão e bandeira estão na Lei
+      961/2025, que não trata do hino.'
+    base: Site da Prefeitura; Lei 961/2025
+- titulo: Lei por lei
+  pontos:
+  - texto: '639/2019 — Data: 09/12/2019; O que fez: Criou a Guarda Municipal'
+  - texto: '652/2020 — Data: 13/08/2020; O que fez: Instituiu o Demutran e a Jari'
+  - texto: '673/2021 — Data: 15/01/2021; O que fez: Criou a coordenadoria e o conselho de defesa civil'
+  - texto: '730/2021 — Data: 25/06/2021; O que fez: Deu à Guarda o nome de Polícia Municipal'
+  - texto: '790/2022 — Data: 11/02/2022; O que fez: Revogou a Lei 730'
+  - texto: '961/2025 — Data: 20/02/2025; O que fez: Instituiu brasão e bandeira'
+  - texto: '971/2025 — Data: 13/03/2025; O que fez: Organizou a administração direta'
+  - texto: '1.003/2025 — Data: 09/07/2025; O que fez: Alterou a Lei 652, do Demutran'
+  - texto: '1.005/2025 — Data: 12/08/2025; O que fez: Regimento Disciplinar da Guarda'
+  - texto: '1.006/2025 — Data: 12/08/2025; O que fez: Corregedoria da Guarda'
+  - texto: '1.025/2025 — Data: 26/09/2025; O que fez: Corpus Christi como feriado municipal'
+  - texto: '1.047/2025 — Data: 15/12/2025; O que fez: Alterou a Lei 971'
+  - texto: As datas são as das leis, e não as da publicação no Diário Oficial.
+- titulo: Defesa prévia ou Jari?
+  pontos:
+  - texto: 'Discute — Comissão de Defesa Prévia: A autuação; Jari: A penalidade aplicada'
+  - texto: 'Quem compõe — Comissão de Defesa Prévia: Presidente e membros designados pelo Diretor Geral; Jari: 3
+      titulares, nomeados pelo Prefeito'
+  - texto: 'Quem preside — Comissão de Defesa Prévia: O Diretor Geral do Demutran; Jari: Qualquer integrante, a
+      critério de quem nomeia'
+  - texto: 'Base — Comissão de Defesa Prévia: Lei 1.003/2025, arts. 5º, 17 e 18; Jari: Lei 1.003/2025, arts. 13
+      a 15'
+- titulo: Calendário e patrimônio
+  pontos:
+  - texto: '25 de setembro — O que é: A semana que inclui este dia é a de Educação e Segurança no Trânsito; Lei:
+      1.099/2026'
+  - texto: '22 de novembro — O que é: Dia do Músico; Lei: 1.104/2026'
+  - texto: 'Primeira semana de abril — O que é: Semana de conscientização sobre o autismo; Lei: 810/2022'
+  - texto: 'Biblioteca e Mercado Central — O que é: Patrimônio cultural; Lei: 678/2021'
+  - texto: 'Tapioca de mandioca — O que é: Patrimônio imaterial; Lei: 678/2021'
+  - texto: 'Marcha para Jesus — O que é: Patrimônio cultural imaterial; Lei: 923/2024'
+  - texto: 'Caminhada de São José — O que é: Patrimônio cultural imaterial; Lei: 924/2024'
+  - texto: 'Trezenas de Santo Antônio — O que é: Patrimônio cultural imaterial; Lei: 925/2024'
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Leis 1.005 e 1.006. A primeira diz o que é infração. A segunda cria quem apura. As duas são de 12/08/2025.
+  - texto: Meio e fim. Finanças e Administração são área meio. Segurança e Trânsito é área fim.
+    base: Lei 971/2025, art. 24
+  - texto: Autuação e penalidade. Contra a autuação, defesa prévia. Contra a penalidade, Jari.
+    base: Lei 1.003/2025, arts. 13 e 17
+  - texto: Mínimo e máximo. Na Jari, 2 anos é o mandato mínimo. Na Corregedoria, são 2 anos com uma só prorrogação.
+  - texto: Caminhada e Trezenas. A Caminhada é de São José. As Trezenas são de Santo Antônio.
+    base: Leis 924 e 925/2024
+  - texto: 13 e 15 vereadores. Treze é o texto publicado da Lei Orgânica. Quinze é a composição atual no site da
+      Câmara.
+flashcards:
+- id: c01
+  frente: Que lei organiza hoje a administração direta de Itaitinga?
+  verso: A Lei 971/2025, alterada pela Lei 1.047/2025.
+  base: Lei 971/2025; Lei 1.047/2025
+- id: c02
+  frente: Quais são as duas secretarias da área meio?
+  verso: Finanças e Planejamento, e Administração.
+  base: Lei 971/2025, art. 24
+- id: c03
+  frente: Que secretaria a Lei 1.047/2025 incluiu na estrutura?
+  verso: A Secretaria de Cultura e Turismo.
+  base: Lei 1.047/2025, art. 1º
+- id: c04
+  frente: Que lei criou a Guarda Municipal?
+  verso: A Lei 639, de 09/12/2019.
+  base: Câmara Municipal, ementa da Lei 639/2019
+- id: c05
+  frente: A que órgão a Lei 639/2019 vinculava a Guarda no texto original?
+  verso: À Chefia de Gabinete. Hoje quem a coordena é a Secretaria de Segurança e Trânsito.
+  base: Curso, sobre a Lei 639/2019; Lei 971/2025, art. 53
+- id: c06
+  frente: Que lei devolveu à Guarda o nome original?
+  verso: A Lei 790/2022, que revogou a Lei 730/2021.
+  base: Lei 790/2022, ementa
+- id: c07
+  frente: Como o Regimento Disciplinar da Guarda classifica as infrações?
+  verso: Leves, médias e graves.
+  base: Lei 1.005/2025, art. 10
+- id: c08
+  frente: Qual é o prazo máximo de suspensão de um guarda?
+  verso: 90 dias.
+  base: Lei 1.005/2025, art. 17
+- id: c09
+  frente: Quem nomeia o Corregedor-Geral da Guarda?
+  verso: O Prefeito, após consulta ao Secretário.
+  base: Lei 1.006/2025, art. 3º
+- id: c10
+  frente: O Corregedor-Geral pode ser guarda do quadro?
+  verso: Não. Deve ser de fora da Guarda e bacharel em Direito.
+  base: Lei 1.006/2025, art. 3º
+- id: c11
+  frente: Quem preside a Comissão de Defesa Prévia do Demutran?
+  verso: O Diretor Geral do Demutran.
+  base: Lei 1.003/2025, art. 5º, III
+- id: c12
+  frente: Quantos titulares tem a Jari?
+  verso: Três. A suplência é facultativa.
+  base: Lei 1.003/2025, art. 14, § 2º
+- id: c13
+  frente: Que CNH a lei exige para o cargo de agente de trânsito?
+  verso: CNH ou permissão, no mínimo nas categorias A e B.
+  base: Lei 1.003/2025, art. 33, VI
+- id: c14
+  frente: O que a Lei 673/2021 criou?
+  verso: A COMPDECI e o Conselho Municipal de Proteção e Defesa Civil.
+  base: Lei 673/2021, ementa
+- id: c15
+  frente: Quem era o Vice-Prefeito em dezembro de 2026?
+  verso: Celso Henrique Martins Rodrigues.
+  base: Prefeitura, Galeria de Gestores
+- id: c16
+  frente: Quais feriados municipais a Lei Orgânica traz nas Disposições Transitórias?
+  verso: 27 de março, Dia do Município, e 13 de junho, Dia do Padroeiro.
+  base: Curso, sobre o art. 9º das Disposições Transitórias
+- id: c17
+  frente: Quem é o autor do hino de Itaitinga?
+  verso: Alex Bessa Daniel. O arranjo é do maestro Jardilino Maciel.
+  base: Site da Prefeitura, O Município
+- id: c18
+  frente: Que bens a Lei 678/2021 reconheceu?
+  verso: A Biblioteca, o Mercado Central e a tapioca de mandioca.
+  base: Lei 678/2021, ementa
+questoes:
+- id: q01
+  enunciado: 'A Lei Municipal nº 1.047/2025 acrescentou um parágrafo único ao art. 24 da Lei nº 971/2025. Segundo
+    esse parágrafo, o Gabinete do Vice-Prefeito:'
+  alternativas:
+  - não possui autonomia orçamentária e financeira e está vinculado ao Gabinete do Prefeito.
+  - não possui autonomia orçamentária e financeira e está vinculado à Secretaria de Administração.
+  - possui autonomia orçamentária e financeira e está vinculado ao Gabinete do Prefeito.
+  - possui autonomia orçamentária, mas não financeira, e está vinculado ao Gabinete do Prefeito.
+  - não possui autonomia orçamentária e financeira e está vinculado à Câmara Municipal.
+  correta: A
+  base: Lei 971/2025, art. 24, parágrafo único, incluído pela Lei 1.047/2025, art. 3º
+  explicacao: 'O parágrafo tem duas ideias: o Gabinete do Vice não tem autonomia e fica ligado ao Gabinete do Prefeito.
+    As iscas acertam uma delas e trocam a outra. Dica: Quando a frase tem duas partes, confira uma de cada vez e
+    corte quem errar qualquer delas.'
+  comentarios:
+  - 'Reúne as duas ideias do parágrafo: sem autonomia e vinculado ao Gabinete do Prefeito.'
+  - A falta de autonomia está certa. O vínculo é que é com o Gabinete do Prefeito.
+  - Tirou o "não". O vínculo está certo, mas a lei nega a autonomia.
+  - A lei nega as duas autonomias, a orçamentária e a financeira.
+  - A Câmara é outro Poder. O vínculo é com o Gabinete do Prefeito.
+- id: q02
+  enunciado: 'Uma professora consultou, em dezembro de 2026, a página oficial da Câmara Municipal de Itaitinga e
+    contou os parlamentares da 9ª Legislatura (2025 a 2028). O total encontrado foi de:'
+  alternativas:
+  - '13.'
+  - '15.'
+  - '11.'
+  - '17.'
+  - '21.'
+  correta: B
+  base: Site da Câmara Municipal, Mesa Diretora e parlamentares (consulta em 28/12/2026); LOM, art. 14
+  explicacao: 'O site da Câmara lista 15 parlamentares. O número 13 está no texto publicado da Lei Orgânica, art.
+    14, e só serve se o enunciado perguntar por esse texto. Dica: Leia de onde vem o dado: "página da Câmara" pede
+    o número atual, "Lei Orgânica" pede o texto.'
+  comentarios:
+  - É o número do texto publicado da Lei Orgânica, e não o da composição atual.
+  - É o total que aparece na página da Câmara para a legislatura de 2025 a 2028.
+  - Não corresponde à página da Câmara nem à Lei Orgânica.
+  - Passa em dois a composição atual, que é de 15.
+  - Passa em seis a composição atual, que é de 15.
+- id: q03
+  enunciado: 'Associe cada lei municipal ao que ela fez em relação à Guarda de Itaitinga.
+
+
+    1. Lei nº 639/2019
+
+    2. Lei nº 730/2021
+
+    3. Lei nº 790/2022
+
+    4. Lei nº 1.005/2025
+
+    5. Lei nº 1.006/2025
+
+
+    ( ) Instituiu o Regimento Disciplinar Interno.
+
+    ( ) Revogou a lei que dera o nome de Polícia Municipal.
+
+    ( ) Dispôs sobre a criação da Guarda.
+
+    ( ) Criou a Corregedoria.
+
+    ( ) Assegurou o uso do nome Polícia Municipal.
+
+
+    A sequência correta, de cima para baixo, é:'
+  alternativas:
+  - 5, 3, 1, 4 e 2.
+  - 4, 2, 1, 5 e 3.
+  - 4, 3, 1, 5 e 2.
+  - 1, 3, 4, 5 e 2.
+  - 4, 3, 5, 1 e 2.
+  correta: C
+  base: Leis municipais 639/2019, 730/2021, 790/2022, 1.005/2025 e 1.006/2025
+  explicacao: 'A ordem do tempo ajuda: criação em 2019, novo nome em 2021, volta do nome em 2022 e as duas leis
+    de disciplina em 2025. A troca mais provável é entre a 1.005 e a 1.006. Dica: Comece pelo par em que você tem
+    certeza. Só com a criação da Guarda, em 2019, duas opções já caem.'
+  comentarios:
+  - Inverteu as duas de 2025. O Regimento é a 1.005 e a Corregedoria é a 1.006.
+  - Inverteu 730 e 790. A de 2021 deu o nome e a de 2022 a revogou.
+  - Todas as ligações batem com as ementas das cinco leis.
+  - Trocou a Lei 639, que criou a Guarda, pela Lei 1.005, que trouxe o Regimento.
+  - Trocou a criação da Guarda, de 2019, pela criação da Corregedoria, de 2025.
+- id: q04
+  enunciado: 'O Corregedor-Geral da Guarda Municipal de Itaitinga cumpriu dois anos de mandato e teve esse mandato
+    prorrogado uma vez, por mais dois anos. Ao fim desse período, pediu nova prorrogação. Conforme a Lei Municipal
+    nº 1.006/2025, o pedido:'
+  alternativas:
+  - pode ser aceito, porque a lei admite duas prorrogações.
+  - não pode ser aceito, porque a lei proíbe qualquer prorrogação.
+  - pode ser aceito, desde que a Câmara Municipal concorde.
+  - não pode ser aceito, porque a lei admite uma única prorrogação.
+  - pode ser aceito, porque a lei não limita as prorrogações.
+  correta: D
+  base: Lei 1.006/2025, art. 3º
+  explicacao: 'O mandato é de dois anos e pode ser prorrogado uma única vez, por igual período. Ele já usou essa
+    vez. Dica: Duas opções negam o pedido. Decida pelo motivo, e não só pelo "não".'
+  comentarios:
+  - São dois anos de mandato, e não duas prorrogações. A lei permite só uma.
+  - A conclusão acerta, mas o motivo não. A lei permite uma prorrogação.
+  - A lei não prevê voto da Câmara. Quem nomeia é o Prefeito, após consulta ao Secretário.
+  - O limite é de uma prorrogação, por igual período, e ela já foi usada.
+  - 'A lei limita, sim: o art. 3º permite uma única prorrogação, por igual período, e ele já a usou.'
+- id: q05
+  enunciado: 'De acordo com o Regimento Disciplinar Interno da Guarda Municipal de Itaitinga (Lei nº 1.005/2025),
+    as infrações disciplinares, segundo a complexidade, classificam-se em:'
+  alternativas:
+  - leves, médias, graves e gravíssimas.
+  - leves, graves e gravíssimas.
+  - leves e graves.
+  - médias, graves e gravíssimas.
+  - leves, médias e graves.
+  correta: E
+  base: Lei 1.005/2025, art. 10
+  explicacao: 'O Regimento usa três níveis. A isca é a escala do CTB, que tem quatro e inclui a gravíssima. Dica:
+    Quem estuda para os dois cargos deve separar: gravíssima é do CTB.'
+  comentarios:
+  - Essa é a escala das infrações de trânsito no CTB. O Regimento não tem gravíssima.
+  - Tirou a média e pôs a gravíssima, que o Regimento não prevê.
+  - Faltou a média, que tem lista própria no art. 12.
+  - Média e grave estão certas, mas tirou a leve e pôs a gravíssima, que é da escala do CTB e não do Regimento.
+  - São os três níveis do art. 10, com listas nos arts. 11, 12 e 13.
+- id: q06
+  enunciado: 'Um motociclista foi autuado por agente do Demutran de Itaitinga. A penalidade ainda não foi aplicada,
+    e ele quer mostrar que o auto tem erro no preenchimento. Conforme a Lei Municipal nº 1.003/2025, decidir se
+    essa autuação será mantida ou cancelada cabe à:'
+  alternativas:
+  - Comissão de Defesa Prévia.
+  - Junta Administrativa de Recursos de Infrações.
+  - Corregedoria da Guarda Municipal.
+  - Célula de Educação de Trânsito.
+  - Procuradoria Geral do Município.
+  correta: A
+  base: Lei 1.003/2025, arts. 13 e 17, I
+  explicacao: 'Ainda não existe penalidade, só autuação. Nesse momento atua a Comissão de Defesa Prévia. A Jari
+    entra depois, contra a penalidade já aplicada. Dica: Sublinhe no caso em que etapa ele está: autuação ou penalidade.'
+  comentarios:
+  - Avalia a defesa prévia e decide se a autuação é mantida ou cancelada.
+  - A Jari julga recurso contra penalidade, que neste caso ainda não existe.
+  - A Corregedoria apura falta de guarda, e não infração de condutor.
+  - Essa célula cuida de campanhas e de educação nas escolas.
+  - A Procuradoria indica um membro da Jari, mas não decide a defesa prévia.
+- id: q07
+  enunciado: 'Nos termos da Lei Municipal nº 1.003/2025, além de um representante da Procuradoria Geral do Município
+    e de um servidor efetivo do órgão que impôs a penalidade, a Jari de Itaitinga terá como titular um representante:'
+  alternativas:
+  - da Câmara Municipal, indicado pelo seu Presidente.
+  - de entidade da sociedade ligada à área de trânsito.
+  - do Conselho Estadual de Trânsito, com nível superior.
+  - da Guarda Municipal, indicado pelo Corregedor-Geral.
+  - da Secretaria de Finanças, com conhecimento em arrecadação.
+  correta: B
+  base: Lei 1.003/2025, art. 14, I a III e § 3º
+  explicacao: 'A Jari junta três olhares: o jurídico, da Procuradoria, o do órgão que multou e o da sociedade. É
+    essa terceira cadeira que a questão pede. Dica: Guarde a trinca: Procuradoria, órgão que multou e sociedade.'
+  comentarios:
+  - A lei não dá cadeira à Câmara Municipal. A terceira vaga é de entidade da sociedade ligada ao trânsito.
+  - É a terceira cadeira, e a lei pede no mínimo o nível médio.
+  - 'É o contrário: quem integra a Jari não pode compor o Cetran.'
+  - A Guarda não tem cadeira própria na Jari. A terceira vaga é de entidade da sociedade ligada ao trânsito.
+  - A Secretaria de Finanças não aparece na composição.
+- id: q08
+  enunciado: 'Com base nas páginas oficiais da Prefeitura e na legislação de Itaitinga, analise as assertivas sobre
+    as datas do Município.
+
+
+    I. O aniversário do Município é comemorado em 27 de março.
+
+    II. Os festejos de Santo Antônio, padroeiro da cidade, vão de 1º a 13 de junho.
+
+    III. São José, festejado em 19 de março, é o padroeiro do Município.
+
+    IV. Corpus Christi é feriado municipal instituído por lei de 2025.
+
+
+    Estão corretas:'
+  alternativas:
+  - I e II, apenas.
+  - III e IV, apenas.
+  - I, II e IV, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  correta: C
+  base: Site da Prefeitura, O Município e notícia de 02/06/2025; Lei 1.025/2025, art. 1º
+  explicacao: 'Só a assertiva III erra. São José aparece no site da Prefeitura como padroeiro do Estado. O padroeiro
+    de Itaitinga é Santo Antônio. Dica: Dois santos e dois territórios: Santo Antônio é da cidade, São José é do
+    Estado.'
+  comentarios:
+  - 'Deixou de fora a IV, que está certa: é a Lei 1.025/2025.'
+  - A III está errada, porque São José é padroeiro do Estado.
+  - As três estão certas. Só a III fica de fora, porque São José é padroeiro do Estado, e o da cidade é Santo Antônio.
+  - Incluiu a III, que é falsa, e esqueceu a II, que é verdadeira.
+  - A III é falsa e derruba a opção que aceita as quatro.
+- id: q09
+  enunciado: 'Uma escola de Itaitinga quer fazer palestras dentro da Semana Municipal de Educação e Segurança no
+    Trânsito, criada pela Lei nº 1.099/2026. Todos os anos, ela deve reservar a semana que inclui o dia:'
+  alternativas:
+  - 27 de março.
+  - 19 de março.
+  - 22 de novembro.
+  - 25 de setembro.
+  - 13 de junho.
+  correta: D
+  base: Lei 1.099/2026, art. 1º
+  explicacao: 'A lei escolheu a semana em que cai 25 de setembro, o Dia Nacional do Trânsito. As outras datas existem
+    no calendário da cidade, mas por outros motivos. Dica: Ligue o tema à data nacional. Trânsito é 25 de setembro,
+    no CTB e na lei da cidade.'
+  comentarios:
+  - Essa data é o aniversário do Município. A semana do trânsito é a que inclui 25 de setembro, Dia Nacional do
+    Trânsito.
+  - Essa data é o dia de São José. A semana do trânsito é a que inclui 25 de setembro, Dia Nacional do Trânsito.
+  - Essa data é o Dia do Músico, da Lei 1.104/2026. A lei do trânsito usa a semana que inclui 25 de setembro.
+  - É o Dia Nacional do Trânsito, referência usada pelo art. 1º.
+  - É o último dia dos festejos de Santo Antônio.
+- id: q10
+  enunciado: 'Segundo a Galeria de Gestores da Prefeitura de Itaitinga, com dados de dezembro de 2026, o Vice-Prefeito
+    no mandato de 2025 a 2028 é:'
+  alternativas:
+  - Antônio Marcos Tavares.
+  - José Neto Marques de Oliveira.
+  - Mauro Tavares Cavalcante.
+  - Abel Cercelino Rangel Júnior.
+  - Celso Henrique Martins Rodrigues.
+  correta: E
+  base: Prefeitura de Itaitinga, Galeria de Gestores
+  explicacao: 'Celso Henrique Martins Rodrigues é o Vice desde 01/01/2025. As iscas são nomes que já foram Vice
+    em outros períodos. Dica: Todos os nomes são reais. O que decide é o período do mandato.'
+  comentarios:
+  - 'Trocou o período e o cargo: ele foi Vice de 2021 a 2022 e hoje é o Prefeito. O Vice atual é Celso Henrique.'
+  - 'Trocou o período: ele foi Vice de 2017 a 2020. No mandato de 2025 a 2028, o Vice é Celso Henrique.'
+  - Foi Vice de 1997 a 2002 e Prefeito em 2003 e 2004.
+  - Foi Vice de 2009 a 2012 e Prefeito de 2013 a 2020.
+  - É o nome da galeria para o mandato de 01/01/2025 a 31/12/2028.

@@ -4,9 +4,12 @@ Funciona nos dois mundos: SQLite em arquivo (uso local) e Postgres gerenciado
 (Cloud Run + Neon). Quem decide e a `TUTORY_DATABASE_URL` / `TUTORY_DB_PATH`
 resolvida em config.py — aqui so ajustamos o que cada banco precisa.
 """
+import logging
 from collections.abc import Iterator
 
-from sqlalchemy import create_engine, event
+
+from sqlalchemy import create_engine, event, text
+from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 from app.config import settings
@@ -69,3 +72,25 @@ def init_db() -> None:
     from app import models  # noqa: F401  (registra as tabelas no metadata)
 
     Base.metadata.create_all(bind=engine)
+    if not usando_sqlite:
+        _fechar_api_publica()
+
+
+def _fechar_api_publica() -> None:
+    """No Supabase, tabela do schema `public` sem Row Level Security fica
+    aberta na API REST do projeto. As de hoje ja estao fechadas; esta e a
+    garantia para a tabela que o `create_all` acabou de criar. Sem politica
+    nenhuma, a API nao le nada, e o app segue igual, porque e o dono da tabela.
+    """
+    abertas = text(
+        "select c.relname from pg_class c join pg_namespace n on n.oid = c.relnamespace "
+        "where n.nspname = current_schema() and c.relkind = 'r' and not c.relrowsecurity "
+        "and pg_get_userbyid(c.relowner) = current_user"
+    )
+    try:
+        with engine.begin() as conexao:
+            for nome in conexao.scalars(abertas).all():
+                if nome in Base.metadata.tables:  # so as deste app
+                    conexao.execute(text(f'alter table "{nome}" enable row level security'))
+    except SQLAlchemyError as erro:
+        logging.getLogger("tutory").warning("RLS nao conferida: %s", type(erro).__name__)

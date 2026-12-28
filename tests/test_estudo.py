@@ -14,6 +14,7 @@ from datetime import date, datetime, timedelta
 
 import pytest
 from fastapi.testclient import TestClient
+from markupsafe import escape
 from sqlalchemy import select
 
 from app.database import Base, SessionLocal, engine
@@ -417,6 +418,7 @@ def test_mini_simulado_completo_ate_dominar_na_trilha(cliente, ctb):
     tela = cliente.get(destino)
     assert tela.status_code == 200 and "Questão 1 de 10" in tela.text
     assert "Gabarito comentado" not in tela.text, "gabarito só depois da entrega"
+    assert "Por quê" not in tela.text and 'class="alt fim' not in tela.text, "sem correcao antes da resposta"
 
     with SessionLocal() as db:
         prova = db.get(ProvaEstudo, prova_id)
@@ -432,9 +434,9 @@ def test_mini_simulado_completo_ate_dominar_na_trilha(cliente, ctb):
             follow_redirects=False,
         )
         assert r.status_code == 303
-    # respondeu a ultima: fica nela, com o botao de entregar
+    # respondeu a ultima: fica nela, corrigida, com o botao do resultado
     assert r.headers["location"].endswith("?q=10")
-    assert "Entregar e ver o resultado" in cliente.get(r.headers["location"]).text
+    assert "Ver o resultado" in cliente.get(r.headers["location"]).text
     assert cliente.post(
         f"/estudo/prova/{prova_id}/responder", data={"ordem": 1, "posicao": 9}
     ).status_code == 422
@@ -490,6 +492,74 @@ def test_mini_simulado_completo_ate_dominar_na_trilha(cliente, ctb):
     )
     assert r.status_code == 200 and "8/10" in r.text
     assert f'hx-post="/metas/{exercicio}/concluir"' not in cliente.get(f"/estudo/prova/{prova_id}").text
+
+
+def _abrir(cliente, chave=CTB) -> tuple[int, list[tuple[int, int, str]]]:
+    """Abre um quiz: (id, [(ordem, posicao da certa, chave da questao)])."""
+    r = cliente.post(f"/estudo/{chave}/mini", follow_redirects=False)
+    prova_id = int(r.headers["location"].rsplit("/", 1)[1])
+    with SessionLocal() as db:
+        return prova_id, [
+            (x.ordem, x.embaralho.index(acervo.questao(x.questao_chave).correta), x.questao_chave)
+            for x in db.get(ProvaEstudo, prova_id).respostas
+        ]
+
+
+def _marcar(cliente, prova_id, ordem, posicao):
+    return cliente.post(f"/estudo/prova/{prova_id}/responder", data={"ordem": ordem, "posicao": posicao})
+
+
+def test_quiz_corrige_na_hora_e_a_primeira_resposta_e_a_que_vale(cliente):
+    prova_id, gabarito = _abrir(cliente)
+    ordem, certa, chave = gabarito[0]
+    questao = acervo.questao(chave)
+    errada = (certa + 1) % len(questao.alternativas)
+    tela = _marcar(cliente, prova_id, ordem, errada).text
+    assert "Errada" in tela and f"A certa é {LETRAS[certa]}" in tela and "a que você marcou" in tela
+    # o comentario de cada alternativa esta la, e o de cada uma junto dela
+    for letra, texto in zip(questao.letras, questao.alternativas):
+        i = tela.index(f'<p class="diz">{escape(texto)}')
+        assert str(escape(questao.comentario(letra))) in tela[i:tela.index("</li>", i)]
+    assert str(escape(questao.explicacao)) in tela and f"?q={ordem + 1}" in tela
+    assert 'name="posicao"' not in tela, "respondida nao oferece marcar de novo"
+    # com o gabarito na tela, trocar nao vale
+    _marcar(cliente, prova_id, ordem, certa)
+    with SessionLocal() as db:
+        marcada = db.get(ProvaEstudo, prova_id).respostas[0]
+        assert marcada.embaralho.index(marcada.marcada) == errada
+    ordem, certa, _ = gabarito[1]
+    assert "Certa!" in _marcar(cliente, prova_id, ordem, certa).text
+    # saiu e voltou: abre na primeira em branco
+    assert "Questão 3 de 10" in cliente.get(f"/estudo/prova/{prova_id}").text
+    assert f'href="/estudo/prova/{prova_id}"' in cliente.get("/estudo").text, "Estudo oferece continuar"
+    cliente.post(f"/estudo/prova/{prova_id}/entregar")
+
+
+def test_refazer_so_as_erradas_nao_mexe_no_dominado(cliente):
+    prova_id, gabarito = _abrir(cliente)
+    for ordem, certa, _ in gabarito:
+        _marcar(cliente, prova_id, ordem, certa if ordem > 4 else (certa + 1) % 5)
+    # refazer antes de entregar nao abre nada
+    r = cliente.post(f"/estudo/prova/{prova_id}/refazer", follow_redirects=False)
+    assert r.headers["location"] == f"/estudo/prova/{prova_id}"
+    resultado = cliente.post(f"/estudo/prova/{prova_id}/entregar").text
+    assert "Ainda não passou" in resultado and "Refazer as 4 que errei" in resultado
+    assert "faltaram 2 acertos" in resultado
+
+    r = cliente.post(f"/estudo/prova/{prova_id}/refazer", follow_redirects=False)
+    nova = int(r.headers["location"].rsplit("/", 1)[1])
+    with SessionLocal() as db:
+        prova = db.get(ProvaEstudo, nova)
+        assert prova.tipo == estudo.ERROS and prova.total == 4
+        assert {x.questao_chave for x in prova.respostas} == {c for o, _, c in gabarito if o <= 4}
+        certas = [(x.ordem, x.embaralho.index(acervo.questao(x.questao_chave).correta)) for x in prova.respostas]
+    for ordem, certa in certas:
+        _marcar(cliente, nova, ordem, certa)
+    assert "Zerou os erros!" in cliente.post(f"/estudo/prova/{nova}/entregar").text
+    with SessionLocal() as db:
+        # 4 de 4 na rodada de erros nao vira "dominado": vale o quiz de 6 em 10
+        ultima = estudo.ultimas_provas(db)[CTB]
+        assert ultima.id == prova_id and not estudo.passou(ultima)
 
 
 def test_hoje_e_cartao_da_meta_levam_ao_estudo(cliente, ctb):

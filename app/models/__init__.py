@@ -26,6 +26,7 @@ from app.models.entities import (
 )
 from app.models.apoio import Anotacao, AulaConteudo
 from app.models.lei_seca import TentativaLeiSeca
+from app.models.quiz import PacoteQuiz
 from app.models.simulado import RespostaSimulado, SimuladoFeito
 
 __all__ = [
@@ -45,6 +46,7 @@ __all__ = [
     "LeiSecaTexto",
     "Meta",
     "OpcoesPlano",
+    "PacoteQuiz",
     "Plano",
     "ProvaEstudo",
     "Registro",

@@ -1,0 +1,162 @@
+{
+ "q01": {
+  "confere": "cd70544a",
+  "comentarios": [
+   "É uma pergunta, e pergunta não pode ser julgada verdadeira ou falsa.",
+   "É uma ordem. Ordem se cumpre ou não, mas não é verdadeira nem falsa.",
+   "A frase afirma algo que dá para julgar, e nesse caso é verdadeira. Isso faz dela uma proposição.",
+   "É uma exclamação, que mostra um sentimento. Não dá para dizer se é V ou F.",
+   "É uma sentença aberta: só dá para julgar depois de saber quanto vale o x."
+  ]
+ },
+ "q02": {
+  "confere": "b6aece86",
+  "comentarios": [
+   "As duas partes foram negadas, mas o conectivo ficou no e. Na negação do e, ele vira ou.",
+   "Para negar o e, negam-se as duas partes e o conectivo vira ou. Basta uma falhar para a frase original cair.",
+   "O conectivo foi trocado, mas faltou negar as duas partes.",
+   "A negação do e não vira se, então. A forma certa é não P ou não Q.",
+   "Só a segunda parte foi negada e o e ficou. É preciso negar as duas e trocar por ou."
+  ]
+ },
+ "q03": {
+  "confere": "c94953e4",
+  "comentarios": [
+   "As partes foram negadas, mas o ou ficou. Na negação do ou, o conectivo vira e.",
+   "O conectivo mudou para e, mas faltou negar as duas partes.",
+   "Essa frase é equivalente à original, não a negação dela. Negar pede as duas partes negadas com e.",
+   "Para o ou ser falso, as duas partes precisam ser falsas. Por isso negam-se as duas e usa-se e.",
+   "Aplicar a multa já torna a frase original verdadeira. Na negação, as duas partes têm de ser negadas."
+  ]
+ },
+ "q04": {
+  "confere": "3c5b24ab",
+  "comentarios": [
+   "A condicional só é falsa se chove e a pista não molha. Por isso se mantém a primeira, entra o e e nega-se a segunda.",
+   "A negação da condicional não é outra frase com se. O certo é P e não Q.",
+   "Negar só o fim e manter o se não nega a frase. É preciso trocar o se por e: chove e a pista não molha.",
+   "A parte negada está trocada: mantém-se que chove e nega-se que a pista fica molhada.",
+   "Essa forma, não P ou Q, equivale à frase original. A negação é P e não Q."
+  ]
+ },
+ "q05": {
+  "confere": "8cbad69d",
+  "comentarios": [
+   "A ordem foi invertida sem negar. O condutor pode parar por outro motivo, então o sentido muda.",
+   "As partes foram negadas sem inverter a ordem. Com o sinal verde, ele ainda pode parar.",
+   "O e afirma que as duas coisas acontecem. A frase original só diz o que ocorre se o sinal estiver vermelho.",
+   "A troca por ou pede negar a primeira parte e manter a segunda. Aqui se fez o contrário.",
+   "É a contrapositiva: inverte a ordem e nega as duas partes. A tabela-verdade é a mesma."
+  ]
+ },
+ "q06": {
+  "confere": "d3df35e4",
+  "comentarios": [
+   "O e afirma que as duas coisas ocorrem. A condicional equivale a não P ou Q.",
+   "Nega a primeira, troca o se por ou e mantém a segunda. Essa forma tem a mesma tabela-verdade.",
+   "A negação ficou na parte errada. Nega-se estuda e mantém-se é aprovado.",
+   "Só a primeira parte é negada, e o conectivo é ou, não e.",
+   "Aqui a ordem foi invertida sem negar. Para inverter é preciso negar as duas: se não é aprovado, então não estuda."
+  ]
+ },
+ "q07": {
+  "confere": "fa4501b9",
+  "comentarios": [
+   "O e exige as duas partes verdadeiras, e Q é falsa.",
+   "É o único caso em que a condicional é falsa: primeira parte verdadeira e segunda falsa.",
+   "O se e somente se pede valores iguais. P é V e Q é F, então dá falso.",
+   "Para o ou basta uma parte verdadeira, e P é verdadeira.",
+   "P é verdadeira, então a negação dela é falsa."
+  ]
+ },
+ "q08": {
+  "confere": "08d5bd05",
+  "comentarios": [
+   "Com V e V a condicional é verdadeira: a promessa foi cumprida.",
+   "Se a primeira parte é falsa, a condicional já é verdadeira.",
+   "É o único caso falso: a condição aconteceu e o resultado prometido não veio.",
+   "Com a primeira parte falsa, a condicional é verdadeira, mesmo que a segunda também seja falsa.",
+   "Existe um caso falso, sim: quando P é V e Q é F."
+  ]
+ },
+ "q09": {
+  "confere": "538af93a",
+  "comentarios": [
+   "Nenhum vai longe demais. Para derrubar o todo basta um agente sem uniforme.",
+   "Dizer que todo agente não usa é o mesmo que dizer nenhum usa. Basta um que não use.",
+   "Algum usa não contraria todo usa. Para negar, é preciso que algum não use.",
+   "A frase só inverte a ordem dos termos e não nega nada. A negação é algum agente não usa.",
+   "Um único agente sem uniforme já torna falso o todo. Por isso a negação usa algum não."
+  ]
+ },
+ "q10": {
+  "confere": "fe09f13a",
+  "comentarios": [
+   "Se é falso que alguém faltou, então ninguém faltou. A negação de algum é nenhum.",
+   "Algum não faltou pode ser verdade junto com algum faltou. Então uma frase não nega a outra.",
+   "Se todos faltaram, a frase original continua verdadeira. Negar algum pede nenhum.",
+   "Nem todo faltou só diz que alguém compareceu. Ainda pode haver faltas, e a negação exige nenhuma.",
+   "Se um faltou, a frase original é verdadeira. A negação precisa dizer que nenhum faltou."
+  ]
+ },
+ "q11": {
+  "confere": "fe2fd0dc",
+  "comentarios": [
+   "Ser brasileiro não basta: um paulista é brasileiro e não é cearense. É condição necessária, não suficiente.",
+   "Não é preciso ser cearense para ser brasileiro. Ser cearense é a condição suficiente.",
+   "A parte do se é a suficiente: ser cearense já garante ser brasileiro.",
+   "É só suficiente. Não é necessária, porque há brasileiros de outros estados.",
+   "Quem não é cearense pode ser brasileiro de outro estado. Negar as partes sem inverter não vale."
+  ]
+ },
+ "q12": {
+  "confere": "a7654f67",
+  "comentarios": [
+   "Se ele tivesse bebido, não poderia dirigir. Como pode, a conclusão é que não bebeu.",
+   "A segunda parte da condicional é falsa, pois ele pode dirigir. Então a primeira também é: não bebeu.",
+   "Dá para concluir, sim: negada a segunda parte, nega-se a primeira.",
+   "As duas coisas juntas contrariam a primeira frase, que diz que quem bebeu não pode dirigir.",
+   "A segunda premissa afirma que ele pode dirigir. A conclusão não pode contrariar uma premissa."
+  ]
+ },
+ "q13": {
+  "confere": "c954f084",
+  "comentarios": [
+   "A rua pode estar molhada por outro motivo, como um cano furado. A frase não volta da rua para a chuva.",
+   "Também não dá para negar a chuva: ela é uma causa possível da rua molhada.",
+   "A premissa diz que a rua está molhada, então essa frase a contraria.",
+   "Saber que a segunda parte é verdadeira não diz nada sobre a primeira. A chuva é possível, não certa.",
+   "A premissa diz que a chuva molha a rua, não que só ela molha."
+  ]
+ },
+ "q14": {
+  "confere": "e4a22785",
+  "comentarios": [
+   "3 é o número de proposições. As linhas são 2 elevado a 3, ou seja, 8.",
+   "6 vem de 2 × 3. A conta é potência: 2 × 2 × 2 = 8.",
+   "9 é 3 elevado a 2, com base e expoente trocados. O certo é 2 elevado a 3 = 8.",
+   "16 linhas são de 4 proposições (2 elevado a 4). Com 3, são 8.",
+   "Cada proposição tem 2 valores, V ou F. Com três, são 2 × 2 × 2 = 8 linhas."
+  ]
+ },
+ "q15": {
+  "confere": "8a498df8",
+  "comentarios": [
+   "Uma das duas partes é sempre verdadeira, e para o ou basta uma. Por isso dá V em todas as linhas.",
+   "P e não P nunca são verdadeiras juntas. Isso é contradição, falsa em todas as linhas.",
+   "P e Q é falsa sempre que uma das duas é falsa.",
+   "A condicional é falsa quando P é V e Q é F, então não é tautologia.",
+   "P ou Q é falsa quando as duas são falsas. A tautologia não pode ter nenhum caso falso."
+  ]
+ },
+ "q16": {
+  "confere": "3faf3f62",
+  "comentarios": [
+   "Com as duas verdadeiras, a exclusiva é falsa. É essa a diferença para o ou comum.",
+   "Com as duas falsas ela é falsa. É preciso que uma, e só uma, seja verdadeira.",
+   "Ou uma, ou outra: ela exige exatamente uma verdadeira.",
+   "Pelo menos uma é a regra do ou comum, que aceita as duas verdadeiras. A exclusiva não aceita.",
+   "Ela é falsa em dois casos: quando as duas são V e quando as duas são F."
+  ]
+ }
+}

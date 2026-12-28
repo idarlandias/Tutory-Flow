@@ -1,0 +1,425 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao: corrija no pacote e importe de novo. A ordem das questoes e
+# das alternativas e a da prova.
+chave: sim-it3
+nome: Itaitinga, simulado 3
+banca: IDIB (estilo)
+alternativas: 5
+duracao_minutos: 30
+total_de_pontos: 15
+minimo_total: 8
+observacao: 'São 15 questões para treino. Na prova real são 5 de Itaitinga, com mínimo de 3. Meta de domínio: 12
+  acertos (80%).'
+conferido_em: '2026-12-28'
+aviso: Simulado importado da página de estudos em 28/12/2026. As questões citam a fonte e trazem comentário, mas
+  não a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei.
+regra:
+- materia: Itaitinga
+  questoes: 15
+  pontos_cada: 1
+  minimo_de_acertos: 8
+questoes:
+- numero: 1
+  materia: Itaitinga
+  assunto: it10
+  enunciado: |-
+    Sobre a Lei Estadual 11.927/1992, que criou o Município de Itaitinga, analise as assertivas.
+
+    I. Seu texto fixou a entrada em vigor para 1º de janeiro de 1993.
+    II. Ela delimitou a área do novo Município, com Guaiúba entre os vizinhos.
+    III. Ela traçou a divisa interna entre o distrito-sede e Gereraú.
+
+    Está correto o que se afirma em:
+  alternativas:
+  - I, apenas.
+  - II, apenas.
+  - I e II, apenas.
+  - I e III, apenas.
+  - II e III, apenas.
+  gabarito: E
+  comentario: A lei valeu desde a publicação, em 27/03/1992. O dia 1º de janeiro de 1993 é o da instalação, e a
+    assertiva I mistura as duas coisas.
+  dica: Vigência é quando a lei passa a valer. Instalação é quando o Município passa a funcionar.
+  fonte: Lei Estadual 11.927/1992, arts. 2º, 3º e 4º; IBGE, formação administrativa
+  conferido: true
+  comentarios:
+  - 'A I é a falsa: a vigência começou na publicação.'
+  - A II está certa, mas a III também está, pelo art. 3º.
+  - A II está certa, mas a I confunde vigência com instalação.
+  - A III está certa, mas a I confunde vigência com instalação.
+  - O art. 2º traz os limites, e o art. 3º, a divisão interna.
+- numero: 2
+  materia: Itaitinga
+  assunto: it10
+  enunciado: |-
+    Associe cada Município vizinho aos marcos de divisa que o memorial de Itaitinga traz na Lei Estadual 16.821/2019.
+
+    1. Fortaleza
+    2. Pacatuba
+    3. Guaiúba
+
+    ( ) Serrote do Bolo e Serrote Esaú
+    ( ) Canteiro central da Avenida Quarto Anel Viário
+    ( ) Centro da Lagoa do Carapió
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 1 e 2.
+  - 3, 2 e 1.
+  - 2, 1 e 3.
+  - 1, 3 e 2.
+  - 2, 3 e 1.
+  gabarito: A
+  comentario: Os serrotes do Bolo e Esaú marcam o limite com Guaiúba. A linha pelo canteiro do Quarto Anel é com
+    Fortaleza. A Lagoa do Carapió fica na divisa com Pacatuba.
+  dica: Comece pela avenida, que combina com a capital. Só duas opções têm o número 1 no meio.
+  fonte: Lei Estadual 16.821/2019, Anexo LXXXVI
+  conferido: true
+  comentarios:
+  - Guaiúba, Fortaleza e Pacatuba, nessa ordem, como na lei.
+  - 'Inverteu os dois últimos: o Quarto Anel é com a capital.'
+  - 'Inverteu o primeiro e o último: a lagoa é com Pacatuba.'
+  - A capital não faz divisa por serrotes. Ela é a do Quarto Anel.
+  - 'Errou os três marcos: os serrotes são com Guaiúba, o Quarto Anel é com Fortaleza, e a lagoa é com Pacatuba.'
+- numero: 3
+  materia: Itaitinga
+  assunto: it10
+  enunciado: |-
+    Sobre a posição de Itaitinga nas divisões regionais, analise as assertivas.
+
+    I. A Lei Complementar Estadual 18/1999 inclui Itaitinga entre os Municípios da Região Metropolitana de Fortaleza.
+    II. No Perfil Municipal 2017 do IPECE, a região de planejamento de Itaitinga é a Grande Fortaleza.
+    III. No Perfil Municipal 2017 do IPECE, a mesorregião de Itaitinga é a Norte Cearense.
+
+    Estão corretas:
+  alternativas:
+  - I, apenas.
+  - III, apenas.
+  - I e II, apenas.
+  - II e III, apenas.
+  - I, II e III.
+  gabarito: C
+  comentario: As duas primeiras repetem a lei e o perfil. A terceira erra a mesorregião, que o perfil chama de Metropolitana
+    de Fortaleza.
+  dica: Todas as divisões regionais de Itaitinga levam o nome Fortaleza. Desconfie da que não leva.
+  fonte: LC Estadual 18/1999, art. 1º; IPECE, Perfil Municipal 2017
+  conferido: true
+  comentarios:
+  - 'A I está certa, mas falta a II: no perfil do IPECE, a região de planejamento é mesmo a Grande Fortaleza.'
+  - 'A III é a única errada: a mesorregião é a Metropolitana de Fortaleza.'
+  - A lei cita Itaitinga, e o perfil traz Grande Fortaleza.
+  - A II está certa, mas a III troca a mesorregião.
+  - 'A III não pode entrar: a mesorregião é a Metropolitana de Fortaleza.'
+- numero: 4
+  materia: Itaitinga
+  assunto: it10
+  enunciado: 'Segundo o registro do IBGE sobre Pacatuba, a Lei Estadual 1.153, de 1951, criou o distrito de Gereraú
+    com terras desmembradas do distrito de:'
+  alternativas:
+  - Guaiúba.
+  - Itapó.
+  - Monguba.
+  - Pavuna.
+  - Água Verde.
+  gabarito: D
+  comentario: Gereraú saiu do distrito de Pavuna. Os outros nomes também foram distritos de Pacatuba, e por isso
+    parecem possíveis. Itapó é o mais tentador, porque virou Itaitinga.
+  dica: 'Monte a sequência: Pavuna, depois Gereraú, depois Itaitinga.'
+  fonte: IBGE, formação administrativa de Pacatuba; Lei Estadual 1.153/1951
+  conferido: true
+  comentarios:
+  - Guaiúba era distrito de Pacatuba e virou Município em 1987.
+  - Itapó é o antigo nome de Itaitinga, não a origem de Gereraú.
+  - Monguba também foi distrito de Pacatuba, por isso confunde. Mas Gereraú foi desmembrado de Pavuna.
+  - No registro do IBGE, a Lei 1.153/1951 criou Gereraú com terras tiradas do distrito de Pavuna.
+  - Água Verde foi distrito de Pacatuba e depois ficou com Guaiúba.
+- numero: 5
+  materia: Itaitinga
+  assunto: it2
+  enunciado: 'Em março, a Câmara de Itaitinga, com 15 vereadores, rejeitou um projeto de lei. Em maio da mesma sessão
+    legislativa, um grupo quer apresentar novo projeto com a mesma matéria. Pela Lei Orgânica, a proposta deve vir
+    de, no mínimo:'
+  alternativas:
+  - 5 vereadores.
+  - 8 vereadores.
+  - 10 vereadores.
+  - 12 vereadores.
+  - 15 vereadores.
+  gabarito: B
+  comentario: Matéria rejeitada só volta na mesma sessão legislativa por proposta da maioria dos membros. Em 15
+    cadeiras, a maioria são 8. Cinco seria um terço, fração que serve para CPI e para propor emenda.
+  dica: Maioria dos membros é o primeiro número inteiro acima da metade.
+  fonte: 'LOM, art. 51; cálculo: 15 ÷ 2 = 7,5, logo 8'
+  conferido: true
+  comentarios:
+  - Cinco é um terço. A lei pede a maioria dos membros.
+  - Certa. A lei pede a maioria dos membros. Metade de 15 é 7,5, e o primeiro número inteiro acima é 8.
+  - Dez são dois terços, quórum para dar o título de Cidadão Honorário e para derrubar o parecer das contas.
+  - Doze são quatro quintos, fração que a regra não usa.
+  - A lei não exige a assinatura de todos os vereadores. Basta a maioria dos membros, que em 15 são 8.
+- numero: 6
+  materia: Itaitinga
+  assunto: it3
+  enunciado: 'Para respeitar o limite de gastos com pessoal, o Município de Itaitinga já cortou 20% das despesas
+    com cargos em comissão e funções de confiança, mas não bastou. Pela ordem da Lei Orgânica, a medida seguinte
+    é:'
+  alternativas:
+  - a exoneração de servidores estáveis.
+  - o corte de mais 20% em cargos em comissão.
+  - a suspensão dos concursos por dois anos.
+  - a exoneração de servidores não estáveis.
+  - a redução do salário dos efetivos.
+  gabarito: D
+  comentario: 'A ordem tem três degraus: cortar pelo menos 20% com comissionados e funções de confiança, exonerar
+    os não estáveis e, só se as duas medidas não bastarem, chegar aos estáveis.'
+  dica: 'Pense do vínculo mais frágil para o mais forte: comissionado, não estável, estável.'
+  fonte: LOM, art. 127, parágrafo único, I a III
+  conferido: true
+  comentarios:
+  - É o último degrau, usado só quando os dois anteriores não bastam.
+  - O corte mínimo de 20% já foi feito. A lei passa ao degrau seguinte.
+  - A lista da lei não fala em suspender concursos.
+  - Certa. É o inciso II, logo depois do corte de comissionados.
+  - Reduzir salário não está na lista da lei. Depois do corte de comissionados, vem a exoneração dos não estáveis.
+- numero: 7
+  materia: Itaitinga
+  assunto: it2
+  enunciado: 'De acordo com a Lei Orgânica de Itaitinga, assinale a tarefa que pertence à competência CONCORRENTE
+    do Município:'
+  alternativas:
+  - Fiscalizar as condições sanitárias dos alimentos vendidos ao consumidor.
+  - Fiscalizar os cemitérios que pertencem a entidades privadas.
+  - Fixar o horário de funcionamento do comércio.
+  - Disciplinar os serviços de carga e descarga.
+  - Dispor sobre registro, vacinação e captura de animais.
+  gabarito: A
+  comentario: A fiscalização sanitária de alimentos está no art. 9º, das concorrentes. As outras quatro estão no
+    art. 8º, das privativas. O verbo fiscalizar aparece nas duas listas e serve de isca.
+  dica: Saúde e alimento interessam também ao Estado e à União. Isso aponta para a lista concorrente.
+  fonte: LOM, arts. 8º, XV, XVIII, XIX e XXII, e 9º, X
+  conferido: true
+  comentarios:
+  - Certa. Está no art. 9º, X, entre as concorrentes, porque saúde e alimento interessam também ao Estado e à União.
+  - 'O verbo fiscalizar confunde, mas cuidar dos cemitérios privados é competência privativa: art. 8º, XIX.'
+  - 'É privativa: art. 8º, XVIII. Concorrente é dar a licença para abrir.'
+  - Carga e descarga são competência privativa do Município, no art. 8º, XV, e. A questão pede a concorrente.
+  - 'Registro, vacinação e captura de animais são competência privativa: art. 8º, XXII. A questão pede a concorrente.'
+- numero: 8
+  materia: Itaitinga
+  assunto: it8
+  enunciado: 'Uma obra pública atinge diretamente apenas um bairro de Itaitinga, onde votam 3.000 eleitores. Os
+    moradores a consideram contrária ao interesse da população e querem suspendê-la por veto popular. Pela Lei Orgânica,
+    são necessários, no mínimo:'
+  alternativas:
+  - 30 eleitores, e a obra será submetida a referendo.
+  - 150 eleitores, e a obra será submetida à sanção do Prefeito.
+  - 300 eleitores, e a obra será submetida a plebiscito.
+  - 1.000 eleitores, e a obra será submetida a referendo.
+  - 150 eleitores, e a obra será submetida a referendo.
+  gabarito: E
+  comentario: O veto popular pede 5% do eleitorado da área diretamente atingida, e 5% de 3.000 são 150. Depois,
+    a obra vai automaticamente a referendo, que é a consulta feita depois do ato.
+  dica: Use o eleitorado da área atingida, não o da cidade inteira.
+  fonte: 'LOM, art. 64 e parágrafo único; cálculo: 3.000 × 0,05 = 150'
+  conferido: true
+  comentarios:
+  - 'O referendo está certo, mas o número não: 30 é só 1% do eleitorado do bairro. A lei pede 5%, que são 150.'
+  - O número está certo, mas o passo seguinte é o referendo, não a sanção.
+  - Trezentos são 10%, e a consulta prevista é o referendo.
+  - Mil é um terço, fração que vale para vereadores.
+  - Certa. São 5% dos eleitores do bairro e, depois, referendo.
+- numero: 9
+  materia: Itaitinga
+  assunto: it5
+  enunciado: 'Um concurso de Itaitinga oferece 60 vagas para um cargo e 40 para outro. Aplicando o mínimo do art.
+    15 do Estatuto por cargo, como faz o edital 03/2026, as vagas reservadas a pessoas com deficiência serão, respectivamente,
+    de no mínimo:'
+  alternativas:
+  - 2 e 2.
+  - 5 e 5.
+  - 3 e 2.
+  - 6 e 4.
+  - 12 e 8.
+  gabarito: C
+  comentario: Cinco por cento de 60 são 3, e de 40 são 2. Quem soma tudo e reserva 5 em cada cargo esquece que a
+    conta é feita cargo a cargo.
+  dica: Ache 10% e divida por dois.
+  fonte: 'Lei 386/2010, art. 15; edital 03/2026, item 8.1; cálculo: 60 x 0,05 = 3 e 40 x 0,05 = 2'
+  conferido: true
+  comentarios:
+  - 'O segundo cargo está certo, mas o primeiro não: 5% de 60 vagas são 3, e não 2.'
+  - 'O 5 é o total dos dois cargos juntos. A conta é feita cargo a cargo: 3 vagas em um e 2 no outro.'
+  - 'A conta é feita em cada cargo, com o mínimo de 5%: em 60 vagas são 3, e em 40 vagas são 2.'
+  - Esses números correspondem a 10% das vagas. O mínimo do art. 15 é de 5% por cargo, o que dá 3 e 2.
+  - Esses números correspondem a 20% das vagas. O mínimo do art. 15 é de 5% por cargo, o que dá 3 e 2.
+- numero: 10
+  materia: Itaitinga
+  assunto: it4
+  enunciado: 'Uma servidora de Itaitinga ficou 3 anos afastada, com remuneração, para o doutorado. Ao voltar, perguntou
+    quando poderá ter nova ausência do mesmo tipo. Pelo art. 117 do Estatuto, será preciso esperar:'
+  alternativas:
+  - 1 ano.
+  - 18 meses.
+  - 2 anos.
+  - 3 anos.
+  - 4 anos.
+  gabarito: D
+  comentario: A nova ausência só cabe depois de período igual ao que ela ficou fora, e foram 3 anos. Os 4 anos são
+    o limite de cada afastamento, e é essa a isca.
+  dica: 'Igual período: copie o número do caso.'
+  fonte: Lei 386/2010, art. 117, § 2º
+  conferido: true
+  comentarios:
+  - 'O prazo foi trocado: a espera é igual ao tempo do afastamento. Ela ficou 3 anos fora, então espera 3 anos.'
+  - Isso seria a metade do tempo que ela ficou fora. A lei pede período igual ao do afastamento, que foi de 3 anos.
+  - 2 anos é prazo do afastamento por interesse particular.
+  - A nova ausência só cabe depois de período igual ao do afastamento. Ela ficou 3 anos fora, então espera 3 anos.
+  - 'Os 4 anos são o limite de cada afastamento, e não a espera. O prazo é igual ao tempo que ela ficou fora: 3
+    anos.'
+- numero: 11
+  materia: Itaitinga
+  assunto: it6
+  enunciado: |-
+    Sobre as férias no Estatuto dos Servidores de Itaitinga, analise as assertivas.
+
+    I. São de 30 dias consecutivos.
+    II. Podem ser divididas em até três etapas.
+    III. Só se acumulam por necessidade do serviço, até dois períodos.
+    IV. As faltas ao serviço são descontadas do período de férias.
+
+    Estão corretas:
+  alternativas:
+  - I e II, apenas.
+  - I e III, apenas.
+  - II e IV, apenas.
+  - I, III e IV, apenas.
+  - I, II, III e IV.
+  gabarito: B
+  comentario: As férias se dividem em até duas etapas, não três, e a falta não é descontada delas. Sobram a I e
+    a III.
+  dica: 'Em férias, o número é 2: dois períodos, duas etapas.'
+  fonte: Lei 386/2010, arts. 92 e 93
+  conferido: false
+  comentarios:
+  - 'A I está certa, mas a II trocou o número: as férias se dividem em até duas etapas, não três.'
+  - 'A I e a III repetem a regra da lei: 30 dias consecutivos e acúmulo de até dois períodos por necessidade do
+    serviço.'
+  - 'As duas erram: as férias se dividem em até duas etapas, não três, e as faltas não são descontadas delas.'
+  - 'A I e a III estão certas, mas a IV não: as faltas ao serviço não são descontadas do período de férias.'
+  - 'A II e a IV não podem entrar: são até duas etapas, não três, e as faltas não são descontadas das férias.'
+- numero: 12
+  materia: Itaitinga
+  assunto: it5
+  enunciado: |-
+    Com base no Estatuto dos Servidores de Itaitinga, associe o termo ao seu significado.
+
+    1. Classe
+    2. Carreira
+    3. Referência
+
+    ( ) Posição do servidor na tabela de vencimento.
+    ( ) Conjunto de cargos da mesma natureza.
+    ( ) Conjunto de classes.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 2 e 1.
+  - 3, 1 e 2.
+  - 1, 3 e 2.
+  - 2, 1 e 3.
+  - 1, 2 e 3.
+  gabarito: B
+  comentario: A referência é o ponto na tabela, a classe junta cargos e a carreira junta classes. A troca clássica
+    é entre classe e carreira.
+  dica: Comece pela referência, que é só uma posição.
+  fonte: Lei 386/2010, arts. 5º a 11
+  conferido: false
+  comentarios:
+  - 'A referência está certa, mas trocou os outros dois: a classe junta cargos, e a carreira junta classes.'
+  - Referência é a posição na tabela, classe é o conjunto de cargos, e carreira é o conjunto de classes.
+  - 'A carreira está certa, mas trocou os outros dois: a posição na tabela é a referência, e a classe junta cargos.'
+  - 'A classe está certa, mas trocou os outros dois: a posição na tabela é a referência, e a carreira junta classes.'
+  - Só repete a ordem da lista e erra os três. O certo é referência, classe e carreira, nessa ordem.
+- numero: 13
+  materia: Itaitinga
+  assunto: it9
+  enunciado: 'Um guarda municipal de Itaitinga já foi punido, em decisão definitiva, por uma infração disciplinar
+    média. Agora cometeu outra infração média, e é a sua primeira reincidência. Sem atenuantes e sem outra agravante
+    além da reincidência, o Regimento Disciplinar (Lei nº 1.005/2025) prevê suspensão de:'
+  alternativas:
+  - 1 dia.
+  - 5 dias.
+  - 6 dias.
+  - 3 dias.
+  - 10 dias.
+  gabarito: D
+  comentario: Nas médias, a escada é 1, 3 e 6 dias. A primeira reincidência fica no segundo degrau, que é 3. Nas
+    graves, a escada é 5, 10 e 20.
+  dica: Primeira reincidência é a segunda infração. Conte os degraus com calma.
+  fonte: Lei 1.005/2025, art. 17, §§ 1º e 2º
+  conferido: true
+  comentarios:
+  - É a suspensão da primeira infração média, antes de haver reincidência.
+  - Os 5 dias são da primeira infração grave. Na infração média, a primeira reincidência dá 3 dias.
+  - É a suspensão da segunda reincidência em média.
+  - É o segundo degrau das infrações médias, para a primeira reincidência.
+  - É a suspensão da primeira reincidência em infração grave.
+- numero: 14
+  materia: Itaitinga
+  assunto: it1
+  enunciado: |-
+    Conforme a Lei Municipal nº 961/2025, associe cada elemento do Brasão de Itaitinga ao que ele representa.
+
+    1. Coroa mural com cinco torres
+    2. Homem em canoa
+    3. Listel com "27/03" e "1992"
+    4. Sol radiante
+
+    ( ) Emancipação política do Município.
+    ( ) Autonomia administrativa municipal.
+    ( ) Força, crescimento e luminosidade da região.
+    ( ) Relação do povo com rios e açudes.
+
+    A sequência correta, de cima para baixo, é:
+  alternativas:
+  - 3, 1, 4 e 2.
+  - 1, 3, 4 e 2.
+  - 3, 4, 1 e 2.
+  - 3, 1, 2 e 4.
+  - 2, 1, 4 e 3.
+  gabarito: A
+  comentario: O listel, que é a faixa com inscrição, traz a data da emancipação. A coroa fala da autonomia administrativa.
+    Trocar emancipação por autonomia é a armadilha.
+  dica: 'Comece pelo elemento que traz escrita a própria resposta: a data no listel.'
+  fonte: Lei 961/2025, art. 2º, II, IV, VIII e IX
+  conferido: true
+  comentarios:
+  - As quatro ligações seguem os incisos do art. 2º.
+  - Inverteu coroa e listel. A data da emancipação está no listel.
+  - Inverteu sol e coroa. A autonomia é da coroa.
+  - Inverteu canoa e sol. Rios e açudes são da canoa.
+  - Inverteu canoa e listel. A canoa não traz data.
+- numero: 15
+  materia: Itaitinga
+  assunto: it1
+  enunciado: 'Ao montar o calendário de um órgão público de Itaitinga, um servidor precisa marcar o feriado municipal
+    de Corpus Christi. Pela Lei Municipal nº 1.025/2025, a data é móvel e corresponde à:'
+  alternativas:
+  - sexta-feira anterior ao domingo de Páscoa.
+  - quinta-feira anterior ao domingo de Páscoa.
+  - quinta-feira seguinte ao domingo da Santíssima Trindade.
+  - segunda-feira seguinte ao domingo da Santíssima Trindade.
+  - quinta-feira seguinte ao dia de Santo Antônio.
+  gabarito: C
+  comentario: 'O parágrafo único da lei explica a data: quinta-feira depois do domingo da Santíssima Trindade. Por
+    isso o dia muda a cada ano.'
+  dica: Corpus Christi cai sempre em quinta-feira. Depois, confira o domingo que serve de referência.
+  fonte: Lei 1.025/2025, art. 1º, parágrafo único
+  conferido: true
+  comentarios:
+  - Essa é a Sexta-feira Santa. Corpus Christi cai na quinta-feira depois do domingo da Santíssima Trindade.
+  - Essa é a Quinta-feira Santa, antes da Páscoa.
+  - O parágrafo único do art. 1º fixa essa quinta-feira. Como ela depende do domingo da Trindade, o dia muda a cada
+    ano.
+  - O domingo de referência está certo, mas o dia da semana é quinta-feira.
+  - Santo Antônio tem data fixa, 13 de junho, e não serve de referência para Corpus Christi.

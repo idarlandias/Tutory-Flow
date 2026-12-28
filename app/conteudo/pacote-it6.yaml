@@ -1,0 +1,424 @@
+# Gerado por scripts/importar_pacote.py a partir do pacote da pagina de estudos.
+# Nao edite a mao o que veio do pacote: corrija la e importe de novo.
+chave: pacote-it6
+origem: pacote
+nome: 'Estatuto: pagamento, férias e licenças (Lei Municipal 386/2010, arts. 57 a 121)'
+assunto: Estatuto dos Servidores de Itaitinga (Lei 386/2010)
+rotulo: Itaitinga
+fonte:
+  nome: Diário Oficial 1347/2025, parecer que transcreve o art. 117; Diário Oficial 1667/2026, pareceres que transcrevem
+    o art. 112; Prefeitura, ficha da Lei 386/2010 (só a ementa; o PDF não abre para leitura automática) e mais 1
+  url: https://www.itaitinga.ce.gov.br/diariooficial.php?id=1385
+  conferido_em: '2026-12-28'
+aviso: 'Conteúdo importado da página de estudos em 28/12/2026. As questões passaram por segunda leitura e citam
+  a fonte, mas não trazem a citação literal conferida contra o texto oficial. Na dúvida, vale o texto da lei. Só
+  os arts. 112 e 117 foram conferidos no Diário Oficial. O resto está marcado "a conferir". De propósito, não há
+  questão sobre: o teto de 24 meses da licença de saúde (a Lei 711/2021 passou a limitar cada licença a 45 dias),
+  a licença do dirigente sindical (a Lei Orgânica diz sem remuneração e o curso diz com), a adotante (o curso avisa
+  que o STF não aceita a escala por idade) e a base da periculosidade. O curso aponta ainda dois choques: o desconto
+  por prejuízo (arts. 61 e 142, § 1º) e a morte de cunhado, com 8 ou 2 dias (art. 121, III e IV).'
+resumo:
+- titulo: Como a banca cobra
+  pontos:
+  - texto: É a parte dos números. Cada direito tem um percentual ou um prazo, e a banca só troca um pelo outro.
+- titulo: Quanto se recebe
+  pontos:
+  - texto: Vencimento é o valor básico do cargo. Remuneração é o vencimento somado às vantagens.
+    base: Lei 386/2010, arts. 57 e 62, a conferir
+  - texto: 'Três indenizações: ajuda de custo, diárias e transporte. Nenhuma delas passa a fazer parte do vencimento.'
+    base: Lei 386/2010, arts. 63 a 65, a conferir
+  - texto: Ajuda de custo paga a mudança definitiva de sede, até três meses de vencimento. Diária paga a viagem
+      a serviço e cai pela metade sem pernoite.
+    base: Lei 386/2010, arts. 66 a 71, a conferir
+  - texto: Diária recebida e não usada volta inteira em 5 dias.
+    base: Lei 386/2010, art. 72, a conferir
+- titulo: Quanto se perde
+  pontos:
+  - texto: 'Falta sem motivo: perde o dia. Atraso de até uma hora ou saída antes da hora: perde um terço do dia,
+      salvo compensação.'
+    base: Lei 386/2010, art. 59, a conferir
+  - texto: Desconto só por lei, ordem judicial ou autorização do servidor.
+    base: Lei 386/2010, art. 60, a conferir
+  - texto: 'Parcela mensal da dívida com o Município: até 10% da remuneração na reposição e até 25% na indenização.'
+    base: Lei 386/2010, art. 61, a conferir
+- titulo: Gratificações e adicionais
+  pontos:
+  - texto: 'Natalina (o 13º): 1/12 da remuneração de dezembro por mês. Fração de 15 dias ou mais conta como mês
+      inteiro.'
+    base: Lei 386/2010, art. 80, a conferir
+  - texto: 'Hora extra: mais 50%, com limite de duas horas por dia, que pode dobrar por interesse público.'
+    base: Lei 386/2010, art. 89, a conferir
+  - texto: 'Noturno: mais 25%, das 22h às 5h, com hora de 52 minutos e 30 segundos.'
+    base: Lei 386/2010, art. 90, a conferir
+  - texto: 'Férias: um terço a mais.'
+    base: Lei 386/2010, art. 91, a conferir
+- titulo: Férias e ausências curtas
+  pontos:
+  - texto: 'Férias: 30 dias, em até duas etapas. Dá para acumular até dois períodos, só por necessidade do serviço.
+      Quem opera raios X tira 20 dias por semestre.'
+    base: Lei 386/2010, arts. 92 a 94, a conferir
+  - texto: Interrupção só por calamidade, comoção interna, júri, serviço militar ou eleitoral, ou interesse público
+      superior. O resto volta com mais 2 dias.
+    base: Lei 386/2010, art. 95, a conferir
+  - texto: 1 dia para doar sangue. 8 dias por casamento ou morte de parente próximo. 2 dias por morte de tio ou
+      cunhado.
+    base: Lei 386/2010, art. 121, a conferir
+- titulo: Licenças e afastamentos
+  pontos:
+  - texto: 'Doença na família: 30 dias mais 30, pagos. Depois, até 90 sem pagamento.'
+    base: Lei 386/2010, art. 108, a conferir
+  - texto: 'Gestante: 120 dias, e a prorrogação de 60 é paga pelo Tesouro Municipal. Pai: 5 dias seguidos.'
+    base: Lei 386/2010, arts. 114 e 115, a conferir
+  - texto: 'Mestrado e doutorado: afastamento integral e pago, no interesse da administração, depois do estágio,
+      quando o estudo não cabe fora do expediente.'
+    base: Lei 386/2010, art. 117, caput e § 1º
+  - texto: 'Interesse particular: três anos de exercício e estabilidade. Até 2 anos, prorrogáveis, sem pagamento.'
+    base: Lei 386/2010, art. 112
+  - texto: 'Mandato: o eleito Prefeito sai do cargo e pode escolher o salário. O Vereador com horário compatível
+      fica nos dois.'
+    base: Lei 386/2010, art. 120, a conferir
+- titulo: Percentuais
+  pontos:
+  - texto: 'Adicional noturno — Percentual: 25%; Artigo: 90'
+  - texto: 'Hora extra — Percentual: 50%; Artigo: 89'
+  - texto: 'Adicional de férias — Percentual: 1/3; Artigo: 91'
+  - texto: 'Reposição ao erário, por mês — Percentual: Até 10%; Artigo: 61'
+  - texto: 'Indenização ao erário, por mês — Percentual: Até 25%; Artigo: 61'
+  - texto: 'A conferir na lei: os números vêm do material do curso.'
+- titulo: Dias de ausência paga
+  pontos:
+  - texto: 'Doação de sangue — Dias: 1; Artigo: 121'
+  - texto: 'Morte de tio ou cunhado — Dias: 2; Artigo: 121'
+  - texto: 'Nascimento do filho, para o pai — Dias: 5; Artigo: 114'
+  - texto: 'Casamento — Dias: 8; Artigo: 121'
+  - texto: 'Doença na família — Dias: 30 + 30; Artigo: 108'
+  - texto: 'Gestante — Dias: 120, mais 60 se prorrogada; Artigo: 115'
+  - texto: A conferir na lei.
+- titulo: Trocas para vigiar
+  pontos:
+  - texto: Noturno e hora extra. Noite é 25%. Extra é 50%.
+    base: Lei 386/2010, arts. 89 e 90, a conferir
+  - texto: Casamento e paternidade. Oito dias para casar, cinco para o pai.
+    base: Lei 386/2010, arts. 114 e 121, a conferir
+  - texto: Vencimento e remuneração. A remuneração é a soma.
+    base: Lei 386/2010, arts. 57 e 62, a conferir
+  - texto: Reposição e indenização. Até 10% e até 25%.
+    base: Lei 386/2010, art. 61, a conferir
+  - texto: Estudo e interesse particular. O primeiro é pago. O segundo, não.
+    base: Lei 386/2010, arts. 112 e 117
+flashcards:
+- id: c01
+  frente: 'Mestrado: o afastamento integral é pago?'
+  verso: Sim, no interesse da administração e depois do estágio probatório.
+  base: Lei 386/2010, art. 117, caput e § 1º
+- id: c02
+  frente: Qual a diferença entre vencimento e remuneração?
+  verso: A remuneração é o vencimento somado às vantagens.
+  base: Lei 386/2010, arts. 57 e 62
+- id: c03
+  frente: Quais são as três indenizações?
+  verso: Ajuda de custo, diárias e transporte.
+  base: Lei 386/2010, art. 65
+- id: c04
+  frente: Prazo para devolver diária não usada?
+  verso: 5 dias, por inteiro.
+  base: Lei 386/2010, art. 72
+- id: c05
+  frente: Quanto perde quem chega até uma hora atrasado?
+  verso: Um terço da remuneração do dia, salvo compensação.
+  base: Lei 386/2010, art. 59, II
+- id: c06
+  frente: De quanto é o adicional noturno?
+  verso: 25%, das 22h às 5h.
+  base: Lei 386/2010, art. 90
+- id: c07
+  frente: De quanto é o acréscimo da hora extra?
+  verso: 50%.
+  base: Lei 386/2010, art. 89
+- id: c08
+  frente: No 13º, 15 dias contam como quê?
+  verso: Como um mês inteiro.
+  base: Lei 386/2010, art. 80
+- id: c09
+  frente: Em quantas etapas as férias podem ser divididas?
+  verso: Até duas.
+  base: Lei 386/2010, art. 93
+- id: c10
+  frente: Férias de quem opera raios X?
+  verso: 20 dias por semestre, sem acumular.
+  base: Lei 386/2010, art. 94
+- id: c11
+  frente: Férias interrompidas voltam com quantos dias a mais?
+  verso: Dois.
+  base: Lei 386/2010, art. 95
+- id: c12
+  frente: Quantos dias para doar sangue?
+  verso: Um.
+  base: Lei 386/2010, art. 121
+- id: c13
+  frente: Quantos dias por casamento?
+  verso: Oito.
+  base: Lei 386/2010, art. 121
+- id: c14
+  frente: 'Licença por doença na família: quanto tempo é pago?'
+  verso: 30 dias, prorrogáveis por mais 30.
+  base: Lei 386/2010, art. 108
+- id: c15
+  frente: Quantos dias tem a licença-paternidade?
+  verso: Cinco, seguidos.
+  base: Lei 386/2010, art. 114
+- id: c16
+  frente: Servidor eleito Prefeito recebe os dois salários?
+  verso: Não. Sai do cargo e escolhe um.
+  base: Lei 386/2010, art. 120; CF, art. 38, II
+questoes:
+- id: q01
+  enunciado: 'Nos termos do Estatuto dos Servidores de Itaitinga (Lei nº 386/2010), remuneração é:'
+  alternativas:
+  - o vencimento do cargo, somado às vantagens.
+  - o vencimento do cargo, menos os descontos legais.
+  - o valor básico do cargo, sem nenhuma vantagem.
+  - a soma das indenizações pagas no mês.
+  - o salário mínimo, somado às gratificações.
+  correta: A
+  base: Lei 386/2010, arts. 57 e 62
+  explicacao: 'Vencimento é a base e remuneração é a soma da base com as vantagens. A alternativa que fala em valor
+    básico, sem vantagem, define o vencimento, e é nela que mais se erra. Dica: Remuneração é a palavra maior e
+    o valor maior.'
+  comentarios:
+  - 'Remuneração é a soma: o vencimento, que é a base do cargo, mais as vantagens que o servidor recebe.'
+  - Tirar os descontos dá o valor líquido. A remuneração se forma somando as vantagens ao vencimento.
+  - O valor básico do cargo, sem vantagem, é o vencimento. A remuneração é maior, porque soma as vantagens.
+  - Indenização é só um tipo de vantagem. Falta a base, que é o vencimento do cargo, para formar a remuneração.
+  - 'A base foi trocada: a remuneração parte do vencimento do cargo, e não do salário mínimo.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q02
+  enunciado: 'Conforme a Lei nº 386/2010, associe cada indenização ao gasto que ela cobre.
+
+
+    1. Ajuda de custo
+
+    2. Diária
+
+    3. Transporte
+
+
+    ( ) Uso de veículo próprio em serviço externo.
+
+    ( ) Mudança definitiva de domicílio para nova sede.
+
+    ( ) Viagem a serviço para fora do Município.
+
+
+    A sequência correta, de cima para baixo, é:'
+  alternativas:
+  - 3, 2 e 1.
+  - 3, 1 e 2.
+  - 2, 1 e 3.
+  - 1, 3 e 2.
+  - 1, 2 e 3.
+  correta: B
+  base: Lei 386/2010, arts. 66, 70 e 75
+  explicacao: 'Quem roda com meio próprio recebe transporte, quem se muda recebe ajuda de custo e quem viaja recebe
+    diária. A troca comum é entre mudança e viagem. Dica: Mudou de vez, ajuda. Vai e volta, diária.'
+  comentarios:
+  - 'O transporte está certo, mas trocou os outros dois: mudança de domicílio dá ajuda de custo, e viagem a serviço
+    dá diária.'
+  - Veículo próprio gera transporte, mudança definitiva gera ajuda de custo, e viagem a serviço gera diária.
+  - 'A ajuda de custo está certa, mas trocou os outros dois: o veículo próprio dá transporte, e a viagem dá diária.'
+  - 'A diária está certa, mas trocou os outros dois: o veículo próprio dá transporte, e a mudança dá ajuda de custo.'
+  - Só repete a ordem da lista e erra as três. O certo é transporte, ajuda de custo e diária, nessa ordem.
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q03
+  enunciado: 'Um servidor de Itaitinga chegou 40 minutos depois do início do expediente e não compensou o atraso.
+    Segundo o Estatuto, ele perderá:'
+  alternativas:
+  - toda a remuneração do dia.
+  - metade da remuneração do dia.
+  - um terço da remuneração do dia.
+  - apenas o valor dos 40 minutos.
+  - um quarto da remuneração do dia.
+  correta: C
+  base: Lei 386/2010, art. 59, II
+  explicacao: 'Atraso de até uma hora custa um terço do dia. Perder o dia inteiro é a regra da falta sem motivo.
+    Dica: Falta tira o dia. Atraso tira um terço.'
+  comentarios:
+  - Perder o dia inteiro é a regra da falta sem motivo. O atraso de até uma hora custa só um terço do dia.
+  - 'A fração foi trocada: o atraso de até uma hora tira um terço da remuneração do dia, não a metade.'
+  - É a fração prevista para atraso de até uma hora.
+  - A lei fixa uma fração do dia, não o tempo exato.
+  - 'A fração foi trocada: para atraso de até uma hora, o art. 59 manda descontar um terço do dia, não um quarto.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q04
+  enunciado: 'De acordo com a Lei nº 386/2010, o serviço extraordinário será pago com acréscimo, em relação à hora
+    normal, de:'
+  alternativas:
+  - 25%, no limite de duas horas por dia.
+  - 30%, no limite de duas horas por dia.
+  - 50%, no limite de quatro horas por semana.
+  - 50%, no limite de duas horas por dia.
+  - 100%, no limite de uma hora por dia.
+  correta: D
+  base: Lei 386/2010, art. 89
+  explicacao: 'São 50% a mais e, em regra, duas horas por dia. O limite pode dobrar se o interesse público exigir.
+    O 25% é do adicional noturno. Dica: Noite, perigo e extra: o percentual cresce nessa ordem.'
+  comentarios:
+  - 'O limite está certo, mas o percentual foi trocado: 25% é do adicional noturno. A hora extra tem acréscimo de
+    50%.'
+  - 'O limite está certo, mas o percentual foi trocado: 30% é da periculosidade. A hora extra tem acréscimo de 50%.'
+  - 'O percentual está certo, mas o limite foi trocado: são duas horas por dia, e não quatro por semana.'
+  - O art. 89 prevê acréscimo de 50% sobre a hora normal e limite, em regra, de duas horas por dia.
+  - 'Os dois dados foram trocados: o acréscimo é de 50%, não de 100%, e o limite é de duas horas por dia, não de
+    uma.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q05
+  enunciado: 'Uma servidora entrou em exercício em Itaitinga e, até 31 de dezembro, somou 7 meses e 20 dias de trabalho.
+    Pelas regras do Estatuto, a gratificação natalina desse ano será de:'
+  alternativas:
+  - 6/12 da remuneração de dezembro.
+  - 7/12 da remuneração de dezembro.
+  - 7,5/12 da remuneração de dezembro.
+  - 12/12 da remuneração de dezembro.
+  - 8/12 da remuneração de dezembro.
+  correta: E
+  base: Lei 386/2010, art. 80
+  explicacao: 'Cada mês vale 1/12, e a sobra de 15 dias ou mais conta como mês inteiro. Como sobraram 20 dias, os
+    7 meses viram 8. Dica: Sobrou 15 ou mais? Some um mês.'
+  comentarios:
+  - 'Tirou um mês da conta. São 7 meses completos, e a sobra de 20 dias ainda soma mais um: 8/12.'
+  - Contou só os meses completos. A sobra de 20 dias passa de 15 e vale mais um mês, o que dá 8/12.
+  - 'O Estatuto não usa meio mês: sobra de 15 dias ou mais conta como mês inteiro. Com 20 dias, a conta sobe para
+    8/12.'
+  - Os 12/12 são de quem trabalhou o ano inteiro. Ela somou 7 meses e 20 dias, que contam como 8 meses.
+  - São 7 meses completos mais 1 pela sobra de 20 dias, já que 15 dias ou mais contam como mês inteiro.
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q06
+  enunciado: 'O servidor de Itaitinga que opera, de forma direta e permanente, aparelho de raios X terá férias de:'
+  alternativas:
+  - 20 dias por semestre, proibida a acumulação.
+  - 30 dias por ano, com acumulação de até dois períodos.
+  - 20 dias por semestre, com acumulação de até dois períodos.
+  - 15 dias por semestre, proibida a acumulação.
+  - 40 dias por ano, em uma só etapa.
+  correta: A
+  base: Lei 386/2010, art. 94
+  explicacao: 'A regra especial é de 20 dias a cada semestre e não aceita acumular. A acumulação de até dois períodos
+    é da regra geral de 30 dias. Dica: Radiação não espera: descanso duas vezes por ano.'
+  comentarios:
+  - A regra especial do art. 94 dá 20 dias de férias a cada semestre e não permite acumular períodos.
+  - Os 30 dias por ano com acúmulo de até dois períodos são a regra geral. Com raios X, são 20 dias por semestre,
+    sem acumular.
+  - 'Os 20 dias por semestre estão certos, mas o acúmulo não: quem opera raios X não pode acumular férias.'
+  - 'A proibição de acumular está certa, mas o número foi trocado: são 20 dias por semestre, não 15.'
+  - 'Os 40 dias não são tirados de uma só vez: o descanso é dividido em 20 dias a cada semestre.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q07
+  enunciado: 'Com base no Estatuto dos Servidores de Itaitinga, associe a situação ao número de dias de ausência
+    permitida.
+
+
+    1. Um dia
+
+    2. Dois dias
+
+    3. Oito dias
+
+
+    ( ) Casamento do servidor.
+
+    ( ) Morte de tio.
+
+    ( ) Doação de sangue.
+
+
+    A sequência correta, de cima para baixo, é:'
+  alternativas:
+  - 1, 2 e 3.
+  - 3, 2 e 1.
+  - 2, 1 e 3.
+  - 3, 1 e 2.
+  - 2, 3 e 1.
+  correta: B
+  base: Lei 386/2010, art. 121
+  explicacao: 'Casamento são oito dias, morte de tio são dois e doação de sangue é um. A troca mais comum é dar
+    oito dias também pela morte do tio. Dica: Quanto mais perto da vida do servidor, mais dias.'
+  comentarios:
+  - 'A morte de tio está certa, com dois dias, mas trocou as outras: casamento são oito dias, e doação de sangue
+    é um.'
+  - Casamento dá oito dias, morte de tio dá dois, e doação de sangue dá um. Os três prazos seguem o art. 121.
+  - 'Errou os três prazos: o casamento dá oito dias, não dois, a morte de tio dá dois, e a doação de sangue dá um.'
+  - 'O casamento está certo, mas trocou os outros dois: morte de tio são dois dias, e doação de sangue é um.'
+  - 'A doação está certa, mas trocou as outras: os oito dias são do casamento, e a morte de tio dá dois.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q08
+  enunciado: 'Um servidor estável de Itaitinga foi aprovado em mestrado com aulas em período integral, sem como
+    conciliar com o trabalho. Segundo o art. 117 do Estatuto, o afastamento integral, no interesse da administração,
+    será:'
+  alternativas:
+  - sem remuneração, e só é possível depois do estágio probatório.
+  - remunerado, e pode ocorrer durante o estágio probatório.
+  - remunerado, e só é possível depois do estágio probatório.
+  - sem remuneração, e pode ocorrer durante o estágio probatório.
+  - remunerado, desde que ele peça exoneração ao fim do curso.
+  correta: C
+  base: Lei 386/2010, art. 117, caput e § 1º
+  explicacao: 'O afastamento para estudo é pago, porque atende ao interesse da administração, e exige o estágio
+    já cumprido. Sem pagamento é o afastamento por interesse particular. Dica: Interesse da administração paga.
+    Interesse particular não.'
+  comentarios:
+  - 'O momento está certo, mas o pagamento não: o afastamento para estudo, no interesse da administração, é remunerado.'
+  - 'O pagamento está certo, mas o momento não: o servidor precisa já ter cumprido o estágio probatório.'
+  - 'O art. 117 traz as duas condições: o afastamento para estudo é remunerado e exige o estágio probatório já cumprido.'
+  - 'Errou as duas partes: o afastamento para estudo é remunerado e só vem depois do estágio probatório.'
+  - Na volta, ele deve ficar por período igual, não sair.
+- id: q09
+  enunciado: 'Nasceu o filho de um servidor de Itaitinga. Segundo a Lei nº 386/2010, a licença-paternidade será
+    de:'
+  alternativas:
+  - três dias úteis, com remuneração.
+  - cinco dias consecutivos, sem remuneração.
+  - oito dias consecutivos, com remuneração.
+  - cinco dias consecutivos, com remuneração.
+  - quinze dias consecutivos, com remuneração.
+  correta: D
+  base: Lei 386/2010, art. 114
+  explicacao: 'São cinco dias seguidos e pagos. Oito dias é a ausência por casamento, a troca mais provável. Dica:
+    Pai: cinco dedos da mão. Casamento: oito.'
+  comentarios:
+  - 'O pagamento está certo, mas o prazo foi trocado: são cinco dias consecutivos, e não três dias úteis.'
+  - 'Os cinco dias consecutivos estão certos, mas o pagamento foi trocado: a licença-paternidade é remunerada.'
+  - 'O prazo foi trocado: oito dias é a ausência por casamento. A licença-paternidade é de cinco dias.'
+  - O art. 114 dá cinco dias consecutivos de licença-paternidade, e o servidor continua recebendo.
+  - 'O prazo foi trocado: a licença-paternidade do Estatuto é de cinco dias consecutivos, e não de quinze.'
+  conferido: false
+  motivo: O PDF da lei não abre para leitura automática. O número e o artigo vêm só do material do curso.
+- id: q10
+  enunciado: 'Servidora efetiva de Itaitinga foi eleita Prefeita de um município vizinho. Conforme as regras do
+    Estatuto sobre mandato eletivo, ela:'
+  alternativas:
+  - ficará nos dois cargos e receberá pelos dois.
+  - ficará nos dois cargos, se os horários forem compatíveis.
+  - será afastada do cargo e receberá só como Prefeita, sem opção.
+  - será exonerada do cargo efetivo.
+  - será afastada do cargo e poderá optar pela remuneração dele.
+  correta: E
+  base: Lei 386/2010, art. 120; CF, art. 38, II
+  explicacao: 'Prefeito sempre se afasta, mas pode escolher entre os dois pagamentos. A compatibilidade de horários
+    só ajuda o Vereador. A Constituição traz a mesma regra no art. 38, II. Dica: Prefeito sai e escolhe. Vereador
+    pode ficar.'
+  comentarios:
+  - Prefeito não acumula com o cargo efetivo. Ela se afasta e escolhe uma das duas remunerações, em vez de receber
+    ambas.
+  - A compatibilidade de horários só ajuda o Vereador. Quem é eleito Prefeito sempre se afasta do cargo.
+  - 'O afastamento está certo, mas a falta de opção não: a lei permite escolher a remuneração do cargo efetivo.'
+  - O vínculo com o cargo efetivo continua. O mandato de Prefeito gera afastamento, e não exoneração.
+  - É a regra do Prefeito no Estatuto e na Constituição.
+  conferido: false
+  motivo: O artigo do Estatuto vem só do material do curso. A regra é a mesma do art. 38, II, da Constituição.

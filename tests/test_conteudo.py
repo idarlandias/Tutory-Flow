@@ -104,10 +104,10 @@ PACOTES = [a for a in ARQUIVOS if a.stem.startswith("pacote-")]
 
 
 def test_o_pacote_inteiro_foi_importado():
-    assert len(PACOTES) == 58
+    assert len(PACOTES) == 64  # 58 da pagina de estudos + 6 de Itaitinga (28/12)
     lidos = [ler_arquivo(a) for a in PACOTES]
-    assert sum(len(c.questoes) for c in lidos) == 582  # 580 do pacote + 2 daqui
-    assert sum(len(c.cartoes) for c in lidos) == 910  # 906 do pacote + 4 daqui
+    assert sum(len(c.questoes) for c in lidos) == 582 + 60
+    assert sum(len(c.cartoes) for c in lidos) == 910 + 103
 
 
 def test_novidades_de_2026_escritas_fora_do_pacote_continuam_la():
