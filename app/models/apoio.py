@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from datetime import datetime
 
-from sqlalchemy import DateTime, Integer, String, Text
+from sqlalchemy import DateTime, Integer, String, Text, UniqueConstraint
 from sqlalchemy.orm import Mapped, mapped_column
 
 from app.database import Base
@@ -49,15 +49,19 @@ class AulaConteudo(Base):
 
 
 class VideoConteudo(Base):
-    """A videoaula do YouTube que o usuario ligou a um conteudo de estudo.
+    """Uma videoaula do YouTube que o usuario ligou a um conteudo de estudo.
 
-    Guarda so o id do video (11 caracteres), nunca o link colado: o player e
-    montado a partir dele, entao nada que venha no link chega ao HTML.
+    Varias por conteudo: um pacote cobre mais de um assunto, e cada assunto
+    pode pedir a sua aula. Guarda so o id do video (11 caracteres), nunca o
+    link colado: o player e montado a partir dele, entao nada que venha no
+    link chega ao HTML.
     """
 
     __tablename__ = "videos_conteudo"
+    __table_args__ = (UniqueConstraint("conteudo_chave", "video_id"),)
 
     id: Mapped[int] = mapped_column(primary_key=True)
-    conteudo_chave: Mapped[str] = mapped_column(String(120), unique=True, index=True)
+    conteudo_chave: Mapped[str] = mapped_column(String(120), index=True)
     video_id: Mapped[str] = mapped_column(String(20))
+    titulo: Mapped[str] = mapped_column(String(200), default="")
     atualizado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)

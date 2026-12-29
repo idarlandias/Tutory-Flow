@@ -78,34 +78,53 @@ def salvar_anotacao(
     )
 
 
-def video_de(db: Session, chave: str) -> VideoConteudo | None:
-    return db.scalar(select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave))
+def videos_de(db: Session, chave: str) -> list[VideoConteudo]:
+    return list(
+        db.scalars(
+            select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave).order_by(VideoConteudo.id)
+        )
+    )
+
+
+def _pedaco_video(request: Request, db: Session, conteudo, aviso: str = ""):
+    return templates.TemplateResponse(
+        request,
+        "partials/video.html",
+        {"conteudo": conteudo, "videos": videos_de(db, conteudo.chave), "aviso_video": aviso},
+    )
 
 
 @router.post("/{chave}/video", response_class=HTMLResponse)
 def salvar_video(
-    chave: str, request: Request, link: str = Form(""), db: Session = Depends(get_db)
+    chave: str,
+    request: Request,
+    link: str = Form(""),
+    titulo: str = Form(""),
+    db: Session = Depends(get_db),
 ):
-    """Liga, troca ou tira a videoaula do assunto. Link vazio tira; link que
-    nao e do YouTube nao mexe no que ja estava e avisa."""
+    """Liga mais uma videoaula ao conteudo. Colar de novo um video que ja
+    esta la so atualiza o nome dele; link que nao e do YouTube avisa."""
     conteudo = _conteudo(chave)
-    video = video_de(db, chave)
-    link = link.strip()
-    aviso = ""
-    if not link:
-        if video is not None:
-            db.delete(video)
-            video = None
-    else:
-        achado = id_do_youtube(link)
-        if achado is None:
-            aviso = "Não reconheci um link do YouTube. Cole o endereço do vídeo."
-        elif video is None:
-            video = VideoConteudo(conteudo_chave=chave, video_id=achado, atualizado_em=datetime.now())
-            db.add(video)
-        else:
-            video.video_id, video.atualizado_em = achado, datetime.now()
-    db.commit()
-    return templates.TemplateResponse(
-        request, "partials/video.html", {"conteudo": conteudo, "video": video, "aviso_video": aviso}
+    achado = id_do_youtube(link)
+    if achado is None:
+        return _pedaco_video(request, db, conteudo, "Não reconheci um link do YouTube. Cole o endereço do vídeo.")
+    titulo = " ".join(titulo.split())[:200]
+    video = db.scalar(
+        select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave, VideoConteudo.video_id == achado)
     )
+    if video is None:
+        db.add(VideoConteudo(conteudo_chave=chave, video_id=achado, titulo=titulo, atualizado_em=datetime.now()))
+    elif titulo:
+        video.titulo, video.atualizado_em = titulo, datetime.now()
+    db.commit()
+    return _pedaco_video(request, db, conteudo)
+
+
+@router.post("/{chave}/video/{video_id}/tirar", response_class=HTMLResponse)
+def tirar_video(chave: str, video_id: int, request: Request, db: Session = Depends(get_db)):
+    conteudo = _conteudo(chave)
+    video = db.get(VideoConteudo, video_id)
+    if video is not None and video.conteudo_chave == chave:
+        db.delete(video)
+        db.commit()
+    return _pedaco_video(request, db, conteudo)
