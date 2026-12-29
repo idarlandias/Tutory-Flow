@@ -13,9 +13,10 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models.apoio import Anotacao, AulaConteudo
+from app.models.apoio import Anotacao, AulaConteudo, VideoConteudo
 from app.routers.deps import templates
 from app.services import conteudo as acervo
+from app.services.video import id_do_youtube
 
 router = APIRouter(prefix="/apoio", tags=["apoio"])
 
@@ -75,3 +76,55 @@ def salvar_anotacao(
     return templates.TemplateResponse(
         request, "partials/anotacao_estado.html", {"nota": nota if texto else None, "salvo": True}
     )
+
+
+def videos_de(db: Session, chave: str) -> list[VideoConteudo]:
+    return list(
+        db.scalars(
+            select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave).order_by(VideoConteudo.id)
+        )
+    )
+
+
+def _pedaco_video(request: Request, db: Session, conteudo, aviso: str = ""):
+    return templates.TemplateResponse(
+        request,
+        "partials/video.html",
+        {"conteudo": conteudo, "videos": videos_de(db, conteudo.chave), "aviso_video": aviso},
+    )
+
+
+@router.post("/{chave}/video", response_class=HTMLResponse)
+def salvar_video(
+    chave: str,
+    request: Request,
+    link: str = Form(""),
+    titulo: str = Form(""),
+    db: Session = Depends(get_db),
+):
+    """Liga mais uma videoaula ao conteudo. Colar de novo um video que ja
+    esta la so atualiza o nome dele; link que nao e do YouTube avisa."""
+    conteudo = _conteudo(chave)
+    achado = id_do_youtube(link)
+    if achado is None:
+        return _pedaco_video(request, db, conteudo, "Não reconheci um link do YouTube. Cole o endereço do vídeo.")
+    titulo = " ".join(titulo.split())[:200]
+    video = db.scalar(
+        select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave, VideoConteudo.video_id == achado)
+    )
+    if video is None:
+        db.add(VideoConteudo(conteudo_chave=chave, video_id=achado, titulo=titulo, atualizado_em=datetime.now()))
+    elif titulo:
+        video.titulo, video.atualizado_em = titulo, datetime.now()
+    db.commit()
+    return _pedaco_video(request, db, conteudo)
+
+
+@router.post("/{chave}/video/{video_id}/tirar", response_class=HTMLResponse)
+def tirar_video(chave: str, video_id: int, request: Request, db: Session = Depends(get_db)):
+    conteudo = _conteudo(chave)
+    video = db.get(VideoConteudo, video_id)
+    if video is not None and video.conteudo_chave == chave:
+        db.delete(video)
+        db.commit()
+    return _pedaco_video(request, db, conteudo)

@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.exatas import catalogo as exatas
 from app.models import Meta, ProvaEstudo, StatusMeta
+from app.routers.apoio import videos_de
 from app.routers.deps import plano_ativo, templates
 from app.services import conteudo as acervo
 from app.services import estudo as motor
@@ -305,6 +306,8 @@ def assunto(chave: str, request: Request, db: Session = Depends(get_db)):
             "em_aberto": motor.prova_em_aberto(db, conteudo),
             "hoje": date.today(),
             "exatas": [h for h in exatas.TODAS if h.assunto in conteudo.assuntos],
+            "videos": videos_de(db, conteudo.chave),
+            "aviso_video": "",
         },
     )
 

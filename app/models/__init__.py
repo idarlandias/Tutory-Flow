@@ -24,7 +24,7 @@ from app.models.entities import (
     TipoMeta,
     TipoRegistro,
 )
-from app.models.apoio import Anotacao, AulaConteudo
+from app.models.apoio import Anotacao, AulaConteudo, VideoConteudo
 from app.models.lei_seca import TentativaLeiSeca
 from app.models.metodo import RespostaMetodo, SessaoMetodo, Volta
 from app.models.quiz import PacoteQuiz
@@ -34,6 +34,7 @@ from app.models.exatas import TreinoExatas
 __all__ = [
     "Anotacao",
     "AulaConteudo",
+    "VideoConteudo",
     "CONSERTO_DO_MOTIVO",
     "TreinoExatas",
     "Assunto",
