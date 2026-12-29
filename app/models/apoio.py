@@ -46,3 +46,18 @@ class AulaConteudo(Base):
     aula: Mapped[str] = mapped_column(String(200))
     o_que_ler: Mapped[str] = mapped_column(Text, default="")
     url: Mapped[str] = mapped_column(String(600), default="")
+
+
+class VideoConteudo(Base):
+    """A videoaula do YouTube que o usuario ligou a um conteudo de estudo.
+
+    Guarda so o id do video (11 caracteres), nunca o link colado: o player e
+    montado a partir dele, entao nada que venha no link chega ao HTML.
+    """
+
+    __tablename__ = "videos_conteudo"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    conteudo_chave: Mapped[str] = mapped_column(String(120), unique=True, index=True)
+    video_id: Mapped[str] = mapped_column(String(20))
+    atualizado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)

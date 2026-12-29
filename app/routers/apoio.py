@@ -13,9 +13,10 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models.apoio import Anotacao, AulaConteudo
+from app.models.apoio import Anotacao, AulaConteudo, VideoConteudo
 from app.routers.deps import templates
 from app.services import conteudo as acervo
+from app.services.video import id_do_youtube
 
 router = APIRouter(prefix="/apoio", tags=["apoio"])
 
@@ -74,4 +75,37 @@ def salvar_anotacao(
     db.commit()
     return templates.TemplateResponse(
         request, "partials/anotacao_estado.html", {"nota": nota if texto else None, "salvo": True}
+    )
+
+
+def video_de(db: Session, chave: str) -> VideoConteudo | None:
+    return db.scalar(select(VideoConteudo).where(VideoConteudo.conteudo_chave == chave))
+
+
+@router.post("/{chave}/video", response_class=HTMLResponse)
+def salvar_video(
+    chave: str, request: Request, link: str = Form(""), db: Session = Depends(get_db)
+):
+    """Liga, troca ou tira a videoaula do assunto. Link vazio tira; link que
+    nao e do YouTube nao mexe no que ja estava e avisa."""
+    conteudo = _conteudo(chave)
+    video = video_de(db, chave)
+    link = link.strip()
+    aviso = ""
+    if not link:
+        if video is not None:
+            db.delete(video)
+            video = None
+    else:
+        achado = id_do_youtube(link)
+        if achado is None:
+            aviso = "Não reconheci um link do YouTube. Cole o endereço do vídeo."
+        elif video is None:
+            video = VideoConteudo(conteudo_chave=chave, video_id=achado, atualizado_em=datetime.now())
+            db.add(video)
+        else:
+            video.video_id, video.atualizado_em = achado, datetime.now()
+    db.commit()
+    return templates.TemplateResponse(
+        request, "partials/video.html", {"conteudo": conteudo, "video": video, "aviso_video": aviso}
     )

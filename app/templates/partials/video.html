@@ -1,0 +1,24 @@
+{# Videoaula do YouTube do assunto: toca aqui dentro, antes das questoes.
+   O POST de /apoio/<chave>/video devolve este mesmo pedaco. #}
+<section class="bloco video-aula" id="video-aula">
+  {% if video %}
+  <h3>Videoaula</h3>
+  <p class="fraco" style="margin-top: 4px">Assista antes do quiz. Toca aqui mesmo, sem sair do Tutory.</p>
+  <div class="tela-video">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ video.video_id }}?rel=0" title="Videoaula de {{ conteudo.titulo|pt }}"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"></iframe>
+  </div>
+  <p class="fraco" style="margin-top: 10px">Não tocou? Alguns canais só deixam ver no YouTube:
+    <a href="https://www.youtube.com/watch?v={{ video.video_id }}" target="_blank" rel="noopener">abrir o vídeo em outra aba</a>.</p>
+  {% endif %}
+  <details{% if aviso_video %} open{% endif %}>
+    <summary>{{ 'Trocar a videoaula' if video else 'Colar uma videoaula do YouTube' }}</summary>
+    <form hx-post="/apoio/{{ conteudo.chave }}/video" hx-target="#video-aula" hx-swap="outerHTML">
+      <label class="fraco" for="video-link">{{ 'Cole o link novo. Para tirar o vídeo, deixe vazio e salve.' if video else 'Cole o link do vídeo. Ele passa a tocar aqui, antes do quiz.' }}</label>
+      <input id="video-link" name="link" type="url" inputmode="url" autocomplete="off" maxlength="300" placeholder="https://www.youtube.com/watch?v=...">
+      {% if aviso_video %}<p class="aviso-video" role="alert">{{ aviso_video }}</p>{% endif %}
+      <button class="b2" style="margin-top: 12px; padding: 0 22px">Salvar</button>
+    </form>
+  </details>
+</section>
