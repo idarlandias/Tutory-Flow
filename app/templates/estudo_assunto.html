@@ -18,7 +18,7 @@
   </div>
 </section>
 
-<div class="centro">
+<div class="centro assunto-grade">
   <div class="sobe">
     {% if conteudo.tem_mini %}
     <form method="post" action="/estudo/{{ conteudo.chave }}/mini">
@@ -50,7 +50,7 @@
     </div>
   </div>
 
-  <div style="margin-top: 20px">{% include "partials/video.html" %}</div>
+  <div class="lado" style="margin-top: 20px">{% include "partials/video.html" %}</div>
 
   <div style="margin-top: 20px">
     {% import "partials/vigencia.html" as vig with context %}
@@ -88,3 +88,4 @@
   </p>
 </div>
 {% endblock %}
+{% block scripts %}<script defer src="{{ estatico('video.js') }}"></script>{% endblock %}

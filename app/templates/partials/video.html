@@ -8,10 +8,12 @@
   <div class="um-video">
     {% if v.titulo %}<h4>{{ v.titulo }}</h4>{% endif %}
     <div class="tela-video">
-      <iframe src="https://www.youtube-nocookie.com/embed/{{ v.video_id }}?rel=0" title="{{ v.titulo or ('Videoaula de ' ~ (conteudo.titulo|pt)) }}"
+      {% set ini = retomadas.get(v.video_id) %}
+      <iframe src="https://www.youtube-nocookie.com/embed/{{ v.video_id }}?rel=0&amp;enablejsapi=1{% if ini %}&amp;start={{ ini }}{% endif %}" data-video="{{ v.video_id }}" title="{{ v.titulo or ('Videoaula de ' ~ (conteudo.titulo|pt)) }}"
               loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
               allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen"></iframe>
     </div>
+    {% if ini %}<p class="parou">Você parou em {{ '%d:%02d' | format(ini // 60, ini % 60) }}. O vídeo continua daí, em qualquer aparelho.</p>{% endif %}
     <div class="pe-video">
       <a href="https://www.youtube.com/watch?v={{ v.video_id }}" target="_blank" rel="noopener">Não tocou? Abrir no YouTube</a>
       <form hx-post="/apoio/{{ conteudo.chave }}/video/{{ v.id }}/tirar" hx-target="#video-aula" hx-swap="outerHTML"
