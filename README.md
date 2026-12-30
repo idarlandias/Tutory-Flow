@@ -909,6 +909,10 @@ prova e os proximos prazos do cronograma que exigem acao. So leitura,
 fora do login, protegida pela chave `TUTORY_BOT_TOKEN` no cabecalho `X-Tutory-Token`;
 sem a chave configurada a rota responde 404. O "agora" segue a mesma regra da tela Hoje.
 
+`POST /tarefas/concluir` (`{"id": 123, "minutos": 45}`) e a unica escrita que essa chave
+alcanca: conclui uma meta de hoje ou atrasada do plano ativo, com o tempo. Repetir a
+chamada nao registra duas vezes; desfazer, so pelo app.
+
 ## Proximas etapas (fora do MVP)
 
 - Agenda com drag-and-drop para reordenar a semana

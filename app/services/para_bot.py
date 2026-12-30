@@ -1,14 +1,16 @@
 """O que o bot do Telegram precisa saber para cobrar: o que estudar agora, as
 metas de hoje e o que esta atrasado, com nome de assunto.
 
-So leitura, de proposito: o bot conversa, o app decide. A regra do "agora" e a
+Aqui e so leitura: o bot conversa, o app decide (a escrita dele e uma so, em
+routers/tarefas.py). A regra do "agora" e a
 mesma da tela Hoje (hoje.estudar_agora), para o bot nunca mandar estudar uma
 coisa enquanto o app mostra outra.
 """
 from __future__ import annotations
 
 import re
-from datetime import date, datetime
+from collections import Counter
+from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 from sqlalchemy import func, select
@@ -16,7 +18,7 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
-from app.services import concursos, conteudo, stats, temas
+from app.services import concursos, conteudo, stats, temas, voltas
 from app.services import hoje as painel_hoje
 from app.services.acentos import acentuar
 
@@ -80,12 +82,55 @@ def _prazos(db: Session, hoje: date) -> list[dict]:
     ][:LIMITE]
 
 
-def _item(meta: Meta) -> dict:
-    disciplina = meta.assunto.disciplina.nome if meta.assunto else ""
+def nome_da_meta(meta: Meta) -> str:
+    return str(acentuar(meta.assunto.nome if meta.assunto else meta.rotulo))
+
+
+def _disciplina(meta: Meta) -> str:
+    # sem o "1. " da trilha: o numero muda quando a ordem do plano muda
+    return str(temas.sem_ordem(acentuar(meta.assunto.disciplina.nome if meta.assunto else "")))
+
+
+def _semana(db: Session, plano: Plano, hoje: date) -> dict:
+    """A semana de hoje (segunda a domingo) e o que vem na proxima."""
+    segunda = hoje - timedelta(days=hoje.weekday())
+    outra = segunda + timedelta(days=7)
+    metas = db.scalars(
+        select(Meta).where(
+            Meta.plano_id == plano.id,
+            Meta.data.between(segunda, outra + timedelta(days=6)),
+            Meta.status != StatusMeta.PULADA,
+        )
+    ).all()
+    esta = [m for m in metas if m.data < outra]
+    proxima = [m for m in metas if m.data >= outra]
+    foco: Counter[str] = Counter()
+    for m in proxima:
+        if m.assunto:
+            foco[_disciplina(m)] += m.minutos
     return {
-        "assunto": str(acentuar(meta.assunto.nome if meta.assunto else meta.rotulo)),
-        # sem o "1. " da trilha: o numero muda quando a ordem do plano muda
-        "disciplina": str(temas.sem_ordem(acentuar(disciplina))),
+        "semana": {
+            "inicio": segunda.isoformat(),
+            "fim": (outra - timedelta(days=1)).isoformat(),
+            "metas": len(esta),
+            "feitas": sum(1 for m in esta if m.status == StatusMeta.CONCLUIDA),
+            "minutos_previstos": sum(m.minutos for m in esta),
+            # o que ele registrou nestes dias, inclusive de meta atrasada
+            "minutos_estudados": stats.minutos_ultimos_dias(db, plano, hoje.weekday() + 1, hoje),
+        },
+        "proxima_semana": {
+            "metas": len(proxima),
+            "minutos": sum(m.minutos for m in proxima),
+            "foco": [{"disciplina": d, "minutos": n} for d, n in foco.most_common(3)],
+        },
+    }
+
+
+def _item(meta: Meta) -> dict:
+    return {
+        "id": meta.id,
+        "assunto": nome_da_meta(meta),
+        "disciplina": _disciplina(meta),
         "tipo": meta.tipo.value,
         "minutos": meta.minutos,
         "link": _link(meta),
@@ -150,5 +195,7 @@ def montar(
             "minutos_7_dias": stats.minutos_ultimos_dias(db, plano, 7, hoje),
             "sequencia": stats.sequencia(db, plano, hoje),
         },
+        **_semana(db, plano, hoje),
+        "revisoes": {"vencidas": len(voltas.vencidas(db, hoje)), "link": "/voltas"},
         "ultimo_estudo": ultimo.date().isoformat() if ultimo else None,
     }

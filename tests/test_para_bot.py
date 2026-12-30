@@ -104,6 +104,28 @@ def test_manda_a_hora_da_prova_e_so_os_prazos_que_exigem_acao(db, plano):
     assert (r["prazos"][0]["inicio"], r["prazos"][0]["fim"]) == ("2026-01-07", "2026-01-15")
 
 
+def test_semana_vai_de_segunda_a_domingo_e_a_proxima_traz_o_foco(db, plano):
+    # HOJE e segunda; o domingo da semana e o dia +6
+    feita = _meta(db, plano, 0, status=StatusMeta.CONCLUIDA)
+    _meta(db, plano, 6, assunto=1, minutos=30)
+    _meta(db, plano, 2, status=StatusMeta.PULADA)
+    _meta(db, plano, -1)
+    _meta(db, plano, 7, minutos=40)
+    _meta(db, plano, 13, tipo=TipoMeta.LEI_SECA, titulo="Lei X", minutos=15)
+    _meta(db, plano, 14)
+    db.add(Sessao(meta_id=feita.id, minutos=50, registrada_em=datetime(2026, 1, 12, 9)))
+    db.add(Sessao(meta_id=feita.id, minutos=70, registrada_em=datetime(2026, 1, 11, 9)))
+    db.commit()
+    r = _montar(db, plano)
+    assert r["semana"] == {
+        "inicio": "2026-01-12", "fim": "2026-01-18", "metas": 2, "feitas": 1,
+        "minutos_previstos": 90, "minutos_estudados": 50,
+    }
+    assert r["proxima_semana"] == {"metas": 2, "minutos": 55, "foco": [{"disciplina": "Pesada", "minutos": 40}]}
+    assert r["revisoes"] == {"vencidas": 0, "link": "/voltas"}
+    assert r["hoje"]["itens"][0]["id"] == feita.id
+
+
 def test_lei_seca_nao_vira_atraso(db, plano):
     _meta(db, plano, -1, tipo=TipoMeta.LEI_SECA, titulo="Lei X")
     r = _montar(db, plano)
