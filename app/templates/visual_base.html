@@ -66,13 +66,31 @@
   <nav class="barra-baixo" aria-label="Navegação principal">
     <div class="linha">
       {% if caminho.startswith('/exatas') %}{% set aba = '/estudo' %}{% endif %}
+      {% set ATALHOS_PC = [
+        ('/licoes', 'Lições', 'M12 3.5a8.5 8.5 0 1 0 0 17a8.5 8.5 0 0 0 0-17zM10 8.5l5.5 3.5-5.5 3.5z'),
+        ('/agenda', 'Agenda', 'M4.5 6h15v14h-15zM4.5 10.5h15M8.5 3.5v4M15.5 3.5v4'),
+        ('/lei-seca', 'Lei seca', 'M12 4v16M7 20h10M5 8h14M5 8l-2.5 6h5zM19 8l-2.5 6h5z'),
+        ('/desempenho', 'Desempenho', 'M4 20h16M7 20v-6M12 20V6M17 20v-9')] %}
+      {% set achado = namespace(v='') %}
+      {% for destino, _r, _d in ATALHOS_PC %}{% if caminho == destino or caminho.startswith(destino ~ '/') %}{% set achado.v = destino %}{% endif %}{% endfor %}
+      {% set proprio = achado.v %}
       {% for destino, rotulo, desenho in [
         ('/', 'Hoje', 'M3 11.5 12 4l9 7.5M5.5 10v10h13V10'),
         ('/trilha', 'Trilha', 'M3 20h4.5v-5H12v-5h4.5V5H21'),
         ('/estudo', 'Estudo', 'M5 5.5a2 2 0 0 1 2-2h12v15H7a2 2 0 0 0-2 2zM5 20.5v-15'),
         ('/erros', 'Erros', 'M6 3.5h12v17H6zM9.5 9.5l5 5M14.5 9.5l-5 5'),
         ('/concursos', 'Concursos', 'M5 21V4M5 4.5h12l-2.5 4 2.5 4H5')] %}
-      <a href="{{ destino }}"{% if caminho == destino or destino == aba %} aria-current="page"{% endif %}>
+      <a href="{{ destino }}"{% if caminho == destino or destino == aba %} aria-current="page"{% endif %}{% if destino == aba and proprio %} class="cede"{% endif %}>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ desenho }}"/></svg>{{ rotulo }}
+      </a>
+      {% endfor %}
+      {# atalhos que so cabem em tela larga: no celular a barra comporta cinco,
+         e estas telas seguem no menu Mais. Somem com display:none, entao leitor
+         de tela no celular nao os ve. A aba do grupo guarda o aria-current
+         (e a unica que o celular mostra); no PC ela cede o destaque (.cede)
+         para o atalho da propria tela (.aqui). #}
+      {% for destino, rotulo, desenho in ATALHOS_PC %}
+      <a class="so-pc{% if destino == proprio %} aqui{% endif %}" href="{{ destino }}">
         <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ desenho }}"/></svg>{{ rotulo }}
       </a>
       {% endfor %}
