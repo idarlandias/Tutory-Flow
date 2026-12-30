@@ -118,6 +118,13 @@
 
   /* ---------------------------------------------------------------- Mapa */
   .secao > ol:has(> .troca) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+
+  /* barra de baixo: no PC cabem mais quatro atalhos (Licoes, Agenda, Lei seca
+     e Desempenho). A aba do grupo cede o destaque ao atalho da propria tela. */
+  .barra-baixo .linha { max-width: 980px; }
+  .barra-baixo a.so-pc { display: flex; }
+  .barra-baixo a.cede { color: var(--tinta2); font-weight: 700; }
+  .barra-baixo a.cede .ico { background: none; color: inherit; }
 }
 
 /* monitor grande: mais um passo de largura, para nao sobrar um terco da tela
