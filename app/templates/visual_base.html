@@ -26,7 +26,8 @@
       // cor do tempo la fora: clima.js guarda o humor na tela Hoje; com mais de
       // 3 horas o tempo ja pode ser outro, e voltam as cores de sempre
       var humor = JSON.parse(localStorage.getItem('tutory-clima-humor'));
-      if (humor && humor.nome && localStorage.getItem('tutory-clima-cores') !== 'nao' && Date.now() - humor.em < 108e5)
+      if (humor && !(Date.now() - humor.em < 108e5)) humor = null;
+      if (humor && humor.nome && localStorage.getItem('tutory-clima-cores') !== 'nao')
         document.documentElement.setAttribute('data-clima', humor.nome);
     } catch (e) { /* navegacao privada: fica no escuro */ }
   </script>
@@ -41,6 +42,9 @@
   <header class="topo-app {% block topo_classe %}{% endblock %}">
     <div class="centro{% block largura %}{% endblock %}">
       <a class="marca" href="/">Tutory-Flow</a>
+      {# o tempo de agora em toda tela; so aparece com previsao guardada #}
+      <a class="topo-tempo num" href="/#clima" hidden>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path/></svg><span></span></a>
       <button type="button" class="redondo" onclick="alternarTema()" aria-label="Alternar tema claro ou escuro">{{ ico('tema') }}</button>
       {# <details> nativo: o menu abre mesmo sem JavaScript #}
       <details class="menu-mais">
@@ -57,6 +61,18 @@
       </details>
     </div>
   </header>
+  <script>
+    (function (a) {
+      var h = window.humor, d = { sol: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4',
+        lua: 'M19.5 14.5A8 8 0 1 1 9.5 4.5a6.5 6.5 0 0 0 10 10z', nuvem: 'M7 18.5h10a4 4 0 0 0 .6-7.9A5.8 5.8 0 0 0 6.4 11 3.8 3.8 0 0 0 7 18.5z',
+        chuva: 'M7 14.5h10a3.8 3.8 0 0 0 .6-7.5A5.6 5.6 0 0 0 6.6 7.4 3.6 3.6 0 0 0 7 14.5zM8.5 18l-1 2.5M12.5 18l-1 2.5M16.5 18l-1 2.5' };
+      if (!h || typeof h.agora !== 'number' || !d[h.icone]) return;
+      a.querySelector('path').setAttribute('d', d[h.icone]);
+      a.querySelector('span').textContent = h.agora + '°';
+      a.setAttribute('aria-label', 'Tempo em ' + h.lugar + ': ' + h.agora + ' graus. Ver a previsão');
+      a.hidden = false;
+    })(document.querySelector('.topo-tempo'));
+  </script>
   {% endblock %}
 
   {# quiz.js troca este elemento inteiro ao responder uma questao #}

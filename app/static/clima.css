@@ -1,25 +1,36 @@
-/* Tempo na tela Hoje (partials/clima.html). O ceu e pintado por clima.js e tem
-   cor propria nos dois temas; o escurecido da esquerda segura o contraste do
-   texto branco mesmo com nuvem clara passando por tras. */
-.clima { margin-top: 14px; border-radius: 24px; background: var(--caixa2); overflow: hidden; }
-.clima-ceu { position: relative; min-height: 224px; background: #12303a; color: #fff; overflow: hidden; }
-.clima-ceu canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+/* Tempo na tela Hoje: o ceu no topo (dashboard.html) e o painel de detalhes
+   (partials/clima.html). O ceu e pintado por clima.js e tem cor propria nos
+   dois temas; o escurecido de cima e da esquerda segura o contraste do texto
+   branco mesmo com nuvem clara passando por tras. */
+.clima-ceu { position: absolute; top: 0; right: 0; bottom: 0; left: 0; overflow: hidden; }
+.clima-ceu canvas { display: block; width: 100%; height: 100%; }
 .clima-ceu::after {
-  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none;
-  background: linear-gradient(90deg, rgba(6, 22, 40, .72), rgba(6, 22, 40, .58) min(45%, 260px), rgba(6, 22, 40, 0) min(78%, 520px));
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0;
+  background: linear-gradient(rgba(6, 22, 40, .62), rgba(6, 22, 40, .5) 64px, rgba(6, 22, 40, 0) 170px),
+    linear-gradient(90deg, rgba(6, 22, 40, .66), rgba(6, 22, 40, .5) min(52%, 460px), rgba(6, 22, 40, 0) min(96%, 760px));
 }
-.clima-texto { position: relative; z-index: 1; max-width: 68%; padding: 18px 0 18px 20px; font-weight: 700; line-height: 1.3; }
-.clima-lugar { font-size: 18px; }
-.clima-agora { margin: 6px 0 2px; font-size: 68px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
-.clima-agora:empty { display: none; }
-.clima-trocar { position: absolute; z-index: 1; top: 12px; right: 12px; background: rgba(6, 22, 40, .6); color: #fff; }
-.clima-trocar:focus-visible { outline-color: #fff; outline-offset: -5px; }
-.clima-cidade { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding: 16px 20px; }
+.com-ceu .heroi, .com-ceu .topo-app { color: #fff; }
+.com-ceu .heroi.baixo { height: 400px; }
+.com-ceu .heroi::before, .com-ceu .heroi .cena { display: none; }
+.clima-linha { display: inline-flex; align-items: center; gap: 12px; min-height: 48px; margin-top: 10px; font-weight: 700; line-height: 1.3; text-decoration: none; }
+.clima-linha b { flex: none; white-space: nowrap; font-size: 60px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
+.clima-linha b:empty { display: none; }
+.clima-linha span span { display: block; white-space: pre-line; }
+.com-ceu .clima-linha:focus-visible { outline-color: #fff; }
+/* no topo desta tela a temperatura ja esta grande */
+.com-ceu .topo-tempo { display: none; }
+
+.clima { margin-top: 14px; border-radius: 24px; background: var(--caixa2); overflow: hidden; }
+.clima-topo { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 10px 0 20px; }
+.clima-topo h2 { font-size: 21px; }
+.clima-aviso { padding: 0 20px 14px; }
+.clima-aviso:empty { display: none; }
+.clima-cidade { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding: 4px 20px 16px; }
 .clima-cidade .cx { flex: 1 1 200px; }
 .clima-cidade .atalhos, .clima-cidade .fraco { flex: 1 1 100%; margin-top: 0; }
 .clima-cidade .atalhos:empty, .clima-cidade .fraco:empty { display: none; }
 .clima-cidade .atalhos button { white-space: normal; text-align: left; }
-.clima-dados { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; padding: 18px 20px 0; }
+.clima-dados { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; padding: 8px 20px 0; }
 .clima-dados li { display: flex; align-items: flex-start; gap: 10px; line-height: 1.25; }
 .clima-dados .ico { color: var(--tinta2); }
 .clima-dados small { display: block; color: var(--tinta2); font-size: 14px; font-weight: 600; }
@@ -33,3 +44,4 @@
 
 @media (min-width: 700px) { .clima-dados { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 1040px) { .clima-dados { grid-template-columns: repeat(6, auto); justify-content: space-between; } }
+@media (max-width: 374px) { .clima-linha b { font-size: 46px; } }

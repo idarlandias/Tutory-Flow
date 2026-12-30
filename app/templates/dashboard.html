@@ -20,6 +20,8 @@
 {% block palco %}
 <section class="heroi baixo">
   {{ cena(tema.chave) }}
+  {# o ceu de agora toma o lugar do cenario quando ha previsao (clima.js) #}
+  {% if dia == hoje %}<div class="clima-ceu" aria-hidden="true" hidden><canvas></canvas></div>{% endif %}
   <div class="centro tela" style="padding-top: 64px">
     <div class="com-setas">
       <h1>{{ DIAS_PT[dia.weekday()] }}, {{ dia.strftime('%d/%m') }}</h1>
@@ -30,6 +32,9 @@
     </div>
     <p class="sub">{% if dia == hoje %}Hoje{% else %}<a href="/">Voltar para hoje</a>{% endif %}
       {%- for g in contagem if g.dias is not none and g.dias > 0 %}{% if loop.first %}, {{ 'falta' if g.dias == 1 else 'faltam' }} {{ g.dias }} {{ 'dia' if g.dias == 1 else 'dias' }} para {% for f in g.fichas %}{{ f.apelido|pt }}{{ ' e ' if not loop.last }}{% endfor %}{% endif %}{% endfor %}</p>
+    {% if dia == hoje %}
+    <a class="clima-linha" href="#clima" hidden><b class="num" data-c="agora"></b><span><span data-c="resumo"></span><span class="num" data-c="faixa"></span></span></a>
+    {% endif %}
   </div>
 </section>
 
