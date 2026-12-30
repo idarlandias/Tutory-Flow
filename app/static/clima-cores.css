@@ -1,0 +1,15 @@
+/* As cores do app acompanham o tempo la fora. O humor (data-clima no <html>)
+   sai da previsao guardada pelo widget da tela Hoje; sem ela, ou com a opcao
+   desligada, valem as cores de visual.css. So muda fundo, caixa e linha: a
+   tinta, o certo e o errado continuam iguais, e tests/test_clima.py confere
+   4.5:1 em toda combinacao, no escuro e no claro. */
+html[data-clima="calor"] { --fundo: #291811; --caixa: #372218; --caixa2: #452c1f; --linha: #5e4030; }
+html[data-clima="seco"] { --fundo: #24200f; --caixa: #312b16; --caixa2: #3e371e; --linha: #574e2e; }
+html[data-clima="nublado"] { --fundo: #1a2126; --caixa: #242d33; --caixa2: #2f3a41; --linha: #46545d; }
+html[data-clima="chuva"] { --fundo: #0c1c33; --caixa: #132745; --caixa2: #1a3355; --linha: #2c4a70; }
+html[data-clima="trovoada"] { --fundo: #17142e; --caixa: #211d3f; --caixa2: #2c2750; --linha: #443d70; }
+html[data-tema="claro"][data-clima="calor"] { --fundo: #fff6ee; --caixa: #ffffff; --caixa2: #ffeddd; --linha: #efcfb4; }
+html[data-tema="claro"][data-clima="seco"] { --fundo: #fdfaec; --caixa: #ffffff; --caixa2: #f7f0d6; --linha: #ddd2a5; }
+html[data-tema="claro"][data-clima="nublado"] { --fundo: #f4f6f8; --caixa: #ffffff; --caixa2: #e9eef1; --linha: #c8d2d9; }
+html[data-tema="claro"][data-clima="chuva"] { --fundo: #f1f7ff; --caixa: #ffffff; --caixa2: #e3eefc; --linha: #bdd3ec; }
+html[data-tema="claro"][data-clima="trovoada"] { --fundo: #f6f4ff; --caixa: #ffffff; --caixa2: #edeafc; --linha: #cbc4ea; }

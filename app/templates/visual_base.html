@@ -18,10 +18,16 @@
   <meta name="apple-mobile-web-app-title" content="Tutory-Flow">
   <link rel="preload" href="/static/fonts/overpass-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="{{ estatico('visual.css') }}">
+  <link rel="stylesheet" href="{{ estatico('clima-cores.css') }}">
   <script>
     // antes de pintar, para nao piscar o tema errado
     try {
       if (localStorage.getItem('tutory-tema') === 'claro') document.documentElement.setAttribute('data-tema', 'claro');
+      // cor do tempo la fora: clima.js guarda o humor na tela Hoje; com mais de
+      // 3 horas o tempo ja pode ser outro, e voltam as cores de sempre
+      var humor = JSON.parse(localStorage.getItem('tutory-clima-humor'));
+      if (humor && humor.nome && localStorage.getItem('tutory-clima-cores') !== 'nao' && Date.now() - humor.em < 108e5)
+        document.documentElement.setAttribute('data-clima', humor.nome);
     } catch (e) { /* navegacao privada: fica no escuro */ }
   </script>
   {% block cabeca %}{% endblock %}

@@ -5,6 +5,7 @@
 {% block cabeca %}
   <link rel="stylesheet" href="{{ estatico('telas.css') }}">
   <link rel="stylesheet" href="{{ estatico('telas-dia.css') }}">
+  {% if dia == hoje %}<link rel="stylesheet" href="{{ estatico('clima.css') }}">{% endif %}
   {# app.js antes do Alpine: e ele que registra o cronometro no alpine:init #}
   <script src="https://cdnjs.cloudflare.com/ajax/libs/htmx/2.0.4/htmx.min.js" defer></script>
   <script src="{{ estatico('app.js') }}" defer></script>
@@ -64,6 +65,9 @@
     {% include "partials/kpis.html" %}
   </div>
 
+
+  {# o tempo e de agora: em outro dia nao faz sentido #}
+  {% if dia == hoje %}{% include "partials/clima.html" %}{% endif %}
 
   {% if plano.edital.data_prova is none %}
   <p class="bloco fraco">Este edital ainda não tem data de prova: o plano foi montado num horizonte de 180 dias.
@@ -179,3 +183,4 @@
   </div>
 </div>
 {% endblock %}
+{% block scripts %}{% if dia == hoje %}<script src="{{ estatico('clima.js') }}"></script>{% endif %}{% endblock %}

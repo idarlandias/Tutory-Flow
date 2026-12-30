@@ -1,0 +1,35 @@
+/* Tempo na tela Hoje (partials/clima.html). O ceu e pintado por clima.js e tem
+   cor propria nos dois temas; o escurecido da esquerda segura o contraste do
+   texto branco mesmo com nuvem clara passando por tras. */
+.clima { margin-top: 14px; border-radius: 24px; background: var(--caixa2); overflow: hidden; }
+.clima-ceu { position: relative; min-height: 224px; background: #12303a; color: #fff; overflow: hidden; }
+.clima-ceu canvas { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.clima-ceu::after {
+  content: ""; position: absolute; top: 0; right: 0; bottom: 0; left: 0; pointer-events: none;
+  background: linear-gradient(90deg, rgba(6, 22, 40, .72), rgba(6, 22, 40, .58) min(45%, 260px), rgba(6, 22, 40, 0) min(78%, 520px));
+}
+.clima-texto { position: relative; z-index: 1; max-width: 68%; padding: 18px 0 18px 20px; font-weight: 700; line-height: 1.3; }
+.clima-lugar { font-size: 18px; }
+.clima-agora { margin: 6px 0 2px; font-size: 68px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
+.clima-agora:empty { display: none; }
+.clima-trocar { position: absolute; z-index: 1; top: 12px; right: 12px; background: rgba(6, 22, 40, .6); color: #fff; }
+.clima-trocar:focus-visible { outline-color: #fff; outline-offset: -5px; }
+.clima-cidade { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 10px; padding: 16px 20px; }
+.clima-cidade .cx { flex: 1 1 200px; }
+.clima-cidade .atalhos, .clima-cidade .fraco { flex: 1 1 100%; margin-top: 0; }
+.clima-cidade .atalhos:empty, .clima-cidade .fraco:empty { display: none; }
+.clima-cidade .atalhos button { white-space: normal; text-align: left; }
+.clima-dados { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 12px; padding: 18px 20px 0; }
+.clima-dados li { display: flex; align-items: flex-start; gap: 10px; line-height: 1.25; }
+.clima-dados .ico { color: var(--tinta2); }
+.clima-dados small { display: block; color: var(--tinta2); font-size: 14px; font-weight: 600; }
+.clima-dados b { font-size: 17px; font-weight: 800; }
+.clima-dica { padding: 16px 20px 0; font-weight: 700; line-height: 1.4; }
+.clima-dica:empty { display: none; }
+.clima-cores { display: flex; align-items: center; gap: 12px; min-height: 48px; margin-top: 8px; padding: 0 20px; line-height: 1.3; cursor: pointer; }
+.clima-cores input { flex: none; width: 22px; height: 22px; margin: 0; accent-color: var(--certo); }
+.clima-fonte { padding: 4px 20px 8px; }
+.clima-fonte a { display: inline-block; padding: 10px 0; }
+
+@media (min-width: 700px) { .clima-dados { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1040px) { .clima-dados { grid-template-columns: repeat(6, auto); justify-content: space-between; } }
