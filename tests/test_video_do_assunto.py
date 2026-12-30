@@ -91,7 +91,7 @@ def test_colar_o_link_mostra_o_player_antes_do_resumo(cliente):
     pedaco = cliente.post(
         f"/apoio/{CHAVE}/video", data={"link": f"https://youtu.be/{ID}?si=x", "titulo": "  Preferência   de passagem "}
     ).text
-    assert f'src="https://www.youtube-nocookie.com/embed/{ID}?rel=0"' in pedaco
+    assert f'src="https://www.youtube-nocookie.com/embed/{ID}?rel=0&amp;enablejsapi=1"' in pedaco
     assert "<h4>Preferência de passagem</h4>" in pedaco
     assert _videos() == [(CHAVE, ID)]
 
@@ -191,3 +191,60 @@ def test_script_recusa_video_repetido_na_mesma_tela():
 
     with pytest.raises(SystemExit):
         linhas_do_arquivo([{"chave": CHAVE, "video_id": ID}, {"chave": CHAVE, "video_id": ID}], {CHAVE})
+
+
+# ------------------------------------------- continuar em outro aparelho
+@pytest.fixture()
+def com_video(cliente):
+    from app.database import SessionLocal
+    from app.models.apoio import PosicaoVideo
+
+    cliente.post(f"/apoio/{CHAVE}/video", data={"link": f"https://youtu.be/{ID}"})
+    yield cliente
+    with SessionLocal() as sessao:
+        sessao.execute(delete(PosicaoVideo))
+        sessao.commit()
+
+
+def test_video_novo_comeca_do_inicio_e_avisa_o_servidor(com_video):
+    html = com_video.get(f"/estudo/{CHAVE}").text
+    assert f'embed/{ID}?rel=0&amp;enablejsapi=1"' in html
+    assert f'data-video="{ID}"' in html
+    assert "/static/video.js?v=" in html
+    assert "Você parou em" not in html
+
+
+def test_onde_parou_num_aparelho_e_de_onde_continua_no_outro(com_video):
+    assert com_video.post(f"/apoio/video/{ID}/posicao", data={"segundos": 754, "duracao": 2400}).status_code == 204
+    html = com_video.get(f"/estudo/{CHAVE}").text  # o "outro aparelho" e so outro pedido
+    assert f"enablejsapi=1&amp;start=749" in html
+    assert "Você parou em 12:29" in html
+
+
+def test_posicao_nova_substitui_a_antiga(com_video):
+    com_video.post(f"/apoio/video/{ID}/posicao", data={"segundos": 100, "duracao": 2400})
+    com_video.post(f"/apoio/video/{ID}/posicao", data={"segundos": 300, "duracao": 0})
+    assert "start=295" in com_video.get(f"/estudo/{CHAVE}").text
+
+
+@pytest.mark.parametrize("segundos, duracao", [(12, 2400), (2380, 2400), (2400, 2400)])
+def test_vinheta_e_fim_da_aula_voltam_do_inicio(com_video, segundos, duracao):
+    com_video.post(f"/apoio/video/{ID}/posicao", data={"segundos": segundos, "duracao": duracao})
+    html = com_video.get(f"/estudo/{CHAVE}").text
+    assert "start=" not in html and "Você parou em" not in html
+
+
+def test_posicao_so_vale_para_video_que_esta_no_app(com_video):
+    assert com_video.post(f"/apoio/video/{OUTRO}/posicao", data={"segundos": 90}).status_code == 404
+    assert com_video.post("/apoio/video/nao-e-id/posicao", data={"segundos": 90}).status_code == 404
+
+
+def test_posicao_absurda_e_aparada(com_video):
+    com_video.post(f"/apoio/video/{ID}/posicao", data={"segundos": -50, "duracao": 10**9})
+    assert "start=" not in com_video.get(f"/estudo/{CHAVE}").text
+
+
+def test_tela_do_assunto_tem_a_grade_do_pc_com_o_video_ao_lado(com_video):
+    html = com_video.get(f"/estudo/{CHAVE}").text
+    assert 'class="centro assunto-grade"' in html
+    assert html.index('class="lado"') < html.index('id="video-aula"') < html.index('id="resumo"')

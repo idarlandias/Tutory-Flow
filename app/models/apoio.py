@@ -65,3 +65,20 @@ class VideoConteudo(Base):
     video_id: Mapped[str] = mapped_column(String(20))
     titulo: Mapped[str] = mapped_column(String(200), default="")
     atualizado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)
+
+
+class PosicaoVideo(Base):
+    """Onde o usuario parou em cada videoaula.
+
+    Mora no banco e nao no navegador para o video continuar do mesmo ponto em
+    outro aparelho. A chave e o id do video: a mesma aula ligada a duas telas
+    tem uma posicao so.
+    """
+
+    __tablename__ = "videos_posicao"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    video_id: Mapped[str] = mapped_column(String(20), unique=True, index=True)
+    segundos: Mapped[int] = mapped_column(Integer, default=0)
+    duracao: Mapped[int] = mapped_column(Integer, default=0)
+    atualizado_em: Mapped[datetime] = mapped_column(DateTime, default=datetime.now)

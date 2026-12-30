@@ -506,3 +506,11 @@ html[data-tema="claro"] .grande .redondo { background: var(--amarelo); color: #1
 .video-aula summary { display: flex; align-items: center; min-height: 48px; font-weight: 700; cursor: pointer; }
 .video-aula input { display: block; width: 100%; min-height: 52px; margin-top: 8px; padding: 0 14px; font: inherit; color: inherit; background: var(--caixa); border: 2px solid var(--linha); border-radius: 14px; }
 .video-aula .aviso-video { margin-top: 8px; font-weight: 700; color: var(--erro, #e5484d); }
+.video-aula .parou { margin-top: 8px; font-size: 15px; font-weight: 700; }
+
+/* tela do assunto no PC: estudo a esquerda, videoaulas ao lado, sempre a vista */
+@media (min-width: 1040px) {
+  .assunto-grade { max-width: 1180px; display: grid; grid-template-columns: minmax(0, 1fr) 420px; column-gap: 28px; align-items: start; }
+  .assunto-grade > * { grid-column: 1; min-width: 0; }
+  .assunto-grade > .lado { grid-column: 2; grid-row: 1 / span 40; position: sticky; top: 16px; max-height: calc(100vh - 96px); overflow-y: auto; border-radius: 16px; }
+}

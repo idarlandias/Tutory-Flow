@@ -8,12 +8,12 @@ from __future__ import annotations
 from datetime import datetime
 
 from fastapi import APIRouter, Depends, Form, HTTPException, Request
-from fastapi.responses import HTMLResponse
+from fastapi.responses import HTMLResponse, Response
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models.apoio import Anotacao, AulaConteudo, VideoConteudo
+from app.models.apoio import Anotacao, AulaConteudo, PosicaoVideo, VideoConteudo
 from app.routers.deps import templates
 from app.services import conteudo as acervo
 from app.services.video import id_do_youtube
@@ -86,11 +86,55 @@ def videos_de(db: Session, chave: str) -> list[VideoConteudo]:
     )
 
 
+COMECO = 30  # antes disso nao vale retomar: e a vinheta
+FIM = 60  # nos ultimos segundos a aula acabou: volta do inicio
+
+
+def retomadas(db: Session, videos: list[VideoConteudo]) -> dict[str, int]:
+    """Por video, o segundo de onde ele deve continuar (so os que tem um)."""
+    ids = [v.video_id for v in videos]
+    if not ids:
+        return {}
+    onde = {}
+    for p in db.scalars(select(PosicaoVideo).where(PosicaoVideo.video_id.in_(ids))):
+        acabou = p.duracao and p.segundos >= p.duracao - FIM
+        if p.segundos >= COMECO and not acabou:
+            onde[p.video_id] = p.segundos - 5  # volta um pouco para retomar o fio
+    return onde
+
+
+def videos_e_retomadas(db: Session, chave: str) -> dict:
+    videos = videos_de(db, chave)
+    return {"videos": videos, "retomadas": retomadas(db, videos)}
+
+
+@router.post("/video/{video_id}/posicao")
+def guardar_posicao(
+    video_id: str, segundos: int = Form(0), duracao: int = Form(0), db: Session = Depends(get_db)
+):
+    """O player avisa onde esta; o proximo aparelho continua dali."""
+    if id_do_youtube(video_id) != video_id:
+        raise HTTPException(404, "Vídeo desconhecido")
+    conhecido = db.scalar(select(VideoConteudo.id).where(VideoConteudo.video_id == video_id).limit(1))
+    if conhecido is None:
+        raise HTTPException(404, "Vídeo desconhecido")
+    segundos, duracao = max(0, min(segundos, 86_400)), max(0, min(duracao, 86_400))
+    posicao = db.scalar(select(PosicaoVideo).where(PosicaoVideo.video_id == video_id))
+    if posicao is None:
+        db.add(PosicaoVideo(video_id=video_id, segundos=segundos, duracao=duracao, atualizado_em=datetime.now()))
+    else:
+        posicao.segundos, posicao.atualizado_em = segundos, datetime.now()
+        if duracao:
+            posicao.duracao = duracao
+    db.commit()
+    return Response(status_code=204)
+
+
 def _pedaco_video(request: Request, db: Session, conteudo, aviso: str = ""):
     return templates.TemplateResponse(
         request,
         "partials/video.html",
-        {"conteudo": conteudo, "videos": videos_de(db, conteudo.chave), "aviso_video": aviso},
+        {"conteudo": conteudo, "aviso_video": aviso, **videos_e_retomadas(db, conteudo.chave)},
     )
 
 
