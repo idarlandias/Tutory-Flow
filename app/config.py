@@ -3,6 +3,8 @@ from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app import fuso
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
@@ -57,6 +59,10 @@ class Settings(BaseSettings):
     # endpoint de cobranca fica fora do HTTP Basic (o Scheduler nao sabe fazer
     # Basic), entao e ESTE segredo que o protege: vazio = endpoint fechado.
     cron_token: str = ""
+    # Chave com que o bot do Telegram le o que ha para estudar, no cabecalho
+    # X-Tutory-Token. Separada da de cima: esta so le, aquela dispara envio.
+    # Vazia = a rota responde 404.
+    bot_token: str = ""
 
     @property
     def cobranca_ligada(self) -> bool:
@@ -92,3 +98,6 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+# aqui, e nao na partida do app: script que so importa a config tambem precisa
+fuso.ajustar(settings.tz)
