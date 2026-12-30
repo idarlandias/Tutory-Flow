@@ -10,6 +10,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models import ItemChecklist
 from app.routers.deps import plano_ativo, templates
+from app.services import concursos
 from app.services import cronograma as motor
 
 router = APIRouter(tags=["cronograma"])
@@ -22,13 +23,18 @@ def pagina(request: Request, db: Session = Depends(get_db)):
         return RedirectResponse("/plano/novo", status_code=303)
 
     edital = plano.edital
+    agenda = motor.agenda(edital)
+    prova = agenda.get("prova")
+    inicio = prova.evento.inicio if prova else None
+    dia = inicio.date() if hasattr(inicio, "date") else inicio
     return templates.TemplateResponse(
         request,
         "cronograma.html",
         {
             "plano": plano,
             "edital": edital,
-            "agenda": motor.agenda(edital),
+            "agenda": agenda,
+            "horarios": concursos.horarios_da_prova(db, edital, dia),
         },
     )
 

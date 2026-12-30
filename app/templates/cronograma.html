@@ -20,7 +20,7 @@
     <h1>Cronograma do concurso</h1>
     <p class="sub">{{ edital.nome|pt }}. {{ agenda.acoes_restantes }} {{ 'prazo ainda depende' if agenda.acoes_restantes == 1 else 'prazos ainda dependem' }} de você.</p>
     <div class="numerao">
-      {% if agenda.prova %}<b class="menor">{{ agenda.prova.evento.inicio.strftime('%d/%m') }}</b><span>dia da prova, {{ agenda.prova.frase|pt }}<br>portões fecham 14:40, prova das 15:00 às 18:00</span>{% endif %}
+      {% if agenda.prova %}<b class="menor">{{ agenda.prova.evento.inicio.strftime('%d/%m') }}</b><span>dia da prova, {{ agenda.prova.frase|pt }}{% for f in horarios %}<br>{% if horarios|length > 1 %}{{ f.apelido|pt }}: {% endif %}{{ f.horario|pt|replace(' as ', ' às ') }}{% endfor %}</span>{% endif %}
     </div>
   </div>
 </section>

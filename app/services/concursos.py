@@ -38,6 +38,24 @@ def fichas(db: Session) -> list[FichaConcurso]:
     return todas
 
 
+def horarios_da_prova(db: Session, edital: Edital, dia: date | None) -> list[FichaConcurso]:
+    """Fichas com horario para o dia da prova mostrado no cronograma.
+
+    O horario vem da ficha de cada concurso, nunca escrito na tela: o edital
+    de Jaguaribe trocou a prova da tarde para a manha e um texto fixo ficaria
+    ensinando o horario velho. Num plano de um concurso so, vale a ficha dele;
+    num plano que junta varios, valem as provas daquele dia. Sem ficha, a tela
+    nao mostra horario nenhum.
+    """
+    todas = [f for f in fichas(db) if f.horario]
+    propria = [f for f in todas if f.edital_id == edital.id]
+    if propria:
+        return propria
+    if dia is None:
+        return []
+    return [f for f in todas if f.edital.data_prova == dia]
+
+
 def _hora(horario: str) -> int:
     """Hora de inicio da prova, para a da manha vir antes da da tarde.
 
