@@ -904,9 +904,14 @@ voltava a ler a senha do `.env`. **Nunca ligue esse sinalizador numa instancia e
 pronto para o bot do Telegram (J.A.R.V.I.S.) consumir sem abrir a interface.
 
 `GET /tarefas/estudo` diz ao bot do Telegram o que estudar agora, as metas de hoje, o
-que esta atrasado (com assunto e desde quando) e os dias para cada prova. So leitura,
+que esta atrasado (com assunto e desde quando), o tempo estudado, o dia e a hora de cada
+prova e os proximos prazos do cronograma que exigem acao. So leitura,
 fora do login, protegida pela chave `TUTORY_BOT_TOKEN` no cabecalho `X-Tutory-Token`;
 sem a chave configurada a rota responde 404. O "agora" segue a mesma regra da tela Hoje.
+
+`POST /tarefas/concluir` (`{"id": 123, "minutos": 45}`) e a unica escrita que essa chave
+alcanca: conclui uma meta de hoje ou atrasada do plano ativo, com o tempo. Repetir a
+chamada nao registra duas vezes; desfazer, so pelo app.
 
 ## Proximas etapas (fora do MVP)
 

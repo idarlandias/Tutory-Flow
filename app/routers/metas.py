@@ -1,7 +1,7 @@
 """Conclusao de metas: cronometro, registro de acertos e ciclos de revisao."""
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date
 
 from fastapi import APIRouter, Depends, Form, HTTPException, Request
 from fastapi.responses import HTMLResponse
@@ -9,10 +9,11 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.database import get_db
-from app.models import Meta, Sessao, StatusMeta, TipoMeta
+from app.models import Meta, StatusMeta, TipoMeta
 from app.routers.deps import templates
+from app.services import conclusao
 from app.services.planner import REVISAO_ENXUTA
-from app.services.revisao import agendar_revisoes, modo_de_revisao
+from app.services.revisao import modo_de_revisao
 
 router = APIRouter(prefix="/metas", tags=["metas"])
 
@@ -38,23 +39,7 @@ def concluir(
     if acertos > total_questoes:
         raise HTTPException(400, "Acertos não podem superar o total de questões")
 
-    meta.status = StatusMeta.CONCLUIDA
-    meta.concluida_em = datetime.now()
-    db.add(
-        Sessao(
-            meta_id=meta.id,
-            minutos=minutos or meta.minutos,
-            acertos=acertos,
-            total_questoes=total_questoes,
-            nota=nota,
-        )
-    )
-    db.flush()
-    db.refresh(meta)
-
-    revisoes = agendar_revisoes(db, meta)
-    db.commit()
-    db.refresh(meta)
+    revisoes = conclusao.concluir(db, meta, minutos, acertos, total_questoes, nota)
 
     return templates.TemplateResponse(
         request,

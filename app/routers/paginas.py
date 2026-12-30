@@ -264,7 +264,13 @@ def agenda(request: Request, dia: str | None = None, db: Session = Depends(get_d
 
 @router.get("/plano/novo", response_class=HTMLResponse)
 def plano_novo(request: Request, db: Session = Depends(get_db)):
-    editais = list(db.scalars(select(Edital).order_by(Edital.nome)))
+    # concurso com prova ja feita e sem plano nenhum so atrapalha a escolha (foi
+    # o caso do PPRN). Sai da lista, nao do banco: com plano, continua aparecendo.
+    com_plano = set(db.scalars(select(Plano.edital_id)))
+    editais = [
+        e for e in db.scalars(select(Edital).order_by(Edital.nome))
+        if e.data_prova is None or e.data_prova >= date.today() or e.id in com_plano
+    ]
     ativo = plano_ativo(db)
 
     # contagem de metas por plano, para a lista mostrar o tamanho de cada um

@@ -50,7 +50,10 @@ def test_app_e_instalavel_no_celular(client):
 def test_editais_do_seed_sao_importados(client):
     resposta = client.get("/plano/novo")
     assert resposta.status_code == 200
-    assert "PPRN 2026" in resposta.text
+    # prova feita em 13/09/2026 e sem plano: importada, mas fora da lista de escolha
+    with SessionLocal() as db:
+        assert db.query(Edital).filter(Edital.nome.like("PPRN 2026%")).count() == 1
+    assert "PPRN 2026" not in resposta.text
     assert "Consulpam 2026 - Agente de Trânsito" in resposta.text
     assert "Consulpam 2026 - Guarda Municipal" in resposta.text
     # edital sem data publicada precisa aparecer rotulado, nao em branco
