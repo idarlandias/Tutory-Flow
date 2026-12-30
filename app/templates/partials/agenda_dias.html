@@ -17,8 +17,8 @@
       {% for meta in metas %}
       {% set travada = meta.status.value in ('concluida', 'pulada') %}
       <div class="bloco-meta{{ ' bloco-travado' if travada }}" data-meta-id="{{ meta.id }}" data-tema-quiz="{{ tema_do_assunto(meta.assunto).chave }}"
-           title="{{ meta.rotulo|pt }}, {{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}{% if travada %} (concluída, não se move){% endif %}">
-        <span class="cresce"><b>{{ meta.rotulo|pt }}</b><small>{{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}, {{ meta.minutos }} min</small></span>
+           title="{{ meta.rotulo|pt }}, {{ tipo_da(meta) }}{% if travada %} (concluída, não se move){% endif %}">
+        <span class="cresce"><b>{{ meta.rotulo|pt }}</b><small>{{ tipo_da(meta) }}, {{ meta.minutos }} min</small></span>
         {% if travada %}{{ ico('certo') }}{% else %}{{ des('pegar') }}{% endif %}
       </div>
       {% else %}

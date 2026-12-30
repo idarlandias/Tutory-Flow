@@ -11,6 +11,7 @@ from sqlalchemy.orm import Session
 from app.database import get_db
 from app.models import Edital, Meta, Plano, StatusMeta
 from app.services import concursos, estudo, metodo, quiz, stats
+from app.services.planner import so_revisao
 from app.services import hoje as painel_hoje
 from app.services.planner import cota_semanal, eh_minimo
 from app.routers.deps import (
@@ -108,6 +109,12 @@ def _agora(db: Session, plano: Plano, alvo: date, metas, atrasadas) -> dict:
     feito = sum(m.minutos for m in metas if m.status == StatusMeta.CONCLUIDA)
     agora = painel_hoje.estudar_agora(db, metas, atrasadas)
     sessao = metodo.para_hoje(db, plano) if alvo == date.today() else None
+    # A sessao traz aula nova. Na reta final e em dia de simulado quem manda e
+    # o plano; a sessao ja aberta continua onde estava.
+    if sessao and not sessao["aberta"] and (
+        so_revisao(plano, alvo) or (agora and agora["meta"].simulado_chave)
+    ):
+        sessao = None
     return {
         "plano": plano,
         "dia": alvo,

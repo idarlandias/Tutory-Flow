@@ -39,6 +39,8 @@ def _link(meta: Meta) -> str:
     """Caminho dentro do app; o bot junta com o endereco que ele conhece."""
     if meta.tipo == TipoMeta.LEI_SECA:
         return "/lei-seca"
+    if meta.simulado_chave:
+        return f"/simulado/{meta.simulado_chave}"
     material = conteudo.por_assunto(meta.assunto.nome) if meta.assunto else None
     return f"/estudo/{material.chave}" if material else "/"
 

@@ -163,6 +163,9 @@ class Plano(Base):
     regras: Mapped[RegrasPlano | None] = relationship(
         back_populates="plano", cascade="all, delete-orphan", uselist=False
     )
+    reta: Mapped["RetaFinal | None"] = relationship(  # noqa: F821
+        back_populates="plano", cascade="all, delete-orphan", uselist=False
+    )
     metas: Mapped[list[Meta]] = relationship(
         back_populates="plano", cascade="all, delete-orphan", order_by="Meta.data, Meta.ordem"
     )
@@ -207,6 +210,18 @@ class Meta(Base):
     sessoes: Mapped[list[Sessao]] = relationship(
         back_populates="meta", cascade="all, delete-orphan"
     )
+    # passive_deletes: replanejar apaga dezenas de lembretes de uma vez, e sem
+    # isto cada um custaria uma consulta ao banco da nuvem
+    simulado: Mapped["MetaSimulado | None"] = relationship(  # noqa: F821
+        back_populates="meta", cascade="all, delete-orphan", uselist=False, passive_deletes=True
+    )
+
+    @property
+    def simulado_chave(self) -> str | None:
+        """A chave do simulado, se a meta for um; so meta sem assunto pode ser."""
+        if self.assunto_id is not None or self.tipo != TipoMeta.EXERCICIO:
+            return None
+        return self.simulado.chave if self.simulado else None
 
     @property
     def atrasada(self) -> bool:

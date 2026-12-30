@@ -44,6 +44,7 @@ from sqlalchemy.orm import Session
 
 from app.config import BASE_DIR
 from app.models import Plano, RespostaSimulado, SimuladoFeito
+from app.services import conclusao
 from app.services import conteudo as acervo
 from app.services import estudo as motor
 from app.services.conteudo import CHAVE_VALIDA, LETRAS, QUANTAS_ALTERNATIVAS
@@ -676,6 +677,8 @@ def entregar(
     feito.pontos = resultado.pontos if resultado else 0.0
     feito.aprovado = resultado.aprovado if resultado else None
     db.flush()
+    if marcadas(feito):  # entregue em branco nao conta como feito no plano
+        conclusao.dar_baixa_no_simulado(db, plano, feito.simulado_chave, usados // 60)
     return no_caderno
 
 

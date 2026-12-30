@@ -23,6 +23,7 @@ from app.services.planner import (
     gera_revisao,
     horizonte,
     minutos_da_revisao,
+    quantas_revisoes,
     revisao_do_plano,
 )
 
@@ -99,7 +100,7 @@ def agendar_revisoes(db: Session, meta: Meta, hoje: date | None = None) -> list[
     por assunto em vez de tres por bloco — a carga de revisao cai de cerca
     de metade do tempo de estudo para perto de um quarto.
     """
-    if not gera_revisao(meta.tipo, modo_de_revisao(meta.plano)):
+    if meta.simulado_chave or not gera_revisao(meta.tipo, modo_de_revisao(meta.plano)):
         return []
 
     ja_existem = db.scalar(
@@ -114,7 +115,7 @@ def agendar_revisoes(db: Session, meta: Meta, hoje: date | None = None) -> list[
     intervalos = intervalos_por_desempenho(taxa_da_meta(meta))
 
     criadas: list[Meta] = []
-    for ciclo, dias in enumerate(intervalos, start=1):
+    for ciclo, dias in enumerate(intervalos[: quantas_revisoes(plano)], start=1):
         minutos = minutos_da_revisao(meta.minutos, ciclo)
         alvo = hoje + timedelta(days=dias)
         if limite and alvo > limite:

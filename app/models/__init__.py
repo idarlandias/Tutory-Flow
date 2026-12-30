@@ -28,6 +28,7 @@ from app.models.apoio import Anotacao, AulaConteudo, PosicaoVideo, VideoConteudo
 from app.models.lei_seca import TentativaLeiSeca
 from app.models.metodo import RespostaMetodo, SessaoMetodo, Volta
 from app.models.quiz import PacoteQuiz
+from app.models.reta import MetaSimulado, RetaFinal
 from app.models.simulado import RespostaSimulado, SimuladoFeito
 from app.models.exatas import TreinoExatas
 
@@ -50,6 +51,7 @@ __all__ = [
     "ItemChecklist",
     "LeiSecaTexto",
     "Meta",
+    "MetaSimulado",
     "OpcoesPlano",
     "PacoteQuiz",
     "Plano",
@@ -59,6 +61,7 @@ __all__ = [
     "RegrasPlano",
     "RespostaMetodo",
     "RespostaSimulado",
+    "RetaFinal",
     "RespostaEstudo",
     "Sessao",
     "SessaoMetodo",

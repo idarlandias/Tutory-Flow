@@ -84,7 +84,7 @@ def atraso(atrasadas: list[Meta], hoje: date) -> dict | None:
     por_disciplina: dict[str, dict] = {}
     for meta in atrasadas:
         disc = meta.assunto.disciplina if meta.assunto else None
-        nome = disc.nome if disc else "Lei seca"
+        nome = disc.nome if disc else ("Simulado" if meta.simulado_chave else "Lei seca")
         item = por_disciplina.setdefault(
             nome, {"nome": nome, "cor": disc.cor if disc else "#64748b", "minutos": 0, "metas": 0}
         )
