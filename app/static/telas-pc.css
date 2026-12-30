@@ -1,0 +1,128 @@
+/* Telas no PC (1040px ou mais). Carregada por ultimo, e so em tela larga:
+   abaixo de 1040px nada daqui vale, e o celular e o tablet em pe ficam como
+   estavam. Nenhuma cor nova: tudo vem das variaveis de visual.css.
+
+   A regra da casa:
+     - tela com a barra de abas e tela de consulta: ganha largura (1180px) e
+       o que era pilha vira grade ou duas colunas;
+     - tela sem a barra (pergunta, quiz, prova, cartao, treino, bloco de lei)
+       e tela de foco: fica na coluna de 760px, como no celular;
+     - texto corrido nunca estica: para em cerca de 75 letras por linha;
+     - Hoje, Agenda e Desempenho (.centro.tela) e a tabela de infracoes
+       (.centro.largo) ja tinham a sua largura e ficam fora daqui. */
+
+@media (min-width: 1040px) {
+  /* ------------------------------------------------------------ moldura */
+  :where(body:has(> .barra-baixo)) .centro { max-width: 1180px; }
+  /* texto solto: linha de leitura, nao a largura da tela */
+  :where(body:has(> .barra-baixo)) .campo .sub,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) > p,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > p,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .resto > p { max-width: 66ch; }
+  /* botao e par de azulejos soltos nao viram faixa de ponta a ponta */
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) > .dupla,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) > .acoes,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) > .b2,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .b2,
+  :where(body:has(> .barra-baixo)) .criar > .b1 { max-width: 420px; }
+
+  /* ------------------------------------- acao a esquerda, conteudo ao lado */
+  /* Sessao, Licoes, Estudo, Erros, Matematica na mao, Lei seca e Simulados:
+     o botao da tela fica parado a esquerda e a lista corre a direita. */
+  :where(body:has(> .barra-baixo)) .centro:not(.tela, .assunto-grade):has(> .sobe, > .mesa > .grande) {
+    display: grid; grid-template-columns: 420px minmax(0, 1fr); column-gap: 56px; align-items: start;
+  }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela, .assunto-grade):has(> .sobe, > .mesa > .grande) > * { grid-column: 2; }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela, .assunto-grade) > :is(.sobe, .mesa:has(> .grande)) {
+    grid-column: 1; grid-row: 1 / span 40; position: sticky; top: 16px;
+  }
+  .sessao-topo .tempo-s { max-width: 420px; }
+  /* Sessao: o roteiro comeca na altura do botao */
+  .sessao-topo + .centro > .roteiro:not(.seguintes) { margin-top: 28px; }
+
+  /* Licoes: o motivo fica sob o botao, os proximos passos ao lado e a lista
+     toda embaixo, em duas colunas */
+  .centro:has(> .materia-licoes.todas) { grid-template-rows: auto auto 1fr; }
+  .centro:has(> .materia-licoes.todas) > .sobe { grid-row: 1; position: relative; top: auto; }
+  .centro:has(> .materia-licoes.todas) > .porque { grid-column: 1; grid-row: 2 / 4; }
+  .centro:has(> .materia-licoes.todas) > .secao-passos { grid-row: 1; align-self: end; }
+  .centro:has(> .materia-licoes.todas) > .seguintes { grid-row: 2; }
+  .centro:has(> .materia-licoes.todas) > .seguintes + .fraco { grid-row: 3; }
+  .centro:has(> .materia-licoes.todas) > .todas,
+  .centro:has(> .materia-licoes.todas) > .todas ~ * { grid-column: 1 / -1; }
+  :where(body:has(> .barra-baixo)) .centro > .novos { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 20px; }
+
+  /* ------------------------------------------------------ Como funciona */
+  .centro:has(> .pecas) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; align-items: start; }
+  .centro > .pecas { grid-column: 1 / -1; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px 40px; }
+  /* com a tabela da dose: ela ocupa a direita inteira, e a ultima linha da
+     grade e a que estica, para a esquerda nao abrir um vao */
+  .centro:has(> .pecas):has(.dose) { grid-template-rows: auto auto 1fr; }
+  .centro:has(> .pecas):has(.dose) > section:nth-of-type(2) { grid-column: 2; grid-row: 2 / 4; }
+  .centro:has(> .pecas):has(.dose) > section:nth-of-type(3) { grid-column: 1; grid-row: 3; }
+
+  /* -------------------------------------------------------------- Trilha */
+  /* a estrada a esquerda; o ritmo, as paralelas e o resumo ao lado. A ultima
+     linha da grade e a que estica: assim a estrada nao afasta os cartoes */
+  .centro:has(> .caminho) {
+    display: grid; grid-template-columns: minmax(0, 1fr) 400px; grid-template-rows: repeat(5, auto) 1fr; column-gap: 48px; align-items: start;
+  }
+  .centro:has(> .caminho) > * { grid-column: 2; }
+  .centro > .caminho { grid-column: 1; grid-row: 1 / -1; }
+  .centro:has(> .caminho) > .secao:first-of-type { margin-top: 18px; }
+
+  /* ------------------------------------------------- cartoes lado a lado */
+  /* secao feita de cartoes (Cobertura, Cronograma, Mapa, Apostas): dois por
+     linha, tres quando ha tres ou mais */
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao:has(> article.bloco) {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px;
+  }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao:has(> article.bloco:nth-of-type(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao:has(> article.bloco) > :not(article) { grid-column: 1 / -1; }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .pares { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 20px; }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .metas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 20px; }
+  /* listas de linha fina: duas colunas, lidas de cima para baixo */
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .perdas,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .resto > .perdas,
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) > .resto > :is(.linhas, .medidas),
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .linha-tempo { display: block; columns: 2; column-gap: 56px; }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) :is(.perdas, .linha-tempo, .resto > .linhas, .resto > .medidas) > li { break-inside: avoid; }
+  /* em colunas, o traco da linha do tempo vai em cada item: o da lista so aparecia na primeira */
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .linha-tempo { border-left: 0; padding-left: 4px; }
+  :where(body:has(> .barra-baixo)) .centro:not(.tela) .secao > .linha-tempo > li { margin-left: -4px; border-left: 4px solid var(--linha); }
+
+  /* ----------------------------------------------------------- Concursos */
+  .centro:has(> .prova-card) { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+  .centro:has(> .prova-card) > * { grid-column: 1 / -1; }
+  .centro > .prova-card { grid-column: span 2; }
+  .centro:has(> .prova-card) > .secao { grid-column: span 3; }
+
+  /* ----------------------------------------------------------- Cobertura */
+  .centro:has(.quadrinhos) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+  .centro:has(.quadrinhos) > .secao { grid-column: 1 / -1; }
+  .centro:has(.quadrinhos) > :is(.ritmo, .aviso-ritmo, .bloco) { margin-top: 18px; }
+
+  /* ------------------------------------------- Fazer simulado, Materiais */
+  .centro:has(> section.bloco[data-tema-quiz]) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 16px; }
+  .centro:has(> section.bloco[data-tema-quiz]) > :not(section) { grid-column: 1 / -1; }
+  .centro > section.bloco[data-tema-quiz] { display: flex; flex-direction: column; }
+  .centro > section.bloco[data-tema-quiz] > p { flex: 1; }
+  .centro:has(> .materia) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+  .centro:has(> .materia) > :not(.materia) { grid-column: 1 / -1; }
+
+  /* -------------------------------------------------------------- Planos */
+  /* os planos em cartoes, tres por linha; o formulario em duas colunas */
+  .centro:has(> .criar) { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 20px; }
+  .centro > .criar { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+  .criar > :not(.bloco), .criar > details, .criar > div.bloco { grid-column: 1 / -1; }
+
+  /* ---------------------------------------------------------------- Mapa */
+  .secao > ol:has(> .troca) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 20px; align-items: start; }
+}
+
+/* monitor grande: mais um passo de largura, para nao sobrar um terco da tela
+   vazio. A tela do assunto fica em 1180px: o resumo e texto de ler. */
+@media (min-width: 1600px) {
+  :where(body:has(> .barra-baixo)) .centro { max-width: 1400px; }
+  body:has(.assunto-grade) .centro { max-width: 1180px; }
+}
