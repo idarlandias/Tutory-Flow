@@ -3,6 +3,7 @@
 {% from "partials/quiz.html" import ico, figura %}
 {% from "partials/telas.html" import des, incidencia %}
 {% set ls = lei_seca_da(meta) %}
+{% set simulado = meta.simulado_chave %}
 {% set concluida = meta.status.value == 'concluida' %}
 {% set pulada = meta.status.value == 'pulada' %}
 {% set estudo = conteudo_do(meta.assunto.nome) if meta.assunto else none %}
@@ -14,7 +15,7 @@
   <div class="alto">
     {{ figura('icone-' ~ tema_do_assunto(meta.assunto).chave, '', 104) }}
     <div class="cresce">
-      <p class="tipo">{{ ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value) }}, {{ meta.minutos | hm }}</p>
+      <p class="tipo">{{ tipo_da(meta) }}, {{ meta.minutos | hm }}</p>
       <h3>{{ (ls.rotulo if ls else meta.rotulo)|pt }}</h3>
       {% if meta.assunto %}<p class="fraco">{{ meta.assunto.disciplina.nome|semordem|pt }}</p>{% endif %}
     </div>
@@ -33,6 +34,9 @@
   {# qual arquivo abrir: o link leva a uma pasta com dezenas de PDFs #}
   {% if meta.assunto and meta.assunto.material_nota | sem_etiqueta %}<p class="fraco aviso-meta">{{ meta.assunto.material_nota | sem_etiqueta|pt }}</p>{% endif %}
 
+  {% if simulado %}
+  <div class="atalhos"><a class="cheio" href="/simulado/{{ simulado }}">{{ 'Ver o simulado' if concluida or pulada else 'Abrir o simulado' }}</a></div>
+  {% endif %}
   {% if ls or estudo or (meta.assunto and (meta.assunto.material_url or meta.assunto.questoes_url)) %}
   <div class="atalhos">
     {% if ls %}<a class="cheio" href="/lei-seca/{{ ls.bloco.chave }}">{{ 'Abrir o bloco do dia' if ls.coberto else 'Treinar ' ~ ls.bloco.rotulo }}</a>{% endif %}
@@ -69,7 +73,7 @@
   {% if not concluida and not pulada %}
   <form class="registro" x-show="abrirForm" x-cloak hx-post="/metas/{{ meta.id }}/concluir" hx-target="closest .meta-item" hx-swap="outerHTML">
     <label class="cx">Minutos <input type="number" name="minutos" min="0" inputmode="numeric" x-model="minutosGastos"></label>
-    {% if meta.tipo.value in ('exercicio', 'revisao') %}
+    {% if meta.tipo.value in ('exercicio', 'revisao') and not simulado %}
     <label class="cx">Acertos <input type="number" name="acertos" min="0" value="0" inputmode="numeric"></label>
     <label class="cx">Total <input type="number" name="total_questoes" min="0" value="0" inputmode="numeric"></label>
     {% else %}

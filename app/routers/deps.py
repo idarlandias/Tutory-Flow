@@ -173,6 +173,9 @@ templates.env.globals["tema_da_disciplina"] = temas.da_disciplina
 templates.env.globals["DIAS_PT"] = DIAS_PT
 templates.env.globals["MESES_PT"] = MESES_PT
 templates.env.globals["ROTULO_TIPO"] = ROTULO_TIPO
+templates.env.globals["tipo_da"] = lambda meta: (
+    "Simulado" if meta.simulado_chave else ROTULO_TIPO.get(meta.tipo.value, meta.tipo.value)
+)
 templates.env.globals["timedelta"] = timedelta
 
 

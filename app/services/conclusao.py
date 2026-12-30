@@ -6,12 +6,12 @@ so de um lado.
 """
 from __future__ import annotations
 
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
-from sqlalchemy import update
+from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
-from app.models import Meta, Sessao, StatusMeta
+from app.models import Meta, MetaSimulado, Plano, Sessao, StatusMeta
 from app.services.revisao import agendar_revisoes
 
 
@@ -37,6 +37,35 @@ def concluir(
     db.commit()
     db.refresh(meta)
     return revisoes
+
+
+def dar_baixa_no_simulado(db: Session, plano: Plano | None, chave: str, minutos: int) -> Meta | None:
+    """Entregou o simulado: a meta dele no plano fecha sozinha.
+
+    So a da vez (ate uma semana adiante): fazer em janeiro a prova marcada para
+    marco e treino, e nao dispensa a de marco. Os acertos ficam no simulado, que
+    tem a regra de pontos da propria prova.
+    """
+    if plano is None:
+        return None
+    meta = db.scalar(
+        select(Meta)
+        .join(MetaSimulado)
+        .where(
+            Meta.plano_id == plano.id,
+            Meta.status == StatusMeta.PENDENTE,
+            Meta.data <= date.today() + timedelta(days=7),
+            MetaSimulado.chave == chave,
+        )
+        .order_by(Meta.data, Meta.id)
+        .limit(1)
+    )
+    if meta is not None:
+        meta.status = StatusMeta.CONCLUIDA
+        meta.concluida_em = datetime.now()
+        db.add(Sessao(meta_id=meta.id, minutos=max(1, minutos)))
+        db.flush()
+    return meta
 
 
 def pode_pelo_bot(meta: Meta | None, plano_id: int | None, hoje: date) -> bool:

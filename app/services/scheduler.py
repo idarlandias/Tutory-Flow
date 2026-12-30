@@ -21,10 +21,12 @@ from sqlalchemy.orm import Session
 from app.models import Meta, Plano, StatusMeta, TipoMeta
 from app.services.planner import (
     dia_aceita,
+    dia_da_meta,
     guardar_lugar_das_revisoes,
     horizonte,
     minutos_lei_seca,
     proximo_da_fila,
+    quantas_revisoes,
     revisao_do_plano,
 )
 
@@ -71,7 +73,8 @@ def replanejar(
 
     pendentes = metas_pendentes(db, plano.id)
     # lei seca e um lembrete diario fixo: nao entra no rodizio
-    fila = [m for m in pendentes if m.tipo != TipoMeta.LEI_SECA]
+    fila = [m for m in pendentes if m.tipo != TipoMeta.LEI_SECA and not m.simulado_chave]
+    simulados = [m for m in pendentes if m.simulado_chave]
     # conta TODA pendente atrasada, lei seca inclusive. Contar so a fila fazia
     # o aviso dizer "0 estavam atrasadas" com 25 atrasos na tela de Hoje.
     atrasadas = sum(1 for m in pendentes if m.data < hoje)
@@ -88,17 +91,21 @@ def replanejar(
     for meta in concluidas:
         ocupacao[meta.data] = ocupacao.get(meta.data, 0) + meta.minutos
 
+    # Simulado tem dia marcado: o estudo e que se arruma em volta dele.
+    movidas = _acomodar_simulados(plano, simulados, hoje, limite)
+    dispensadas = nao_couberam = sum(1 for m in simulados if m.status == StatusMeta.PULADA)
+    for meta in simulados:
+        if meta.status == StatusMeta.PENDENTE:
+            ocupacao[meta.data] = ocupacao.get(meta.data, 0) + meta.minutos
+
     # Maior janela que um dia qualquer da semana oferece. Meta maior que isso
     # nao cabe em dia nenhum — sem este teto o laco abaixo giraria pra sempre
     # procurando um dia que nunca vem.
     teto = (max(capacidade) - reserva) if capacidade else 0
 
-    movidas = 0
-    nao_couberam = 0
     dia = hoje
     ultimo_dia: date | None = None
     fim_excedente: date | None = None
-    dispensadas = 0
     com_regras = plano.regras is not None
 
     while fila:
@@ -107,7 +114,8 @@ def replanejar(
             # vira "pulada". Continua no historico, sem virar atraso.
             for meta in fila:
                 meta.status = StatusMeta.PULADA
-            dispensadas = nao_couberam = len(fila)
+            dispensadas += len(fila)
+            nao_couberam += len(fila)
             break
         bruto = capacidade[dia.weekday()]
         disponivel = (
@@ -117,7 +125,8 @@ def replanejar(
         colocou = False
 
         while True:
-            i = proximo_da_fila(plano, [m.assunto for m in fila], dia)
+            i = proximo_da_fila(plano, [m.assunto for m in fila], dia,
+                                lambda k: _cabe(plano, fila, k, dia, disponivel, teto))
             if i is None or disponivel < fila[i].minutos:
                 break
             meta = fila.pop(i)
@@ -129,7 +138,7 @@ def replanejar(
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
             guardar_lugar_das_revisoes(
                 guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite,
-                partial(dia_aceita, plano, meta.assunto),
+                partial(dia_aceita, plano, meta.assunto), quantas_revisoes(plano),
             )
             if limite and dia > limite:
                 nao_couberam += 1
@@ -151,7 +160,7 @@ def replanejar(
             ocupacao[dia] = ocupacao.get(dia, 0) + meta.minutos
             guardar_lugar_das_revisoes(
                 guardado, dia, meta.minutos, meta.tipo, revisao, capacidade, limite,
-                partial(dia_aceita, plano, meta.assunto),
+                partial(dia_aceita, plano, meta.assunto), quantas_revisoes(plano),
             )
             if limite and dia > limite:
                 nao_couberam += 1
@@ -173,6 +182,48 @@ def replanejar(
         fim_excedente=fim_excedente,
         dispensadas=dispensadas,
     )
+
+
+def _cabe(plano: Plano, fila: list[Meta], k: int, dia: date, livre: int, teto: int) -> bool:
+    """Se a meta `k` da fila pode ir para `dia`.
+
+    Com reta final a materia tem dia para acabar, entao a sobra do dia nao se
+    perde: se o bloco da vez nao cabe, entra o proximo que couber. So nao se
+    fura a ordem dentro do assunto (o exercicio continua depois da teoria).
+    """
+    meta = fila[k]
+    if not dia_da_meta(plano, meta, dia):
+        return False
+    if not plano.reta or meta.minutos > teto:
+        return True
+    return meta.minutos <= livre and (meta.tipo == TipoMeta.REVISAO or not any(
+        m.assunto_id == meta.assunto_id for m in fila[:k] if m.tipo != TipoMeta.REVISAO
+    ))
+
+
+def _acomodar_simulados(
+    plano: Plano, simulados: list[Meta], hoje: date, limite: date | None
+) -> int:
+    """Simulado que ficou para tras vai para o mesmo dia da semana seguinte.
+
+    Prova inteira so cabe no dia em que ele tem horas: jogar o de sabado para a
+    segunda estouraria a noite. Sem dia livre ate o fim do plano, vira pulada.
+    """
+    ocupados = {m.data for m in simulados if m.data >= hoje}
+    movidos = 0
+    for meta in simulados:
+        if meta.data >= hoje:
+            continue
+        dia = meta.data
+        while dia < hoje or dia in ocupados:
+            dia += timedelta(days=7)
+        if (limite and dia > limite) or not dia_aceita(plano, None, dia):
+            meta.status = StatusMeta.PULADA
+            continue
+        meta.data = dia
+        ocupados.add(dia)
+        movidos += 1
+    return movidos
 
 
 def _reemitir_lei_seca(

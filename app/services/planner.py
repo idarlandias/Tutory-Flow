@@ -106,6 +106,35 @@ def dia_aceita(plano: Plano, assunto: Assunto | None, dia: date) -> bool:
     return not siglas or bool(siglas & provas_do_assunto(assunto))
 
 
+def so_revisao(plano: Plano, dia: date) -> bool:
+    """Se `dia` esta na reta final: depois da ultima aula nova, ate a prova."""
+    if not plano.reta:
+        return False
+    prova = plano.edital.data_prova if plano.edital else None
+    return plano.reta.teoria_ate < dia <= (prova or horizonte(plano))
+
+
+def da_reta_final(meta: Meta) -> bool:
+    """Revisao marcada para a reta final, e nao gerada por um bloco concluido."""
+    return meta.tipo == TipoMeta.REVISAO and meta.origem_id is None
+
+
+def dia_da_meta(plano: Plano, meta: Meta, dia: date) -> bool:
+    """`dia_aceita`, mais o que a reta final exige de cada tipo de meta."""
+    if not dia_aceita(plano, meta.assunto, dia):
+        return False
+    if not plano.reta:
+        return True
+    if da_reta_final(meta):
+        return dia > plano.reta.teoria_ate
+    return meta.tipo == TipoMeta.REVISAO or not so_revisao(plano, dia)
+
+
+def quantas_revisoes(plano: Plano) -> int:
+    """Quantas revisoes um bloco concluido gera neste plano."""
+    return plano.reta.revisoes if plano.reta else len(INTERVALOS_PADRAO)
+
+
 def _distancia_do_foco(assunto: Assunto | None, siglas: set[str]) -> int:
     if provas_do_assunto(assunto) != siglas:
         return 2
@@ -113,7 +142,12 @@ def _distancia_do_foco(assunto: Assunto | None, siglas: set[str]) -> int:
     return 0 if all(provas_do_assunto(a) == siglas for a in irmaos) else 1
 
 
-def proximo_da_fila(plano: Plano, assuntos: list[Assunto | None], dia: date) -> int | None:
+def proximo_da_fila(
+    plano: Plano,
+    assuntos: list[Assunto | None],
+    dia: date,
+    pode: Callable[[int], bool] | None = None,
+) -> int | None:
     """Posicao do proximo item que pode ser estudado em `dia`; None = nenhum.
 
     Na reta final, a ordem muda: primeiro a disciplina que so existe nas
@@ -122,7 +156,9 @@ def proximo_da_fila(plano: Plano, assuntos: list[Assunto | None], dia: date) -> 
     """
     if not plano.regras:
         return 0 if assuntos else None
-    aceitos = [i for i, a in enumerate(assuntos) if dia_aceita(plano, a, dia)]
+    aceitos = [
+        i for i, a in enumerate(assuntos) if dia_aceita(plano, a, dia) and (pode is None or pode(i))
+    ]
     siglas = _siglas_do_foco(plano, dia)
     if siglas:
         aceitos.sort(key=lambda i: _distancia_do_foco(assuntos[i], siglas))
@@ -150,6 +186,7 @@ def guardar_lugar_das_revisoes(
     capacidade: list[int],
     limite: date | None = None,
     aceita: Callable[[date], bool] | None = None,
+    quantas: int = len(INTERVALOS_PADRAO),
 ) -> None:
     """Guarda, nos dias futuros, o tempo das revisoes que este bloco vai gerar.
 
@@ -160,7 +197,7 @@ def guardar_lugar_das_revisoes(
     """
     if revisao is None or not gera_revisao(tipo, revisao):
         return
-    for ciclo, dias in enumerate(INTERVALOS_PADRAO, start=1):
+    for ciclo, dias in enumerate(INTERVALOS_PADRAO[:quantas], start=1):
         alvo = dia + timedelta(days=dias)
         # dia sem estudo (ex.: domingo zerado) empurra para o proximo dia util
         for _ in range(JANELA_BUSCA_DIAS):

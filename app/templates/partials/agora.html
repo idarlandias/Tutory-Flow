@@ -24,7 +24,7 @@
   <a class="linha-quiz" href="#meta-{{ m.id }}" x-data x-on:click="$dispatch('iniciar-meta', {{ m.id }})">
     {{ figura('icone-' ~ tema_do_assunto(m.assunto).chave, '', 112) }}
     <span class="cresce"><b>{{ (ls.rotulo if ls else m.rotulo)|pt }}</b>
-      <small>{{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) }}, {{ m.minutos | hm }}{% if agora.atrasada %}, atrasada, era {{ m.data.strftime('%d/%m') }}{% endif %}</small></span>
+      <small>{{ tipo_da(m) }}, {{ m.minutos | hm }}{% if agora.atrasada %}, atrasada, era {{ m.data.strftime('%d/%m') }}{% endif %}</small></span>
     {{ ico('seta') }}
   </a>
   {% elif agora %}
@@ -35,7 +35,7 @@
   {# rola ate a meta e liga o cronometro dela; sem JavaScript, so rola #}
   <a class="grande" href="#meta-{{ m.id }}" x-data x-on:click="$dispatch('iniciar-meta', {{ m.id }})">
     <span class="fala"><span class="olho">Faça agora</span><b{% if rotulo | length > 34 %} class="longo"{% endif %}>{{ rotulo }}</b>
-      <small>Começar agora: {{ ROTULO_TIPO.get(m.tipo.value, m.tipo.value) | lower }}, {{ m.minutos | hm }}</small></span>
+      <small>Começar agora: {{ tipo_da(m) | lower }}, {{ m.minutos | hm }}</small></span>
     <span class="redondo">{{ des('tocar') }}</span>
   </a>
   {% if agora.atrasada or agora.fichas %}
@@ -45,6 +45,9 @@
   </p>
   {% endif %}
   {% if agora.nota %}<p class="fraco sob-grande">{{ agora.nota|pt }}</p>{% endif %}
+  {% endif %}
+  {% if agora and m.simulado_chave %}
+  <div class="atalhos"><a class="cheio" href="/simulado/{{ m.simulado_chave }}">Abrir o simulado</a></div>
   {% endif %}
   {% if agora and (ls or estudo or (m.assunto and m.assunto.material_url)) %}
   <div class="atalhos">
@@ -90,7 +93,7 @@
       <div class="paradas" style="grid-template-columns: repeat({{ passos | length }}, 1fr)">
         {% for p in passos %}
         {% set lsp = lei_seca_da(p.meta) %}
-        <a href="#meta-{{ p.meta.id }}"{% if p.atual %} aria-current="step"{% elif p.feito %} class="feito"{% endif %} title="{{ (lsp.rotulo if lsp else p.meta.rotulo)|pt }}, {{ p.meta.minutos | hm }}{{ ', feito' if p.feito }}"><i>{% if p.feito %}{{ ico('certo') }}{% else %}{{ loop.index }}{% endif %}</i><span>{{ ROTULO_TIPO.get(p.meta.tipo.value, p.meta.tipo.value) }}</span></a>
+        <a href="#meta-{{ p.meta.id }}"{% if p.atual %} aria-current="step"{% elif p.feito %} class="feito"{% endif %} title="{{ (lsp.rotulo if lsp else p.meta.rotulo)|pt }}, {{ p.meta.minutos | hm }}{{ ', feito' if p.feito }}"><i>{% if p.feito %}{{ ico('certo') }}{% else %}{{ loop.index }}{% endif %}</i><span>{{ tipo_da(p.meta) }}</span></a>
         {% endfor %}
       </div>
     </nav>
