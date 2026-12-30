@@ -477,3 +477,55 @@ def test_concursos_abre_mesmo_sem_plano_ativo(cliente):
             ultimo = db.scalars(select(Plano).order_by(Plano.id.desc())).first()
             ultimo.ativo = True
             db.commit()
+
+
+# ------------------------------------------------- horario no cronograma
+def _ativar(cliente, trecho: str) -> None:
+    with SessionLocal() as db:
+        edital = _edital(db, trecho).id
+    cliente.post(
+        "/planos",
+        data={
+            "edital_id": edital, "nome": trecho, "data_inicio": date.today().isoformat(),
+            **{campo: 120 for campo in SEMANA},
+        },
+        follow_redirects=False,
+    )
+
+
+def test_cronograma_mostra_o_horario_da_ficha_e_nao_o_do_edital_antigo(cliente):
+    """A tela trazia "portoes fecham 14:40, prova das 15:00 as 18:00" escrito
+    a mao. O edital de Jaguaribe passou a prova para a manha: quem lesse a
+    tela chegaria seis horas depois de os portoes fecharem."""
+    _ativar(cliente, "Jaguaribe")
+    html = cliente.get("/cronograma").text
+    assert "9h às 12h" in html
+    assert "08h40" in html
+    for velho in ("14:40", "15:00", "18:00"):
+        assert velho not in html
+
+
+def test_cronograma_da_trilha_nao_traz_horario_velho(cliente):
+    """A trilha junta tres provas, nao tem ficha propria e nenhum evento dela
+    se chama "prova objetiva": o topo fica sem horario, e nao com o antigo."""
+    _ativar(cliente, "Trilha")
+    resposta = cliente.get("/cronograma")
+    assert resposta.status_code == 200
+    for velho in ("14:40", "15:00 às 18:00"):
+        assert velho not in resposta.text
+
+
+def test_plano_de_varias_provas_usa_a_ficha_do_dia(cliente):
+    with SessionLocal() as db:
+        trilha = _edital(db, "Trilha")
+        jaguaribe = _edital(db, "Jaguaribe")
+        do_dia = concursos.horarios_da_prova(db, trilha, jaguaribe.data_prova)
+        assert [f.edital_id for f in do_dia] == [jaguaribe.id]
+        assert "08h40" in do_dia[0].horario
+
+
+def test_sem_ficha_o_cronograma_nao_inventa_horario(cliente):
+    with SessionLocal() as db:
+        trilha = _edital(db, "Trilha")
+        assert concursos.horarios_da_prova(db, trilha, None) == []
+        assert concursos.horarios_da_prova(db, trilha, date(1999, 1, 1)) == []
