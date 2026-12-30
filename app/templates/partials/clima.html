@@ -1,22 +1,18 @@
-{# Tempo de hoje com cenario animado (clima.js). Os dados vem do Open-Meteo,
+{# Tempo de hoje em detalhe; o ceu animado fica no topo da tela Hoje
+   (dashboard.html) e os dois sao de clima.js. Os dados vem do Open-Meteo,
    direto no navegador: nada passa pelo servidor nem entra no banco. A cidade
    escolhida fica so neste aparelho (localStorage). Sem JavaScript, nao aparece. #}
 {% macro dado(chave, rotulo, desenho) %}
 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="{{ desenho }}"/></svg><span><small>{{ rotulo }}</small><b data-c="{{ chave }}"></b></span></li>
 {% endmacro %}
 <section id="clima" class="clima" aria-label="Tempo hoje" hidden>
-  <div class="clima-ceu">
-    <canvas aria-hidden="true"></canvas>
-    <div class="clima-texto">
-      <p class="clima-lugar"><b data-c="lugar">Tempo hoje</b></p>
-      <p class="clima-agora num" data-c="agora"></p>
-      <p data-c="resumo" role="status"></p>
-      <p data-c="faixa"></p>
-    </div>
+  <div class="clima-topo">
+    <h2 data-c="lugar">Tempo hoje</h2>
     <button type="button" class="redondo clima-trocar" aria-label="Trocar a cidade" aria-expanded="false" aria-controls="clima-cidade">
       <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5a7 7 0 0 0-14 0C5 14.8 12 21 12 21zM12 7.2a2.4 2.4 0 1 0 0 4.8 2.4 2.4 0 0 0 0-4.8z"/></svg>
     </button>
   </div>
+  <p class="fraco clima-aviso" data-c="aviso" role="status"></p>
 
   <form id="clima-cidade" class="clima-cidade" hidden>
     <label class="cx">Sua cidade

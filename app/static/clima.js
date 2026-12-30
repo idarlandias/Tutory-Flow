@@ -13,7 +13,9 @@
   if (!caixa || !window.fetch) return;
   var LUGAR = 'tutory-clima-lugar', DADOS = 'tutory-clima-dados', VALE = 20 * 60 * 1000;
   var parte = {};
-  caixa.querySelectorAll('[data-c]').forEach(function (n) { parte[n.dataset.c] = n; });
+  document.querySelectorAll('[data-c]').forEach(function (n) { parte[n.dataset.c] = n; });
+  var ceuTopo = document.querySelector('.clima-ceu'), linha = document.querySelector('.clima-linha');
+  if (!ceuTopo || !linha) return;
   var form = document.getElementById('clima-cidade'), botao = caixa.querySelector('.clima-trocar');
 
   function ler(chave) { try { return JSON.parse(localStorage.getItem(chave)); } catch (e) { return null; } }
@@ -108,12 +110,15 @@
   }
 
   function mostrar(t, lugar, velho, em) {
-    guardar('tutory-clima-humor', { nome: humorDe(t), em: em || Date.now() });
+    var tipo = ceuDe(t.codigo)[1], icone = /garoa|chuva|trovoada/.test(tipo) ? 'chuva' : /nublado|neblina/.test(tipo) ? 'nuvem' : t.claro ? 'sol' : 'lua';
+    // o cabecalho das outras telas le daqui (visual_base.html)
+    guardar('tutory-clima-humor', { nome: humorDe(t), em: em || Date.now(), agora: t.agora, icone: icone, lugar: lugar.nome });
     pintarApp();
     var ceu = ceuDe(t.codigo);
-    parte.lugar.textContent = lugar.nome;
+    parte.lugar.textContent = 'Tempo em ' + lugar.nome;
+    parte.aviso.textContent = '';
     parte.agora.textContent = t.agora + '°';
-    parte.resumo.textContent = ceu[0].charAt(0).toUpperCase() + ceu[0].slice(1) + ', sensação de ' + t.sente + '°';
+    parte.resumo.textContent = ceu[0].charAt(0).toUpperCase() + ceu[0].slice(1) + '\nSensação de ' + t.sente + '°';
     parte.faixa.textContent = t.min + '° a ' + t.max + '°' + (velho ? ' · dados das ' + t.hora + ', sem conexão' : '');
     parte.maxima.textContent = t.quente ? t.quente.v + '° às ' + t.quente.h + 'h' : 'sem dado';
     parte.chuva.textContent = !t.chuva ? 'sem dado' : t.chuva.v + '%' + (t.chuva.v ? ' às ' + t.chuva.h + 'h' : '');
@@ -123,7 +128,22 @@
     parte.sol.textContent = t.nasce + ' e ' + t.poe;
     parte.dica.textContent = dicas(t);
     parte.detalhes.hidden = false;
+    comCeu(true);
     cena.mudar({ tipo: ceu[1], claro: t.claro, vento: t.sopra, sol: alturaDoSol(t) });
+  }
+
+  // sem previsao, o topo volta a ser o cenario da materia
+  function comCeu(tem) {
+    linha.hidden = false;
+    ceuTopo.hidden = !tem;
+    document.body.classList.toggle('com-ceu', tem);
+  }
+  function semCeu(dito, aviso) {
+    parte.agora.textContent = parte.faixa.textContent = '';
+    parte.resumo.textContent = dito;
+    parte.aviso.textContent = aviso;
+    parte.detalhes.hidden = true;
+    comCeu(false);
   }
 
   // 0 no nascer, 1 no por do sol
@@ -140,8 +160,8 @@
     if (antes && antes.de !== lugar.lat + ',' + lugar.lon) antes = null;
     if (antes && Date.now() - antes.em < VALE) return mostrar(antes.t, lugar, false, antes.em);
     var este = ++pedido;
-    parte.lugar.textContent = lugar.nome;
-    if (!parte.agora.textContent) parte.resumo.textContent = 'Buscando a previsão...';
+    parte.lugar.textContent = 'Tempo em ' + lugar.nome;
+    if (!parte.agora.textContent) semCeu('Buscando a previsão...', '');
     pedir('https://api.open-meteo.com/v1/forecast?latitude=' + lugar.lat + '&longitude=' + lugar.lon +
       '&timezone=auto&forecast_days=1&current=temperature_2m,apparent_temperature,relative_humidity_2m,weather_code,is_day,wind_speed_10m' +
       '&hourly=apparent_temperature,precipitation_probability,relative_humidity_2m' +
@@ -156,9 +176,7 @@
         if (este !== pedido) return;
         // previsao de ontem nao serve: melhor dizer que nao deu
         if (antes && new Date(antes.em).toDateString() === new Date().toDateString()) return mostrar(antes.t, lugar, true, antes.em);
-        parte.agora.textContent = parte.faixa.textContent = '';
-        parte.detalhes.hidden = true;
-        parte.resumo.textContent = 'Não consegui a previsão agora. Tento de novo em alguns minutos.';
+        semCeu('Previsão indisponível agora', 'Não consegui a previsão agora. Tento de novo em alguns minutos.');
       });
   }
 
@@ -166,10 +184,46 @@
   function abrir(primeira) {
     form.hidden = false;
     botao.setAttribute('aria-expanded', 'true');
-    if (primeira) parte.resumo.textContent = 'Escolha a sua cidade para ver a previsão.';
+    if (primeira) semCeu('Ver o tempo da minha cidade', 'Escolha a sua cidade para ver a previsão.');
     else form.cidade.focus();
   }
   function fechar() { form.hidden = true; botao.setAttribute('aria-expanded', 'false'); }
+
+  // "limoeiro do norte ceara", "Limoeiro do Norte - CE": o servico so conhece o
+  // nome puro, entao o estado do fim sai da busca e serve para escolher
+  var ESTADOS = { ac: 'acre', al: 'alagoas', ap: 'amapa', am: 'amazonas', ba: 'bahia', ce: 'ceara', df: 'distrito federal', es: 'espirito santo',
+    go: 'goias', ma: 'maranhao', mt: 'mato grosso', ms: 'mato grosso do sul', mg: 'minas gerais', pa: 'para', pb: 'paraiba', pr: 'parana',
+    pe: 'pernambuco', pi: 'piaui', rj: 'rio de janeiro', rn: 'rio grande do norte', rs: 'rio grande do sul', ro: 'rondonia', rr: 'roraima',
+    sc: 'santa catarina', sp: 'sao paulo', se: 'sergipe', to: 'tocantins' };
+  function limpo(x) { return x.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z']+/g, ' ').trim(); }
+  function separar(texto) {
+    var t = limpo(texto), achado = null;
+    Object.keys(ESTADOS).forEach(function (uf) {
+      [uf, ESTADOS[uf]].forEach(function (fim) {
+        // o mais comprido vence: "mato grosso do sul" antes de "mato grosso"
+        if (t.slice(-fim.length - 1) === ' ' + fim && (!achado || fim.length > achado.fim)) achado = { cidade: t.slice(0, -fim.length - 1).trim(), estado: ESTADOS[uf], fim: fim.length };
+      });
+    });
+    return achado;
+  }
+  function buscar(nome) {
+    return pedir('https://geocoding-api.open-meteo.com/v1/search?count=10&language=pt&countryCode=BR&name=' + encodeURIComponent(nome))
+      .then(function (r) {
+        // so povoado: a lista traz ate pista de pouso
+        return (r.results || []).filter(function (c) { return /^PPL/.test(c.feature_code || ''); });
+      });
+  }
+  function achar(texto) {
+    // primeiro como veio: ha cidade que termina com nome de estado
+    return buscar(texto).then(function (lista) {
+      var p = lista.length ? null : separar(texto);
+      if (!p || p.cidade.length < 2) return lista;
+      return buscar(p.cidade).then(function (todas) {
+        var certas = todas.filter(function (c) { return limpo(c.admin1 || '') === p.estado; });
+        return certas.length ? certas : todas;
+      });
+    }).then(function (lista) { return lista.slice(0, 5); });
+  }
 
   botao.addEventListener('click', function () { if (form.hidden) abrir(); else fechar(); });
   form.addEventListener('submit', function (e) {
@@ -178,10 +232,9 @@
     parte.opcoes.textContent = '';
     if (nome.length < 2) return;
     parte.erro.textContent = 'Buscando...';
-    pedir('https://geocoding-api.open-meteo.com/v1/search?count=5&language=pt&countryCode=BR&name=' + encodeURIComponent(nome))
-      .then(function (r) {
-        var achadas = r.results || [];
-        parte.erro.textContent = achadas.length ? 'Toque na sua:' : 'Não achei essa cidade. Confira o nome.';
+    achar(nome)
+      .then(function (achadas) {
+        parte.erro.textContent = achadas.length ? 'Toque na sua:' : 'Não achei. Tente só o nome da cidade, sem abreviar.';
         achadas.forEach(function (c) {
           var b = document.createElement('button');
           b.type = 'button';
@@ -189,8 +242,7 @@
           b.addEventListener('click', function () {
             guardar(LUGAR, { nome: c.name, lat: +c.latitude.toFixed(2), lon: +c.longitude.toFixed(2) });
             form.reset();
-            parte.opcoes.textContent = parte.erro.textContent = parte.agora.textContent = parte.faixa.textContent = '';
-            parte.detalhes.hidden = true;
+            parte.opcoes.textContent = parte.erro.textContent = parte.agora.textContent = '';
             fechar();
             botao.focus();
             carregar();
@@ -203,8 +255,9 @@
 
   /* ------------------------------------------------------------- cena */
   var cena = (function () {
-    var tela = caixa.querySelector('canvas'), g = tela.getContext('2d');
+    var tela = ceuTopo.querySelector('canvas'), g = tela.getContext('2d');
     var menos = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)');
+    var SOBRA = 48;  // faixa de baixo que o cartao seguinte cobre (.sobe)
     var L = 0, A = 0, quadro = 0, antes = 0, t = 0, visivel = true;
     var estado = { tipo: 'nuvens', claro: true, vento: 10, sol: .5 };
     var nuvens = [], gotas = [], estrelas = [], raio = 0, proximo = 3, risco = [];
@@ -231,6 +284,7 @@
       if (!l || !a) return;
       tela.width = Math.round(l * dpr); tela.height = Math.round(a * dpr);
       g.setTransform(dpr, 0, 0, dpr, 0, 0);
+      a -= SOBRA;
       if (l !== L || a !== A) { L = l; A = a; semear(); }
     }
 
@@ -256,7 +310,7 @@
           g.fillStyle = '#fff'; g.beginPath(); g.arc(e.x, e.y, e.r, 0, 7); g.fill();
         });
         g.globalAlpha = 1;
-        var lx = L * .8, ly = A * .34 + Math.sin(t * .5) * 3, luz = g.createRadialGradient(lx, ly, 10, lx, ly, 90);
+        var lx = L * (L < 600 ? .87 : .82), ly = A * (L < 600 ? .68 : .46) + Math.sin(t * .5) * 3, luz = g.createRadialGradient(lx, ly, 10, lx, ly, 90);
         luz.addColorStop(0, 'rgba(226,236,255,.42)'); luz.addColorStop(1, 'rgba(226,236,255,0)');
         g.fillStyle = luz; g.fillRect(lx - 90, ly - 90, 180, 180);
         g.fillStyle = '#eef3ff'; g.beginPath(); g.arc(lx, ly, 25, 0, 7); g.fill();
@@ -266,10 +320,12 @@
       }
       if (!/limpo|nuvens|garoa/.test(estado.tipo)) return;
       // o sol anda da esquerda para a direita, na metade livre do texto
-      var x = L * (.62 + .24 * estado.sol), y = A * (.74 - .4 * Math.sin(Math.PI * estado.sol));
+      var x = L * (.62 + .24 * estado.sol), y = A * (.76 - .32 * Math.sin(Math.PI * estado.sol)), halo = 120;
+      // tela estreita: o texto ocupa a largura toda, entao o sol fica baixo, no canto
+      if (L < 600) { x = L * (.84 + .05 * estado.sol); y = A * (.76 - .09 * Math.sin(Math.PI * estado.sol)); halo = 76; }
       var fraco = estado.tipo === 'garoa' ? .5 : 1, pulso = 1 + Math.sin(t * 1.5) * .05;
       g.globalAlpha = fraco;
-      var brilho = g.createRadialGradient(x, y, 12, x, y, 120 * pulso);
+      var brilho = g.createRadialGradient(x, y, 12, x, y, halo * pulso);
       brilho.addColorStop(0, 'rgba(255,232,140,.85)'); brilho.addColorStop(1, 'rgba(255,214,90,0)');
       g.fillStyle = brilho; g.fillRect(x - 130, y - 130, 260, 260);
       g.save(); g.translate(x, y); g.rotate(t * .16);
@@ -299,9 +355,9 @@
     function morros() {
       var perto = estado.claro ? '#1d5a43' : '#0b2420', longe = estado.claro ? '#3c8563' : '#13352f';
       [[longe, .8, 13, .011, 0], [perto, .89, 8, .017, 2]].forEach(function (m) {
-        g.fillStyle = m[0]; g.beginPath(); g.moveTo(0, A);
+        g.fillStyle = m[0]; g.beginPath(); g.moveTo(0, A + SOBRA);
         for (var x = 0; x <= L + 12; x += 12) g.lineTo(x, A * m[1] + Math.sin(x * m[3] + m[4]) * m[2]);
-        g.lineTo(L, A); g.fill();
+        g.lineTo(L, A + SOBRA); g.fill();
       });
       var forca = Math.min(1, estado.vento / 40);
       [[.66, 58], [.93, 72], [.76, 42]].forEach(function (p, k) { carnauba(L * p[0], A * .93, p[1], perto, forca, k * 2); });
@@ -379,7 +435,7 @@
 
     function passo(agora) {
       quadro = 0;
-      if (!caixa.isConnected || !visivel || document.hidden) return;
+      if (!tela.isConnected || !visivel || document.hidden) return;
       if (agora - antes > 30) { pintar(Math.min(.06, (agora - antes) / 1000)); antes = agora; }
       acordar();
     }

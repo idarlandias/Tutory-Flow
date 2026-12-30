@@ -18,6 +18,7 @@ ESTATICO = BASE_DIR / "app" / "static"
 JS = (ESTATICO / "clima.js").read_text(encoding="utf-8")
 CSS = (ESTATICO / "clima.css").read_text(encoding="utf-8")
 MOLDE = (BASE_DIR / "app" / "templates" / "partials" / "clima.html").read_text(encoding="utf-8")
+HOJE = (BASE_DIR / "app" / "templates" / "dashboard.html").read_text(encoding="utf-8")
 
 
 @pytest.fixture(scope="module")
@@ -48,7 +49,7 @@ def test_nasce_escondido_para_nao_sobrar_caixa_vazia_sem_javascript():
 
 def test_cada_lugar_que_o_script_preenche_existe_no_molde():
     usados = set(re.findall(r"\bparte\.(\w+)", JS))
-    existem = set(re.findall(r'data-c="(\w+)"', MOLDE)) | set(re.findall(r"dado\('(\w+)'", MOLDE))
+    existem = set(re.findall(r'data-c="(\w+)"', MOLDE + HOJE)) | set(re.findall(r"dado\('(\w+)'", MOLDE))
     assert usados and usados <= existem
 
 
@@ -57,6 +58,31 @@ def test_so_fala_com_a_previsao_e_nao_traz_cidade_nem_coordenada():
     assert not re.search(r"-\d{1,2}\.\d{2,}", JS + MOLDE), "coordenada fixa: o repositorio e publico"
     assert "referrerPolicy: 'no-referrer'" in JS
     assert "innerHTML" not in JS, "nome de cidade vem de fora: so textContent"
+
+
+def test_ceu_no_topo_da_hoje_e_cenario_da_materia_de_reserva(cliente):
+    html = cliente.get("/").text
+    topo = html[html.index('class="heroi baixo"'):html.index('id="agora"')]
+    assert re.search(r'class="clima-ceu"[^>]* hidden', topo) and re.search(r'class="clima-linha"[^>]* hidden', topo)
+    assert 'class="cena' in topo, "sem previsao, o topo continua com o cenario"
+    assert 'id="clima"' not in topo, "os detalhes nao empurram o estudo para baixo"
+    assert 'clima-ceu' not in cliente.get(f"/?dia={date.today() + timedelta(days=2)}").text
+
+
+def test_temperatura_no_cabecalho_nasce_escondida_em_toda_tela(cliente):
+    for tela in ("/", "/estudo", "/agenda", "/concursos"):
+        html = cliente.get(tela).text
+        assert re.search(r'<a class="topo-tempo num" href="/#clima" hidden>', html), tela
+    icones = set(re.findall(r"'(sol|lua|nuvem|chuva)'", JS.split("icone = ")[1].split(";")[0]))
+    base = (BASE_DIR / "app" / "templates" / "visual_base.html").read_text(encoding="utf-8")
+    assert icones == {"sol", "lua", "nuvem", "chuva"} and all(f"{i}: 'M" in base for i in icones)
+
+
+def test_busca_de_cidade_entende_o_estado_no_fim():
+    """O servico so conhece o nome puro: "cidade ceara" voltava vazio."""
+    siglas = JS.split("var ESTADOS = {")[1].split("}")[0]
+    assert len(re.findall(r"\b\w\w: '", siglas)) == 27
+    assert "separar(texto)" in JS
 
 
 def test_respeita_menos_movimento_e_para_fora_da_tela():
