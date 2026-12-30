@@ -15,12 +15,15 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
-from app.services import concursos, conteudo
+from app.services import concursos, conteudo, temas
 from app.services import hoje as painel_hoje
 from app.services.acentos import acentuar
 
 # mensagem de Telegram com mais que isto ninguem le; o total vai sempre inteiro
 LIMITE = 10
+
+# muda quando um campo sai ou troca de sentido; campo novo nao muda a versao
+VERSAO = 1
 
 
 def dia_local(agora: datetime | None = None) -> date:
@@ -41,7 +44,8 @@ def _item(meta: Meta) -> dict:
     disciplina = meta.assunto.disciplina.nome if meta.assunto else ""
     return {
         "assunto": str(acentuar(meta.assunto.nome if meta.assunto else meta.rotulo)),
-        "disciplina": str(acentuar(disciplina)),
+        # sem o "1. " da trilha: o numero muda quando a ordem do plano muda
+        "disciplina": str(temas.sem_ordem(acentuar(disciplina))),
         "tipo": meta.tipo.value,
         "minutos": meta.minutos,
         "link": _link(meta),
@@ -51,8 +55,13 @@ def _item(meta: Meta) -> dict:
 def montar(
     db: Session, plano: Plano | None, metas: list[Meta], atrasadas: list[Meta], hoje: date
 ) -> dict:
+    cabecalho = {
+        "versao": VERSAO,
+        "gerado_em": datetime.now(ZoneInfo(settings.tz)).isoformat(timespec="seconds"),
+        "data": hoje.isoformat(),
+    }
     if plano is None:
-        return {"data": hoje.isoformat(), "plano": None}
+        return {**cabecalho, "plano": None}
 
     # lei seca e lembrete diario, nao divida: fora do atraso, como na cobranca
     devendo = [m for m in atrasadas if m.tipo != TipoMeta.LEI_SECA]
@@ -63,7 +72,7 @@ def montar(
         select(func.max(Sessao.registrada_em)).join(Meta).where(Meta.plano_id == plano.id)
     )
     return {
-        "data": hoje.isoformat(),
+        **cabecalho,
         "plano": str(acentuar(plano.nome)),
         "provas": [
             {

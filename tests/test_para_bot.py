@@ -72,7 +72,19 @@ def test_lista_longa_e_cortada_mas_o_total_nao_mente(db, plano):
 
 
 def test_sem_plano_responde_sem_inventar(db):
-    assert para_bot.montar(db, None, [], [], HOJE) == {"data": "2026-01-12", "plano": None}
+    r = para_bot.montar(db, None, [], [], HOJE)
+    assert set(r) == {"versao", "gerado_em", "data", "plano"}
+    assert r["plano"] is None and r["versao"] == 1
+    assert datetime.fromisoformat(r["gerado_em"]).utcoffset() == timedelta(hours=-3)
+
+
+def test_atrasadas_vem_da_mais_antiga_para_a_mais_nova_e_sem_numero_da_trilha(db, plano):
+    plano.edital.disciplinas[0].nome = "1. Pesada"
+    _meta(db, plano, -1)
+    _meta(db, plano, -5, assunto=1)
+    itens = _montar(db, plano)["atrasadas"]["itens"]
+    assert [i["dias"] for i in itens] == [5, 1]
+    assert {i["disciplina"] for i in itens} == {"Pesada"}
 
 
 def test_de_noite_o_dia_ainda_e_o_do_ceara_e_nao_o_do_servidor():
@@ -99,7 +111,7 @@ def test_sem_chave_configurada_a_rota_nao_existe(cliente, monkeypatch):
 def test_chave_errada_e_recusada_e_as_duas_nao_se_misturam(cliente, monkeypatch, cabecalho):
     monkeypatch.setattr(settings, "bot_token", "a-do-bot")
     monkeypatch.setattr(settings, "cron_token", "a-do-cron")
-    assert cliente.get(ROTA, headers=cabecalho).status_code == 403
+    assert cliente.get(ROTA, headers=cabecalho).status_code == 401
 
 
 def test_chave_do_bot_le_mas_nao_dispara_cobranca_nem_escreve(cliente, monkeypatch):
@@ -111,3 +123,17 @@ def test_chave_do_bot_le_mas_nao_dispara_cobranca_nem_escreve(cliente, monkeypat
     assert r.headers["cache-control"] == "no-store"
     assert cliente.post(ROTA, headers=chave).status_code == 405
     assert cliente.post("/tarefas/cobranca", headers=chave).status_code == 403
+
+
+def test_banco_fora_do_ar_e_503_e_nunca_lista_vazia(cliente, monkeypatch):
+    from sqlalchemy.exc import OperationalError
+
+    from app.routers import tarefas
+
+    def cai(_db):
+        raise OperationalError("select", {}, Exception("fora do ar"))
+
+    monkeypatch.setattr(settings, "bot_token", "a-do-bot")
+    monkeypatch.setattr(tarefas, "plano_ativo", cai)
+    r = cliente.get(ROTA, headers={"X-Tutory-Token": "a-do-bot"})
+    assert r.status_code == 503 and "atrasadas" not in r.text
