@@ -7,6 +7,7 @@ coisa enquanto o app mostra outra.
 """
 from __future__ import annotations
 
+import re
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
@@ -15,7 +16,7 @@ from sqlalchemy.orm import Session
 
 from app.config import settings
 from app.models import Meta, Plano, Sessao, StatusMeta, TipoMeta
-from app.services import concursos, conteudo, temas
+from app.services import concursos, conteudo, stats, temas
 from app.services import hoje as painel_hoje
 from app.services.acentos import acentuar
 
@@ -38,6 +39,45 @@ def _link(meta: Meta) -> str:
         return "/lei-seca"
     material = conteudo.por_assunto(meta.assunto.nome) if meta.assunto else None
     return f"/estudo/{material.chave}" if material else "/"
+
+
+def _horas(horario: str) -> dict:
+    """Inicio, fim e fechamento dos portoes, tirados do horario da ficha.
+
+    "9h as 12h (portoes fecham 08h40)" -> 09:00, 12:00, 08:40. O que nao esta
+    escrito vai como None: hora de prova nao se adivinha.
+    """
+    def acha(padrao: str) -> str | None:
+        achado = re.search(padrao, horario or "")
+        return f"{int(achado[1]):02d}:{achado[2] or '00'}" if achado else None
+
+    hora = r"(\d{1,2})[h:](\d{2})?"
+    return {
+        "inicio": acha(rf"^\s*{hora}"),
+        "fim": acha(rf"^[^(]*?\b[aà]s\s+{hora}"),
+        "portoes_fecham": acha(rf"fecham\s+{hora}"),
+    }
+
+
+def _nome(ficha) -> str:
+    return str(acentuar(ficha.apelido or ficha.edital.nome))
+
+
+def _prazos(db: Session, hoje: date) -> list[dict]:
+    """O que exige acao dele no cronograma oficial; divulgacao fica no app.
+    A prova em si ja vai em "provas"."""
+    return [
+        {
+            "titulo": str(acentuar(p["titulo"])),
+            "concursos": [_nome(f) for f in p["fichas"]],
+            "inicio": p["inicio"].isoformat(),
+            "fim": (p["fim"] or p["inicio"]).isoformat(),
+            "aberto": p["aberto"],
+            "faltam_dias": p["dias_fim"],
+        }
+        for p in concursos.proximos_prazos(db, hoje, quantos=1000)
+        if p["acao"] and all(p["inicio"] != f.edital.data_prova for f in p["fichas"])
+    ][:LIMITE]
 
 
 def _item(meta: Meta) -> dict:
@@ -79,10 +119,12 @@ def montar(
                 "nome": str(acentuar(c["ficha"].apelido or c["edital"].nome)),
                 "data": c["edital"].data_prova.isoformat(),
                 "faltam_dias": c["dias"],
+                **_horas(c["ficha"].horario),
             }
             for c in concursos.painel(db, hoje)
             if c["dias"] is not None and c["dias"] >= 0
         ],
+        "prazos": _prazos(db, hoje),
         "agora": {**_item(agora["meta"]), "atrasada": agora["atrasada"]} if agora else None,
         "hoje": {
             "metas": len(do_dia),
@@ -100,6 +142,13 @@ def montar(
                 {**_item(m), "desde": m.data.isoformat(), "dias": (hoje - m.data).days}
                 for m in devendo[:LIMITE]
             ],
+        },
+        # tempo registrado de verdade, seja a meta de hoje ou atrasada; o
+        # "minutos_feitos" de cima so olha as metas marcadas para hoje
+        "estudo": {
+            "minutos_hoje": stats.minutos_ultimos_dias(db, plano, 1, hoje),
+            "minutos_7_dias": stats.minutos_ultimos_dias(db, plano, 7, hoje),
+            "sequencia": stats.sequencia(db, plano, hoje),
         },
         "ultimo_estudo": ultimo.date().isoformat() if ultimo else None,
     }

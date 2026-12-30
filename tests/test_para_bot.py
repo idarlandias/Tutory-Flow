@@ -9,7 +9,7 @@ from fastapi.testclient import TestClient
 from app.config import settings
 from app.database import Base, engine
 from app.main import app
-from app.models import Meta, Sessao, StatusMeta, TipoMeta
+from app.models import EventoCronograma, FichaConcurso, Meta, Sessao, StatusMeta, TipoMeta
 from app.services import para_bot
 
 HOJE = date(2026, 1, 12)
@@ -55,6 +55,53 @@ def test_conta_o_feito_do_dia_e_ignora_a_pulada(db, plano):
     assert (r["hoje"]["metas"], r["hoje"]["feitas"]) == (2, 1)
     assert (r["hoje"]["minutos"], r["hoje"]["minutos_feitos"]) == (90, 60)
     assert r["agora"]["assunto"] == "Pesada 1" and r["ultimo_estudo"] == "2026-01-12"
+
+
+def test_estudo_soma_a_atrasada_feita_hoje_e_so_os_ultimos_7_dias(db, plano):
+    assert _montar(db, plano)["estudo"] == {"minutos_hoje": 0, "minutos_7_dias": 0, "sequencia": 0}
+    # a de 3 dias atras, concluida hoje: nao esta nas metas do dia, mas conta
+    atrasada = _meta(db, plano, -3, status=StatusMeta.CONCLUIDA)
+    antiga = _meta(db, plano, -7, assunto=1, status=StatusMeta.CONCLUIDA)
+    for meta, dia, minutos in [(atrasada, 12, 45), (atrasada, 11, 30), (atrasada, 6, 20), (antiga, 5, 99)]:
+        db.add(Sessao(meta_id=meta.id, minutos=minutos, registrada_em=datetime(2026, 1, dia, 23, 30)))
+    db.commit()
+    r = _montar(db, plano)
+    assert r["hoje"]["minutos_feitos"] == 0
+    assert r["estudo"] == {"minutos_hoje": 45, "minutos_7_dias": 95, "sequencia": 2}
+
+
+@pytest.mark.parametrize("texto, esperado", [
+    ("9h as 12h (portoes fecham 08h40)", ("09:00", "12:00", "08:40")),
+    ("8h as 12h", ("08:00", "12:00", None)),
+    ("14h30 às 18h", ("14:30", "18:00", None)),
+    ("", (None, None, None)),
+    ("a confirmar", (None, None, None)),
+])
+def test_hora_da_prova_sai_da_ficha_e_nunca_e_inventada(texto, esperado):
+    assert tuple(para_bot._horas(texto).values()) == esperado
+
+
+def test_manda_a_hora_da_prova_e_so_os_prazos_que_exigem_acao(db, plano):
+    prova = plano.edital.data_prova = HOJE + timedelta(days=60)
+    db.add(FichaConcurso(edital_id=plano.edital_id, apelido="Jaguaribe", horario="9h as 12h (portoes fecham 08h40)"))
+    for titulo, ini, fim, acao in [
+        ("INSCRICOES", -5, 3, True), ("Recurso vencido", -5, -4, True), ("Gabarito", 2, None, False),
+        ("Pagar a taxa", 4, None, True), ("PROVA OBJETIVA", 60, None, True),
+    ]:
+        db.add(EventoCronograma(
+            edital_id=plano.edital_id, titulo=titulo, inicio=HOJE + timedelta(days=ini),
+            fim=HOJE + timedelta(days=fim) if fim is not None else None, acao=acao,
+        ))
+    db.commit()
+    r = _montar(db, plano)
+    assert r["provas"] == [{
+        "nome": "Jaguaribe", "data": prova.isoformat(), "faltam_dias": 60,
+        "inicio": "09:00", "fim": "12:00", "portoes_fecham": "08:40",
+    }]
+    assert [(p["faltam_dias"], p["aberto"], p["concursos"]) for p in r["prazos"]] == [
+        (3, True, ["Jaguaribe"]), (4, False, ["Jaguaribe"]),
+    ]
+    assert (r["prazos"][0]["inicio"], r["prazos"][0]["fim"]) == ("2026-01-07", "2026-01-15")
 
 
 def test_lei_seca_nao_vira_atraso(db, plano):

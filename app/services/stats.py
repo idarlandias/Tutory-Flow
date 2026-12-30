@@ -297,8 +297,10 @@ def sequencia(db: Session, plano: Plano, hoje: date | None = None) -> int:
     return total
 
 
-def minutos_ultimos_dias(db: Session, plano: Plano, dias: int = 7) -> int:
-    inicio = date.today() - timedelta(days=dias - 1)
+def minutos_ultimos_dias(
+    db: Session, plano: Plano, dias: int = 7, hoje: date | None = None
+) -> int:
+    inicio = (hoje or date.today()) - timedelta(days=dias - 1)
     total = db.scalar(
         select(func.coalesce(func.sum(Sessao.minutos), 0))
         .join(Meta, Meta.id == Sessao.meta_id)
