@@ -3,6 +3,8 @@ from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app import fuso
+
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
@@ -96,3 +98,6 @@ class Settings(BaseSettings):
 
 
 settings = Settings()
+
+# aqui, e nao na partida do app: script que so importa a config tambem precisa
+fuso.ajustar(settings.tz)

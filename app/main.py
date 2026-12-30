@@ -37,6 +37,7 @@ from app.routers import (
     tarefas,
     trilha,
 )
+from app import fuso
 from app.routers import entrar
 from app.security import BasicAuthMiddleware, Google
 from app.services import conteudo, licoes, pacotes
@@ -145,7 +146,7 @@ ESTATICOS = BASE_DIR / "app" / "static"
 @app.get("/health", include_in_schema=False)
 def health() -> dict[str, str]:
     """Usado pelo tunel/monitoramento — fica fora da autenticacao."""
-    return {"status": "ok"}
+    return {"status": "ok", "fuso": fuso.atual()}
 
 
 @app.get("/favicon.ico", include_in_schema=False)
