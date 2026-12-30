@@ -25,6 +25,8 @@
     } catch (e) { /* navegacao privada: fica no escuro */ }
   </script>
   {% block cabeca %}{% endblock %}
+  {# so em tela larga; vem por ultimo para valer sobre as folhas de cada tela #}
+  <link rel="stylesheet" href="{{ estatico('telas-pc.css') }}" media="(min-width: 1040px)">
 </head>
 {% from "partials/quiz.html" import ico %}
 {% set caminho = request.url.path if request is defined else '' %}
