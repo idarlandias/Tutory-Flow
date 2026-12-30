@@ -903,6 +903,11 @@ voltava a ler a senha do `.env`. **Nunca ligue esse sinalizador numa instancia e
 `GET /api/desempenho` devolve resumo, disciplinas, serie diaria e tempo por tipo —
 pronto para o bot do Telegram (J.A.R.V.I.S.) consumir sem abrir a interface.
 
+`GET /tarefas/estudo` diz ao bot do Telegram o que estudar agora, as metas de hoje, o
+que esta atrasado (com assunto e desde quando) e os dias para cada prova. So leitura,
+fora do login, protegida pela chave `TUTORY_BOT_TOKEN` no cabecalho `X-Tutory-Token`;
+sem a chave configurada a rota responde 404. O "agora" segue a mesma regra da tela Hoje.
+
 ## Proximas etapas (fora do MVP)
 
 - Agenda com drag-and-drop para reordenar a semana

@@ -72,7 +72,7 @@ $linhas = @(
 
 # Cobranca diaria no Telegram: opcional. Sem estas tres o app sobe igual,
 # so sem notificacao — por isso nao entram na checagem de obrigatorias.
-foreach ($opcional in @("TUTORY_TELEGRAM_TOKEN", "TUTORY_TELEGRAM_CHAT_ID", "TUTORY_CRON_TOKEN", "TUTORY_COBRANCA_HORA",
+foreach ($opcional in @("TUTORY_TELEGRAM_TOKEN", "TUTORY_TELEGRAM_CHAT_ID", "TUTORY_CRON_TOKEN", "TUTORY_BOT_TOKEN", "TUTORY_COBRANCA_HORA",
                        # entrada pelo Google: as tres primeiras ligam o botao; sem elas, so a senha
                        "TUTORY_GOOGLE_CLIENT_ID", "TUTORY_GOOGLE_CLIENT_SECRET", "TUTORY_GOOGLE_EMAILS", "TUTORY_SESSAO_SEGREDO")) {
     if ($vars[$opcional]) {
